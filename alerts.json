@@ -14320,21 +14320,21 @@
     {
       "id": "cve-2026-114938",
       "type": "vulnerability",
-      "title": "Lucidworks Fusion and Hitachi Vantara storage management products — Remediation Update",
-      "product": "OpenJDK, Oracle Java SE and affected Java applications",
+      "title": "Java4Shell (CVE-2026-114938) — Java runtime vulnerability and vendor updates",
+      "product": "Affected OpenJDK and Oracle Java runtimes, and products that bundle or use them",
       "cves": [
         "CVE-2026-114938"
       ],
       "severity": "Critical (underlying OpenJDK vulnerability)",
       "first_reported_at": "2026-11-18T01:27:17.393Z",
       "updated_at": "2026-12-05T06:05:54.770Z",
-      "vendor": null,
-      "exploitability_status": "confirmed_in_the_wild",
-      "typical_exposure": "unknown",
+      "vendor": "Oracle",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "typical_exposure": "configuration_dependent",
       "configuration_required": "unknown",
       "public_exploit_status": "public_poc",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T19:55:08.554Z",
       "events": [
         {
           "id": "evt-2026-11-18-6zxhcv",
@@ -14352,7 +14352,7 @@
           "assessment": {
             "vendor": "Oracle",
             "product": "OpenJDK, Oracle Java SE and affected Java applications",
-            "exploitability_status": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
@@ -14369,10 +14369,11 @@
           "reported_at": "2026-11-18T22:16:13.986Z",
           "title": "Cisco Catalyst Center and other Cisco products listed in the advisory — Vulnerability Scope Update",
           "sources": [
-            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z"
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+            "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-nov2026-java-rce-eCa6ss9z.html"
           ],
-          "summary": "Cisco updated its product assessment for the previously reported Java4Shell vulnerability. Catalyst Center is confirmed affected, with no fixed release listed yet. Cisco also lists Secure Network Analytics, Secure Workload, Intersight Virtual Appliance and other products as affected. IOS XE and UCS Central remain under investigation.",
-          "recommended_action": "1. Check Cisco’s affected-product table against your inventory and track Cisco’s product-specific fixes. Cisco lists no workaround and has not published a fix for Catalyst Center.",
+          "summary": "Superseded in part: Cisco changed Catalyst Center to not affected on 20 November 2026. This alert reflected an earlier affected classification. Cisco’s final advisory separately lists other affected products; check the exact product.",
+          "recommended_action": "No action for this CVE on Cisco Catalyst Center. For other Cisco products, check the current affected-product and fixed-release tables in Cisco’s advisory.",
           "product": "Cisco Catalyst Center and other Cisco products listed in the advisory",
           "assessment": {
             "vendor": "Cisco",
@@ -14386,7 +14387,8 @@
             "vendor_candidates": [
               "Cisco"
             ]
-          }
+          },
+          "superseded_by_event_id": "evt-2026-11-30-fliqq"
         },
         {
           "id": "evt-2026-11-19-1t6iq31",
@@ -14467,13 +14469,14 @@
           "reported_at": "2026-11-20T13:56:25.686Z",
           "title": "Cisco IOS XE, UCS Central and Catalyst Center — Vulnerability Scope Update",
           "sources": [
-            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z"
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+            "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-nov2026-java-rce-eCa6ss9z.html"
           ],
-          "summary": "Cisco cleared the two products we discussed: IOS XE and UCS Central are not affected. Both were previously under investigation. Catalyst Center remains affected, with no Cisco fix or workaround listed. Cisco reports no known malicious use.",
-          "recommended_action": "1. No action is needed for this CVE on IOS XE or UCS Central. For Catalyst Center and other Cisco products, check Cisco’s affected-product table and track product-specific fixes.",
+          "summary": "Superseded in part: Cisco changed Catalyst Center to not affected on 20 November 2026. Cisco also lists IOS XE and UCS Central as not affected. Other Cisco products have separate affected and fixed-release entries.",
+          "recommended_action": "No action for this CVE on Cisco Catalyst Center. For other Cisco products, check the current affected-product and fixed-release tables in Cisco’s advisory.",
           "product": "Cisco IOS XE, UCS Central and Catalyst Center",
           "assessment": {
-            "vendor": null,
+            "vendor": "Cisco",
             "product": "Cisco IOS XE, UCS Central and Catalyst Center",
             "exploitability_status": "unknown",
             "typical_exposure": "unknown",
@@ -14481,8 +14484,11 @@
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
-            "vendor_candidates": []
-          }
+            "vendor_candidates": [
+              "Cisco"
+            ]
+          },
+          "superseded_by_event_id": "evt-2026-11-30-fliqq"
         },
         {
           "id": "evt-2026-11-20-15uhh8a",
@@ -14500,7 +14506,7 @@
             "product": "Palo Alto Networks Idira",
             "exploitability_status": "unknown",
             "typical_exposure": "unknown",
-            "configuration_required": "unknown",
+            "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
@@ -14516,13 +14522,14 @@
           "title": "N-able N-central — Remediation Update",
           "sources": [
             "https://uptime.n-able.com/",
-            "https://pingoru.io/providers/n-able/incidents/12498819"
+            "https://pingoru.io/providers/n-able/incidents/12498819",
+            "https://www.n-able.com/blog/n-able-vulnerability-remediation-update"
           ],
           "summary": "N-able announced that Hotfix 4 addresses Java4Shell, then temporarily removed the download after finding an issue during upgrades. The vulnerability affects only a subset of on-premises servers with the required CPU features. N-able says hosted N-central is unaffected by this CVE and reports no successful exploitation against N-central.",
           "recommended_action": "1. If you haven’t upgraded, wait for N-able’s validated HF4 build. Contact N-able Support about interim mitigation if your server meets the hardware conditions. 2. If HF4 installed successfully, stay on your current build. Contact N-able Support if you experience upgrade issues.",
           "product": "N-able N-central",
           "assessment": {
-            "vendor": null,
+            "vendor": "N-able",
             "product": "N-able N-central",
             "exploitability_status": "unknown",
             "typical_exposure": "unknown",
@@ -14530,7 +14537,9 @@
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
-            "vendor_candidates": []
+            "vendor_candidates": [
+              "N-able"
+            ]
           }
         },
         {
@@ -14541,21 +14550,24 @@
           "sources": [
             "https://status.n-able.com/2026/11/21/n-central-2026-4-hf4-release-notes/",
             "https://me.n-able.com/s/softwaredownloads/a9jVy0000000LZ7IAM/sd-000146",
-            "https://pingoru.io/providers/n-able/incidents/12498819"
+            "https://pingoru.io/providers/n-able/incidents/12498819",
+            "https://www.n-able.com/blog/n-able-vulnerability-remediation-update"
           ],
-          "summary": "N-able lifted its download hold and made 2026.4 HF4 (build 2026.4.1.40) available again. This restores the Java4Shell patch path for affected on-premises servers. Hosted N-central was not affected by this CVE; its separate HF4 rollout is vendor-managed. N-able has not reported successful exploitation against N-central.",
+          "summary": "N-able’s 2026.4 HF4 build 2026.4.1.40 includes the Java runtime fix. Hosted customers do not need a server-side update; follow the vendor’s separate Agent and Probe guidance. This release documents remediation, not confirmed successful exploitation of Java4Shell in N-central.",
           "recommended_action": "1. If you held off upgrading, download and install HF4 from N-able. Follow its guidance for Agent and Probe updates. 2. If HF4 already installed successfully, stay on that build. Contact N-able Support if you encounter an upgrade issue.",
           "product": "N-able N-central on-premises",
           "assessment": {
-            "vendor": null,
+            "vendor": "N-able",
             "product": "N-able N-central on-premises",
-            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_status": "unknown",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
-            "vendor_candidates": []
+            "vendor_candidates": [
+              "N-able"
+            ]
           }
         },
         {
@@ -14664,7 +14676,7 @@
           "sources": [
             "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z"
           ],
-          "summary": "Cisco reversed its initial assessment: Catalyst Center is not affected by Java4Shell. This corrects my 19 November alert. Cisco still lists other products as affected, including Secure Network Analytics, Intersight Virtual Appliance and Unified Contact Center Express. Cisco is aware of a public proof of concept but reports no known malicious use.",
+          "summary": "Cisco changed Catalyst Center from affected to not affected on 20 November 2026; this archive correction was sent on 30 November. Other Cisco products remain listed separately in the final advisory. Cisco reported awareness of a public proof of concept, but no known malicious use.",
           "recommended_action": "1. No Java4Shell-specific action is needed for Catalyst Center. For other Cisco products, verify exposure and follow the vendor’s product-specific fix guidance.",
           "product": "Cisco Catalyst Center",
           "assessment": {
@@ -14746,8 +14758,8 @@
             "vendor": "Atlassian",
             "product": "Atlassian Bamboo, Bitbucket, Confluence, Jira Software and Jira Service Management Data Center",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
-            "configuration_required": "unknown",
+            "typical_exposure": "configuration_dependent",
+            "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
@@ -14789,7 +14801,8 @@
           "title": "Lucidworks Fusion and Hitachi Vantara storage management products — Remediation Update",
           "sources": [
             "https://support.lucidworks.com/hc/en-us/articles/45110107839895-CVE-2026-114938-Java4Shell-OpenJDK-allows-remote-code-execution",
-            "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?solutionid=261118123823007"
+            "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?solutionid=261118123823007",
+            "https://security.hitachivantara.com/security-advisories/advisories/3818"
           ],
           "summary": "The vendor updates were verified in this check. Lucidworks released fixes for three Fusion branches and applied mitigations to its hosted services; a fix for self-hosted 5.9.x was still pending. Hitachi identifies VSP 360 as affected and recommends restricting management access while a fix is developed. These are product-specific actions for the known flaw, not reports of exploitation against either product.",
           "recommended_action": "1. For self-hosted Fusion, upgrade to 5.17.3, 5.18.2 or 5.19.2 as applicable. For unpatched deployments, apply Lucidworks’ mitigation to the affected services. 2. Restrict affected VSP 360 management interfaces to trusted networks. Check Hitachi’s processor and microcode criteria for VSP E and VSP F/G systems.",
@@ -14814,8 +14827,77 @@
         "Palo Alto Networks",
         "Schneider Electric",
         "HPE Aruba Networking",
-        "Atlassian"
-      ]
+        "Atlassian",
+        "Microsoft",
+        "Elastic",
+        "Google",
+        "N-able",
+        "Canonical",
+        "Eclipse Adoptium",
+        "SonarSource",
+        "Akamai",
+        "Splunk",
+        "Lucidworks",
+        "Hitachi Vantara"
+      ],
+      "affected_components": [
+        {
+          "cve": "CVE-2026-114938",
+          "vendor": "Palo Alto Networks",
+          "product": "Affected Idira on-premises components",
+          "source": "https://security.paloaltonetworks.com/CVE-2026-114938",
+          "configuration_required": "default",
+          "note": "Vendor states no special configuration is required on an affected component; runtime and hardware requirements still apply.",
+          "exploitability_status": "unknown",
+          "typical_exposure": "configuration_dependent",
+          "public_exploit_status": "unknown",
+          "research_checked_at": "2026-12-13T19:55:08.554Z"
+        },
+        {
+          "cve": "CVE-2026-114938",
+          "vendor": "Atlassian",
+          "product": "Affected Atlassian Data Center releases",
+          "source": "https://confluence.atlassian.com/security/cve-2026-114938-memory-corruption-in-openjdk-leading-to-possible-remote-code-execution-in-multiple-products-1899528215.html",
+          "configuration_required": "default",
+          "note": "Vendor identifies affected JDKs in standard bundled installations. Atlassian Cloud is not affected.",
+          "exploitability_status": "unknown",
+          "typical_exposure": "configuration_dependent",
+          "public_exploit_status": "unknown",
+          "research_checked_at": "2026-12-13T19:55:08.554Z"
+        },
+        {
+          "cve": "CVE-2026-114938",
+          "vendor": "N-able",
+          "product": "N-able N-central on-premises",
+          "source": "https://status.n-able.com/2026/11/21/n-central-2026-4-hf4-release-notes/",
+          "configuration_required": "unknown",
+          "note": "Vendor release establishes the Java fix, not successful exploitation.",
+          "exploitability_status": "unknown",
+          "typical_exposure": "configuration_dependent",
+          "public_exploit_status": "unknown",
+          "research_checked_at": "2026-12-13T19:55:08.554Z"
+        }
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T19:55:08.554Z",
+        "sources": [
+          "https://www.oracle.com/security-alerts/cspunov2026.html",
+          "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-nov2026-java-rce-eCa6ss9z.html",
+          "https://java4shell.events.greynoise.io/",
+          "https://www.n-able.com/blog/n-able-vulnerability-remediation-update",
+          "https://status.n-able.com/2026/11/21/n-central-2026-4-hf4-release-notes/",
+          "https://security.paloaltonetworks.com/CVE-2026-114938",
+          "https://confluence.atlassian.com/security/cve-2026-114938-memory-corruption-in-openjdk-leading-to-possible-remote-code-execution-in-multiple-products-1899528215.html",
+          "https://security.hitachivantara.com/security-advisories/advisories/3818",
+          "https://mycert.org.my/portal/details?id=be6cf001-9b60-46c8-a07b-37f8019b82d9&menu=431fab9c-d24c-4a27-ba93-e92edafdefa5"
+        ],
+        "notes": "Oracle confirms the Java patch. Cisco and MyCERT distinguish public proof of concept from confirmed successful exploitation; GreyNoise reports attempts but no successful exploitation on its own sensors. Research and limited-access capability do not establish successful production exploitation or publicly usable full remote code execution. The N-able event establishes remediation only. Required hardware and application exposure vary, so no common default classification applies across products. The historical social baseline was not established.",
+        "field_gaps": [
+          "configuration_required",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-111sohm",
@@ -59574,8 +59656,8 @@
     "status": "in_progress",
     "baseline_records": 1765,
     "baseline_through": "2026-12-13",
-    "reviewed_records": 70,
-    "last_batch_at": "2026-12-13T19:20:35.192Z",
+    "reviewed_records": 71,
+    "last_batch_at": "2026-12-13T19:55:08.554Z",
     "method": "Individual public-source re-research. Unsupported fields stay unknown. News has no vulnerability filters."
   }
 }
