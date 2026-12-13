@@ -9,7 +9,11 @@
     "first_included_at": "2026-10-19T18:45:57.033Z",
     "last_included_at": "2026-12-13T20:32:54.605Z",
     "source": "Previously delivered public-source cybersecurity alerts",
-    "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence."
+    "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
+    "latest_exposure_check": {
+      "checked_at": "2026-12-13T22:02:01.349Z",
+      "records": 14
+    }
   },
   "counts": {
     "records": 1769,
@@ -76,11 +80,11 @@
       "updated_at": "2026-12-13T14:31:52.690Z",
       "vendor": "Microsoft",
       "exploitability_status": "unknown",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
-      "social_trend": "unknown",
-      "social_trend_checked_at": "2026-12-13T18:40:00Z",
+      "social_trend": "normal",
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-13-qhbhf5",
@@ -98,14 +102,19 @@
             "vendor": "Microsoft",
             "product": "Microsoft Windows HTTP.sys (IIS2Bleed)",
             "exploitability_status": "unknown",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-13T18:40:00Z",
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "HTTP.sys is a Windows HTTP component used by multiple services; the advisory does not establish a single normal deployment for the vulnerable listener."
+            }
           }
         }
       ],
@@ -120,6 +129,18 @@
           "https://www.aha.org/h-isac-white-reports/2026-12-11-actively-exploited-microsoft-iis-and-httpsys-flaws-cve-2026-105519-cve-2026-145705"
         ],
         "notes": "MSRC confirms a network-reachable HTTP.sys information-disclosure flaw; whether the affected service reaches the internet depends on the host deployment. Health-ISAC relays one member report of active exploitation. The public materials reviewed do not establish independently confirmed production exploitation, default applicability, a usable public exploit, or historical social volume."
+      },
+      "typical_exposure_evidence": {
+        "source": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "HTTP.sys is a Windows HTTP component used by multiple services; the advisory does not establish a single normal deployment for the vulnerable listener."
+      },
+      "social_trend_evidence": {
+        "source": "https://cve.vigilbase.com/trending",
+        "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+        "distinct_participants_reported": 8,
+        "rank": 4,
+        "notes": "Discussion was observed, but the sample is much smaller than the leading IIS topics and does not establish a sustained rise."
       }
     },
     {
@@ -204,7 +225,7 @@
       "configuration_required": "non_default_required",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": "2026-12-13T18:40:00Z",
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-13-1jme13l",
@@ -229,7 +250,12 @@
             "social_trend_checked_at": "2026-12-13T18:40:00Z",
             "vendor_candidates": [
               "Ledger"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Affected hardware-wallet app functionality is client-side, not a public server interface. The network placement categories do not apply."
+            }
           }
         }
       ],
@@ -244,6 +270,14 @@
           "https://support.ledger.com/article/Do-I-have-a-Taproot-account-How-to-check"
         ],
         "notes": "Vendor guidance specifies use of Taproot and prior outgoing transactions signed with the affected Bitcoin app, rather than all Ledger deployments. This is an account/use prerequisite, not an internet-exposed interface. Historical social volume and verified real-world exploitation were not established by the vendor material reviewed."
+      },
+      "typical_exposure_evidence": {
+        "source": "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "Affected hardware-wallet app functionality is client-side, not a public server interface. The network placement categories do not apply."
+      },
+      "social_trend_evidence": {
+        "notes": "Dated Ledger community discussion was found, but no comparable, independently counted time series for this specific update."
       }
     },
     {
@@ -781,8 +815,8 @@
       "typical_exposure": "usually_internet_facing",
       "configuration_required": "default",
       "public_exploit_status": "public_poc",
-      "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend": "trending",
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-09-16ttuui",
@@ -812,8 +846,8 @@
             ],
             "typical_exposure_evidence": {
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-              "reviewed_at": "2026-12-13T21:54:12.330Z",
-              "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
             }
           }
         },
@@ -843,8 +877,8 @@
             ],
             "typical_exposure_evidence": {
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-              "reviewed_at": "2026-12-13T21:54:12.330Z",
-              "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
             }
           }
         },
@@ -874,8 +908,8 @@
             ],
             "typical_exposure_evidence": {
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-              "reviewed_at": "2026-12-13T21:54:12.330Z",
-              "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
             }
           }
         },
@@ -931,8 +965,8 @@
             ],
             "typical_exposure_evidence": {
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-              "reviewed_at": "2026-12-13T21:54:12.330Z",
-              "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
             }
           }
         },
@@ -962,8 +996,8 @@
             ],
             "typical_exposure_evidence": {
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-              "reviewed_at": "2026-12-13T21:54:12.330Z",
-              "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
             }
           }
         },
@@ -993,8 +1027,8 @@
             ],
             "typical_exposure_evidence": {
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-              "reviewed_at": "2026-12-13T21:54:12.330Z",
-              "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
             }
           }
         }
@@ -1016,8 +1050,15 @@
       },
       "typical_exposure_evidence": {
         "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-        "reviewed_at": "2026-12-13T21:54:12.330Z",
-        "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
+      },
+      "social_trend_evidence": {
+        "source": "https://cve.vigilbase.com/trending",
+        "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+        "distinct_participants_reported": 59,
+        "rank": 1,
+        "notes": "Led the tracked issue discussion and repeatedly appeared among hourly leaders. This sampled rank is not a platform-wide total or evidence of exploitation."
       }
     },
     {
@@ -1165,7 +1206,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-13-1mjqagq",
@@ -1191,7 +1232,12 @@
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "D-Link"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://ftp.dlink.de/dir/dir-868l/documentation/DIR-868L_man_revc_Handbuch_de.pdf#page=123",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "The router itself connects to the WAN, but that does not prove every affected management or discovery interface is normally public. Classify components separately."
+            }
           }
         }
       ],
@@ -1213,6 +1259,61 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "typical_exposure_evidence": {
+        "source": "https://ftp.dlink.de/dir/dir-868l/documentation/DIR-868L_man_revc_Handbuch_de.pdf#page=123",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "The router itself connects to the WAN, but that does not prove every affected management or discovery interface is normally public. Classify components separately."
+      },
+      "affected_components": [
+        {
+          "cve": "CVE-2026-149307",
+          "vendor": "D-Link",
+          "product": "DIR-868L web administration",
+          "source": "https://ftp.dlink.de/dir/dir-868l/documentation/DIR-868L_man_revc_Handbuch_de.pdf#page=123",
+          "exploitability_status": "unknown",
+          "configuration_required": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure": "usually_internal",
+          "typical_exposure_evidence": {
+            "source": "https://ftp.dlink.de/dir/dir-868l/documentation/DIR-868L_man_revc_Handbuch_de.pdf#page=123",
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "The affected function is in the router management interface; WAN administration is off unless enabled."
+          }
+        },
+        {
+          "cve": "CVE-2026-149308",
+          "vendor": "D-Link",
+          "product": "DIR-868L discovery service",
+          "source": "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149308/",
+          "exploitability_status": "unknown",
+          "configuration_required": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149308/",
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "The advisory identifies network reachability but does not establish binding or usual public exposure for each affected firmware."
+          }
+        },
+        {
+          "cve": "CVE-2026-149309",
+          "vendor": "D-Link",
+          "product": "DIR-868L device management service",
+          "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
+          "exploitability_status": "unknown",
+          "configuration_required": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "The reports do not establish how access to this affected management service is restricted on the listed firmware."
+          }
+        }
+      ],
+      "social_trend_evidence": {
+        "notes": "CVE and model searches did not establish a comparable independent discussion series."
       }
     },
     {
@@ -1303,7 +1404,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-12-1iifp3y",
@@ -1328,7 +1429,12 @@
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Apple"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://www.iverify.com/blog/ios-exploit-kits-global-news-sites",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "The affected interface is a client browser on iOS, not an inbound server listener. Public sites delivered the campaign; that is not the device’s own exposure."
+            }
           }
         }
       ],
@@ -1350,6 +1456,14 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "typical_exposure_evidence": {
+        "source": "https://www.iverify.com/blog/ios-exploit-kits-global-news-sites",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "The affected interface is a client browser on iOS, not an inbound server listener. Public sites delivered the campaign; that is not the device’s own exposure."
+      },
+      "social_trend_evidence": {
+        "notes": "The iVerify report drew coverage; no comparable independent social counts for this exact campaign were established."
       }
     },
     {
@@ -1369,8 +1483,8 @@
       "typical_exposure": "usually_internet_facing",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
-      "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend": "trending",
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-12-1vu6av6",
@@ -1397,8 +1511,8 @@
             ],
             "typical_exposure_evidence": {
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-              "reviewed_at": "2026-12-13T21:54:12.330Z",
-              "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Both covered IIS web application interfaces are normally public-facing when used to serve public websites; application prerequisites remain separate."
             }
           }
         }
@@ -1420,8 +1534,8 @@
           "research_checked_at": "2026-12-13T18:47:00Z",
           "typical_exposure_evidence": {
             "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-            "reviewed_at": "2026-12-13T21:54:12.330Z",
-            "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "Both covered IIS web application interfaces are normally public-facing when used to serve public websites; application prerequisites remain separate."
           }
         },
         {
@@ -1437,8 +1551,8 @@
           "research_checked_at": "2026-12-13T18:47:00Z",
           "typical_exposure_evidence": {
             "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-            "reviewed_at": "2026-12-13T21:54:12.330Z",
-            "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "Both covered IIS web application interfaces are normally public-facing when used to serve public websites; application prerequisites remain separate."
           }
         }
       ],
@@ -1458,8 +1572,15 @@
       },
       "typical_exposure_evidence": {
         "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-        "reviewed_at": "2026-12-13T21:54:12.330Z",
-        "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "Both covered IIS web application interfaces are normally public-facing when used to serve public websites; application prerequisites remain separate."
+      },
+      "social_trend_evidence": {
+        "source": "https://cve.vigilbase.com/trending",
+        "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+        "distinct_participants_reported": 59,
+        "rank": 1,
+        "notes": "Most visible issue in the grouped alert was CVE-2026-142748 (rank 1); CVE-2026-105519 was rank 2 with 35. Counts are not summed."
       }
     },
     {
@@ -1969,11 +2090,11 @@
       "updated_at": "2026-12-12T10:32:08.878Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
-      "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend": "low",
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-12-1dykxh1",
@@ -1991,14 +2112,19 @@
             "vendor": "Microsoft",
             "product": "Microsoft SharePoint Server",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://learn.microsoft.com/en-us/sharepoint/administration/plan-for-internet-intranet-and-extranet-publishing-sites",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Microsoft documents internet, intranet and extranet publishing. Mandiant observed attacks on external instances; the report does not establish typical placement of the affected SharePoint deployment overall."
+            }
           }
         }
       ],
@@ -2017,6 +2143,18 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "typical_exposure_evidence": {
+        "source": "https://learn.microsoft.com/en-us/sharepoint/administration/plan-for-internet-intranet-and-extranet-publishing-sites",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "Microsoft documents internet, intranet and extranet publishing. Mandiant observed attacks on external instances; the report does not establish typical placement of the affected SharePoint deployment overall."
+      },
+      "social_trend_evidence": {
+        "source": "https://cve.vigilbase.com/trending",
+        "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+        "distinct_participants_reported": 4,
+        "rank": 12,
+        "notes": "Low observed volume relative to the leading tracked issues in the sampled window, not a measure of total social activity."
       }
     },
     {
@@ -2759,7 +2897,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-11-1pjxfgv",
@@ -2784,7 +2922,12 @@
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Citrix"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "Mixed public-facing ADC/Gateway data and internal management paths. The SVM and Console components have separate protected management interfaces."
+            }
           }
         }
       ],
@@ -2802,19 +2945,29 @@
           "public_exploit_status": "unknown",
           "source": "https://support.citrix.com/external/article/CTX697390",
           "note": "Affected interface is the SVM management IP; the bulletin requires reachability to it.",
-          "research_checked_at": "2026-12-13T18:47:00Z"
+          "research_checked_at": "2026-12-13T18:47:00Z",
+          "typical_exposure_evidence": {
+            "source": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "The affected management address is intended to be restricted to trusted networks."
+          }
         },
         {
           "cve": "CVE-2026-141123",
           "product": "NetScaler Console",
           "vendor": "Citrix",
           "exploitability_status": "unknown",
-          "typical_exposure": "unknown",
+          "typical_exposure": "usually_internal",
           "configuration_required": "unknown",
           "public_exploit_status": "unknown",
           "source": "https://support.citrix.com/external/article/CTX697402",
           "note": "Separate NetScaler Console finding; no mixed default or exploitation inference.",
-          "research_checked_at": "2026-12-13T18:47:00Z"
+          "research_checked_at": "2026-12-13T18:47:00Z",
+          "typical_exposure_evidence": {
+            "source": "https://docs.netscaler.com/us/en/netscaler-adc-secure-deployment/best-practices-for-netscaler-console-security.html",
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "The affected management address is intended to be restricted to trusted networks."
+          }
         }
       ],
       "research_review": {
@@ -2832,6 +2985,14 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "typical_exposure_evidence": {
+        "source": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "Mixed public-facing ADC/Gateway data and internal management paths. The SVM and Console components have separate protected management interfaces."
+      },
+      "social_trend_evidence": {
+        "notes": "Found specialist posts across more than one platform, but no comparable activity series and some posts covered different NetScaler CVEs."
       }
     },
     {
@@ -2972,11 +3133,11 @@
       "updated_at": "2026-12-11T09:31:25.269Z",
       "vendor": "Six Apart",
       "exploitability_status": "confirmed_in_the_wild",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-01-4igd9x",
@@ -2995,14 +3156,19 @@
             "vendor": "Six Apart",
             "product": "Six Apart Movable Type, Advanced, Premium and AWS Marketplace AMI",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Six Apart"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://www.jpcert.or.jp/english/at/2026/at260036.html",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "The affected surface is an installation or setup function. Public placement of the resulting CMS site does not by itself establish that the setup interface is normally public."
+            }
           }
         },
         {
@@ -3021,14 +3187,19 @@
             "vendor": "Six Apart",
             "product": "Self-managed PowerCMS",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Six Apart"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://www.jpcert.or.jp/english/at/2026/at260036.html",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "The affected surface is an installation or setup function. Public placement of the resulting CMS site does not by itself establish that the setup interface is normally public."
+            }
           }
         }
       ],
@@ -3048,6 +3219,14 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "typical_exposure_evidence": {
+        "source": "https://www.jpcert.or.jp/english/at/2026/at260036.html",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "The affected surface is an installation or setup function. Public placement of the resulting CMS site does not by itself establish that the setup interface is normally public."
+      },
+      "social_trend_evidence": {
+        "notes": "Found discussion of upstream Movable Type; did not infer the same level for downstream PowerCMS."
       }
     },
     {
@@ -3502,11 +3681,11 @@
       "updated_at": "2026-12-11T01:31:56.835Z",
       "vendor": "PaperCut",
       "exploitability_status": "unknown",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-11-tbsllp",
@@ -3523,14 +3702,19 @@
             "vendor": "PaperCut",
             "product": "PaperCut NG/MF print management",
             "exploitability_status": "unknown",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "PaperCut"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "These issues concern Release Station communication with the application server and database synchronization between application and site servers, normally internal print-management paths."
+            }
           }
         }
       ],
@@ -3550,6 +3734,14 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "typical_exposure_evidence": {
+        "source": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "These issues concern Release Station communication with the application server and database synchronization between application and site servers, normally internal print-management paths."
+      },
+      "social_trend_evidence": {
+        "notes": "Found a specialist discussion, but too little comparable coverage for a trend classification."
       }
     },
     {
@@ -3778,8 +3970,8 @@
       "typical_exposure": "usually_internet_facing",
       "configuration_required": "non_default_required",
       "public_exploit_status": "unknown",
-      "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend": "trending",
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-10-jk2ted",
@@ -3833,6 +4025,13 @@
         "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
         "reviewed_at": "2026-12-13T21:54:12.330Z",
         "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+      },
+      "social_trend_evidence": {
+        "source": "https://cve.vigilbase.com/trending",
+        "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+        "distinct_participants_reported": 35,
+        "rank": 2,
+        "notes": "Among the leading issues in the sampled 24-hour window, with multiple hourly peaks. This is not a count of all internet discussion."
       }
     },
     {
@@ -4024,11 +4223,11 @@
       "updated_at": "2026-12-10T18:31:41.692Z",
       "vendor": "Palo Alto Networks",
       "exploitability_status": "confirmed_in_the_wild",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "unknown",
       "configuration_required": "non_default_required",
       "public_exploit_status": "unknown",
-      "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend": "low",
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-10-t70u7l",
@@ -4045,14 +4244,19 @@
             "vendor": "Palo Alto Networks",
             "product": "Palo Alto Networks PAN-OS and Panorama",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "unknown",
             "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Palo Alto Networks"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://security.paloaltonetworks.com/CVE-2026-0342",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "GlobalProtect remote-access listeners and firewall/Panorama management interfaces have different normal placement. No one global classification is assigned."
+            }
           }
         }
       ],
@@ -4071,6 +4275,50 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "typical_exposure_evidence": {
+        "source": "https://security.paloaltonetworks.com/CVE-2026-0342",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "GlobalProtect remote-access listeners and firewall/Panorama management interfaces have different normal placement. No one global classification is assigned."
+      },
+      "affected_components": [
+        {
+          "cve": "CVE-2026-0342",
+          "vendor": "Palo Alto Networks",
+          "product": "PAN-OS GlobalProtect remote-access portal/gateway",
+          "source": "https://security.paloaltonetworks.com/CVE-2026-0342",
+          "exploitability_status": "unknown",
+          "configuration_required": "non_default_required",
+          "public_exploit_status": "unknown",
+          "typical_exposure": "usually_internet_facing",
+          "typical_exposure_evidence": {
+            "source": "https://security.paloaltonetworks.com/CVE-2026-0342",
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "External remote access service; vulnerability still requires an applicable active configuration."
+          }
+        },
+        {
+          "cve": "CVE-2026-0342",
+          "vendor": "Palo Alto Networks",
+          "product": "PAN-OS firewall and Panorama management interfaces",
+          "source": "https://security.paloaltonetworks.com/CVE-2026-0342",
+          "exploitability_status": "unknown",
+          "configuration_required": "non_default_required",
+          "public_exploit_status": "unknown",
+          "typical_exposure": "usually_internal",
+          "typical_exposure_evidence": {
+            "source": "https://security.paloaltonetworks.com/CVE-2026-0342",
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "Management access is normally protected on trusted networks; vulnerability still requires an applicable active configuration."
+          }
+        }
+      ],
+      "social_trend_evidence": {
+        "source": "https://cve.vigilbase.com/trending",
+        "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+        "distinct_participants_reported": 5,
+        "rank": 13,
+        "notes": "Low observed volume in this sampled window. This does not downgrade exploitation risk."
       }
     },
     {
@@ -4419,11 +4667,11 @@
       "updated_at": "2026-12-10T15:33:48.199Z",
       "vendor": "Apache",
       "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "usually_internet_facing",
       "configuration_required": "non_default_required",
       "public_exploit_status": "public_poc",
-      "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend": "low",
+      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
         {
           "id": "evt-2026-12-10-b0ac7n",
@@ -4441,14 +4689,19 @@
             "vendor": "Apache",
             "product": "Apache HTTP Server",
             "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "non_default_required",
             "public_exploit_status": "public_poc",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Apache"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "The affected HTTP/2 web-serving interface is commonly internet-facing; HTTP/2 and the advisory’s configuration conditions are separate."
+            }
           }
         }
       ],
@@ -4466,6 +4719,18 @@
         "field_gaps": [
           "social_trend"
         ]
+      },
+      "typical_exposure_evidence": {
+        "source": "https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "The affected HTTP/2 web-serving interface is commonly internet-facing; HTTP/2 and the advisory’s configuration conditions are separate."
+      },
+      "social_trend_evidence": {
+        "source": "https://cve.vigilbase.com/trending",
+        "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+        "distinct_participants_reported": 3,
+        "rank": 14,
+        "notes": "Low observed volume in this sampled window; some additional specialist discussion was not included in the tracker."
       }
     },
     {
@@ -4824,7 +5089,7 @@
       "updated_at": "2026-12-10T11:31:52.950Z",
       "vendor": "Fortinet",
       "exploitability_status": "unknown",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
@@ -4847,14 +5112,19 @@
             "vendor": "Fortinet",
             "product": "Fortinet FortiManager and FortiAnalyzer, including Cloud variants",
             "exploitability_status": "unknown",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Fortinet"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "source": "https://docs.fortinet.com/document/fortimanager/7.6.4/administration-guide/988335/network",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "On-premises administrative interfaces are normally internal. The bundled alert also covers managed Cloud variants and a separate clustering issue; do not assume one exposure for the whole alert."
+            }
           }
         }
       ],
@@ -4864,15 +5134,44 @@
       "affected_components": [
         {
           "cve": "CVE-2026-147577",
-          "product": "FortiManager and FortiAnalyzer",
+          "product": "FortiManager / FortiAnalyzer on-premises administrative interface",
           "vendor": "Fortinet",
           "exploitability_status": "confirmed_in_the_wild",
-          "typical_exposure": "configuration_dependent",
+          "typical_exposure": "usually_internal",
           "configuration_required": "unknown",
           "public_exploit_status": "unknown",
-          "source": "https://www.hkcert.org/security-bulletin/fortinet-products-multiple-vulnerabilities_20261210",
+          "source": "https://docs.fortinet.com/document/fortimanager/7.6.4/administration-guide/988335/network",
           "note": "Confirmed active exploitation; exposure depends on management interface reachability.",
-          "research_checked_at": "2026-12-13T18:47:00Z"
+          "research_checked_at": "2026-12-13T18:47:00Z",
+          "typical_exposure_evidence": {
+            "source": "https://docs.fortinet.com/document/fortimanager/7.6.4/administration-guide/988335/network",
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "Administrative access is normally kept on trusted management networks. External exposure is possible but is not the typical role."
+          },
+          "social_trend": "normal",
+          "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
+          "social_trend_evidence": {
+            "source": "https://cve.vigilbase.com/trending",
+            "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+            "distinct_participants_reported": 8,
+            "rank": 5,
+            "notes": "Sample refers to CVE-2026-147577 across all variants, not just on-premises. Separate discussions were found but no broader sustained rise was established."
+          }
+        },
+        {
+          "cve": "CVE-2026-147577",
+          "vendor": "Fortinet",
+          "product": "FortiManager Cloud / FortiAnalyzer Cloud",
+          "source": "https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Remote-Code-Execution-Vulnerability-in-Fortinet-FortiManager-and-FortiAnalyzer.pdf",
+          "exploitability_status": "unknown",
+          "configuration_required": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Remote-Code-Execution-Vulnerability-in-Fortinet-FortiManager-and-FortiAnalyzer.pdf",
+            "reviewed_at": "2026-12-13T22:02:01.349Z",
+            "notes": "The affected cloud variants are listed separately. The source does not establish typical customer-facing reachability."
+          }
         },
         {
           "cve": "CVE-2026-149137",
@@ -4900,6 +5199,11 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "typical_exposure_evidence": {
+        "source": "https://docs.fortinet.com/document/fortimanager/7.6.4/administration-guide/988335/network",
+        "reviewed_at": "2026-12-13T22:02:01.349Z",
+        "notes": "On-premises administrative interfaces are normally internal. The bundled alert also covers managed Cloud variants and a separate clustering issue; do not assume one exposure for the whole alert."
       }
     },
     {
