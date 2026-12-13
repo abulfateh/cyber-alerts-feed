@@ -8291,13 +8291,13 @@
       "severity": "Critical (9.8)",
       "first_reported_at": "2026-12-08T22:01:45.376Z",
       "updated_at": "2026-12-08T22:01:45.376Z",
-      "vendor": "Siemens",
+      "vendor": null,
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-08-1y9keqr",
@@ -8313,23 +8313,163 @@
           "recommended_action": "1. Check the WAGO model list and update affected CC100, Edge Controller, PFC100 G2, PFC200 G2, PFC300, TP600 and WP400 devices to firmware 4.10.4 (FW32) or later through your OT change process. 2. Siemens lists all versions of the two named products as affected, with no fix available. Restrict network access to trusted systems in a controlled zone and monitor Siemens for fixes.",
           "product": "Siemens SENTRON 7KT PAC1261 Data Manager, Siemens SICAM FCM Configurator, and affected WAGO controllers and panels",
           "assessment": {
-            "vendor": "Siemens",
+            "vendor": null,
             "product": "Siemens SENTRON 7KT PAC1261 Data Manager, Siemens SICAM FCM Configurator, and affected WAGO controllers and panels",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
-              "Siemens"
+              "Siemens",
+              "WAGO"
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://cert-portal.siemens.com/productcert/html/ssa-427637.html",
+                "https://certvde.com/en/advisories/VDE-2026-179/",
+                "https://cert-portal.siemens.com/productcert/html/ssa-924499.html"
+              ],
+              "reviewed_at": "2026-12-13T23:21:06.513Z",
+              "notes": "Separated WAGO kernel impact, Siemens SENTRON kernel impact, and the separate Siemens maintenance tool issue. Network reachability does not establish public exposure or default applicability."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-98432",
+                "vendor": "Siemens",
+                "product": "SENTRON 7KT PAC1261 Data Manager",
+                "source": "https://cert-portal.siemens.com/productcert/html/ssa-427637.html",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://cert-portal.siemens.com/productcert/html/ssa-427637.html",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "The industrial data manager belongs in a controlled network zone per ProductCERT."
+                }
+              },
+              {
+                "cve": "CVE-2026-98432",
+                "vendor": "WAGO",
+                "product": "Affected WAGO controllers and panels",
+                "source": "https://certvde.com/en/advisories/VDE-2026-179/",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://certvde.com/en/advisories/VDE-2026-179/",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "The affected kernel is embedded in industrial controllers and operator panels. The vendor coordinated update is FW32 or later."
+                }
+              },
+              {
+                "cve": "CVE-2026-121879",
+                "vendor": "Siemens",
+                "product": "SICAM FCM Configurator",
+                "source": "https://cert-portal.siemens.com/productcert/html/ssa-924499.html",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://cert-portal.siemens.com/productcert/html/ssa-924499.html",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "The affected web interface is a maintenance tool for industrial devices, not a public website."
+                }
+              }
             ]
           }
         }
       ],
       "vendors": [
-        "Siemens"
-      ]
+        "Siemens",
+        "WAGO"
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://cert-portal.siemens.com/productcert/html/ssa-427637.html",
+          "https://cert-portal.siemens.com/productcert/html/ssa-924499.html",
+          "https://certvde.com/en/advisories/VDE-2026-179/"
+        ],
+        "notes": "Separated WAGO kernel impact, Siemens SENTRON kernel impact, and the separate Siemens maintenance tool issue. Network reachability does not establish public exposure or default applicability."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      },
+      "affected_components": [
+        {
+          "cve": "CVE-2026-98432",
+          "vendor": "Siemens",
+          "product": "SENTRON 7KT PAC1261 Data Manager",
+          "source": "https://cert-portal.siemens.com/productcert/html/ssa-427637.html",
+          "typical_exposure": "usually_internal",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://cert-portal.siemens.com/productcert/html/ssa-427637.html",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "The industrial data manager belongs in a controlled network zone per ProductCERT."
+          }
+        },
+        {
+          "cve": "CVE-2026-98432",
+          "vendor": "WAGO",
+          "product": "Affected WAGO controllers and panels",
+          "source": "https://certvde.com/en/advisories/VDE-2026-179/",
+          "typical_exposure": "usually_internal",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://certvde.com/en/advisories/VDE-2026-179/",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "The affected kernel is embedded in industrial controllers and operator panels. The vendor coordinated update is FW32 or later."
+          }
+        },
+        {
+          "cve": "CVE-2026-121879",
+          "vendor": "Siemens",
+          "product": "SICAM FCM Configurator",
+          "source": "https://cert-portal.siemens.com/productcert/html/ssa-924499.html",
+          "typical_exposure": "usually_internal",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://cert-portal.siemens.com/productcert/html/ssa-924499.html",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "The affected web interface is a maintenance tool for industrial devices, not a public website."
+          }
+        }
+      ],
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://cert-portal.siemens.com/productcert/html/ssa-427637.html",
+          "https://certvde.com/en/advisories/VDE-2026-179/",
+          "https://cert-portal.siemens.com/productcert/html/ssa-924499.html"
+        ],
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "notes": "Separated WAGO kernel impact, Siemens SENTRON kernel impact, and the separate Siemens maintenance tool issue. Network reachability does not establish public exposure or default applicability."
+      }
     },
     {
       "id": "news-1g7h9wu",
@@ -8945,7 +9085,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-08-i5gmuj",
@@ -8967,16 +9107,122 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "Schneider Electric"
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+                "https://download.se.com/files?p_Doc_Ref=SEVD-2026-342-02&p_File_Name=SEVD-2026-342-02.pdf&p_enDocType=Security+and+Safety+Notice"
+              ],
+              "reviewed_at": "2026-12-13T23:21:06.513Z",
+              "notes": "Schneider and CERT-FR separate the third-party Brotli notice from the local PowerLogic credentials issue. The Brotli CVE does not transfer evidence of exploitation between products."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-111497",
+                "vendor": "Schneider Electric",
+                "product": "Affected Modicon, EcoStruxure, Harmony and Pro-face components",
+                "source": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "The vendor lists distinct product types; no uniform Internet placement or starting configuration follows for the affected Brotli component."
+                }
+              },
+              {
+                "cve": "CVE-2026-132613",
+                "vendor": "Schneider Electric",
+                "product": "PowerLogic Engineering Suite",
+                "source": "https://download.se.com/files?p_Doc_Ref=SEVD-2026-342-02&p_File_Name=SEVD-2026-342-02.pdf&p_enDocType=Security+and+Safety+Notice",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://download.se.com/files?p_Doc_Ref=SEVD-2026-342-02&p_File_Name=SEVD-2026-342-02.pdf&p_enDocType=Security+and+Safety+Notice",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "This is engineering configuration software; the finding concerns a local user and is fixed in 2.36.3."
+                }
+              }
             ]
           }
         }
       ],
       "vendors": [
         "Schneider Electric"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+          "https://www.se.com/ww/en/work/support/cybersecurity/security-notifications/",
+          "https://download.se.com/files?p_Doc_Ref=SEVD-2026-342-02&p_File_Name=SEVD-2026-342-02.pdf&p_enDocType=Security+and+Safety+Notice"
+        ],
+        "notes": "Schneider and CERT-FR separate the third-party Brotli notice from the local PowerLogic credentials issue. The Brotli CVE does not transfer evidence of exploitation between products."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      },
+      "affected_components": [
+        {
+          "cve": "CVE-2026-111497",
+          "vendor": "Schneider Electric",
+          "product": "Affected Modicon, EcoStruxure, Harmony and Pro-face components",
+          "source": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+          "typical_exposure": "unknown",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "The vendor lists distinct product types; no uniform Internet placement or starting configuration follows for the affected Brotli component."
+          }
+        },
+        {
+          "cve": "CVE-2026-132613",
+          "vendor": "Schneider Electric",
+          "product": "PowerLogic Engineering Suite",
+          "source": "https://download.se.com/files?p_Doc_Ref=SEVD-2026-342-02&p_File_Name=SEVD-2026-342-02.pdf&p_enDocType=Security+and+Safety+Notice",
+          "typical_exposure": "usually_internal",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://download.se.com/files?p_Doc_Ref=SEVD-2026-342-02&p_File_Name=SEVD-2026-342-02.pdf&p_enDocType=Security+and+Safety+Notice",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "This is engineering configuration software; the finding concerns a local user and is fixed in 2.36.3."
+          }
+        }
+      ],
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+          "https://download.se.com/files?p_Doc_Ref=SEVD-2026-342-02&p_File_Name=SEVD-2026-342-02.pdf&p_enDocType=Security+and+Safety+Notice"
+        ],
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "notes": "Schneider and CERT-FR separate the third-party Brotli notice from the local PowerLogic credentials issue. The Brotli CVE does not transfer evidence of exploitation between products."
+      }
     },
     {
       "id": "news-4203ys",
@@ -9291,7 +9537,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-08-reg5rd",
@@ -9315,16 +9561,42 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "7-Zip"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            }
           }
         }
       ],
       "vendors": [
         "7-Zip"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://security-tracker.debian.org/tracker/CVE-2026-138296",
+          "https://security-tracker.debian.org/tracker/CVE-2026-139947",
+          "https://security-tracker.debian.org/tracker/CVE-2026-139951"
+        ],
+        "notes": "Debian tracks all three CVEs individually and distinguishes the affected legacy p7zip packages from newer 7zip packages that start with upstream fixes. These are file-processing flaws, not a public listening service. Package security status does not establish a single default across ports."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      }
     },
     {
       "id": "news-1shuecu",
@@ -9443,7 +9715,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-08-upsoki",
@@ -9467,16 +9739,188 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "SAP"
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "One general SAP patch roundup did not establish independently comparable discussion for any of the four CVEs. Current tracker pages were not used as a substitute for historical observations."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx",
+                "https://help.sap.com/docs/SAP_HANA_PLATFORM/2c1988d620e04368aa4103bf26f17727/f9aba40d6c4c4ae48cce461db4d42d88.html",
+                "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html"
+              ],
+              "reviewed_at": "2026-12-13T23:21:06.513Z",
+              "notes": "SAP's patch-day list confirms the exact four product/CVE mappings. The external gateway, backend database and build-time generator should not inherit one exposure label."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-120171",
+                "vendor": "SAP",
+                "product": "Commerce Cloud yForms",
+                "source": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "SAP identifies the yForms authorization finding, not every Commerce Cloud endpoint. The patch-day list does not establish typical placement of this exact component."
+                }
+              },
+              {
+                "cve": "CVE-2026-120166",
+                "vendor": "SAP",
+                "product": "Cloud SDK for JavaScript OpenAPI Generator",
+                "source": "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "The affected component runs in the code-generation workflow, not as a public-facing web listener."
+                }
+              },
+              {
+                "cve": "CVE-2026-120172",
+                "vendor": "SAP",
+                "product": "HANA network protocol handler",
+                "source": "https://help.sap.com/docs/SAP_HANA_PLATFORM/2c1988d620e04368aa4103bf26f17727/f9aba40d6c4c4ae48cce461db4d42d88.html",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://help.sap.com/docs/SAP_HANA_PLATFORM/2c1988d620e04368aa4103bf26f17727/f9aba40d6c4c4ae48cce461db4d42d88.html",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "The affected protocol is served by the database tier rather than the Internet ingress tier."
+                }
+              },
+              {
+                "cve": "CVE-2026-120161",
+                "vendor": "SAP",
+                "product": "Web Dispatcher HTTP gateway",
+                "source": "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "SAP documents Web Dispatcher as a central external access point in a DMZ deployment. The same product can also be used for internal routing."
+                }
+              }
             ]
           }
         }
       ],
       "vendors": [
         "SAP"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
+          "https://advisories.ncsc.nl/2026/ncsc-2026-0538.html",
+          "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx",
+          "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html",
+          "https://help.sap.com/docs/SAP_HANA_PLATFORM/2c1988d620e04368aa4103bf26f17727/f9aba40d6c4c4ae48cce461db4d42d88.html"
+        ],
+        "notes": "SAP's patch-day list confirms the exact four product/CVE mappings. The external gateway, backend database and build-time generator should not inherit one exposure label."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "One general SAP patch roundup did not establish independently comparable discussion for any of the four CVEs. Current tracker pages were not used as a substitute for historical observations."
+      },
+      "affected_components": [
+        {
+          "cve": "CVE-2026-120171",
+          "vendor": "SAP",
+          "product": "Commerce Cloud yForms",
+          "source": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
+          "typical_exposure": "unknown",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "SAP identifies the yForms authorization finding, not every Commerce Cloud endpoint. The patch-day list does not establish typical placement of this exact component."
+          }
+        },
+        {
+          "cve": "CVE-2026-120166",
+          "vendor": "SAP",
+          "product": "Cloud SDK for JavaScript OpenAPI Generator",
+          "source": "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx",
+          "typical_exposure": "usually_internal",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "The affected component runs in the code-generation workflow, not as a public-facing web listener."
+          }
+        },
+        {
+          "cve": "CVE-2026-120172",
+          "vendor": "SAP",
+          "product": "HANA network protocol handler",
+          "source": "https://help.sap.com/docs/SAP_HANA_PLATFORM/2c1988d620e04368aa4103bf26f17727/f9aba40d6c4c4ae48cce461db4d42d88.html",
+          "typical_exposure": "usually_internal",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://help.sap.com/docs/SAP_HANA_PLATFORM/2c1988d620e04368aa4103bf26f17727/f9aba40d6c4c4ae48cce461db4d42d88.html",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "The affected protocol is served by the database tier rather than the Internet ingress tier."
+          }
+        },
+        {
+          "cve": "CVE-2026-120161",
+          "vendor": "SAP",
+          "product": "Web Dispatcher HTTP gateway",
+          "source": "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html",
+          "typical_exposure": "usually_internet_facing",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "SAP documents Web Dispatcher as a central external access point in a DMZ deployment. The same product can also be used for internal routing."
+          }
+        }
+      ],
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
+          "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx",
+          "https://help.sap.com/docs/SAP_HANA_PLATFORM/2c1988d620e04368aa4103bf26f17727/f9aba40d6c4c4ae48cce461db4d42d88.html",
+          "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html"
+        ],
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "notes": "SAP's patch-day list confirms the exact four product/CVE mappings. The external gateway, backend database and build-time generator should not inherit one exposure label."
+      }
     },
     {
       "id": "news-1gs1pgg",
@@ -9712,11 +10156,11 @@
       "updated_at": "2026-12-08T06:49:48.076Z",
       "vendor": "D-Link",
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-08-1slnmza",
@@ -9736,20 +10180,63 @@
             "vendor": "D-Link",
             "product": "D-Link DCS-931L and DCS-932L Wi-Fi cameras",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "D-Link"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-146729",
+                "https://www.cve.org/CVERecord?id=CVE-2026-146730"
+              ],
+              "reviewed_at": "2026-12-13T23:21:06.513Z",
+              "notes": "D-Link documents LAN management for this camera family and confirms end of support. The CNA identifiers distinguish wireless configuration and the other camera issue; public material and lack of vendor support do not establish live compromises or factory-default applicability."
+            }
           }
         }
       ],
       "vendors": [
         "D-Link"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://www.cve.org/CVERecord?id=CVE-2026-146729",
+          "https://www.cve.org/CVERecord?id=CVE-2026-146730",
+          "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10247",
+          "https://advisories.checkpoint.com/defense/advisories/public/2026/cpai-2026-19637.html"
+        ],
+        "notes": "D-Link documents LAN management for this camera family and confirms end of support. The CNA identifiers distinguish wireless configuration and the other camera issue; public material and lack of vendor support do not establish live compromises or factory-default applicability."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-08 to 2026-12-10 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.cve.org/CVERecord?id=CVE-2026-146729",
+          "https://www.cve.org/CVERecord?id=CVE-2026-146730"
+        ],
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "notes": "D-Link documents LAN management for this camera family and confirms end of support. The CNA identifiers distinguish wireless configuration and the other camera issue; public material and lack of vendor support do not establish live compromises or factory-default applicability."
+      }
     },
     {
       "id": "cve-2026-129817",
@@ -10626,12 +11113,12 @@
       "first_reported_at": "2026-12-07T23:40:19.369Z",
       "updated_at": "2026-12-07T23:40:19.369Z",
       "vendor": "Tenda",
-      "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-07-1jsb7c4",
@@ -10649,21 +11136,62 @@
           "assessment": {
             "vendor": "Tenda",
             "product": "Tenda AC8 Wi-Fi router",
-            "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "Tenda"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-07 to 2026-12-09 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-145883",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-145883"
+              ],
+              "reviewed_at": "2026-12-13T23:21:06.513Z",
+              "notes": "The CNA identifies the affected Tenda AC8 firmware and public disclosure. The published research described interruption in a controlled test, not production takeover. Wi-Fi administration is normally LAN-side; default or WAN behavior for the exact affected firmware was not independently established."
+            }
           }
         }
       ],
       "vendors": [
         "Tenda"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://www.cve.org/CVERecord?id=CVE-2026-145883",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145883"
+        ],
+        "notes": "The CNA identifies the affected Tenda AC8 firmware and public disclosure. The published research described interruption in a controlled test, not production takeover. Wi-Fi administration is normally LAN-side; default or WAN behavior for the exact affected firmware was not independently established."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-07 to 2026-12-09 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.cve.org/CVERecord?id=CVE-2026-145883",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145883"
+        ],
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "notes": "The CNA identifies the affected Tenda AC8 firmware and public disclosure. The published research described interruption in a controlled test, not production takeover. Wi-Fi administration is normally LAN-side; default or WAN behavior for the exact affected firmware was not independently established."
+      }
     },
     {
       "id": "news-171ptsx",
@@ -10723,12 +11251,12 @@
       "first_reported_at": "2026-12-07T22:07:53.669Z",
       "updated_at": "2026-12-07T22:07:53.669Z",
       "vendor": "Apereo",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
-      "configuration_required": "unknown",
+      "configuration_required": "default",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-07-o76fr9",
@@ -10745,21 +11273,47 @@
           "assessment": {
             "vendor": "Apereo",
             "product": "Apereo Central Authentication Service (CAS)",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
-            "configuration_required": "unknown",
+            "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "Apereo"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-07 to 2026-12-09 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            }
           }
         }
       ],
       "vendors": [
         "Apereo"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://www.apereo.org/news/2026/apereo-foundation-response-crowdstrikes-december-7-security-report",
+          "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+          "https://apereo.github.io/2026/09/08/vuln/"
+        ],
+        "notes": "CrowdStrike reports real compromises and observed matching vulnerability use in one case; the September flaw is assessed as the likely initial vector, not proven as the first step in every case. Apereo confirms the September vulnerability affects ordinary CAS operation without an optional extension, and distinguishes its December fix. No CVE assigned in the project advisory. CAS can be an internal or public SSO deployment; evidence here does not establish a universal usual placement."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-07 to 2026-12-09 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      }
     },
     {
       "id": "news-lveko3",
@@ -11585,11 +12139,11 @@
       "updated_at": "2026-12-07T09:13:49.042Z",
       "vendor": "Edimax",
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-07-1la092o",
@@ -11607,20 +12161,65 @@
             "vendor": "Edimax",
             "product": "Edimax BR-6288ACL Wi-Fi router and access point",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "Edimax"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-07 to 2026-12-09 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "An indexed daily roundup is not independent evidence of increased discussion. Current tracker pages were not used as a substitute for historical observations."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.edimax.com/edimax/post/post/data/edimax/global/security_notice_br-6208ac_v2/",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-145768"
+              ],
+              "reviewed_at": "2026-12-13T23:21:06.513Z",
+              "notes": "Edimax confirms BR-6288ACL end of support and advises disabling exposed administration. Matched the five CNA records to the affected model. Classified the management interface, not the router WAN itself. The release note does not confirm default WAN placement or real incidents."
+            }
           }
         }
       ],
       "vendors": [
         "Edimax"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://www.edimax.com/edimax/post/post/data/edimax/global/security_notice_br-6208ac_v2/",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145768",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145770",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145771",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145858"
+        ],
+        "notes": "Edimax confirms BR-6288ACL end of support and advises disabling exposed administration. Matched the five CNA records to the affected model. Classified the management interface, not the router WAN itself. The release note does not confirm default WAN placement or real incidents."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-07 to 2026-12-09 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "An indexed daily roundup is not independent evidence of increased discussion. Current tracker pages were not used as a substitute for historical observations."
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.edimax.com/edimax/post/post/data/edimax/global/security_notice_br-6208ac_v2/",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-145768"
+        ],
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "notes": "Edimax confirms BR-6288ACL end of support and advises disabling exposed administration. Matched the five CNA records to the affected model. Classified the management interface, not the router WAN itself. The release note does not confirm default WAN placement or real incidents."
+      }
     },
     {
       "id": "cve-2026-103639",
@@ -13004,11 +13603,11 @@
       "updated_at": "2026-12-06T08:25:15.074Z",
       "vendor": "TOTOLINK",
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-06-8hwido",
@@ -13027,20 +13626,64 @@
             "vendor": "TOTOLINK",
             "product": "TOTOLINK CA1200-PoE Wi-Fi access point",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "TOTOLINK"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-06 to 2026-12-08 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "A daily roundup and automated reposts do not form a comparable trend sample. Current tracker pages were not used as a substitute for historical observations."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
+              ],
+              "reviewed_at": "2026-12-13T23:21:06.513Z",
+              "notes": "Matched all five CNA records to the stated TOTOLINK access-point firmware. The affected device-management interfaces are normally internal. Public demonstrations do not establish a production incident, a verified fixed firmware, or a common default prerequisite across the five flaws."
+            }
           }
         }
       ],
       "vendors": [
         "TOTOLINK"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144991",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144993",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
+        ],
+        "notes": "Matched all five CNA records to the stated TOTOLINK access-point firmware. The affected device-management interfaces are normally internal. Public demonstrations do not establish a production incident, a verified fixed firmware, or a common default prerequisite across the five flaws."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-06 to 2026-12-08 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "A daily roundup and automated reposts do not form a comparable trend sample. Current tracker pages were not used as a substitute for historical observations."
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
+        ],
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "notes": "Matched all five CNA records to the stated TOTOLINK access-point firmware. The affected device-management interfaces are normally internal. Public demonstrations do not establish a production incident, a verified fixed firmware, or a common default prerequisite across the five flaws."
+      }
     },
     {
       "id": "cve-2026-145672",
@@ -13743,7 +14386,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-05-4wtmkj",
@@ -13765,16 +14408,41 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "ASUS"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            }
           }
         }
       ],
       "vendors": [
         "ASUS"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://isc.sans.edu/diary/Exposing%2Ba%2BVulnerable%2BKeycloak%2BServer%2Bto%2Bthe%2BInternet/33576",
+          "https://www.asus.com/us/content/asus-product-security-advisory/"
+        ],
+        "notes": "ISC reports unsolicited matching traffic on a research sensor, not a successful compromise of an ASUS device. ASUS separately documents remote management disabled by default and advises removing unnecessary WAN exposure. This alert groups distinct observed patterns without a verified single CVE, model/firmware verdict or shared default setting."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      }
     },
     {
       "id": "news-t67wx3",
@@ -13841,7 +14509,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-05-17gz5kl",
@@ -13863,16 +14531,41 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "Novu"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            }
           }
         }
       ],
       "vendors": [
         "Novu"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://github.com/novuhq/novu/security/advisories/GHSA-244j-pq88-5m65",
+          "https://github.com/advisories/GHSA-8r5x-fm3f-whwj"
+        ],
+        "notes": "Novu confirms the self-hosted API image affected below 3.20.0 and the dependency fix in 3.20.0. The upstream issue requires reaching the affected template compiler in an applicable way. The vendor advisory does not confirm Novu Cloud incident scope or customer count; those details remain attributed to secondary reporting. No common exposure classification across managed cloud and self-hosted deployments."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      }
     },
     {
       "id": "news-170yfim",
@@ -14087,12 +14780,12 @@
       "first_reported_at": "2026-12-05T16:17:32.930Z",
       "updated_at": "2026-12-05T16:17:32.930Z",
       "vendor": "Apple",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-05-ew8mmr",
@@ -14109,21 +14802,47 @@
           "assessment": {
             "vendor": "Apple",
             "product": "Apple iPhone",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "Apple"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Search surfaced earlier Apple patch discussion, not a reliable baseline for the December report. Current tracker pages were not used as a substitute for historical observations."
+            }
           }
         }
       ],
       "vendors": [
         "Apple"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain",
+          "https://support.apple.com/en-us/126346",
+          "https://www.cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av25-722"
+        ],
+        "notes": "GTIG confirms historic DarkSword exploitation and maps its six CVEs; Apple independently documents fixes and reports of targeted activity for relevant issues. This establishes real exploitation of the known chain, not the December bulletin's specific victim geography or population. Client-side iOS flaw, not an inbound Internet service; no original-window trend confidence from older iOS posts."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Search surfaced earlier Apple patch discussion, not a reliable baseline for the December report. Current tracker pages were not used as a substitute for historical observations."
+      }
     },
     {
       "id": "news-2d2r6f",
@@ -14369,11 +15088,11 @@
       "updated_at": "2026-12-05T11:47:04.347Z",
       "vendor": null,
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internet_facing",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-05-980foq",
@@ -14393,16 +15112,129 @@
             "vendor": null,
             "product": "Essential Widgets and FireBox for WordPress",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
-            "vendor_candidates": []
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
+            "vendor_candidates": [
+              "Catch Themes",
+              "FirePlugins"
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://wordpress.org/plugins/essential-widgets/#developers",
+                "https://wordpress.org/plugins/firebox/#developers"
+              ],
+              "reviewed_at": "2026-12-13T23:21:06.513Z",
+              "notes": "Separated plugin publishers from the WordPress platform and kept each exact CVE scoped. A public website does not prove that the vulnerable optional behavior is enabled by default."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-142685",
+                "vendor": "Catch Themes",
+                "product": "Essential Widgets for WordPress",
+                "source": "https://wordpress.org/plugins/essential-widgets/#developers",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://wordpress.org/plugins/essential-widgets/#developers",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "A component of a normally public WordPress site; the vendor changelog indicates the 3.2.2 release. Exact prior default prerequisites not independently established."
+                }
+              },
+              {
+                "cve": "CVE-2026-142640",
+                "vendor": "FirePlugins",
+                "product": "FireBox for WordPress",
+                "source": "https://wordpress.org/plugins/firebox/#developers",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure_evidence": {
+                  "source": "https://wordpress.org/plugins/firebox/#developers",
+                  "reviewed_at": "2026-12-13T23:21:06.513Z",
+                  "notes": "The vulnerable plugin operates on a website front end. Preserve the separately reported condition for the unauthenticated path; it does not establish a default across sites."
+                }
+              }
+            ]
           }
         }
       ],
-      "vendors": []
+      "vendors": [
+        "Catch Themes",
+        "FirePlugins"
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://www.cve.org/CVERecord?id=CVE-2026-142685",
+          "https://www.cve.org/CVERecord?id=CVE-2026-142640",
+          "https://wordpress.org/plugins/essential-widgets/#developers",
+          "https://wordpress.org/plugins/firebox/#developers"
+        ],
+        "notes": "Separated plugin publishers from the WordPress platform and kept each exact CVE scoped. A public website does not prove that the vulnerable optional behavior is enabled by default."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      },
+      "affected_components": [
+        {
+          "cve": "CVE-2026-142685",
+          "vendor": "Catch Themes",
+          "product": "Essential Widgets for WordPress",
+          "source": "https://wordpress.org/plugins/essential-widgets/#developers",
+          "typical_exposure": "usually_internet_facing",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://wordpress.org/plugins/essential-widgets/#developers",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "A component of a normally public WordPress site; the vendor changelog indicates the 3.2.2 release. Exact prior default prerequisites not independently established."
+          }
+        },
+        {
+          "cve": "CVE-2026-142640",
+          "vendor": "FirePlugins",
+          "product": "FireBox for WordPress",
+          "source": "https://wordpress.org/plugins/firebox/#developers",
+          "typical_exposure": "usually_internet_facing",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "typical_exposure_evidence": {
+            "source": "https://wordpress.org/plugins/firebox/#developers",
+            "reviewed_at": "2026-12-13T23:21:06.513Z",
+            "notes": "The vulnerable plugin operates on a website front end. Preserve the separately reported condition for the unauthenticated path; it does not establish a default across sites."
+          }
+        }
+      ],
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://wordpress.org/plugins/essential-widgets/#developers",
+          "https://wordpress.org/plugins/firebox/#developers"
+        ],
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "notes": "Separated plugin publishers from the WordPress platform and kept each exact CVE scoped. A public website does not prove that the vulnerable optional behavior is enabled by default."
+      }
     },
     {
       "id": "cve-2026-145366",
@@ -15321,12 +16153,12 @@
       "first_reported_at": "2026-12-05T04:35:29.124Z",
       "updated_at": "2026-12-05T04:35:29.124Z",
       "vendor": "D-Link",
-      "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-05-1dq49y1",
@@ -15342,21 +16174,62 @@
           "assessment": {
             "vendor": "D-Link",
             "product": "D-Link DIR-505",
-            "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
             "vendor_candidates": [
               "D-Link"
-            ]
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10355",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
+              ],
+              "reviewed_at": "2026-12-13T23:21:06.513Z",
+              "notes": "D-Link confirms the legacy model and recommends retiring it. CNA links the issue to the web interface and records public disclosure. The original test was in emulation and not independently reproduced by D-Link; no production exploitation confirmed. Classifies the administration-facing feature, not WAN placement for all routers."
+            }
           }
         }
       ],
       "vendors": [
         "D-Link"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10355",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
+        ],
+        "notes": "D-Link confirms the legacy model and recommends retiring it. CNA links the issue to the web interface and records public disclosure. The original test was in emulation and not independently reproduced by D-Link; no production exploitation confirmed. Classifies the administration-facing feature, not WAN placement for all routers."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-05 to 2026-12-07 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10355",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
+        ],
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "notes": "D-Link confirms the legacy model and recommends retiring it. CNA links the issue to the web interface and records public disclosure. The original test was in emulation and not independently reproduced by D-Link; no production exploitation confirmed. Classifies the administration-facing feature, not WAN placement for all routers."
+      }
     },
     {
       "id": "news-5vysyg",
@@ -15631,13 +16504,13 @@
       "severity": "Not rated",
       "first_reported_at": "2026-12-04T23:38:22.170Z",
       "updated_at": "2026-12-04T23:38:22.170Z",
-      "vendor": null,
-      "exploitability_status": "unknown",
+      "vendor": "Linux Kernel",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
       "events": [
         {
           "id": "evt-2026-12-04-12gfidj",
@@ -15651,19 +16524,47 @@
           "recommended_action": "1. Review router input filtering. The researcher verified that a strict stateful input policy blocked the external IPv4 test. Validate changes before deployment to avoid disrupting legitimate traffic. 2. Check your distribution or appliance vendor for a supported fix. Do not assume a proposed kernel patch is available on your device.",
           "product": "Linux-based routers and gateways",
           "assessment": {
-            "vendor": null,
+            "vendor": "Linux Kernel",
             "product": "Linux-based routers and gateways",
-            "exploitability_status": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
-            "vendor_candidates": []
+            "social_trend_checked_at": "2026-12-13T23:21:06.513Z",
+            "vendor_candidates": [
+              "Linux Kernel"
+            ],
+            "social_trend_evidence": {
+              "window_utc": "2026-12-04 to 2026-12-06 (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+            }
           }
         }
       ],
-      "vendors": []
+      "vendors": [
+        "Linux Kernel"
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-13T23:21:06.513Z",
+        "sources": [
+          "https://seclists.org/oss-sec/2026/q4/989"
+        ],
+        "notes": "The original research confirms two controlled gateway tests, no assigned CVE in that disclosure, and separate IPv4 and IPv6 forwarding conditions. A permissive policy in one firewall setup does not prove factory defaults across Linux-based routers. It concerns forwarded traffic, not a web admin interface."
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-04 to 2026-12-06 (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
+      }
     },
     {
       "id": "news-4y9f0w",
@@ -60143,8 +61044,8 @@
     "status": "in_progress",
     "baseline_records": 1765,
     "baseline_through": "2026-12-13",
-    "reviewed_records": 71,
-    "last_batch_at": "2026-12-13T19:55:08.554Z",
+    "reviewed_records": 86,
+    "last_batch_at": "2026-12-13T23:21:06.513Z",
     "method": "Individual public-source re-research. Unsupported fields stay unknown. News has no vulnerability filters."
   },
   "live_sync": {
