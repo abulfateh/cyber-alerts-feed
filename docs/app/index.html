@@ -163,8 +163,24 @@ a,summary{color:var(--brand)}
 @media(min-width:641px){.nav-options{order:1}}
 @media(max-width:640px){#themeToggle{margin-inline-start:0}header{column-gap:7px}}
 
+.list-assessment{min-width:0;margin:.38rem 0 0}
+.list-assessment>dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:.32rem}
+.list-metric{min-width:0;padding:.36rem .43rem;display:grid;grid-template-columns:15px minmax(0,1fr);column-gap:.31rem;row-gap:.1rem;align-content:start;background:var(--surface-soft);border:1px solid var(--line);border-radius:.42rem}
+.list-metric>dt,.list-metric>dd{grid-column:2;margin:0;overflow-wrap:anywhere;line-height:1.22}
+.list-metric>dt{font-size:.67rem;color:var(--secondary);font-weight:550;position:relative}
+.list-metric>dt>svg{width:14px;height:14px;position:absolute;inset-inline-start:calc(-15px - .31rem);top:0;color:var(--brand)}
+.list-metric>dd{font-size:.75rem;color:var(--ink);font-weight:670}
+.list-metric.is-unknown>dd{color:var(--secondary);font-weight:500}
+.list-assessment .criteria-note{margin:.3rem 0 0}
+.dispatch>.list-assessment{grid-column:2 / -1;margin-top:-.1rem}
+.entity-mark{display:inline-grid;place-items:center;width:2rem;height:2rem;flex:none;border:1px solid var(--line);border-radius:.45rem;background:var(--surface-soft);color:var(--brand);font-size:.72rem;font-weight:750;line-height:1;overflow:hidden}
+.entity-mark.has-logo{background:#fff;color:#263a33}
+.entity-mark img{width:100%;height:100%;object-fit:contain;padding:2px}
+.row-identity{display:flex;align-items:center;gap:.45rem}
+.dispatch .entity-mark{width:100%;height:auto;aspect-ratio:1}
+.row>.list-assessment{margin:0;padding:0 .8rem .7rem calc(.8rem + 3px)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.005">
+<meta name="cyber-alerts-release" content="2026.12.14.006">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
@@ -237,7 +253,7 @@ a,summary{color:var(--brand)}
 </details>
 
 </section>
-<p class="foot muted">Live feed is read-only. <span id="notificationMode">Checking phone notification availability…</span> <a id="source" href="https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/main/alerts.json">Open the public JSON</a></p>
+<p class="foot muted">Live feed is read-only. <span id="notificationMode">Checking phone notification availability…</span> <a id="source" href="https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/main/alerts.json">Open the public JSON</a> · <a href="./brands.json">Logo catalog and credits</a></p>
 </main>
 <script>
 'use strict';
@@ -460,8 +476,79 @@ function displayAssessment(record,latest,filters){
   if(match)return [applicableTrend(record,match),match===record?'':'Matching assessment'+(clean(match.product)?': '+clean(match.product):'')+(clean(match.cve)?' · '+clean(match.cve):'')];
  }
  if(entries.includes(record))return [record,''];
- const scoped=latestAssessment||entries[0]||{};
- return [applicableTrend(record,scoped),(latestAssessment?'Latest report assessment':'Component assessment')+(clean(scoped.product)?': '+clean(scoped.product):'')];
+ const parts=arr(latestAssessment?.affected_components).filter(a=>a&&typeof a==='object');
+ const scoped=parts[0]||latestAssessment||entries[0]||{};
+ const scope=(parts.length>1?'One of '+parts.length+' assessed components':latestAssessment?'Latest report assessment':'Component assessment');
+ return [applicableTrend(record,scoped),[scope,clean(scoped.product),clean(scoped.cve)].filter(Boolean).join(' · ')];
+}
+
+const brands={organizations:new Map(),products:new Map()};
+const brandKey=value=>clean(value).normalize('NFKC').replace(/\s+/g,' ').toLowerCase();
+function brandFor(record,entry={}){
+ const names=list=>arr(list).map(x=>typeof x==='string'?x:clean(x?.name)).filter(Boolean);
+ const owner=values(entry,'vendor').find(known)||values(record,'vendor').find(known);
+ const organizations=[...names(entry.affected_organizations),...names(record.affected_organizations),owner,clean(record.organization)].filter(Boolean);
+ const company=brands.organizations.get(brandKey(organizations[0]));
+ const products=[...names(entry.affected_products),clean(entry.product),...names(record.affected_products),clean(record.product)].filter(Boolean);
+ const productName=products[0];
+ const productKey=brandKey(productName);
+ const product=brands.products.get(brandKey(company?.name||organizations[0])+'|'+productKey)||
+  (!organizations.length?brands.products.get('|'+productKey):null)||
+  (company&&brandKey(company.name)===productKey?brands.products.get('|'+productKey):null);
+ const available=[product,company].find(x=>x?.logo);
+ return {name:available?.name||clean(productName)||clean(organizations[0]),logo:available?.logo||''};
+}
+function entityMark(record,entry={},kind=record.type){
+ const {name,logo}=brandFor(record,entry);
+ const el=text('span','','entity-mark'); if(name){el.setAttribute('role','img');el.setAttribute('aria-label',name);el.title=name;}else el.setAttribute('aria-hidden','true');
+ const fallback=()=>{
+  el.classList.remove('has-logo');el.replaceChildren();
+  if(name)el.textContent=(name.match(/[\p{L}\p{N}]+/gu)||[]).slice(0,2).map((part,_,all)=>all.length===1?[...part].slice(0,2).join(''):[...part][0]).join('').toUpperCase();
+  if(!el.textContent)el.append(icon(kind==='vulnerability'?'shield':'newspaper'));
+ };
+ fallback();
+ if(logo){
+  const image=document.createElement('img');image.alt='';image.decoding='async';image.loading='lazy';
+  image.addEventListener('error',fallback,{once:true});el.classList.add('has-logo');el.replaceChildren(image);image.src=logo;
+ }
+ return el;
+}
+async function loadBrandCatalog(){
+ try{
+  const res=await fetch(new URL('brands.json',location.href),{credentials:'omit',signal:AbortSignal.timeout(2200)});
+  if(!res.ok)return false;
+  const data=await res.json();
+  if(data.schema_version!==1||!Array.isArray(data.organizations)||!Array.isArray(data.products))return false;
+  for(const group of ['organizations','products'])for(const item of data[group].slice(0,2000)){
+   if(!clean(item?.name))continue;
+   const logo=clean(item.logo);
+   const entry={name:item.name,logo:logo.length<150000&&/^data:image\/png;base64,iVBORw0KGgo[A-Za-z0-9+/]+={0,2}$/.test(logo)?logo:''};
+   const prefix=group==='products'?brandKey(item.organization)+'|':'';
+   for(const name of [item.name,...arr(item.aliases)])if(clean(name)){
+    brands[group].set(prefix+brandKey(name),entry);
+    if(group==='products'&&item.match_without_organization===true)brands.products.set('|'+brandKey(name),entry);
+   }
+  }
+  return true;
+ }catch{return false;}
+}
+const listNames={
+ vendor:'Vendor',exploitability_status:'Exploitation',typical_exposure:'Typical exposure',
+ configuration_required:'Configuration',social_trend:'Social trend',public_exploit_status:'Public PoC / exploit'
+};
+function listAssessment(record,[entry,scope]){
+ const block=text('div','','list-assessment'), metrics=text('dl','');
+ metrics.setAttribute('aria-label','Vulnerability criteria');
+ for(const key of keys){
+  const raw=values(entry,key);
+  const group=text('div','','list-metric'+(raw.every(v=>!known(v))?' is-unknown':''));
+  const term=text('dt',listNames[key]);term.prepend(icon(taxonomy[key][0]));
+  group.append(term,text('dd',raw.map(v=>label(key,v)).join(', ')));
+  metrics.append(group);
+ }
+ block.append(metrics);
+ if(scope)block.append(text('p',scope,'criteria-note'));
+ return block;
 }
 
 function eventCard(e,showAssessment=false,record=null){
@@ -536,16 +623,22 @@ function activeFilters(f){
   chips.append(b);
  }
 }
-function row(r){
+function row(r,filters){
  const key=recordKey(r), node=text('article','','row'), b=text('button','','row-btn');
  b.type='button';b.setAttribute('aria-controls','reader');b.dataset.key=key;
  b.setAttribute('aria-current',String(selection===key));
  const header=text('span','','row-head');
  header.append(text('span',r.type==='vulnerability'?'Vulnerability':'News'),text('span',date(r.updated_at||r.first_reported_at)));
- b.append(header,text('span',clean(r.title)||clean(r.product)||'Untitled record','row-title'));
+ const isVuln=r.type==='vulnerability';
+ const classification=isVuln?displayAssessment(r,arr(r.events).at(-1),filters):[{}];
+ const identity=text('span','','row-identity');
+ identity.append(entityMark(r,classification[0]),text('span',clean(r.title)||clean(r.product)||'Untitled record','row-title'));
+ b.append(header,identity);
  if(arr(r.cves).length)b.append(text('span',r.cves.join(' · '),'row-cve'));
  b.addEventListener('click',()=>{reopenHistory=false;selection=key;reading=true;renderReader(true);saveWorkspace();});
- node.append(b);return node;
+ node.append(b);
+ if(isVuln)node.append(listAssessment(r,classification));
+ return node;
 }
 function renderReader(focus=false){
  const area=el('reading'), hit=lastDrawn.find(r=>recordKey(r)===selection);
@@ -575,7 +668,7 @@ function draw(){
  el('resultCount').textContent=new Intl.NumberFormat().format(list.length)+(list.length===1?' record':' records')+(list.length>cap?' · showing '+cap:'');
  const frag=document.createDocumentFragment();
  lastDrawn=list.slice(0,cap);
- for(const r of lastDrawn)frag.append(row(r));
+ for(const r of lastDrawn)frag.append(row(r,f));
  if(!list.length){
   const notice=text('section','','empty');
   notice.append(text('h3',records.length?'No matching alerts':'No alerts in this feed'),text('p',records.length?'Try fewer filters or a shorter search.':'Refresh to check for new reports.','muted'));
@@ -615,14 +708,17 @@ function dispatches(where,items,kind){
  const list=el(where);
  if(!items.length){list.replaceChildren(text('p',kind==='vulnerability'?'No other vulnerabilities in this feed.':'No news reports in this feed.','muted'));return;}
  list.replaceChildren(...items.slice(0,3).map(r=>{
-  const line=text('article','','dispatch'), mark=text('span','','category-icon');
-  mark.setAttribute('aria-hidden','true');mark.append(icon(kind==='vulnerability'?'shield':'newspaper'));
+  const line=text('article','','dispatch');
+  const classification=kind==='vulnerability'?displayAssessment(r,arr(r.events).at(-1),{}):[{}];
+  const mark=entityMark(r,classification[0],kind);
   const b=briefingAction(clean(r.title)||clean(r.product)||'Untitled record',r);
   const extra=arr(r.cves).map(clean).filter(Boolean).join(' · ');
   if(extra)b.append(text('small',extra));
   const time=text('time',Number.isFinite(latestTime(r))?shortDate.format(latestTime(r)):'Date unknown');
   if(Number.isFinite(latestTime(r)))time.dateTime=new Date(latestTime(r)).toISOString();
-  line.append(mark,b,time);return line;
+  line.append(mark,b,time);
+  if(kind==='vulnerability')line.append(listAssessment(r,classification));
+  return line;
  }));
 }
 function renderBrief(sample){
@@ -652,6 +748,7 @@ async function refresh(){
   const response=await fetch(source,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(20000)});
   if(!response.ok)throw new Error('Feed unavailable: '+response.status);
   const data=await response.json();
+  await branding;
   if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
   records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type)).sort((a,b)=>clean(b.updated_at).localeCompare(clean(a.updated_at)));
   searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary])].map(clean).join(' ').toLowerCase()]));
@@ -691,6 +788,7 @@ el('search').addEventListener('input',()=>{el('clearSearch').hidden=!el('search'
 el('reset').addEventListener('click',()=>{for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
 el('refresh').addEventListener('click',refresh);
 el('more').addEventListener('click',()=>{const prior=cap;cap+=24;draw();const next=el('results').children[prior];if(next){next.querySelector('button')?.focus();}});
+const branding=loadBrandCatalog();
 refresh();
 </script>
 </body></html>
