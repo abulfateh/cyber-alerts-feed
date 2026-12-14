@@ -49,35 +49,60 @@ summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;co
 .multi-filter label:first-child{border:0}.multi-filter label:hover{background:#1b3042}.multi-filter input[type=checkbox]{width:1.03rem;height:1.03rem;min-height:0;margin:0;accent-color:var(--accent)}
 .multi-filter input[type=search]{font-size:.87rem;margin:.2rem 0 .25rem}.multi-selected{display:flex;flex-wrap:wrap;gap:.22rem;margin:0 .15rem .32rem;overflow-wrap:anywhere}.multi-selected span{font-size:.73rem;border:1px solid #426357;border-radius:2rem;background:#16322f;color:#b3eadb;padding:0 .4rem}
 .multi-empty{font-size:.8rem;padding:.25rem .15rem}
+
+/* Mobile-first layout: browse and manage notification preferences independently. */
+.skip-link{position:absolute;left:.9rem;top:.5rem;z-index:2;transform:translateY(-150%);padding:.65rem .85rem;background:#142233;border:1px solid var(--accent);border-radius:.5rem}
+.skip-link:focus{transform:none}
+header{padding:.65rem 0 1.15rem}
+h1{font-size:clamp(1.85rem,5vw,3rem)}
+.kicker{font-size:.77rem;letter-spacing:.095em}
+.controls{gap:.75rem;margin-top:1rem}
+.search-group{min-width:0}
+.search-group input{min-height:48px}
+.views{gap:.4rem}
+.views button{min-height:44px}
+#filtersPanel,#pushSettings{min-width:0}
+#pushSettings{border:1px solid var(--edge);background:#101e2c;border-radius:.8rem;padding:.35rem 1rem;margin-top:.75rem}
+#pushSettings[open]{padding-bottom:.9rem}
+#pushSettings>summary{line-height:1.25;padding:.35rem 0}
+#pushSettings .push-intro{margin:0 0 .65rem;color:var(--muted)}
+#pushFilterSummary{border-left:2px solid #5d9d8e;padding:.35rem .65rem;margin:.65rem 0;background:#142638;overflow-wrap:anywhere}
+.push-categories{display:grid;gap:.2rem;margin:.65rem 0}
+.push-check{min-height:44px;display:flex;align-items:center;gap:.6rem;margin:0;cursor:pointer}
+.push-check input{width:1.05rem;height:1.05rem;min-height:0;flex:none;margin:0;accent-color:var(--accent)}
+.push-actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+#pushEnable:not([disabled]){background:var(--accent);color:#081d19;border-color:var(--accent);font-weight:700}
+#pushStatus:not(:empty){margin-top:.65rem;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:380px){main{padding-inline:.8rem}.views button{flex:initial}.action-row button{padding-inline:.64rem}#pushSettings{padding-inline:.8rem}}
 </style>
 <meta name="cyber-alerts-release" content="2026.12.14.004">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
-<link rel="icon" href="./icon-192.png">
+<link rel="icon" href="../push-test/icon-192.png">
 <script defer src="./client.js"></script>
 <script defer src="./push-settings-v4.js"></script> <!-- app lifecycle -->
 </head>
-<body><main>
+<body><a class="skip-link" href="#resultCount">Skip to alert results</a><main>
 <header><div><p class="kicker">CYBERSECURITY · PUBLIC ARCHIVE</p><h1>Cyber Alerts Dashboard</h1><p class="muted" id="feedStatus" role="status">Connecting to the GitHub feed…</p></div><div class="action-row"><button id="refresh" type="button">Refresh feed</button><button id="installApp" type="button">Install app</button><small id="installStatus" role="status" class="muted"></small></div></header>
 <section id="releaseBanner" hidden role="status" style="margin:1rem 0;padding:.75rem;border:1px solid #8ee5d3;border-radius:.75rem"><strong>App update available.</strong> <button type="button" id="applyRelease">Update now</button></section>
 <section class="controls" aria-label="Search and filters">
+<div class="search-group"><label for="search">Search the archive</label><input type="search" id="search" placeholder="Product, vendor, CVE or keyword" autocomplete="off" spellcheck="false"></div>
 <div class="views" role="group" aria-label="Record type">
 <button type="button" data-tab="all" aria-pressed="true">All records</button>
 <button type="button" data-tab="vulnerability" aria-pressed="false">Vulnerabilities</button>
 <button type="button" data-tab="news" aria-pressed="false">News</button>
 </div>
-<div><label for="search">Search the archive</label><input type="search" id="search" placeholder="Product, vendor, CVE or keyword" autocomplete="off" spellcheck="false"></div>
-<details id="filtersPanel"><summary id="filterSummary">Vulnerability filters</summary><p class="muted">Choose any number of values. Values within a filter match as OR; different filters must all match the same affected component. Typical exposure describes where the affected interface is normally used, not whether a specific system is reachable. Unknown means the archive does not establish a value. News has no vulnerability filters.</p><fieldset aria-label="Vulnerability filters" id="filterFields"></fieldset><button id="reset" type="button">Reset filters</button></details>
+
+<details id="filtersPanel"><summary id="filterSummary">Vulnerability filters</summary><p class="muted">Choose multiple values in each filter. An alert must match at least one value in each selected filter, on the same affected component. Exposure describes the interface’s usual deployment. Unknown means the archive doesn’t establish a value. These filters don’t apply to news.</p><fieldset aria-label="Vulnerability filters" id="filterFields"></fieldset><button id="reset" type="button">Reset filters</button></details>
 </section>
-<p id="resultCount" class="muted" role="status" tabindex="-1"></p>
-<section id="results" aria-label="Alert records"></section>
-<div class="pager" id="pager" hidden><button id="more" class="primary" type="button">Show more</button></div>
 <details id="pushSettings" data-backend="https://cyber-alerts-push.ahmed-abulfateh.workers.dev/">
   <summary>Push settings</summary>
-  <p>Browsing filters don’t change phone notifications unless you explicitly choose to use them here.</p>
+  <p class="push-intro">Choose what this device receives. Browsing filters don’t change phone notifications unless you apply them here.</p>
   <p id="pushFilterSummary"></p>
-  <label><input id="pushVuln" type="checkbox" checked> Vulnerability alerts</label>
-  <label><input id="pushNews" type="checkbox"> Cybersecurity news</label>
+  <div class="push-categories" role="group" aria-label="Notification categories">
+  <label class="push-check"><input id="pushVuln" type="checkbox" checked> Vulnerability alerts</label>
+  <label class="push-check"><input id="pushNews" type="checkbox"> Cybersecurity news</label>
+  </div>
   <p><label for="pushVulnMode">Vulnerability notification rule</label>
   <select id="pushVulnMode">
     <option id="pushSavedOption" value="saved" hidden disabled>Keep my saved rule</option>
@@ -85,13 +110,17 @@ summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;co
     <option value="custom">Use my current dashboard filters</option>
     <option value="all">All vulnerability alerts</option>
   </select></p>
-  <p>
+  <div class="push-actions">
     <button id="pushEnable" type="button" disabled>Enable / save notifications</button>
     <button id="pushTest" type="button" disabled>Send test push</button>
     <button id="pushOff" type="button" disabled>Turn off</button>
-  </p>
+  </div>
   <p id="pushStatus" role="status"></p>
 </details>
+<p id="resultCount" class="muted" role="status" tabindex="-1"></p>
+<section id="results" aria-label="Alert records"></section>
+<div class="pager" id="pager" hidden><button id="more" class="primary" type="button">Show more</button></div>
+
 
 <p class="foot muted">Live feed is read-only. <span id="notificationMode">Checking phone notification availability…</span> <a id="source" href="https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/main/alerts.json">Open the public JSON</a></p>
 </main>
