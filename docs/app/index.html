@@ -272,13 +272,13 @@ header{padding:9px 0 5px;gap:6px}
 }
 @media(max-width:360px){.issue h2{font-size:1.22rem}.views button{font-size:.77rem;padding-inline:4px}}
 
-.entity-mark img.site-icon{padding:6px}
+.entity-mark img.site-icon{padding:6px}.entity-mark img.square-mark{padding:8px}
 .entity-mark>svg{width:21px;height:21px}
 .leading h3 .entity-mark,.tags .entity-mark{width:40px;height:40px;vertical-align:middle;font:700 .82rem system-ui;letter-spacing:0;border-radius:10px}
 .leading h3 .entity-mark{margin:0 11px 3px 0;background:#fff;color:#193971}
 .entity-mark.has-logo{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.012">
+<meta name="cyber-alerts-release" content="2026.12.14.013">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
@@ -663,9 +663,10 @@ function brandFor(record,entry={}){
  const available=[product,company].find(x=>x?.logo);
  if(available)return available;
  const target=resolveDomain(record,entry,owner);
- const inferred=!owner&&target&&brands.organizations.get(brandKey(target.name));
+ const inferred=target&&brands.organizations.get(brandKey(target.name));
  if(inferred?.logo)return inferred;
- return target||{name:company?.name||owner||'',logo:''};
+ if(target)return {...target,official:company?.official||inferred?.official||''};
+ return {name:company?.name||owner||'',logo:''};
 }
 const iconJobs=new WeakMap();
 const iconObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
@@ -674,7 +675,7 @@ const iconObserver=typeof IntersectionObserver==='function'?new IntersectionObse
  }
 },{rootMargin:'120px'}):null;
 function paintEntityMark(mark,record,entry,kind){
- const {name,logo,domain}=brandFor(record,entry);
+ const {name,logo,domain,official}=brandFor(record,entry);
  iconObserver?.unobserve(mark);
  mark.classList.remove('has-logo');mark.replaceChildren();
  if(name){
@@ -685,20 +686,28 @@ function paintEntityMark(mark,record,entry,kind){
   mark.removeAttribute('role');mark.removeAttribute('aria-label');mark.removeAttribute('title');mark.setAttribute('aria-hidden','true');
  }
  if(!mark.hasChildNodes())mark.append(icon(kind==='vulnerability'?'shield':'newspaper'));
+ // For core brands, keep initials if the local catalog is temporarily unavailable.
+ const pinned=['Palo Alto Networks','Fortinet','Cisco','Microsoft'].includes(name);
+ const sources=[logo,official,!pinned&&domain&&'https://www.google.com/s2/favicons?domain='+encodeURIComponent(domain)+'&sz=64'].filter(Boolean);
  const show=()=>{
+  if(iconJobs.get(mark)!==show||!sources.length)return;
+  const url=sources.shift();
   const image=new Image();image.alt='';image.decoding='async';image.referrerPolicy='no-referrer';
+  image.onerror=show;
   image.onload=()=>{
-   if(iconJobs.get(mark)!==show||image.naturalWidth<12||image.naturalHeight<8)return;
+   if(iconJobs.get(mark)!==show)return;
+   if(image.naturalWidth<12||image.naturalHeight<8){show();return;}
    mark.classList.add('has-logo');mark.replaceChildren(image);
   };
-  // Preserve the initials if unavailable. Only public domains reach the icon provider.
-  if(!logo)image.className='site-icon';
-  image.src=logo||'https://www.google.com/s2/favicons?domain='+encodeURIComponent(domain)+'&sz=64';
+  if(url!==logo)image.className='site-icon';
+  else if(['Microsoft','Google','Apple'].includes(name))image.className='square-mark';
+  image.src=url;
  };
  iconJobs.set(mark,show);
  if(logo)show();
- else if(domain&&iconObserver)iconObserver.observe(mark);
- else if(domain)show();
+ else if(!catalogReady&&catalogRequest)return;
+ else if(sources.length&&iconObserver)iconObserver.observe(mark);
+ else if(sources.length)show();
 }
 function entityMark(record,entry={},kind=record.type){
  const mark=text('span','','entity-mark');
@@ -708,7 +717,8 @@ function requestBrandCatalog(){
  if(catalogReady||catalogRequest)return;
  catalogRequest=loadBrandCatalog().then(ok=>{
   catalogReady=ok;
-  if(ok)for(const mark of document.querySelectorAll('.entity-mark')){
+  catalogRequest=null;
+  for(const mark of document.querySelectorAll('.entity-mark')){
    const scope=markScopes.get(mark);if(scope)paintEntityMark(mark,...scope);
   }
  }).finally(()=>{catalogRequest=null;});
@@ -717,7 +727,7 @@ async function loadBrandCatalog(){
  try{
   const catalog=new URL('brands.json',location.href);
   catalog.searchParams.set('v',document.querySelector('meta[name="cyber-alerts-release"]')?.content||'1');
-  const res=await fetch(catalog,{credentials:'omit',cache:'no-cache',signal:AbortSignal.timeout(2200)});
+  const res=await fetch(catalog,{credentials:'omit',cache:'no-cache',signal:AbortSignal.timeout(6500)});
   if(!res.ok)return false;
   const data=await res.json();
   if(data.schema_version!==1||!Array.isArray(data.organizations)||!Array.isArray(data.products))return false;
@@ -725,6 +735,15 @@ async function loadBrandCatalog(){
    if(!clean(item?.name))continue;
    const logo=clean(item.logo);
    const entry={name:item.name,logo:logo.length<150000&&/^data:image\/png;base64,iVBORw0KGgo[A-Za-z0-9+/]+={0,2}$/.test(logo)?logo:''};
+   // A catalog editor can supply a verified image on the company's own domain.
+   if(group==='organizations'&&clean(item.official_logo)){
+    try{
+     const url=new URL(item.official_logo);
+     const host=domainAliases.get(brandKey(item.name))?.domain;
+     if(host&&url.protocol==='https:'&&!url.username&&!url.password&&!url.port&&
+       (url.hostname===host||url.hostname.endsWith('.'+host)))entry.official=url.href;
+    }catch{}
+   }
    const prefix=group==='products'?brandKey(item.organization)+'|':'';
    for(const name of [item.name,...arr(item.aliases)])if(clean(name)){
     brands[group].set(prefix+brandKey(name),entry);
