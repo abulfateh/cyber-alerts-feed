@@ -177,10 +177,13 @@ a,summary{color:var(--brand)}
 .entity-mark.has-logo{background:#fff;color:#263a33}
 .entity-mark img{width:100%;height:100%;object-fit:contain;padding:2px}
 .row-identity{display:flex;align-items:center;gap:.45rem}
-.dispatch .entity-mark{width:100%;height:auto;aspect-ratio:1}
+.dispatch .entity-mark{width:100%;height:2rem}
+.dispatch{grid-template-columns:50px minmax(0,1fr) auto}
+.row-identity .entity-mark.has-logo{width:3.125rem}
+@media(max-width:640px){.dispatch{grid-template-columns:47px minmax(0,1fr) auto}}
 .row>.list-assessment{margin:0;padding:0 .8rem .7rem calc(.8rem + 3px)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.007">
+<meta name="cyber-alerts-release" content="2026.12.14.008">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
