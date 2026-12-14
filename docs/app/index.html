@@ -385,8 +385,27 @@ html:not(.with-labels) .repeated-scope{display:none}
 .format-tools button{color:var(--brand);background:var(--brand-soft);padding-inline:14px}
 .format-body{white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;color:var(--ink);font:400 1rem/1.6 system-ui}
 .format-panel[hidden]{display:none!important}.format-panel>.list-assessment{margin:18px 0}
+
+.website-advisory{display:grid;gap:16px;min-width:0}
+.website-advisory-bar{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
+.website-advisory-state{font-size:.85rem;font-weight:650;color:var(--secondary);margin:0}
+.website-advisory[data-draft] .website-advisory-state{color:var(--caution)}
+.website-section-list,.website-meta{display:grid;gap:10px;min-width:0}
+.website-meta{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}
+.website-field{border:1px solid var(--line);border-radius:12px;padding:8px 12px 12px;min-width:0;background:var(--surface)}
+.website-field-title{background:var(--surface-soft);border-inline-start:3px solid var(--brand)}
+.website-field-head{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px}
+.website-advisory .website-field-head h3{font-size:.8rem;color:var(--secondary);font-weight:700;margin:0;line-height:1.4}
+.website-field-value{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;user-select:text;margin:2px 0 0}
+.website-field-title .website-field-value{font-size:1.18rem;font-weight:700;line-height:1.35}
+.website-copy{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;flex:none;padding:6px 9px;border:1px solid var(--control);background:var(--surface);color:var(--brand);font-size:.82rem;font-weight:650}
+.website-copy:hover:not([disabled]),.website-copy[data-copied]{color:var(--brand);background:var(--brand-soft)}
+.website-copy:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.website-copy svg{width:17px;height:17px;flex:none}
+.website-copy-status:empty{display:none}
+.website-copy-status{font-size:.82rem;margin:0;color:var(--secondary)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.017">
+<meta name="cyber-alerts-release" content="2026.12.14.018">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -713,6 +732,7 @@ const glyphs={
  newspaper:'M4 5h14v15H6a2 2 0 0 1-2-2zm14 4h3v9a2 2 0 0 1-2 2M7 9h8M7 13h3m2 0h3m-8 4h8',
  check:'m5 12 4 4L19 6', question:'M9 9a3 3 0 1 1 4 2.8c-1 .5-1 1.2-1 2.2m0 4h.01',
  alert:'M12 4v10m0 5h.01', flask:'M9 3h6m-5 0v6l-5 8a2 2 0 0 0 2 4h10a2 2 0 0 0 2-4l-5-8V3M8 15h8',
+ copyText:'M8 8h12v12H8zM16 8V4H4v12h4',
  lock:'M6 10h12v11H6zm2 0V7a4 4 0 1 1 8 0v3', branch:'M5 5h14M5 5v14m0-7h6l5 6m-1-1 1 1 1-1',
  arrows:'M5 12h14m-4-4 4 4-4 4M9 8l-4 4 4 4', up:'M4 18 11 11l4 4 5-7m-5 0h5v5',
  down:'m4 6 7 7 4-4 5 7m-5 0h5v-5', dash:'M5 12h14', minusCircle:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM8 12h8',
@@ -1090,12 +1110,12 @@ function reportFormat(record,event,mode){
   [line('Product',product),line('Severity',e.severity||record.severity),cves&&line('CVE',cves)].filter(Boolean).join('\n'),
   section('🗓️ Timeline',timeline),
   '🎯 '+line('Relevant audience',e.relevant_audience||e.audience),
-  section('📝 Summary: What changed',summary),
+  section('📝 Summary',summary),
   section('✅ Required action',action),
   section('🔗 Sources',refs)
  ]:[
   'NCSC website advisory draft | For review',
-  [line('Title',e.website_title||title),line('Severity Level',e.ncsc_severity||'Pending NCSC assessment'),
+  [line('Title',e.website_title||title),line('Severity Level',e.website_severity||e.ncsc_severity),
    line('Category',e.category||(record.type==='vulnerability'?'Vulnerability':e.type)),
    line('Reference No.',e.reference_no||'Pending assignment'),line('Date',e.publication_date||'Pending publication approval'),
    line('CVSS',e.cvss??record.cvss),line('Threat Type',e.threat_type),line('TLP',e.tlp||record.tlp),line('CVE',cves)].join('\n'),
@@ -1105,6 +1125,73 @@ function reportFormat(record,event,mode){
  ];
  return {body:rows.filter(Boolean).join('\n\n'),original:false};
 }
+
+const websiteFields=['Title','Severity Level','Category','Reference No.','Date','CVSS','Threat Type','TLP','CVE','Overview','Affected Technologies','Impacted Sectors','Mitigation and Immediate Actions','References'];
+function websiteSections(body){
+ const labels=websiteFields.map(label=>label.replace(/[.]/g,'\\.')).join('|');
+ const headings=new RegExp('^('+labels+')(?:[\\t ]*:[\\t ]*|[\\t ]*(?=\\r?$))','gmi');
+ const matches=[...body.matchAll(headings)], sections=[];
+ if(!matches.length)return [{label:'Advisory text',value:body}];
+ const preamble=body.slice(0,matches[0].index).replace(/(?:\r?\n[ \t]*)+$/,'');
+ if(preamble.trim())sections.push({label:'Advisory header',value:preamble});
+ matches.forEach((m,i)=>{
+  const end=matches[i+1]?.index??body.length;
+  const value=body.slice(m.index+m[0].length,end).replace(/^\r?\n/,'').replace(/(?:\r?\n[ \t]*)+$/,'');
+  if(value.trim())sections.push({label:websiteFields.find(x=>x.toLowerCase()===m[1].toLowerCase()),value});
+ });
+ return sections.length?sections:[{label:'Advisory text',value:body}];
+}
+function websiteView(data){
+ const wrap=text('div','','website-advisory'),bar=text('div','','website-advisory-bar');
+ const state=text('p',data.original?'Approved website text':'Preview from public fields · Not approved','website-advisory-state');
+ const status=text('p','','website-copy-status');status.setAttribute('role','status');
+ if(!data.original)wrap.setAttribute('data-draft','');
+ const main=text('div','','website-section-list');
+ let timer,activeButton;
+ function makeCopy(label,value,node,full=false){
+  const button=text('button','','website-copy');
+  button.type='button';button.title=label;button.setAttribute('aria-label',label);
+  const copyIcon=()=>icon('copyText');
+  button.append(copyIcon());if(full)button.append(text('span',label));
+  button.onclick=async()=>{
+   clearTimeout(timer);
+   if(activeButton){activeButton.removeAttribute('data-copied');activeButton.firstChild.replaceWith(copyIcon());}
+   activeButton=null;
+   try{
+    await navigator.clipboard.writeText(value);
+    button.firstChild.replaceWith(icon('check'));button.setAttribute('data-copied','');activeButton=button;
+    status.textContent=full?'Full text copied':label.replace(/^Copy /,'')+' copied';
+   } catch {
+    const range=document.createRange(), selection=window.getSelection();
+    let target=node;
+    if(!target){
+     target=text('pre',value,'website-field-value');
+     const raw=text('details');raw.append(text('summary','Full text for manual copying'),target);raw.open=true;
+     wrap.querySelector('details')?.remove();wrap.append(raw);
+    }
+    if(selection){range.selectNodeContents(target);selection.removeAllRanges();selection.addRange(range);status.textContent='Text selected. Copy it manually.';}
+    else status.textContent='Clipboard unavailable. Select and copy the text manually.';
+   }
+   timer=setTimeout(()=>{if(activeButton){activeButton.removeAttribute('data-copied');activeButton.firstChild.replaceWith(copyIcon());activeButton=null;}status.textContent='';},3500);
+  };
+  return button;
+ }
+ bar.append(state,makeCopy(data.original?'Copy full text':'Copy full preview',data.body,null,true));
+ wrap.append(bar,status,main);
+ let meta;
+ for(const {label,value} of websiteSections(data.body)){
+  const isMeta=websiteFields.indexOf(label)>0&&websiteFields.indexOf(label)<websiteFields.indexOf('Overview');
+  if(isMeta&&!meta){meta=text('div','','website-meta');main.append(meta);}
+  if(!isMeta)meta=null;
+  const row=text('section','','website-field'+(label==='Title'?' website-field-title':''));
+  const head=text('div','','website-field-head'),body=text('div',value,'website-field-value');
+  body.dir='auto';head.append(text('h3',label));
+  if(!(!data.original&&value==='Not provided'))head.append(makeCopy('Copy '+label,value,body));
+  row.append(head,body);(meta||main).append(row);
+ }
+ return wrap;
+}
+
 let formatSerial=0;
 function addFormats(wrapper,record,latest){
  const bar=text('div','','format-bar'),base='format-'+(++formatSerial);
@@ -1122,9 +1209,9 @@ function addFormats(wrapper,record,latest){
   };
   bar.append(tab);
   if(i===0)panel.append(...Array.from(wrapper.children).slice(3));
-  else {
-   const data=reportFormat(record,latest,name.toLowerCase());
-   const tools=text('div','','format-tools'),note=text('span',data.original?'Original text from feed':i===1?'Preview from available fields':'Generated draft · Review before use','muted');
+  else if(i===1){
+   const data=reportFormat(record,latest,'chat');
+   const tools=text('div','','format-tools'),note=text('span',data.original?'Original text from feed':'Preview from available fields','muted');
    const copy=text('button','Copy '+name.toLowerCase()),body=text('div',data.body,'format-body');
    copy.type='button';note.setAttribute('role','status');const initial=note.textContent;
    let reset;
@@ -1138,7 +1225,7 @@ function addFormats(wrapper,record,latest){
   }
   return {tab,panel};
  });
- function select(n){panels.forEach(({tab,panel},i)=>{tab.setAttribute('aria-selected',String(n===i));tab.tabIndex=n===i?0:-1;panel.hidden=i!==n;});}
+ function select(n){if(n===2&&!panels[2].panel.firstChild)panels[2].panel.append(websiteView(reportFormat(record,latest,'website')));panels.forEach(({tab,panel},i)=>{tab.setAttribute('aria-selected',String(n===i));tab.tabIndex=n===i?0:-1;panel.hidden=i!==n;});}
  wrapper.append(bar,...panels.map(p=>p.panel));select(0);
 }
 
