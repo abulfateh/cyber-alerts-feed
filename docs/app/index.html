@@ -405,7 +405,7 @@ html:not(.with-labels) .repeated-scope{display:none}
 .website-copy-status:empty{display:none}
 .website-copy-status{font-size:.82rem;margin:0;color:var(--secondary)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.018">
+<meta name="cyber-alerts-release" content="2026.12.14.019">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -1114,9 +1114,8 @@ function reportFormat(record,event,mode){
   section('✅ Required action',action),
   section('🔗 Sources',refs)
  ]:[
-  'NCSC website advisory draft | For review',
   [line('Title',e.website_title||title),line('Severity Level',e.website_severity||e.ncsc_severity),
-   line('Category',e.category||(record.type==='vulnerability'?'Vulnerability':e.type)),
+  
    line('Reference No.',e.reference_no||'Pending assignment'),line('Date',e.publication_date||'Pending publication approval'),
    line('CVSS',e.cvss??record.cvss),line('Threat Type',e.threat_type),line('TLP',e.tlp||record.tlp),line('CVE',cves)].join('\n'),
   section('Overview',e.overview||summary),section('Affected Technologies',e.affected_technologies||record.affected_technologies||product),
