@@ -239,6 +239,14 @@
               "source": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "HTTP.sys is a Windows HTTP component used by multiple services; the advisory does not establish a single normal deployment for the vulnerable listener."
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.aha.org/h-isac-white-reports/2026-12-11-actively-exploited-microsoft-iis-and-httpsys-flaws-cve-2026-105519-cve-2026-145705",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+              ],
+              "notes": "Reported by one Health-ISAC member; independent confirmation of real-world exploitation was not established.",
+              "reviewed_at": "2026-12-14T01:45:34.709Z"
             }
           }
         }
@@ -266,6 +274,14 @@
         "distinct_participants_reported": 8,
         "rank": 4,
         "notes": "Discussion was observed, but the sample is much smaller than the leading IIS topics and does not establish a sustained rise."
+      },
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.aha.org/h-isac-white-reports/2026-12-11-actively-exploited-microsoft-iis-and-httpsys-flaws-cve-2026-105519-cve-2026-145705",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+        ],
+        "notes": "Reported by one Health-ISAC member; independent confirmation of real-world exploitation was not established.",
+        "reviewed_at": "2026-12-14T01:45:34.709Z"
       }
     },
     {
@@ -1559,6 +1575,13 @@
               "source": "https://www.iverify.com/blog/ios-exploit-kits-global-news-sites",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "The affected interface is a client browser on iOS, not an inbound server listener. Public sites delivered the campaign; that is not the device’s own exposure."
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.iverify.com/blog/ios-exploit-kits-global-news-sites"
+              ],
+              "notes": "Campaign delivery was observed on live sites; this alert does not establish exploitation of a specific CVE or successful infections of visitors.",
+              "reviewed_at": "2026-12-14T01:45:34.709Z"
             }
           }
         }
@@ -1589,6 +1612,13 @@
       },
       "social_trend_evidence": {
         "notes": "The iVerify report drew coverage; no comparable independent social counts for this exact campaign were established."
+      },
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.iverify.com/blog/ios-exploit-kits-global-news-sites"
+        ],
+        "notes": "Campaign delivery was observed on live sites; this alert does not establish exploitation of a specific CVE or successful infections of visitors.",
+        "reviewed_at": "2026-12-14T01:45:34.709Z"
       }
     },
     {
@@ -5213,7 +5243,7 @@
       "first_reported_at": "2026-12-10T11:31:52.950Z",
       "updated_at": "2026-12-10T11:31:52.950Z",
       "vendor": "Fortinet",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
@@ -5236,7 +5266,7 @@
           "assessment": {
             "vendor": "Fortinet",
             "product": "Fortinet FortiManager and FortiAnalyzer, including Cloud variants",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
@@ -5249,7 +5279,89 @@
               "source": "https://docs.fortinet.com/document/fortimanager/7.6.4/administration-guide/988335/network",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "On-premises administrative interfaces are normally internal. The bundled alert also covers managed Cloud variants and a separate clustering issue; do not assume one exposure for the whole alert."
-            }
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.fortiguard.com/psirt/FG-IR-26-290",
+                "https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Remote-Code-Execution-Vulnerability-in-Fortinet-FortiManager-and-FortiAnalyzer.pdf"
+              ],
+              "notes": "This alert contains a confirmed exploited component: FortiManager CVE-2026-147577. Do not extend that status to other products or the second CVE.",
+              "reviewed_at": "2026-12-14T01:45:34.709Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-147577",
+                "vendor": "Fortinet",
+                "product": "FortiManager",
+                "source": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.fortiguard.com/psirt/FG-IR-26-290"
+                  ],
+                  "notes": "Fortinet observed real-world exploitation on FortiManager.",
+                  "reviewed_at": "2026-12-14T01:45:34.709Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-147577",
+                "vendor": "Fortinet",
+                "product": "FortiAnalyzer",
+                "source": "https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Remote-Code-Execution-Vulnerability-in-Fortinet-FortiManager-and-FortiAnalyzer.pdf",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_status": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Remote-Code-Execution-Vulnerability-in-Fortinet-FortiManager-and-FortiAnalyzer.pdf"
+                  ],
+                  "notes": "Affected but not reported exploited on this product.",
+                  "reviewed_at": "2026-12-14T01:45:34.709Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-147577",
+                "vendor": "Fortinet",
+                "product": "FortiManager Cloud and FortiAnalyzer Cloud",
+                "source": "https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Remote-Code-Execution-Vulnerability-in-Fortinet-FortiManager-and-FortiAnalyzer.pdf",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_status": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Remote-Code-Execution-Vulnerability-in-Fortinet-FortiManager-and-FortiAnalyzer.pdf"
+                  ],
+                  "notes": "Affected cloud variants; the cited observation does not separately establish cloud exploitation.",
+                  "reviewed_at": "2026-12-14T01:45:34.709Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-149137",
+                "vendor": "Fortinet",
+                "product": "FortiManager and FortiAnalyzer clustering",
+                "source": "https://www.fortiguard.com/psirt/FG-IR-26-295",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_status": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.fortiguard.com/psirt/FG-IR-26-295"
+                  ],
+                  "notes": "Separate vulnerability; no real-world exploitation confirmed in the cited source.",
+                  "reviewed_at": "2026-12-14T01:45:34.709Z"
+                }
+              }
+            ]
           }
         }
       ],
@@ -5329,6 +5441,14 @@
         "source": "https://docs.fortinet.com/document/fortimanager/7.6.4/administration-guide/988335/network",
         "reviewed_at": "2026-12-13T22:02:01.349Z",
         "notes": "On-premises administrative interfaces are normally internal. The bundled alert also covers managed Cloud variants and a separate clustering issue; do not assume one exposure for the whole alert."
+      },
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.fortiguard.com/psirt/FG-IR-26-290",
+          "https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Remote-Code-Execution-Vulnerability-in-Fortinet-FortiManager-and-FortiAnalyzer.pdf"
+        ],
+        "notes": "This alert contains a confirmed exploited component: FortiManager CVE-2026-147577. Do not extend that status to other products or the second CVE.",
+        "reviewed_at": "2026-12-14T01:45:34.709Z"
       }
     },
     {
@@ -6172,7 +6292,7 @@
       "first_reported_at": "2026-12-09T19:32:47.121Z",
       "updated_at": "2026-12-09T19:32:47.121Z",
       "vendor": "F5",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
@@ -6195,7 +6315,7 @@
           "assessment": {
             "vendor": "F5",
             "product": "F5 BIG-IP APM; F5 AI Guardrails and Red Team",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
@@ -6203,6 +6323,52 @@
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "F5"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://my.f5.com/manage/s/article/K000163963",
+                "https://my.f5.com/manage/s/article/K000163962"
+              ],
+              "notes": "F5 independently confirms exploitation in each advisory.",
+              "reviewed_at": "2026-12-14T01:45:34.709Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-145717",
+                "vendor": "F5",
+                "product": "BIG-IP APM",
+                "source": "https://my.f5.com/manage/s/article/K000163963",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://my.f5.com/manage/s/article/K000163963"
+                  ],
+                  "notes": "F5 explicitly confirms exploitation.",
+                  "reviewed_at": "2026-12-14T01:45:34.709Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-144435",
+                "vendor": "F5",
+                "product": "F5 AI Guardrails and Red Team",
+                "source": "https://my.f5.com/manage/s/article/K000163962",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://my.f5.com/manage/s/article/K000163962"
+                  ],
+                  "notes": "F5 explicitly confirms exploitation of this separate vulnerability.",
+                  "reviewed_at": "2026-12-14T01:45:34.709Z"
+                }
+              }
             ]
           }
         }
@@ -6251,6 +6417,14 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "exploitability_evidence": {
+        "sources": [
+          "https://my.f5.com/manage/s/article/K000163963",
+          "https://my.f5.com/manage/s/article/K000163962"
+        ],
+        "notes": "F5 independently confirms exploitation in each advisory.",
+        "reviewed_at": "2026-12-14T01:45:34.709Z"
       }
     },
     {
@@ -7187,7 +7361,7 @@
       "first_reported_at": "2026-12-09T10:31:46.292Z",
       "updated_at": "2026-12-09T10:31:46.292Z",
       "vendor": "Microsoft",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
@@ -7210,7 +7384,7 @@
           "assessment": {
             "vendor": "Microsoft",
             "product": "Microsoft IIS with classic ASP.NET; Windows HTTP.sys",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
@@ -7218,6 +7392,52 @@
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Microsoft"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+                "https://www.aha.org/h-isac-white-reports/2026-12-11-actively-exploited-microsoft-iis-and-httpsys-flaws-cve-2026-105519-cve-2026-145705"
+              ],
+              "notes": "This alert contains a confirmed exploited component: NemesIIS. A separate reported case for IIS2Bleed is not independently confirmed.",
+              "reviewed_at": "2026-12-14T01:45:34.709Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-142748",
+                "vendor": "Microsoft",
+                "product": "Microsoft IIS with classic ASP.NET (NemesIIS)",
+                "source": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+                  ],
+                  "notes": "Unit 42 observed this exact CVE exploited in a real incident.",
+                  "reviewed_at": "2026-12-14T01:45:34.709Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-145705",
+                "vendor": "Microsoft",
+                "product": "Windows HTTP.sys (IIS2Bleed)",
+                "source": "https://www.aha.org/h-isac-white-reports/2026-12-11-actively-exploited-microsoft-iis-and-httpsys-flaws-cve-2026-105519-cve-2026-145705",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_status": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.aha.org/h-isac-white-reports/2026-12-11-actively-exploited-microsoft-iis-and-httpsys-flaws-cve-2026-105519-cve-2026-145705"
+                  ],
+                  "notes": "Health-ISAC relays a member report; independent confirmation was not established.",
+                  "reviewed_at": "2026-12-14T01:45:34.709Z"
+                }
+              }
             ]
           }
         }
@@ -7270,6 +7490,14 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "exploitability_evidence": {
+        "sources": [
+          "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+          "https://www.aha.org/h-isac-white-reports/2026-12-11-actively-exploited-microsoft-iis-and-httpsys-flaws-cve-2026-105519-cve-2026-145705"
+        ],
+        "notes": "This alert contains a confirmed exploited component: NemesIIS. A separate reported case for IIS2Bleed is not independently confirmed.",
+        "reviewed_at": "2026-12-14T01:45:34.709Z"
       }
     },
     {
@@ -7645,7 +7873,7 @@
       "first_reported_at": "2026-11-19T00:09:50.531Z",
       "updated_at": "2026-12-09T03:34:59.132Z",
       "vendor": "Metabase",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "configuration_dependent",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
@@ -7687,7 +7915,7 @@
             "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks",
             "https://www.metabase.com/blog/security-update-6-aug-2026"
           ],
-          "summary": "CloudSEK documented a Rhysida affiliate using an AI coding assistant in live operations across several countries. The confirmed footholds came from the known Metabase flaw, leaked credentials or default passwords, not a new AI-discovered flaw. Researchers found stolen data and records showing ransomware staged or deployed against healthcare and education organizations, including encryption recorded at a school network. The report remains actionable for teams that previously ran exposed Metabase instances or need to verify backup protection.",
+          "summary": "CloudSEK documented a Rhysida affiliate using an AI coding assistant in live operations across several countries. The confirmed footholds came from a known Metabase flaw, leaked credentials or default passwords, not a new AI-discovered flaw. Researchers found stolen data and records showing ransomware staged or deployed against healthcare and education organizations, including encryption recorded at a school network. The report remains actionable for teams that previously ran exposed Metabase instances or need to verify backup protection.",
           "recommended_action": "1. Update Metabase to a fixed release for your branch. If previously exposed, review administrator sessions and connected database access, and rotate potentially exposed credentials. 2. Require MFA for remote access, remove default accounts and verify that backup copies cannot be altered by production administrators.",
           "product": "Metabase and organizations targeted by a Rhysida affiliate",
           "assessment": {
@@ -7710,7 +7938,8 @@
           "reported_at": "2026-12-09T03:34:59.132Z",
           "title": "Metabase — Ransomware Use Confirmed in KEV",
           "sources": [
-            "https://www.metabase.com/blog/security-update-6-aug-2026"
+            "https://www.metabase.com/blog/security-update-6-aug-2026",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
           ],
           "summary": "CISA now marks this known Metabase flaw as used in ransomware campaigns. This is a change to an existing entry, not a new CVE or evidence of a new wave. The flaw can give an unauthenticated attacker Metabase administrator access and access to data or credentials for connected databases. Metabase says its hosted cloud service was patched in August.",
           "recommended_action": "1. Upgrade self-hosted instances to the current supported release. If the vulnerable service was publicly reachable, follow Metabase’s guidance to revoke sessions, review administrator accounts and API keys, rotate connected database credentials, and check logs for unauthorized access.",
@@ -7718,7 +7947,7 @@
           "assessment": {
             "vendor": "Metabase",
             "product": "Metabase",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "configuration_dependent",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
@@ -7726,7 +7955,14 @@
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Metabase"
-            ]
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "notes": "CISA KEV confirms exploitation of this exact CVE and lists known ransomware campaign use.",
+              "reviewed_at": "2026-12-14T01:45:34.709Z"
+            }
           }
         }
       ],
@@ -7747,6 +7983,13 @@
           "public_exploit_status",
           "social_trend"
         ]
+      },
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        ],
+        "notes": "CISA KEV confirms exploitation of this exact CVE and lists known ransomware campaign use.",
+        "reviewed_at": "2026-12-14T01:45:34.709Z"
       }
     },
     {
