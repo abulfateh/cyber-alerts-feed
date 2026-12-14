@@ -1,0 +1,67 @@
+name: Cloudflare alerts relay
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [alerts.json]
+permissions: {}
+jobs:
+  relay:
+    if: github.repository == 'abulfateh/cyber-alerts-feed' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    env:
+      RELAY_TOKEN: ${{ secrets.CLOUDFLARE_PUSH_RELAY }}
+    steps:
+      - name: Relay only new verified events
+        shell: bash
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFile } from 'node:fs/promises';
+          const token=process.env.RELAY_TOKEN;
+          const dry=process.env.GITHUB_EVENT_NAME==='workflow_dispatch';
+          if(!/^[A-Za-z0-9_-]{43}$/.test(token??'')){if(dry)throw Error('Relay secret not configured');console.log('Relay disabled: secret not configured');process.exit(0);}
+          async function get(url,init={}){return fetch(url,{...init,redirect:'error',signal:AbortSignal.timeout(15000)});}
+          async function relay(events){
+            const res=await get('https://cyber-alerts-push.ahmed-abulfateh.workers.dev/api/relay',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body:JSON.stringify({events})});
+            if(res.status===409){console.log('Cloudflare reached and authenticated; live sending is off.');return false;}
+            if(!res.ok)throw Error('Relay failed: HTTP '+res.status);
+            const data=await res.json();
+            if(!Number.isInteger(data.sent)||(dry&&data.sent!==0))throw Error('Unexpected relay receipt');
+            console.log(dry?'Empty test accepted; no notifications sent.':'Delivered to '+data.sent+' matching devices.');return true;
+          }
+          if(dry){await relay([]);process.exit(0);}
+          const event=JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
+          if(event.forced||event.created||event.deleted||event.ref!=='refs/heads/main')process.exit(0);
+          const sha=/^[a-f0-9]{40}$/;
+          if(!sha.test(event.before)||!sha.test(event.after)||/^0+$/.test(event.before))process.exit(0);
+          async function snapshot(rev){
+            const res=await get('https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/'+rev+'/alerts.json');
+            if(!res.ok)throw Error('Archive could not be read: HTTP '+res.status);
+            const j=await res.json();if(j.test_mode!==false||j.schema_version!==1||j.import_mode!=='historical_silent'||!Array.isArray(j.items))throw Error('Invalid alert feed.');return j;
+          }
+          const [oldFile,newFile]=await Promise.all([snapshot(event.before),snapshot(event.after)]);
+          const list=x=>Array.isArray(x)?x:[];
+          const old=new Set(oldFile.items.flatMap(r=>list(r.events).map(e=>e.id)));
+          const seen=new Set(), queue=[], now=Date.now();
+          const grades=new Set(['default','non_default_required','usually_internal','usually_internet_facing','unknown','trending','normal','low','public_poc','not_observed','confirmed_in_the_wild','demonstrated_not_confirmed_in_the_wild']);
+          for(const row of newFile.items){
+            if(!['news','vulnerability'].includes(row.type)||!/^[A-Za-z0-9-]{1,120}$/.test(row.id??''))continue;
+            for(const e of list(row.events)){
+              const t=Date.parse(e.reported_at);
+              if(old.has(e.id)||seen.has(e.id)||!/^evt-live-[A-Za-z0-9-]{1,150}$/.test(e.id??'')||!Number.isFinite(t)||t<now-55*60000||t>now+60000||typeof e.title!=='string'||!e.title.trim())continue;
+              seen.add(e.id);
+              const a=e.assessment;const components=list(a?.affected_components).filter(x=>x&&typeof x==='object');
+              const scope=(components.length?components:a?[a]:[]).slice(0,30).map(x=>{
+                const out={};if(typeof x.vendor==='string')out.vendor=x.vendor.slice(0,100);
+                out.vendor_candidates=list(x.vendor_candidates).filter(y=>typeof y==='string').slice(0,12).map(y=>y.slice(0,100));
+                for(const k of ['configuration_required','typical_exposure','social_trend','exploitability_status','public_exploit_status'])out[k]=grades.has(x[k])?x[k]:x[k]==='public_usable_confirmed'?'public_poc':'unknown';
+                return out;
+              });
+              queue.push({id:e.id,recordId:row.id,recordType:row.type,t,title:e.title.trim().slice(0,120),scope});
+            }
+          }
+          if(queue.length>20)throw Error('Too many new events for one commit; review the archive diff.');
+          console.log(queue.length+' new eligible events to check.');
+          for(const e of queue.sort((a,b)=>a.t-b.t))if(!await relay([e]))break;
+          NODE
