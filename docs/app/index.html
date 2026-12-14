@@ -404,14 +404,54 @@ html:not(.with-labels) .repeated-scope{display:none}
 .website-copy svg{width:17px;height:17px;flex:none}
 .website-copy-status:empty{display:none}
 .website-copy-status{font-size:.82rem;margin:0;color:var(--secondary)}
+
+.push-page [hidden]{display:none!important}
+.push-page{width:100%;max-width:1040px;margin:0 auto}
+.push-heading{display:block;padding:16px 0 18px;margin:0;border:0;box-shadow:none;background:none}
+.push-heading .page-title{margin:.25rem 0 .5rem}
+.push-heading p{margin:0}
+#pushSettings.push-workspace{border:0;background:none;max-width:none;margin:0;padding:0}
+.push-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px;align-items:start}
+.push-side{display:grid;gap:16px;min-width:0}
+.push-config,.push-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;min-width:0}
+.push-block{padding:16px 18px;min-width:0;overflow-wrap:anywhere}
+.push-config>.push-block+.push-block{border-top:1px solid var(--line)}
+.push-block h3{margin:0 0 8px;font:700 1.08rem/1.35 system-ui}
+.push-block p{margin:6px 0 10px}
+.push-block p:empty{display:none}
+.push-saved{padding:10px 12px;border-inline-start:3px solid var(--brand);background:var(--brand-soft);font-size:.88rem}
+.push-picks{border:0;padding:0;margin:0;min-width:0}
+.push-picks legend{font-weight:700;margin-bottom:6px}
+#pushSettings label.push-check{display:flex;gap:10px;align-items:center;padding:7px 9px;margin:4px 0;border:1px solid transparent;border-radius:9px;cursor:pointer}
+#pushSettings label.push-check:has(input:checked){border-color:var(--control);background:var(--surface-soft)}
+#pushSettings .push-check input{flex:none;accent-color:var(--brand);width:1.12rem;height:1.12rem;min-height:0}
+.push-check span{min-width:0}
+.push-check strong,.push-check small{display:block}
+.push-check small{font-size:.83rem;color:var(--secondary)}
+#pushCustom{margin-top:12px}
+#pushCustomFields{display:grid;gap:6px;margin:10px 0}
+.push-filter-group{border:1px solid var(--line);border-radius:9px;padding:0 10px}
+.push-filter-group summary{min-height:44px;align-content:center;cursor:pointer;font-size:.9rem}
+.push-filter-group summary small{color:var(--secondary);margin-inline-start:6px}
+.push-filter-values{display:grid;gap:2px;max-height:240px;overflow:auto;padding:3px 0 7px}
+.push-filter-group input[type=search]{width:100%;margin:.3rem 0;min-height:44px}
+.push-rule-summary{font-weight:650;font-size:.88rem}
+.push-actions{display:flex;flex-wrap:wrap;gap:8px}
+#pushSettings button{min-height:44px;padding:7px 12px}
+.push-preview-count{color:var(--brand);font-weight:700}
+.push-preview-list{list-style:none;padding:0;margin:0}
+.push-preview-list li{border-top:1px solid var(--line);padding:9px 0}
+.push-preview-list strong,.push-preview-list small{display:block}
+.push-preview-list small,.push-import-note{color:var(--secondary);font-size:.82rem}
+@media(max-width:740px){.push-grid{grid-template-columns:minmax(0,1fr);gap:12px}.push-block{padding:13px}.push-side{gap:12px}}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.019">
+<meta name="cyber-alerts-release" content="2026.12.14.020">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./radar-180.png">
 <script defer src="./client.js"></script>
-<script defer src="./push-settings-v4.js"></script> <!-- app lifecycle -->
+<script defer src="./push-settings-v5.js"></script> <!-- app lifecycle -->
 </head>
 <body><a class="skip" href="#contentStart">Skip to content</a><main>
 <header>
@@ -455,29 +495,59 @@ html:not(.with-labels) .repeated-scope{display:none}
 <section id="reader" class="reader" aria-label="Selected alert"><button id="readerBack" type="button">Back to results</button><div id="reading"></div></section>
 </div>
 </section>
-<section id="settingsPage" aria-labelledby="settingsTitle" hidden><h2 id="settingsTitle" class="page-title" tabindex="-1">Notifications</h2>
-<div class="action-row"><button id="installApp" type="button">Install app</button><small id="installStatus" role="status" class="muted"></small></div>
-<details id="pushSettings" data-backend="https://cyber-alerts-push.ahmed-abulfateh.workers.dev/">
-  <summary>Notification preferences</summary>
-  <p>Browsing filters don’t change phone notifications unless you explicitly choose to use them here.</p>
-  <p id="pushFilterSummary"></p>
-  <label><input id="pushVuln" type="checkbox" checked> Vulnerability alerts</label>
-  <label><input id="pushNews" type="checkbox"> Cybersecurity news</label>
-  <p><label for="pushVulnMode">Vulnerability notification rule</label>
-  <select id="pushVulnMode">
-    <option id="pushSavedOption" value="saved" hidden disabled>Keep my saved rule</option>
-    <option value="recommended" selected>Recommended</option>
-    <option value="custom">Use my current dashboard filters</option>
-    <option value="all">All vulnerability alerts</option>
-  </select></p>
-  <p>
-    <button id="pushEnable" type="button" disabled>Enable / save notifications</button>
-    <button id="pushTest" type="button" disabled>Send test push</button>
-    <button id="pushOff" type="button" disabled>Turn off</button>
-  </p>
-  <p id="pushStatus" role="status"></p>
-</details>
-
+<section id="settingsPage" aria-labelledby="settingsTitle" hidden>
+ <div class="push-page">
+  <header class="push-heading"><p class="eyebrow">Device settings</p><h2 id="settingsTitle" class="page-title" tabindex="-1">Notifications</h2><p class="muted">Choose what reaches this device. Archive filters stay separate.</p></header>
+  <section id="pushSettings" class="push-workspace" data-backend="https://cyber-alerts-push.ahmed-abulfateh.workers.dev/" aria-label="Notification preferences">
+   <div class="push-grid">
+    <section class="push-config" aria-labelledby="pushRuleTitle">
+     <div class="push-block"><h3 id="pushRuleTitle">What will notify me?</h3><p id="pushSaved" class="push-saved" role="status">Checking settings on this device…</p></div>
+     <div class="push-block">
+      <fieldset class="push-picks"><legend>Alert types</legend>
+       <label class="push-check"><input id="pushVuln" type="checkbox" checked><span><strong>Vulnerabilities</strong><small>Apply the rule below.</small></span></label>
+       <label class="push-check"><input id="pushNews" type="checkbox"><span><strong>Cybersecurity news</strong><small>All news alerts in the feed. Vulnerability filters don’t apply.</small></span></label>
+      </fieldset>
+     </div>
+     <div class="push-block" id="pushVulnEditor">
+      <fieldset class="push-picks"><legend>Vulnerability rule</legend>
+       <label class="push-check"><input type="radio" name="pushVulnMode" value="recommended" checked><span><strong>Recommended</strong><small>Confirmed exploitation in a usually internet-facing component.</small></span></label>
+       <label class="push-check"><input type="radio" name="pushVulnMode" value="custom"><span><strong>Custom filters</strong><small>Choose which conditions must match.</small></span></label>
+       <label class="push-check"><input type="radio" name="pushVulnMode" value="all"><span><strong>All vulnerabilities</strong><small>Every new vulnerability alert in the feed, without filtering.</small></span></label>
+      </fieldset>
+      <div id="pushCustom" hidden>
+       <p class="muted">Choose <strong>any</strong> of the values within a criterion. <strong>All</strong> selected criteria must match the same affected component.</p>
+       <div id="pushCustomFields"></div>
+       <button type="button" id="pushImport">Copy current Archive filters</button>
+       <p class="muted push-import-note">CISA KEV and its deadline are Archive-only and aren’t part of the push rule.</p>
+      </div>
+     </div>
+     <div class="push-block">
+      <p id="pushFilterSummary" class="push-rule-summary"></p>
+      <div class="push-actions">
+       <button id="pushEnable" type="button" class="primary" disabled>Enable notifications</button>
+       <button id="pushReset" type="button" hidden>Discard changes</button>
+      </div>
+      <p id="pushStatus" role="status" class="muted"></p>
+     </div>
+    </section>
+    <div class="push-side">
+     <section class="push-block push-card" aria-labelledby="pushPreviewTitle">
+      <p class="eyebrow">Last 7 days</p><h3 id="pushPreviewTitle">Preview matches</h3>
+      <p id="pushPreviewCount" role="status" class="push-preview-count">Waiting for the feed…</p>
+      <ul id="pushPreviewList" class="push-preview-list"></ul>
+      <p class="muted">Based on recent alerts and the choices on this screen. Nothing is sent, and older alerts won’t be replayed.</p>
+     </section>
+     <section class="push-block push-card" aria-labelledby="pushDeviceTitle">
+      <h3 id="pushDeviceTitle">This device</h3>
+      <p class="muted">A test push checks delivery only. It doesn’t test your rule.</p>
+      <div class="push-actions"><button id="pushTest" type="button" disabled>Send test push</button><button id="pushOff" type="button" disabled>Turn off notifications</button></div>
+      <p id="pushDeviceStatus" role="status" class="muted"></p>
+      <div class="action-row"><button id="installApp" type="button">Install app</button><small id="installStatus" role="status" class="muted"></small></div>
+     </section>
+    </div>
+   </div>
+  </section>
+ </div>
 </section>
 <p class="foot muted">Live feed is read-only. <span id="notificationMode">Checking phone notification availability…</span> <a id="source" href="https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/main/alerts.json">Open the public JSON</a> · <a href="./brands.json">Logo catalog and credits</a> · Site icons via Google using public domains.</p>
 </main>
@@ -618,6 +688,7 @@ const source = el('source').href;
 const copyFilters = () => Object.fromEntries(keys.map(k=>[k,[...(controls[k]?.chosen||[])]]));
 const selectsValue = () => Object.fromEntries(Object.entries(copyFilters()).filter(([,v])=>v.length));
 window.getCyberAlertFilters=copyFilters;
+window.cyberPushFeed=()=>({records,ready,stale:el('feedStatus').hasAttribute('data-stale')});
 function sendFilterChange(){window.dispatchEvent(new CustomEvent('cyber-alert-filters-changed',{detail:copyFilters()}));}
 const matchesFilter = (r,a,selected) => {
  const scoped=applicableTrend(r,a);
@@ -1462,14 +1533,14 @@ async function refresh(){
    retry.type='button';retry.addEventListener('click',()=>{retry.disabled=true;void refresh().then(()=>el('resultCount').focus());});
    el('resultCount').textContent='No records loaded';el('results').replaceChildren(notice);
   }
- }finally{pending=false;el('refresh').disabled=false;el('results').removeAttribute('aria-busy');}
+ }finally{pending=false;el('refresh').disabled=false;el('results').removeAttribute('aria-busy');window.dispatchEvent(new Event('cyber-push-feed'));}
 }
 makeFilters();restoreWorkspace();
 for(const b of tabs)b.setAttribute('aria-pressed',String(b.dataset.tab===active));
 el('filtersPanel').hidden=active==='news';
 el('readerBack').addEventListener('click',goBack);
 el('reader').addEventListener('keydown',e=>{if(e.key==='Escape'&&reading&&!e.defaultPrevented){e.preventDefault();goBack();}});
-el('jumpPush').addEventListener('click',()=>{navigate('settings');el('pushSettings').open=true;});
+el('jumpPush').addEventListener('click',()=>{navigate('settings');window.dispatchEvent(new Event('cyber-push-open'));});
 el('navBrief').addEventListener('click',()=>navigate('brief'));
 el('navArchive').addEventListener('click',()=>navigate('archive'));
 el('moreVuln').addEventListener('click',()=>{setTab('vulnerability');navigate('archive');});
