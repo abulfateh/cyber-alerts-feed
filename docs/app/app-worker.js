@@ -17,3 +17,34 @@ self.addEventListener('notificationclick', e=>{
   return self.clients.openWindow(scope);
  })());
 });
+
+// Cache only public site icons. No navigation, feed or notification requests.
+const iconStore='cyber-alerts-icons-v1';
+let writes=Promise.resolve();
+self.addEventListener('fetch',event=>{
+ const req=event.request;
+ if(req.destination!=='image'||req.method!=='GET'||req.mode!=='no-cors'||
+  !/^https:\/\/www\.google\.com\/s2\/favicons\?domain=[a-z0-9.-]{3,90}&sz=64$/.test(req.url))return;
+ event.respondWith(siteIcon(req));
+});
+async function siteIcon(req){
+ const key=new URL(req.url);
+ key.searchParams.set('period',Math.floor(Date.now()/2592000000));
+ let store;
+ try{
+  store=await caches.open(iconStore);
+  const saved=await store.match(key.href);
+  if(saved)return saved;
+ }catch{}
+ const response=await fetch(req.url,{mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer'});
+ if(store&&response.type==='opaque'){
+  const copy=response.clone();
+  writes=writes.then(async()=>{
+   const keys=await store.keys();
+   if(keys.length>=20)await Promise.all(keys.slice(0,keys.length-19).map(k=>store.delete(k)));
+   await store.put(key.href,copy);
+  }).catch(()=>{});
+  await writes;
+ }
+ return response;
+}
