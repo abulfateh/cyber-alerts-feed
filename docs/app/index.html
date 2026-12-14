@@ -182,8 +182,97 @@ a,summary{color:var(--brand)}
 .row-identity .entity-mark.has-logo{width:3.125rem}
 @media(max-width:640px){.dispatch{grid-template-columns:47px minmax(0,1fr) auto}}
 .row>.list-assessment{margin:0;padding:0 .8rem .7rem calc(.8rem + 3px)}
+/* Shared visual system */
+:root,:root[data-theme=light]{--paper:#f5f7fb;--ink:#14213a;--secondary:#52637b;--muted:var(--secondary);--brand:#1755ba;--brand-soft:#e6efff;--surface:#fff;--surface-soft:#eef3fa;--line:#dce3ed;--control:#95a6be;--focus:#1766e7;--alert:#ae313c;--caution:#884d06}
+:root[data-theme=dark]{--paper:#0c1320;--ink:#eff5ff;--secondary:#b0bfd4;--muted:var(--secondary);--brand:#95c3ff;--brand-soft:#1b3454;--surface:#131f31;--surface-soft:#1b293f;--line:#2c3d56;--control:#637c9b;--focus:#8acbff;--alert:#ff9c9c;--caution:#ffd293}
+:root,:root[data-theme]{--white:var(--surface);--teal:var(--brand)}
+main{max-width:1380px;padding-inline:clamp(16px,4vw,58px)}
+header{padding:13px 0}.identity-mark{color:white;background:linear-gradient(140deg,#347cf1,#1547ad);box-shadow:0 3px 9px #1259ce22}
+.identity h1{font-size:1.2rem}.nav-options button,#themeToggle{border-radius:10px;font-weight:560}
+html .nav-options button[aria-current=page],html[data-theme] .nav-options button[aria-current=page]{background:var(--brand-soft);color:var(--brand);border-color:transparent}
+.utility-strip{padding:5px 0;align-items:center}.utility-strip button,.block-head button{background:transparent;color:var(--brand);font-size:.88rem;font-weight:650;border:0}
+#feedStatus:not([data-stale])::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:#11a17a}
+.issue{padding:4px 0 18px;align-items:center}.issue time{border:0}
+.issue h2,.page-title,#focusReading h2,.reader h2,.block-head h3{font:720 clamp(1.55rem,2.3vw,2rem)/1.2 system-ui,sans-serif;letter-spacing:-.036em;margin:0}
+.page-title{margin:5px 0 20px}.block-head h3{font-size:1.18rem;letter-spacing:-.022em}
+.leading,html[data-theme=dark] .leading{background:linear-gradient(115deg,#101f40,#143965);border:1px solid #28476f;grid-template-columns:1fr 1fr;min-height:0;border-radius:18px;color:#fff}
+.leading-copy{padding:28px 32px;position:relative;isolation:isolate;overflow:hidden}
+.leading-copy::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 87% 22%,#69c7ff 2px,#389cff55 4px,transparent 14px),radial-gradient(circle at 92% 70%,#69c7ff 2px,transparent 4px),repeating-radial-gradient(circle at 100% 45%,transparent 0 28px,#8ccaff35 29px,transparent 30px);mask-image:linear-gradient(90deg,transparent 40%,black)}
+.leading h3{font:680 clamp(1.28rem,2vw,1.75rem)/1.25 system-ui,sans-serif;letter-spacing:-.026em;max-width:90%}
+.leading .eyebrow{font-size:.74rem;letter-spacing:.09em;color:#a9d7ff;margin:0 0 12px}
+.leading-copy .eyebrow::before{content:"";display:inline-block;background:#ffb57a;width:8px;height:8px;border-radius:50%;margin-right:9px}
+.leading-copy p.lead-meta{font: .85rem/1.5 ui-monospace,monospace;color:#cbddfb;margin:12px 0;overflow-wrap:anywhere}
+.leading-copy button{min-height:44px;background:#fff;color:#163866;border:0;font-weight:650;font-size:.91rem;border-radius:9px}.leading-copy button:hover{background:#def0ff}
+.leading .signal-key,html[data-theme=dark] .signal-key{min-width:0;background:#061a352e;border-color:#ffffff2b;padding:26px 30px}
+.signal-key p:not(.eyebrow){font-size:.96rem;line-height:1.55;color:#f3f7ff;margin:0;overflow-wrap:anywhere}
+.signal-key small{display:block;color:#bbd4f5;margin-top:16px;font-size:.8rem}
+.brief-list{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:22px;margin-top:23px;align-items:start}
+.brief-list>section,.feed{background:var(--surface);border:1px solid var(--line);border-radius:16px;min-width:0;box-shadow:0 3px 12px #0c213604}
+.block-head,.desk-bar{border:0;border-bottom:1px solid var(--line);padding:12px 20px;align-items:center}.legend{color:var(--secondary);font-size:.78rem}
+.dispatch{padding:18px 20px;grid-template-columns:44px minmax(0,1fr) auto;gap:12px}
+.dispatch:last-child,.row:last-child{border-bottom:0}
+.dispatch button,.row-title{font-size:.98rem;font-weight:660;line-height:1.4;letter-spacing:-.012em}
+.dispatch button:hover:not([disabled]){color:var(--brand);box-shadow:none}
+.dispatch .entity-mark,.row-identity .entity-mark,.row-identity .entity-mark.has-logo{height:42px;width:44px;border-radius:10px;font:700 .8rem system-ui;color:var(--brand)}
+.ms-symbol{width:21px;height:21px;background:linear-gradient(#f25022 0 0) left top,linear-gradient(#7fba00 0 0) right top,linear-gradient(#00a4ef 0 0) left bottom,linear-gradient(#ffb900 0 0) right bottom;background-repeat:no-repeat;background-size:10px 10px}
+.entity-mark:has(.ms-symbol){background:white}
+.list-assessment>dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:11px 15px}
+.list-assessment .list-metric{display:block;padding:0;background:none;border:none}
+.list-metric>dt{font-size:.77rem;font-weight:450;color:var(--secondary);margin-bottom:4px}
+.list-metric>dd{font-size:.85rem;font-weight:620;line-height:1.3}
+.list-metric[data-signal=confirmed_in_the_wild] dd{color:var(--alert)}
+.list-metric:is([data-signal=public_poc],[data-signal=trending]) dd,.report-note{color:var(--caution)}
+.report-note{font-size:.8rem;margin:9px 0 0;font-weight:580}
+.visually-hidden,.controls label[for=search]{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.desk:not(.reading){display:block}.desk:not(.reading) .reader{display:none}.desk.reading #readerBack{display:inline-flex;margin-bottom:16px}
+.row{padding:16px;cursor:pointer}.row-btn,.row-btn[aria-current=true]{padding:0;border:0;min-height:0;background:none}
+.row:has([aria-current=true]),.row:hover,.row:focus-within{background:var(--brand-soft)}
+.row>.list-assessment{padding:12px 0 0}.row-identity{gap:12px}.row-cve{font-size:.79rem}.row-head{font-weight:500}
+.card>.list-assessment{margin:18px 0}.reader .sources a{min-height:44px}.reader h2{font-size:1.45rem}
+#focusReading .card{margin:16px auto}.report-tools{max-width:860px;margin:auto}
+@media(min-width:960px){
+.controls{grid-template-columns:1fr auto;align-items:center}.controls>details,.applied{grid-column:1/-1}
+.desk:not(.reading) .row:has(.list-assessment){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);align-items:center;gap:24px}
+.desk:not(.reading) .row>.list-assessment{padding:0}
+.desk:not(.reading) .list-assessment>dl{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+}
+@media(max-width:1080px){.brief-list{grid-template-columns:1fr}.desk.reading .row dl{grid-template-columns:1fr 1fr}}
+@media(max-width:790px){
+.leading{display:block}.leading-copy,.leading .signal-key,html[data-theme=dark] .signal-key{padding:20px}.signal-key{border:0;border-top:1px solid #ffffff22}
+.dispatch{padding:15px;gap:10px}.dispatch>.list-assessment{grid-column:1/-1;margin:4px 0 0}.block-head,.desk-bar{padding:10px 14px}
+.issue h2{font-size:1.45rem}.issue time{max-width:none;font-size:.77rem}.utility-strip p{font-size:.75rem}.issue{gap:6px}
+.nav-options{width:100%}.nav-options button{flex:1;padding-inline:4px;font-size:.86rem}
+#themeToggle span{display:none}#themeToggle{width:44px;justify-content:center}
+}
+@media(max-width:520px){
+.dispatch{grid-template-columns:44px minmax(0,1fr)}.dispatch time{grid-column:2;grid-row:2;padding:0;margin-top:-6px}.dispatch>.list-assessment{grid-row:3}
+.list-assessment>dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.views{display:flex}.views button{padding-inline:6px;flex:auto;font-size:.81rem}
+.issue time{max-width:10ch}.block-head h3{font-size:1.04rem}.block-head{gap:0}.leading h3{max-width:100%}
+}
+@media(prefers-reduced-motion:no-preference){button,.row{transition:background-color .16s,color .16s}.desk.reading .reader,#reportPage:not([hidden]){animation:openReport .19s ease-out}@keyframes openReport{from{opacity:.45;transform:translateY(5px)}}}
+
+.criteria .criteria-strip{display:grid;align-items:stretch;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:8px}
+.criteria .criteria-tile{width:100%;height:auto;min-height:64px;display:flex;align-items:center;text-align:left;gap:9px;padding:10px 12px;border-radius:10px;border-color:var(--line);background:var(--surface-soft)}
+.criteria-tile>svg{flex:none}.criteria-tile .criterion-state{display:none}
+.metric-caption{min-width:0;overflow-wrap:anywhere;line-height:1.35}.metric-caption small{display:block;font-size:.76rem;color:var(--secondary)}
+.metric-caption strong{font-size:.87rem;color:var(--ink);font-weight:620}
+.criteria .criteria-tile[aria-expanded=true]{background:var(--brand-soft);border-color:var(--brand)}
+[data-theme=dark] .criteria-tile.t-info{color:var(--brand)}
+.desk-bar:has(+ #results:not(:has(.list-assessment))) .legend{display:none}
+#feedStatus[data-stale]{color:var(--caution)}
+@media(max-width:790px){
+header{padding:9px 0 5px;gap:6px}
+.issue{padding:0 0 12px}.issue time{max-width:none}
+.leading-copy,.leading .signal-key,html[data-theme=dark] .signal-key{padding:16px 18px}
+.leading .eyebrow{margin:0 0 7px}.leading-copy p.lead-meta{margin:8px 0;font-size:.78rem}
+.signal-key p:not(.eyebrow){font-size:.91rem;line-height:1.46}.signal-key small{font-size:.74rem;margin-top:10px}
+.brief-list{margin-top:16px}.utility-strip{padding:0}
+.criteria .criteria-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.criteria .criteria-tile>svg{display:none}
+}
+@media(max-width:360px){.issue h2{font-size:1.22rem}.views button{font-size:.77rem;padding-inline:4px}}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.009">
+<meta name="cyber-alerts-release" content="2026.12.14.010">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
@@ -193,21 +282,21 @@ a,summary{color:var(--brand)}
 <body><a class="skip" href="#contentStart">Skip to content</a><main>
 <header>
  <div class="identity"><span class="identity-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.3-2.8 7.8-7 10-4.2-2.2-7-5.7-7-10V6zM8 12h2l1-3 2 6 1-3h2"/></svg></span><div><h1>Cyber Alerts</h1><small>Cybersecurity intelligence</small></div></div>
- <button id="themeToggle" type="button" aria-pressed="false" hidden>
+ <button id="themeToggle" aria-label="Dark mode" type="button" aria-pressed="false" hidden>
 <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 15.5A8.7 8.7 0 0 1 8.5 4 8.7 8.7 0 1 0 20 15.5Z"/></svg>
 <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
 <span>Dark mode</span></button>
 <nav class="nav-options" aria-label="Main navigation"><button id="navBrief" type="button" aria-current="page">Briefing</button><button id="navArchive" type="button">Archive</button><button id="jumpPush" type="button">Notifications</button></nav>
 </header>
-<div class="utility-strip"><p class="muted" id="feedStatus" role="status">Connecting to the GitHub feed…</p><button id="refresh" type="button">Refresh feed</button></div>
+<div class="utility-strip"><p class="muted" id="feedStatus" role="status">Connecting to the GitHub feed…</p><button id="refresh" type="button">Refresh</button></div>
 <div id="contentStart" tabindex="-1"></div>
 <section id="releaseBanner" hidden role="status"><strong>App update available.</strong> <button type="button" id="applyRelease">Update now</button></section>
 <section id="briefPage" aria-labelledby="briefTitle">
- <div class="issue"><div><p class="eyebrow">Cyber Alerts briefing</p><h2 id="briefTitle" tabindex="-1">What matters now</h2></div><time id="issueDate"></time></div>
+ <div class="issue"><div><h2 id="briefTitle" tabindex="-1">Security briefing</h2></div><time id="issueDate"></time></div>
  <div id="lead" class="leading"><div class="leading-copy"><p class="eyebrow">Checking the feed</p><h3>Loading the briefing</h3></div></div>
  <div class="brief-list">
-  <section aria-labelledby="vulnHeading"><div class="block-head"><div><p class="eyebrow">Security advisories</p><h3 id="vulnHeading">Recent vulnerabilities</h3></div><button id="moreVuln" type="button" aria-label="See all vulnerabilities">See all</button></div><div id="briefVuln"></div></section>
-  <section aria-labelledby="newsHeading"><div class="block-head"><div><p class="eyebrow">Security developments</p><h3 id="newsHeading">Recent news</h3></div><button id="moreNews" type="button" aria-label="See all news">See all</button></div><div id="briefNews"></div></section>
+  <section aria-labelledby="vulnHeading"><div class="block-head"><div><h3 id="vulnHeading">Recent vulnerabilities</h3><small class="legend">— Unknown</small></div><button id="moreVuln" type="button" aria-label="See all vulnerabilities">See all</button></div><div id="briefVuln"></div></section>
+  <section aria-labelledby="newsHeading"><div class="block-head"><div><h3 id="newsHeading">Recent news</h3></div><button id="moreNews" type="button" aria-label="See all news">See all</button></div><div id="briefNews"></div></section>
  </div>
 </section>
 <section id="reportPage" aria-label="Briefing report" hidden><div class="report-tools"><button id="reportBack" type="button">← Back to briefing</button></div><div id="focusReading"></div></section>
@@ -225,7 +314,7 @@ a,summary{color:var(--brand)}
 </section>
 <div class="desk" id="desk">
 <section class="feed" aria-labelledby="feed-heading">
-<div class="desk-bar"><h2 id="feed-heading">Recent reports</h2><p id="resultCount" class="muted" role="status" tabindex="-1">Loading alerts…</p></div>
+<div class="desk-bar"><h2 id="feed-heading">Recent reports</h2><small class="legend">— Unknown</small><p id="resultCount" class="muted" role="status" tabindex="-1">Loading alerts…</p></div>
 <div id="results" aria-label="Alert records" aria-busy="true"></div>
 <div class="pager" id="pager" hidden><button id="more" class="primary" type="button">Show more</button></div>
 </section>
@@ -384,7 +473,7 @@ function populateFilters() {
  }
 }
 function setTab(value){
- active=value;
+ active=value;reading=false;selection='';
  for(const b of tabs)b.setAttribute('aria-pressed',String(b.dataset.tab===value));
  el('filtersPanel').hidden=active==='news';
  resetResults();
@@ -442,6 +531,7 @@ function criteria(entry,scope=''){
   button.type='button';button.setAttribute('aria-label',name+': '+actual);
   button.setAttribute('aria-controls',panel.id);button.setAttribute('aria-expanded','false');
   const mark=text('span','','criterion-state');mark.setAttribute('aria-hidden','true');mark.append(icon(state));button.append(icon(main),mark);
+  const caption=text('span','','metric-caption');caption.append(text('small',listNames[key]),text('strong',actual));button.append(caption);
   button.addEventListener('click',()=>{
    const close=selected===button;
    selected?.setAttribute('aria-expanded','false');
@@ -514,6 +604,9 @@ function paintEntityMark(mark,record,entry,kind){
  else{mark.removeAttribute('role');mark.removeAttribute('aria-label');mark.removeAttribute('title');mark.setAttribute('aria-hidden','true');}
  const fallback=()=>{
   mark.classList.remove('has-logo');mark.replaceChildren();
+  if(/^microsoft$/i.test(name)){
+   const symbol=text('span','','ms-symbol');symbol.setAttribute('aria-hidden','true');mark.append(symbol);return;
+  }
   if(name)mark.textContent=(name.match(/[\p{L}\p{N}]+/gu)||[]).slice(0,2).map((part,_,all)=>all.length===1?[...part].slice(0,2).join(''):[...part][0]).join('').toUpperCase();
   if(!mark.textContent)mark.append(icon(kind==='vulnerability'?'shield':'newspaper'));
  };
@@ -568,11 +661,17 @@ function listAssessment(record,[entry,scope]){
  for(const key of keys){
   const raw=values(entry,key);
   const group=text('div','','list-metric'+(raw.every(v=>!known(v))?' is-unknown':''));
-  const term=text('dt',listNames[key]);term.prepend(icon(taxonomy[key][0]));
-  group.append(term,text('dd',raw.map(v=>label(key,v)).join(', ')));
+  const term=text('dt',listNames[key]);
+  const short={confirmed_in_the_wild:'Confirmed',demonstrated_not_confirmed_in_the_wild:'Demo only · unconfirmed',usually_internet_facing:'Internet-facing',usually_internal:'Internal',default:'Default affected',non_default_required:'Non-default required',normal:'Normal',low:'Low',public_poc:'Published'};
+  group.dataset.signal=raw[0];
+  const value=text('dd',raw.map(v=>!known(v)?'—':key==='vendor'?v:short[v]||label(key,v)).join(', '));
+  value.title=raw.map(v=>label(key,v)).join(', ');
+  if(raw.every(v=>!known(v)))value.append(text('span','Unknown','visually-hidden'));
+  group.append(term,value);
   metrics.append(group);
  }
  block.append(metrics);
+ if(reportNote(record,entry))block.append(text('p','Exploitation report · status unconfirmed','report-note'));
  if(scope)block.append(text('p',scope,'criteria-note'));
  return block;
 }
@@ -606,7 +705,12 @@ function card(record,filters={}) {
  const updates=arr(record.events);
  const latest=updates.at(-1);
  wrapper.append(tags,text('h2',title),text('p','Last report: '+date(record.updated_at||record.first_reported_at),'muted'));
- if(vulnerable)wrapper.append(criteria(...displayAssessment(record,latest,filters)));
+ if(vulnerable){
+  const assessment=displayAssessment(record,latest,filters);
+
+  wrapper.append(criteria(...assessment));
+  if(reportNote(record,assessment[0]))wrapper.append(text('p','Exploitation report · status unconfirmed','report-note'));
+ }
  if(latest?.summary)wrapper.append(text('p',clean(latest.summary)));
  else if(record.summary)wrapper.append(text('p',clean(record.summary)));
  if(clean(latest?.recommended_action)){
@@ -649,6 +753,10 @@ function activeFilters(f){
   chips.append(b);
  }
 }
+function reportNote(r,entry){
+ // Keep the structured assessment intact. Qualify report titles separately.
+ return values(entry,'exploitability_status')[0]==='unknown' && /exploitation report/i.test(clean(r.title));
+}
 function row(r,filters){
  const key=recordKey(r), node=text('article','','row'), b=text('button','','row-btn');
  b.type='button';b.setAttribute('aria-controls','reader');b.dataset.key=key;
@@ -664,6 +772,7 @@ function row(r,filters){
  b.addEventListener('click',()=>{reopenHistory=false;selection=key;reading=true;renderReader(true);saveWorkspace();});
  node.append(b);
  if(isVuln)node.append(listAssessment(r,classification));
+ node.addEventListener('click',e=>{if(!b.contains(e.target)&&!window.getSelection()?.toString())b.click();});
  return node;
 }
 function renderReader(focus=false){
@@ -671,18 +780,25 @@ function renderReader(focus=false){
  if(!hit){selection='';reading=false;}
  el('desk').classList.toggle('reading',!!hit&&reading);
  for(const b of el('results').querySelectorAll('button[data-key]'))b.setAttribute('aria-current',String(b.dataset.key===selection));
- if(!hit){area.replaceChildren(text('p','Evidence and history','eyebrow reader-label'),text('h2','Select an alert'),text('p','Read the report, check its evidence and open the original sources.','muted'));return;}
+ if(!hit||!reading){area.replaceChildren(text('p','Evidence and history','eyebrow reader-label'),text('h2','Select an alert'),text('p','Read the report, check its evidence and open the original sources.','muted'));return;}
  const view=card(hit,active==='news'?{}:selectsValue());
  view.prepend(text('p','Evidence and history','eyebrow reader-label'));
  const title=view.querySelector('h2');title.tabIndex=-1;
  area.replaceChildren(view);
- if(focus){el('reader').scrollTop=0;title.focus({preventScroll:true});if(media.matches)el('reader').scrollIntoView({block:'start'});}
+ if(focus){
+  el('reader').scrollTop=0;title.focus({preventScroll:true});
+  if(media.matches)el('reader').scrollIntoView({block:'start'});
+  else {
+   const selected=el('results').querySelector('[aria-current=true]');
+   selected?.scrollIntoView({block:'nearest'});
+  }
+ }
 }
 function goBack(){
  const old=selection;reading=false;
  el('desk').classList.remove('reading');
  const button=[...el('results').querySelectorAll('button[data-key]')].find(b=>b.dataset.key===old);
- (button||el('resultCount')).focus();saveWorkspace();
+ (button||el('resultCount')).focus();button?.scrollIntoView({block:'nearest'});saveWorkspace();
 }
 function draw(){
  const words=el('search').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -703,7 +819,7 @@ function draw(){
  el('results').replaceChildren(frag);el('pager').hidden=list.length<=cap;
  renderReader();saveWorkspace();
 }
-function resetResults(){clearTimeout(timer);cap=24;draw();}
+function resetResults(){reading=false;clearTimeout(timer);cap=24;draw();}
 const shortDate=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'Asia/Bahrain'});
 let briefReturn=null;
 function navigate(page,focus=true){
@@ -756,13 +872,16 @@ function renderBrief(sample){
   values(a,'exploitability_status').includes('confirmed_in_the_wild')&&values(a,'typical_exposure').includes('usually_internet_facing'));});
  const latest=recent||vulns[0];
  if(latest){
-  intro.append(text('p',sample?'Offline sample':recent?'In focus · confirmed exploitation':'In focus · latest vulnerability','eyebrow'),text('h3',clean(latest.title)||clean(latest.product)||'Vulnerability report'));
+  intro.append(text('p',sample?'Offline sample':recent?'Confirmed exploitation':'In focus · latest vulnerability','eyebrow'),text('h3',clean(latest.product)||clean(latest.title)||'Vulnerability report'));
   const ev=arr(latest.events).at(-1);
   const summary=clean(ev?.recommended_action)||clean(ev?.summary)||clean(latest.summary);
-  if(summary)intro.append(text('p',summary.length>205?summary.slice(0,202).replace(/\s+\S*$/,'')+'…':summary));
+  const meta=[...arr(latest.cves).slice(0,2),...(arr(latest.cves).length>2?['+'+(latest.cves.length-2)]:[]),date(latest.updated_at||latest.first_reported_at)].join('  ·  ');
+  intro.append(text('p',meta,'lead-meta'));
+  side.append(text('p',clean(ev?.recommended_action)?'Recommended action':'Report summary','eyebrow'),text('p',summary||'Open the report for available evidence.'));
   const b=briefingAction('Read the report →',latest,recent?{exploitability_status:['confirmed_in_the_wild'],typical_exposure:['usually_internet_facing']}:{});intro.append(b);
  }else intro.append(text('p',sample?'Offline sample':'Vulnerability watch','eyebrow'),text('h3','No vulnerability reports yet'),text('p','Check the news below or refresh the feed.'));
- side.append(icon(recent?'shield':'pulse'),text('p','Why this is here','eyebrow'),text('h4',recent?'Priority signal in the feed':'Latest available report'),text('p',sample?'This view is based on a saved sample, not current coverage.':recent?'The archive records confirmed exploitation and a typically internet-facing interface in the same assessment. Report updated in the past 72 hours.':'No report updated in the past 72 hours matched both confirmed exploitation and typical internet exposure in the archive. This is not an all-clear.'));
+ if(!latest)side.hidden=true;
+ else side.append(text('small',sample?'Saved sample · offline':recent?'Usually internet-facing  ·  Report updated within 72h':'Latest available vulnerability. No recent match for both priority criteria.'));
  lead.replaceChildren(intro,side);
  dispatches('briefVuln',vulns.filter(r=>r!==latest),'vulnerability');dispatches('briefNews',news,'news');
 }
@@ -780,12 +899,12 @@ async function refresh(){
   searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary])].map(clean).join(' ').toLowerCase()]));
   reopenHistory=reopenHistory||!!el('reading').querySelector('details[open]');ready=true;populateFilters();draw();renderBrief(data.preview_snapshot===true);
   const span=data.coverage?.first_included_at&&data.coverage?.last_included_at?' · '+date(data.coverage.first_included_at)+' to '+date(data.coverage.last_included_at):'';
-  el('feedStatus').textContent=(data.test_mode?'Test mode':'GitHub feed loaded')+span;
+  el('feedStatus').textContent=(data.test_mode?'Test mode':'Feed loaded')+span;
  }catch(error){
   el('feedStatus').setAttribute('data-stale','');
-  el('feedStatus').textContent=ready?'Refresh failed. Showing previously loaded records.':'Could not load the GitHub feed. Check your connection, then tap Refresh feed.';
+  el('feedStatus').textContent=ready?'Refresh failed. Showing previously loaded records.':'Could not load the GitHub feed. Check your connection, then tap Refresh.';
   if(!ready){
-   el('lead').replaceChildren();const wrap=text('div','','leading-copy');wrap.append(text('p','Feed unavailable','eyebrow'),text('h3','The briefing did not load'),text('p','Use Refresh feed to try again.'));el('lead').append(wrap);
+   el('lead').replaceChildren();const wrap=text('div','','leading-copy');wrap.append(text('p','Feed unavailable','eyebrow'),text('h3','The briefing did not load'),text('p','Use Refresh to try again.'));el('lead').append(wrap);
    const notice=text('section','','empty'), retry=text('button','Retry loading alerts');
    notice.append(text('h3','The archive did not load'),text('p','Check your connection and try again. Your notification settings are unchanged.','muted'),retry);
    retry.type='button';retry.addEventListener('click',()=>{retry.disabled=true;void refresh().then(()=>el('resultCount').focus());});
@@ -797,7 +916,7 @@ makeFilters();restoreWorkspace();
 for(const b of tabs)b.setAttribute('aria-pressed',String(b.dataset.tab===active));
 el('filtersPanel').hidden=active==='news';
 el('readerBack').addEventListener('click',goBack);
-el('reader').addEventListener('keydown',e=>{if(e.key==='Escape'&&media.matches&&reading&&!e.defaultPrevented){e.preventDefault();goBack();}});
+el('reader').addEventListener('keydown',e=>{if(e.key==='Escape'&&reading&&!e.defaultPrevented){e.preventDefault();goBack();}});
 el('jumpPush').addEventListener('click',()=>{navigate('settings');el('pushSettings').open=true;});
 el('navBrief').addEventListener('click',()=>navigate('brief'));
 el('navArchive').addEventListener('click',()=>navigate('archive'));
