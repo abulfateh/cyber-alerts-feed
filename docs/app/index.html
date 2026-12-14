@@ -357,8 +357,29 @@ html:not(.with-labels) .repeated-scope{display:none}
 .dispatch .signal-caption small{margin-top:0}
 @media(min-width:791px){.desk.reading .row .row-head{margin-left:0}}
 @media(max-width:365px){.desk-bar .label-toggle{margin-left:auto;margin-right:0}}
+.kev{font-size:.83rem;line-height:1.45;min-width:0;overflow-wrap:anywhere;color:var(--ink)}
+.kev>summary,.kev>h3{display:flex;align-items:center;gap:7px;min-height:44px;list-style:none;color:var(--secondary);font-size:.82rem;margin:0;flex-wrap:wrap}
+.kev>summary::-webkit-details-marker{display:none}
+.kev>summary:after{content:'';width:6px;height:6px;transform:rotate(45deg);border:solid currentColor;border-width:0 1.6px 1.6px 0;margin:-4px 4px 0}
+.kev[open]>summary:after{transform:rotate(225deg);margin-top:4px}
+.kev svg{width:19px;height:19px;flex:none}
+.kev.listed>summary,.kev.listed>h3{color:var(--alert)}
+.kev-duration{border-radius:7px;padding:2px 8px;background:var(--surface-soft);color:var(--ink);font-weight:680}
+.kev-body,.kev-line{display:grid;gap:5px}
+.kev-body{background:var(--surface-soft);padding:12px;border-radius:10px;margin-bottom:6px}
+.kev-body small,.dispatch .kev-body small{font-size:.76rem;color:var(--secondary)}
+.kev-line{padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.kev-line strong,.kev-due{color:var(--ink);font-weight:700}
+.kev-body a{display:inline-flex;min-height:36px;align-items:center;width:fit-content}
+#kevFilter{max-width:340px}
+.kev-options{margin:12px 0}
+.kev-options small{display:block;color:var(--secondary);margin-top:4px}
+.leading-copy .kev{color:var(--ink)}
+.leading-copy .kev>summary{color:#ffd9b0}
+.leading-copy .kev-duration{background:#ffffff21;color:white}
+.card .kev>h3{font-size:1rem}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.015">
+<meta name="cyber-alerts-release" content="2026.12.14.016">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -396,7 +417,7 @@ html:not(.with-labels) .repeated-scope{display:none}
 <button type="button" data-tab="news" aria-pressed="false">News</button>
 </div>
 
-<details id="filtersPanel"><summary id="filterSummary">Vulnerability filters</summary><p class="muted">Choose multiple values in any filter. Each filter must match the same affected component. Exposure means typical use, not whether a specific system is reachable. Unknown means the archive does not establish a value. News is not affected.</p><fieldset aria-label="Vulnerability filters" id="filterFields"></fieldset><button id="reset" type="button">Reset filters</button></details>
+<details id="filtersPanel"><summary id="filterSummary">Vulnerability filters</summary><p class="muted">Choose multiple values in any filter. Each filter must match the same affected component. Exposure means typical use, not whether a specific system is reachable. Unknown means the archive does not establish a value. News is not affected.</p><fieldset aria-label="Vulnerability filters" id="filterFields"></fieldset><div class="kev-options"><label for="kevFilter">CISA KEV</label><select id="kevFilter"><option value="">Any</option><option value="listed">Listed · at least one CVE</option><option value="absent">Not listed</option><option value="unknown">Unknown / no CVE</option></select><small>Checks the whole report. Archive only, independent of notification filters.</small></div><button id="reset" type="button">Reset filters</button></details>
 <div class="applied" id="applied" aria-label="Active filters" hidden></div>
 </section>
 <div class="desk" id="desk">
@@ -458,14 +479,106 @@ const tabs=[...document.querySelectorAll('[data-tab]')];
 let records=[], ready=false, active='all', cap=24, pending=false, searchCache=new Map();
 let selection='',reading=false,lastDrawn=[],timer=0,reopenHistory=false;
 const media=matchMedia('(max-width:790px)');
+// KEV membership is per CVE, independent of the feed's exploitation rating.
+const kevSource='https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json';
+const kevPage='https://www.cisa.gov/known-exploited-vulnerabilities-catalog';
+const kevDay=86400000;
+const kevClock=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Bahrain',year:'numeric',month:'2-digit',day:'2-digit'});
+const kevDate=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:'numeric'});
+function dayNumber(value){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(value))return null;
+ const t=Date.parse(value+'T00:00:00Z');
+ return Number.isFinite(t)&&new Date(t).toISOString().slice(0,10)===value?t/kevDay:null;
+}
+function kevIds(record){
+ return [...new Set(arr(record.cves).map(v=>clean(v).toUpperCase()).filter(v=>/^CVE-\d{4}-\d{4,}$/.test(v)))];
+}
+function parseKev(data){
+ const entries=arr(data?.vulnerabilities);
+ if(!entries.length||entries.length!==data.count||!clean(data.catalogVersion)||!Number.isFinite(Date.parse(data.dateReleased)))throw Error('Invalid catalog');
+ const map=new Map();
+ for(const v of entries){
+  const id=clean(v.cveID).toUpperCase();
+  if(!/^CVE-\d{4}-\d{4,}$/.test(id)||map.has(id))throw Error('Invalid CVE');
+  const added=dayNumber(v.dateAdded),due=dayNumber(v.dueDate);
+  const days=added!==null&&due!==null&&due>=added?due-added:null;
+  map.set(id,{id,added,due,days,action:clean(v.requiredAction)});
+ }
+ return {map,version:data.catalogVersion};
+}
+let kev=null;
+async function fetchKev(){
+ try{
+  const response=await fetch(kevSource,{cache:'no-cache',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(9000)});
+  if(response.ok)return parseKev(await response.json());
+ }catch{}
+ return null;
+}
+function kevStatus(r){
+ const ids=kevIds(r);
+ const hits=ids.map(id=>kev?.map.get(id)).filter(Boolean).sort((a,b)=>(a.due??Infinity)-(b.due??Infinity));
+ const status=hits.length?'listed':!kev||!ids.length||ids.length!==arr(r.cves).length?'unknown':'absent';
+ return {ids,hits,status};
+}
+function relativeDue(due,today){
+ if(due===null)return 'Due date unavailable';
+ const n=due-today;
+ if(!n)return 'Due today';
+ return Math.abs(n)+(Math.abs(n)===1?' day':' days')+(n>0?' left':' past due');
+}
+function kevBlock(record,full=false){
+ const {ids,hits,status}=kevStatus(record);
+ const box=text(full?'section':'details','','kev '+status);
+ const heading=text(full?'h3':'summary','');
+ const amount=hits.length>1||ids.length>1?' '+hits.length+'/'+ids.length:'';
+ const state=hits.length?'KEV'+amount:status==='absent'?'KEV · Not listed':!ids.length?'KEV · No CVE':'KEV · Unknown';
+ heading.append(icon('kev'),text('strong',(full?'CISA ':'')+state));
+ const periods=[...new Set(hits.map(x=>x.days))];
+ if(hits.length){
+  const duration=periods.length>1?'Varies':periods[0]===null?'Unknown':periods[0]===0?'Same day':periods[0]+(periods[0]===1?' day':' days');
+  heading.append(text('span',duration,'kev-duration'));
+  heading.title='CISA action window from catalog entry to due date';
+ }
+ box.append(heading);
+ const body=text('div','','kev-body');
+ if(!ids.length)body.append(text('span','No CVE identifier available.'));
+ else if(!kev)body.append(text('span','Catalog unavailable. Refresh to retry.'));
+ else{
+  for(const hit of hits){
+   const row=text('div','','kev-line');
+   const a=text('a',hit.id+' ↗');a.href=kevPage+'?search_api_fulltext='+encodeURIComponent(hit.id);a.target='_blank';a.rel='noopener noreferrer';
+   row.append(a,text('strong',hit.days===null?'Window unknown':hit.days===0?'Same day':hit.days+(hit.days===1?' day':' days')));
+   const fmt=d=>d===null?'Unknown':kevDate.format(d*kevDay);
+   row.append(text('span','Added '+fmt(hit.added)+' · Due '+fmt(hit.due)));
+   const countdown=text('span','','kev-due');countdown.dataset.day=hit.due??'';
+   countdown.textContent=relativeDue(hit.due,dayNumber(kevClock.format(Date.now())));row.append(countdown);
+   if(full&&hit.action)row.append(text('span',hit.action));
+   body.append(row);
+  }
+  const missing=ids.filter(id=>!kev.map.has(id));
+  if(missing.length)body.append(text('span','Not listed · '+missing.join(', ')));
+  if(hits.length)body.append(text('small','CISA action window for US federal civilian agencies. Days counted by Bahrain date.'));
+ }
+ const link=text('a','CISA KEV ↗'+(kev?' · '+kev.version:''));link.href=kevPage;link.target='_blank';link.rel='noopener noreferrer';
+ body.append(link);box.append(body);
+ return box;
+}
+function syncKevDates(){
+ const today=dayNumber(kevClock.format(Date.now()));
+ document.querySelectorAll('.kev-due').forEach(n=>{n.textContent=relativeDue(n.dataset.day===''?null:Number(n.dataset.day),today);});
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncKevDates();});
+setInterval(syncKevDates,60000);
+
 const viewKey='cyber-alerts:archive-workspace:v1';
 function saveWorkspace(){
- try{sessionStorage.setItem(viewKey,JSON.stringify({active,query:el('search').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
+ try{sessionStorage.setItem(viewKey,JSON.stringify({active,kevFilter:el('kevFilter').value,query:el('search').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
 }
 function restoreWorkspace(){
  try{
   const s=JSON.parse(sessionStorage.getItem(viewKey));
   if(!s)return;
+  if(['listed','absent','unknown'].includes(s.kevFilter))el('kevFilter').value=s.kevFilter;
   if(['all','news','vulnerability'].includes(s.active))active=s.active;
   if(Number.isInteger(s.cap))cap=Math.max(24,Math.min(480,s.cap));
   el('search').value=clean(s.query).slice(0,480);
@@ -575,6 +688,7 @@ function sourceList(src) {
 
 const svgNS='http://www.w3.org/2000/svg';
 const glyphs={
+ kev:'M12 2 3 6v6c0 5 5 8 9 10 4-2 9-5 9-10V6L12 2Zm-4 10 3 3 5-6',
  refresh:'M20 11a8 8 0 0 0-14-4L3 10m0-6v6h6M4 13a8 8 0 0 0 14 4l3-3m0 6v-6h-6',
  bell:'M18 9a6 6 0 0 0-12 0c0 5-2 6-2 8h16c0-2-2-3-2-8M10 21a3 3 0 0 0 4 0',
  arrow:'M4 12h16m-7-7 7 7-7 7',diagonal:'M5 19 19 5M6 5h13v13',
@@ -918,7 +1032,7 @@ function listAssessment(record,[entry,scope]){
   strip.append(button);
  }
  block.addEventListener('keydown',e=>{if(e.key==='Escape'&&activeButton){e.preventDefault();activeButton.focus();close();}});
- block.append(vendor,strip,info);
+ block.append(vendor,strip,info,kevBlock(record));
  if(reportNote(record,entry))block.append(text('p','Exploitation unconfirmed','report-note'));
  if(scope){
   const parts=scope.split(' · ');
@@ -964,7 +1078,7 @@ function card(record,filters={}) {
  if(vulnerable){
   const assessment=displayAssessment(record,latest,filters);
 
-  wrapper.append(criteria(...assessment));
+  wrapper.append(criteria(...assessment),kevBlock(record,true));
   if(reportNote(record,assessment[0]))wrapper.append(text('p','Exploitation report · status unconfirmed','report-note'));
  }
  const summary=clean(latest?.summary)||clean(record.summary);
@@ -998,6 +1112,7 @@ function card(record,filters={}) {
 function matches(r,words,filters){
  if(active!=='all'&&r.type!==active)return false;
  if(!words.every(w=>searchCache.get(r).includes(w)))return false;
+ if(active!=='news'&&el('kevFilter').value&&(r.type!=='vulnerability'||kevStatus(r).status!==el('kevFilter').value))return false;
  const filtersList=Object.entries(filters);
  if(!filtersList.length)return true;
  if(r.type!=='vulnerability')return false;
@@ -1005,7 +1120,13 @@ function matches(r,words,filters){
 }
 function activeFilters(f){
  const chips=el('applied'), chosen=Object.entries(f);
- chips.replaceChildren();chips.hidden=!chosen.length;
+ const select=el('kevFilter');
+ const show=active!=='news'&&select.value;
+ chips.replaceChildren();chips.hidden=!chosen.length&&!show;
+ if(show){
+  const clear=text('button','KEV · '+select.selectedOptions[0].textContent+' ×');
+  clear.type='button';clear.addEventListener('click',()=>{select.value='';resetResults();el('filterSummary').focus();});chips.append(clear);
+ }
  for(const [k,vs] of chosen)for(const v of vs){
   const b=text('button',label(k,v)+' ×');b.type='button';b.setAttribute('aria-label','Remove '+labels[k][0]+': '+label(k,v));
   b.addEventListener('click',()=>{controls[k].chosen.delete(v);populateFilters();resetResults();sendFilterChange();el('filterSummary').focus();});
@@ -1064,7 +1185,7 @@ function goBack(){
 function draw(){
  const words=el('search').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
  const f=active==='news'?{}:selectsValue();const nf=Object.values(f).reduce((n,v)=>n+v.length,0);
- updateFilterSummary(nf);
+ updateFilterSummary(nf+Number(active!=='news'&&!!el('kevFilter').value));
  activeFilters(f);el('clearSearch').hidden=!el('search').value;
  if(!ready)return;
  const list=records.filter(x=>matches(x,words,f));
@@ -1139,6 +1260,7 @@ function renderBrief(sample){
   const summary=clean(ev?.recommended_action)||clean(ev?.summary)||clean(latest.summary);
   const meta=[...arr(latest.cves).slice(0,2),...(arr(latest.cves).length>2?['+'+(latest.cves.length-2)]:[]),date(latest.updated_at||latest.first_reported_at)].join('  ·  ');
   intro.append(text('p',meta,'lead-meta'));
+  if(kevStatus(latest).hits.length)intro.append(kevBlock(latest));
   side.append(text('p',clean(ev?.recommended_action)?'Action':'Summary','eyebrow'),text('p',summary||'Open the report for available evidence.'));
   const b=briefingAction('View report',latest,recent?{exploitability_status:['confirmed_in_the_wild'],typical_exposure:['usually_internet_facing']}:{});b.append(icon('diagonal'));intro.append(b);
  }else intro.append(text('p',sample?'Offline sample':'Vulnerability watch','eyebrow'),text('h3','No vulnerability reports yet'),text('p','Check the news below or refresh the feed.'));
@@ -1153,10 +1275,12 @@ async function refresh(){
  if(pending)return;pending=true;el('refresh').disabled=true;el('results').setAttribute('aria-busy','true');
  el('feedStatus').removeAttribute('data-stale');el('feedStatus').textContent=ready?'Refreshing the GitHub feed…':'Connecting to the GitHub feed…';
  try {
+  const kevRequest=fetchKev();
   const response=await fetch(source,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(20000)});
   if(!response.ok)throw new Error('Feed unavailable: '+response.status);
   const data=await response.json();
   if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
+  kev=await kevRequest;
   records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type)).sort((a,b)=>clean(b.updated_at).localeCompare(clean(a.updated_at)));
   searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary])].map(clean).join(' ').toLowerCase()]));
   reopenHistory=reopenHistory||!!el('reading').querySelector('details[open]:not(.latest-sources)');ready=true;populateFilters();draw();renderBrief(data.preview_snapshot===true);
@@ -1192,7 +1316,10 @@ el('clearSearch').addEventListener('click',()=>{el('search').value='';resetResul
 window.addEventListener('pagehide',saveWorkspace);
 tabs.forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
 el('search').addEventListener('input',()=>{el('clearSearch').hidden=!el('search').value;clearTimeout(timer);timer=setTimeout(resetResults,125);});
-el('reset').addEventListener('click',()=>{for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
+el('kevFilter').addEventListener('change',()=>{
+ if(active==='all'&&el('kevFilter').value)setTab('vulnerability');else resetResults();
+});
+el('reset').addEventListener('click',()=>{el('kevFilter').value='';for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
 el('refresh').addEventListener('click',refresh);
 el('more').addEventListener('click',()=>{const prior=cap;cap+=24;draw();const next=el('results').children[prior];if(next){next.querySelector('button')?.focus();}});
 refresh();
