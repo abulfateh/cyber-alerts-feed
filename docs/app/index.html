@@ -490,9 +490,15 @@ html:not(.with-labels) .repeated-scope{display:none}
 #filterFields .multi-count.selected{color:var(--brand)}
 .targeting-evidence{border-inline-start:3px solid var(--brand);background:var(--surface-soft);padding:10px 12px;margin:12px 0;border-radius:7px;overflow-wrap:anywhere}
 .targeting-evidence h3,.targeting-evidence p{margin:0 0 .35rem}
+html:not(.with-labels) .list-assessment .signal-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;max-width:336px}
+html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;min-width:0}
+.list-assessment .signal-info .kev-body{width:100%;padding:4px 0 0;margin:0;overflow-wrap:anywhere;min-width:0}
+.list-assessment button.kev-window{background:var(--surface-soft);color:var(--alert);border:0;border-radius:8px;min-height:36px;margin:5px 0 0;padding:5px 10px;max-width:100%;font-size:.8rem;font-weight:650;overflow-wrap:anywhere}
+@media(min-width:601px) and (max-width:1040px){#filtersPanel .archive-extra-search{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:365px){html:not(.with-labels) .signal-symbol{transform:scale(.87)}}
 #archiveSectorHint{display:block;margin-top:4px;font-size:.8rem}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.024">
+<meta name="cyber-alerts-release" content="2026.12.14.025">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -534,7 +540,7 @@ html:not(.with-labels) .repeated-scope{display:none}
 <section id="filtersPanel" aria-label="Archive filters" hidden>
 <div class="filter-heading"><strong>Alert details</strong><button id="reset" type="button">Reset filters</button></div>
 <div class="archive-extra-search">
- <div><label for="archiveSector">Targeted sector</label><select id="archiveSector" aria-describedby="archiveSectorHint"><option value="">Any targeted sector</option><option value="status:reported">Any reported sector</option><option value="status:unknown">Unknown after review</option><option value="status:unreviewed">Not yet reviewed</option><option value="status:not_applicable">Not applicable</option></select><small id="archiveSectorHint" class="muted">Source-reported targeting, not impact or audience.</small></div>
+ <div><label for="archiveSector">Target sector</label><select id="archiveSector" aria-describedby="archiveSectorHint"><option value="">Any target sector</option><option value="status:reported">Any reported sector</option><option value="status:unknown">Unknown after review</option><option value="status:unreviewed">Not yet reviewed</option><option value="status:not_applicable">Not applicable</option></select><small id="archiveSectorHint" class="muted">Source-reported targeting, not impact or audience.</small></div>
  <div><label for="archiveAudience">Target audience</label><input type="search" id="archiveAudience" placeholder="e.g. developers, customers" autocomplete="off"></div>
  <div><label for="archiveSeverity">Severity</label><select id="archiveSeverity"><option value="">Any severity</option><option value="critical">Critical</option><option value="high">High</option><option value="important">Important (vendor rating)</option><option value="medium">Medium</option><option value="moderate">Moderate (vendor rating)</option><option value="low">Low</option><option value="informational">Informational</option><option value="sev-1">SEV-1 (incident rating)</option><option value="unrated">Not rated / not recorded</option><option value="other">Other recorded rating</option></select></div><div class="kev-options"><label for="kevFilter">CISA KEV</label><select id="kevFilter"><option value="">Any</option><option value="listed">Listed · at least one CVE</option><option value="absent">Not listed</option><option value="unknown">Unknown / no CVE</option></select></div>
 </div>
@@ -581,7 +587,7 @@ html:not(.with-labels) .repeated-scope{display:none}
        <details id="pickArchive"><summary>Choose from Archive</summary>
 <p id="pickHelp" class="muted"></p><div id="pickList"></div>
        <button type="button" id="pushImport">Use selected filters</button></details><div id="pushCustomFields"></div>
-       <p class="muted push-import-note">Archive only · Keywords, target audience, severity and CISA KEV.</p>
+       <p class="muted push-import-note">Archive only · Keywords, target audience, target sector, severity and CISA KEV.</p>
       </div>
      </div>
      <div class="push-block">
@@ -691,7 +697,7 @@ function kevBlock(record,full=false){
  const heading=text(full?'h3':'summary','');
  const amount=hits.length>1||ids.length>1?' '+hits.length+'/'+ids.length:'';
  const state=hits.length?'KEV'+amount:status==='absent'?'KEV · Not listed':!ids.length?'KEV · No CVE':'KEV · Unknown';
- heading.append(icon('kev'),text('strong',(full?'CISA ':'')+state));
+ heading.append(icon('kev'),text('strong','CISA '+state));
  const periods=[...new Set(hits.map(x=>x.days))];
  if(hits.length){
   const duration=periods.length>1?'Varies':periods[0]===null?'Unknown':periods[0]===0?'Same day':periods[0]+(periods[0]===1?' day':' days');
@@ -763,7 +769,7 @@ function populateSectorOptions(records){
 }
 function targetingBlock(info){
  const block=text('section','','targeting-evidence');
- block.append(text('h3','Targeted sector'),text('p',targetingLabel(info)));
+ block.append(text('h3','Target sector'),text('p',targetingLabel(info)));
  if(info.reason)block.append(text('p',info.reason,'muted'));
  const links=sourceList(info.sources);if(links.children.length)block.append(links);
  return block;
@@ -958,7 +964,7 @@ function sourceList(src) {
 
 const svgNS='http://www.w3.org/2000/svg';
 const glyphs={
- kev:'M12 2 3 6v6c0 5 5 8 9 10 4-2 9-5 9-10V6L12 2Zm-4 10 3 3 5-6',
+ kev:'M12 2 3 6v6c0 5 5 8 9 10 4-2 9-5 9-10V6L12 2Z',
  refresh:'M20 11a8 8 0 0 0-14-4L3 10m0-6v6h6M4 13a8 8 0 0 0 14 4l3-3m0 6v-6h-6',
  bell:'M18 9a6 6 0 0 0-12 0c0 5-2 6-2 8h16c0-2-2-3-2-8M10 21a3 3 0 0 0 4 0',
  arrow:'M4 12h16m-7-7 7 7-7 7',diagonal:'M5 19 19 5M6 5h13v13',
@@ -1304,7 +1310,32 @@ function listAssessment(record,[entry,scope]){
   strip.append(button);
  }
  block.addEventListener('keydown',e=>{if(e.key==='Escape'&&activeButton){e.preventDefault();activeButton.focus();close();}});
- block.append(vendor,strip,info,kevBlock(record));
+ const details=kevBlock(record),{status,hits,ids}=kevStatus(record);
+ const listed=hits.length>0,absent=status==='absent';
+ const duration=details.querySelector('.kev-duration')?.textContent;
+ const value=listed?(ids.length>1?hits.length+'/'+ids.length+' listed':'Listed')+' · '+duration:absent?'Not listed':ids.length?'Unknown':'No CVE';
+ const shield=text('button','','signal tone-'+(listed?'confirmed':absent?'info':'unknown'));
+ shield.type='button';shield.title='CISA KEV · '+value;
+ shield.setAttribute('aria-label','CISA KEV: '+value);shield.setAttribute('aria-expanded','false');shield.setAttribute('aria-controls',info.id);
+ const symbol=text('span','','signal-symbol'),badge=text('span','','signal-badge');
+ badge.append(icon(listed?'alert':absent?'dash':'question'));symbol.append(icon('kev'),badge);
+ const cap=text('span','','signal-caption');cap.append(text('small','CISA KEV'),text('strong',value));
+ shield.append(symbol,cap);strip.append(shield);
+ const body=details.querySelector('.kev-body');
+ const toggle=()=>{
+  const same=activeButton===shield;close();if(same)return;
+  activeButton=shield;shield.setAttribute('aria-expanded','true');
+  info.replaceChildren(text('strong','CISA KEV'),text('span',value),body);info.hidden=false;
+ };
+ shield.onclick=toggle;
+ block.append(vendor,strip);
+ if(listed){
+  const windowLabel=text('button','CISA KEV · '+(ids.length>1?hits.length+'/'+ids.length+' listed · ':'')+(duration==='Varies'?'Windows vary':duration==='Unknown'?'Window unknown':duration==='Same day'?'Same day':duration+' allowed'),'kev-window');
+  windowLabel.type='button';windowLabel.setAttribute('aria-controls',info.id);
+  windowLabel.onclick=()=>{shield.focus({preventScroll:true});toggle();};
+  block.append(windowLabel);
+ }
+ block.append(info);
  if(reportNote(record,entry))block.append(text('p','Exploitation unconfirmed','report-note'));
  if(scope){
   const parts=scope.split(' · ');
@@ -1542,7 +1573,7 @@ function activeFilters(f){
  const audience=el('archiveAudience'),severity=el('archiveSeverity'),sector=el('archiveSector');
  const show=active!=='news'&&select.value;
  chips.replaceChildren();chips.hidden=!chosen.length&&!show&&!audience.value.trim()&&!severity.value&&!sector.value;
- for(const [field,name,value] of [[sector,'Targeted sector',sector.value&&sector.selectedOptions[0].textContent],[audience,'Target audience',audience.value.trim()],[severity,'Severity',severity.value&&severity.selectedOptions[0].textContent]]){
+ for(const [field,name,value] of [[sector,'Target sector',sector.value&&sector.selectedOptions[0].textContent],[audience,'Target audience',audience.value.trim()],[severity,'Severity',severity.value&&severity.selectedOptions[0].textContent]]){
   if(!value)continue;
   const clear=text('button',name+' · '+value+' ×');clear.type='button';clear.setAttribute('aria-label','Remove '+name+' filter');
   clear.onclick=()=>{field.value='';resetResults();(el("filtersPanel").hidden?el("filterSummary"):field).focus();};chips.append(clear);
@@ -1621,7 +1652,7 @@ function draw(){
  for(const r of lastDrawn){
   const result=row(r,f), field=archiveSearchData.get(r);
   if(extra.audience.length||extra.severity||extra.sector){
-   const details=[extra.sector&&'Targeted sector: '+targetingLabel(field.targeting),extra.audience.length&&field.audience&&'Audience: '+field.audience,extra.severity&&'Severity: '+(field.severity||'Not recorded')].filter(Boolean);
+   const details=[extra.sector&&'Target sector: '+targetingLabel(field.targeting),extra.audience.length&&field.audience&&'Audience: '+field.audience,extra.severity&&'Severity: '+(field.severity||'Not recorded')].filter(Boolean);
    if(details.length)result.append(text('small',details.join(' · '),'archive-match-meta'));
   }
   frag.append(result);
