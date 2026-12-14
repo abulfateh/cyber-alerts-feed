@@ -17650,13 +17650,13 @@
       "severity": "Critical (Akamai research assessment)",
       "first_reported_at": "2026-12-04T22:19:03.050Z",
       "updated_at": "2026-12-04T22:19:03.050Z",
-      "vendor": null,
-      "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
-      "configuration_required": "unknown",
+      "vendor": "Bito",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "typical_exposure": "usually_internal",
+      "configuration_required": "default",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-ogsqpy",
@@ -17670,19 +17670,107 @@
           "recommended_action": "1. Disable or uninstall the extension until a fix is verified. 2. Follow Akamai’s guidance to request revocation of existing Bito tokens, rotate credentials stored in workspaces opened while the extension was running, and check those workspaces for unauthorized changes.",
           "product": "Bito AI Code Reviews extension for VS Code and Cursor",
           "assessment": {
-            "vendor": null,
+            "vendor": "Bito",
             "product": "Bito AI Code Reviews extension for VS Code and Cursor",
-            "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
-            "configuration_required": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "typical_exposure": "usually_internal",
+            "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
-            "vendor_candidates": []
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
+            "vendor_candidates": [
+              "Bito"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution"
+              ],
+              "notes": "Akamai reproduced the issue in a lab; the affected extension starts a local service automatically. This is a device-local surface; browser permissions can affect reachability. No confirmed real-world attack or separately published PoC package established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution"
+              ],
+              "notes": "Akamai reproduced the issue in a lab; the affected extension starts a local service automatically. This is a device-local surface; browser permissions can affect reachability. No confirmed real-world attack or separately published PoC package established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution"
+              ],
+              "notes": "Akamai reproduced the issue in a lab; the affected extension starts a local service automatically. This is a device-local surface; browser permissions can affect reachability. No confirmed real-world attack or separately published PoC package established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution"
+              ],
+              "notes": "Akamai reproduced the issue in a lab; the affected extension starts a local service automatically. This is a device-local surface; browser permissions can affect reachability. No confirmed real-world attack or separately published PoC package established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
-      "vendors": []
+      "vendors": [
+        "Bito"
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution"
+        ],
+        "notes": "Akamai reproduced the issue in a lab; the affected extension starts a local service automatically. This is a device-local surface; browser permissions can affect reachability. No confirmed real-world attack or separately published PoC package established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution"
+        ],
+        "notes": "Akamai reproduced the issue in a lab; the affected extension starts a local service automatically. This is a device-local surface; browser permissions can affect reachability. No confirmed real-world attack or separately published PoC package established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution"
+        ],
+        "notes": "Akamai reproduced the issue in a lab; the affected extension starts a local service automatically. This is a device-local surface; browser permissions can affect reachability. No confirmed real-world attack or separately published PoC package established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution"
+        ],
+        "notes": "Akamai reproduced the issue in a lab; the affected extension starts a local service automatically. This is a device-local surface; browser permissions can affect reachability. No confirmed real-world attack or separately published PoC package established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution"
+        ],
+        "notes": "Akamai reproduced the issue in a lab; the affected extension starts a local service automatically. This is a device-local surface; browser permissions can affect reachability. No confirmed real-world attack or separately published PoC package established. The original social window remains unresolved.",
+        "field_gaps": [
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-1yaq59n",
@@ -17816,12 +17904,12 @@
       "first_reported_at": "2026-12-04T08:14:58.397Z",
       "updated_at": "2026-12-04T21:28:03.987Z",
       "vendor": "Microsoft",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-i65r63",
@@ -17838,15 +17926,67 @@
           "assessment": {
             "vendor": "Microsoft",
             "product": "Microsoft Azure API Management Classic",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+                "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+              ],
+              "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+                "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+              ],
+              "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+                "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+              ],
+              "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+                "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+              ],
+              "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         },
         {
@@ -17865,21 +18005,143 @@
           "assessment": {
             "vendor": "Microsoft",
             "product": "Microsoft Azure API Management Classic",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+                "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+              ],
+              "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+                "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+              ],
+              "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+                "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+              ],
+              "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+                "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+              ],
+              "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
       "vendors": [
         "Microsoft"
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+          "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+        ],
+        "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+          "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+        ],
+        "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+          "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+        ],
+        "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+          "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+        ],
+        "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+          "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/rotating-credentials-in-azure-api-management/4575478",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934-1"
+        ],
+        "notes": "Microsoft and CISA confirm exploitation; the hosted fix did not invalidate previously exposed credentials. Exact deployment exposure and configuration conditions were sent through Azure Service Health rather than disclosed publicly. The original social window remains unresolved.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "cve-group-1eipcte",
@@ -17894,12 +18156,12 @@
       "first_reported_at": "2026-12-04T21:28:03.794Z",
       "updated_at": "2026-12-04T21:28:03.794Z",
       "vendor": "Ping Identity",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-8ogres",
@@ -17917,21 +18179,272 @@
           "assessment": {
             "vendor": "Ping Identity",
             "product": "Ping Identity PingIDM",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "Ping Identity"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+              ],
+              "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+              ],
+              "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+              ],
+              "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+              ],
+              "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-80325",
+                "product": "PingIDM policy authorization",
+                "vendor": "Ping Identity",
+                "exploitability_status": "confirmed_in_the_wild",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                  ],
+                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                  ],
+                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                  ],
+                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                  ],
+                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-80326",
+                "product": "PingIDM managed-object permissions",
+                "vendor": "Ping Identity",
+                "exploitability_status": "confirmed_in_the_wild",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-80326",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                  ],
+                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                  ],
+                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                  ],
+                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                  ],
+                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              }
             ]
           }
         }
       ],
       "vendors": [
         "Ping Identity"
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+        ],
+        "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+        ],
+        "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+        ],
+        "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+        ],
+        "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+          "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+        ],
+        "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions. The original social window remains unresolved.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-kn4bmj",
@@ -18019,13 +18532,13 @@
       "severity": "High (Google, all three)",
       "first_reported_at": "2026-12-04T17:47:11.657Z",
       "updated_at": "2026-12-04T17:47:11.657Z",
-      "vendor": "Android",
+      "vendor": "Google",
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-1u0h212",
@@ -18042,23 +18555,292 @@
           "recommended_action": "1. Install your manufacturer’s Android security update and verify the Android security update date in Settings is 1 December 2026 or later. Where the update is not offered yet, check the manufacturer’s rollout guidance.",
           "product": "Android 17 QPR2 phones and tablets",
           "assessment": {
-            "vendor": "Android",
+            "vendor": "Google",
             "product": "Android 17 QPR2 phones and tablets",
             "exploitability_status": "unknown",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
-              "Android"
+              "Google"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+              ],
+              "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+              ],
+              "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+              ],
+              "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+              ],
+              "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-59024",
+                "product": "Android 17 QPR2 System",
+                "vendor": "Google",
+                "exploitability_status": "unknown",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-59039",
+                "product": "Android 17 QPR2 System",
+                "vendor": "Google",
+                "exploitability_status": "unknown",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-49928",
+                "product": "Android 17 QPR2 System",
+                "vendor": "Google",
+                "exploitability_status": "unknown",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-49928",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+                  ],
+                  "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              }
             ]
           }
         }
       ],
       "vendors": [
-        "Android"
-      ]
+        "Google"
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+          "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+        ],
+        "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+          "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+        ],
+        "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+          "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+        ],
+        "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+          "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+        ],
+        "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59024",
+          "https://www.cve.org/CVERecord?id=CVE-2026-59039",
+          "https://www.cve.org/CVERecord?id=CVE-2026-49928"
+        ],
+        "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established. The original social window remains unresolved.",
+        "field_gaps": [
+          "exploitability_status",
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-1n7wdk1",
@@ -18272,12 +19054,12 @@
       "first_reported_at": "2026-12-04T16:17:09.365Z",
       "updated_at": "2026-12-04T16:17:09.365Z",
       "vendor": "OpenEMR",
-      "exploitability_status": "unknown",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-1ir27wy",
@@ -18293,21 +19075,107 @@
           "assessment": {
             "vendor": "OpenEMR",
             "product": "OpenEMR",
-            "exploitability_status": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "OpenEMR"
-            ]
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.vulncheck.com/blog/openemr-under-siege"
+              ],
+              "notes": "VulnCheck directly observed attacks on eight CVEs and successful compromise of decoy OpenEMR instances. This does not establish production compromise or that each observed request was successful; do not infer a public PoC from traffic labels.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.vulncheck.com/blog/openemr-under-siege"
+              ],
+              "notes": "VulnCheck directly observed attacks on eight CVEs and successful compromise of decoy OpenEMR instances. This does not establish production compromise or that each observed request was successful; do not infer a public PoC from traffic labels.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.vulncheck.com/blog/openemr-under-siege"
+              ],
+              "notes": "VulnCheck directly observed attacks on eight CVEs and successful compromise of decoy OpenEMR instances. This does not establish production compromise or that each observed request was successful; do not infer a public PoC from traffic labels.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.vulncheck.com/blog/openemr-under-siege"
+              ],
+              "notes": "VulnCheck directly observed attacks on eight CVEs and successful compromise of decoy OpenEMR instances. This does not establish production compromise or that each observed request was successful; do not infer a public PoC from traffic labels.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
       "vendors": [
         "OpenEMR"
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.vulncheck.com/blog/openemr-under-siege"
+        ],
+        "notes": "VulnCheck directly observed attacks on eight CVEs and successful compromise of decoy OpenEMR instances. This does not establish production compromise or that each observed request was successful; do not infer a public PoC from traffic labels.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.vulncheck.com/blog/openemr-under-siege"
+        ],
+        "notes": "VulnCheck directly observed attacks on eight CVEs and successful compromise of decoy OpenEMR instances. This does not establish production compromise or that each observed request was successful; do not infer a public PoC from traffic labels.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.vulncheck.com/blog/openemr-under-siege"
+        ],
+        "notes": "VulnCheck directly observed attacks on eight CVEs and successful compromise of decoy OpenEMR instances. This does not establish production compromise or that each observed request was successful; do not infer a public PoC from traffic labels.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://www.vulncheck.com/blog/openemr-under-siege"
+        ],
+        "notes": "VulnCheck directly observed attacks on eight CVEs and successful compromise of decoy OpenEMR instances. This does not establish production compromise or that each observed request was successful; do not infer a public PoC from traffic labels.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://www.vulncheck.com/blog/openemr-under-siege"
+        ],
+        "notes": "VulnCheck directly observed attacks on eight CVEs and successful compromise of decoy OpenEMR instances. This does not establish production compromise or that each observed request was successful; do not infer a public PoC from traffic labels. The original social window remains unresolved.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-1chpjnl",
@@ -18418,12 +19286,12 @@
       "first_reported_at": "2026-12-04T14:00:45.536Z",
       "updated_at": "2026-12-04T14:00:45.536Z",
       "vendor": "Zimbra",
-      "exploitability_status": "unknown",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-102hukp",
@@ -18440,21 +19308,116 @@
           "assessment": {
             "vendor": "Zimbra",
             "product": "Zimbra Collaboration Suite",
-            "exploitability_status": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "Zimbra"
-            ]
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.rapid7.com/db/vulnerabilities/cve-2026-93646/",
+                "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.21"
+              ],
+              "notes": "Rapid7 reproduced the issue; its unauthenticated path requires a publicly shared editor session. Zimbra 10.1.21 blocks the demonstrated public route; Rapid7 says underlying authorization was not changed. Do not generalize the public sharing scenario to all deployments.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.rapid7.com/db/vulnerabilities/cve-2026-93646/",
+                "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.21"
+              ],
+              "notes": "Rapid7 reproduced the issue; its unauthenticated path requires a publicly shared editor session. Zimbra 10.1.21 blocks the demonstrated public route; Rapid7 says underlying authorization was not changed. Do not generalize the public sharing scenario to all deployments.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.rapid7.com/db/vulnerabilities/cve-2026-93646/",
+                "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.21"
+              ],
+              "notes": "Rapid7 reproduced the issue; its unauthenticated path requires a publicly shared editor session. Zimbra 10.1.21 blocks the demonstrated public route; Rapid7 says underlying authorization was not changed. Do not generalize the public sharing scenario to all deployments.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.rapid7.com/db/vulnerabilities/cve-2026-93646/",
+                "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.21"
+              ],
+              "notes": "Rapid7 reproduced the issue; its unauthenticated path requires a publicly shared editor session. Zimbra 10.1.21 blocks the demonstrated public route; Rapid7 says underlying authorization was not changed. Do not generalize the public sharing scenario to all deployments.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
       "vendors": [
         "Zimbra"
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.rapid7.com/db/vulnerabilities/cve-2026-93646/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.21"
+        ],
+        "notes": "Rapid7 reproduced the issue; its unauthenticated path requires a publicly shared editor session. Zimbra 10.1.21 blocks the demonstrated public route; Rapid7 says underlying authorization was not changed. Do not generalize the public sharing scenario to all deployments.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.rapid7.com/db/vulnerabilities/cve-2026-93646/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.21"
+        ],
+        "notes": "Rapid7 reproduced the issue; its unauthenticated path requires a publicly shared editor session. Zimbra 10.1.21 blocks the demonstrated public route; Rapid7 says underlying authorization was not changed. Do not generalize the public sharing scenario to all deployments.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.rapid7.com/db/vulnerabilities/cve-2026-93646/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.21"
+        ],
+        "notes": "Rapid7 reproduced the issue; its unauthenticated path requires a publicly shared editor session. Zimbra 10.1.21 blocks the demonstrated public route; Rapid7 says underlying authorization was not changed. Do not generalize the public sharing scenario to all deployments.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://www.rapid7.com/db/vulnerabilities/cve-2026-93646/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.21"
+        ],
+        "notes": "Rapid7 reproduced the issue; its unauthenticated path requires a publicly shared editor session. Zimbra 10.1.21 blocks the demonstrated public route; Rapid7 says underlying authorization was not changed. Do not generalize the public sharing scenario to all deployments.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://www.rapid7.com/db/vulnerabilities/cve-2026-93646/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.21"
+        ],
+        "notes": "Rapid7 reproduced the issue; its unauthenticated path requires a publicly shared editor session. Zimbra 10.1.21 blocks the demonstrated public route; Rapid7 says underlying authorization was not changed. Do not generalize the public sharing scenario to all deployments. The original social window remains unresolved.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-137d75i",
@@ -18525,7 +19488,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-g3uf1y",
@@ -18546,18 +19509,103 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
-              "IBM",
-              "Red Hat"
-            ]
+              "IBM"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/node/7299007"
+              ],
+              "notes": "IBM confirms four findings in IBM Financial Transaction Manager for Red Hat OpenShift and gives remediation. Network versus adjacent reachability does not show typical deployment or default prerequisites. No confirmed real-world exploitation or published PoC established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/node/7299007"
+              ],
+              "notes": "IBM confirms four findings in IBM Financial Transaction Manager for Red Hat OpenShift and gives remediation. Network versus adjacent reachability does not show typical deployment or default prerequisites. No confirmed real-world exploitation or published PoC established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/node/7299007"
+              ],
+              "notes": "IBM confirms four findings in IBM Financial Transaction Manager for Red Hat OpenShift and gives remediation. Network versus adjacent reachability does not show typical deployment or default prerequisites. No confirmed real-world exploitation or published PoC established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/node/7299007"
+              ],
+              "notes": "IBM confirms four findings in IBM Financial Transaction Manager for Red Hat OpenShift and gives remediation. Network versus adjacent reachability does not show typical deployment or default prerequisites. No confirmed real-world exploitation or published PoC established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
       "vendors": [
-        "IBM",
-        "Red Hat"
-      ]
+        "IBM"
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7299007"
+        ],
+        "notes": "IBM confirms four findings in IBM Financial Transaction Manager for Red Hat OpenShift and gives remediation. Network versus adjacent reachability does not show typical deployment or default prerequisites. No confirmed real-world exploitation or published PoC established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7299007"
+        ],
+        "notes": "IBM confirms four findings in IBM Financial Transaction Manager for Red Hat OpenShift and gives remediation. Network versus adjacent reachability does not show typical deployment or default prerequisites. No confirmed real-world exploitation or published PoC established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7299007"
+        ],
+        "notes": "IBM confirms four findings in IBM Financial Transaction Manager for Red Hat OpenShift and gives remediation. Network versus adjacent reachability does not show typical deployment or default prerequisites. No confirmed real-world exploitation or published PoC established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7299007"
+        ],
+        "notes": "IBM confirms four findings in IBM Financial Transaction Manager for Red Hat OpenShift and gives remediation. Network versus adjacent reachability does not show typical deployment or default prerequisites. No confirmed real-world exploitation or published PoC established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7299007"
+        ],
+        "notes": "IBM confirms four findings in IBM Financial Transaction Manager for Red Hat OpenShift and gives remediation. Network versus adjacent reachability does not show typical deployment or default prerequisites. No confirmed real-world exploitation or published PoC established. The original social window remains unresolved.",
+        "field_gaps": [
+          "exploitability_status",
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-owi9zn",
@@ -18691,12 +19739,12 @@
       "first_reported_at": "2026-12-04T11:20:30.364Z",
       "updated_at": "2026-12-04T11:20:30.364Z",
       "vendor": "JetBrains",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-14x9nwk",
@@ -18718,16 +19766,127 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "JetBrains"
-            ]
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity&version=2026.2.3",
+                "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/"
+              ],
+              "reviewed_at": "2026-12-14T03:13:25.989Z",
+              "notes": "The December 4 report documented attempts; CISA confirmed the CVE later, on December 10. The later listing applies to the current CVE assessment, not to what the December 4 event established."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity&version=2026.2.3",
+                "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+              ],
+              "notes": "CISA listed the exact TeamCity CVE on December 10. The December 4 event described watchTowr honeypot attempts and did not by itself establish production compromise. TeamCity Cloud remediation does not establish where self-managed servers are normally published.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity&version=2026.2.3",
+                "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+              ],
+              "notes": "CISA listed the exact TeamCity CVE on December 10. The December 4 event described watchTowr honeypot attempts and did not by itself establish production compromise. TeamCity Cloud remediation does not establish where self-managed servers are normally published.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity&version=2026.2.3",
+                "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+              ],
+              "notes": "CISA listed the exact TeamCity CVE on December 10. The December 4 event described watchTowr honeypot attempts and did not by itself establish production compromise. TeamCity Cloud remediation does not establish where self-managed servers are normally published.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
       "vendors": [
         "JetBrains"
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity&version=2026.2.3",
+          "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+        ],
+        "notes": "CISA listed the exact TeamCity CVE on December 10. The December 4 event described watchTowr honeypot attempts and did not by itself establish production compromise. TeamCity Cloud remediation does not establish where self-managed servers are normally published.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity&version=2026.2.3",
+          "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+        ],
+        "notes": "CISA listed the exact TeamCity CVE on December 10. The December 4 event described watchTowr honeypot attempts and did not by itself establish production compromise. TeamCity Cloud remediation does not establish where self-managed servers are normally published.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity&version=2026.2.3",
+          "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+        ],
+        "notes": "CISA listed the exact TeamCity CVE on December 10. The December 4 event described watchTowr honeypot attempts and did not by itself establish production compromise. TeamCity Cloud remediation does not establish where self-managed servers are normally published.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity&version=2026.2.3",
+          "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+        ],
+        "notes": "CISA listed the exact TeamCity CVE on December 10. The December 4 event described watchTowr honeypot attempts and did not by itself establish production compromise. TeamCity Cloud remediation does not establish where self-managed servers are normally published.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity&version=2026.2.3",
+          "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+        ],
+        "notes": "CISA listed the exact TeamCity CVE on December 10. The December 4 event described watchTowr honeypot attempts and did not by itself establish production compromise. TeamCity Cloud remediation does not establish where self-managed servers are normally published. The original social window remains unresolved.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "cve-2026-139281",
@@ -18746,7 +19905,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-d5v8rg",
@@ -18768,18 +19927,112 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
-              "Linux Kernel",
-              "Red Hat"
-            ]
+              "Linux Kernel"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://access.redhat.com/security/cve/cve-2026-139281",
+                "https://ubuntu.com/security/CVE-2026-139281"
+              ],
+              "notes": "Red Hat and Ubuntu confirm an IPv6 Netfilter firewall bypass, not code execution. The kernel subsystem is not a single exposed application; affected firewall conditions and distribution defaults cannot be generalized.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://access.redhat.com/security/cve/cve-2026-139281",
+                "https://ubuntu.com/security/CVE-2026-139281"
+              ],
+              "notes": "Red Hat and Ubuntu confirm an IPv6 Netfilter firewall bypass, not code execution. The kernel subsystem is not a single exposed application; affected firewall conditions and distribution defaults cannot be generalized.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://access.redhat.com/security/cve/cve-2026-139281",
+                "https://ubuntu.com/security/CVE-2026-139281"
+              ],
+              "notes": "Red Hat and Ubuntu confirm an IPv6 Netfilter firewall bypass, not code execution. The kernel subsystem is not a single exposed application; affected firewall conditions and distribution defaults cannot be generalized.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://access.redhat.com/security/cve/cve-2026-139281",
+                "https://ubuntu.com/security/CVE-2026-139281"
+              ],
+              "notes": "Red Hat and Ubuntu confirm an IPv6 Netfilter firewall bypass, not code execution. The kernel subsystem is not a single exposed application; affected firewall conditions and distribution defaults cannot be generalized.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
       "vendors": [
-        "Linux Kernel",
-        "Red Hat"
-      ]
+        "Linux Kernel"
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://access.redhat.com/security/cve/cve-2026-139281",
+          "https://ubuntu.com/security/CVE-2026-139281"
+        ],
+        "notes": "Red Hat and Ubuntu confirm an IPv6 Netfilter firewall bypass, not code execution. The kernel subsystem is not a single exposed application; affected firewall conditions and distribution defaults cannot be generalized.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://access.redhat.com/security/cve/cve-2026-139281",
+          "https://ubuntu.com/security/CVE-2026-139281"
+        ],
+        "notes": "Red Hat and Ubuntu confirm an IPv6 Netfilter firewall bypass, not code execution. The kernel subsystem is not a single exposed application; affected firewall conditions and distribution defaults cannot be generalized.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://access.redhat.com/security/cve/cve-2026-139281",
+          "https://ubuntu.com/security/CVE-2026-139281"
+        ],
+        "notes": "Red Hat and Ubuntu confirm an IPv6 Netfilter firewall bypass, not code execution. The kernel subsystem is not a single exposed application; affected firewall conditions and distribution defaults cannot be generalized.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://access.redhat.com/security/cve/cve-2026-139281",
+          "https://ubuntu.com/security/CVE-2026-139281"
+        ],
+        "notes": "Red Hat and Ubuntu confirm an IPv6 Netfilter firewall bypass, not code execution. The kernel subsystem is not a single exposed application; affected firewall conditions and distribution defaults cannot be generalized.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://access.redhat.com/security/cve/cve-2026-139281",
+          "https://ubuntu.com/security/CVE-2026-139281"
+        ],
+        "notes": "Red Hat and Ubuntu confirm an IPv6 Netfilter firewall bypass, not code execution. The kernel subsystem is not a single exposed application; affected firewall conditions and distribution defaults cannot be generalized. The original social window remains unresolved.",
+        "field_gaps": [
+          "exploitability_status",
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "cve-group-8c7tl6",
@@ -18793,13 +20046,13 @@
       "severity": "Not rated for the campaign",
       "first_reported_at": "2026-12-04T11:20:05.135Z",
       "updated_at": "2026-12-04T11:20:05.135Z",
-      "vendor": "PHP",
-      "exploitability_status": "unknown",
+      "vendor": null,
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-f61r14",
@@ -18813,23 +20066,209 @@
           "recommended_action": "1. Verify patch coverage for exposed PHP-CGI and cPanel/WHM systems. Review historical web and authentication logs and use Talos’ defensive detections to investigate suspicious activity.",
           "product": "Internet-facing web servers, including affected PHP-CGI and cPanel/WHM installations",
           "assessment": {
-            "vendor": "PHP",
+            "vendor": null,
             "product": "Internet-facing web servers, including affected PHP-CGI and cPanel/WHM installations",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
-              "PHP"
+              "PHP",
+              "cPanel"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2024-4577",
+                "product": "PHP-CGI on affected web servers",
+                "vendor": "PHP",
+                "exploitability_status": "confirmed_in_the_wild",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "non_default_required",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2024-4577",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-41940",
+                "product": "cPanel & WHM",
+                "vendor": "cPanel",
+                "exploitability_status": "confirmed_in_the_wild",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-41940",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              }
             ]
           }
         }
       ],
       "vendors": [
-        "PHP"
-      ]
+        "PHP",
+        "cPanel"
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        ],
+        "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        ],
+        "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        ],
+        "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        ],
+        "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        ],
+        "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure. The original social window remains unresolved.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend",
+          "vendor"
+        ]
+      }
     },
     {
       "id": "news-kqkse4",
@@ -19135,12 +20574,12 @@
       "first_reported_at": "2026-12-04T09:16:15.478Z",
       "updated_at": "2026-12-04T09:16:15.478Z",
       "vendor": "Zimbra",
-      "exploitability_status": "unknown",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-pfep23",
@@ -19157,21 +20596,204 @@
           "assessment": {
             "vendor": "Zimbra",
             "product": "Zimbra Collaboration Suite",
-            "exploitability_status": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "Zimbra"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+              ],
+              "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+              ],
+              "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+              ],
+              "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+              ],
+              "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-93648",
+                "product": "Zimbra Classic Web Client calendar",
+                "vendor": "Zimbra",
+                "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-93648",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                    "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+                  ],
+                  "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                    "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+                  ],
+                  "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                    "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+                  ],
+                  "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                    "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+                  ],
+                  "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-137843",
+                "product": "Zimbra delegation permissions",
+                "vendor": "Zimbra",
+                "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-137843",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                    "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+                  ],
+                  "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                    "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+                  ],
+                  "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                    "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+                  ],
+                  "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+                    "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+                  ],
+                  "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              }
             ]
           }
         }
       ],
       "vendors": [
         "Zimbra"
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+        ],
+        "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+        ],
+        "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+        ],
+        "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+        ],
+        "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+          "https://wiki.zimbra.com/wiki/Zimbra_Releases/10.1.22"
+        ],
+        "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues. The original social window remains unresolved.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-d6wban",
@@ -19239,7 +20861,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-5ol4ua",
@@ -19260,16 +20882,103 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "IBM"
-            ]
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/security-bulletin-ibm-i-affected-rce-vulnerability-ibm-advanced-job-scheduler-i"
+              ],
+              "notes": "IBM confirms the scheduler can be affected by a network-reachable vulnerability and lists fixes; neither normal placement nor a default exposure assumption follows. No confirmed exploitation or public PoC established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/security-bulletin-ibm-i-affected-rce-vulnerability-ibm-advanced-job-scheduler-i"
+              ],
+              "notes": "IBM confirms the scheduler can be affected by a network-reachable vulnerability and lists fixes; neither normal placement nor a default exposure assumption follows. No confirmed exploitation or public PoC established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/security-bulletin-ibm-i-affected-rce-vulnerability-ibm-advanced-job-scheduler-i"
+              ],
+              "notes": "IBM confirms the scheduler can be affected by a network-reachable vulnerability and lists fixes; neither normal placement nor a default exposure assumption follows. No confirmed exploitation or public PoC established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/security-bulletin-ibm-i-affected-rce-vulnerability-ibm-advanced-job-scheduler-i"
+              ],
+              "notes": "IBM confirms the scheduler can be affected by a network-reachable vulnerability and lists fixes; neither normal placement nor a default exposure assumption follows. No confirmed exploitation or public PoC established.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
       "vendors": [
         "IBM"
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/security-bulletin-ibm-i-affected-rce-vulnerability-ibm-advanced-job-scheduler-i"
+        ],
+        "notes": "IBM confirms the scheduler can be affected by a network-reachable vulnerability and lists fixes; neither normal placement nor a default exposure assumption follows. No confirmed exploitation or public PoC established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/security-bulletin-ibm-i-affected-rce-vulnerability-ibm-advanced-job-scheduler-i"
+        ],
+        "notes": "IBM confirms the scheduler can be affected by a network-reachable vulnerability and lists fixes; neither normal placement nor a default exposure assumption follows. No confirmed exploitation or public PoC established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/security-bulletin-ibm-i-affected-rce-vulnerability-ibm-advanced-job-scheduler-i"
+        ],
+        "notes": "IBM confirms the scheduler can be affected by a network-reachable vulnerability and lists fixes; neither normal placement nor a default exposure assumption follows. No confirmed exploitation or public PoC established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/security-bulletin-ibm-i-affected-rce-vulnerability-ibm-advanced-job-scheduler-i"
+        ],
+        "notes": "IBM confirms the scheduler can be affected by a network-reachable vulnerability and lists fixes; neither normal placement nor a default exposure assumption follows. No confirmed exploitation or public PoC established.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://www.ibm.com/support/pages/security-bulletin-ibm-i-affected-rce-vulnerability-ibm-advanced-job-scheduler-i"
+        ],
+        "notes": "IBM confirms the scheduler can be affected by a network-reachable vulnerability and lists fixes; neither normal placement nor a default exposure assumption follows. No confirmed exploitation or public PoC established. The original social window remains unresolved.",
+        "field_gaps": [
+          "exploitability_status",
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "cve-2026-105103",
@@ -19282,13 +20991,13 @@
       "severity": "Critical (CVE record, CVSS 3.1: 9.8)",
       "first_reported_at": "2026-12-04T07:25:11.070Z",
       "updated_at": "2026-12-04T07:25:11.070Z",
-      "vendor": null,
+      "vendor": "Elinktek",
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
-      "configuration_required": "unknown",
+      "configuration_required": "default",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-jpxi80",
@@ -19303,19 +21012,118 @@
           "recommended_action": "1. Check the model and firmware on any UZ801 units in use. If affected, switch to a trusted alternative and disconnect the dongle until a vendor fix is verified.",
           "product": "Elinktek UZ801 4G LTE USB dongle",
           "assessment": {
-            "vendor": null,
+            "vendor": "Elinktek",
             "product": "Elinktek UZ801 4G LTE USB dongle",
             "exploitability_status": "unknown",
             "typical_exposure": "unknown",
-            "configuration_required": "unknown",
+            "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
-            "vendor_candidates": []
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
+            "vendor_candidates": [
+              "Elinktek"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://cert.kenet.or.ke/cve-2026-105103-elinktek-uz801-lte-dongle-manufacturer-backdoor-remote-device-control",
+                "https://www.cve.org/CVERecord?id=CVE-2026-105103"
+              ],
+              "notes": "The CVE and KENET place the issue in the supplied dongle firmware, not a user-added feature or the attached computer. No confirmed malicious third-party use; firmware with remote communication is not equivalent to an inbound public service.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://cert.kenet.or.ke/cve-2026-105103-elinktek-uz801-lte-dongle-manufacturer-backdoor-remote-device-control",
+                "https://www.cve.org/CVERecord?id=CVE-2026-105103"
+              ],
+              "notes": "The CVE and KENET place the issue in the supplied dongle firmware, not a user-added feature or the attached computer. No confirmed malicious third-party use; firmware with remote communication is not equivalent to an inbound public service.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://cert.kenet.or.ke/cve-2026-105103-elinktek-uz801-lte-dongle-manufacturer-backdoor-remote-device-control",
+                "https://www.cve.org/CVERecord?id=CVE-2026-105103"
+              ],
+              "notes": "The CVE and KENET place the issue in the supplied dongle firmware, not a user-added feature or the attached computer. No confirmed malicious third-party use; firmware with remote communication is not equivalent to an inbound public service.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://cert.kenet.or.ke/cve-2026-105103-elinktek-uz801-lte-dongle-manufacturer-backdoor-remote-device-control",
+                "https://www.cve.org/CVERecord?id=CVE-2026-105103"
+              ],
+              "notes": "The CVE and KENET place the issue in the supplied dongle firmware, not a user-added feature or the attached computer. No confirmed malicious third-party use; firmware with remote communication is not equivalent to an inbound public service.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
-      "vendors": []
+      "vendors": [
+        "Elinktek"
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://cert.kenet.or.ke/cve-2026-105103-elinktek-uz801-lte-dongle-manufacturer-backdoor-remote-device-control",
+          "https://www.cve.org/CVERecord?id=CVE-2026-105103"
+        ],
+        "notes": "The CVE and KENET place the issue in the supplied dongle firmware, not a user-added feature or the attached computer. No confirmed malicious third-party use; firmware with remote communication is not equivalent to an inbound public service.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://cert.kenet.or.ke/cve-2026-105103-elinktek-uz801-lte-dongle-manufacturer-backdoor-remote-device-control",
+          "https://www.cve.org/CVERecord?id=CVE-2026-105103"
+        ],
+        "notes": "The CVE and KENET place the issue in the supplied dongle firmware, not a user-added feature or the attached computer. No confirmed malicious third-party use; firmware with remote communication is not equivalent to an inbound public service.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://cert.kenet.or.ke/cve-2026-105103-elinktek-uz801-lte-dongle-manufacturer-backdoor-remote-device-control",
+          "https://www.cve.org/CVERecord?id=CVE-2026-105103"
+        ],
+        "notes": "The CVE and KENET place the issue in the supplied dongle firmware, not a user-added feature or the attached computer. No confirmed malicious third-party use; firmware with remote communication is not equivalent to an inbound public service.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://cert.kenet.or.ke/cve-2026-105103-elinktek-uz801-lte-dongle-manufacturer-backdoor-remote-device-control",
+          "https://www.cve.org/CVERecord?id=CVE-2026-105103"
+        ],
+        "notes": "The CVE and KENET place the issue in the supplied dongle firmware, not a user-added feature or the attached computer. No confirmed malicious third-party use; firmware with remote communication is not equivalent to an inbound public service.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://cert.kenet.or.ke/cve-2026-105103-elinktek-uz801-lte-dongle-manufacturer-backdoor-remote-device-control",
+          "https://www.cve.org/CVERecord?id=CVE-2026-105103"
+        ],
+        "notes": "The CVE and KENET place the issue in the supplied dongle firmware, not a user-added feature or the attached computer. No confirmed malicious third-party use; firmware with remote communication is not equivalent to an inbound public service. The original social window remains unresolved.",
+        "field_gaps": [
+          "exploitability_status",
+          "typical_exposure",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-mrkwi7",
@@ -19474,13 +21282,13 @@
       "severity": "Critical (9.3, VulnCheck)",
       "first_reported_at": "2026-12-04T04:35:26.278Z",
       "updated_at": "2026-12-04T04:35:26.278Z",
-      "vendor": null,
-      "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "vendor": "vBulletin",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "typical_exposure": "usually_internet_facing",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-e6d4u4",
@@ -19495,19 +21303,125 @@
           "recommended_action": "1. Install Patch Level 1 for 6.2.2, 6.2.3 or 6.2.4, or upgrade to a newer fixed release. If you’re on an older branch, move to a supported fixed release.",
           "product": "Self-hosted vBulletin",
           "assessment": {
-            "vendor": null,
+            "vendor": "vBulletin",
             "product": "Self-hosted vBulletin",
-            "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
-            "vendor_candidates": []
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
+            "vendor_candidates": [
+              "vBulletin"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+                "https://www.cve.org/CVERecord?id=CVE-2026-137330",
+                "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin/"
+              ],
+              "notes": "The disclosed vBulletin issue affects the ordinary public forum surface. Vendor patch and public research are distinct from production exploitation. A published PoC is documented in the CVE/research reporting; no link to exploit material is included.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+                "https://www.cve.org/CVERecord?id=CVE-2026-137330",
+                "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin/"
+              ],
+              "notes": "The disclosed vBulletin issue affects the ordinary public forum surface. Vendor patch and public research are distinct from production exploitation. A published PoC is documented in the CVE/research reporting; no link to exploit material is included.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+                "https://www.cve.org/CVERecord?id=CVE-2026-137330",
+                "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin/"
+              ],
+              "notes": "The disclosed vBulletin issue affects the ordinary public forum surface. Vendor patch and public research are distinct from production exploitation. A published PoC is documented in the CVE/research reporting; no link to exploit material is included.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+                "https://www.cve.org/CVERecord?id=CVE-2026-137330",
+                "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin/"
+              ],
+              "notes": "The disclosed vBulletin issue affects the ordinary public forum surface. Vendor patch and public research are distinct from production exploitation. A published PoC is documented in the CVE/research reporting; no link to exploit material is included.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
-      "vendors": []
+      "vendors": [
+        "vBulletin"
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-137330",
+          "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin/"
+        ],
+        "notes": "The disclosed vBulletin issue affects the ordinary public forum surface. Vendor patch and public research are distinct from production exploitation. A published PoC is documented in the CVE/research reporting; no link to exploit material is included.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-137330",
+          "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin/"
+        ],
+        "notes": "The disclosed vBulletin issue affects the ordinary public forum surface. Vendor patch and public research are distinct from production exploitation. A published PoC is documented in the CVE/research reporting; no link to exploit material is included.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-137330",
+          "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin/"
+        ],
+        "notes": "The disclosed vBulletin issue affects the ordinary public forum surface. Vendor patch and public research are distinct from production exploitation. A published PoC is documented in the CVE/research reporting; no link to exploit material is included.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-137330",
+          "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin/"
+        ],
+        "notes": "The disclosed vBulletin issue affects the ordinary public forum surface. Vendor patch and public research are distinct from production exploitation. A published PoC is documented in the CVE/research reporting; no link to exploit material is included.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+          "https://www.cve.org/CVERecord?id=CVE-2026-137330",
+          "https://www.dgssi.gov.ma/fr/bulletins/vulnerabilites-dans-vbulletin/"
+        ],
+        "notes": "The disclosed vBulletin issue affects the ordinary public forum surface. Vendor patch and public research are distinct from production exploitation. A published PoC is documented in the CVE/research reporting; no link to exploit material is included. The original social window remains unresolved.",
+        "field_gaps": [
+          "configuration_required",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-1rvo6ru",
@@ -19600,7 +21514,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-1jyjm3u",
@@ -19622,16 +21536,121 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "IBM"
-            ]
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/node/7298096",
+                "https://www.cve.org/CVERecord?id=CVE-2026-125618",
+                "https://www.ibm.com/docs/en/aspera-http-gateway/2.2.0?topic=installation-installing-http-gateway-behind-reverse-proxy"
+              ],
+              "notes": "IBM reports a fix in Aspera HTTP Gateway 2.3.6. IBM documents reverse-proxy deployment, but that does not establish normal public reachability for the vulnerable service or affected default exposure.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/node/7298096",
+                "https://www.cve.org/CVERecord?id=CVE-2026-125618",
+                "https://www.ibm.com/docs/en/aspera-http-gateway/2.2.0?topic=installation-installing-http-gateway-behind-reverse-proxy"
+              ],
+              "notes": "IBM reports a fix in Aspera HTTP Gateway 2.3.6. IBM documents reverse-proxy deployment, but that does not establish normal public reachability for the vulnerable service or affected default exposure.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/node/7298096",
+                "https://www.cve.org/CVERecord?id=CVE-2026-125618",
+                "https://www.ibm.com/docs/en/aspera-http-gateway/2.2.0?topic=installation-installing-http-gateway-behind-reverse-proxy"
+              ],
+              "notes": "IBM reports a fix in Aspera HTTP Gateway 2.3.6. IBM documents reverse-proxy deployment, but that does not establish normal public reachability for the vulnerable service or affected default exposure.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/node/7298096",
+                "https://www.cve.org/CVERecord?id=CVE-2026-125618",
+                "https://www.ibm.com/docs/en/aspera-http-gateway/2.2.0?topic=installation-installing-http-gateway-behind-reverse-proxy"
+              ],
+              "notes": "IBM reports a fix in Aspera HTTP Gateway 2.3.6. IBM documents reverse-proxy deployment, but that does not establish normal public reachability for the vulnerable service or affected default exposure.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            }
           }
         }
       ],
       "vendors": [
         "IBM"
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7298096",
+          "https://www.cve.org/CVERecord?id=CVE-2026-125618",
+          "https://www.ibm.com/docs/en/aspera-http-gateway/2.2.0?topic=installation-installing-http-gateway-behind-reverse-proxy"
+        ],
+        "notes": "IBM reports a fix in Aspera HTTP Gateway 2.3.6. IBM documents reverse-proxy deployment, but that does not establish normal public reachability for the vulnerable service or affected default exposure.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7298096",
+          "https://www.cve.org/CVERecord?id=CVE-2026-125618",
+          "https://www.ibm.com/docs/en/aspera-http-gateway/2.2.0?topic=installation-installing-http-gateway-behind-reverse-proxy"
+        ],
+        "notes": "IBM reports a fix in Aspera HTTP Gateway 2.3.6. IBM documents reverse-proxy deployment, but that does not establish normal public reachability for the vulnerable service or affected default exposure.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7298096",
+          "https://www.cve.org/CVERecord?id=CVE-2026-125618",
+          "https://www.ibm.com/docs/en/aspera-http-gateway/2.2.0?topic=installation-installing-http-gateway-behind-reverse-proxy"
+        ],
+        "notes": "IBM reports a fix in Aspera HTTP Gateway 2.3.6. IBM documents reverse-proxy deployment, but that does not establish normal public reachability for the vulnerable service or affected default exposure.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7298096",
+          "https://www.cve.org/CVERecord?id=CVE-2026-125618",
+          "https://www.ibm.com/docs/en/aspera-http-gateway/2.2.0?topic=installation-installing-http-gateway-behind-reverse-proxy"
+        ],
+        "notes": "IBM reports a fix in Aspera HTTP Gateway 2.3.6. IBM documents reverse-proxy deployment, but that does not establish normal public reachability for the vulnerable service or affected default exposure.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7298096",
+          "https://www.cve.org/CVERecord?id=CVE-2026-125618",
+          "https://www.ibm.com/docs/en/aspera-http-gateway/2.2.0?topic=installation-installing-http-gateway-behind-reverse-proxy"
+        ],
+        "notes": "IBM reports a fix in Aspera HTTP Gateway 2.3.6. IBM documents reverse-proxy deployment, but that does not establish normal public reachability for the vulnerable service or affected default exposure. The original social window remains unresolved.",
+        "field_gaps": [
+          "exploitability_status",
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-mvsmxq",
@@ -19669,12 +21688,12 @@
       "first_reported_at": "2026-12-04T02:56:36.503Z",
       "updated_at": "2026-12-04T02:56:36.503Z",
       "vendor": "Acronis",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
-      "configuration_required": "unknown",
+      "configuration_required": "non_default_required",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
       "events": [
         {
           "id": "evt-2026-12-04-1ga1r3v",
@@ -19691,21 +21710,237 @@
           "assessment": {
             "vendor": "Acronis",
             "product": "Acronis Backup integrations for cPanel & WHM and Plesk (Linux)",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
-            "configuration_required": "unknown",
+            "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
             "vendor_candidates": [
               "Acronis"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://security-advisory.acronis.com/advisories/SEC-12645",
+                "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+              ],
+              "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://security-advisory.acronis.com/advisories/SEC-12645",
+                "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+              ],
+              "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://security-advisory.acronis.com/advisories/SEC-12645",
+                "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+              ],
+              "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://security-advisory.acronis.com/advisories/SEC-12645",
+                "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+              ],
+              "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+              "reviewed_at": "2026-12-14T03:13:25.989Z"
+            },
+            "social_trend_evidence": {
+              "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-87887",
+                "product": "Acronis Backup for cPanel & WHM",
+                "vendor": "Acronis",
+                "exploitability_status": "confirmed_in_the_wild",
+                "typical_exposure": "unknown",
+                "configuration_required": "non_default_required",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://security-advisory.acronis.com/advisories/SEC-12645",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+                  ],
+                  "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://security-advisory.acronis.com/advisories/SEC-12645",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+                  ],
+                  "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://security-advisory.acronis.com/advisories/SEC-12645",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+                  ],
+                  "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://security-advisory.acronis.com/advisories/SEC-12645",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+                  ],
+                  "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-87887",
+                "product": "Acronis Backup for Plesk",
+                "vendor": "Acronis",
+                "exploitability_status": "unknown",
+                "typical_exposure": "unknown",
+                "configuration_required": "non_default_required",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://security-advisory.acronis.com/advisories/SEC-12645",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+                  ],
+                  "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://security-advisory.acronis.com/advisories/SEC-12645",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+                  ],
+                  "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://security-advisory.acronis.com/advisories/SEC-12645",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+                  ],
+                  "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://security-advisory.acronis.com/advisories/SEC-12645",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+                  ],
+                  "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                }
+              }
             ]
           }
         }
       ],
       "vendors": [
         "Acronis"
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://security-advisory.acronis.com/advisories/SEC-12645",
+          "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+        ],
+        "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://security-advisory.acronis.com/advisories/SEC-12645",
+          "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+        ],
+        "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://security-advisory.acronis.com/advisories/SEC-12645",
+          "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+        ],
+        "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://security-advisory.acronis.com/advisories/SEC-12645",
+          "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+        ],
+        "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
+        "reviewed_at": "2026-12-14T03:13:25.989Z"
+      },
+      "social_trend_evidence": {
+        "window_utc": "2026-12-02 through 2026-12-05 UTC (original reporting-window search)",
+        "sources": [
+          "https://cve.vigilbase.com/trending",
+          "https://atlas.brandefense.io/trending-vulnerabilities"
+        ],
+        "notes": "Exact identifier or alias searches of dated platform discussion and multi-platform trackers did not recover a comparable count of independent voices for this historical window. Reposted headlines, recent trend rankings and severity were not substituted."
+      },
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T03:13:25.989Z",
+        "sources": [
+          "https://security-advisory.acronis.com/advisories/SEC-12645",
+          "https://www.cve.org/CVERecord?id=CVE-2026-87887",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
+        ],
+        "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs. The original social window remains unresolved.",
+        "field_gaps": [
+          "typical_exposure",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-3xttbm",
@@ -61945,8 +64180,8 @@
     "status": "in_progress",
     "baseline_records": 1765,
     "baseline_through": "2026-12-13",
-    "reviewed_records": 86,
-    "last_batch_at": "2026-12-13T23:21:06.513Z",
+    "reviewed_records": 102,
+    "last_batch_at": "2026-12-14T03:13:25.989Z",
     "method": "Individual public-source re-research. Unsupported fields stay unknown. News has no vulnerability filters."
   },
   "live_sync": {
