@@ -444,8 +444,14 @@ html:not(.with-labels) .repeated-scope{display:none}
 .push-preview-list strong,.push-preview-list small{display:block}
 .push-preview-list small,.push-import-note{color:var(--secondary);font-size:.82rem}
 @media(max-width:740px){.push-grid{grid-template-columns:minmax(0,1fr);gap:12px}.push-block{padding:13px}.push-side{gap:12px}}
+.archive-extra-search{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px 12px;margin:10px 0 0}
+.archive-extra-search>div{min-width:0}
+.archive-extra-search input,.archive-extra-search select{min-height:44px;width:100%}
+.archive-search-note{margin:4px 0 10px;font-size:.83rem}
+.archive-match-meta{display:block;color:var(--secondary);margin-top:5px;line-height:1.35;overflow-wrap:anywhere}
+@media(max-width:480px){.archive-extra-search{grid-template-columns:1fr}}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.020">
+<meta name="cyber-alerts-release" content="2026.12.14.021">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -477,6 +483,11 @@ html:not(.with-labels) .repeated-scope{display:none}
 <section id="archivePage" aria-labelledby="archiveTitle" hidden><h2 id="archiveTitle" class="page-title" tabindex="-1">Alert archive</h2>
 <section class="controls" aria-label="Search and filters">
 <div><label for="search">Search alerts</label><div class="searchline"><input type="search" id="search" placeholder="Product, vendor, CVE or keyword" autocomplete="off" spellcheck="false"><button id="clearSearch" type="button" hidden>Clear</button></div></div>
+<div class="archive-extra-search">
+ <div><label for="archiveAudience">Target audience</label><input type="search" id="archiveAudience" placeholder="e.g. developers, customers" autocomplete="off"></div>
+ <div><label for="archiveSeverity">Severity</label><select id="archiveSeverity"><option value="">Any severity</option><option value="critical">Critical</option><option value="high">High</option><option value="important">Important (vendor rating)</option><option value="medium">Medium</option><option value="moderate">Moderate (vendor rating)</option><option value="low">Low</option><option value="informational">Informational</option><option value="sev-1">SEV-1 (incident rating)</option><option value="unrated">Not rated / not recorded</option><option value="other">Other recorded rating</option></select></div>
+</div>
+<p class="muted archive-search-note">Uses the latest recorded values where available. These fields do not change notifications.</p>
 <div class="views" role="group" aria-label="Record type">
 <button type="button" data-tab="all" aria-pressed="true">All</button>
 <button type="button" data-tab="vulnerability" aria-pressed="false">Vulnerabilities</button>
@@ -666,9 +677,30 @@ function syncKevDates(){
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncKevDates();});
 setInterval(syncKevDates,60000);
 
+const archiveSeverityKeys=['critical','high','important','medium','moderate','low','informational','sev-1','unrated','other'];
+function recordedText(value){
+ return Array.isArray(value)?value.map(recordedText).filter(Boolean).join(', '):clean(value);
+}
+function archiveFields(record){
+ const events=arr(record.events).slice().reverse();
+ const first=(f)=>events.map(f).find(Boolean)||f(record)||'';
+ return {
+  audience:first(e=>recordedText(e?.target_audience)||recordedText(e?.relevant_audience)||recordedText(e?.audience)),
+  severity:first(e=>recordedText(e?.severity))
+ };
+}
+function archiveSeverityBands(value){
+ if(!value||/^(?:not (?:rated|disclosed|applicable|assigned|published|stated|available)|unknown|unrated|undetermined|none|n\/a)\b/i.test(value))return ['unrated'];
+ const parts=value.replace(/\([^)]*\)/g,' ');
+ const out=[...parts.matchAll(/(?:^|[:;|,]|\b(?:and|or|rated|for individual CVE)\b)\s*(?:up to\s+)?(?:highly\s+)?(critical|high|important|medium|moderate|low|informational|sev-1)(?![\w-])/gi)].map(m=>m[1].toLowerCase());
+ return out.length?[...new Set(out)]:['other'];
+}
+const archiveWords=s=>s.toLowerCase().trim().split(/\s+/).filter(Boolean);
+let archiveSearchData=new Map();
+
 const viewKey='cyber-alerts:archive-workspace:v1';
 function saveWorkspace(){
- try{sessionStorage.setItem(viewKey,JSON.stringify({active,kevFilter:el('kevFilter').value,query:el('search').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
+ try{sessionStorage.setItem(viewKey,JSON.stringify({active,kevFilter:el('kevFilter').value,query:el('search').value,audience:el('archiveAudience').value,severity:el('archiveSeverity').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
 }
 function restoreWorkspace(){
  try{
@@ -678,6 +710,8 @@ function restoreWorkspace(){
   if(['all','news','vulnerability'].includes(s.active))active=s.active;
   if(Number.isInteger(s.cap))cap=Math.max(24,Math.min(480,s.cap));
   el('search').value=clean(s.query).slice(0,480);
+  el('archiveAudience').value=clean(s.audience).slice(0,240);
+  if(archiveSeverityKeys.includes(s.severity))el('archiveSeverity').value=s.severity;
   for(const k of keys)for(const v of arr(s.filters?.[k]).slice(0,140))if(clean(v))controls[k].chosen.add(v);
   selection=clean(s.selection);reading=s.reading===true;reopenHistory=s.history===true;
  }catch{}
@@ -1346,7 +1380,10 @@ function card(record,filters={}) {
  addFormats(wrapper,record,latest);
  return wrapper;
 }
-function matches(r,words,filters){
+function matches(r,words,filters,extra){
+ const field=archiveSearchData.get(r);
+ if(extra.severity&&!field.bands.includes(extra.severity))return false;
+ if(extra.audience.length&&!extra.audience.every(w=>field.audienceText.includes(w)))return false;
  if(active!=='all'&&r.type!==active)return false;
  if(!words.every(w=>searchCache.get(r).includes(w)))return false;
  if(active!=='news'&&el('kevFilter').value&&(r.type!=='vulnerability'||kevStatus(r).status!==el('kevFilter').value))return false;
@@ -1358,8 +1395,14 @@ function matches(r,words,filters){
 function activeFilters(f){
  const chips=el('applied'), chosen=Object.entries(f);
  const select=el('kevFilter');
+ const audience=el('archiveAudience'),severity=el('archiveSeverity');
  const show=active!=='news'&&select.value;
- chips.replaceChildren();chips.hidden=!chosen.length&&!show;
+ chips.replaceChildren();chips.hidden=!chosen.length&&!show&&!audience.value.trim()&&!severity.value;
+ for(const [field,name,value] of [[audience,'Target audience',audience.value.trim()],[severity,'Severity',severity.value&&severity.selectedOptions[0].textContent]]){
+  if(!value)continue;
+  const clear=text('button',name+' · '+value+' ×');clear.type='button';clear.setAttribute('aria-label','Remove '+name+' filter');
+  clear.onclick=()=>{field.value='';resetResults();field.focus();};chips.append(clear);
+ }
  if(show){
   const clear=text('button','KEV · '+select.selectedOptions[0].textContent+' ×');
   clear.type='button';clear.addEventListener('click',()=>{select.value='';resetResults();el('filterSummary').focus();});chips.append(clear);
@@ -1425,11 +1468,19 @@ function draw(){
  updateFilterSummary(nf+Number(active!=='news'&&!!el('kevFilter').value));
  activeFilters(f);el('clearSearch').hidden=!el('search').value;
  if(!ready)return;
- const list=records.filter(x=>matches(x,words,f));
+ const extra={audience:archiveWords(el('archiveAudience').value),severity:el('archiveSeverity').value};
+ const list=records.filter(x=>matches(x,words,f,extra));
  el('resultCount').textContent=new Intl.NumberFormat().format(list.length)+(list.length===1?' record':' records')+(list.length>cap?' · showing '+cap:'');
  const frag=document.createDocumentFragment();
  lastDrawn=list.slice(0,cap);
- for(const r of lastDrawn)frag.append(row(r,f));
+ for(const r of lastDrawn){
+  const result=row(r,f), field=archiveSearchData.get(r);
+  if(extra.audience.length||extra.severity){
+   const details=[extra.audience.length&&field.audience&&'Audience: '+field.audience,extra.severity&&'Severity: '+(field.severity||'Not recorded')].filter(Boolean);
+   if(details.length)result.append(text('small',details.join(' · '),'archive-match-meta'));
+  }
+  frag.append(result);
+ }
  if(!list.length){
   const notice=text('section','','empty');
   notice.append(text('h3',records.length?'No matching alerts':'No alerts in this feed'),text('p',records.length?'Try fewer filters or a shorter search.':'Refresh to check for new reports.','muted'));
@@ -1519,7 +1570,8 @@ async function refresh(){
   if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
   kev=await kevRequest;
   records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type)).sort((a,b)=>clean(b.updated_at).localeCompare(clean(a.updated_at)));
-  searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary])].map(clean).join(' ').toLowerCase()]));
+  archiveSearchData=new Map(records.map(r=>{const f=archiveFields(r);return [r,{...f,audienceText:f.audience.toLowerCase(),bands:archiveSeverityBands(f.severity)}];}));
+  searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary]),archiveSearchData.get(r).audience,archiveSearchData.get(r).severity].map(clean).join(' ').toLowerCase()]));
   reopenHistory=reopenHistory||!!el('reading').querySelector('details[open]:not(.latest-sources)');ready=true;populateFilters();draw();renderBrief(data.preview_snapshot===true);
   const span=data.coverage?.first_included_at&&data.coverage?.last_included_at?' · '+date(data.coverage.first_included_at)+' to '+date(data.coverage.last_included_at):'';
   el('feedStatus').textContent=(data.test_mode?'Test mode':'Feed loaded')+span;
@@ -1553,6 +1605,8 @@ el('clearSearch').addEventListener('click',()=>{el('search').value='';resetResul
 window.addEventListener('pagehide',saveWorkspace);
 tabs.forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
 el('search').addEventListener('input',()=>{el('clearSearch').hidden=!el('search').value;clearTimeout(timer);timer=setTimeout(resetResults,125);});
+el('archiveAudience').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(resetResults,125);});
+el('archiveSeverity').addEventListener('change',resetResults);
 el('kevFilter').addEventListener('change',()=>{
  if(active==='all'&&el('kevFilter').value)setTab('vulnerability');else resetResults();
 });
