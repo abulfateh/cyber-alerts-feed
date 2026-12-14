@@ -164,13 +164,6 @@ a,summary{color:var(--brand)}
 @media(max-width:640px){#themeToggle{margin-inline-start:0}header{column-gap:7px}}
 
 .list-assessment{min-width:0;margin:.38rem 0 0}
-.list-assessment>dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:.32rem}
-.list-metric{min-width:0;padding:.36rem .43rem;display:grid;grid-template-columns:15px minmax(0,1fr);column-gap:.31rem;row-gap:.1rem;align-content:start;background:var(--surface-soft);border:1px solid var(--line);border-radius:.42rem}
-.list-metric>dt,.list-metric>dd{grid-column:2;margin:0;overflow-wrap:anywhere;line-height:1.22}
-.list-metric>dt{font-size:.67rem;color:var(--secondary);font-weight:550;position:relative}
-.list-metric>dt>svg{width:14px;height:14px;position:absolute;inset-inline-start:calc(-15px - .31rem);top:0;color:var(--brand)}
-.list-metric>dd{font-size:.75rem;color:var(--ink);font-weight:670}
-.list-metric.is-unknown>dd{color:var(--secondary);font-weight:500}
 .list-assessment .criteria-note{margin:.3rem 0 0}
 .dispatch>.list-assessment{grid-column:2 / -1;margin-top:-.1rem}
 .entity-mark{display:inline-grid;place-items:center;width:2rem;height:2rem;flex:none;border:1px solid var(--line);border-radius:.45rem;background:var(--surface-soft);color:var(--brand);font-size:.72rem;font-weight:750;line-height:1;overflow:hidden}
@@ -208,7 +201,7 @@ html .nav-options button[aria-current=page],html[data-theme] .nav-options button
 .signal-key small{display:block;color:#bbd4f5;margin-top:16px;font-size:.8rem}
 .brief-list{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:22px;margin-top:23px;align-items:start}
 .brief-list>section,.feed{background:var(--surface);border:1px solid var(--line);border-radius:16px;min-width:0;box-shadow:0 3px 12px #0c213604}
-.block-head,.desk-bar{border:0;border-bottom:1px solid var(--line);padding:12px 20px;align-items:center}.legend{color:var(--secondary);font-size:.78rem}
+.block-head,.desk-bar{border:0;border-bottom:1px solid var(--line);padding:12px 20px;align-items:center}
 .dispatch{padding:18px 20px;grid-template-columns:44px minmax(0,1fr) auto;gap:12px}
 .dispatch:last-child,.row:last-child{border-bottom:0}
 .dispatch button,.row-title{font-size:.98rem;font-weight:660;line-height:1.4;letter-spacing:-.012em}
@@ -216,13 +209,7 @@ html .nav-options button[aria-current=page],html[data-theme] .nav-options button
 .dispatch .entity-mark,.row-identity .entity-mark,.row-identity .entity-mark.has-logo{height:42px;width:44px;border-radius:10px;font:700 .8rem system-ui;color:var(--brand)}
 .ms-symbol{width:21px;height:21px;background:linear-gradient(#f25022 0 0) left top,linear-gradient(#7fba00 0 0) right top,linear-gradient(#00a4ef 0 0) left bottom,linear-gradient(#ffb900 0 0) right bottom;background-repeat:no-repeat;background-size:10px 10px}
 .entity-mark:has(.ms-symbol){background:white}
-.list-assessment>dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:11px 15px}
-.list-assessment .list-metric{display:block;padding:0;background:none;border:none}
-.list-metric>dt{font-size:.77rem;font-weight:450;color:var(--secondary);margin-bottom:4px}
-.list-metric>dd{font-size:.85rem;font-weight:620;line-height:1.3}
-.list-metric[data-signal=confirmed_in_the_wild] dd{color:var(--alert)}
-.list-metric:is([data-signal=public_poc],[data-signal=trending]) dd,.report-note{color:var(--caution)}
-.report-note{font-size:.8rem;margin:9px 0 0;font-weight:580}
+.report-note{color:var(--caution);font-size:.8rem;margin:9px 0 0;font-weight:580}
 .visually-hidden,.controls label[for=search]{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .desk:not(.reading){display:block}.desk:not(.reading) .reader{display:none}.desk.reading #readerBack{display:inline-flex;margin-bottom:16px}
 .row{padding:16px;cursor:pointer}.row-btn,.row-btn[aria-current=true]{padding:0;border:0;min-height:0;background:none}
@@ -234,7 +221,6 @@ html .nav-options button[aria-current=page],html[data-theme] .nav-options button
 .controls{grid-template-columns:1fr auto;align-items:center}.controls>details,.applied{grid-column:1/-1}
 .desk:not(.reading) .row:has(.list-assessment){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);align-items:center;gap:24px}
 .desk:not(.reading) .row>.list-assessment{padding:0}
-.desk:not(.reading) .list-assessment>dl{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
 }
 @media(max-width:1080px){.brief-list{grid-template-columns:1fr}.desk.reading .row dl{grid-template-columns:1fr 1fr}}
 @media(max-width:790px){
@@ -246,7 +232,6 @@ html .nav-options button[aria-current=page],html[data-theme] .nav-options button
 }
 @media(max-width:520px){
 .dispatch{grid-template-columns:44px minmax(0,1fr)}.dispatch time{grid-column:2;grid-row:2;padding:0;margin-top:-6px}.dispatch>.list-assessment{grid-row:3}
-.list-assessment>dl{grid-template-columns:repeat(2,minmax(0,1fr))}
 .views{display:flex}.views button{padding-inline:6px;flex:auto;font-size:.81rem}
 .issue time{max-width:10ch}.block-head h3{font-size:1.04rem}.block-head{gap:0}.leading h3{max-width:100%}
 }
@@ -259,7 +244,6 @@ html .nav-options button[aria-current=page],html[data-theme] .nav-options button
 .metric-caption strong{font-size:.87rem;color:var(--ink);font-weight:620}
 .criteria .criteria-tile[aria-expanded=true]{background:var(--brand-soft);border-color:var(--brand)}
 [data-theme=dark] .criteria-tile.t-info{color:var(--brand)}
-.desk-bar:has(+ #results:not(:has(.list-assessment))) .legend{display:none}
 #feedStatus[data-stale]{color:var(--caution)}
 @media(max-width:790px){
 header{padding:9px 0 5px;gap:6px}
@@ -277,8 +261,104 @@ header{padding:9px 0 5px;gap:6px}
 .leading h3 .entity-mark,.tags .entity-mark{width:40px;height:40px;vertical-align:middle;font:700 .82rem system-ui;letter-spacing:0;border-radius:10px}
 .leading h3 .entity-mark{margin:0 11px 3px 0;background:#fff;color:#193971}
 .entity-mark.has-logo{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+/* Compact controls and assessment strips */
+.icon-only,#themeToggle,.block-head .icon-only,.nav-options #jumpPush,.utility-strip #refresh,#filterSummary{
+ display:inline-flex;justify-content:center;align-items:center;box-sizing:border-box;min-width:44px;min-height:44px;padding:0;gap:5px;border-radius:11px;flex:none;color:var(--brand)}
+#themeToggle{width:44px;color:var(--ink)}#themeToggle span{display:none}
+.icon-only svg,#filterSummary svg{width:21px;height:21px}
+button.icon-only:hover:not([disabled]),#filterSummary:hover{background:var(--brand-soft);box-shadow:none}
+.leading-copy button,.label-toggle,.block-head button.label-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.leading-copy button svg,.label-toggle svg{width:17px;height:17px}
+.block-head>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.label-toggle,.block-head button.label-toggle{min-height:44px;border:0;border-radius:9px;color:var(--secondary);background:transparent;font-size:.82rem;font-weight:600;padding:0 9px}
+html[data-theme] button.label-toggle[aria-pressed=true]{background:var(--brand-soft);color:var(--brand)}
+.desk-bar:not(:has(+ #results .list-assessment)) .label-toggle{display:none}
+.block-head,.desk-bar{padding-block:7px}
+.signal-strip{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:305px;gap:2px}
+.list-assessment{margin:0;cursor:default;min-width:0}
+.list-assessment .signal-strip button.signal{
+ width:44px;min-width:44px;height:44px;min-height:44px;padding:0;display:flex;align-items:center;justify-content:center;
+ border:none;border-radius:11px;background:transparent;color:var(--tone);position:relative}
+.tone-confirmed{--tone:var(--alert);--badge:#c53345}
+.tone-caution{--tone:#af5b06;--badge:#ac5505}
+.tone-neutral{--tone:#087257;--badge:#087257}
+.tone-info{--tone:var(--brand);--badge:#235eaf}
+.tone-unknown{--tone:#697990;--badge:#66758b}
+[data-theme=dark] .tone-caution{--tone:#ffc06c}
+[data-theme=dark] .tone-neutral{--tone:#58dcb0}
+[data-theme=dark] .tone-unknown{--tone:#a5b3c9}
+.signal-symbol{display:grid;place-items:center;position:relative;width:26px;height:26px;flex:none}
+.signal-symbol>svg{width:22px;height:22px;stroke-width:1.8}
+.signal-badge{position:absolute;right:-6px;bottom:-5px;display:grid;place-items:center;box-shadow:0 0 0 2px var(--surface);border-radius:50%;width:15px;height:15px;color:white;background:var(--badge)}
+.signal-badge svg{width:13px;height:13px;stroke-width:2.6}
+.tone-unknown .signal-badge{background:var(--surface-soft);color:var(--secondary);border:1px solid var(--control)}
+.list-assessment .signal-strip button.signal:is(:hover,[aria-expanded=true]){box-shadow:inset 0 0 0 1px var(--tone);background:var(--surface-soft);color:var(--tone)}
+.signal-info{margin:7px 0 3px;border-radius:8px;background:var(--surface-soft);padding:9px 12px;display:flex;gap:3px 9px;flex-wrap:wrap;align-items:baseline;font-size:.87rem;overflow-wrap:anywhere}
+.signal-info small{width:100%;color:var(--secondary);font-size:.8rem}
+.signal-caption,.list-assessment .vendor-line{display:none}
+.with-labels .list-assessment .vendor-line{display:block;color:var(--secondary);font-size:.84rem;overflow-wrap:anywhere;margin-bottom:6px}
+.with-labels .signal-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,134px),1fr));max-width:none;gap:5px}
+.with-labels .list-assessment .signal-strip button.signal{width:100%;height:auto;gap:10px;justify-content:start;padding:6px;text-align:start}
+.with-labels .signal-caption{display:grid;gap:3px;line-height:1.24;font-size:.8rem;overflow-wrap:anywhere}
+.signal-caption small{color:var(--secondary);font-size:.75rem;font-weight:500}
+.signal-caption strong{font-weight:650}
+.list-assessment .criteria-note,.list-assessment .report-note{margin:5px 0 0;line-height:1.4;overflow-wrap:anywhere}
+.row{padding:14px 18px}.row .row-head{justify-content:flex-start;align-items:baseline;margin-left:56px;font-weight:450}
+.row-head .row-cve{font-size:.78rem}
+.row-btn{grid-template-columns:minmax(0,1fr)}
+.row-identity{align-items:center}.row>.list-assessment{padding:6px 0 0}
+.dispatch{gap:6px 12px;padding-block:14px}
+.dispatch>.list-assessment{margin:0}
+.card .summary-heading{font-size:1rem;margin:18px 0 6px}
+.card .action-note{padding:14px;background:var(--brand-soft);border-radius:10px;margin:16px 0}
+.action-note strong{color:var(--brand)}
+#filtersPanel:not([open]){padding:0;border:0;background:transparent;justify-self:end}
+#filterSummary{list-style:none}#filterSummary::-webkit-details-marker{display:none}
+#filtersPanel:not([open]) #filterSummary{border:1px solid var(--control);background:var(--surface);padding-inline:9px}
+#filtersPanel[open] #filterSummary{display:flex;justify-content:flex-start;gap:9px}
+#filtersPanel[open] #filterSummary::after{content:'Filters  ×'}
+.controls{grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.controls>div:first-child{min-width:0}.controls .views{grid-row:2;grid-column:1/-1}
+.controls #filtersPanel:not([open]){grid-column:2;grid-row:1}
+.controls #filtersPanel[open],.controls .applied{grid-column:1/-1}
+.controls:has(#filtersPanel:is([open],[hidden]))>div:first-child{grid-column:1/-1}
+@media(min-width:960px){
+ .controls{grid-template-columns:minmax(0,1fr) auto auto}
+ .controls .views{grid-column:2;grid-row:1}
+ .controls #filtersPanel:not([open]){grid-column:3}
+ .controls:has(#filtersPanel:is([open],[hidden]))>div:first-child{grid-column:1}
+ .desk:not(.reading) .row:has(.list-assessment){grid-template-columns:minmax(0,1fr) minmax(285px,32%);gap:24px}
+ .desk:not(.reading) .signal-strip{margin-left:auto;max-width:100%}
+ .with-labels .desk:not(.reading) .row:has(.list-assessment){grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+}
+@media(max-width:790px){
+ .nav-options #jumpPush{width:44px;flex:none}
+ .block-head,.desk-bar{padding:6px 12px;gap:4px}
+ .dispatch{padding:12px 14px;gap:5px 10px}
+ .dispatch>.list-assessment{grid-column:1/-1}
+ .signal-strip{max-width:100%}.row{padding:12px 14px}
+ .row .row-head{margin-left:0}.block-head>div{gap:4px}
+}
+@media(max-width:520px){
+ .dispatch time{margin:0}.dispatch>.list-assessment{grid-row:3}
+ .label-toggle,.block-head button.label-toggle{padding-inline:6px}
+ .desk-bar #resultCount{font-size:.75rem}
+ .controls .views button{flex:auto}
+}
+@media(max-width:365px){
+ .block-head button.label-toggle{font-size:0;gap:0;width:44px}
+ .desk-bar #resultCount{flex-basis:100%}
+ .row{padding-inline:10px}
+}
+@media(forced-colors:active){.signal-badge{outline:1px solid ButtonText}.signal[aria-expanded=true]{outline:2px solid Highlight}}
+
+html:not(.with-labels) .repeated-scope{display:none}
+.desk-bar .label-toggle{margin-right:auto;margin-left:6px}
+.dispatch .signal-caption small{margin-top:0}
+@media(min-width:791px){.desk.reading .row .row-head{margin-left:0}}
+@media(max-width:365px){.desk-bar .label-toggle{margin-left:auto;margin-right:0}}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.013">
+<meta name="cyber-alerts-release" content="2026.12.14.014">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
@@ -301,8 +381,8 @@ header{padding:9px 0 5px;gap:6px}
  <div class="issue"><div><h2 id="briefTitle" tabindex="-1">Security briefing</h2></div><time id="issueDate"></time></div>
  <div id="lead" class="leading"><div class="leading-copy"><p class="eyebrow">Checking the feed</p><h3>Loading the briefing</h3></div></div>
  <div class="brief-list">
-  <section aria-labelledby="vulnHeading"><div class="block-head"><div><h3 id="vulnHeading">Recent vulnerabilities</h3><small class="legend">— Unknown</small></div><button id="moreVuln" type="button" aria-label="See all vulnerabilities">See all</button></div><div id="briefVuln"></div></section>
-  <section aria-labelledby="newsHeading"><div class="block-head"><div><h3 id="newsHeading">Recent news</h3></div><button id="moreNews" type="button" aria-label="See all news">See all</button></div><div id="briefNews"></div></section>
+  <section aria-labelledby="vulnHeading"><div class="block-head"><div><h3 id="vulnHeading">Vulnerabilities</h3><button class="label-toggle" aria-label="Labels" type="button" aria-pressed="false" title="Show assessment labels">Labels</button></div><button id="moreVuln" type="button" aria-label="See all vulnerabilities">See all</button></div><div id="briefVuln"></div></section>
+  <section aria-labelledby="newsHeading"><div class="block-head"><div><h3 id="newsHeading">News</h3></div><button id="moreNews" type="button" aria-label="See all news">See all</button></div><div id="briefNews"></div></section>
  </div>
 </section>
 <section id="reportPage" aria-label="Briefing report" hidden><div class="report-tools"><button id="reportBack" type="button">← Back to briefing</button></div><div id="focusReading"></div></section>
@@ -310,7 +390,7 @@ header{padding:9px 0 5px;gap:6px}
 <section class="controls" aria-label="Search and filters">
 <div><label for="search">Search alerts</label><div class="searchline"><input type="search" id="search" placeholder="Product, vendor, CVE or keyword" autocomplete="off" spellcheck="false"><button id="clearSearch" type="button" hidden>Clear</button></div></div>
 <div class="views" role="group" aria-label="Record type">
-<button type="button" data-tab="all" aria-pressed="true">All records</button>
+<button type="button" data-tab="all" aria-pressed="true">All</button>
 <button type="button" data-tab="vulnerability" aria-pressed="false">Vulnerabilities</button>
 <button type="button" data-tab="news" aria-pressed="false">News</button>
 </div>
@@ -320,7 +400,7 @@ header{padding:9px 0 5px;gap:6px}
 </section>
 <div class="desk" id="desk">
 <section class="feed" aria-labelledby="feed-heading">
-<div class="desk-bar"><h2 id="feed-heading">Recent reports</h2><small class="legend">— Unknown</small><p id="resultCount" class="muted" role="status" tabindex="-1">Loading alerts…</p></div>
+<div class="desk-bar"><h2 id="feed-heading">Reports</h2><button class="label-toggle" aria-label="Labels" type="button" aria-pressed="false" title="Show assessment labels">Labels</button><p id="resultCount" class="muted" role="status" tabindex="-1">Loading alerts…</p></div>
 <div id="results" aria-label="Alert records" aria-busy="true"></div>
 <div class="pager" id="pager" hidden><button id="more" class="primary" type="button">Show more</button></div>
 </section>
@@ -379,7 +459,7 @@ let selection='',reading=false,lastDrawn=[],timer=0,reopenHistory=false;
 const media=matchMedia('(max-width:790px)');
 const viewKey='cyber-alerts:archive-workspace:v1';
 function saveWorkspace(){
- try{sessionStorage.setItem(viewKey,JSON.stringify({active,query:el('search').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]')}));}catch{}
+ try{sessionStorage.setItem(viewKey,JSON.stringify({active,query:el('search').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
 }
 function restoreWorkspace(){
  try{
@@ -494,6 +574,14 @@ function sourceList(src) {
 
 const svgNS='http://www.w3.org/2000/svg';
 const glyphs={
+ refresh:'M20 11a8 8 0 0 0-14-4L3 10m0-6v6h6M4 13a8 8 0 0 0 14 4l3-3m0 6v-6h-6',
+ bell:'M18 9a6 6 0 0 0-12 0c0 5-2 6-2 8h16c0-2-2-3-2-8M10 21a3 3 0 0 0 4 0',
+ arrow:'M4 12h16m-7-7 7 7-7 7',diagonal:'M5 19 19 5M6 5h13v13',
+ filter:'M3 6h5m4 0h9M3 18h9m4 0h5M3 12h12m4 0h2M8 4v4h4V4zM12 16v4h4v-4zM15 10v4h4v-4z',
+ labels:'M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11',close:'m6 6 12 12M6 18 18 6',
+ target:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M18 12a6 6 0 1 1-12 0 6 6 0 1 1 12 0M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+ gear:'M10 2h4l.7 2.6 2 .9L19 4.3l2.7 3-1.4 2.2.7 2.1 2 .9-.7 3.6-2.6.2-1.4 1.8.4 2.4-3.4 1.5-1.6-2h-3.4l-1.6 2-3.4-1.5.4-2.4-1.4-1.8-2.6-.2L1 12.5l2-.9.7-2.1-1.4-2.2 2.7-3 2.3 1.2 2-.9ZM16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
+ puzzle:'M3 7h5V5a2.5 2.5 0 0 1 5 0v2h5v5h2a2.5 2.5 0 0 1 0 5h-2v4h-5v-1a2.5 2.5 0 0 0-5 0v1H3v-5h1a2.5 2.5 0 0 0 0-5H3Z',
  building:'M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M15 9h.01M9 13h.01M15 13h.01M10 21v-4h4v4',
  shield:'M12 22c4-2 8-5.5 8-10V5l-8-3-8 3v7c0 4.5 4 8 8 10Z M12 8v5m0 3h.01',
  globe:'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z',
@@ -529,8 +617,9 @@ function criteria(entry,scope=''){
  let selected=null;
  for(const key of keys){
   const raw=values(entry,key);
-  const [main,states]=taxonomy[key];
-  const [state,tone]=key==='vendor'&&raw.some(known)?['check','neutral']:states[raw[0]]||(known(raw[0])?['dash','info']:['question','unknown']);
+  const [base,states]=taxonomy[key];
+  const main=signalIcons[key]||base;
+  const [state,tone]=key==='vendor'&&raw.some(known)?['check','neutral']:Object.hasOwn(states,raw[0])?states[raw[0]]:(known(raw[0])?['dash','info']:['question','unknown']);
   const actual=raw.map(v=>label(key,v)).join(', ');
   const name=labels[key][0];
   const button=text('button','','criteria-tile t-'+tone);
@@ -757,27 +846,90 @@ const listNames={
  vendor:'Vendor',exploitability_status:'Exploitation',typical_exposure:'Typical exposure',
  configuration_required:'Configuration',social_trend:'Social trend',public_exploit_status:'Public PoC / exploit'
 };
+const signalNames={
+ exploitability_status:'Exploitation',typical_exposure:'Typical exposure',
+ configuration_required:'Configuration',social_trend:'Social trend',public_exploit_status:'Public PoC / exploit'
+};
+const signalIcons={exploitability_status:'target',typical_exposure:'globe',configuration_required:'gear',social_trend:'up',public_exploit_status:'puzzle'};
+const signalShort={
+ confirmed_in_the_wild:'Confirmed',demonstrated_not_confirmed_in_the_wild:'Demo only',
+ usually_internet_facing:'Internet-facing',usually_internal:'Internal',
+ default:'Default affected',non_default_required:'Non-default required',
+ trending:'Trending',normal:'Normal',low:'Low',not_observed:'Not observed',public_poc:'Published'
+};
+const labelPreference='cyber-alerts:signal-labels';
+function setSignalLabels(on){
+ document.documentElement.classList.toggle('with-labels',on);
+ document.querySelectorAll('.label-toggle').forEach(b=>b.setAttribute('aria-pressed',String(on)));
+}
+for(const b of document.querySelectorAll('.label-toggle')){
+ b.prepend(icon('labels'));
+ b.addEventListener('click',()=>{
+  const on=b.getAttribute('aria-pressed')!=='true';
+  setSignalLabels(on);
+  try{localStorage.setItem(labelPreference,String(on));}catch{}
+ });
+}
+try{setSignalLabels(localStorage.getItem(labelPreference)==='true');}catch{setSignalLabels(false);}
+for(const [id,glyph,title] of [['refresh','refresh','Refresh feed'],['jumpPush','bell','Notifications'],['moreVuln','arrow','See all vulnerabilities'],['moreNews','arrow','See all news'],['clearSearch','close','Clear search']]){
+ const button=el(id);button.replaceChildren(icon(glyph));button.title=title;button.setAttribute('aria-label',title);button.classList.add('icon-only');
+}
+el('themeToggle').title='Dark mode';
+function updateFilterSummary(n){
+ const summary=el('filterSummary');
+ summary.replaceChildren(icon('filter'));
+ summary.title='Vulnerability filters'+(n?' ('+n+' active)':'');
+ summary.setAttribute('aria-label',summary.title);
+ if(n)summary.append(text('span',String(n)));
+}
 function listAssessment(record,[entry,scope]){
- const block=text('div','','list-assessment'), metrics=text('dl','');
- metrics.setAttribute('aria-label','Vulnerability criteria');
- for(const key of keys){
-  const raw=values(entry,key);
-  const group=text('div','','list-metric'+(raw.every(v=>!known(v))?' is-unknown':''));
-  const term=text('dt',listNames[key]);
-  const short={confirmed_in_the_wild:'Confirmed',demonstrated_not_confirmed_in_the_wild:'Demo only · unconfirmed',usually_internet_facing:'Internet-facing',usually_internal:'Internal',default:'Default affected',non_default_required:'Non-default required',normal:'Normal',low:'Low',public_poc:'Published'};
-  group.dataset.signal=raw[0];
-  const value=text('dd',raw.map(v=>!known(v)?'—':key==='vendor'?v:short[v]||label(key,v)).join(', '));
-  value.title=raw.map(v=>label(key,v)).join(', ');
-  if(raw.every(v=>!known(v)))value.append(text('span','Unknown','visually-hidden'));
-  group.append(term,value);
-  metrics.append(group);
+ const block=text('div','','list-assessment');
+ const strip=text('div','','signal-strip');strip.setAttribute('role','group');strip.setAttribute('aria-label','Vulnerability criteria');
+ const info=text('div','','signal-info');info.hidden=true;info.id='signal-'+(++criterionPanelId);info.setAttribute('role','status');
+ const vendors=values(entry,'vendor').map(v=>label('vendor',v)).join(', ');
+ const vendor=text('small','Vendor · '+vendors,'vendor-line');
+ let activeButton=null;
+ function close(){
+  activeButton?.setAttribute('aria-expanded','false');activeButton=null;info.hidden=true;
  }
- block.append(metrics);
- if(reportNote(record,entry))block.append(text('p','Exploitation report · status unconfirmed','report-note'));
- if(scope)block.append(text('p',scope,'criteria-note'));
+ for(const [key,heading] of Object.entries(signalNames)){
+  const value=values(entry,key)[0];
+  const [state,level]=Object.hasOwn(taxonomy[key][1],value)?taxonomy[key][1][value]:['question','unknown'];
+  const actual=label(key,value);
+  const button=text('button','','signal tone-'+level);
+  button.type='button';button.title=heading+' · '+actual;
+  button.setAttribute('aria-label',heading+': '+actual);
+  button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls',info.id);
+  const symbol=text('span','','signal-symbol'),badge=text('span','','signal-badge');
+  badge.append(icon(state));symbol.append(icon(signalIcons[key]),badge);
+  const caption=text('span','','signal-caption');caption.append(text('small',heading),text('strong',Object.hasOwn(signalShort,value)?signalShort[value]:actual));
+  button.append(symbol,caption);
+  button.addEventListener('click',()=>{
+   const same=button===activeButton;close();if(same)return;
+   activeButton=button;button.setAttribute('aria-expanded','true');
+   info.replaceChildren(text('strong',heading),text('span',actual));
+   if(block.querySelector('.repeated-scope')&&!document.documentElement.classList.contains('with-labels'))info.append(text('small',scope));
+   if(key==='social_trend'&&entry.social_trend_checked_at)info.append(text('small','Checked '+date(entry.social_trend_checked_at)));
+   if(key==='public_exploit_status'&&value==='not_observed')info.append(text('small','Absence of evidence does not rule out an exploit.'));
+   if(key==='typical_exposure'&&known(value))info.append(text('small','Typical deployment only. Actual exposure can vary.'));
+   info.hidden=false;
+  });
+  strip.append(button);
+ }
+ block.addEventListener('keydown',e=>{if(e.key==='Escape'&&activeButton){e.preventDefault();activeButton.focus();close();}});
+ block.append(vendor,strip,info);
+ if(reportNote(record,entry))block.append(text('p','Exploitation unconfirmed','report-note'));
+ if(scope){
+  const parts=scope.split(' · ');
+  const repeated=parts[0]==='Latest report assessment'&&parts.slice(1).every(x=>listTitle(record).includes(x)||arr(record.cves).includes(x));
+  block.append(text('p',scope,'criteria-note'+(repeated?' repeated-scope':'')));
+ }
  return block;
 }
-
+function listTitle(record){
+ const title=clean(record.title)||clean(record.product)||'Untitled record';
+ return record.type==='vulnerability'?title.replace(/\s+—\s+(?:Vulnerability Alert|Vulnerability Update|Security Advisory)$/i,''):title;
+}
 function eventCard(e,showAssessment=false,record=null){
  const wrap=text('section','','event');
  wrap.append(text('h3',clean(e.type)||'Report'),text('p',date(e.reported_at,true),'muted'));
@@ -814,19 +966,22 @@ function card(record,filters={}) {
   wrapper.append(criteria(...assessment));
   if(reportNote(record,assessment[0]))wrapper.append(text('p','Exploitation report · status unconfirmed','report-note'));
  }
- if(latest?.summary)wrapper.append(text('p',clean(latest.summary)));
- else if(record.summary)wrapper.append(text('p',clean(record.summary)));
+ const summary=clean(latest?.summary)||clean(record.summary);
+ if(summary)wrapper.append(text('h3','Summary','summary-heading'),text('p',summary));
  if(clean(latest?.recommended_action)){
   const action=text('section','','action-note');
-  action.append(text('strong','Recommended action in the latest report'),text('p',clean(latest.recommended_action)));wrapper.append(action);
+  action.append(text('strong','Action'),text('p',clean(latest.recommended_action)));wrapper.append(action);
  }
  if(latest){
   const refs=sourceList(latest.sources||[latest.source]);
-  if(refs.children.length)wrapper.append(text('h3','Latest report sources','source-heading'),refs);
+  if(refs.children.length){
+   const sources=document.createElement('details');sources.className='latest-sources';
+   sources.append(text('summary','Sources ('+refs.children.length+')'),refs);wrapper.append(sources);
+  }
  }
  if(updates.length||arr(record.affected_components).length){
   const details=document.createElement('details');
-  details.append(text('summary',updates.length===1?'Report details and sources':updates.length+' reports and sources'));
+  details.append(text('summary',updates.length===1?'Report details':'History ('+updates.length+')'));
   let populated=false;
   function populate(){
    if(populated)return;populated=true;
@@ -865,17 +1020,19 @@ function row(r,filters){
  b.type='button';b.setAttribute('aria-controls','reader');b.dataset.key=key;
  b.setAttribute('aria-current',String(selection===key));
  const header=text('span','','row-head');
- header.append(text('span',r.type==='vulnerability'?'Vulnerability':'News'),text('span',date(r.updated_at||r.first_reported_at)));
+ if(active==='all')header.append(text('span',r.type==='vulnerability'?'Vulnerability':'News'));
+ header.append(text('span',date(r.updated_at||r.first_reported_at)));
  const isVuln=r.type==='vulnerability';
  const classification=isVuln?displayAssessment(r,arr(r.events).at(-1),filters):[{}];
  const identity=text('span','','row-identity');
- identity.append(entityMark(r,classification[0]),text('span',clean(r.title)||clean(r.product)||'Untitled record','row-title'));
- b.append(header,identity);
- if(arr(r.cves).length)b.append(text('span',r.cves.join(' · '),'row-cve'));
+ identity.append(entityMark(r,classification[0]),text('span',listTitle(r),'row-title'));
+ b.append(identity);
+ if(arr(r.cves).length)header.prepend(text('span',r.cves.join(' · '),'row-cve'));
+ b.append(header);
  b.addEventListener('click',()=>{reopenHistory=false;selection=key;reading=true;renderReader(true);saveWorkspace();});
  node.append(b);
  if(isVuln)node.append(listAssessment(r,classification));
- node.addEventListener('click',e=>{if(!b.contains(e.target)&&!window.getSelection()?.toString())b.click();});
+ node.addEventListener('click',e=>{if(!b.contains(e.target)&&!e.target.closest('.list-assessment')&&!window.getSelection()?.toString())b.click();});
  return node;
 }
 function renderReader(focus=false){
@@ -885,7 +1042,7 @@ function renderReader(focus=false){
  for(const b of el('results').querySelectorAll('button[data-key]'))b.setAttribute('aria-current',String(b.dataset.key===selection));
  if(!hit||!reading){area.replaceChildren(text('p','Evidence and history','eyebrow reader-label'),text('h2','Select an alert'),text('p','Read the report, check its evidence and open the original sources.','muted'));return;}
  const view=card(hit,active==='news'?{}:selectsValue());
- view.prepend(text('p','Evidence and history','eyebrow reader-label'));
+ 
  const title=view.querySelector('h2');title.tabIndex=-1;
  area.replaceChildren(view);
  if(focus){
@@ -906,7 +1063,7 @@ function goBack(){
 function draw(){
  const words=el('search').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
  const f=active==='news'?{}:selectsValue();const nf=Object.values(f).reduce((n,v)=>n+v.length,0);
- el('filterSummary').textContent='Vulnerability filters'+(nf?' ('+nf+' active)':'');
+ updateFilterSummary(nf);
  activeFilters(f);el('clearSearch').hidden=!el('search').value;
  if(!ready)return;
  const list=records.filter(x=>matches(x,words,f));
@@ -956,7 +1113,7 @@ function dispatches(where,items,kind){
   const line=text('article','','dispatch');
   const classification=kind==='vulnerability'?displayAssessment(r,arr(r.events).at(-1),{}):[{}];
   const mark=entityMark(r,classification[0],kind);
-  const b=briefingAction(clean(r.title)||clean(r.product)||'Untitled record',r);
+  const b=briefingAction(listTitle(r),r);
   const extra=arr(r.cves).map(clean).filter(Boolean).join(' · ');
   if(extra)b.append(text('small',extra));
   const time=text('time',Number.isFinite(latestTime(r))?shortDate.format(latestTime(r)):'Date unknown');
@@ -981,8 +1138,8 @@ function renderBrief(sample){
   const summary=clean(ev?.recommended_action)||clean(ev?.summary)||clean(latest.summary);
   const meta=[...arr(latest.cves).slice(0,2),...(arr(latest.cves).length>2?['+'+(latest.cves.length-2)]:[]),date(latest.updated_at||latest.first_reported_at)].join('  ·  ');
   intro.append(text('p',meta,'lead-meta'));
-  side.append(text('p',clean(ev?.recommended_action)?'Recommended action':'Report summary','eyebrow'),text('p',summary||'Open the report for available evidence.'));
-  const b=briefingAction('Read the report →',latest,recent?{exploitability_status:['confirmed_in_the_wild'],typical_exposure:['usually_internet_facing']}:{});intro.append(b);
+  side.append(text('p',clean(ev?.recommended_action)?'Action':'Summary','eyebrow'),text('p',summary||'Open the report for available evidence.'));
+  const b=briefingAction('View report',latest,recent?{exploitability_status:['confirmed_in_the_wild'],typical_exposure:['usually_internet_facing']}:{});b.append(icon('diagonal'));intro.append(b);
  }else intro.append(text('p',sample?'Offline sample':'Vulnerability watch','eyebrow'),text('h3','No vulnerability reports yet'),text('p','Check the news below or refresh the feed.'));
  if(!latest)side.hidden=true;
  else side.append(text('small',sample?'Saved sample · offline':recent?'Usually internet-facing  ·  Report updated within 72h':'Latest available vulnerability. No recent match for both priority criteria.'));
@@ -1001,7 +1158,7 @@ async function refresh(){
   if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
   records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type)).sort((a,b)=>clean(b.updated_at).localeCompare(clean(a.updated_at)));
   searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary])].map(clean).join(' ').toLowerCase()]));
-  reopenHistory=reopenHistory||!!el('reading').querySelector('details[open]');ready=true;populateFilters();draw();renderBrief(data.preview_snapshot===true);
+  reopenHistory=reopenHistory||!!el('reading').querySelector('details[open]:not(.latest-sources)');ready=true;populateFilters();draw();renderBrief(data.preview_snapshot===true);
   const span=data.coverage?.first_included_at&&data.coverage?.last_included_at?' · '+date(data.coverage.first_included_at)+' to '+date(data.coverage.last_included_at):'';
   el('feedStatus').textContent=(data.test_mode?'Test mode':'Feed loaded')+span;
  }catch(error){
