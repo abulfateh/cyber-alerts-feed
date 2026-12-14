@@ -45,3 +45,17 @@ el('remove').addEventListener('click',async()=>{
     show('Subscription removed from this browser. Delete the matching PUSH_PILOT secret in GitHub too.');
   }catch{show('Could not remove the browser subscription.');}
 });
+
+el('deviceTest').disabled=!supported;
+el('deviceTest').addEventListener('click',async()=>{
+  try {
+    if(window.top!==window)throw Error('Open the installed app or paste this link into Chrome.');
+    const before=Notification.permission;
+    const after=before==='granted'?before:await Notification.requestPermission();
+    if(after!=='granted')throw Error('Chrome permission: '+before+' → '+after+'. No notification sent. Installing the app does not override this permission.');
+    await navigator.serviceWorker.register('./push-worker.js',{scope:'./'});
+    const reg=await navigator.serviceWorker.ready;
+    await reg.showNotification('Cyber Alerts permission check',{body:'Local check only. This was not sent by GitHub.',icon:'./icon-192.png',tag:'cyber-alerts-local-check'});
+    show('Local notification requested. If you see it on the phone, tap Enroll this phone for the GitHub push test.');
+  }catch(e){show(e.message||'The notification permission check could not complete.');}
+});

@@ -3,7 +3,7 @@ self.addEventListener('push',event=>{
   try{
     if(event.data?.json()?.kind!=='pilot_v1')return;
     event.waitUntil(self.registration.showNotification('Cyber Alerts test',{
-      body:'Web push is working on this device.',icon:'./shield.svg',tag:'cyber-alerts-pilot',data:{path:'./push.html'}
+      body:'Web push is working on this device.',icon:new URL('./icon-192.png',self.registration.scope).href,tag:'cyber-alerts-pilot',data:{path:'./push.html'}
     }));
   }catch{}
 });
