@@ -183,7 +183,7 @@ a,summary{color:var(--brand)}
 @media(max-width:640px){.dispatch{grid-template-columns:47px minmax(0,1fr) auto}}
 .row>.list-assessment{margin:0;padding:0 .8rem .7rem calc(.8rem + 3px)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.008">
+<meta name="cyber-alerts-release" content="2026.12.14.009">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
@@ -486,35 +486,56 @@ function displayAssessment(record,latest,filters){
 }
 
 const brands={organizations:new Map(),products:new Map()};
-const brandKey=value=>clean(value).normalize('NFKC').replace(/\s+/g,' ').toLowerCase();
+const markScopes=new WeakMap();
+let catalogReady=false,catalogRequest=null;
+const brandKey=value=>clean(value).normalize('NFKC').replace(/\s*[\p{Dash_Punctuation}\u2212]\s*/gu,'-').replace(/\s+/g,' ').toLowerCase();
 function brandFor(record,entry={}){
- const names=list=>arr(list).map(x=>typeof x==='string'?x:clean(x?.name)).filter(Boolean);
- const owner=values(entry,'vendor').find(known)||values(record,'vendor').find(known);
- const organizations=[...names(entry.affected_organizations),...names(record.affected_organizations),owner,clean(record.organization)].filter(Boolean);
- const company=brands.organizations.get(brandKey(organizations[0]));
- const products=[...names(entry.affected_products),clean(entry.product),...names(record.affected_products),clean(record.product)].filter(Boolean);
- const productName=products[0];
- const productKey=brandKey(productName);
- const product=brands.products.get(brandKey(company?.name||organizations[0])+'|'+productKey)||
-  (!organizations.length?brands.products.get('|'+productKey):null)||
-  (company&&brandKey(company.name)===productKey?brands.products.get('|'+productKey):null);
+ const names=list=>arr(list).map(x=>typeof x==='string'?x:clean(x?.name)).filter(known);
+ const unique=list=>[...new Set(list.filter(known).map(name=>brandKey(brands.organizations.get(brandKey(name))?.name||name)))];
+ const declared=unique(values(entry,'vendor'));
+ const affected=unique(names(entry.affected_organizations));
+ const recordOwners=unique([...values(record,'vendor'),...names(record.affected_organizations),...names(record.vendors),clean(record.organization)]);
+ const owners=entry===record?recordOwners:declared.length?declared:affected.length?affected:recordOwners;
+ if(owners.length>1)return {name:'',logo:''};
+ const owner=owners[0];
+ const company=brands.organizations.get(owner);
+ const exactProduct=clean(entry.product);
+ const productNames=entry!==record&&known(exactProduct)?[exactProduct]:[exactProduct,...names(entry.affected_products)];
+ const productKeys=[...new Set(productNames.filter(known).map(brandKey))];
+ const productKey=productKeys[0];
+ const product=productKeys.length===1&&(brands.products.get((owner||'')+'|'+productKey)||
+  (!owner||brandKey(company?.name)===productKey?brands.products.get('|'+productKey):null));
  const available=[product,company].find(x=>x?.logo);
- return {name:available?.name||clean(productName)||clean(organizations[0]),logo:available?.logo||''};
+ return {name:available?.name||company?.name||productNames.find(known)||owner||'',logo:available?.logo||''};
 }
-function entityMark(record,entry={},kind=record.type){
+function paintEntityMark(mark,record,entry,kind){
  const {name,logo}=brandFor(record,entry);
- const el=text('span','','entity-mark'); if(name){el.setAttribute('role','img');el.setAttribute('aria-label',name);el.title=name;}else el.setAttribute('aria-hidden','true');
+ if(name){mark.removeAttribute('aria-hidden');mark.setAttribute('role','img');mark.setAttribute('aria-label',name);mark.title=name;}
+ else{mark.removeAttribute('role');mark.removeAttribute('aria-label');mark.removeAttribute('title');mark.setAttribute('aria-hidden','true');}
  const fallback=()=>{
-  el.classList.remove('has-logo');el.replaceChildren();
-  if(name)el.textContent=(name.match(/[\p{L}\p{N}]+/gu)||[]).slice(0,2).map((part,_,all)=>all.length===1?[...part].slice(0,2).join(''):[...part][0]).join('').toUpperCase();
-  if(!el.textContent)el.append(icon(kind==='vulnerability'?'shield':'newspaper'));
+  mark.classList.remove('has-logo');mark.replaceChildren();
+  if(name)mark.textContent=(name.match(/[\p{L}\p{N}]+/gu)||[]).slice(0,2).map((part,_,all)=>all.length===1?[...part].slice(0,2).join(''):[...part][0]).join('').toUpperCase();
+  if(!mark.textContent)mark.append(icon(kind==='vulnerability'?'shield':'newspaper'));
  };
  fallback();
  if(logo){
   const image=document.createElement('img');image.alt='';image.decoding='async';image.loading='lazy';
-  image.addEventListener('error',fallback,{once:true});el.classList.add('has-logo');el.replaceChildren(image);image.src=logo;
+  image.addEventListener('error',()=>{if(mark.firstElementChild===image)fallback();},{once:true});
+  mark.classList.add('has-logo');mark.replaceChildren(image);image.src=logo;
  }
- return el;
+}
+function entityMark(record,entry={},kind=record.type){
+ const mark=text('span','','entity-mark');
+ markScopes.set(mark,[record,entry,kind]);paintEntityMark(mark,record,entry,kind);return mark;
+}
+function requestBrandCatalog(){
+ if(catalogReady||catalogRequest)return;
+ catalogRequest=loadBrandCatalog().then(ok=>{
+  catalogReady=ok;
+  if(ok)for(const mark of document.querySelectorAll('.entity-mark')){
+   const scope=markScopes.get(mark);if(scope)paintEntityMark(mark,...scope);
+  }
+ }).finally(()=>{catalogRequest=null;});
 }
 async function loadBrandCatalog(){
  try{
@@ -747,13 +768,13 @@ function renderBrief(sample){
 }
 
 async function refresh(){
+ requestBrandCatalog();
  if(pending)return;pending=true;el('refresh').disabled=true;el('results').setAttribute('aria-busy','true');
  el('feedStatus').removeAttribute('data-stale');el('feedStatus').textContent=ready?'Refreshing the GitHub feed…':'Connecting to the GitHub feed…';
  try {
   const response=await fetch(source,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(20000)});
   if(!response.ok)throw new Error('Feed unavailable: '+response.status);
   const data=await response.json();
-  await branding;
   if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
   records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type)).sort((a,b)=>clean(b.updated_at).localeCompare(clean(a.updated_at)));
   searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary])].map(clean).join(' ').toLowerCase()]));
@@ -793,7 +814,6 @@ el('search').addEventListener('input',()=>{el('clearSearch').hidden=!el('search'
 el('reset').addEventListener('click',()=>{for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
 el('refresh').addEventListener('click',refresh);
 el('more').addEventListener('click',()=>{const prior=cap;cap+=24;draw();const next=el('results').children[prior];if(next){next.querySelector('button')?.focus();}});
-const branding=loadBrandCatalog();
 refresh();
 </script>
 </body></html>
