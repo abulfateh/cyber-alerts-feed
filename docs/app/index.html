@@ -488,8 +488,11 @@ html:not(.with-labels) .repeated-scope{display:none}
 @media(max-width:900px){.controls{grid-template-columns:minmax(0,1fr) auto}.controls .views{grid-column:1/-1;grid-row:2}#filterFields{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){#filterFields{grid-template-columns:1fr}.controls #filtersPanel:not([open]){padding:10px}.filter-footer .muted{display:none}#filterDone{width:100%}}
 #filterFields .multi-count.selected{color:var(--brand)}
+.targeting-evidence{border-inline-start:3px solid var(--brand);background:var(--surface-soft);padding:10px 12px;margin:12px 0;border-radius:7px;overflow-wrap:anywhere}
+.targeting-evidence h3,.targeting-evidence p{margin:0 0 .35rem}
+#archiveSectorHint{display:block;margin-top:4px;font-size:.8rem}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.023">
+<meta name="cyber-alerts-release" content="2026.12.14.024">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -531,6 +534,7 @@ html:not(.with-labels) .repeated-scope{display:none}
 <section id="filtersPanel" aria-label="Archive filters" hidden>
 <div class="filter-heading"><strong>Alert details</strong><button id="reset" type="button">Reset filters</button></div>
 <div class="archive-extra-search">
+ <div><label for="archiveSector">Targeted sector</label><select id="archiveSector" aria-describedby="archiveSectorHint"><option value="">Any targeted sector</option><option value="status:reported">Any reported sector</option><option value="status:unknown">Unknown after review</option><option value="status:unreviewed">Not yet reviewed</option><option value="status:not_applicable">Not applicable</option></select><small id="archiveSectorHint" class="muted">Source-reported targeting, not impact or audience.</small></div>
  <div><label for="archiveAudience">Target audience</label><input type="search" id="archiveAudience" placeholder="e.g. developers, customers" autocomplete="off"></div>
  <div><label for="archiveSeverity">Severity</label><select id="archiveSeverity"><option value="">Any severity</option><option value="critical">Critical</option><option value="high">High</option><option value="important">Important (vendor rating)</option><option value="medium">Medium</option><option value="moderate">Moderate (vendor rating)</option><option value="low">Low</option><option value="informational">Informational</option><option value="sev-1">SEV-1 (incident rating)</option><option value="unrated">Not rated / not recorded</option><option value="other">Other recorded rating</option></select></div><div class="kev-options"><label for="kevFilter">CISA KEV</label><select id="kevFilter"><option value="">Any</option><option value="listed">Listed · at least one CVE</option><option value="absent">Not listed</option><option value="unknown">Unknown / no CVE</option></select></div>
 </div>
@@ -725,6 +729,46 @@ function syncKevDates(){
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncKevDates();});
 setInterval(syncKevDates,60000);
 
+const sectorFilterKey=s=>'sector:'+s.toLowerCase();
+function eventTargeting(e){
+ const t=e?.targeting;
+ if(!t||!['reported','unknown','not_applicable'].includes(t.status))return null;
+ const sectors=t.status==='reported'?[...new Set(arr(t.sectors).map(clean).filter(Boolean))]:[];
+ if(t.status==='reported'&&!sectors.length)return null;
+ return {status:t.status,sectors,reason:clean(t.reason),sources:arr(t.sources)};
+}
+function reportTargeting(record){
+ return arr(record.events).slice().reverse().map(eventTargeting).find(Boolean)||eventTargeting(record)||{status:'unreviewed',sectors:[],reason:'',sources:[]};
+}
+function targetingLabel(info){
+ return info.status==='reported'?info.sectors.join(', '):({unknown:'Unknown after review',not_applicable:'Not applicable',unreviewed:'Not yet reviewed'}[info.status]||'Not yet reviewed');
+}
+function targetingMatches(info,value){
+ if(!value)return true;
+ if(value.startsWith('status:'))return value==='status:'+info.status;
+ return info.status==='reported'&&info.sectors.some(s=>sectorFilterKey(s)===value);
+}
+let pendingArchiveSector='';
+function populateSectorOptions(records){
+ const select=el('archiveSector');
+ const prior=pendingArchiveSector||select.value;
+ pendingArchiveSector='';
+ for(const option of select.querySelectorAll('option[data-sector]'))option.remove();
+ const catalog=new Map();
+ for(const r of records)for(const s of reportTargeting(r).sectors)catalog.set(sectorFilterKey(s),s);
+ for(const [key,name] of [...catalog].sort((a,b)=>a[1].localeCompare(b[1]))){
+  const option=text('option',name);option.value=key;option.dataset.sector='true';select.append(option);
+ }
+ if([...select.options].some(o=>o.value===prior))select.value=prior;
+}
+function targetingBlock(info){
+ const block=text('section','','targeting-evidence');
+ block.append(text('h3','Targeted sector'),text('p',targetingLabel(info)));
+ if(info.reason)block.append(text('p',info.reason,'muted'));
+ const links=sourceList(info.sources);if(links.children.length)block.append(links);
+ return block;
+}
+
 const archiveSeverityKeys=['critical','high','important','medium','moderate','low','informational','sev-1','unrated','other'];
 function recordedText(value){
  return Array.isArray(value)?value.map(recordedText).filter(Boolean).join(', '):clean(value);
@@ -748,7 +792,7 @@ let archiveSearchData=new Map();
 
 const viewKey='cyber-alerts:archive-workspace:v1';
 function saveWorkspace(){
- try{sessionStorage.setItem(viewKey,JSON.stringify({active,kevFilter:el('kevFilter').value,query:el('search').value,audience:el('archiveAudience').value,severity:el('archiveSeverity').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
+ try{sessionStorage.setItem(viewKey,JSON.stringify({active,kevFilter:el('kevFilter').value,query:el('search').value,audience:el('archiveAudience').value,severity:el('archiveSeverity').value,targetSector:el('archiveSector').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
 }
 function restoreWorkspace(){
  try{
@@ -759,6 +803,7 @@ function restoreWorkspace(){
   if(Number.isInteger(s.cap))cap=Math.max(24,Math.min(480,s.cap));
   el('search').value=clean(s.query).slice(0,480);
   el('archiveAudience').value=clean(s.audience).slice(0,240);
+  pendingArchiveSector=clean(s.targetSector).slice(0,150);
   if(archiveSeverityKeys.includes(s.severity))el('archiveSeverity').value=s.severity;
   for(const k of keys)for(const v of arr(s.filters?.[k]).slice(0,140))if(clean(v))controls[k].chosen.add(v);
   selection=clean(s.selection);reading=s.reading===true;reopenHistory=s.history===true;
@@ -1287,6 +1332,7 @@ function eventCard(e,showAssessment=false,record=null){
   }
  }
  if(e.note)wrap.append(text('p',clean(e.note)));
+ const target=eventTargeting(e);if(target)wrap.append(targetingBlock(target));
  const links=sourceList(e.sources||[e.source]);if(links.children.length)wrap.append(links);
  return wrap;
 }
@@ -1448,6 +1494,8 @@ function card(record,filters={}) {
  }
  const summary=clean(latest?.summary)||clean(record.summary);
  if(summary)wrapper.append(text('h3','Summary','summary-heading'),text('p',summary));
+ const scopeOfTarget=reportTargeting(record);
+ if(scopeOfTarget.status!=='unreviewed')wrapper.append(targetingBlock(scopeOfTarget));
  if(clean(latest?.recommended_action)){
   const action=text('section','','action-note');
   action.append(text('strong','Action'),text('p',clean(latest.recommended_action)));wrapper.append(action);
@@ -1477,6 +1525,7 @@ function card(record,filters={}) {
 }
 function matches(r,words,filters,extra){
  const field=archiveSearchData.get(r);
+ if(!targetingMatches(field.targeting,extra.sector))return false;
  if(extra.severity&&!field.bands.includes(extra.severity))return false;
  if(extra.audience.length&&!extra.audience.every(w=>field.audienceText.includes(w)))return false;
  if(active!=='all'&&r.type!==active)return false;
@@ -1490,10 +1539,10 @@ function matches(r,words,filters,extra){
 function activeFilters(f){
  const chips=el('applied'), chosen=Object.entries(f);
  const select=el('kevFilter');
- const audience=el('archiveAudience'),severity=el('archiveSeverity');
+ const audience=el('archiveAudience'),severity=el('archiveSeverity'),sector=el('archiveSector');
  const show=active!=='news'&&select.value;
- chips.replaceChildren();chips.hidden=!chosen.length&&!show&&!audience.value.trim()&&!severity.value;
- for(const [field,name,value] of [[audience,'Target audience',audience.value.trim()],[severity,'Severity',severity.value&&severity.selectedOptions[0].textContent]]){
+ chips.replaceChildren();chips.hidden=!chosen.length&&!show&&!audience.value.trim()&&!severity.value&&!sector.value;
+ for(const [field,name,value] of [[sector,'Targeted sector',sector.value&&sector.selectedOptions[0].textContent],[audience,'Target audience',audience.value.trim()],[severity,'Severity',severity.value&&severity.selectedOptions[0].textContent]]){
   if(!value)continue;
   const clear=text('button',name+' · '+value+' ×');clear.type='button';clear.setAttribute('aria-label','Remove '+name+' filter');
   clear.onclick=()=>{field.value='';resetResults();(el("filtersPanel").hidden?el("filterSummary"):field).focus();};chips.append(clear);
@@ -1560,10 +1609,10 @@ function goBack(){
 function draw(){
  const words=el('search').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
  const f=active==='news'?{}:selectsValue();const nf=Object.values(f).reduce((n,v)=>n+v.length,0);
- updateFilterSummary(nf+Number(active!=='news'&&!!el('kevFilter').value));
+ updateFilterSummary(nf+Number(active!=='news'&&!!el('kevFilter').value)+Number(!!el('archiveSector').value));
  activeFilters(f);el('clearSearch').hidden=!el('search').value;
  if(!ready)return;
- const extra={audience:archiveWords(el('archiveAudience').value),severity:el('archiveSeverity').value};
+ const extra={audience:archiveWords(el('archiveAudience').value),severity:el('archiveSeverity').value,sector:el('archiveSector').value};
  const list=records.filter(x=>matches(x,words,f,extra));
  el('filterDone').textContent='Show '+list.length.toLocaleString('en-US')+(list.length===1?' result':' results');
  el('resultCount').textContent=new Intl.NumberFormat().format(list.length)+(list.length===1?' record':' records')+(list.length>cap?' · showing '+cap:'');
@@ -1571,8 +1620,8 @@ function draw(){
  lastDrawn=list.slice(0,cap);
  for(const r of lastDrawn){
   const result=row(r,f), field=archiveSearchData.get(r);
-  if(extra.audience.length||extra.severity){
-   const details=[extra.audience.length&&field.audience&&'Audience: '+field.audience,extra.severity&&'Severity: '+(field.severity||'Not recorded')].filter(Boolean);
+  if(extra.audience.length||extra.severity||extra.sector){
+   const details=[extra.sector&&'Targeted sector: '+targetingLabel(field.targeting),extra.audience.length&&field.audience&&'Audience: '+field.audience,extra.severity&&'Severity: '+(field.severity||'Not recorded')].filter(Boolean);
    if(details.length)result.append(text('small',details.join(' · '),'archive-match-meta'));
   }
   frag.append(result);
@@ -1666,7 +1715,8 @@ async function refresh(){
   if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
   kev=await kevRequest;
   records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type)).sort((a,b)=>clean(b.updated_at).localeCompare(clean(a.updated_at)));
-  archiveSearchData=new Map(records.map(r=>{const f=archiveFields(r);return [r,{...f,audienceText:f.audience.toLowerCase(),bands:archiveSeverityBands(f.severity)}];}));
+  populateSectorOptions(records);
+  archiveSearchData=new Map(records.map(r=>{const f=archiveFields(r);return [r,{...f,targeting:reportTargeting(r),audienceText:f.audience.toLowerCase(),bands:archiveSeverityBands(f.severity)}];}));
   searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary]),archiveSearchData.get(r).audience,archiveSearchData.get(r).severity].map(clean).join(' ').toLowerCase()]));
   reopenHistory=reopenHistory||!!el('reading').querySelector('details[open]:not(.latest-sources)');ready=true;populateFilters();draw();renderBrief(data.preview_snapshot===true);
   const span=data.coverage?.first_included_at&&data.coverage?.last_included_at?' · '+date(data.coverage.first_included_at)+' to '+date(data.coverage.last_included_at):'';
@@ -1703,10 +1753,11 @@ tabs.forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
 el('search').addEventListener('input',()=>{el('clearSearch').hidden=!el('search').value;clearTimeout(timer);timer=setTimeout(resetResults,125);});
 el('archiveAudience').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(resetResults,125);});
 el('archiveSeverity').addEventListener('change',resetResults);
+el('archiveSector').addEventListener('change',resetResults);
 el('kevFilter').addEventListener('change',()=>{
  if(active==='all'&&el('kevFilter').value)setTab('vulnerability');else resetResults();
 });
-el('reset').addEventListener('click',()=>{el('archiveSeverity').value='';el('archiveAudience').value='';el('kevFilter').value='';for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
+el('reset').addEventListener('click',()=>{el('archiveSector').value='';el('archiveSeverity').value='';el('archiveAudience').value='';el('kevFilter').value='';for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
 el('refresh').addEventListener('click',refresh);
 el('more').addEventListener('click',()=>{const prior=cap;cap+=24;draw();const next=el('results').children[prior];if(next){next.querySelector('button')?.focus();}});
 refresh();
