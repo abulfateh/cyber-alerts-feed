@@ -74,8 +74,16 @@ h1{font-size:clamp(1.85rem,5vw,3rem)}
 #pushEnable:not([disabled]){background:var(--accent);color:#081d19;border-color:var(--accent);font-weight:700}
 #pushStatus:not(:empty){margin-top:.65rem;color:var(--muted);overflow-wrap:anywhere}
 @media(max-width:380px){main{padding-inline:.8rem}.views button{flex:initial}.action-row button{padding-inline:.64rem}#pushSettings{padding-inline:.8rem}}
+
+.search-row{display:flex;gap:.5rem;align-items:center}
+.search-row input{min-width:0;flex:1}
+.search-row button{flex:none}
+.card .report-details>summary{padding-block:.35rem}
+.card .report-details>summary:focus-visible{outline-offset:1px}
+#resultCount[data-error]{color:#ffd78b}
+@media(max-width:380px){.search-row button{padding-inline:.55rem}}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.004">
+<meta name="cyber-alerts-release" content="2026.12.14.005">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="../push-test/icon-192.png">
@@ -86,7 +94,7 @@ h1{font-size:clamp(1.85rem,5vw,3rem)}
 <header><div><p class="kicker">CYBERSECURITY · PUBLIC ARCHIVE</p><h1>Cyber Alerts Dashboard</h1><p class="muted" id="feedStatus" role="status">Connecting to the GitHub feed…</p></div><div class="action-row"><button id="refresh" type="button">Refresh feed</button><button id="installApp" type="button">Install app</button><small id="installStatus" role="status" class="muted"></small></div></header>
 <section id="releaseBanner" hidden role="status" style="margin:1rem 0;padding:.75rem;border:1px solid #8ee5d3;border-radius:.75rem"><strong>App update available.</strong> <button type="button" id="applyRelease">Update now</button></section>
 <section class="controls" aria-label="Search and filters">
-<div class="search-group"><label for="search">Search the archive</label><input type="search" id="search" placeholder="Product, vendor, CVE or keyword" autocomplete="off" spellcheck="false"></div>
+<div class="search-group"><label for="search">Search the archive</label><div class="search-row"><input type="search" id="search" placeholder="Product, vendor, CVE or keyword" autocomplete="off" spellcheck="false"><button type="button" id="clearSearch" hidden>Clear search</button></div></div>
 <div class="views" role="group" aria-label="Record type">
 <button type="button" data-tab="all" aria-pressed="true">All records</button>
 <button type="button" data-tab="vulnerability" aria-pressed="false">Vulnerabilities</button>
@@ -145,7 +153,8 @@ const prettyTime = new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',
 const date = (v,time=false) => {const d=new Date(v);return v&&!isNaN(d.getTime())?(time?prettyTime:pretty).format(d):'Date not recorded';};
 const controls = {};
 const tabs=[...document.querySelectorAll('[data-tab]')];
-let records=[], ready=false, active='all', cap=24, pending=false, searchCache=new Map();
+let records=[], ready=false, active='all', cap=24, pending=false, searchCache=new Map(), searchTimer=0;
+const expandedReports=new Set();
 const source = el('source').href;
 const copyFilters = () => Object.fromEntries(keys.map(k=>[k,[...(controls[k]?.chosen||[])]]));
 const selectsValue = () => Object.fromEntries(Object.entries(copyFilters()).filter(([,v])=>v.length));
@@ -363,10 +372,24 @@ function card(record,filters={}) {
  if(latest?.summary)wrapper.append(text('p',clean(latest.summary)));
  else if(record.summary)wrapper.append(text('p',clean(record.summary)));
  if(updates.length||arr(record.affected_components).length){
-  const details=document.createElement('details');
-  details.append(text('summary',updates.length===1?'Report details and sources':updates.length+' reports and sources'));
-  for(const update of updates.slice().reverse())if(update)details.append(eventCard(update,vulnerable,record));
-  if(arr(record.affected_components).length){details.append(text('h3','Additional classification evidence'));for(const c of record.affected_components)details.append(eventCard({...c,type:clean(c.product)||'Affected component'},vulnerable));}
+  const details=document.createElement('details');details.className='report-details';
+  const detailTitle=updates.length===0?'Additional classification evidence':updates.length===1?'Report details and sources':updates.length+' reports and sources';
+  details.append(text('summary',detailTitle));
+  const key=clean(record.id);
+  let populated=false;
+  function populateDetails(){
+   if(populated)return;populated=true;
+   const rows=document.createDocumentFragment();
+   for(const update of updates.slice().reverse())if(update)rows.append(eventCard(update,vulnerable,record));
+   if(arr(record.affected_components).length){rows.append(text('h3','Additional classification evidence'));for(const c of record.affected_components)rows.append(eventCard({...c,type:clean(c.product)||'Affected component'},vulnerable));}
+   details.append(rows);
+  }
+  if(key&&expandedReports.has(key)){populateDetails();details.open=true;}
+  details.addEventListener('toggle',()=>{
+   if(!details.isConnected)return;
+   if(details.open){if(key)expandedReports.add(key);populateDetails();}
+   else if(key)expandedReports.delete(key);
+  });
   wrapper.append(details);
  }
  return wrapper;
@@ -389,31 +412,47 @@ function draw(){
  el('resultCount').textContent=total+(list.length===1?' record':' records')+(list.length>cap?' · showing '+cap:'');
  const frag=document.createDocumentFragment();
  for(const r of list.slice(0,cap))frag.append(card(r,f));
- if(!list.length)frag.append(text('p','No matching records. Try a shorter search or reset the filters.','empty muted'));
+ if(!list.length)frag.append(text('p',!records.length?'No alerts are available in the archive yet.':'No matching records. Try a shorter search or reset the filters.','empty muted'));
  el('results').replaceChildren(frag);
  el('pager').hidden=list.length<=cap;
 }
-function resetResults(){cap=24;draw();}
+function resetResults(){clearTimeout(searchTimer);cap=24;draw();}
+function updateSearch(){
+ el('clearSearch').hidden=!el('search').value;
+ clearTimeout(searchTimer);searchTimer=setTimeout(resetResults,130);
+}
 async function refresh(){
  if(pending)return;pending=true;el('refresh').disabled=true;
  el('feedStatus').textContent=ready?'Refreshing the GitHub feed…':'Connecting to the GitHub feed…';
+ el('results').setAttribute('aria-busy','true');
+ el('resultCount').removeAttribute('data-error');
  try {
   const response=await fetch(source,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(20000)});
   if(!response.ok)throw new Error('Feed unavailable: '+response.status);
   const data=await response.json();
-  if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
+  if(!Array.isArray(data?.items))throw new Error('Unexpected feed structure');
   records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type)).sort((a,b)=>clean(b.updated_at).localeCompare(clean(a.updated_at)));
   searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary])].map(clean).join(' ').toLowerCase()]));
   ready=true;populateFilters();draw();
   const span=data.coverage?.first_included_at&&data.coverage?.last_included_at?' · '+date(data.coverage.first_included_at)+' to '+date(data.coverage.last_included_at):'';
   el('feedStatus').textContent=(data.test_mode?'Test mode':'GitHub feed loaded')+span;
  }catch(error){
-  el('feedStatus').textContent=ready?'Refresh failed. Showing previously loaded records.':'Could not load the GitHub feed. Check your connection, then tap Refresh feed.';
- }finally{pending=false;el('refresh').disabled=false;}
+  el('feedStatus').textContent=ready?'Could not refresh. Showing the last successfully loaded alerts.':'Alert feed unavailable.';
+  if(!ready){
+   el('resultCount').textContent='No records loaded.';
+   el('resultCount').dataset.error='';
+   const notice=text('section','','empty');
+   notice.append(text('h2','Could not load alerts'),text('p','Check your connection and try again. Your notification preferences haven’t changed.','muted'));
+   const retry=text('button','Retry loading alerts');retry.type='button';
+   retry.addEventListener('click',()=>{retry.disabled=true;void refresh().then(()=>el('resultCount').focus());});notice.append(retry);
+   el('results').replaceChildren(notice);el('pager').hidden=true;
+  }
+ }finally{pending=false;el('refresh').disabled=false;el('results').removeAttribute('aria-busy');}
 }
 makeFilters();
 tabs.forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
-el('search').addEventListener('input',resetResults);
+el('search').addEventListener('input',updateSearch);
+el('clearSearch').addEventListener('click',()=>{el('search').value='';el('clearSearch').hidden=true;resetResults();el('search').focus();});
 el('reset').addEventListener('click',()=>{for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
 el('refresh').addEventListener('click',refresh);
 el('more').addEventListener('click',()=>{const prior=cap;cap+=24;draw();const next=el('results').children[prior];if(next){next.tabIndex=-1;next.focus();}});
