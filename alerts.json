@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-14T07:31:25.323Z",
+    "last_included_at": "2026-12-14T08:32:04.378Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,125 @@
     }
   },
   "counts": {
-    "records": 1779,
+    "records": 1782,
     "vulnerability": 456,
-    "news": 1323,
-    "updates": 1954
+    "news": 1326,
+    "updates": 1957
   },
   "items": [
+    {
+      "id": "news-live-2026-12-14-entouch-final-scope",
+      "type": "news",
+      "title": "enTouch (Toho Pharmaceutical subsidiary) remote detailing service, Japan — Data Breach Update",
+      "product": "enTouch (Toho Pharmaceutical subsidiary) remote detailing service, Japan",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T08:32:04.378Z",
+      "updated_at": "2026-12-14T08:32:04.378Z",
+      "origin": "live_chat_sync",
+      "events": [
+        {
+          "id": "evt-live-2026-12-14-entouch-final-scope",
+          "type": "Data Breach Update",
+          "reported_at": "2026-12-14T08:32:04.378Z",
+          "title": "enTouch (Toho Pharmaceutical subsidiary) remote detailing service, Japan — Data Breach Update",
+          "sources": [
+            "https://www.tohoyk.co.jp/en/cate-others-en/812/"
+          ],
+          "summary": "Toho reported that its completed investigation confirmed theft of 13,130 records, including 2,261 with contact details, from enTouch. The company attributed the intrusion to a Metabase vulnerability but did not identify a CVE in this notice. It says patient data, recordings and card information were not in scope.",
+          "recommended_action": "Treat unexpected messages claiming to be from enTouch as suspicious. Verify notices with the company through its official inquiry channel.",
+          "product": "enTouch (Toho Pharmaceutical subsidiary) remote detailing service, Japan"
+        }
+      ]
+    },
+    {
+      "id": "news-live-2026-12-14-gaotu-user-data",
+      "type": "news",
+      "title": "Gaotu Techedu education services (China) — Data Breach",
+      "product": "Gaotu Techedu education services (China)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T08:32:03.801Z",
+      "updated_at": "2026-12-14T08:32:03.801Z",
+      "origin": "live_chat_sync",
+      "events": [
+        {
+          "id": "evt-live-2026-12-14-gaotu-user-data",
+          "type": "Data Breach",
+          "reported_at": "2026-12-14T08:32:03.801Z",
+          "title": "Gaotu Techedu education services (China) — Data Breach",
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1768259/000119312526493946/gotu-ex99_1.htm"
+          ],
+          "summary": "Gaotu’s preliminary investigation found that an unauthorized party obtained a substantial volume of data that may include phone numbers, display names, and course and order information. The affected count is unknown. Gaotu does not currently believe passwords, addresses, payment-account identifiers or national ID numbers were involved. Core services were not disrupted.",
+          "recommended_action": "Use only Gaotu’s official channels for payments or refunds. Do not share verification codes or follow unsolicited payment instructions.",
+          "product": "Gaotu Techedu education services (China)"
+        }
+      ]
+    },
+    {
+      "id": "news-live-2026-12-14-jbcc-qanat-keys",
+      "type": "news",
+      "title": "JBCC Qanat Universe cloud data integration — Supplier Data Breach",
+      "product": "JBCC Qanat Universe cloud data integration",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T08:32:03.241Z",
+      "updated_at": "2026-12-14T08:32:03.241Z",
+      "origin": "live_chat_sync",
+      "events": [
+        {
+          "id": "evt-live-2026-12-14-jbcc-qanat-keys",
+          "type": "Supplier Data Breach",
+          "reported_at": "2026-12-14T08:32:03.241Z",
+          "title": "JBCC Qanat Universe cloud data integration — Supplier Data Breach",
+          "sources": [
+            "https://www.jbcc.co.jp/news/2026/12/14/8674.html"
+          ],
+          "summary": "JBCC confirmed exposure of integration credentials and connection details for 16 partner companies and 42 customers. Email addresses were also exposed at one partner. JBCC blocked the unauthorized access and disabled credentials created by the attacker. That does not replace rotating affected customer credentials.",
+          "recommended_action": "Confirm affected integrations with JBCC. Revoke and reissue affected API tokens with the issuing service, then verify that the old tokens no longer work. Review connected services’ logs for unexpected use and preserve relevant evidence.",
+          "product": "JBCC Qanat Universe cloud data integration"
+        }
+      ]
+    },
+    {
+      "id": "news-8e4adg",
+      "type": "news",
+      "title": "Australia Post (Australia) — Data Breach",
+      "product": "Australia Post (Australia)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-08T11:45:53.418Z",
+      "updated_at": "2026-12-14T07:31:25.323Z",
+      "events": [
+        {
+          "id": "evt-2026-12-08-1k3nxxi",
+          "type": "Data Breach",
+          "reported_at": "2026-12-08T11:45:53.418Z",
+          "title": "Australia Post (Australia) — Data Breach",
+          "sources": [
+            "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+            "https://www.reuters.com/legal/litigation/australia-post-says-hack-exposes-data-5-million-customers-2026-12-08/"
+          ],
+          "summary": "Australia Post confirmed unauthorized access to customer and staff data. Reuters, citing the company, reports about 5 million customers and 335,000 current and former staff affected. Customer data was limited to name, address and email. Australia Post says no banking or card data or identity documents were accessed, and postal services are operating normally.",
+          "recommended_action": "1. Verify parcel, redelivery or payment requests through the official Australia Post app or site, not through links in unexpected messages. Use the enquiry numbers in the official notice if you receive a notification or need to check your exposure.",
+          "product": "Australia Post (Australia)"
+        },
+        {
+          "id": "evt-live-2026-12-14-australia-post-listing-sample",
+          "type": "Data Breach Update",
+          "reported_at": "2026-12-14T07:31:25.323Z",
+          "title": "Australia Post — Sale Listing Sample Verified by ABC News",
+          "sources": [
+            "https://auspost.com.au/cybersecurityincident",
+            "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"
+          ],
+          "summary": "Australia Post acknowledged reports that data from the previously disclosed breach was offered for sale. ABC News verified some sample data, not the contents or scale of the complete listing. Australia Post says the breach did not include bank or card details, tax file numbers, or identity documents.",
+          "recommended_action": "Verify unexpected delivery and payment requests through official channels; do not share passwords or verification codes.",
+          "product": "Australia Post (Australia)"
+        }
+      ]
+    },
     {
       "id": "news-live-2026-12-14-su-pay-customer-data",
       "type": "news",
@@ -45,6 +158,78 @@
           "summary": "SU-PAY confirmed a customer-management-system breach affecting about 10,300 people. Exposed information included contact and membership details, dates of birth, and the front of one national ID card. The company had not confirmed card or bank-account data exposure, altered balances, or financial losses as of December 11. SU-PAY says the app and prepaid cards remain available.",
           "recommended_action": "Watch for impersonation attempts. Verify unexpected messages through the official SU-PAY app or website and do not share verification codes.",
           "product": "SU-PAY electronic money service (Japan)"
+        }
+      ]
+    },
+    {
+      "id": "news-1vc5ym",
+      "type": "news",
+      "title": "CAINZ Reform website (Japan) — Potential Customer Data Exposure",
+      "product": "CAINZ Reform website (Japan)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-11T07:33:18.195Z",
+      "updated_at": "2026-12-14T06:31:31.928Z",
+      "events": [
+        {
+          "id": "evt-2026-12-11-j3dfwm",
+          "type": "Potential Customer Data Exposure",
+          "reported_at": "2026-12-11T07:33:18.195Z",
+          "title": "CAINZ Reform website (Japan) — Potential Customer Data Exposure",
+          "sources": [
+            "https://www.cainz.co.jp/news/19269/"
+          ],
+          "summary": "CAINZ confirmed unauthorized access and says up to 17,127 records may have been exposed, including email addresses, membership numbers, postal codes, project photos, dates and order amounts. CAINZ says card data did not leak and it has not identified misuse. The Reform site remains closed.",
+          "recommended_action": "Verify unexpected messages about your renovation or payment through CAINZ’s official contact page. CAINZ says it will notify potentially affected customers directly.",
+          "product": "CAINZ Reform website (Japan)"
+        },
+        {
+          "id": "evt-live-2026-12-14-cainz-membership-second-report",
+          "type": "Potential Customer Data Exposure",
+          "reported_at": "2026-12-14T06:31:31.928Z",
+          "title": "CAINZ membership system (Japan) — Expanded Potential Customer Data Exposure",
+          "sources": [
+            "https://www.cainz.co.jp/news/19318/"
+          ],
+          "summary": "CAINZ confirmed that its membership system was also accessed without authorization, separate from the previously reported CAINZ Reform website. It identified 388,135 potentially exposed records: 387,647 membership-number-only records, 472 also including points history, and 16 potentially including contact details or other membership data. CAINZ says card information and login passwords did not leak and had identified no misuse as of its December 13 update.",
+          "recommended_action": "Verify unexpected messages through the official CAINZ site or app. CAINZ says it will contact potentially affected members.",
+          "product": "CAINZ membership system (Japan)"
+        }
+      ]
+    },
+    {
+      "id": "news-lszbdd",
+      "type": "news",
+      "title": "Bunnings customer and supplier systems in Australia and New Zealand — Data Breach",
+      "product": "Bunnings customer and supplier systems in Australia and New Zealand",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-10T11:31:39.376Z",
+      "updated_at": "2026-12-14T04:33:13.091Z",
+      "events": [
+        {
+          "id": "evt-2026-12-10-1ibdw2f",
+          "type": "Data Breach",
+          "reported_at": "2026-12-10T11:31:39.376Z",
+          "title": "Bunnings customer and supplier systems in Australia and New Zealand — Data Breach",
+          "sources": [
+            "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+          ],
+          "summary": "Bunnings confirmed unauthorized access to names, email addresses and phone numbers relating to about 70,000 customers and suppliers. It says passwords, dates of birth, payment-card details and transaction records were not accessed. Bunnings fixed the vulnerability, is notifying those affected and reports no disruption to online or in-store shopping.",
+          "recommended_action": "1. Verify unexpected account or payment messages directly with Bunnings; do not follow links asking for personal or financial information.",
+          "product": "Bunnings customer and supplier systems in Australia and New Zealand"
+        },
+        {
+          "id": "evt-live-2026-12-14-bunnings-order-data",
+          "type": "Data Breach Update",
+          "reported_at": "2026-12-14T04:33:13.091Z",
+          "title": "Bunnings online ordering platforms — Data Breach Update",
+          "product": "Bunnings websites, apps and Marketplace in Australia and New Zealand",
+          "sources": [
+            "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
+          ],
+          "summary": "Bunnings confirmed further unauthorized access through e-commerce platforms in Australia and New Zealand. The additional scope includes names, addresses, email addresses, phone numbers and order information. It says passwords, dates of birth and credit card details were not accessed. The number affected by the additional incident is unconfirmed and shopping remains available.",
+          "recommended_action": "Verify unexpected delivery, refund or payment messages independently through Bunnings."
         }
       ]
     },
@@ -4163,42 +4348,6 @@
       ]
     },
     {
-      "id": "news-1vc5ym",
-      "type": "news",
-      "title": "CAINZ Reform website (Japan) — Potential Customer Data Exposure",
-      "product": "CAINZ Reform website (Japan)",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-11T07:33:18.195Z",
-      "updated_at": "2026-12-14T06:31:31.928Z",
-      "events": [
-        {
-          "id": "evt-2026-12-11-j3dfwm",
-          "type": "Potential Customer Data Exposure",
-          "reported_at": "2026-12-11T07:33:18.195Z",
-          "title": "CAINZ Reform website (Japan) — Potential Customer Data Exposure",
-          "sources": [
-            "https://www.cainz.co.jp/news/19269/"
-          ],
-          "summary": "CAINZ confirmed unauthorized access and says up to 17,127 records may have been exposed, including email addresses, membership numbers, postal codes, project photos, dates and order amounts. CAINZ says card data did not leak and it has not identified misuse. The Reform site remains closed.",
-          "recommended_action": "Verify unexpected messages about your renovation or payment through CAINZ’s official contact page. CAINZ says it will notify potentially affected customers directly.",
-          "product": "CAINZ Reform website (Japan)"
-        },
-        {
-          "id": "evt-live-2026-12-14-cainz-membership-second-report",
-          "type": "Potential Customer Data Exposure",
-          "reported_at": "2026-12-14T06:31:31.928Z",
-          "title": "CAINZ membership system (Japan) — Expanded Potential Customer Data Exposure",
-          "sources": [
-            "https://www.cainz.co.jp/news/19318/"
-          ],
-          "summary": "CAINZ confirmed that its membership system was also accessed without authorization, separate from the previously reported CAINZ Reform website. It identified 388,135 potentially exposed records: 387,647 membership-number-only records, 472 also including points history, and 16 potentially including contact details or other membership data. CAINZ says card information and login passwords did not leak and had identified no misuse as of its December 13 update.",
-          "recommended_action": "Verify unexpected messages through the official CAINZ site or app. CAINZ says it will contact potentially affected members.",
-          "product": "CAINZ membership system (Japan)"
-        }
-      ]
-    },
-    {
       "id": "news-pynszi",
       "type": "news",
       "title": "Panama Ministry of Health (MINSA) — Health Data Incident",
@@ -6169,42 +6318,6 @@
         "notes": "This alert contains a confirmed exploited component: FortiManager CVE-2026-147577. Do not extend that status to other products or the second CVE.",
         "reviewed_at": "2026-12-14T01:45:34.709Z"
       }
-    },
-    {
-      "id": "news-lszbdd",
-      "type": "news",
-      "title": "Bunnings customer and supplier systems in Australia and New Zealand — Data Breach",
-      "product": "Bunnings customer and supplier systems in Australia and New Zealand",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-10T11:31:39.376Z",
-      "updated_at": "2026-12-14T04:33:13.091Z",
-      "events": [
-        {
-          "id": "evt-2026-12-10-1ibdw2f",
-          "type": "Data Breach",
-          "reported_at": "2026-12-10T11:31:39.376Z",
-          "title": "Bunnings customer and supplier systems in Australia and New Zealand — Data Breach",
-          "sources": [
-            "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
-          ],
-          "summary": "Bunnings confirmed unauthorized access to names, email addresses and phone numbers relating to about 70,000 customers and suppliers. It says passwords, dates of birth, payment-card details and transaction records were not accessed. Bunnings fixed the vulnerability, is notifying those affected and reports no disruption to online or in-store shopping.",
-          "recommended_action": "1. Verify unexpected account or payment messages directly with Bunnings; do not follow links asking for personal or financial information.",
-          "product": "Bunnings customer and supplier systems in Australia and New Zealand"
-        },
-        {
-          "id": "evt-live-2026-12-14-bunnings-order-data",
-          "type": "Data Breach Update",
-          "reported_at": "2026-12-14T04:33:13.091Z",
-          "title": "Bunnings online ordering platforms — Data Breach Update",
-          "product": "Bunnings websites, apps and Marketplace in Australia and New Zealand",
-          "sources": [
-            "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident"
-          ],
-          "summary": "Bunnings confirmed further unauthorized access through e-commerce platforms in Australia and New Zealand. The additional scope includes names, addresses, email addresses, phone numbers and order information. It says passwords, dates of birth and credit card details were not accessed. The number affected by the additional incident is unconfirmed and shopping remains available.",
-          "recommended_action": "Verify unexpected delivery, refund or payment messages independently through Bunnings."
-        }
-      ]
     },
     {
       "id": "news-dlw6p1",
@@ -10469,44 +10582,6 @@
           "summary": "Woolworths temporarily took online shopping and Everyday Rewards offline for Woolworths Supermarkets in Australia and New Zealand, BIG W and Milkrun after detecting possible further unauthorized activity. Stores remained open. The outage reached New Zealand, but that does not establish that New Zealand customer data was accessed. No new data exposure or full restoration was confirmed in the notice.",
           "recommended_action": "1. Use the retailer’s official channels for order and service updates. Ignore unsolicited links offering refunds or rewards recovery.",
           "product": "Woolworths Group online shopping and Everyday Rewards"
-        }
-      ]
-    },
-    {
-      "id": "news-8e4adg",
-      "type": "news",
-      "title": "Australia Post (Australia) — Data Breach",
-      "product": "Australia Post (Australia)",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-08T11:45:53.418Z",
-      "updated_at": "2026-12-14T07:31:25.323Z",
-      "events": [
-        {
-          "id": "evt-2026-12-08-1k3nxxi",
-          "type": "Data Breach",
-          "reported_at": "2026-12-08T11:45:53.418Z",
-          "title": "Australia Post (Australia) — Data Breach",
-          "sources": [
-            "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
-            "https://www.reuters.com/legal/litigation/australia-post-says-hack-exposes-data-5-million-customers-2026-12-08/"
-          ],
-          "summary": "Australia Post confirmed unauthorized access to customer and staff data. Reuters, citing the company, reports about 5 million customers and 335,000 current and former staff affected. Customer data was limited to name, address and email. Australia Post says no banking or card data or identity documents were accessed, and postal services are operating normally.",
-          "recommended_action": "1. Verify parcel, redelivery or payment requests through the official Australia Post app or site, not through links in unexpected messages. Use the enquiry numbers in the official notice if you receive a notification or need to check your exposure.",
-          "product": "Australia Post (Australia)"
-        },
-        {
-          "id": "evt-live-2026-12-14-australia-post-listing-sample",
-          "type": "Data Breach Update",
-          "reported_at": "2026-12-14T07:31:25.323Z",
-          "title": "Australia Post — Sale Listing Sample Verified by ABC News",
-          "sources": [
-            "https://auspost.com.au/cybersecurityincident",
-            "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"
-          ],
-          "summary": "Australia Post acknowledged reports that data from the previously disclosed breach was offered for sale. ABC News verified some sample data, not the contents or scale of the complete listing. Australia Post says the breach did not include bank or card details, tax file numbers, or identity documents.",
-          "recommended_action": "Verify unexpected delivery and payment requests through official channels; do not share passwords or verification codes.",
-          "product": "Australia Post (Australia)"
         }
       ]
     },
@@ -64745,6 +64820,6 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-14T07:31:25.323Z"
+    "last_verified_event_at": "2026-12-14T08:32:04.378Z"
   }
 }
