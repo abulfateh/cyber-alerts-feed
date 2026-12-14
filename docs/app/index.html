@@ -50,11 +50,12 @@ summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;co
 .multi-filter input[type=search]{font-size:.87rem;margin:.2rem 0 .25rem}.multi-selected{display:flex;flex-wrap:wrap;gap:.22rem;margin:0 .15rem .32rem;overflow-wrap:anywhere}.multi-selected span{font-size:.73rem;border:1px solid #426357;border-radius:2rem;background:#16322f;color:#b3eadb;padding:0 .4rem}
 .multi-empty{font-size:.8rem;padding:.25rem .15rem}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.001">
+<meta name="cyber-alerts-release" content="2026.12.14.002">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
-<script defer src="./client.js"></script> <!-- app lifecycle -->
+<script defer src="./client.js"></script>
+<script defer src="./push-settings.js"></script> <!-- app lifecycle -->
 </head>
 <body><main>
 <header><div><p class="kicker">CYBERSECURITY · PUBLIC ARCHIVE</p><h1>Cyber Alerts Dashboard</h1><p class="muted" id="feedStatus" role="status">Connecting to the GitHub feed…</p></div><div class="action-row"><button id="refresh" type="button">Refresh feed</button><button id="installApp" type="button">Install app</button><small id="installStatus" role="status" class="muted"></small></div></header>
@@ -71,7 +72,21 @@ summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;co
 <p id="resultCount" class="muted" role="status" tabindex="-1"></p>
 <section id="results" aria-label="Alert records"></section>
 <div class="pager" id="pager" hidden><button id="more" class="primary" type="button">Show more</button></div>
-<p class="foot muted">Live feed is read-only. Background push is not enabled on this public version. <a id="source" href="https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/main/alerts.json">Open the public JSON</a></p>
+<details id="pushSettings" data-backend="https://cyber-alerts-push.ahmed-abulfateh.workers.dev/">
+  <summary>Push settings</summary>
+  <p>Set the filters above, then save your choices for this device. Changing the view does not change your saved alerts until you save again.</p>
+  <p id="pushFilterSummary"></p>
+  <label><input id="pushVuln" type="checkbox" checked> Vulnerability alerts</label>
+  <label><input id="pushNews" type="checkbox"> Cybersecurity news</label>
+  <p>
+    <button id="pushEnable" type="button" disabled>Enable / save notifications</button>
+    <button id="pushTest" type="button" disabled>Send test push</button>
+    <button id="pushOff" type="button" disabled>Turn off</button>
+  </p>
+  <p id="pushStatus" role="status"></p>
+</details>
+
+<p class="foot muted">Live feed is read-only. Phone notifications are in test mode. <a id="source" href="https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/main/alerts.json">Open the public JSON</a></p>
 </main>
 <script>
 'use strict';
