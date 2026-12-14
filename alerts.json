@@ -1345,7 +1345,7 @@
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
       "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
@@ -1357,9 +1357,11 @@
           "sources": [
             "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149307/",
             "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10189",
-            "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10189&amp;utm_source=chatgpt.com"
+            "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10189&amp;utm_source=chatgpt.com",
+            "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149308/",
+            "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149309/"
           ],
-          "summary": "Three flaws can allow remote command execution when the affected router interfaces are reachable. Public proof of concept has been reported; real-world exploitation is not confirmed. The reported firmware versions vary by flaw. D-Link has ended support for this model, and no fix for these new disclosures was verified.",
+          "summary": "Three flaws can allow remote command execution when the affected router interfaces are reachable. Hungary’s NKI lists public proofs of concept for all three CVEs; real-world exploitation remains unconfirmed. The reported firmware versions vary by flaw. D-Link has ended support for this model, and no fix for these new disclosures was verified.",
           "recommended_action": "Replace the DIR-868L with a supported router. Until then, disable internet-facing remote administration and keep management access restricted to trusted devices.",
           "product": "D-Link DIR-868L",
           "assessment": {
@@ -1368,7 +1370,7 @@
             "exploitability_status": "unknown",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
@@ -1378,6 +1380,15 @@
               "source": "https://ftp.dlink.de/dir/dir-868l/documentation/DIR-868L_man_revc_Handbuch_de.pdf#page=123",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "The router itself connects to the WAN, but that does not prove every affected management or discovery interface is normally public. Classify components separately."
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149307/",
+                "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149308/",
+                "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149309/"
+              ],
+              "reviewed_at": "2026-12-14T01:50:56.153Z",
+              "notes": "Hungary's NKI lists a public proof of concept for each of the three CVEs. Public availability does not establish real-world exploitation."
             }
           }
         }
@@ -1390,14 +1401,15 @@
         "reviewed_at": "2026-12-13T18:47:00Z",
         "sources": [
           "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149307/",
-          "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10189"
+          "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10189",
+          "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149308/",
+          "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149309/"
         ],
-        "notes": "NKI identifies the affected DIR-868L model for CVE-2026-149307. The vendor retirement notice is not itself proof that all three CVEs share the same exposure, exploitation or configuration requirements. Default behavior and the other two CVE details remain open.",
+        "notes": "NKI lists a public proof of concept for each of the three CVEs. The D-Link end-of-support notice does not establish real-world exploitation or shared exposure and default configuration requirements.",
         "field_gaps": [
           "exploitability_status",
           "typical_exposure",
           "configuration_required",
-          "public_exploit_status",
           "social_trend"
         ]
       },
@@ -1455,6 +1467,15 @@
       ],
       "social_trend_evidence": {
         "notes": "CVE and model searches did not establish a comparable independent discussion series."
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149307/",
+          "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149308/",
+          "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-149309/"
+        ],
+        "reviewed_at": "2026-12-14T01:50:56.153Z",
+        "notes": "Hungary's NKI lists a public proof of concept for each of the three CVEs. Public availability does not establish real-world exploitation."
       }
     },
     {
