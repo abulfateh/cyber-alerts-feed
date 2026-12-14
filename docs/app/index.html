@@ -606,14 +606,67 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 }
 #mhBody [hidden]{display:none!important}
 .mh-overdue{color:var(--alert)}
+/* Alert chronology */
+:root{--fresh:#066647;--fresh-bg:#ddf5ea}
+:root[data-theme=dark]{--fresh:#84edc2;--fresh-bg:#153830}
+.brief-tools,.brief-switch,.time-line,.order-tools,.order-tools label{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.brief-tools{margin:20px 0 10px}
+.brief-tools .period{margin-left:auto;color:var(--secondary);font-size:.82rem}
+.brief-switch{background:var(--surface-soft);padding:3px;gap:2px;border-radius:12px}
+.brief-switch button{background:transparent;border:0;border-radius:9px;font:600 .85rem system-ui;color:var(--secondary);min-height:38px;padding:6px 14px}
+#briefPage .brief-switch button[aria-pressed=true]{background:var(--surface);color:var(--brand);box-shadow:0 1px 4px #12253a21}
+#briefPage .brief-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:0}
+#briefPage .block-head>div{gap:8px}
+#briefPage .block-head button{font-size:.82rem}
+.story-count,.story-badge{border-radius:6px;font:700 .75rem/1.45 system-ui;padding:3px 8px;background:var(--brand-soft);color:var(--brand);font-variant-numeric:tabular-nums}
+#newCount,.story-badge.fresh{background:var(--fresh-bg);color:var(--fresh)}
+.story-count:empty{display:none}
+#briefPage .dispatch{grid-template-columns:44px minmax(0,1fr)}
+#briefPage .dispatch .story-kicker{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 9px;font:600 .77rem/1.45 system-ui;color:var(--brand);margin-bottom:4px;letter-spacing:0}
+#briefPage #briefNew .story-kicker{color:var(--fresh)}
+#briefPage .dispatch .story-kicker time{font:500 .77rem/1.45 system-ui;color:var(--secondary);padding:0;margin:0 0 0 auto;max-width:none}
+#briefPage .dispatch .story-origin{font:450 .78rem/1.45 system-ui;color:var(--secondary);letter-spacing:0}
+#briefPage .dispatch button:hover{text-decoration:none}
+#briefPage .dispatch button:hover .story-title{text-decoration:underline;text-underline-offset:3px}
+.brief-blank{padding:22px 16px;color:var(--secondary);font-size:.88rem}
+.order-tools{justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 18px;gap:6px 14px}
+.order-tools label{color:var(--secondary);font:550 .81rem system-ui;margin:0;min-height:36px}
+.order-tools select{width:auto;min-height:38px;font:600 .83rem system-ui;color:var(--ink);padding:5px 10px}
+.order-tools input{width:17px;height:17px;min-height:0;margin:0;accent-color:var(--brand)}
+.time-line{color:var(--secondary);font:450 .8rem/1.5 system-ui;gap:4px 12px;letter-spacing:0}
+.card .time-line{margin:10px 0 14px}
+.time-line .change-reason{font-weight:600;color:var(--brand)}
+.time-line .story-badge{font-size:.72rem;white-space:nowrap}
+.row .time-line{margin-left:56px}
+.row .row-head:empty{display:none}
+.row .row-head{gap:3px 9px}
+#pushKinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#kindHelp{font-size:.83rem;color:var(--secondary)}
+#kindHelp.invalid{color:var(--alert)}
+@media(max-width:980px){#briefPage .brief-list{grid-template-columns:1fr}}
+@media(max-width:790px){.row .time-line{margin-left:0}.order-tools{padding:8px 12px}}
+@media(min-width:791px){.desk.reading .row .time-line{margin-left:0}}
+@media(max-width:540px){
+ .brief-tools{margin:12px 0 7px;gap:3px}
+ .brief-tools .period{margin-left:4px;margin-right:auto}
+ .brief-switch{width:100%;display:grid;grid-template-columns:1fr auto 1fr}
+ .brief-switch button{padding:4px 10px;min-height:40px}
+ #briefPage .dispatch .story-kicker time{margin-left:0}
+ .brief-tools .label-toggle{min-height:40px}
+ .order-tools{gap:1px 8px}
+ #pushKinds{grid-template-columns:1fr;gap:0}
+}
+@media(max-width:360px){#briefPage .block-head button{font-size:.75rem;padding:3px}#briefPage .block-head h3{font-size:.98rem}}
+#briefPage .next-stories{width:100%;min-height:46px;background:transparent;border:none;color:var(--brand);font:620 .86rem system-ui}
+#briefPage .next-stories:hover{background:var(--brand-soft)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.029">
+<meta name="cyber-alerts-release" content="2026.12.15.001">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./radar-180.png">
 <script defer src="./client.js"></script>
-<script defer src="./push-settings-v6.js"></script> <!-- app lifecycle -->
+<script defer src="./push-settings-v7.js"></script> <!-- app lifecycle -->
 </head>
 <body><a class="skip" href="#contentStart">Skip to content</a><main>
 <header>
@@ -644,9 +697,18 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 <section id="briefPage" aria-labelledby="briefTitle">
  <div class="issue"><div><h2 id="briefTitle" tabindex="-1">Security briefing</h2></div><time id="issueDate"></time></div>
  <div id="lead" class="leading"><div class="leading-copy"><p class="eyebrow">Checking the feed</p><h3>Loading the briefing</h3></div></div>
+ <div class="brief-tools">
+  <div class="brief-switch" role="group" aria-label="Briefing type">
+   <button type="button" data-brief-kind="all" aria-pressed="true">All</button>
+   <button type="button" data-brief-kind="vulnerability" aria-pressed="false">Vulnerabilities</button>
+   <button type="button" data-brief-kind="news" aria-pressed="false">News</button>
+  </div>
+  <span class="period">Last 7 days</span>
+  <button class="label-toggle" aria-label="Labels" type="button" aria-pressed="false" title="Show assessment labels">Labels</button>
+ </div>
  <div class="brief-list">
-  <section aria-labelledby="vulnHeading"><div class="block-head"><div><h3 id="vulnHeading">Vulnerabilities</h3><button class="label-toggle" aria-label="Labels" type="button" aria-pressed="false" title="Show assessment labels">Labels</button></div><button id="moreVuln" type="button" aria-label="See all vulnerabilities">See all</button></div><div id="briefVuln"></div></section>
-  <section aria-labelledby="newsHeading"><div class="block-head"><div><h3 id="newsHeading">News</h3></div><button id="moreNews" type="button" aria-label="See all news">See all</button></div><div id="briefNews"></div></section>
+  <section aria-labelledby="newHeading"><div class="block-head"><div><h3 id="newHeading">New Alerts</h3><span class="story-count" id="newCount"></span></div><button id="moreNew" type="button">View archive</button></div><div id="briefNew"></div></section>
+  <section aria-labelledby="updateHeading"><div class="block-head"><div><h3 id="updateHeading">Recent Updates</h3><span class="story-count" id="updateCount"></span></div><button id="moreUpdates" type="button">View archive</button></div><div id="briefUpdates"></div></section>
  </div>
 </section>
 <section id="reportPage" aria-label="Briefing report" hidden><div class="report-tools"><button id="reportBack" type="button">← Back to briefing</button></div><div id="focusReading"></div></section>
@@ -680,6 +742,10 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 <div class="desk" id="desk">
 <section class="feed" aria-labelledby="feed-heading">
 <div class="desk-bar"><h2 id="feed-heading">Reports</h2><button class="label-toggle" aria-label="Labels" type="button" aria-pressed="false" title="Show assessment labels">Labels</button><p id="resultCount" class="muted" role="status" tabindex="-1">Loading alerts…</p></div>
+<div class="order-tools">
+<label>Sort by <select id="archiveOrder"><option value="start">First Reported</option><option value="activity">Last Updated</option></select></label>
+<label><input type="checkbox" id="updatesOnly">With updates only</label>
+</div>
 <div id="results" aria-label="Alert records" aria-busy="true"></div>
 <div class="pager" id="pager" hidden><button id="more" class="primary" type="button">Show more</button></div>
 </section>
@@ -698,6 +764,14 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
        <label class="push-check"><input id="pushVuln" type="checkbox" checked><span><strong>Vulnerabilities</strong><small>Apply the rule below.</small></span></label>
        <label class="push-check"><input id="pushNews" type="checkbox"><span><strong>Cybersecurity news</strong><small>Match the alert details below. KEV applies only to vulnerabilities.</small></span></label>
       </fieldset>
+     </div>
+     <div class="push-block">
+      <fieldset class="push-picks" id="pushKinds" aria-describedby="kindHelp">
+       <legend>When to notify me</legend>
+       <label class="push-check"><input id="newAlerts" type="checkbox" checked><span><strong>New Alerts</strong><small>The first report for an alert.</small></span></label>
+       <label class="push-check"><input id="materialUpdates" type="checkbox" checked><span><strong>Material Updates</strong><small>Important changes to a previous alert.</small></span></label>
+      </fieldset>
+      <p id="kindHelp">Choose one or both. Adding a source or editing the text alone will not trigger an alert.</p>
      </div>
      <section class="push-block" id="pushDetails">
 <div class="filter-heading"><strong>Alert details</strong><button type="button" id="clearDetails">Clear details</button></div>
@@ -945,7 +1019,7 @@ let archiveSearchData=new Map();
 
 const viewKey='cyber-alerts:archive-workspace:v1';
 function saveWorkspace(){
- try{sessionStorage.setItem(viewKey,JSON.stringify({active,kevFilter:el('kevFilter').value,query:el('search').value,audience:el('archiveAudience').value,severity:el('archiveSeverity').value,targetSector:el('archiveSector').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
+ try{sessionStorage.setItem(viewKey,JSON.stringify({active,order:el('archiveOrder').value,updatesOnly:el('updatesOnly').checked,kevFilter:el('kevFilter').value,query:el('search').value,audience:el('archiveAudience').value,severity:el('archiveSeverity').value,targetSector:el('archiveSector').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
 }
 function restoreWorkspace(){
  try{
@@ -953,6 +1027,8 @@ function restoreWorkspace(){
   if(!s)return;
   if(['listed','absent','unknown'].includes(s.kevFilter))el('kevFilter').value=s.kevFilter;
   if(['all','news','vulnerability'].includes(s.active))active=s.active;
+  el('archiveOrder').value=s.order==='activity'?'activity':'start';
+  el('updatesOnly').checked=s.updatesOnly===true;
   if(Number.isInteger(s.cap))cap=Math.max(24,Math.min(480,s.cap));
   el('search').value=clean(s.query).slice(0,480);
   el('archiveAudience').value=clean(s.audience).slice(0,240);
@@ -1415,7 +1491,7 @@ for(const b of document.querySelectorAll('.label-toggle')){
  });
 }
 try{setSignalLabels(localStorage.getItem(labelPreference)==='true');}catch{setSignalLabels(false);}
-for(const [id,glyph,title] of [['refresh','refresh','Refresh feed'],['jumpPush','bell','Notifications'],['moreVuln','arrow','See all vulnerabilities'],['moreNews','arrow','See all news'],['clearSearch','close','Clear search']]){
+for(const [id,glyph,title] of [['refresh','refresh','Refresh feed'],['jumpPush','bell','Notifications'],['moreNew','arrow','Open archive by first report'],['moreUpdates','arrow','Open archive with updates only'],['clearSearch','close','Clear search']]){
  const button=el(id);button.replaceChildren(icon(glyph));button.title=title;button.setAttribute('aria-label',title);button.classList.add('icon-only');
 }
 el('themeToggle').title='Dark mode';
@@ -1661,7 +1737,7 @@ function card(record,filters={}) {
  const updates=arr(record.events);
  const latest=updates.at(-1);
  tags.prepend(entityMark(record,vulnerable?displayAssessment(record,latest,filters)[0]:{}));
- wrapper.append(tags,text('h2',title),text('p','Last report: '+date(record.updated_at||record.first_reported_at),'muted'));
+ wrapper.append(tags,text('h2',title),timeline(record,true));
  if(vulnerable){
   const assessment=displayAssessment(record,latest,filters);
 
@@ -1743,14 +1819,14 @@ function row(r,filters){
  b.setAttribute('aria-current',String(selection===key));
  const header=text('span','','row-head');
  if(active==='all')header.append(text('span',r.type==='vulnerability'?'Vulnerability':'News'));
- header.append(text('span',date(r.updated_at||r.first_reported_at)));
+ 
  const isVuln=r.type==='vulnerability';
  const classification=isVuln?displayAssessment(r,arr(r.events).at(-1),filters):[{}];
  const identity=text('span','','row-identity');
  identity.append(entityMark(r,classification[0]),text('span',listTitle(r),'row-title'));
  b.append(identity);
  if(arr(r.cves).length)header.prepend(text('span',r.cves.join(' · '),'row-cve'));
- b.append(header);
+ b.append(header,timeline(r));
  if(isVuln){const {hits,ids}=kevStatus(r);showWindow(b,hits,ids);}
  b.addEventListener('click',()=>{reopenHistory=false;selection=key;reading=true;renderReader(true);saveWorkspace();});
  node.append(b);
@@ -1790,7 +1866,8 @@ function draw(){
  activeFilters(f);el('clearSearch').hidden=!el('search').value;
  if(!ready)return;
  const extra={audience:archiveWords(el('archiveAudience').value),severity:el('archiveSeverity').value,sector:el('archiveSector').value};
- const list=records.filter(x=>matches(x,words,f,extra));
+ const only=el('updatesOnly').checked;
+ const list=records.filter(x=>(!only||chronology(x).count>0)&&matches(x,words,f,extra)).sort(alertOrder(el('archiveOrder').value));
  el('filterDone').textContent='Show '+list.length.toLocaleString('en-US')+(list.length===1?' result':' results');
  el('resultCount').textContent=new Intl.NumberFormat().format(list.length)+(list.length===1?' record':' records')+(list.length>cap?' · showing '+cap:'');
  const frag=document.createDocumentFragment();
@@ -1837,15 +1914,65 @@ function closeBriefReport(){
 function briefingAction(title,record,classification={}){
  const b=text('button',title);b.type='button';b.addEventListener('click',()=>openBriefReport(record,b,classification));return b;
 }
-function latestTime(r){return new Date(r.updated_at||r.first_reported_at).getTime();}
-function dispatches(where,items,kind){
+// V6.1 appends distinct material events. Edits to a source, format or updated_at alone never add a development.
+const chronologyCache=new WeakMap();
+function chronology(r){
+ if(chronologyCache.has(r))return chronologyCache.get(r);
+ const ids=new Set(),events=[];
+ for(const event of arr(r.events)){
+  if(!event||typeof event!=='object')continue;
+  const id=clean(event.id);
+  if(id&&ids.has(id))continue;
+  if(id)ids.add(id);
+  events.push(event);
+ }
+ const first=clean(r.first_reported_at)||clean(events[0]?.reported_at);
+ const count=Math.max(0,events.length-1),last=events.at(-1);
+ const changed=count?clean(last?.reported_at):'';
+ const c={first,changed,count,events,reason:count?clean(last?.type)||'Material update':'',
+  start:Date.parse(first),activity:Date.parse(count?changed:first)};
+ chronologyCache.set(r,c);return c;
+}
+function alertOrder(key){
+ const value=n=>Number.isFinite(n)?n:-Infinity;
+ return (a,b)=>value(chronology(b)[key])-value(chronology(a)[key])||
+  value(chronology(b).start)-value(chronology(a).start)||recordKey(a).localeCompare(recordKey(b));
+}
+function timeline(r,detail=false){
+ const c=chronology(r),strip=text('span','','time-line');
+ if(c.count){
+  strip.append(text('span',c.count===1?'1 update':c.count+' updates','story-badge'));
+  if(detail)strip.append(text('span',c.reason,'change-reason'));
+ }else if(Date.now()>=c.start&&Date.now()-c.start<86400000)strip.append(text('span','New to feed','story-badge fresh'));
+ const withTime=detail||!!(c.count&&date(c.first)===date(c.changed));
+ strip.append(text('span','First reported '+date(c.first,withTime)));
+ if(c.count)strip.append(text('span','Last updated '+date(c.changed,withTime)));
+ return strip;
+}
+function latestTime(r){return chronology(r).activity;}
+let briefKind='all';
+function dispatches(where,items,updated){
  const list=el(where);
- if(!items.length){list.replaceChildren(text('p',kind==='vulnerability'?'No other vulnerabilities in this feed.':'No news reports in this feed.','muted'));return;}
- list.replaceChildren(...items.slice(0,kind==='vulnerability'?4:3).map(r=>{
+ el(updated?'updateCount':'newCount').textContent=items.length.toLocaleString('en-GB');
+ if(!items.length){list.replaceChildren(text('p',updated?'No material updates in the last 7 days.':'No new alerts without follow-up in the last 7 days.','brief-blank'));return;}
+ let offset=0;
+ const more=text('button','','next-stories');more.type='button';
+ function appendNext(){
+  const batch=items.slice(offset,offset+5);
+  const nodes=batch.map(r=>{
+  const c=chronology(r),kind=r.type;
   const line=text('article','','dispatch');
   const classification=kind==='vulnerability'?displayAssessment(r,arr(r.events).at(-1),{}):[{}];
   const mark=entityMark(r,classification[0],kind);
-  const b=briefingAction(listTitle(r),r);
+  const b=briefingAction('',r);
+  const kicker=text('span','','story-kicker');
+  const time=text('time',shortDate.format(c.activity));time.dateTime=new Date(c.activity).toISOString();
+  time.title=date(updated?c.changed:c.first,true);
+  const type=kind==='vulnerability'?'Vulnerability':'News';
+  kicker.append(text('span',updated?c.reason:'New to feed · '+type),time);
+  const title=listTitle(r),suffix=' — '+c.reason;
+  b.append(kicker,text('span',updated&&title.endsWith(suffix)?title.slice(0,-suffix.length):title,'story-title'));
+  if(updated)b.append(text('small',type+' · First reported '+date(c.first)+' · '+c.count+(c.count===1?' update':' updates'),'story-origin'));
   const extra=arr(r.cves).map(clean).filter(Boolean).join(' · ');
   if(extra)b.append(text('small',extra));
   if(kind==='vulnerability'){
@@ -1853,36 +1980,54 @@ function dispatches(where,items,kind){
    if(hits.length)showWindow(b,hits,ids);
    else b.append(text('span','CISA KEV · '+(status==='absent'?'Not listed':ids.length?'Unknown':'No CVE'),'kev-empty'));
   }
-  const time=text('time',Number.isFinite(latestTime(r))?shortDate.format(latestTime(r)):'Date unknown');
-  if(Number.isFinite(latestTime(r)))time.dateTime=new Date(latestTime(r)).toISOString();
-  line.append(mark,b,time);
+  line.append(mark,b);
   if(kind==='vulnerability')line.append(listAssessment(r,classification));
   return line;
- }));
+  });
+  const focus=offset>0;
+  offset+=nodes.length;
+  more.remove();list.append(...nodes);
+  if(offset<items.length){
+   more.textContent='Show '+Math.min(5,items.length-offset)+' more '+(updated?'updates':'alerts');
+   list.append(more);
+  }
+  if(focus)nodes[0]?.querySelector('button')?.focus({preventScroll:true});
+ }
+ list.replaceChildren();more.addEventListener('click',appendNext);appendNext();
+}
+function renderActivity(){
+ const now=Date.now();
+ const rows=records.filter(r=>{
+  const t=latestTime(r);
+  return (briefKind==='all'||briefKind===r.type)&&t<=now&&t>now-7*86400000;
+ });
+ dispatches('briefNew',rows.filter(r=>!chronology(r).count).sort(alertOrder('start')),false);
+ dispatches('briefUpdates',rows.filter(r=>chronology(r).count).sort(alertOrder('activity')),true);
 }
 function renderBrief(sample){
  const now=Date.now(), lead=el('lead'), intro=text('div','','leading-copy'), side=text('aside','','signal-key');
  const issue=el('issueDate');issue.textContent=pretty.format(now);issue.dateTime=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Bahrain',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
- const sorted=records.slice().sort((a,b)=>(latestTime(b)||0)-(latestTime(a)||0));
- const vulns=sorted.filter(x=>x.type==='vulnerability'), news=sorted.filter(x=>x.type==='news');
+ const sorted=records.slice().sort(alertOrder('activity'));
+ const vulns=sorted.filter(x=>x.type==='vulnerability');
  const recent=vulns.find(r=>{const age=now-latestTime(r);return age>=0&&age<=259200000&&assessments(r).some(a=>
   values(a,'exploitability_status').includes('confirmed_in_the_wild')&&values(a,'typical_exposure').includes('usually_internet_facing'));});
  const latest=recent||vulns[0];
  if(latest){
-  intro.append(text('p',sample?'Offline sample':recent?'Confirmed exploitation':'In focus · latest vulnerability','eyebrow'),text('h3',clean(latest.product)||clean(latest.title)||'Vulnerability report'));
+  const story=chronology(latest);
+  intro.append(text('p',sample?'Offline sample':(story.count?'Updated':now>=story.start&&now-story.start<86400000?'New to feed':'In focus')+(recent?' · Confirmed exploitation':' · Vulnerability'),'eyebrow'),text('h3',clean(latest.product)||clean(latest.title)||'Vulnerability report'));
   intro.querySelector('h3').prepend(entityMark(latest,displayAssessment(latest,arr(latest.events).at(-1),{})[0]));
   const ev=arr(latest.events).at(-1);
   const summary=clean(ev?.recommended_action)||clean(ev?.summary)||clean(latest.summary);
-  const meta=[...arr(latest.cves).slice(0,2),...(arr(latest.cves).length>2?['+'+(latest.cves.length-2)]:[]),date(latest.updated_at||latest.first_reported_at)].join('  ·  ');
+  const meta=[...arr(latest.cves).slice(0,2),...(arr(latest.cves).length>2?['+'+(latest.cves.length-2)]:[]),'First reported '+date(story.first),...(story.count?['Updated '+date(story.changed),story.reason]:[])].join('  ·  ');
   intro.append(text('p',meta,'lead-meta'));
   if(kevStatus(latest).hits.length)intro.append(kevBlock(latest));
   side.append(text('p',clean(ev?.recommended_action)?'Action':'Summary','eyebrow'),text('p',summary||'Open the report for available evidence.'));
   const b=briefingAction('View report',latest,recent?{exploitability_status:['confirmed_in_the_wild'],typical_exposure:['usually_internet_facing']}:{});b.append(icon('diagonal'));intro.append(b);
  }else intro.append(text('p',sample?'Offline sample':'Vulnerability watch','eyebrow'),text('h3','No vulnerability reports yet'),text('p','Check the news below or refresh the feed.'));
  if(!latest)side.hidden=true;
- else side.append(text('small',sample?'Saved sample · offline':recent?'Usually internet-facing  ·  Report updated within 72h':'Latest available vulnerability. No recent match for both priority criteria.'));
+ else side.append(text('small',sample?'Saved sample · offline':recent?'Usually internet-facing  ·  Activity within 72h':'Latest vulnerability activity in the feed.'));
  lead.replaceChildren(intro,side);
- dispatches('briefVuln',latest?[latest,...vulns.filter(r=>r!==latest)]:vulns,'vulnerability');dispatches('briefNews',news,'news');
+ renderActivity();
 }
 
 // Monitoring is read-only. Never infer synchronization from this run's discovery count.
@@ -2068,7 +2213,7 @@ async function refresh(){
   const data=await response.json();
   if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
   kev=await kevRequest;
-  records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type)).sort((a,b)=>clean(b.updated_at).localeCompare(clean(a.updated_at)));
+  records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type));
   populateSectorOptions(records);
   archiveSearchData=new Map(records.map(r=>{const f=archiveFields(r);return [r,{...f,targeting:reportTargeting(r),audienceText:f.audience.toLowerCase(),bands:archiveSeverityBands(f.severity)}];}));
   searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary]),archiveSearchData.get(r).audience,archiveSearchData.get(r).severity].map(clean).join(' ').toLowerCase()]));
@@ -2097,8 +2242,18 @@ el('reader').addEventListener('keydown',e=>{if(e.key==='Escape'&&reading&&!e.def
 el('jumpPush').addEventListener('click',()=>{navigate('settings');window.dispatchEvent(new Event('cyber-push-open'));});
 el('navBrief').addEventListener('click',()=>navigate('brief'));
 el('navArchive').addEventListener('click',()=>navigate('archive'));
-el('moreVuln').addEventListener('click',()=>{setTab('vulnerability');navigate('archive');});
-el('moreNews').addEventListener('click',()=>{setTab('news');navigate('archive');});
+const briefButtons=[...document.querySelectorAll('[data-brief-kind]')];
+for(const btn of briefButtons)btn.addEventListener('click',()=>{
+ briefKind=btn.dataset.briefKind;
+ for(const item of briefButtons)item.setAttribute('aria-pressed',String(item===btn));
+ renderActivity();
+});
+for(const id of ['archiveOrder','updatesOnly'])el(id).addEventListener('change',resetResults);
+for(const id of ['moreNew','moreUpdates'])el(id).addEventListener('click',()=>{
+ const only=id==='moreUpdates';
+ el('archiveOrder').value=only?'activity':'start';el('updatesOnly').checked=only;
+ setTab(briefKind);navigate('archive');
+});
 el('reportBack').addEventListener('click',closeBriefReport);
 el('reportPage').addEventListener('keydown',e=>{
  if(e.key==='Escape'&&!e.defaultPrevented){e.preventDefault();closeBriefReport();}
@@ -2113,7 +2268,7 @@ el('archiveSector').addEventListener('change',resetResults);
 el('kevFilter').addEventListener('change',()=>{
  if(active==='all'&&el('kevFilter').value)setTab('vulnerability');else resetResults();
 });
-el('reset').addEventListener('click',()=>{el('archiveSector').value='';el('archiveSeverity').value='';el('archiveAudience').value='';el('kevFilter').value='';for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
+el('reset').addEventListener('click',()=>{el('updatesOnly').checked=false;el('archiveSector').value='';el('archiveSeverity').value='';el('archiveAudience').value='';el('kevFilter').value='';for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
 el('refresh').addEventListener('click',refresh);
 el('more').addEventListener('click',()=>{const prior=cap;cap+=24;draw();const next=el('results').children[prior];if(next){next.querySelector('button')?.focus();}});
 refresh();
