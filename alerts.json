@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-14T01:32:10.860Z",
+    "last_included_at": "2026-12-14T02:31:54.038Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,99 @@
     }
   },
   "counts": {
-    "records": 1774,
+    "records": 1776,
     "vulnerability": 456,
-    "news": 1318,
-    "updates": 1945
+    "news": 1320,
+    "updates": 1948
   },
   "items": [
+    {
+      "id": "news-live-2026-12-14-afg-brokerengine-outage",
+      "origin": "live_chat_sync",
+      "type": "news",
+      "title": "Australian Finance Group’s BrokerEngine and FinanceVault (Australia) — Cyber Incident and Service Disruption",
+      "product": "Australian Finance Group’s BrokerEngine and FinanceVault (Australia)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T02:31:54.038Z",
+      "updated_at": "2026-12-14T02:31:54.038Z",
+      "events": [
+        {
+          "id": "evt-live-2026-12-14-afg-brokerengine-outage",
+          "type": "Cyber Incident and Service Disruption",
+          "reported_at": "2026-12-14T02:31:54.038Z",
+          "title": "Australian Finance Group’s BrokerEngine and FinanceVault (Australia) — Cyber Incident and Service Disruption",
+          "product": "Australian Finance Group’s BrokerEngine and FinanceVault (Australia)",
+          "sources": [
+            "https://company-announcements.afr.com/asx/afg/fe96a9b9-f73a-11f1-94a4-0e9da124fa5b.pdf",
+            "https://status.brokerengine.com.au/"
+          ],
+          "summary": "Australian Finance Group took BrokerEngine offline after detecting suspicious activity and expects it to remain offline this week. The status page also lists FinanceVault as unavailable. AFG has not identified evidence so far that broker or customer personal data was accessed or taken in this incident.",
+          "recommended_action": "Brokers should use AFG’s alternative loan application process. Customers should confirm secure alternatives with their broker before sending documents or resubmitting an application."
+        }
+      ]
+    },
+    {
+      "id": "news-live-2026-12-14-origin-1bill-incident",
+      "origin": "live_chat_sync",
+      "type": "news",
+      "title": "1Bill household bill-management app (Origin Energy subsidiary, Australia) — Cyber Incident",
+      "product": "1Bill household bill-management app (Origin Energy subsidiary, Australia)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T02:31:53.798Z",
+      "updated_at": "2026-12-14T02:31:53.798Z",
+      "events": [
+        {
+          "id": "evt-live-2026-12-14-origin-1bill-incident",
+          "type": "Cyber Incident",
+          "reported_at": "2026-12-14T02:31:53.798Z",
+          "title": "1Bill household bill-management app (Origin Energy subsidiary, Australia) — Cyber Incident",
+          "product": "1Bill household bill-management app (Origin Energy subsidiary, Australia)",
+          "sources": [
+            "https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/"
+          ],
+          "summary": "Origin Energy confirmed unauthorized access to 1Bill’s standalone customer systems and took them offline as a precaution. The scope of affected data is still under investigation. Origin said it had no evidence of a specific threat to its own systems.",
+          "recommended_action": "Be alert to unexpected billing or utility messages. Verify payment or account requests through a known official channel rather than links or phone numbers in the message."
+        }
+      ]
+    },
+    {
+      "id": "news-1sgjxhu",
+      "type": "news",
+      "title": "Monash IVF Group (Australia) — Data Breach Update",
+      "product": "Monash IVF Group patient records (Australia)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-11T17:31:51.263Z",
+      "updated_at": "2026-12-14T02:31:53.478Z",
+      "events": [
+        {
+          "id": "evt-2026-12-11-mcg9zd",
+          "type": "Data Breach Update",
+          "reported_at": "2026-12-11T17:31:51.263Z",
+          "title": "Monash IVF Group patient records (Australia) — Data Breach Update",
+          "sources": [
+            "https://www.monashivfgroup.com.au/statement-from-monash-ivf/"
+          ],
+          "summary": "Monash IVF obtained an interim NSW Supreme Court injunction to restrict further access, publication or distribution of the affected information. It has started contacting patients whose financial information was accessed. Its 8 December update identified 53 patients in that first financial-data group, not the total number affected. The injunction does not establish that the data has been recovered or that publication has been prevented.",
+          "recommended_action": "1. Verify unexpected messages through the clinic’s official patient support channel. Monash IVF says it will not ask for passwords or payment details when contacting patients about this incident.",
+          "product": "Monash IVF Group patient records (Australia)"
+        },
+        {
+          "id": "evt-live-2026-12-14-monash-ivf-publication",
+          "type": "Data Breach Update",
+          "reported_at": "2026-12-14T02:31:53.478Z",
+          "title": "Monash IVF Group (Australia) — Data Breach Update",
+          "product": "Monash IVF Group (Australia)",
+          "sources": [
+            "https://monashivf.com/statement-from-monash-ivf/"
+          ],
+          "summary": "Monash IVF confirmed that stolen patient information was published online. The provider is still determining which patients and records are affected by the publication and will contact affected patients directly. Treatment continues as scheduled and stored reproductive material was not affected.",
+          "recommended_action": "Watch for direct notices from Monash IVF and verify unexpected messages through its official support channel. Keep scheduled appointments unless your clinic tells you otherwise."
+        }
+      ]
+    },
     {
       "id": "news-live-2026-12-14-tokio-cyber-port-emails",
       "origin": "live_chat_sync",
@@ -69,6 +156,116 @@
           ],
           "summary": "Letta says an unauthorized party may have accessed encrypted model-provider API keys stored in Letta Cloud. It has not confirmed that usable keys were obtained. The vendor says its investigation points to BYOK provider keys and recommends rotating other secrets used or stored by agents as a precaution.",
           "recommended_action": "Revoke and replace affected keys with the original provider, update your Letta Cloud connections and review provider usage and billing for unexpected activity."
+        }
+      ]
+    },
+    {
+      "id": "news-1542zun",
+      "type": "news",
+      "title": "Woolworths Group shopping and distribution (Australia and New Zealand) — Operational Disruption Update",
+      "product": "Woolworths Group shopping and distribution (Australia and New Zealand)",
+      "cves": [],
+      "severity": null,
+      "first_reported_at": "2026-12-10T09:31:44.230Z",
+      "updated_at": "2026-12-14T01:32:10.451Z",
+      "events": [
+        {
+          "id": "evt-2026-12-10-15a4lx5",
+          "type": "Operational Disruption Update",
+          "reported_at": "2026-12-10T09:31:44.230Z",
+          "title": "Woolworths Group shopping and distribution (Australia and New Zealand) — Operational Disruption Update",
+          "sources": [
+            "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+            "https://www.twu.com.au/press/workers-must-be-protected-as-woolworths-outage-impacts-supply-chains/"
+          ],
+          "summary": "Online shopping remains suspended. The Transport Workers’ Union says some Australian distribution operations have moved to manual order processing and delivery receipting. This is a workaround, not recovery of normal warehouse operations. Woolworths says stores remain open; no group-wide stock shortage has been established. Several gift-card brands are temporarily unavailable for use or purchase.",
+          "recommended_action": "Customers should check the official order and refund guidance. Suppliers and carriers should confirm the receiving site has accepted the specific delivery and retain the manual receipt for reconciliation.",
+          "product": "Woolworths Group shopping and distribution (Australia and New Zealand)"
+        },
+        {
+          "id": "evt-live-2026-12-14-woolworths-asx-impact",
+          "type": "Cyber Incident Impact Update",
+          "reported_at": "2026-12-14T01:32:10.451Z",
+          "title": "Woolworths Group retail and distribution (Australia and New Zealand) — Cyber Incident Impact Update",
+          "product": "Woolworths Group retail and distribution (Australia and New Zealand)",
+          "sources": [
+            "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf#page=2"
+          ],
+          "summary": "Woolworths estimated that the second incident reduced group sales by about A$180 million through 13 December, including about A$140 million in Australian Food. The company confirmed that online shopping is still closed with no full restoration date. Stores and distribution centres are open, but stock availability is affected, particularly in south-east Queensland, Adelaide and metropolitan Melbourne. Everyday Rewards dollars can be used in stores again.",
+          "recommended_action": "Use the store or supplier’s official channel to confirm stock, refunds or delivery slots. Do not assume online orders or pickups have resumed."
+        }
+      ]
+    },
+    {
+      "id": "news-1shuecu",
+      "type": "news",
+      "title": "ASTERIA Warp, ADN and Platio (Asteria) — Supplier Data Breach Update",
+      "product": "ASTERIA Warp, ADN and Platio (Asteria)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-08T08:45:57.458Z",
+      "updated_at": "2026-12-14T00:31:34.030Z",
+      "events": [
+        {
+          "id": "evt-2026-12-08-1bwqvsj",
+          "type": "Supplier Data Breach Update",
+          "reported_at": "2026-12-08T08:45:57.458Z",
+          "title": "ASTERIA Warp, ADN and Platio (Asteria) — Supplier Data Breach Update",
+          "sources": [
+            "https://jp.asteria.com/cs-info-faq202612/",
+            "https://jp.asteria.com/news/2026120846869/"
+          ],
+          "summary": "Asteria confirmed that 2,543 support records were obtained, including some full comments and attachments. Up to 20,635 customer and partner accounts were accessible; Asteria says password hashes may be in scope, but confirmed no exposure of directly usable passwords. It has not confirmed access to customer business data stored inside its products.",
+          "recommended_action": "1. Follow Asteria’s password-reset and Warp credential-update guidance. Verify that installed deployments can renew their licenses. 2. Check affected support cases for credentials or other secrets your organization may have shared, and rotate any that were included. Treat unexpected messages citing ticket details as suspicious.",
+          "product": "ASTERIA Warp, ADN and Platio (Asteria)"
+        },
+        {
+          "id": "evt-live-2026-12-14-asteria-contract-plat-update",
+          "type": "Supplier Data Breach Update",
+          "reported_at": "2026-12-14T00:31:34.030Z",
+          "title": "ASTERIA Warp, Asteria Developer Network and Platio — Supplier Data Breach Update",
+          "sources": [
+            "https://jp.asteria.com/cs-info-faq202612/"
+          ],
+          "summary": "Asteria revised the affected Platio developer-account count from 185 to 237 and says developer and app-management details were obtained, not data entered into the apps or their attachments. It now identifies 19,584 contract-system accounts as accessible, not all confirmed stolen. Some password hashes may be in scope; Asteria has not confirmed disclosure of directly usable passwords.",
+          "recommended_action": "Follow Asteria’s account-specific instructions, verify unusual support messages through a known channel, and replace reused passwords if your account was affected.",
+          "product": "ASTERIA Warp, Asteria Developer Network and Platio"
+        }
+      ]
+    },
+    {
+      "id": "news-1f0aboh",
+      "type": "news",
+      "title": "WOW WORLD hosted services — Supplier Data Breach",
+      "product": "WOW WORLD hosted services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-11-20T11:47:37.783Z",
+      "updated_at": "2026-12-14T00:31:33.827Z",
+      "events": [
+        {
+          "id": "evt-2026-11-20-1hnovjq",
+          "type": "Supplier Data Breach",
+          "reported_at": "2026-11-20T11:47:37.783Z",
+          "title": "WOW WORLD hosted services — Supplier Data Breach",
+          "sources": [
+            "https://www.wow-world.co.jp/release/001621.html"
+          ],
+          "summary": "WOW WORLD confirmed that an unauthorized party stole about 49,000 records from some of its service servers, affecting four client companies. The total may include duplicates. The stolen data included email addresses; other fields vary by client. The company says the confirmed data does not include payment card details or Japan’s My Number identifiers. Services remain online, and the entry point and full scope are still under investigation.",
+          "recommended_action": "1. Affected clients should follow WOW WORLD’s direct notice. Individuals should look for notification from the affected client company. No general customer action was announced.",
+          "product": "WOW WORLD hosted services"
+        },
+        {
+          "id": "evt-live-2026-12-14-wow-world-customer-data",
+          "type": "Supplier Data Breach",
+          "reported_at": "2026-12-14T00:31:33.827Z",
+          "title": "WOW WORLD email and marketing services (Japan) — Supplier Data Breach",
+          "sources": [
+            "https://www.wow-world.co.jp/release/001622.html"
+          ],
+          "summary": "WOW WORLD completed its investigation and confirmed the leak was limited to approximately 49,000 records from four client companies. That is a record count, not a count of unique individuals. The vendor says it directly contacted the affected companies, closed the affected environment and is providing services as normal.",
+          "recommended_action": "Use the affected company’s official notice to check whether your information was involved. Verify unexpected messages independently before opening links or providing information.",
+          "product": "WOW WORLD email and marketing services (Japan)"
         }
       ]
     },
@@ -144,6 +341,144 @@
           "summary": "Kinjiro confirmed unauthorized access and expanded the shutdown from parts of Enterprise Cloud and KSB for SaaS to the full services. Lite/Smart Cloud is also suspended. The company had not observed the incident in Universal Kinjiro Cloud and had not confirmed a customer-data leak. Recovery and workarounds are still being prepared.",
           "recommended_action": "Use your contingency process to record attendance and verify hours before payroll. Follow Kinjiro’s account-specific instructions for workarounds and restoration, and verify unexpected messages through official channels.",
           "product": "Kinjiro Enterprise Cloud, Lite/Smart Cloud and KSB for SaaS"
+        }
+      ]
+    },
+    {
+      "id": "news-19aq7i5",
+      "type": "news",
+      "title": "U.S. state unemployment insurance systems and SSA verification links — Cyber Incident Response Update",
+      "product": "U.S. state unemployment insurance portals",
+      "cves": [],
+      "severity": null,
+      "first_reported_at": "2026-12-10T15:33:48.640Z",
+      "updated_at": "2026-12-13T20:32:54.605Z",
+      "events": [
+        {
+          "id": "evt-2026-12-10-1p9ta3k",
+          "type": "Cyberattack and Service Disruption",
+          "reported_at": "2026-12-10T15:33:48.640Z",
+          "title": "U.S. state unemployment insurance portals — Cyberattack and Service Disruption",
+          "sources": [
+            "https://www.labor.maryland.gov/unemployment-insurance/employer-agent/new-third-party-agent.shtml",
+            "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c"
+          ],
+          "summary": "The U.S. Department of Labor’s Inspector General confirmed a coordinated investigation into incidents affecting state workforce agencies. Maryland confirmed taking its BEACON portal offline, and Texas confirmed its response and told AP that unemployment payments would continue. AP cited an official reporting attacks against systems in at least 17 states and unusual changes to some claimants’ contact and banking details. The full scope and whether every outage is related remain unconfirmed.",
+          "recommended_action": "1. Use the relevant state agency’s official instructions for filings while its portal is unavailable. Report any unexpected account or payment changes to the agency directly.",
+          "product": "U.S. state unemployment insurance portals"
+        },
+        {
+          "id": "evt-live-2026-12-13-ssa-state-links",
+          "type": "Cyber Incident Response Update",
+          "reported_at": "2026-12-13T20:32:54.605Z",
+          "title": "U.S. state unemployment insurance systems and SSA verification links — Cyber Incident Response Update",
+          "sources": [
+            "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930"
+          ],
+          "summary": "An SSA spokesperson told AP on 12 December that the agency temporarily suspended connections with state unemployment insurance systems as a precaution. The suspension may affect verification of some new claims. No SSA compromise or nationwide interruption of existing benefit payments was established.",
+          "recommended_action": "Follow the applicable state labor agency’s official filing, verification and deadline instructions.",
+          "product": "U.S. state unemployment insurance systems and SSA verification links"
+        }
+      ]
+    },
+    {
+      "id": "news-live-2026-12-13-fnatic-fan-accounts",
+      "origin": "live_chat_sync",
+      "type": "news",
+      "title": "Fnatic online services — Fan Account Data Breach",
+      "product": "Fnatic online services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-13T20:32:54.163Z",
+      "updated_at": "2026-12-13T20:32:54.163Z",
+      "events": [
+        {
+          "id": "evt-live-2026-12-13-fnatic-fan-accounts",
+          "type": "Fan Account Data Breach",
+          "reported_at": "2026-12-13T20:32:54.163Z",
+          "title": "Fnatic online services — Fan Account Data Breach",
+          "sources": [
+            "https://x.com/FNATIC/status/2131474501862899876",
+            "https://esportnow.com/news/fnatic-cyber-attack/"
+          ],
+          "summary": "Fnatic reported unauthorized access to some fans’ usernames, email addresses and password hashes. It did not confirm a total affected count or explain how AI was used.",
+          "recommended_action": "Change any reused Fnatic password on other services, choose a unique password and enable multi-factor authentication where available.",
+          "product": "Fnatic online services"
+        }
+      ]
+    },
+    {
+      "id": "news-live-2026-12-13-wantedly-incident",
+      "origin": "live_chat_sync",
+      "type": "news",
+      "title": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy — Cyber Incident and Service Disruption",
+      "product": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-13T20:32:53.709Z",
+      "updated_at": "2026-12-13T20:32:53.709Z",
+      "events": [
+        {
+          "id": "evt-live-2026-12-13-wantedly-incident",
+          "type": "Cyber Incident and Service Disruption",
+          "reported_at": "2026-12-13T20:32:53.709Z",
+          "title": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy — Cyber Incident and Service Disruption",
+          "sources": [
+            "https://wantedlyinc.com/news/info/"
+          ],
+          "summary": "Wantedly detected unauthorized access on 13 December 2026 and suspended all five services. It is investigating the scope, including whether personal or confidential information was affected. No data theft or reopening date was confirmed in its first notice.",
+          "recommended_action": "Use the vendor notice for recovery and any account-specific instructions. Keep fallbacks for time-sensitive recruitment work.",
+          "product": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy"
+        }
+      ]
+    },
+    {
+      "id": "news-live-2026-12-13-ladwp-billing",
+      "origin": "live_chat_sync",
+      "type": "news",
+      "title": "Los Angeles Department of Water and Power customer portal — Utility Billing Recovery",
+      "product": "Los Angeles Department of Water and Power customer portal",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-13T19:31:35.192Z",
+      "updated_at": "2026-12-13T19:31:35.192Z",
+      "events": [
+        {
+          "id": "evt-live-2026-12-13-ladwp-billing",
+          "type": "Utility Billing Recovery",
+          "reported_at": "2026-12-13T19:31:35.192Z",
+          "title": "Los Angeles Department of Water and Power customer portal — Utility Billing Recovery",
+          "sources": [
+            "https://ladwpnews.com/ladwp-makes-temporary-bill-payment-available-and-continues-working-to-restore-additional-online-self-services/"
+          ],
+          "summary": "LADWP launched temporary online bill payments following attempted malicious activity. Its full customer self-service portal remained offline, and it reported no evidence of unauthorized access to customer information.",
+          "recommended_action": "Use the payment link in the official utility notice or one of its listed alternatives.",
+          "product": "Los Angeles Department of Water and Power customer portal"
+        }
+      ]
+    },
+    {
+      "id": "news-live-2026-12-13-mount-sinai-redcap",
+      "origin": "live_chat_sync",
+      "type": "news",
+      "title": "Icahn School of Medicine at Mount Sinai’s REDCap application — Research Data Exposure",
+      "product": "Icahn School of Medicine at Mount Sinai’s REDCap application",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-13T19:31:34.933Z",
+      "updated_at": "2026-12-13T19:31:34.933Z",
+      "events": [
+        {
+          "id": "evt-live-2026-12-13-mount-sinai-redcap",
+          "type": "Research Data Exposure",
+          "reported_at": "2026-12-13T19:31:34.933Z",
+          "title": "Icahn School of Medicine at Mount Sinai’s REDCap application — Research Data Exposure",
+          "sources": [
+            "https://icahn.mssm.edu/about/data-privacy-notice"
+          ],
+          "summary": "The school confirmed unauthorized access, and files may have been copied. Potentially impacted data vary by person and may include identifying, health or insurance information. Epic and MyChart were unaffected.",
+          "recommended_action": "If notified, follow the official notice and consider appropriate identity-protection measures.",
+          "product": "Icahn School of Medicine at Mount Sinai’s REDCap application"
         }
       ]
     },
@@ -2887,30 +3222,6 @@
       ]
     },
     {
-      "id": "news-1sgjxhu",
-      "type": "news",
-      "title": "Monash IVF Group patient records (Australia) — Data Breach Update",
-      "product": "Monash IVF Group patient records (Australia)",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-11T17:31:51.263Z",
-      "updated_at": "2026-12-11T17:31:51.263Z",
-      "events": [
-        {
-          "id": "evt-2026-12-11-mcg9zd",
-          "type": "Data Breach Update",
-          "reported_at": "2026-12-11T17:31:51.263Z",
-          "title": "Monash IVF Group patient records (Australia) — Data Breach Update",
-          "sources": [
-            "https://www.monashivfgroup.com.au/statement-from-monash-ivf/"
-          ],
-          "summary": "Monash IVF obtained an interim NSW Supreme Court injunction to restrict further access, publication or distribution of the affected information. It has started contacting patients whose financial information was accessed. Its 8 December update identified 53 patients in that first financial-data group, not the total number affected. The injunction does not establish that the data has been recovered or that publication has been prevented.",
-          "recommended_action": "1. Verify unexpected messages through the clinic’s official patient support channel. Monash IVF says it will not ask for passwords or payment details when contacting patients about this incident.",
-          "product": "Monash IVF Group patient records (Australia)"
-        }
-      ]
-    },
-    {
       "id": "news-o201z7",
       "type": "news",
       "title": "Woolworths Group retail operations (Australia) — Operational Disruption Update",
@@ -4794,43 +5105,6 @@
       ]
     },
     {
-      "id": "news-19aq7i5",
-      "type": "news",
-      "title": "U.S. state unemployment insurance systems and SSA verification links — Cyber Incident Response Update",
-      "product": "U.S. state unemployment insurance portals",
-      "cves": [],
-      "severity": null,
-      "first_reported_at": "2026-12-10T15:33:48.640Z",
-      "updated_at": "2026-12-13T20:32:54.605Z",
-      "events": [
-        {
-          "id": "evt-2026-12-10-1p9ta3k",
-          "type": "Cyberattack and Service Disruption",
-          "reported_at": "2026-12-10T15:33:48.640Z",
-          "title": "U.S. state unemployment insurance portals — Cyberattack and Service Disruption",
-          "sources": [
-            "https://www.labor.maryland.gov/unemployment-insurance/employer-agent/new-third-party-agent.shtml",
-            "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c"
-          ],
-          "summary": "The U.S. Department of Labor’s Inspector General confirmed a coordinated investigation into incidents affecting state workforce agencies. Maryland confirmed taking its BEACON portal offline, and Texas confirmed its response and told AP that unemployment payments would continue. AP cited an official reporting attacks against systems in at least 17 states and unusual changes to some claimants’ contact and banking details. The full scope and whether every outage is related remain unconfirmed.",
-          "recommended_action": "1. Use the relevant state agency’s official instructions for filings while its portal is unavailable. Report any unexpected account or payment changes to the agency directly.",
-          "product": "U.S. state unemployment insurance portals"
-        },
-        {
-          "id": "evt-live-2026-12-13-ssa-state-links",
-          "type": "Cyber Incident Response Update",
-          "reported_at": "2026-12-13T20:32:54.605Z",
-          "title": "U.S. state unemployment insurance systems and SSA verification links — Cyber Incident Response Update",
-          "sources": [
-            "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930"
-          ],
-          "summary": "An SSA spokesperson told AP on 12 December that the agency temporarily suspended connections with state unemployment insurance systems as a precaution. The suspension may affect verification of some new claims. No SSA compromise or nationwide interruption of existing benefit payments was established.",
-          "recommended_action": "Follow the applicable state labor agency’s official filing, verification and deadline instructions.",
-          "product": "U.S. state unemployment insurance systems and SSA verification links"
-        }
-      ]
-    },
-    {
       "id": "cve-2026-137827",
       "type": "vulnerability",
       "title": "Apache HTTP Server — Critical Security Update",
@@ -5607,43 +5881,6 @@
           "summary": "Nestlé confirmed unauthorized access to some employee, consumer and partner data. The company says operations and customer service are unaffected. It has not disclosed the number of people affected, the specific data fields or whether the data was copied. No Bahrain-specific impact has been confirmed.",
           "recommended_action": "1. If notified, verify the message through Nestlé’s official channels and follow its instructions.",
           "product": "Nestlé corporate systems"
-        }
-      ]
-    },
-    {
-      "id": "news-1542zun",
-      "type": "news",
-      "title": "Woolworths Group shopping and distribution (Australia and New Zealand) — Operational Disruption Update",
-      "product": "Woolworths Group shopping and distribution (Australia and New Zealand)",
-      "cves": [],
-      "severity": null,
-      "first_reported_at": "2026-12-10T09:31:44.230Z",
-      "updated_at": "2026-12-14T01:32:10.451Z",
-      "events": [
-        {
-          "id": "evt-2026-12-10-15a4lx5",
-          "type": "Operational Disruption Update",
-          "reported_at": "2026-12-10T09:31:44.230Z",
-          "title": "Woolworths Group shopping and distribution (Australia and New Zealand) — Operational Disruption Update",
-          "sources": [
-            "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
-            "https://www.twu.com.au/press/workers-must-be-protected-as-woolworths-outage-impacts-supply-chains/"
-          ],
-          "summary": "Online shopping remains suspended. The Transport Workers’ Union says some Australian distribution operations have moved to manual order processing and delivery receipting. This is a workaround, not recovery of normal warehouse operations. Woolworths says stores remain open; no group-wide stock shortage has been established. Several gift-card brands are temporarily unavailable for use or purchase.",
-          "recommended_action": "Customers should check the official order and refund guidance. Suppliers and carriers should confirm the receiving site has accepted the specific delivery and retain the manual receipt for reconciliation.",
-          "product": "Woolworths Group shopping and distribution (Australia and New Zealand)"
-        },
-        {
-          "id": "evt-live-2026-12-14-woolworths-asx-impact",
-          "type": "Cyber Incident Impact Update",
-          "reported_at": "2026-12-14T01:32:10.451Z",
-          "title": "Woolworths Group retail and distribution (Australia and New Zealand) — Cyber Incident Impact Update",
-          "product": "Woolworths Group retail and distribution (Australia and New Zealand)",
-          "sources": [
-            "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf#page=2"
-          ],
-          "summary": "Woolworths estimated that the second incident reduced group sales by about A$180 million through 13 December, including about A$140 million in Australian Food. The company confirmed that online shopping is still closed with no full restoration date. Stores and distribution centres are open, but stock availability is affected, particularly in south-east Queensland, Adelaide and metropolitan Melbourne. Everyday Rewards dollars can be used in stores again.",
-          "recommended_action": "Use the store or supplier’s official channel to confirm stock, refunds or delivery slots. Do not assume online orders or pickups have resumed."
         }
       ]
     },
@@ -9998,43 +10235,6 @@
         ],
         "notes": "Exact CVE or campaign-name searches did not recover comparable, independently dated platform discussion for the original window. Current tracker pages were not used as a substitute for historical observations."
       }
-    },
-    {
-      "id": "news-1shuecu",
-      "type": "news",
-      "title": "ASTERIA Warp, ADN and Platio (Asteria) — Supplier Data Breach Update",
-      "product": "ASTERIA Warp, ADN and Platio (Asteria)",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-08T08:45:57.458Z",
-      "updated_at": "2026-12-14T00:31:34.030Z",
-      "events": [
-        {
-          "id": "evt-2026-12-08-1bwqvsj",
-          "type": "Supplier Data Breach Update",
-          "reported_at": "2026-12-08T08:45:57.458Z",
-          "title": "ASTERIA Warp, ADN and Platio (Asteria) — Supplier Data Breach Update",
-          "sources": [
-            "https://jp.asteria.com/cs-info-faq202612/",
-            "https://jp.asteria.com/news/2026120846869/"
-          ],
-          "summary": "Asteria confirmed that 2,543 support records were obtained, including some full comments and attachments. Up to 20,635 customer and partner accounts were accessible; Asteria says password hashes may be in scope, but confirmed no exposure of directly usable passwords. It has not confirmed access to customer business data stored inside its products.",
-          "recommended_action": "1. Follow Asteria’s password-reset and Warp credential-update guidance. Verify that installed deployments can renew their licenses. 2. Check affected support cases for credentials or other secrets your organization may have shared, and rotate any that were included. Treat unexpected messages citing ticket details as suspicious.",
-          "product": "ASTERIA Warp, ADN and Platio (Asteria)"
-        },
-        {
-          "id": "evt-live-2026-12-14-asteria-contract-plat-update",
-          "type": "Supplier Data Breach Update",
-          "reported_at": "2026-12-14T00:31:34.030Z",
-          "title": "ASTERIA Warp, Asteria Developer Network and Platio — Supplier Data Breach Update",
-          "sources": [
-            "https://jp.asteria.com/cs-info-faq202612/"
-          ],
-          "summary": "Asteria revised the affected Platio developer-account count from 185 to 237 and says developer and app-management details were obtained, not data entered into the apps or their attachments. It now identifies 19,584 contract-system accounts as accessible, not all confirmed stolen. Some password hashes may be in scope; Asteria has not confirmed disclosure of directly usable passwords.",
-          "recommended_action": "Follow Asteria’s account-specific instructions, verify unusual support messages through a known channel, and replace reused passwords if your account was affected.",
-          "product": "ASTERIA Warp, Asteria Developer Network and Platio"
-        }
-      ]
     },
     {
       "id": "news-18t1l9q",
@@ -39249,42 +39449,6 @@
       ]
     },
     {
-      "id": "news-1f0aboh",
-      "type": "news",
-      "title": "WOW WORLD hosted services — Supplier Data Breach",
-      "product": "WOW WORLD hosted services",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-11-20T11:47:37.783Z",
-      "updated_at": "2026-12-14T00:31:33.827Z",
-      "events": [
-        {
-          "id": "evt-2026-11-20-1hnovjq",
-          "type": "Supplier Data Breach",
-          "reported_at": "2026-11-20T11:47:37.783Z",
-          "title": "WOW WORLD hosted services — Supplier Data Breach",
-          "sources": [
-            "https://www.wow-world.co.jp/release/001621.html"
-          ],
-          "summary": "WOW WORLD confirmed that an unauthorized party stole about 49,000 records from some of its service servers, affecting four client companies. The total may include duplicates. The stolen data included email addresses; other fields vary by client. The company says the confirmed data does not include payment card details or Japan’s My Number identifiers. Services remain online, and the entry point and full scope are still under investigation.",
-          "recommended_action": "1. Affected clients should follow WOW WORLD’s direct notice. Individuals should look for notification from the affected client company. No general customer action was announced.",
-          "product": "WOW WORLD hosted services"
-        },
-        {
-          "id": "evt-live-2026-12-14-wow-world-customer-data",
-          "type": "Supplier Data Breach",
-          "reported_at": "2026-12-14T00:31:33.827Z",
-          "title": "WOW WORLD email and marketing services (Japan) — Supplier Data Breach",
-          "sources": [
-            "https://www.wow-world.co.jp/release/001622.html"
-          ],
-          "summary": "WOW WORLD completed its investigation and confirmed the leak was limited to approximately 49,000 records from four client companies. That is a record count, not a count of unique individuals. The vendor says it directly contacted the affected companies, closed the affected environment and is providing services as normal.",
-          "recommended_action": "Use the affected company’s official notice to check whether your information was involved. Verify unexpected messages independently before opening links or providing information.",
-          "product": "WOW WORLD email and marketing services (Japan)"
-        }
-      ]
-    },
-    {
       "id": "news-130as7v",
       "type": "news",
       "title": "ZOZOTOWN and WEAR by ZOZO — Supplier Breach Scope Update",
@@ -61362,107 +61526,6 @@
         "news-q63n2w",
         "vulnerability-nqgb2g"
       ]
-    },
-    {
-      "id": "news-live-2026-12-13-wantedly-incident",
-      "origin": "live_chat_sync",
-      "type": "news",
-      "title": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy — Cyber Incident and Service Disruption",
-      "product": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-13T20:32:53.709Z",
-      "updated_at": "2026-12-13T20:32:53.709Z",
-      "events": [
-        {
-          "id": "evt-live-2026-12-13-wantedly-incident",
-          "type": "Cyber Incident and Service Disruption",
-          "reported_at": "2026-12-13T20:32:53.709Z",
-          "title": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy — Cyber Incident and Service Disruption",
-          "sources": [
-            "https://wantedlyinc.com/news/info/"
-          ],
-          "summary": "Wantedly detected unauthorized access on 13 December 2026 and suspended all five services. It is investigating the scope, including whether personal or confidential information was affected. No data theft or reopening date was confirmed in its first notice.",
-          "recommended_action": "Use the vendor notice for recovery and any account-specific instructions. Keep fallbacks for time-sensitive recruitment work.",
-          "product": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy"
-        }
-      ]
-    },
-    {
-      "id": "news-live-2026-12-13-fnatic-fan-accounts",
-      "origin": "live_chat_sync",
-      "type": "news",
-      "title": "Fnatic online services — Fan Account Data Breach",
-      "product": "Fnatic online services",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-13T20:32:54.163Z",
-      "updated_at": "2026-12-13T20:32:54.163Z",
-      "events": [
-        {
-          "id": "evt-live-2026-12-13-fnatic-fan-accounts",
-          "type": "Fan Account Data Breach",
-          "reported_at": "2026-12-13T20:32:54.163Z",
-          "title": "Fnatic online services — Fan Account Data Breach",
-          "sources": [
-            "https://x.com/FNATIC/status/2131474501862899876",
-            "https://esportnow.com/news/fnatic-cyber-attack/"
-          ],
-          "summary": "Fnatic reported unauthorized access to some fans’ usernames, email addresses and password hashes. It did not confirm a total affected count or explain how AI was used.",
-          "recommended_action": "Change any reused Fnatic password on other services, choose a unique password and enable multi-factor authentication where available.",
-          "product": "Fnatic online services"
-        }
-      ]
-    },
-    {
-      "id": "news-live-2026-12-13-mount-sinai-redcap",
-      "origin": "live_chat_sync",
-      "type": "news",
-      "title": "Icahn School of Medicine at Mount Sinai’s REDCap application — Research Data Exposure",
-      "product": "Icahn School of Medicine at Mount Sinai’s REDCap application",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-13T19:31:34.933Z",
-      "updated_at": "2026-12-13T19:31:34.933Z",
-      "events": [
-        {
-          "id": "evt-live-2026-12-13-mount-sinai-redcap",
-          "type": "Research Data Exposure",
-          "reported_at": "2026-12-13T19:31:34.933Z",
-          "title": "Icahn School of Medicine at Mount Sinai’s REDCap application — Research Data Exposure",
-          "sources": [
-            "https://icahn.mssm.edu/about/data-privacy-notice"
-          ],
-          "summary": "The school confirmed unauthorized access, and files may have been copied. Potentially impacted data vary by person and may include identifying, health or insurance information. Epic and MyChart were unaffected.",
-          "recommended_action": "If notified, follow the official notice and consider appropriate identity-protection measures.",
-          "product": "Icahn School of Medicine at Mount Sinai’s REDCap application"
-        }
-      ]
-    },
-    {
-      "id": "news-live-2026-12-13-ladwp-billing",
-      "origin": "live_chat_sync",
-      "type": "news",
-      "title": "Los Angeles Department of Water and Power customer portal — Utility Billing Recovery",
-      "product": "Los Angeles Department of Water and Power customer portal",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-13T19:31:35.192Z",
-      "updated_at": "2026-12-13T19:31:35.192Z",
-      "events": [
-        {
-          "id": "evt-live-2026-12-13-ladwp-billing",
-          "type": "Utility Billing Recovery",
-          "reported_at": "2026-12-13T19:31:35.192Z",
-          "title": "Los Angeles Department of Water and Power customer portal — Utility Billing Recovery",
-          "sources": [
-            "https://ladwpnews.com/ladwp-makes-temporary-bill-payment-available-and-continues-working-to-restore-additional-online-self-services/"
-          ],
-          "summary": "LADWP launched temporary online bill payments following attempted malicious activity. Its full customer self-service portal remained offline, and it reported no evidence of unauthorized access to customer information.",
-          "recommended_action": "Use the payment link in the official utility notice or one of its listed alternatives.",
-          "product": "Los Angeles Department of Water and Power customer portal"
-        }
-      ]
     }
   ],
   "enrichment": {
@@ -61475,6 +61538,6 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-14T01:32:10.860Z"
+    "last_verified_event_at": "2026-12-14T02:31:54.038Z"
   }
 }
