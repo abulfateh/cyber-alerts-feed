@@ -22,7 +22,8 @@
   if(!res.ok)throw Error(j.error||'Could not contact push service.');
   return j;
  }
- let reg, services, busy=false, prefs;
+ let reg, services, busy=false, prefs, live=false;
+ fetch(new URL('/health',backend),{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(7000)}).then(r=>r.ok?r.json():null).then(v=>{live=v?.live===true; if(live&&q('notificationMode'))q('notificationMode').textContent='Phone notifications are available for devices that opt in.';}).catch(()=>{});
  const summarize=()=>{const f=window.getCyberAlertFilters?.()??{};
    const chosen=Object.entries(f).filter(([,v])=>Array.isArray(v)&&v.length);
    q('pushFilterSummary').textContent=chosen.length?chosen.map(([k,v])=>k.replaceAll('_',' ')+': '+v.join(', ')).join(' · '):'No vulnerability filter selected. If enabled, all new vulnerability alerts will match.';
@@ -60,7 +61,7 @@
    let sub=await reg.pushManager.getSubscription();
    if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:decode(services.publicKey)});
    const next={vulnerabilities:q('pushVuln').checked,news:q('pushNews').checked,appUpdates:false,filters};
-   await api('/api/subscription','POST',{subscription:sub.toJSON(),prefs:next},token(true));prefs=next;display('Saved. This device will receive matching notifications when live sending is enabled.');
+   await api('/api/subscription','POST',{subscription:sub.toJSON(),prefs:next},token(true));prefs=next;display(live?'Saved. This device will receive new alerts that match these settings.':'Saved. This device will receive matching notifications when live sending is enabled.');
   });
  });
  q('pushTest').addEventListener('click',()=>work(async()=>{await api('/api/test','POST',null,token(false));display('Push provider accepted the test. Look for a phone notification.');}));
