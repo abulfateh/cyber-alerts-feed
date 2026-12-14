@@ -1,0 +1,29 @@
+name: Android Web Push Pilot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: one-phone-push-pilot
+  cancel-in-progress: false
+
+jobs:
+  send-test:
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 5
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: push-pilot
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Send one synthetic push to Android
+        run: node send.cjs
+        env:
+          PUSH_PILOT: ${{ secrets.PUSH_PILOT }}
