@@ -486,7 +486,7 @@ html:not(.with-labels) .repeated-scope{display:none}
 .push-filter-group[open]{grid-column:1/-1}
 @media(min-width:901px){.controls #filterSummary{grid-column:3}.controls .views{grid-row:1;grid-column:2}}
 @media(max-width:900px){.controls{grid-template-columns:minmax(0,1fr) auto}.controls .views{grid-column:1/-1;grid-row:2}#filterFields{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:580px){#filterFields{grid-template-columns:1fr}.controls #filtersPanel:not([open]){padding:10px}.filter-footer .muted{display:none}#filterDone{width:100%}}
+@media(max-width:580px){#filterFields{grid-template-columns:1fr}.controls #filtersPanel:not([open]){padding:10px}.filter-footer .muted{display:none}#filterDone{flex:1}}
 #filterFields .multi-count.selected{color:var(--brand)}
 .targeting-evidence{border-inline-start:3px solid var(--brand);background:var(--surface-soft);padding:10px 12px;margin:12px 0;border-radius:7px;overflow-wrap:anywhere}
 .targeting-evidence h3,.targeting-evidence p{margin:0 0 .35rem}
@@ -505,15 +505,30 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 .kev-meta .kev-earliest{font-size:.74rem}
 @media(min-width:601px) and (max-width:1040px){#filtersPanel .archive-extra-search{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:365px){html:not(.with-labels) .signal-symbol{transform:scale(.87)}}
+#pushDetails .detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#pushDetails .detail-grid label{display:grid;min-width:0;gap:6px;margin:0;font-size:.88rem;font-weight:600}
+#pushDetails :is(input,select){min-width:0;max-width:100%;width:100%;min-height:46px;padding:8px;font-size:1rem;font-weight:400;text-overflow:ellipsis}
+#pushDetails .filter-heading{margin-bottom:12px}
+#pushDetails #clearDetails{color:var(--brand);background:transparent;border:0}
+#pushDetails .muted{font-size:.82rem;margin:10px 0 0}
+#pushDetails #pickArchive{margin:14px 0 0}
+#pushDetails .detail-grid label[hidden]{display:none}
+.dispatch button>.kev-empty{display:block;font:500 .76rem/1.4 system-ui;color:var(--secondary);margin-top:5px}
+.row .row-btn>.kev-meta{margin:3px 0 0 56px}
+.row .row-btn>.kev-meta,.dispatch button>.kev-meta{font-variant-numeric:tabular-nums;align-items:center;gap:4px 8px}
+.kev-meta .kev-tag{padding:3px 7px;border-radius:6px;background:var(--brand-soft);color:var(--brand);font-weight:670}
+.desk.reading .row .row-btn>.kev-meta{margin-left:0}
+@media(max-width:790px){.row .row-btn>.kev-meta{margin-left:0}}
+@media(max-width:550px){#pushDetails .detail-grid{grid-template-columns:1fr}}
 #archiveSectorHint{display:block;margin-top:4px;font-size:.8rem}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.026">
+<meta name="cyber-alerts-release" content="2026.12.14.027">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./radar-180.png">
 <script defer src="./client.js"></script>
-<script defer src="./push-settings-v5.js"></script> <!-- app lifecycle -->
+<script defer src="./push-settings-v6.js"></script> <!-- app lifecycle -->
 </head>
 <body><a class="skip" href="#contentStart">Skip to content</a><main>
 <header>
@@ -555,11 +570,11 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 </div>
 
 <div id="vulnOptions">
-<div class="filter-heading"><strong>Vulnerability criteria</strong><button id="choosePush" type="button">Choose for push</button></div>
+<div class="filter-heading"><strong>Vulnerability criteria</strong></div>
 <p class="muted">Match all criteria on one component. Any selected value within each criterion counts.</p>
 <fieldset aria-label="Vulnerability filters" id="filterFields"></fieldset>
 </div>
-<div class="filter-footer"><span class="muted">Changes apply as you choose.</span><button type="button" id="filterDone">Show results</button></div>
+<div class="filter-footer"><button id="choosePush" type="button">Choose for push</button><button type="button" id="filterDone">Show results</button></div>
 </section>
 <div class="applied" id="applied" aria-label="Active filters" hidden></div>
 </section>
@@ -574,7 +589,7 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 </section>
 <section id="settingsPage" aria-labelledby="settingsTitle" hidden>
  <div class="push-page">
-  <header class="push-heading"><p class="eyebrow">Device settings</p><h2 id="settingsTitle" class="page-title" tabindex="-1">Notifications</h2><p class="muted">Choose what reaches this device. Archive filters stay separate.</p></header>
+  <header class="push-heading"><p class="eyebrow">Device settings</p><h2 id="settingsTitle" class="page-title" tabindex="-1">Notifications</h2><p class="muted">Choose alert types and optional filters. Review the matches before saving.</p></header>
   <section id="pushSettings" class="push-workspace" data-backend="https://cyber-alerts-push.ahmed-abulfateh.workers.dev/" aria-label="Notification preferences">
    <div class="push-grid">
     <section class="push-config" aria-labelledby="pushRuleTitle">
@@ -582,21 +597,29 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
      <div class="push-block">
       <fieldset class="push-picks"><legend>Alert types</legend>
        <label class="push-check"><input id="pushVuln" type="checkbox" checked><span><strong>Vulnerabilities</strong><small>Apply the rule below.</small></span></label>
-       <label class="push-check"><input id="pushNews" type="checkbox"><span><strong>Cybersecurity news</strong><small>All news alerts in the feed. Vulnerability filters don’t apply.</small></span></label>
+       <label class="push-check"><input id="pushNews" type="checkbox"><span><strong>Cybersecurity news</strong><small>Match the alert details below. KEV applies only to vulnerabilities.</small></span></label>
       </fieldset>
      </div>
-     <div class="push-block" id="pushVulnEditor">
+     <section class="push-block" id="pushDetails">
+<div class="filter-heading"><strong>Alert details</strong><button type="button" id="clearDetails">Clear details</button></div>
+<div class="detail-grid">
+<label>Target audience<input type="search" id="pushAudience" placeholder="e.g. developers" maxlength="240" autocomplete="off"></label>
+<label>Target sector<select id="pushSector"><option value="">Any target sector</option><option value="status:reported">Any reported sector</option><option value="status:unknown">Unknown after review</option><option value="status:unreviewed">Not yet reviewed</option><option value="status:not_applicable">Not applicable</option></select></label>
+<label>Severity<select id="pushSeverity"><option value="">Any severity</option><option value="critical">Critical</option><option value="high">High</option><option value="important">Important (vendor rating)</option><option value="medium">Medium</option><option value="moderate">Moderate (vendor rating)</option><option value="low">Low</option><option value="informational">Informational</option><option value="sev-1">SEV-1 (incident rating)</option><option value="unrated">Not rated / not recorded</option><option value="other">Other recorded rating</option></select></label>
+<label id="kevRuleLabel">CISA KEV<select id="pushKev"><option value="">Any</option><option value="listed">Listed · at least one CVE</option><option value="absent">Not listed</option><option value="unknown">Unknown / no CVE</option></select></label>
+</div>
+<p class="muted">All selected details must match. Audience matches every word. KEV applies to vulnerabilities only.</p><details id="pickArchive"><summary>Choose from Archive</summary>
+<p id="pickHelp" class="muted"></p><div id="pickList"></div>
+       <button type="button" id="pushImport">Use selected filters</button></details></section><div class="push-block" id="pushVulnEditor">
       <fieldset class="push-picks"><legend>Vulnerability rule</legend>
        <label class="push-check"><input type="radio" name="pushVulnMode" value="recommended" checked><span><strong>Recommended</strong><small>Confirmed exploitation in a usually internet-facing component.</small></span></label>
        <label class="push-check"><input type="radio" name="pushVulnMode" value="custom"><span><strong>Custom filters</strong><small>Choose which conditions must match.</small></span></label>
-       <label class="push-check"><input type="radio" name="pushVulnMode" value="all"><span><strong>All vulnerabilities</strong><small>Every new vulnerability alert in the feed, without filtering.</small></span></label>
+       <label class="push-check"><input type="radio" name="pushVulnMode" value="all"><span><strong>Any vulnerability</strong><small>Match only the alert details above.</small></span></label>
       </fieldset>
       <div id="pushCustom" hidden>
        <p class="muted">Choose <strong>any</strong> of the values within a criterion. <strong>All</strong> selected criteria must match the same affected component.</p>
-       <details id="pickArchive"><summary>Choose from Archive</summary>
-<p id="pickHelp" class="muted"></p><div id="pickList"></div>
-       <button type="button" id="pushImport">Use selected filters</button></details><div id="pushCustomFields"></div>
-       <p class="muted push-import-note">Archive only · Keywords, target audience, target sector, severity and CISA KEV.</p>
+       <div id="pushCustomFields"></div>
+       <p class="muted push-import-note">Free-text search stays in Archive.</p>
       </div>
      </div>
      <div class="push-block">
@@ -858,25 +881,33 @@ const pickedFilters=()=>{
  for(const input of el('pickList').querySelectorAll('input:checked'))(next[input.dataset.key]??=[]).push(input.value);
  return next;
 };
-window.getCyberAlertFilters=pickedFilters;
+window.getCyberAlertFilters=pickedFilters;window.archiveNotificationType=()=>active;
 function checkPicked(){
  const f=pickedFilters(),n=Object.values(f).flat().length;
  el('pushImport').disabled=!n||Object.values(f).some(v=>v.length>100);
  el('pushImport').textContent=n?'Use '+n+' selected':'Use selected filters';
  if(n&&el('pushImport').disabled)el('pushImport').textContent='Limit each criterion to 100 choices';
 }
+const detailSources={audience:'archiveAudience',severity:'archiveSeverity',sector:'archiveSector',kev:'kevFilter'};
+function archiveRule(){
+ const rule=active==='news'?{}:selectsValue();
+ for(const [key,id] of Object.entries(detailSources)){
+  const value=el(id).value.trim();if(value&&(key!=='kev'||active!=='news'))rule[key]=[value];
+ }
+ return rule;
+}
 function fillPicker(){
  const box=el('pickList');box.replaceChildren();
- const filters=active==='news'?{}:selectsValue();
+ const filters=archiveRule();
  for(const [k,values] of Object.entries(filters)){
-  box.append(text('strong',labels[k][0]));
+  const src=el(detailSources[k]);box.append(text('strong',src?({audience:'Target audience',sector:'Target sector',severity:'Severity',kev:'CISA KEV'})[k]:labels[k][0]));
   for(const v of values){
    const row=text('label','','push-check'),input=document.createElement('input');
    input.type='checkbox';input.dataset.key=k;input.value=v;input.checked=true;
-   row.append(input,text('span',label(k,v)));box.append(row);
+   row.append(input,text('span',src?(src.selectedOptions?.[0]?.textContent||v):label(k,v)));box.append(row);
   }
  }
- el('pickHelp').textContent=box.children.length?'Uncheck anything to leave out. Using this selection replaces the draft rule. Save to apply.':'Select vulnerability criteria in Archive first, or build your rule below.';
+ el('pickHelp').textContent=box.children.length?'Uncheck anything to leave out. Using this selection replaces the draft rule. Save to apply.':'Select filters in Archive or use the controls above.';
  el('pushImport').hidden=!box.children.length;checkPicked();
 }
 el('pickList').onchange=checkPicked;
@@ -884,11 +915,8 @@ el('pickArchive').ontoggle=()=>{if(el('pickArchive').open)fillPicker();};
 window.addEventListener('cyber-push-open',fillPicker);
 el('choosePush').onclick=()=>{
  el('jumpPush').click();
- const input=document.querySelector('input[name=pushVulnMode][value=custom]');
- if(!el('pushVuln').checked)el('pushVuln').click();
- input.click();
- el('pickArchive').open=active!=='news'&&Object.keys(selectsValue()).length>0;
- const focus=el('pickArchive').open?el('pickArchive').querySelector('summary'):input;
+ el('pickArchive').open=Object.keys(archiveRule()).length>0;
+ const focus=el('pickArchive').open?el('pickArchive').querySelector('summary'):el('pushAudience');
  focus.focus();focus.scrollIntoView({block:'center'});
 };
 
@@ -1624,7 +1652,7 @@ function row(r,filters){
  b.append(identity);
  if(arr(r.cves).length)header.prepend(text('span',r.cves.join(' · '),'row-cve'));
  b.append(header);
- if(isVuln){const {hits,ids}=kevStatus(r);showWindow(header,hits,ids);}
+ if(isVuln){const {hits,ids}=kevStatus(r);showWindow(b,hits,ids);}
  b.addEventListener('click',()=>{reopenHistory=false;selection=key;reading=true;renderReader(true);saveWorkspace();});
  node.append(b);
  if(isVuln)node.append(listAssessment(r,classification));
@@ -1714,14 +1742,18 @@ function latestTime(r){return new Date(r.updated_at||r.first_reported_at).getTim
 function dispatches(where,items,kind){
  const list=el(where);
  if(!items.length){list.replaceChildren(text('p',kind==='vulnerability'?'No other vulnerabilities in this feed.':'No news reports in this feed.','muted'));return;}
- list.replaceChildren(...items.slice(0,3).map(r=>{
+ list.replaceChildren(...items.slice(0,kind==='vulnerability'?4:3).map(r=>{
   const line=text('article','','dispatch');
   const classification=kind==='vulnerability'?displayAssessment(r,arr(r.events).at(-1),{}):[{}];
   const mark=entityMark(r,classification[0],kind);
   const b=briefingAction(listTitle(r),r);
   const extra=arr(r.cves).map(clean).filter(Boolean).join(' · ');
   if(extra)b.append(text('small',extra));
-  if(kind==='vulnerability'){const {hits,ids}=kevStatus(r);showWindow(b,hits,ids);}
+  if(kind==='vulnerability'){
+   const {hits,ids,status}=kevStatus(r);
+   if(hits.length)showWindow(b,hits,ids);
+   else b.append(text('span','CISA KEV · '+(status==='absent'?'Not listed':ids.length?'Unknown':'No CVE'),'kev-empty'));
+  }
   const time=text('time',Number.isFinite(latestTime(r))?shortDate.format(latestTime(r)):'Date unknown');
   if(Number.isFinite(latestTime(r)))time.dateTime=new Date(latestTime(r)).toISOString();
   line.append(mark,b,time);
@@ -1751,7 +1783,7 @@ function renderBrief(sample){
  if(!latest)side.hidden=true;
  else side.append(text('small',sample?'Saved sample · offline':recent?'Usually internet-facing  ·  Report updated within 72h':'Latest available vulnerability. No recent match for both priority criteria.'));
  lead.replaceChildren(intro,side);
- dispatches('briefVuln',vulns.filter(r=>r!==latest),'vulnerability');dispatches('briefNews',news,'news');
+ dispatches('briefVuln',latest?[latest,...vulns.filter(r=>r!==latest)]:vulns,'vulnerability');dispatches('briefNews',news,'news');
 }
 
 async function refresh(){
