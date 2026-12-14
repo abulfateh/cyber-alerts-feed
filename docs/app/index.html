@@ -378,8 +378,15 @@ html:not(.with-labels) .repeated-scope{display:none}
 .leading-copy .kev>summary{color:#ffd9b0}
 .leading-copy .kev-duration{background:#ffffff21;color:white}
 .card .kev>h3{font-size:1rem}
+.format-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:4px;margin:18px 0;background:var(--surface-soft);border-radius:14px}
+.format-bar button,.format-tools button{font:600 .87rem system-ui;color:var(--secondary);border:0;background:transparent;border-radius:10px;min-height:44px;padding:6px;cursor:pointer}
+.format-bar button[aria-selected=true]{background:var(--surface);color:var(--brand);box-shadow:0 1px 4px #10285018}
+.format-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.82rem;margin:0 0 14px}
+.format-tools button{color:var(--brand);background:var(--brand-soft);padding-inline:14px}
+.format-body{white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;color:var(--ink);font:400 1rem/1.6 system-ui}
+.format-panel[hidden]{display:none!important}.format-panel>.list-assessment{margin:18px 0}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.016">
+<meta name="cyber-alerts-release" content="2026.12.14.017">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -1042,7 +1049,7 @@ function listAssessment(record,[entry,scope]){
  return block;
 }
 function listTitle(record){
- const title=clean(record.title)||clean(record.product)||'Untitled record';
+ const title=clean(arr(record.events).at(-1)?.title)||clean(record.title)||clean(record.product)||'Untitled record';
  return record.type==='vulnerability'?title.replace(/\s+—\s+(?:Vulnerability Alert|Vulnerability Update|Security Advisory)$/i,''):title;
 }
 function eventCard(e,showAssessment=false,record=null){
@@ -1063,6 +1070,78 @@ function eventCard(e,showAssessment=false,record=null){
  const links=sourceList(e.sources||[e.source]);if(links.children.length)wrap.append(links);
  return wrap;
 }
+// Public feed contract: events[].formats.chat and .website are independent
+// verbatim strings for this revision only. Never publish private drafts here.
+function reportFormat(record,event,mode){
+ const e=event||{},chat=mode==='chat',original=e.formats?.[mode];
+ if(clean(original))return {body:original,original:true};
+ const field=(v)=>Array.isArray(v)?v.map(field).filter(Boolean).join(', '):typeof v==='number'?String(v):clean(v);
+ const line=(label,value)=>label+': '+(field(value)||'Not provided');
+ const section=(label,value)=>label+'\n'+(field(value)||'Not provided');
+ const refs=[...sourceList(e.sources||[e.source]).querySelectorAll('a')].map(a=>a.href).join('\n');
+ const product=clean(e.product)||clean(record.product),title=clean(e.title)||clean(record.title)||product;
+ const summary=clean(e.summary)||clean(record.summary),action=clean(e.recommended_action);
+ const timeline=arr(e.timeline).map(v=>clean(v)||[clean(v?.label),clean(v?.date)].filter(Boolean).join(' · ')).filter(Boolean).map(s=>'• '+s).join('\n')||clean(e.timeline);
+ const cves=field(e.cves||record.cves);
+ const rows=chat?[
+  clean(e.delay_reason)?'Delayed alert — '+e.delay_reason:'',
+  '🛡️ CYBERSECURITY UPDATE',
+  '📰 '+line('Type',e.type||record.type),
+  [line('Product',product),line('Severity',e.severity||record.severity),cves&&line('CVE',cves)].filter(Boolean).join('\n'),
+  section('🗓️ Timeline',timeline),
+  '🎯 '+line('Relevant audience',e.relevant_audience||e.audience),
+  section('📝 Summary: What changed',summary),
+  section('✅ Required action',action),
+  section('🔗 Sources',refs)
+ ]:[
+  'NCSC website advisory draft | For review',
+  [line('Title',e.website_title||title),line('Severity Level',e.ncsc_severity||'Pending NCSC assessment'),
+   line('Category',e.category||(record.type==='vulnerability'?'Vulnerability':e.type)),
+   line('Reference No.',e.reference_no||'Pending assignment'),line('Date',e.publication_date||'Pending publication approval'),
+   line('CVSS',e.cvss??record.cvss),line('Threat Type',e.threat_type),line('TLP',e.tlp||record.tlp),line('CVE',cves)].join('\n'),
+  section('Overview',e.overview||summary),section('Affected Technologies',e.affected_technologies||record.affected_technologies||product),
+  field(e.impacted_sectors)&&section('Impacted Sectors',e.impacted_sectors),
+  section('Mitigation and Immediate Actions',e.mitigation||action),section('References',refs)
+ ];
+ return {body:rows.filter(Boolean).join('\n\n'),original:false};
+}
+let formatSerial=0;
+function addFormats(wrapper,record,latest){
+ const bar=text('div','','format-bar'),base='format-'+(++formatSerial);
+ bar.setAttribute('role','tablist');bar.setAttribute('aria-label','Report format');
+ const panels=['Overview','Chat','Website'].map((name,i)=>{
+  const tab=text('button',name),panel=text('section','','format-panel');
+  tab.type='button';tab.id=base+'-tab'+i;panel.id=base+'-view'+i;
+  tab.setAttribute('role','tab');tab.setAttribute('aria-controls',panel.id);
+  panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',tab.id);panel.tabIndex=0;
+  tab.onclick=()=>select(i);
+  tab.onkeydown=ev=>{
+   const next={ArrowLeft:(i+2)%3,ArrowRight:(i+1)%3,Home:0,End:2}[ev.key];
+   if(next===undefined)return;
+   ev.preventDefault();select(next);panels[next].tab.focus();
+  };
+  bar.append(tab);
+  if(i===0)panel.append(...Array.from(wrapper.children).slice(3));
+  else {
+   const data=reportFormat(record,latest,name.toLowerCase());
+   const tools=text('div','','format-tools'),note=text('span',data.original?'Original text from feed':i===1?'Preview from available fields':'Generated draft · Review before use','muted');
+   const copy=text('button','Copy '+name.toLowerCase()),body=text('div',data.body,'format-body');
+   copy.type='button';note.setAttribute('role','status');const initial=note.textContent;
+   let reset;
+   copy.onclick=async()=>{
+    clearTimeout(reset);
+    try{await navigator.clipboard.writeText(data.body);note.textContent='Copied';}
+    catch{const range=document.createRange();range.selectNodeContents(body);const s=window.getSelection();s.removeAllRanges();s.addRange(range);note.textContent='Text selected · Copy manually';}
+    reset=setTimeout(()=>note.textContent=initial,3500);
+   };
+   tools.append(note,copy);panel.append(tools,body);
+  }
+  return {tab,panel};
+ });
+ function select(n){panels.forEach(({tab,panel},i)=>{tab.setAttribute('aria-selected',String(n===i));tab.tabIndex=n===i?0:-1;panel.hidden=i!==n;});}
+ wrapper.append(bar,...panels.map(p=>p.panel));select(0);
+}
+
 function card(record,filters={}) {
  const wrapper=text('article','','card');
  const tags=text('div','','tags');
@@ -1070,7 +1149,7 @@ function card(record,filters={}) {
  const kind=text('span','','tag kind');kind.append(icon(vulnerable?'shield':'newspaper'),text('span',vulnerable?'Vulnerability':'News'));tags.append(kind);
  for(const cve of arr(record.cves)) if(clean(cve))tags.append(text('span',cve,'tag'));
 
- const title=clean(record.title)||clean(record.product)||'Untitled record';
+ const title=clean(arr(record.events).at(-1)?.title)||clean(record.title)||clean(record.product)||'Untitled record';
  const updates=arr(record.events);
  const latest=updates.at(-1);
  tags.prepend(entityMark(record,vulnerable?displayAssessment(record,latest,filters)[0]:{}));
@@ -1107,6 +1186,7 @@ function card(record,filters={}) {
   details.addEventListener('toggle',()=>{if(details.open)populate();saveWorkspace();});
   wrapper.append(details);
  }
+ addFormats(wrapper,record,latest);
  return wrapper;
 }
 function matches(r,words,filters){
