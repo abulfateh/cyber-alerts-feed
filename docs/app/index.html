@@ -521,8 +521,44 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 @media(max-width:790px){.row .row-btn>.kev-meta{margin-left:0}}
 @media(max-width:550px){#pushDetails .detail-grid{grid-template-columns:1fr}}
 #archiveSectorHint{display:block;margin-top:4px;font-size:.8rem}
+#monitor{--signal:var(--secondary);background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:9px;font-size:.86rem;font-variant-numeric:tabular-nums}
+#monitor[data-state=complete]{--signal:#087653}
+[data-theme=dark] #monitor[data-state=complete]{--signal:#69dbaf}
+#monitor:is([data-state=partial],[data-state=stale],[data-state=offline]){--signal:var(--caution)}
+#monitor[data-state=failed]{--signal:var(--alert)}
+#monitor summary{display:flex;gap:14px;align-items:center;list-style:none;padding:11px 16px;color:var(--ink);line-height:1.45}
+#monitor summary::-webkit-details-marker{display:none}
+#monitor summary:focus-visible{outline:3px solid var(--focus);border-radius:13px}
+#monitor summary:after{content:'';width:7px;height:7px;border:solid var(--secondary);border-width:0 1.7px 1.7px 0;transform:rotate(45deg);margin:0 2px 4px 4px}
+#monitor[open] summary:after{transform:rotate(225deg);margin-top:7px}
+#monitor .mh-title{display:flex;align-items:center;gap:8px}
+#monitor svg{width:20px;height:20px;color:var(--signal)}
+#mhState{color:var(--signal);background:color-mix(in srgb,var(--signal) 10%,transparent);padding:3px 9px;border-radius:8px;font-size:.8rem}
+#mhTime,#mhSources{color:var(--secondary);font-weight:500;font-size:.81rem}
+#mhSources{margin-left:auto;display:flex;align-items:center;gap:9px}
+#mhSources i{height:6px;width:74px;border-radius:6px;background:linear-gradient(to right,var(--signal) var(--pct),var(--line) var(--pct))}
+#mhBody{border-top:1px solid var(--line);padding:14px 16px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+#mhBody div{display:grid;gap:3px;align-content:start}
+#mhBody span,#mhBody p{color:var(--secondary);font-size:.8rem;margin:0;line-height:1.5}
+#mhBody strong{font-size:.98rem;color:var(--ink)}
+#mhBody p{grid-column:1/-1}
+@media(max-width:840px){
+ #monitor summary{display:grid;grid-template-columns:1fr auto auto;gap:6px 9px;padding:10px 12px}
+ #monitor summary:after{grid-area:1/3}
+ #mhSources{grid-row:2;margin:0;font-size:.75rem}
+ #mhSources i{width:42px}
+ #mhTime{grid-column:2/-1;text-align:right;font-size:.75rem}
+ #mhBody{grid-template-columns:1fr 1fr;padding:12px}
+}
+@media(max-width:540px){
+ #mhTime{grid-column:1/-1;grid-row:2;text-align:left}
+ #mhSources{grid-column:1/-1;grid-row:3;gap:12px}
+ #mhSources i{width:auto;flex:1;order:2}
+ #mhSources:empty{display:none}
+ #monitor summary{column-gap:6px}
+}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.027">
+<meta name="cyber-alerts-release" content="2026.12.14.028">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -540,6 +576,10 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 <nav class="nav-options" aria-label="Main navigation"><button id="navBrief" type="button" aria-current="page">Briefing</button><button id="navArchive" type="button">Archive</button><button id="jumpPush" type="button">Notifications</button></nav>
 </header>
 <div class="utility-strip"><p class="muted" id="feedStatus" role="status">Connecting to the GitHub feed…</p><button id="refresh" type="button">Refresh</button></div>
+<details id="monitor">
+ <summary><span class="mh-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M1 12h6l3-9 4 18 3-9h6"/></svg>Monitoring</span><span id="mhState" role="status">Checking…</span><span id="mhSources"></span><span id="mhTime"></span></summary>
+ <div id="mhBody"></div>
+</details>
 <div id="contentStart" tabindex="-1"></div>
 <section id="releaseBanner" hidden role="status"><strong>App update available.</strong> <button type="button" id="applyRelease">Update now</button></section>
 <section id="briefPage" aria-labelledby="briefTitle">
@@ -1786,6 +1826,57 @@ function renderBrief(sample){
  dispatches('briefVuln',latest?[latest,...vulns.filter(r=>r!==latest)]:vulns,'vulnerability');dispatches('briefNews',news,'news');
 }
 
+// The timestamp belongs to the monitor, independent of the archive and browser refresh.
+let healthSnapshot=null,healthOffline=false;
+const healthDate=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bahrain',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function renderMonitoring(){
+ const h=healthSnapshot, now=Date.now(), body=el('mhBody'),sources=el('mhSources');
+ body.replaceChildren();sources.replaceChildren();
+ const setState=(key,label)=>{
+  el('monitor').dataset.state=key;
+  if(el('mhState').textContent!==label)el('mhState').textContent=label;
+ };
+ const note=value=>body.append(text('p',value));
+ el('mhTime').textContent='';
+ if(!h){
+  setState(healthOffline?'offline':'waiting',healthOffline?'Unavailable':'Awaiting first report');
+  note(healthOffline?'Refresh the feed to check monitoring status.':'The feed has no monitoring report yet. Source coverage and check times will appear here when available.');
+  return;
+ }
+ const parse=v=>typeof v==='string'&&/T.*(Z|[+-]\d\d:\d\d)$/i.test(v)&&Date.parse(v)<=now+60000?Date.parse(v):NaN;
+ const checked=parse(h.checked_at),last=parse(h.last_successful_check_at);
+ const count=v=>Number.isSafeInteger(v)&&v>=0?v:null;
+ const s=h.sources||{},[p,c,u,x]=[s.planned,s.checked,s.unavailable,s.unchecked].map(count);
+ const valid=p>0&&c!==null&&c<=p&&([u,x].includes(null)||c+u+x===p);
+ const coverage=valid?c+' of '+p+' sources · '+(c===p?100:Math.floor(100*c/p))+'%':'Coverage unknown';
+ const state=['complete','partial','failed'].includes(h.coverage_status)?h.coverage_status:'unknown';
+ const consistent=state!=='complete'||(valid&&c===p);
+ const label=consistent?state:'unknown';
+ const stale=now-checked>7200000;
+ if(healthOffline)setState('offline','Refresh failed');
+ else if(!Number.isFinite(checked))setState('unknown','Time unknown');
+ else if(stale)setState('stale','Stale');
+ else setState(label,({complete:'Complete',partial:'Partial',failed:'Failed',unknown:'Unknown'})[label]);
+ if(valid){
+  const meter=text('i','');meter.style.setProperty('--pct',100*c/p+'%');
+  sources.append(meter);
+ }
+ sources.append(coverage);
+ el('mhTime').textContent=Number.isFinite(checked)?'Last check · '+healthDate.format(checked)+' AST':'Check time unavailable';
+ const metric=(title,value,detail)=>{
+  const box=text('div','');box.append(text('span',title),text('strong',value),text('span',detail));body.append(box);
+ };
+ metric('Last complete check',Number.isFinite(last)&&!(last>checked)?healthDate.format(last):'Unknown','Bahrain time · UTC+3');
+ metric('Source coverage',valid?c+' / '+p+' checked':'Unknown',(u??'—')+' unavailable · '+(x??'—')+' unchecked');
+ for(const [title,obj] of [['Threats',h.threats],['KEV additions',h.kev]]){
+  const saved=count(obj?.saved),found=count(obj?.detected);
+  metric(title,saved!==null&&found!==null&&saved>found?'Inconsistent':(saved??'—')+' / '+(found??'—'),'Saved / detected this run');
+ }
+ const backlog=count(h.pending_records);
+ note([healthOffline?'Showing the last loaded report.':'',stale?'Over two hours old. Refresh to check for a newer report.':'', stale||healthOffline||!Number.isFinite(checked)?'Reported coverage: '+label+'.':'','Pending across runs: '+(backlog??'unknown')+'.','KEV additions may overlap with threats.'].filter(Boolean).join(' '));
+}
+setInterval(()=>{if(!document.hidden&&healthSnapshot)renderMonitoring()},60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&healthSnapshot)renderMonitoring()});
 async function refresh(){
  requestBrandCatalog();
  if(pending)return;pending=true;el('refresh').disabled=true;el('results').setAttribute('aria-busy','true');
@@ -1802,9 +1893,11 @@ async function refresh(){
   archiveSearchData=new Map(records.map(r=>{const f=archiveFields(r);return [r,{...f,targeting:reportTargeting(r),audienceText:f.audience.toLowerCase(),bands:archiveSeverityBands(f.severity)}];}));
   searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary]),archiveSearchData.get(r).audience,archiveSearchData.get(r).severity].map(clean).join(' ').toLowerCase()]));
   reopenHistory=reopenHistory||!!el('reading').querySelector('details[open]:not(.latest-sources)');ready=true;populateFilters();draw();renderBrief(data.preview_snapshot===true);
+  healthSnapshot=data.monitoring_health??null;healthOffline=false;renderMonitoring();
   const span=data.coverage?.first_included_at&&data.coverage?.last_included_at?' · '+date(data.coverage.first_included_at)+' to '+date(data.coverage.last_included_at):'';
   el('feedStatus').textContent=(data.test_mode?'Test mode':'Feed loaded')+span;
  }catch(error){
+  healthOffline=true;renderMonitoring();
   el('feedStatus').setAttribute('data-stale','');
   el('feedStatus').textContent=ready?'Refresh failed. Showing previously loaded records.':'Could not load the GitHub feed. Check your connection, then tap Refresh.';
   if(!ready){
