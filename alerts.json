@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-14T22:33:29.247Z",
+    "last_included_at": "2026-12-14T23:33:18.983Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,275 @@
     }
   },
   "counts": {
-    "records": 1796,
-    "vulnerability": 457,
-    "news": 1339,
-    "updates": 1973
+    "records": 1798,
+    "vulnerability": 458,
+    "news": 1340,
+    "updates": 1975
   },
   "items": [
+    {
+      "id": "cve-group-progress-sharefile-szc-2026-12-14",
+      "type": "vulnerability",
+      "title": "Progress ShareFile fixes six flaws in customer-managed storage zones",
+      "product": "Progress ShareFile Storage Zones Controller",
+      "cves": [
+        "CVE-2026-130604",
+        "CVE-2026-130605",
+        "CVE-2026-130606",
+        "CVE-2026-130607",
+        "CVE-2026-133833",
+        "CVE-2026-133834"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-14T23:33:18.983Z",
+      "updated_at": "2026-12-14T23:33:18.983Z",
+      "vendor": "Progress",
+      "exploitability_status": "unknown",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": "2026-12-14T23:33:18.983Z",
+      "social_trend_evidence": {
+        "sources": [
+          "https://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026",
+          "https://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265"
+        ],
+        "window_utc": "14 December 2026",
+        "notes": "Exact CVE and product review surfaced advisory coverage, not enough independent discussion measurements to classify a trend."
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026"
+        ],
+        "notes": "Customer-managed storage zones; the advisory does not establish typical reachability of each affected interface."
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026"
+        ],
+        "notes": "Prerequisites vary by CVE; no single default versus nondefault setting applies to the group."
+      },
+      "events": [
+        {
+          "id": "evt-live-progress-sharefile-szc-advisory-2026-12-14",
+          "type": "Vulnerability Alert",
+          "title": "Progress ShareFile fixes six flaws in customer-managed storage zones",
+          "reported_at": "2026-12-14T23:33:18.983Z",
+          "product": "Progress ShareFile Storage Zones Controller",
+          "summary": "Progress published details for six flaws in customer-managed storage zones. The highest-rated flaw, CVE-2026-133833, can allow unauthorized file reading or modification in affected 6.0 deployments. Other flaws have distinct prerequisites and affected versions. No in-the-wild exploitation was established in the vendor advisory or corresponding CISA assessments, and none of these six CVEs appeared in the KEV catalog checked for this alert.",
+          "recommended_action": "Follow Progress’s instructions for the applicable branch. Progress lists fixes in 5.12.8 and 6.1.x and recommends moving to the latest supported v6 release. Confirm the installed build and validate the upgrade with the owner of each customer-managed zone.",
+          "sources": [
+            "https://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026",
+            "https://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
+            "https://www.cve.org/CVERecord?id=CVE-2026-130604",
+            "https://www.cve.org/CVERecord?id=CVE-2026-130605",
+            "https://www.cve.org/CVERecord?id=CVE-2026-130606",
+            "https://www.cve.org/CVERecord?id=CVE-2026-130607",
+            "https://www.cve.org/CVERecord?id=CVE-2026-133833",
+            "https://www.cve.org/CVERecord?id=CVE-2026-133834"
+          ],
+          "timeline": [
+            "Progress bulletin identifies the November 2026 fix",
+            "CVE records and Canadian Cyber Centre advisory published: 14 December 2026"
+          ],
+          "relevant_audience": "Organizations; administrators of customer-managed ShareFile storage zones and vulnerability response teams",
+          "affected_technologies": [
+            "Customer-managed Storage Zones Controller through 5.12.7 and 6.0.0–6.0.3, depending on CVE"
+          ],
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026",
+              "https://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265"
+            ],
+            "checked_at": "2026-12-14T23:33:18.983Z",
+            "reason": "Vulnerability advisory, not a reported attack."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Progress ShareFile Storage Zones Controller\n*Severity:* Critical (Progress CNA rating for CVE-2026-133833; other CVEs vary)\n*CVSS:* CVE-2026-130604 6.5; CVE-2026-130605 7.3; CVE-2026-130606 7.7; CVE-2026-130607 7.2; CVE-2026-133833 9.1; CVE-2026-133834 5\n*CVE:* CVE-2026-130604, CVE-2026-130605, CVE-2026-130606, CVE-2026-130607, CVE-2026-133833, CVE-2026-133834\n*Affected component / scope:* Customer-managed Storage Zones Controller through 5.12.7 and 6.0.0–6.0.3, depending on CVE\n\n📅 *Timeline*\n- Progress bulletin identifies the November 2026 fix\n- CVE records and Canadian Cyber Centre advisory published: 14 December 2026\n\n🎯 *Relevant audience:* Organizations; administrators of customer-managed ShareFile storage zones and vulnerability response teams\n\n📝 *Summary*\nProgress published details for six flaws in customer-managed storage zones. The highest-rated flaw, CVE-2026-133833, can allow unauthorized file reading or modification in affected 6.0 deployments. Other flaws have distinct prerequisites and affected versions. No in-the-wild exploitation was established in the vendor advisory or corresponding CISA assessments, and none of these six CVEs appeared in the KEV catalog checked for this alert.\n\n✅ *Required action*\n1. Follow Progress’s instructions for the applicable branch. Progress lists fixes in 5.12.8 and 6.1.x and recommends moving to the latest supported v6 release.\n2. Confirm the installed build and validate the upgrade with the owner of each customer-managed zone.\n\n🔗 *Sources*\nProgress security bulletin and fixes:\nhttps://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026\n\nCanadian Cyber Centre advisory AV26-1265:\nhttps://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265\n\nCVE-2026-130604 — CVE-2026-130604: 6.5 (medium); through 5.12.7 and 6.0.0–6.0.3:\nhttps://www.cve.org/CVERecord?id=CVE-2026-130604\n\nCVE-2026-130605 — CVE-2026-130605: 7.3 (high); through 5.12.7 and 6.0.0–6.0.3:\nhttps://www.cve.org/CVERecord?id=CVE-2026-130605\n\nCVE-2026-130606 — CVE-2026-130606: 7.7 (high); through 5.12.7:\nhttps://www.cve.org/CVERecord?id=CVE-2026-130606\n\nCVE-2026-130607 — CVE-2026-130607: 7.2 (high); through 5.12.7:\nhttps://www.cve.org/CVERecord?id=CVE-2026-130607\n\nCVE-2026-133833 — CVE-2026-133833: 9.1 (critical); 6.0.0–6.0.3:\nhttps://www.cve.org/CVERecord?id=CVE-2026-133833\n\nCVE-2026-133834 — CVE-2026-133834: 5 (medium); 6.0.0–6.0.3:\nhttps://www.cve.org/CVERecord?id=CVE-2026-133834",
+            "website": "Title: Progress ShareFile fixes six flaws in customer-managed storage zones\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.1, 7.7, 7.3, 7.2, 6.5, 5\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-130604, CVE-2026-130605, CVE-2026-130606, CVE-2026-130607, CVE-2026-133833, CVE-2026-133834\n\nOverview: Progress published details for six flaws in customer-managed storage zones. The highest-rated flaw, CVE-2026-133833, can allow unauthorized file reading or modification in affected 6.0 deployments. Other flaws have distinct prerequisites and affected versions. No in-the-wild exploitation was established in the vendor advisory or corresponding CISA assessments, and none of these six CVEs appeared in the KEV catalog checked for this alert.\n\nAffected Technologies: Customer-managed Storage Zones Controller through 5.12.7 and 6.0.0–6.0.3, depending on CVE\n\nMitigation and Immediate Actions:\n1. Follow Progress’s instructions for the applicable branch. Progress lists fixes in 5.12.8 and 6.1.x and recommends moving to the latest supported v6 release.\n2. Confirm the installed build and validate the upgrade with the owner of each customer-managed zone.\n\nReferences:\nProgress security bulletin and fixes:\nhttps://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026\n\nCanadian Cyber Centre advisory AV26-1265:\nhttps://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265\n\nCVE-2026-130604 — CVE-2026-130604: 6.5 (medium); through 5.12.7 and 6.0.0–6.0.3:\nhttps://www.cve.org/CVERecord?id=CVE-2026-130604\n\nCVE-2026-130605 — CVE-2026-130605: 7.3 (high); through 5.12.7 and 6.0.0–6.0.3:\nhttps://www.cve.org/CVERecord?id=CVE-2026-130605\n\nCVE-2026-130606 — CVE-2026-130606: 7.7 (high); through 5.12.7:\nhttps://www.cve.org/CVERecord?id=CVE-2026-130606\n\nCVE-2026-130607 — CVE-2026-130607: 7.2 (high); through 5.12.7:\nhttps://www.cve.org/CVERecord?id=CVE-2026-130607\n\nCVE-2026-133833 — CVE-2026-133833: 9.1 (critical); 6.0.0–6.0.3:\nhttps://www.cve.org/CVERecord?id=CVE-2026-133833\n\nCVE-2026-133834 — CVE-2026-133834: 5 (medium); 6.0.0–6.0.3:\nhttps://www.cve.org/CVERecord?id=CVE-2026-133834"
+          },
+          "assessment": {
+            "vendor": "Progress",
+            "product": "Progress ShareFile Storage Zones Controller",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-14T23:33:18.983Z",
+            "social_trend_evidence": {
+              "sources": [
+                "https://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026",
+                "https://www.cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265"
+              ],
+              "window_utc": "14 December 2026",
+              "notes": "Exact CVE and product review surfaced advisory coverage, not enough independent discussion measurements to classify a trend."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026"
+              ],
+              "notes": "Customer-managed storage zones; the advisory does not establish typical reachability of each affected interface."
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://docs.sharefile.com/en-us/sharefile/storage-zones-controller/5-0/security-vulnerability-fix-for-sharefile-storage-zones-controller-5-x-and-6-x-november-2026"
+              ],
+              "notes": "Prerequisites vary by CVE; no single default versus nondefault setting applies to the group."
+            }
+          },
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-130604",
+            "CVE-2026-130605",
+            "CVE-2026-130606",
+            "CVE-2026-130607",
+            "CVE-2026-133833",
+            "CVE-2026-133834"
+          ],
+          "cvss": 9.1,
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-130604",
+              "cvss": 6.5,
+              "severity": "MEDIUM",
+              "affected_versions": "through 5.12.7 and 6.0.0–6.0.3",
+              "source": "https://www.cve.org/CVERecord?id=CVE-2026-130604"
+            },
+            {
+              "cve": "CVE-2026-130605",
+              "cvss": 7.3,
+              "severity": "HIGH",
+              "affected_versions": "through 5.12.7 and 6.0.0–6.0.3",
+              "source": "https://www.cve.org/CVERecord?id=CVE-2026-130605"
+            },
+            {
+              "cve": "CVE-2026-130606",
+              "cvss": 7.7,
+              "severity": "HIGH",
+              "affected_versions": "through 5.12.7",
+              "source": "https://www.cve.org/CVERecord?id=CVE-2026-130606"
+            },
+            {
+              "cve": "CVE-2026-130607",
+              "cvss": 7.2,
+              "severity": "HIGH",
+              "affected_versions": "through 5.12.7",
+              "source": "https://www.cve.org/CVERecord?id=CVE-2026-130607"
+            },
+            {
+              "cve": "CVE-2026-133833",
+              "cvss": 9.1,
+              "severity": "CRITICAL",
+              "affected_versions": "6.0.0–6.0.3",
+              "source": "https://www.cve.org/CVERecord?id=CVE-2026-133833"
+            },
+            {
+              "cve": "CVE-2026-133834",
+              "cvss": 5,
+              "severity": "MEDIUM",
+              "affected_versions": "6.0.0–6.0.3",
+              "source": "https://www.cve.org/CVERecord?id=CVE-2026-133834"
+            }
+          ],
+          "kev": [
+            {
+              "cve": "CVE-2026-130604",
+              "status": "not_listed",
+              "verified_at": "2026-12-14T23:33:18.983Z",
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json"
+            },
+            {
+              "cve": "CVE-2026-130605",
+              "status": "not_listed",
+              "verified_at": "2026-12-14T23:33:18.983Z",
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json"
+            },
+            {
+              "cve": "CVE-2026-130606",
+              "status": "not_listed",
+              "verified_at": "2026-12-14T23:33:18.983Z",
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json"
+            },
+            {
+              "cve": "CVE-2026-130607",
+              "status": "not_listed",
+              "verified_at": "2026-12-14T23:33:18.983Z",
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json"
+            },
+            {
+              "cve": "CVE-2026-133833",
+              "status": "not_listed",
+              "verified_at": "2026-12-14T23:33:18.983Z",
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json"
+            },
+            {
+              "cve": "CVE-2026-133834",
+              "status": "not_listed",
+              "verified_at": "2026-12-14T23:33:18.983Z",
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-gmo-rental-wing-incident-dec-2026",
+      "type": "news",
+      "title": "GMO confirms hosting intrusion and announces phased restoration",
+      "product": "GMO Internet Onamae.com Rental Server and ConoHa WING",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T23:33:18.983Z",
+      "updated_at": "2026-12-14T23:33:18.983Z",
+      "events": [
+        {
+          "id": "evt-live-gmo-rental-wing-confirmed-recovery-2026-12-15-jst",
+          "type": "Cyber Incident",
+          "title": "GMO confirms hosting intrusion and announces phased restoration",
+          "reported_at": "2026-12-14T23:33:18.983Z",
+          "product": "GMO Internet Onamae.com Rental Server and ConoHa WING",
+          "summary": "GMO Internet confirmed unauthorized access affecting its hosting infrastructure, after suspending web servers to contain the incident. It plans phased restoration from the evening of 15 December, Japan time, using rebuilt servers and backups from before detection. That is a restoration plan, not confirmation all services are back. GMO had not confirmed mail-server intrusion or leakage of customer personal information in the notices reviewed. Access to hosted customer web or database data remained under investigation. The notices do not establish deliberate targeting of a particular industry.",
+          "recommended_action": "Follow the restoration notice for your service and the customer-specific restart time. When service resumes, verify your sites and data against your own records. Review changes made after the backup cutoff and coordinate any discrepancies with the provider.",
+          "sources": [
+            "https://internet.gmo/info/news/3/",
+            "https://internet.gmo/info/news/4/",
+            "https://www.onamae.com/news/article/11709",
+            "https://www.conoha.jp/wing/news/?ap=2015055103&btn_id=wing-news--news_wing-news"
+          ],
+          "timeline": [
+            "Activity detected: 12 December 2026, Japan time",
+            "Web-server suspension began: 13 December 2026, Japan time",
+            "Service notice: 14 December 2026, Japan time",
+            "Confirmation and restoration plan: 15 December 2026, Japan time"
+          ],
+          "relevant_audience": "Both; customers of the two hosting services and their website administrators",
+          "affected_technologies": [
+            "Onamae.com Rental Server and ConoHa WING web hosting; separate from Onamae.com Desktop Cloud"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://internet.gmo/info/news/3/",
+              "https://internet.gmo/info/news/4/"
+            ],
+            "checked_at": "2026-12-14T23:33:18.983Z",
+            "reason": "Provider and sector reporting verified infrastructure impact, but no evidence of deliberate industry targeting."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber Incident\n\n*Product:* GMO Internet Onamae.com Rental Server and ConoHa WING\n*Severity:* Not rated\n*CVE:* N/A\n*Affected component / scope:* Onamae.com Rental Server and ConoHa WING web hosting; separate from Onamae.com Desktop Cloud\n\n📅 *Timeline*\n- Activity detected: 12 December 2026, Japan time\n- Web-server suspension began: 13 December 2026, Japan time\n- Service notice: 14 December 2026, Japan time\n- Confirmation and restoration plan: 15 December 2026, Japan time\n\n🎯 *Relevant audience:* Both; customers of the two hosting services and their website administrators\n\n📝 *Summary*\nGMO Internet confirmed unauthorized access affecting its hosting infrastructure, after suspending web servers to contain the incident. It plans phased restoration from the evening of 15 December, Japan time, using rebuilt servers and backups from before detection. That is a restoration plan, not confirmation all services are back. GMO had not confirmed mail-server intrusion or leakage of customer personal information in the notices reviewed. Access to hosted customer web or database data remained under investigation. The notices do not establish deliberate targeting of a particular industry.\n\n✅ *Required action*\n1. Follow the restoration notice for your service and the customer-specific restart time.\n2. When service resumes, verify your sites and data against your own records. Review changes made after the backup cutoff and coordinate any discrepancies with the provider.\n\n🔗 *Sources*\nGMO Internet initial notice:\nhttps://internet.gmo/info/news/3/\n\nGMO Internet confirmation and restoration plan:\nhttps://internet.gmo/info/news/4/\n\nOnamae.com Rental Server customer notice:\nhttps://www.onamae.com/news/article/11709\n\nConoHa WING customer notice:\nhttps://www.conoha.jp/wing/news/?ap=2015055103&btn_id=wing-news--news_wing-news",
+            "website": "Title: GMO confirms hosting intrusion and announces phased restoration\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber Incident\nTLP: CLEAR\nCVE: N/A\n\nOverview: GMO Internet confirmed unauthorized access affecting its hosting infrastructure, after suspending web servers to contain the incident. It plans phased restoration from the evening of 15 December, Japan time, using rebuilt servers and backups from before detection. That is a restoration plan, not confirmation all services are back. GMO had not confirmed mail-server intrusion or leakage of customer personal information in the notices reviewed. Access to hosted customer web or database data remained under investigation. The notices do not establish deliberate targeting of a particular industry.\n\nAffected Technologies: Onamae.com Rental Server and ConoHa WING web hosting; separate from Onamae.com Desktop Cloud\n\nImpacted Sectors: ICT Sector\n\nMitigation and Immediate Actions:\n1. Follow the restoration notice for your service and the customer-specific restart time.\n2. When service resumes, verify your sites and data against your own records. Review changes made after the backup cutoff and coordinate any discrepancies with the provider.\n\nReferences:\nGMO Internet initial notice:\nhttps://internet.gmo/info/news/3/\n\nGMO Internet confirmation and restoration plan:\nhttps://internet.gmo/info/news/4/\n\nOnamae.com Rental Server customer notice:\nhttps://www.onamae.com/news/article/11709\n\nConoHa WING customer notice:\nhttps://www.conoha.jp/wing/news/?ap=2015055103&btn_id=wing-news--news_wing-news"
+          },
+          "impacted_sectors": [
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-intellexa-predator-supplier-investigation-2026-12-14",
       "type": "news",
@@ -66372,21 +66635,21 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-14T22:33:29.247Z"
+    "last_verified_event_at": "2026-12-14T23:33:18.983Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-14T22:33:29.247Z",
+    "checked_at": "2026-12-14T23:33:18.983Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
-      "checked": 11,
-      "unavailable": 15,
+      "checked": 12,
+      "unavailable": 14,
       "unchecked": 0
     },
     "threats": {
-      "detected": 7,
-      "saved": 7
+      "detected": 2,
+      "saved": 2
     },
     "kev": {
       "detected": 0,
@@ -66395,14 +66658,6 @@
     "pending_records": 1,
     "health_version": 2,
     "source_groups": {
-      "kev": {
-        "status": "complete",
-        "planned": 1,
-        "checked": 1,
-        "unavailable": 0,
-        "unchecked": 0,
-        "consecutive_failures": 0
-      },
       "national_advisories": {
         "status": "partial",
         "planned": 4,
@@ -66446,8 +66701,8 @@
       "consumer": {
         "status": "partial",
         "planned": 7,
-        "checked": 3,
-        "unavailable": 4,
+        "checked": 4,
+        "unavailable": 3,
         "unchecked": 0,
         "consecutive_failures": null
       },
@@ -66458,13 +66713,21 @@
         "unavailable": 1,
         "unchecked": 0,
         "consecutive_failures": null
+      },
+      "kev": {
+        "status": "complete",
+        "planned": 1,
+        "checked": 1,
+        "unavailable": 0,
+        "unchecked": 0,
+        "consecutive_failures": 0
       }
     },
-    "coverage_pct": 42.3,
+    "coverage_pct": 46.2,
     "consecutive_failures": null,
-    "newly_archived": 7,
+    "newly_archived": 2,
     "recovered_records": 0,
-    "delayed_alerts": 3,
+    "delayed_alerts": 0,
     "oldest_pending_at": "2026-12-14T10:31:55.031Z",
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -66474,16 +66737,16 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 8,
-      "present": 7,
-      "pct": 87.5
+      "expected": 3,
+      "present": 2,
+      "pct": 66.7
     },
     "completeness": {
       "events": 36,
-      "chat": 16,
-      "website": 11,
-      "complete": 11,
-      "pct": 30.6
+      "chat": 18,
+      "website": 13,
+      "complete": 13,
+      "pct": 36.1
     },
     "daily_review": {
       "status": "not_due",
@@ -66595,6 +66858,43 @@
           "website": 4,
           "complete": 4,
           "pct": 12.5
+        }
+      },
+      {
+        "checked_at": "2026-12-14T22:33:29.247Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 7,
+          "saved": 7
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 7,
+        "recovered_records": 0,
+        "delayed_alerts": 3,
+        "pending_records": 1,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 8,
+          "present": 7,
+          "pct": 87.5
+        },
+        "completeness": {
+          "events": 36,
+          "chat": 16,
+          "website": 11,
+          "complete": 11,
+          "pct": 30.6
         }
       }
     ]
