@@ -565,8 +565,8 @@
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
-            "social_trend": "unknown",
-            "social_trend_checked_at": "2026-12-13T18:40:00Z",
+            "social_trend": "normal",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Microsoft"
             ],
@@ -582,6 +582,15 @@
               ],
               "notes": "Reported by one Health-ISAC member; independent confirmation of real-world exploitation was not established.",
               "reviewed_at": "2026-12-14T01:45:34.709Z"
+            },
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 8,
+              "rank": 4,
+              "notes": "Discussion was observed, but the sample is much smaller than the leading IIS topics and does not establish a sustained rise. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-145705",
+              "scope": "cve_discussion"
             }
           }
         }
@@ -1403,15 +1412,38 @@
           "assessment": {
             "vendor": "Microsoft",
             "product": "Sitecore XP, XM, XC and Sitecore container deployments",
-            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_status": "unknown",
             "typical_exposure": "unknown",
-            "configuration_required": "default",
+            "configuration_required": "unknown",
             "public_exploit_status": "public_poc",
-            "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend": "trending",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 59,
+              "rank": 1,
+              "notes": "Led the tracked issue discussion and repeatedly appeared among hourly leaders. This sampled rank is not a platform-wide total or evidence of exploitation. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-142748",
+              "scope": "cve_discussion"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://trust.sitecore.com/updates"
+              ],
+              "notes": "Sitecore reported no evidence in its own or SaaS environments. Confirmed exploitation of the upstream Microsoft CVE does not establish exploitation of a Sitecore deployment.",
+              "reviewed_at": "2026-12-14T02:46:55.125Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://trust.sitecore.com/updates"
+              ],
+              "notes": "The upstream Microsoft CVE applies to some default ASP.NET deployments, but the Sitecore notice does not establish a default across the listed Sitecore deployments.",
+              "reviewed_at": "2026-12-14T02:46:55.125Z"
+            }
           }
         },
         {
@@ -1434,8 +1466,8 @@
             "typical_exposure": "usually_internet_facing",
             "configuration_required": "default",
             "public_exploit_status": "public_poc",
-            "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend": "trending",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Microsoft"
             ],
@@ -1443,6 +1475,15 @@
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
+            },
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 59,
+              "rank": 1,
+              "notes": "Led the tracked issue discussion and repeatedly appeared among hourly leaders. This sampled rank is not a platform-wide total or evidence of exploitation. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-142748",
+              "scope": "cve_discussion"
             }
           }
         },
@@ -1465,8 +1506,8 @@
             "typical_exposure": "usually_internet_facing",
             "configuration_required": "default",
             "public_exploit_status": "public_poc",
-            "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend": "trending",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Microsoft"
             ],
@@ -1474,6 +1515,15 @@
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
+            },
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 59,
+              "rank": 1,
+              "notes": "Led the tracked issue discussion and repeatedly appeared among hourly leaders. This sampled rank is not a platform-wide total or evidence of exploitation. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-142748",
+              "scope": "cve_discussion"
             }
           }
         },
@@ -1496,8 +1546,8 @@
             "typical_exposure": "usually_internet_facing",
             "configuration_required": "default",
             "public_exploit_status": "public_poc",
-            "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend": "trending",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Microsoft"
             ],
@@ -1505,6 +1555,15 @@
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "Affected IIS web application interfaces are commonly internet-facing. The Sitecore product update covers multiple roles and is not automatically assigned the same placement."
+            },
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 59,
+              "rank": 1,
+              "notes": "Led the tracked issue discussion and repeatedly appeared among hourly leaders. This sampled rank is not a platform-wide total or evidence of exploitation. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-142748",
+              "scope": "cve_discussion"
             }
           }
         }
@@ -1993,7 +2052,7 @@
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "usually_internet_facing",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "trending",
       "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
       "events": [
@@ -2003,7 +2062,9 @@
           "reported_at": "2026-12-12T22:31:31.366Z",
           "title": "Microsoft IIS and classic ASP.NET on .NET Framework — Exploitation and Remediation Update",
           "sources": [
-            "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+            "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+            "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+            "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
           ],
           "summary": "Microsoft confirmed it directly observed the AI-assisted ARTEX framework in many of the NemesIIS attacks it reviewed. Both flaws are being exploited, but Microsoft did not confirm ARTEX use against the second flaw. Attackers targeted application secrets and credentials. Stolen keys can leave systems exposed even after patching.",
           "recommended_action": "1. Install the applicable 8 December .NET Framework fix and 10 December out-of-band Windows fix. Reboot the server and verify both fixes. Restarting IIS or recycling app pools is not enough. 2. Investigate servers that were exposed before patching. If compromise is suspected, isolate them and preserve evidence before rebooting. Replace potentially compromised ASP.NET machine keys and application secrets as part of recovery.",
@@ -2014,9 +2075,9 @@
             "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
-            "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "public_exploit_status": "public_poc",
+            "social_trend": "trending",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Microsoft"
             ],
@@ -2024,6 +2085,73 @@
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "Both covered IIS web application interfaces are normally public-facing when used to serve public websites; application prerequisites remain separate."
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+              ],
+              "notes": "This grouped alert has a public PoC for CVE-2026-142748 only; this does not establish public PoC availability for CVE-2026-105519.",
+              "reviewed_at": "2026-12-14T02:46:55.125Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-142748",
+                "vendor": "Microsoft",
+                "product": "Classic ASP.NET on .NET Framework (NemesIIS)",
+                "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "public_poc",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "default",
+                "social_trend": "trending",
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+                  ],
+                  "notes": "Published PoC is recorded for NemesIIS.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                },
+                "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
+                "social_trend_evidence": {
+                  "source": "https://cve.vigilbase.com/trending",
+                  "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+                  "distinct_participants_reported": 59,
+                  "rank": 1,
+                  "notes": "Led the tracked issue discussion and repeatedly appeared among hourly leaders. This sampled rank is not a platform-wide total or evidence of exploitation. This measures the stated CVE/window, not event-time or product-specific discussion.",
+                  "cve": "CVE-2026-142748",
+                  "scope": "cve_discussion"
+                }
+              },
+              {
+                "cve": "CVE-2026-105519",
+                "vendor": "Microsoft",
+                "product": "IIS applications using affected Forms Authentication restrictions",
+                "source": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "non_default_required",
+                "social_trend": "trending",
+                "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
+                "social_trend_evidence": {
+                  "source": "https://cve.vigilbase.com/trending",
+                  "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+                  "distinct_participants_reported": 35,
+                  "rank": 2,
+                  "notes": "Among the leading issues in the sampled 24-hour window, with multiple hourly peaks. This is not a count of all internet discussion. This measures the stated CVE/window, not event-time or product-specific discussion.",
+                  "cve": "CVE-2026-105519",
+                  "scope": "cve_discussion"
+                }
+              }
+            ],
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 59,
+              "rank": 1,
+              "notes": "Most visible issue in the grouped alert was CVE-2026-142748 (rank 1); CVE-2026-105519 was rank 2 with 35. Counts are not summed. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-142748",
+              "scope": "cve_discussion"
             }
           }
         }
@@ -2092,6 +2220,13 @@
         "distinct_participants_reported": 59,
         "rank": 1,
         "notes": "Most visible issue in the grouped alert was CVE-2026-142748 (rank 1); CVE-2026-105519 was rank 2 with 35. Counts are not summed."
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+        ],
+        "notes": "This grouped alert has a public PoC for CVE-2026-142748 only; this does not establish public PoC availability for CVE-2026-105519.",
+        "reviewed_at": "2026-12-14T02:46:55.125Z"
       }
     },
     {
@@ -2626,8 +2761,8 @@
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
-            "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend": "low",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Microsoft"
             ],
@@ -2635,6 +2770,45 @@
               "source": "https://learn.microsoft.com/en-us/sharepoint/administration/plan-for-internet-intranet-and-extranet-publishing-sites",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "Microsoft documents internet, intranet and extranet publishing. Mandiant observed attacks on external instances; the report does not establish typical placement of the affected SharePoint deployment overall."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-56164",
+                "vendor": "Microsoft",
+                "product": "Microsoft SharePoint Server",
+                "source": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "social_trend": "low",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework"
+                  ],
+                  "notes": "Mandiant observed exploitation of this SharePoint CVE. Citrix products were separate campaign context.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                },
+                "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
+                "social_trend_evidence": {
+                  "source": "https://cve.vigilbase.com/trending",
+                  "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+                  "distinct_participants_reported": 4,
+                  "rank": 12,
+                  "notes": "Low observed volume relative to the leading tracked issues in the sampled window, not a measure of total social activity. This measures the stated CVE/window, not event-time or product-specific discussion.",
+                  "cve": "CVE-2026-56164",
+                  "scope": "cve_discussion"
+                }
+              }
+            ],
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 4,
+              "rank": 12,
+              "notes": "Low observed volume relative to the leading tracked issues in the sampled window, not a measure of total social activity. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-56164",
+              "scope": "cve_discussion"
             }
           }
         }
@@ -3373,7 +3547,8 @@
       "product": "Citrix NetScaler ADC, Gateway, SVM and Console",
       "cves": [
         "CVE-2026-141110",
-        "CVE-2026-141123"
+        "CVE-2026-141123",
+        "CVE-2026-141111"
       ],
       "severity": "Critical | Highest CVSS 9.4",
       "first_reported_at": "2026-12-11T12:31:53.789Z",
@@ -3414,7 +3589,63 @@
               "source": "https://cert.europa.eu/publications/security-advisories/2026-027/",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "Mixed public-facing ADC/Gateway data and internal management paths. The SVM and Console components have separate protected management interfaces."
-            }
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-141110",
+                "vendor": "Citrix",
+                "product": "NetScaler SVM management",
+                "source": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "social_trend": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://cert.europa.eu/publications/security-advisories/2026-027/"
+                  ],
+                  "notes": "Affected listener is the SVM management interface, not the public Gateway.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-141123",
+                "vendor": "Citrix",
+                "product": "NetScaler Console and Console Agent management",
+                "source": "https://support.citrix.com/external/article/CTX697402",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "social_trend": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://support.citrix.com/external/article/CTX697402"
+                  ],
+                  "notes": "Affected access is to the Console management interface.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-141111",
+                "vendor": "Citrix",
+                "product": "NetScaler Gateway public access interface",
+                "source": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "unknown",
+                "social_trend": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://cert.europa.eu/publications/security-advisories/2026-027/"
+                  ],
+                  "notes": "This assessment describes public-facing Gateway access, not the separate administration interfaces.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                }
+              }
+            ]
           }
         }
       ],
@@ -3671,27 +3902,36 @@
           "recommended_action": "Apply Alfasado’s fix for your version. If patching is delayed, follow its instructions to remove or restrict the installer on self-managed deployments. Review previously exposed systems for signs of compromise.",
           "product": "Self-managed PowerCMS",
           "assessment": {
-            "vendor": "Six Apart",
+            "vendor": "Alfasado",
             "product": "Self-managed PowerCMS",
-            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_status": "unknown",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
-              "Six Apart"
+              "Alfasado"
             ],
             "typical_exposure_evidence": {
               "source": "https://www.jpcert.or.jp/english/at/2026/at260036.html",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "The affected surface is an installation or setup function. Public placement of the resulting CMS site does not by itself establish that the setup interface is normally public."
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.powercms.jp/news/cve-2026-125615.html",
+                "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+              ],
+              "notes": "PowerCMS is affected; public evidence of exploitation on Movable Type does not establish exploitation of PowerCMS.",
+              "reviewed_at": "2026-12-14T02:46:55.125Z"
             }
           }
         }
       ],
       "vendors": [
-        "Six Apart"
+        "Six Apart",
+        "Alfasado"
       ],
       "research_review": {
         "status": "reviewed_with_gaps",
@@ -3714,6 +3954,13 @@
       },
       "social_trend_evidence": {
         "notes": "Found discussion of upstream Movable Type; did not infer the same level for downstream PowerCMS."
+      },
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+        ],
+        "notes": "Canonical CVE exploitation is confirmed for upstream Movable Type only, not for downstream PowerCMS.",
+        "reviewed_at": "2026-12-14T02:46:55.125Z"
       }
     },
     {
@@ -4201,6 +4448,51 @@
               "source": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "These issues concern Release Station communication with the application server and database synchronization between application and site servers, normally internal print-management paths."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-94182",
+                "vendor": "PaperCut",
+                "product": "NG/MF Application Server (Release Station access controls)",
+                "source": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "default",
+                "social_trend": "unknown",
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+                  ],
+                  "notes": "Applies when the Application Server is reachable and the documented address restriction remains at its default; use of a Release Station is not required.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-85099",
+                "vendor": "PaperCut",
+                "product": "NG/MF Site Server synchronization",
+                "source": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "non_default_required",
+                "social_trend": "unknown",
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+                  ],
+                  "notes": "Applies to deployments configured with a separate Site Server and Application Server; do not classify as single-server default.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                }
+              }
+            ],
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+              ],
+              "notes": "Grouped configuration is mixed; see CVE-specific assessments.",
+              "reviewed_at": "2026-12-14T02:46:55.125Z"
             }
           }
         }
@@ -4479,8 +4771,8 @@
             "typical_exposure": "usually_internet_facing",
             "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
-            "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend": "trending",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Microsoft"
             ],
@@ -4488,6 +4780,15 @@
               "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
               "reviewed_at": "2026-12-13T21:54:12.330Z",
               "notes": "Typical role of the affected IIS web application interface. This does not assert that every IIS installation is publicly reachable or that the affected application configuration is present."
+            },
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 35,
+              "rank": 2,
+              "notes": "Among the leading issues in the sampled 24-hour window, with multiple hourly peaks. This is not a count of all internet discussion. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-105519",
+              "scope": "cve_discussion"
             }
           }
         }
@@ -4722,9 +5023,10 @@
           "reported_at": "2026-12-10T18:31:41.692Z",
           "title": "Palo Alto Networks PAN-OS and Panorama — Vulnerability Alert",
           "sources": [
-            "https://security.paloaltonetworks.com/CVE-2026-0342"
+            "https://security.paloaltonetworks.com/CVE-2026-0342",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342"
           ],
-          "summary": "Palo Alto Networks reports exploit attempts against unpatched devices without mitigations. The flaw can interrupt service or cause a firewall to make unauthorized requests to internal services. An affected device must have a SAML profile in active use. The vendor reports attempts, not confirmed successful compromises. Cloud NGFW is not affected.",
+          "summary": "Palo Alto Networks reports exploit attempts against unpatched devices without mitigations. The flaw can interrupt service or cause a firewall to make unauthorized requests to internal services. An affected device must have a SAML profile in active use. CISA lists the CVE in KEV. Palo Alto Networks’ public account describes attempts, not confirmed successful compromises. Cloud NGFW is not affected.",
           "recommended_action": "1. Identify devices with active SAML profiles and prioritize internet-facing GlobalProtect. Apply the vendor’s fixed build for your release; some maintenance-branch fixes are still pending. 2. If you cannot patch immediately, follow the vendor’s guidance to move affected services to an approved non-SAML authentication method. Test access before changing production settings. Restrict management and Captive Portal access to trusted internal addresses where feasible; that alone is only a partial mitigation. 3. Review affected devices for unexpected reboots, maintenance-mode events and anomalous connections to internal services.",
           "product": "Palo Alto Networks PAN-OS and Panorama",
           "assessment": {
@@ -4734,8 +5036,8 @@
             "typical_exposure": "unknown",
             "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
-            "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend": "low",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Palo Alto Networks"
             ],
@@ -4743,6 +5045,23 @@
               "source": "https://security.paloaltonetworks.com/CVE-2026-0342",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "GlobalProtect remote-access listeners and firewall/Panorama management interfaces have different normal placement. No one global classification is assigned."
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
+                "https://security.paloaltonetworks.com/CVE-2026-0342"
+              ],
+              "notes": "CISA KEV lists this CVE; Palo Alto Networks publicly describes observed attempts, not verified successful compromise or an affected surface for each case.",
+              "reviewed_at": "2026-12-14T02:46:55.125Z"
+            },
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 5,
+              "rank": 13,
+              "notes": "Low observed volume in this sampled window. This does not downgrade exploitation risk. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-0342",
+              "scope": "cve_discussion"
             }
           }
         }
@@ -4806,6 +5125,14 @@
         "distinct_participants_reported": 5,
         "rank": 13,
         "notes": "Low observed volume in this sampled window. This does not downgrade exploitation risk."
+      },
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
+          "https://security.paloaltonetworks.com/CVE-2026-0342"
+        ],
+        "notes": "CISA KEV lists this CVE; Palo Alto Networks publicly describes observed attempts, not verified successful compromise or an affected surface for each case.",
+        "reviewed_at": "2026-12-14T02:46:55.125Z"
       }
     },
     {
@@ -5142,8 +5469,8 @@
             "typical_exposure": "usually_internet_facing",
             "configuration_required": "non_default_required",
             "public_exploit_status": "public_poc",
-            "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend": "low",
+            "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
             "vendor_candidates": [
               "Apache"
             ],
@@ -5151,6 +5478,15 @@
               "source": "https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827",
               "reviewed_at": "2026-12-13T22:02:01.349Z",
               "notes": "The affected HTTP/2 web-serving interface is commonly internet-facing; HTTP/2 and the advisory’s configuration conditions are separate."
+            },
+            "social_trend_evidence": {
+              "source": "https://cve.vigilbase.com/trending",
+              "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
+              "distinct_participants_reported": 3,
+              "rank": 14,
+              "notes": "Low observed volume in this sampled window; some additional specialist discussion was not included in the tracker. This measures the stated CVE/window, not event-time or product-specific discussion.",
+              "cve": "CVE-2026-137827",
+              "scope": "cve_discussion"
             }
           }
         }
@@ -5812,7 +6148,7 @@
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
       "social_trend_checked_at": null,
       "events": [
@@ -5825,9 +6161,12 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-148955",
             "https://www.cve.org/CVERecord?id=CVE-2026-148954",
             "https://www.cve.org/CVERecord?id=CVE-2026-148952",
-            "https://www.dlink.com/en/end-of-life-policy"
+            "https://www.dlink.com/en/end-of-life-policy",
+            "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148955/",
+            "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148954/",
+            "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148952/"
           ],
-          "summary": "The DIR-2150 issue can allow unauthenticated command execution if the affected service is reachable. Internet reachability by default is not established. The DIR-816 issue can allow unauthorized firmware installation after administrative access; the DIR-685 memory corruption issue requires an account with privileges. Public proofs of concept are reported, but exploitation in the wild is not confirmed.",
+          "summary": "The DIR-2150 issue can allow unauthenticated command execution if the affected service is reachable. Internet reachability by default is not established. The DIR-816 issue can allow unauthorized firmware installation after administrative access; the DIR-685 memory corruption issue requires an account with privileges. Hungary’s NKI lists public proofs of concept for all three CVEs, but exploitation in the wild is not confirmed.",
           "recommended_action": "1. Check the exact model, hardware revision and firmware. Remove internet access to router administration and keep management on a trusted network. 2. Replace unsupported devices, including DIR-816 and DIR-685. For DIR-2150, check D-Link’s regional support for your revision; no fix for this CVE was verified. Replace it if it is unsupported or no fix is available.",
           "product": "D-Link DIR-2150, DIR-816 and DIR-685 routers",
           "assessment": {
@@ -5836,11 +6175,76 @@
             "exploitability_status": "unknown",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "D-Link"
+            ],
+            "public_exploit_evidence": {
+              "sources": [
+                "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148955/",
+                "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148954/",
+                "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148952/"
+              ],
+              "notes": "Hungary’s NKI classifies public proof of concept for each of the three CVEs, not confirmed real-world exploitation.",
+              "reviewed_at": "2026-12-14T02:46:55.125Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-148955",
+                "vendor": "D-Link",
+                "product": "D-Link DIR-2150",
+                "source": "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148955/",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "public_poc",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "social_trend": "unknown",
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148955/"
+                  ],
+                  "notes": "NKI lists a public proof of concept for this CVE.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-148954",
+                "vendor": "D-Link",
+                "product": "D-Link DIR-816",
+                "source": "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148954/",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "public_poc",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "social_trend": "unknown",
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148954/"
+                  ],
+                  "notes": "NKI lists a public proof of concept for this CVE.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-148952",
+                "vendor": "D-Link",
+                "product": "D-Link DIR-685",
+                "source": "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148952/",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "public_poc",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "social_trend": "unknown",
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148952/"
+                  ],
+                  "notes": "NKI lists a public proof of concept for this CVE.",
+                  "reviewed_at": "2026-12-14T02:46:55.125Z"
+                }
+              }
             ]
           }
         }
@@ -5858,6 +6262,15 @@
           "https://www.dlink.com/en/end-of-life-policy"
         ],
         "notes": "The records map to different routers: DIR-2150, DIR-816 and DIR-685. A common vendor does not establish identical prerequisites, internet exposure, or exploit availability. The listed EOL policy is not proof of unsupported status for every revision."
+      },
+      "public_exploit_evidence": {
+        "sources": [
+          "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148955/",
+          "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148954/",
+          "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-148952/"
+        ],
+        "notes": "Hungary’s NKI classifies public proof of concept for each of the three CVEs, not confirmed real-world exploitation.",
+        "reviewed_at": "2026-12-14T02:46:55.125Z"
       }
     },
     {
