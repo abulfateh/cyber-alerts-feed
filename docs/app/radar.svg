@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="night" x2=".25" y2="1"><stop stop-color="#00299a"/><stop offset=".55" stop-color="#001149"/><stop offset="1" stop-color="#00052f"/></linearGradient>
+ <radialGradient id="halo" cx=".87" cy=".02" r=".86"><stop stop-color="#0059ff"/><stop offset="1" stop-color="#002cae" stop-opacity="0"/></radialGradient>
+ <linearGradient id="orbit" x1=".05" y1=".2" x2=".8" y2="1"><stop stop-color="#26e4ff"/><stop offset="1" stop-color="#009aff"/></linearGradient>
+ <linearGradient id="beam" x1="0" y1=".2" x2=".6" y2=".9"><stop stop-color="#0059ff" stop-opacity=".05"/><stop offset="1" stop-color="#00baff"/></linearGradient>
+ <linearGradient id="ice" x2="1" y2=".2"><stop stop-color="#fff"/><stop offset="1" stop-color="#d5eaff"/></linearGradient>
+</defs>
+<path fill="url(#night)" d="M0 0h512v512H0z"/>
+<path fill="url(#halo)" d="M0 0h512v512H0z"/>
+<g id="radar">
+ <path fill="url(#beam)" d="M256 256 337 101Q386 122 411 175Z"/>
+ <g fill="none" stroke-linecap="round">
+  <path stroke="url(#orbit)" stroke-width="27" d="M324 102.4A168 168 0 1 0 409.6 188"/>
+  <path stroke="url(#ice)" stroke-width="21" d="M282 164.62A95 95 0 1 0 350 269.75"/>
+ </g>
+ <circle cx="256" cy="256" r="19" fill="#e6f4ff"/>
+ <circle cx="381" cy="131" r="25" fill="#08edff"/>
+</g></svg>

@@ -5,7 +5,7 @@ self.addEventListener('push', e=>{
  let p;try{p=e.data?.json();}catch{}
  const title=String(p?.title||'Cyber Alerts').slice(0,100);
  const body=String(p?.body||'Open Cyber Alerts to check for updates.').slice(0,180);
- e.waitUntil(self.registration.showNotification(title,{body,tag:String(p?.tag||'cyber-alerts').slice(0,170),icon:'../push-test/icon-192.png'}));
+ e.waitUntil(self.registration.showNotification(title,{body,tag:String(p?.tag||'cyber-alerts').slice(0,170),icon:new URL('radar-192.png',self.registration.scope).href,badge:new URL('radar-badge.png',self.registration.scope).href}));
 });
 self.addEventListener('notificationclick', e=>{
  e.notification.close();
