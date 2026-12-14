@@ -50,12 +50,12 @@ summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;co
 .multi-filter input[type=search]{font-size:.87rem;margin:.2rem 0 .25rem}.multi-selected{display:flex;flex-wrap:wrap;gap:.22rem;margin:0 .15rem .32rem;overflow-wrap:anywhere}.multi-selected span{font-size:.73rem;border:1px solid #426357;border-radius:2rem;background:#16322f;color:#b3eadb;padding:0 .4rem}
 .multi-empty{font-size:.8rem;padding:.25rem .15rem}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.003">
+<meta name="cyber-alerts-release" content="2026.12.14.004">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
 <script defer src="./client.js"></script>
-<script defer src="./push-settings.js"></script> <!-- app lifecycle -->
+<script defer src="./push-settings-v4.js"></script> <!-- app lifecycle -->
 </head>
 <body><main>
 <header><div><p class="kicker">CYBERSECURITY · PUBLIC ARCHIVE</p><h1>Cyber Alerts Dashboard</h1><p class="muted" id="feedStatus" role="status">Connecting to the GitHub feed…</p></div><div class="action-row"><button id="refresh" type="button">Refresh feed</button><button id="installApp" type="button">Install app</button><small id="installStatus" role="status" class="muted"></small></div></header>
@@ -74,10 +74,17 @@ summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;co
 <div class="pager" id="pager" hidden><button id="more" class="primary" type="button">Show more</button></div>
 <details id="pushSettings" data-backend="https://cyber-alerts-push.ahmed-abulfateh.workers.dev/">
   <summary>Push settings</summary>
-  <p>Set the filters above, then save your choices for this device. Changing the view does not change your saved alerts until you save again.</p>
+  <p>Browsing filters don’t change phone notifications unless you explicitly choose to use them here.</p>
   <p id="pushFilterSummary"></p>
   <label><input id="pushVuln" type="checkbox" checked> Vulnerability alerts</label>
   <label><input id="pushNews" type="checkbox"> Cybersecurity news</label>
+  <p><label for="pushVulnMode">Vulnerability notification rule</label>
+  <select id="pushVulnMode">
+    <option id="pushSavedOption" value="saved" hidden disabled>Keep my saved rule</option>
+    <option value="recommended" selected>Recommended</option>
+    <option value="custom">Use my current dashboard filters</option>
+    <option value="all">All vulnerability alerts</option>
+  </select></p>
   <p>
     <button id="pushEnable" type="button" disabled>Enable / save notifications</button>
     <button id="pushTest" type="button" disabled>Send test push</button>
