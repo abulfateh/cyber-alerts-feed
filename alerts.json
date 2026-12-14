@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-14T19:32:56.648Z",
+    "last_included_at": "2026-12-14T20:32:15.407Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -19,7 +19,7 @@
     "records": 1790,
     "vulnerability": 457,
     "news": 1333,
-    "updates": 1965
+    "updates": 1966
   },
   "items": [
     {
@@ -5733,14 +5733,14 @@
     {
       "id": "cve-2026-0342",
       "type": "vulnerability",
-      "title": "Palo Alto Networks PAN-OS and Panorama — Vulnerability Alert",
+      "title": "Palo Alto Networks PAN-OS and Panorama — Remediation Update",
       "product": "Palo Alto Networks PAN-OS and Panorama",
       "cves": [
         "CVE-2026-0342"
       ],
       "severity": "High (CVSS 8.3; vendor urgency: Highest)",
       "first_reported_at": "2026-12-10T18:31:41.692Z",
-      "updated_at": "2026-12-10T18:31:41.692Z",
+      "updated_at": "2026-12-14T20:32:15.407Z",
       "vendor": "Palo Alto Networks",
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
@@ -5795,6 +5795,80 @@
               "cve": "CVE-2026-0342",
               "scope": "cve_discussion"
             }
+          }
+        },
+        {
+          "id": "evt-live-cve-2026-0342-pan-os-hotfix-availability-2026-12-14",
+          "type": "Remediation Update",
+          "reported_at": "2026-12-14T20:32:15.407Z",
+          "title": "Palo Alto Networks PAN-OS and Panorama — Remediation Update",
+          "product": "Palo Alto Networks PAN-OS and Panorama",
+          "summary": "On 14 December, Palo Alto Networks removed the remaining estimated release dates and now lists fixed hotfixes for the previously pending PAN-OS branches. The flaw affects devices with an active SAML profile and can disrupt service or allow unauthorized requests from a firewall to internal services. The vendor reports attempts against unpatched, unmitigated devices, not specific successful compromises or targeted sectors. CISA listed the CVE in KEV on 10 December with a 24 December federal deadline. Cloud NGFW is not affected.",
+          "recommended_action": "Upgrade to the fixed build listed in the vendor advisory for your exact release. Previously pending branches include 12.1.4-h16, 11.2.10-h20, 11.2.4-h26, 11.1.4-h41 and 10.2.7-h42. If you cannot upgrade promptly, follow the vendor’s mitigations and restrict management and Captive Portal access to trusted networks. That restriction is only partial mitigation.",
+          "sources": [
+            "https://security.paloaltonetworks.com/CVE-2026-0342",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342"
+          ],
+          "timeline": [
+            "Vendor disclosure: 9 December 2026",
+            "CISA KEV inclusion: 10 December 2026",
+            "Vendor hotfix availability update: 14 December 2026"
+          ],
+          "relevant_audience": "Organizations — firewall, network security and incident response teams",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://security.paloaltonetworks.com/CVE-2026-0342",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342"
+            ],
+            "checked_at": "2026-12-14T20:32:15.407Z",
+            "reason": "The vendor reports attempts on affected equipment without specifying any targeted sector; no attributable sector was verified."
+          },
+          "assessment": {
+            "vendor": "Palo Alto Networks",
+            "product": "Palo Alto Networks PAN-OS and Panorama",
+            "configuration_required": "non_default_required",
+            "typical_exposure": "unknown",
+            "public_exploit_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://security.paloaltonetworks.com/CVE-2026-0342",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342"
+              ],
+              "notes": "CISA KEV listing and vendor-observed attempts are separate; the vendor did not confirm successful compromises in its public account."
+            },
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-14T20:32:15.407Z",
+            "social_trend_evidence": {
+              "sources": [
+                "https://cve.vigilbase.com/trending",
+                "https://atlas.brandefense.io/trending-vulnerabilities"
+              ],
+              "notes": "Exact CVE search found recurring advisory coverage, not comparable independent discussion counts or growth."
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-0342",
+              "status": "listed",
+              "date_added": "2026-12-10",
+              "original_due_date": null,
+              "due_date": "2026-12-24",
+              "current_due_date": "2026-12-24",
+              "original_window_days": null,
+              "current_window_days": 14,
+              "required_action": "Apply vendor mitigations and applicable CISA BOD 26-04 guidance; discontinue use if mitigations are unavailable.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": false,
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-14T20:32:15.407Z"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* Palo Alto Networks PAN-OS and Panorama\n*Severity:* High (vendor)\n*CVSS:* 8.3\n*CVE:* CVE-2026-0342\n*Affected versions:* PAN-OS 12.2, 12.1, 11.2, 11.1 and 10.2 on affected firewall and Panorama builds; specified Prisma Access branches are covered separately in the vendor advisory.\n*Affected component / scope:* Devices where a SAML profile is in active use\n\n📅 *Timeline*\n- Vendor disclosure: 9 December 2026\n- CISA KEV inclusion: 10 December 2026\n- Vendor hotfix availability update: 14 December 2026\n\n🎯 *Relevant audience:* Organizations — firewall, network security and incident response teams\n\n📝 *Summary*\nOn 14 December, Palo Alto Networks removed the remaining estimated release dates and now lists fixed hotfixes for the previously pending PAN-OS branches. The flaw affects devices with an active SAML profile and can disrupt service or allow unauthorized requests from a firewall to internal services. The vendor reports attempts against unpatched, unmitigated devices, not specific successful compromises or targeted sectors. CISA listed the CVE in KEV on 10 December with a 24 December federal deadline. Cloud NGFW is not affected.\n\n✅ *Required action*\n1. Upgrade to the fixed build listed in the vendor advisory for your exact release. Previously pending branches include 12.1.4-h16, 11.2.10-h20, 11.2.4-h26, 11.1.4-h41 and 10.2.7-h42. If you cannot upgrade promptly, follow the vendor’s mitigations and restrict management and Captive Portal access to trusted networks. That restriction is only partial mitigation.\n\n🔗 *Sources*\nPalo Alto Networks security advisory:\nhttps://security.paloaltonetworks.com/CVE-2026-0342\n\nCISA Known Exploited Vulnerabilities Catalog:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
+            "website": "Title: Fixed hotfixes available for remaining affected PAN-OS branches\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 8.3\nThreat Type: Improper signature validation\nTLP: CLEAR\nCVE: CVE-2026-0342\n\nOverview: On 14 December, Palo Alto Networks removed the remaining estimated release dates and now lists fixed hotfixes for the previously pending PAN-OS branches. The flaw affects devices with an active SAML profile and can disrupt service or allow unauthorized requests from a firewall to internal services. The vendor reports attempts against unpatched, unmitigated devices, not specific successful compromises or targeted sectors. CISA listed the CVE in KEV on 10 December with a 24 December federal deadline. Cloud NGFW is not affected.\n\nAffected Technologies: PAN-OS 12.2, 12.1, 11.2, 11.1 and 10.2 on affected firewall and Panorama builds; specified Prisma Access branches are covered separately in the vendor advisory.\n\nMitigation and Immediate Actions:\n1. Upgrade to the fixed build listed in the vendor advisory for your exact release. Previously pending branches include 12.1.4-h16, 11.2.10-h20, 11.2.4-h26, 11.1.4-h41 and 10.2.7-h42. If you cannot upgrade promptly, follow the vendor’s mitigations and restrict management and Captive Portal access to trusted networks. That restriction is only partial mitigation.\n\nReferences:\nPalo Alto Networks security advisory:\nhttps://security.paloaltonetworks.com/CVE-2026-0342\n\nCISA Known Exploited Vulnerabilities Catalog:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342"
           }
         }
       ],
@@ -65937,16 +66011,16 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-14T19:32:56.648Z"
+    "last_verified_event_at": "2026-12-14T20:32:15.407Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-14T19:32:56.648Z",
+    "checked_at": "2026-12-14T20:32:15.407Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
-      "checked": 15,
-      "unavailable": 11,
+      "checked": 14,
+      "unavailable": 12,
       "unchecked": 0
     },
     "threats": {
@@ -65971,8 +66045,8 @@
       "national_advisories": {
         "status": "partial",
         "planned": 4,
-        "checked": 3,
-        "unavailable": 1,
+        "checked": 2,
+        "unavailable": 2,
         "unchecked": 0,
         "consecutive_failures": null
       },
@@ -66025,7 +66099,7 @@
         "consecutive_failures": null
       }
     },
-    "coverage_pct": 57.7,
+    "coverage_pct": 53.8,
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
@@ -66044,11 +66118,11 @@
       "pct": 50
     },
     "completeness": {
-      "events": 31,
-      "chat": 8,
-      "website": 3,
-      "complete": 3,
-      "pct": 9.7
+      "events": 32,
+      "chat": 9,
+      "website": 4,
+      "complete": 4,
+      "pct": 12.5
     },
     "daily_review": {
       "status": "not_due",
@@ -66087,6 +66161,43 @@
         "consecutive_failures": null,
         "synchronization": null,
         "completeness": null
+      },
+      {
+        "checked_at": "2026-12-14T19:32:56.648Z",
+        "coverage_status": "partial",
+        "coverage_pct": 57.7,
+        "sources": {
+          "planned": 26,
+          "checked": 15,
+          "unavailable": 11,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 1,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 1,
+          "pct": 50
+        },
+        "completeness": {
+          "events": 31,
+          "chat": 8,
+          "website": 3,
+          "complete": 3,
+          "pct": 9.7
+        }
       }
     ]
   }
