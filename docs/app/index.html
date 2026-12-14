@@ -278,7 +278,7 @@ header{padding:9px 0 5px;gap:6px}
 .leading h3 .entity-mark{margin:0 11px 3px 0;background:#fff;color:#193971}
 .entity-mark.has-logo{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.011">
+<meta name="cyber-alerts-release" content="2026.12.14.012">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
@@ -632,10 +632,11 @@ function resolveDomain(record,entry,owner){
   if(typeof source!=='string')continue;
   let url;try{url=new URL(source);}catch{continue;}
   if(url.protocol!=='https:')continue;
-  const host=url.hostname.replace(/^www\./,'');
-  const parts=host.match(/^([a-z][a-z0-9-]{3,48})\.(?:com|org|net|edu|io|ai|app|dev|fr|de|jp|uk|au|ca|us|com\.au|co\.jp|co\.uk|co\.kr|com\.br)$/);
+  const host=url.hostname.replace(/^(?:(?:www[0-9]?|help|support|press|corporate|corp|security|ir|newsroom|news|about|media|investors|status|blog|global|en|jp|us|au)\.){1,2}/,'');
+  const parts=host.match(/^([a-z][a-z0-9-]{3,48})\.(?:com|org|net|edu|gov|io|ai|app|dev|cloud|tech|info|biz|[a-z]{2}|(?:com|net|org|edu|gov|ac|co|ne|or|go)\.[a-z]{2})$/);
   if(!parts||/^(news|security|support|help|media|cloud|status|mail|wordpress|github|google|facebook|press|reuters|blog)$/.test(parts[1]))continue;
   const key=parts[1].replaceAll('-','');
+  if(/^(?:github\.io|pages\.dev|vercel\.app|netlify\.app)$/.test(host))continue;
   const words=product.split(/[,’'|:(]/)[0].trim().split(/\s+/);
   const candidate=owner||[1,2,3,4].map(n=>words.slice(0,n).join(' ')).find(s=>s.replace(/[ .-]/g,'')===key)||'';
   if(candidate.replace(/[ .-]/g,'')===key)found.set(host,{domain:host,name:owner||clean(record.product||record.title).slice(0,candidate.length)});
