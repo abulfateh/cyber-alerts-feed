@@ -11,7 +11,15 @@ if(supported){
 el('enroll').addEventListener('click',async()=>{
   el('enroll').disabled=true;
   try{
-    if(await Notification.requestPermission()!=='granted')throw Error('Notifications were not allowed. Check Chrome site settings before retrying.');
+    if(window.top!==window)throw Error('Preview detected. Paste this page’s link into Chrome directly.');
+    const before=Notification.permission;
+    const result=before==='granted'?before:await Notification.requestPermission();
+    if(result!=='granted'){
+      const label='Permission: '+before+' → '+result+'. ';
+      throw Error(result==='denied'
+        ?label+'In Chrome, go to Settings → Site settings → All sites → abulfateh.github.io and allow Notifications or reset this site’s permissions.'
+        :label+'Chrome did not grant this request. Open a regular Chrome tab (not Incognito or an app preview), and look under the address bar for the prompt.');
+    }
     await navigator.serviceWorker.register('./push-worker.js',{scope:'./'});
     const reg=await navigator.serviceWorker.ready;
     if(await reg.pushManager.getSubscription())throw Error('Already enrolled. Use Remove phone subscription to reset this pilot if you lost the secret.');
