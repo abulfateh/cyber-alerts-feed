@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-14T00:31:34.030Z",
+    "last_included_at": "2026-12-14T01:32:10.860Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,62 @@
     }
   },
   "counts": {
-    "records": 1772,
+    "records": 1774,
     "vulnerability": 456,
-    "news": 1316,
-    "updates": 1942
+    "news": 1318,
+    "updates": 1945
   },
   "items": [
+    {
+      "id": "news-live-2026-12-14-tokio-cyber-port-emails",
+      "origin": "live_chat_sync",
+      "type": "news",
+      "title": "Tokio Marine & Nichido’s Tokio Cyber Port and My Page reset service — Potential Member Data Exposure",
+      "product": "Tokio Marine & Nichido’s Tokio Cyber Port and My Page reset service",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T01:32:10.860Z",
+      "updated_at": "2026-12-14T01:32:10.860Z",
+      "events": [
+        {
+          "id": "evt-live-2026-12-14-tokio-cyber-port-emails",
+          "type": "Potential Member Data Exposure",
+          "reported_at": "2026-12-14T01:32:10.860Z",
+          "title": "Tokio Marine & Nichido’s Tokio Cyber Port and My Page reset service — Potential Member Data Exposure",
+          "product": "Tokio Marine & Nichido’s Tokio Cyber Port and My Page reset service",
+          "sources": [
+            "https://www.tokiomarine-nichido.co.jp/company/release/pdf/261210_01.pdf#page=2"
+          ],
+          "summary": "Tokio Marine & Nichido says up to about 15,000 member email addresses may have been exposed. It believes some addresses were used to request credential resets for its separate My Page portal. Sending those emails did not itself change any credentials. The insurer suspended the reset function and disabled previously sent reset links while it investigates.",
+          "recommended_action": "Ignore unexpected reset links. Reach the insurer through its official site or a known support number if you see an account change you did not request."
+        }
+      ]
+    },
+    {
+      "id": "news-live-2026-12-14-letta-cloud-byok",
+      "origin": "live_chat_sync",
+      "type": "news",
+      "title": "Letta Cloud bring-your-own-key (BYOK) connections — Potential API Key Exposure",
+      "product": "Letta Cloud bring-your-own-key (BYOK) connections",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T01:32:10.644Z",
+      "updated_at": "2026-12-14T01:32:10.644Z",
+      "events": [
+        {
+          "id": "evt-live-2026-12-14-letta-cloud-byok",
+          "type": "Potential API Key Exposure",
+          "reported_at": "2026-12-14T01:32:10.644Z",
+          "title": "Letta Cloud bring-your-own-key (BYOK) connections — Potential API Key Exposure",
+          "product": "Letta Cloud bring-your-own-key (BYOK) connections",
+          "sources": [
+            "https://www.letta.com/blog/december-2026-security-incident/"
+          ],
+          "summary": "Letta says an unauthorized party may have accessed encrypted model-provider API keys stored in Letta Cloud. It has not confirmed that usable keys were obtained. The vendor says its investigation points to BYOK provider keys and recommends rotating other secrets used or stored by agents as a precaution.",
+          "recommended_action": "Revoke and replace affected keys with the original provider, update your Letta Cloud connections and review provider usage and billing for unexpected activity."
+        }
+      ]
+    },
     {
       "id": "news-live-2026-12-14-sourcenext-final",
       "origin": "live_chat_sync",
@@ -5427,7 +5477,7 @@
       "cves": [],
       "severity": null,
       "first_reported_at": "2026-12-10T09:31:44.230Z",
-      "updated_at": "2026-12-10T09:31:44.230Z",
+      "updated_at": "2026-12-14T01:32:10.451Z",
       "events": [
         {
           "id": "evt-2026-12-10-15a4lx5",
@@ -5441,6 +5491,18 @@
           "summary": "Online shopping remains suspended. The Transport Workers’ Union says some Australian distribution operations have moved to manual order processing and delivery receipting. This is a workaround, not recovery of normal warehouse operations. Woolworths says stores remain open; no group-wide stock shortage has been established. Several gift-card brands are temporarily unavailable for use or purchase.",
           "recommended_action": "Customers should check the official order and refund guidance. Suppliers and carriers should confirm the receiving site has accepted the specific delivery and retain the manual receipt for reconciliation.",
           "product": "Woolworths Group shopping and distribution (Australia and New Zealand)"
+        },
+        {
+          "id": "evt-live-2026-12-14-woolworths-asx-impact",
+          "type": "Cyber Incident Impact Update",
+          "reported_at": "2026-12-14T01:32:10.451Z",
+          "title": "Woolworths Group retail and distribution (Australia and New Zealand) — Cyber Incident Impact Update",
+          "product": "Woolworths Group retail and distribution (Australia and New Zealand)",
+          "sources": [
+            "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf#page=2"
+          ],
+          "summary": "Woolworths estimated that the second incident reduced group sales by about A$180 million through 13 December, including about A$140 million in Australian Food. The company confirmed that online shopping is still closed with no full restoration date. Stores and distribution centres are open, but stock availability is affected, particularly in south-east Queensland, Adelaide and metropolitan Melbourne. Everyday Rewards dollars can be used in stores again.",
+          "recommended_action": "Use the store or supplier’s official channel to confirm stock, refunds or delivery slots. Do not assume online orders or pickups have resumed."
         }
       ]
     },
@@ -61149,6 +61211,6 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-14T00:31:34.030Z"
+    "last_verified_event_at": "2026-12-14T01:32:10.860Z"
   }
 }
