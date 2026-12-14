@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-13T23:31:26.139Z",
+    "last_included_at": "2026-12-14T00:31:34.030Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,37 @@
     }
   },
   "counts": {
-    "records": 1771,
+    "records": 1772,
     "vulnerability": 456,
-    "news": 1315,
-    "updates": 1939
+    "news": 1316,
+    "updates": 1942
   },
   "items": [
+    {
+      "id": "news-live-2026-12-14-sourcenext-final",
+      "origin": "live_chat_sync",
+      "type": "news",
+      "title": "Sourcenext customer accounts — Data Breach Investigation Update",
+      "product": "Sourcenext customer accounts",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T00:31:33.617Z",
+      "updated_at": "2026-12-14T00:31:33.617Z",
+      "events": [
+        {
+          "id": "evt-live-2026-12-14-sourcenext-final",
+          "type": "Data Breach Investigation Update",
+          "reported_at": "2026-12-14T00:31:33.617Z",
+          "title": "Sourcenext customer accounts — Data Breach Investigation Update",
+          "sources": [
+            "https://www.sourcenext.com/support/i/2026/1211_info/"
+          ],
+          "summary": "Sourcenext’s final investigation puts the breach at 22,519,986 account IDs, 26 more than the initial count. It confirmed that passwords were obtained in readable form, despite being stored encrypted. Sourcenext invalidated its account passwords on 15 October. The company says payment-card details were not in the affected system.",
+          "recommended_action": "Change the old Sourcenext password anywhere else you used it and enable multifactor authentication where available. Use the official site for account recovery.",
+          "product": "Sourcenext customer accounts"
+        }
+      ]
+    },
     {
       "id": "news-live-2026-12-13-beebe-clinical-recovery",
       "origin": "live_chat_sync",
@@ -9656,7 +9681,7 @@
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-08T08:45:57.458Z",
-      "updated_at": "2026-12-08T08:45:57.458Z",
+      "updated_at": "2026-12-14T00:31:34.030Z",
       "events": [
         {
           "id": "evt-2026-12-08-1bwqvsj",
@@ -9670,6 +9695,18 @@
           "summary": "Asteria confirmed that 2,543 support records were obtained, including some full comments and attachments. Up to 20,635 customer and partner accounts were accessible; Asteria says password hashes may be in scope, but confirmed no exposure of directly usable passwords. It has not confirmed access to customer business data stored inside its products.",
           "recommended_action": "1. Follow Asteria’s password-reset and Warp credential-update guidance. Verify that installed deployments can renew their licenses. 2. Check affected support cases for credentials or other secrets your organization may have shared, and rotate any that were included. Treat unexpected messages citing ticket details as suspicious.",
           "product": "ASTERIA Warp, ADN and Platio (Asteria)"
+        },
+        {
+          "id": "evt-live-2026-12-14-asteria-contract-plat-update",
+          "type": "Supplier Data Breach Update",
+          "reported_at": "2026-12-14T00:31:34.030Z",
+          "title": "ASTERIA Warp, Asteria Developer Network and Platio — Supplier Data Breach Update",
+          "sources": [
+            "https://jp.asteria.com/cs-info-faq202612/"
+          ],
+          "summary": "Asteria revised the affected Platio developer-account count from 185 to 237 and says developer and app-management details were obtained, not data entered into the apps or their attachments. It now identifies 19,584 contract-system accounts as accessible, not all confirmed stolen. Some password hashes may be in scope; Asteria has not confirmed disclosure of directly usable passwords.",
+          "recommended_action": "Follow Asteria’s account-specific instructions, verify unusual support messages through a known channel, and replace reused passwords if your account was affected.",
+          "product": "ASTERIA Warp, Asteria Developer Network and Platio"
         }
       ]
     },
@@ -38893,7 +38930,7 @@
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-20T11:47:37.783Z",
-      "updated_at": "2026-11-20T11:47:37.783Z",
+      "updated_at": "2026-12-14T00:31:33.827Z",
       "events": [
         {
           "id": "evt-2026-11-20-1hnovjq",
@@ -38906,6 +38943,18 @@
           "summary": "WOW WORLD confirmed that an unauthorized party stole about 49,000 records from some of its service servers, affecting four client companies. The total may include duplicates. The stolen data included email addresses; other fields vary by client. The company says the confirmed data does not include payment card details or Japan’s My Number identifiers. Services remain online, and the entry point and full scope are still under investigation.",
           "recommended_action": "1. Affected clients should follow WOW WORLD’s direct notice. Individuals should look for notification from the affected client company. No general customer action was announced.",
           "product": "WOW WORLD hosted services"
+        },
+        {
+          "id": "evt-live-2026-12-14-wow-world-customer-data",
+          "type": "Supplier Data Breach",
+          "reported_at": "2026-12-14T00:31:33.827Z",
+          "title": "WOW WORLD email and marketing services (Japan) — Supplier Data Breach",
+          "sources": [
+            "https://www.wow-world.co.jp/release/001622.html"
+          ],
+          "summary": "WOW WORLD completed its investigation and confirmed the leak was limited to approximately 49,000 records from four client companies. That is a record count, not a count of unique individuals. The vendor says it directly contacted the affected companies, closed the affected environment and is providing services as normal.",
+          "recommended_action": "Use the affected company’s official notice to check whether your information was involved. Verify unexpected messages independently before opening links or providing information.",
+          "product": "WOW WORLD email and marketing services (Japan)"
         }
       ]
     },
@@ -61100,6 +61149,6 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-13T23:31:26.139Z"
+    "last_verified_event_at": "2026-12-14T00:31:34.030Z"
   }
 }
