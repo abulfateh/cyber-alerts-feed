@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-14T04:33:13.091Z",
+    "last_included_at": "2026-12-14T06:31:32.548Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,38 @@
     }
   },
   "counts": {
-    "records": 1778,
+    "records": 1779,
     "vulnerability": 456,
-    "news": 1322,
-    "updates": 1951
+    "news": 1323,
+    "updates": 1953
   },
   "items": [
+    {
+      "id": "news-live-2026-12-14-su-pay-customer-data",
+      "type": "news",
+      "title": "SU-PAY electronic money service (Japan) — Customer Data Breach",
+      "product": "SU-PAY electronic money service (Japan)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T06:31:32.548Z",
+      "updated_at": "2026-12-14T06:31:32.548Z",
+      "origin": "live_chat_sync",
+      "events": [
+        {
+          "id": "evt-live-2026-12-14-su-pay-customer-data",
+          "type": "Data Breach",
+          "reported_at": "2026-12-14T06:31:32.548Z",
+          "title": "SU-PAY electronic money service (Japan) — Customer Data Breach",
+          "sources": [
+            "https://su-pay.jp/notices/xnrsueh0ieen/",
+            "https://trial-holdings.inc/news/release/3714/"
+          ],
+          "summary": "SU-PAY confirmed a customer-management-system breach affecting about 10,300 people. Exposed information included contact and membership details, dates of birth, and the front of one national ID card. The company had not confirmed card or bank-account data exposure, altered balances, or financial losses as of December 11. SU-PAY says the app and prepaid cards remain available.",
+          "recommended_action": "Watch for impersonation attempts. Verify unexpected messages through the official SU-PAY app or website and do not share verification codes.",
+          "product": "SU-PAY electronic money service (Japan)"
+        }
+      ]
+    },
     {
       "id": "news-live-2026-12-14-aoba-bbt-data-theft",
       "origin": "live_chat_sync",
@@ -4144,7 +4170,7 @@
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-11T07:33:18.195Z",
-      "updated_at": "2026-12-11T07:33:18.195Z",
+      "updated_at": "2026-12-14T06:31:31.928Z",
       "events": [
         {
           "id": "evt-2026-12-11-j3dfwm",
@@ -4157,6 +4183,18 @@
           "summary": "CAINZ confirmed unauthorized access and says up to 17,127 records may have been exposed, including email addresses, membership numbers, postal codes, project photos, dates and order amounts. CAINZ says card data did not leak and it has not identified misuse. The Reform site remains closed.",
           "recommended_action": "Verify unexpected messages about your renovation or payment through CAINZ’s official contact page. CAINZ says it will notify potentially affected customers directly.",
           "product": "CAINZ Reform website (Japan)"
+        },
+        {
+          "id": "evt-live-2026-12-14-cainz-membership-second-report",
+          "type": "Potential Customer Data Exposure",
+          "reported_at": "2026-12-14T06:31:31.928Z",
+          "title": "CAINZ membership system (Japan) — Expanded Potential Customer Data Exposure",
+          "sources": [
+            "https://www.cainz.co.jp/news/19318/"
+          ],
+          "summary": "CAINZ confirmed that its membership system was also accessed without authorization, separate from the previously reported CAINZ Reform website. It identified 388,135 potentially exposed records: 387,647 membership-number-only records, 472 also including points history, and 16 potentially including contact details or other membership data. CAINZ says card information and login passwords did not leak and had identified no misuse as of its December 13 update.",
+          "recommended_action": "Verify unexpected messages through the official CAINZ site or app. CAINZ says it will contact potentially affected members.",
+          "product": "CAINZ membership system (Japan)"
         }
       ]
     },
@@ -64248,6 +64286,6 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-14T04:33:13.091Z"
+    "last_verified_event_at": "2026-12-14T06:31:32.548Z"
   }
 }
