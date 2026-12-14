@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-14T20:32:15.407Z",
+    "last_included_at": "2026-12-14T22:33:29.247Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,296 @@
     }
   },
   "counts": {
-    "records": 1790,
+    "records": 1796,
     "vulnerability": 457,
-    "news": 1333,
-    "updates": 1966
+    "news": 1339,
+    "updates": 1973
   },
   "items": [
+    {
+      "id": "news-live-intellexa-predator-supplier-investigation-2026-12-14",
+      "type": "news",
+      "title": "Amnesty investigation traces suppliers linked to Predator spyware",
+      "product": "Intellexa Predator spyware affecting mobile devices",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T22:33:29.247Z",
+      "updated_at": "2026-12-14T22:33:29.247Z",
+      "events": [
+        {
+          "id": "evt-live-intellexa-predator-supplier-investigation-2026-12-14",
+          "type": "Spyware Investigation",
+          "reported_at": "2026-12-14T22:33:29.247Z",
+          "title": "Amnesty investigation traces suppliers linked to Predator spyware",
+          "product": "Intellexa Predator spyware affecting mobile devices",
+          "summary": "Amnesty International reported that its investigation linked past supply of mobile exploit capabilities to Intellexa between 2021 and 2024. Kryptos Logic disputed being characterized as a supplier of spyware or malware; Amnesty distinguishes its findings on exploit supply from any allegation that the company developed or sold spyware. The report adds evidence about the supply chain, not proof of a new compromise, a current unpatched flaw or ongoing supplier activity.",
+          "recommended_action": "No new device-specific patch was announced in the report. Keep mobile systems current and use trusted digital-security support if there is a credible targeting concern.",
+          "sources": [
+            "https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/"
+          ],
+          "timeline": [
+            "Supplier activity described in the investigation: 2021–2024",
+            "Amnesty public findings: 14 December 2026"
+          ],
+          "relevant_audience": "Both; at-risk individuals, civil society, media and mobile security teams",
+          "affected_technologies": [
+            "Previously documented mobile spyware activity; no newly affected OS versions identified in this alert"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/"
+            ],
+            "checked_at": "2026-12-14T22:33:29.247Z",
+            "reason": "Reviewed public incident and sector reporting; no substantiated industry targeting was established."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Spyware Investigation\n\n*Product:* Intellexa Predator spyware affecting mobile devices\n*Severity:* Not rated\n*CVE:* N/A\n*Affected component / scope:* Previously documented mobile spyware activity; no newly affected OS versions identified in this alert\n\n📅 *Timeline*\n- Supplier activity described in the investigation: 2021–2024\n- Amnesty public findings: 14 December 2026\n\n🎯 *Relevant audience:* Both; at-risk individuals, civil society, media and mobile security teams\n\n📝 *Summary*\nAmnesty International reported that its investigation linked past supply of mobile exploit capabilities to Intellexa between 2021 and 2024. Kryptos Logic disputed being characterized as a supplier of spyware or malware; Amnesty distinguishes its findings on exploit supply from any allegation that the company developed or sold spyware. The report adds evidence about the supply chain, not proof of a new compromise, a current unpatched flaw or ongoing supplier activity.\n\n✅ *Required action*\n1. No new device-specific patch was announced in the report. Keep mobile systems current and use trusted digital-security support if there is a credible targeting concern.\n\n🔗 *Sources*\nAmnesty International public statement:\nhttps://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/",
+            "website": "Title: Amnesty investigation traces suppliers linked to Predator spyware\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Spyware Investigation\nTLP: CLEAR\nCVE: N/A\n\nOverview: Amnesty International reported that its investigation linked past supply of mobile exploit capabilities to Intellexa between 2021 and 2024. Kryptos Logic disputed being characterized as a supplier of spyware or malware; Amnesty distinguishes its findings on exploit supply from any allegation that the company developed or sold spyware. The report adds evidence about the supply chain, not proof of a new compromise, a current unpatched flaw or ongoing supplier activity.\n\nAffected Technologies: Previously documented mobile spyware activity; no newly affected OS versions identified in this alert\n\nMitigation and Immediate Actions:\n1. No new device-specific patch was announced in the report. Keep mobile systems current and use trusted digital-security support if there is a credible targeting concern.\n\nReferences:\nAmnesty International public statement:\nhttps://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-zotero-mcp-package-compromise-2026-12",
+      "type": "news",
+      "title": "Tampered zotero-mcp-server releases contained malware",
+      "product": "Community zotero-mcp-server Python package",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T22:33:29.247Z",
+      "updated_at": "2026-12-14T22:33:29.247Z",
+      "events": [
+        {
+          "id": "evt-live-zotero-mcp-package-compromise-2026-12",
+          "type": "Supply-chain Compromise",
+          "reported_at": "2026-12-14T22:33:29.247Z",
+          "title": "Tampered zotero-mcp-server releases contained malware",
+          "product": "Community zotero-mcp-server Python package",
+          "summary": "Guyana’s national CIRT warned that tampered releases of the community package used to connect AI assistants to Zotero were distributed through the project’s legitimate release channels. Windows and macOS were the reported payload targets. PyPI and other distribution channels have different affected release histories. The report does not establish compromise of Zotero itself or deliberate targeting of a particular industry.",
+          "recommended_action": "Stop using the affected package and remove suspect artifacts. Confirm a trusted release and distribution channel before reinstalling. Investigate systems where a tampered version ran. If compromise is suspected, contain the host and rotate potentially exposed credentials from a trusted system.",
+          "sources": [
+            "https://cirt.gy/article/al2026_103-malicious-zotero-mcp-server-releases-target-windows-and-macos-december-14th-2026/",
+            "https://github.com/advisories/GHSA-997x-r2vh-w8r5"
+          ],
+          "timeline": [
+            "Tampered package published: 10 December 2026",
+            "Public GitHub malware advisory: 11 December 2026",
+            "Guyana National CIRT advisory: 14 December 2026"
+          ],
+          "relevant_audience": "Both; users of the community Zotero MCP server, developers and endpoint security teams",
+          "affected_technologies": [
+            "PyPI version 0.18.1; check GitHub and container builds separately"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://cirt.gy/article/al2026_103-malicious-zotero-mcp-server-releases-target-windows-and-macos-december-14th-2026/",
+              "https://github.com/advisories/GHSA-997x-r2vh-w8r5"
+            ],
+            "checked_at": "2026-12-14T22:33:29.247Z",
+            "reason": "Reviewed public incident and sector reporting; no substantiated industry targeting was established."
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nThe initial public malware advisory preceded discovery during the 14 December monitoring pass. Suspect installations still require investigation.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Supply-chain Compromise\n\n*Product:* Community zotero-mcp-server Python package\n*Severity:* Not rated\n*CVE:* N/A\n*Affected component / scope:* PyPI version 0.18.1; check GitHub and container builds separately\n\n📅 *Timeline*\n- Tampered package published: 10 December 2026\n- Public GitHub malware advisory: 11 December 2026\n- Guyana National CIRT advisory: 14 December 2026\n\n🎯 *Relevant audience:* Both; users of the community Zotero MCP server, developers and endpoint security teams\n\n📝 *Summary*\nGuyana’s national CIRT warned that tampered releases of the community package used to connect AI assistants to Zotero were distributed through the project’s legitimate release channels. Windows and macOS were the reported payload targets. PyPI and other distribution channels have different affected release histories. The report does not establish compromise of Zotero itself or deliberate targeting of a particular industry.\n\n✅ *Required action*\n1. Stop using the affected package and remove suspect artifacts. Confirm a trusted release and distribution channel before reinstalling.\n2. Investigate systems where a tampered version ran. If compromise is suspected, contain the host and rotate potentially exposed credentials from a trusted system.\n\n🔗 *Sources*\nGuyana National CIRT advisory:\nhttps://cirt.gy/article/al2026_103-malicious-zotero-mcp-server-releases-target-windows-and-macos-december-14th-2026/\n\nGitHub malware advisory:\nhttps://github.com/advisories/GHSA-997x-r2vh-w8r5",
+            "website": "Title: Tampered zotero-mcp-server releases contained malware\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Supply-chain Compromise\nTLP: CLEAR\nCVE: N/A\n\nOverview: Guyana’s national CIRT warned that tampered releases of the community package used to connect AI assistants to Zotero were distributed through the project’s legitimate release channels. Windows and macOS were the reported payload targets. PyPI and other distribution channels have different affected release histories. The report does not establish compromise of Zotero itself or deliberate targeting of a particular industry.\n\nAffected Technologies: PyPI version 0.18.1; check GitHub and container builds separately\n\nMitigation and Immediate Actions:\n1. Stop using the affected package and remove suspect artifacts. Confirm a trusted release and distribution channel before reinstalling.\n2. Investigate systems where a tampered version ran. If compromise is suspected, contain the host and rotate potentially exposed credentials from a trusted system.\n\nReferences:\nGuyana National CIRT advisory:\nhttps://cirt.gy/article/al2026_103-malicious-zotero-mcp-server-releases-target-windows-and-macos-december-14th-2026/\n\nGitHub malware advisory:\nhttps://github.com/advisories/GHSA-997x-r2vh-w8r5"
+          },
+          "delayed_alert": true,
+          "delay_reason": "The initial public malware advisory preceded discovery during the 14 December monitoring pass. Suspect installations still require investigation."
+        }
+      ]
+    },
+    {
+      "id": "news-live-deutz-serdia-supply-chain-2026-12-14",
+      "type": "news",
+      "title": "Compromised DEUTZ SerDia updater delivered credential-stealing malware",
+      "product": "DEUTZ SerDia engine diagnostics software",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T22:33:29.247Z",
+      "updated_at": "2026-12-14T22:33:29.247Z",
+      "events": [
+        {
+          "id": "evt-live-deutz-serdia-supply-chain-2026-12-14",
+          "type": "Supply-chain Compromise",
+          "reported_at": "2026-12-14T22:33:29.247Z",
+          "title": "Compromised DEUTZ SerDia updater delivered credential-stealing malware",
+          "product": "DEUTZ SerDia engine diagnostics software",
+          "summary": "Microsoft documented malware delivered via the SerDia software update channel to endpoints across hundreds of organizations in early December. It assessed that the operators used an AI-assisted framework; the report does not establish the full extent of AI involvement. The affected user base includes industrial diagnostic environments, but the evidence reviewed does not establish deliberate targeting of a particular sector.",
+          "recommended_action": "Identify endpoints that received the affected update, isolate suspected compromises and preserve evidence. Validate software and update guidance with DEUTZ before resuming use. Assess credential and session exposure. Rotate potentially compromised credentials and revoke affected sessions from a trusted system.",
+          "sources": [
+            "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/#mitigation-protection-and-response-recommendations"
+          ],
+          "timeline": [
+            "Microsoft investigated the activity in early December 2026",
+            "Microsoft published findings and response guidance: 14 December 2026"
+          ],
+          "relevant_audience": "Organizations; industrial asset owners, maintenance contractors and security teams",
+          "affected_technologies": [
+            "Endpoints running DEUTZ SerDia that received a tampered update; exact version scope not established here"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/#mitigation-protection-and-response-recommendations"
+            ],
+            "checked_at": "2026-12-14T22:33:29.247Z",
+            "reason": "Reviewed public incident and sector reporting; no substantiated industry targeting was established."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Supply-chain Compromise\n\n*Product:* DEUTZ SerDia engine diagnostics software\n*Severity:* Not rated\n*CVE:* N/A\n*Affected component / scope:* Endpoints running DEUTZ SerDia that received a tampered update; exact version scope not established here\n\n📅 *Timeline*\n- Microsoft investigated the activity in early December 2026\n- Microsoft published findings and response guidance: 14 December 2026\n\n🎯 *Relevant audience:* Organizations; industrial asset owners, maintenance contractors and security teams\n\n📝 *Summary*\nMicrosoft documented malware delivered via the SerDia software update channel to endpoints across hundreds of organizations in early December. It assessed that the operators used an AI-assisted framework; the report does not establish the full extent of AI involvement. The affected user base includes industrial diagnostic environments, but the evidence reviewed does not establish deliberate targeting of a particular sector.\n\n✅ *Required action*\n1. Identify endpoints that received the affected update, isolate suspected compromises and preserve evidence. Validate software and update guidance with DEUTZ before resuming use.\n2. Assess credential and session exposure. Rotate potentially compromised credentials and revoke affected sessions from a trusted system.\n\n🔗 *Sources*\nMicrosoft Security response recommendations:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/#mitigation-protection-and-response-recommendations",
+            "website": "Title: Compromised DEUTZ SerDia updater delivered credential-stealing malware\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Supply-chain Compromise\nTLP: CLEAR\nCVE: N/A\n\nOverview: Microsoft documented malware delivered via the SerDia software update channel to endpoints across hundreds of organizations in early December. It assessed that the operators used an AI-assisted framework; the report does not establish the full extent of AI involvement. The affected user base includes industrial diagnostic environments, but the evidence reviewed does not establish deliberate targeting of a particular sector.\n\nAffected Technologies: Endpoints running DEUTZ SerDia that received a tampered update; exact version scope not established here\n\nMitigation and Immediate Actions:\n1. Identify endpoints that received the affected update, isolate suspected compromises and preserve evidence. Validate software and update guidance with DEUTZ before resuming use.\n2. Assess credential and session exposure. Rotate potentially compromised credentials and revoke affected sessions from a trusted system.\n\nReferences:\nMicrosoft Security response recommendations:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/#mitigation-protection-and-response-recommendations"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-softseal-microsoft365-phishing-2026-12-14",
+      "type": "news",
+      "title": "SoftSeal phishing campaign impersonated brands in authenticated mail",
+      "product": "Microsoft 365 email protection",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T22:33:29.247Z",
+      "updated_at": "2026-12-14T22:33:29.247Z",
+      "events": [
+        {
+          "id": "evt-live-softseal-microsoft365-phishing-2026-12-14",
+          "type": "Phishing Campaign",
+          "reported_at": "2026-12-14T22:33:29.247Z",
+          "title": "SoftSeal phishing campaign impersonated brands in authenticated mail",
+          "product": "Microsoft 365 email protection",
+          "summary": "Guardio reported more than 50,000 phishing messages in its own telemetry and 101 impersonated brands. The broader volume is an estimate, not a measured total. Messages could pass common email authentication checks. Microsoft deployed a cloud-side mitigation on 6 December and issued advisory ADV260002. The impersonated brands do not establish which industries the attackers targeted.",
+          "recommended_action": "Review historical mail for suspicious messages and remove confirmed phishing. Verify unexpected requests through a separate trusted channel, even when sender authentication passes. Investigate suspected credential theft and revoke affected sessions where appropriate. No local patch was identified for this cloud-side incident.",
+          "sources": [
+            "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
+            "https://guard.io/labs"
+          ],
+          "timeline": [
+            "Campaign observed from October 2026",
+            "Microsoft cloud-side mitigation: 6 December 2026",
+            "Microsoft advisory: 10 December 2026",
+            "Guardio public findings: 14 December 2026"
+          ],
+          "relevant_audience": "Both; email users and Microsoft 365 messaging and security teams",
+          "affected_technologies": [
+            "Microsoft 365 cloud email protection; no local software version identified"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
+              "https://guard.io/labs"
+            ],
+            "checked_at": "2026-12-14T22:33:29.247Z",
+            "reason": "Reviewed public incident and sector reporting; no substantiated industry targeting was established."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Phishing Campaign\n\n*Product:* Microsoft 365 email protection\n*Severity:* Not rated\n*CVE:* N/A\n*Affected component / scope:* Microsoft 365 cloud email protection; no local software version identified\n\n📅 *Timeline*\n- Campaign observed from October 2026\n- Microsoft cloud-side mitigation: 6 December 2026\n- Microsoft advisory: 10 December 2026\n- Guardio public findings: 14 December 2026\n\n🎯 *Relevant audience:* Both; email users and Microsoft 365 messaging and security teams\n\n📝 *Summary*\nGuardio reported more than 50,000 phishing messages in its own telemetry and 101 impersonated brands. The broader volume is an estimate, not a measured total. Messages could pass common email authentication checks. Microsoft deployed a cloud-side mitigation on 6 December and issued advisory ADV260002. The impersonated brands do not establish which industries the attackers targeted.\n\n✅ *Required action*\n1. Review historical mail for suspicious messages and remove confirmed phishing. Verify unexpected requests through a separate trusted channel, even when sender authentication passes.\n2. Investigate suspected credential theft and revoke affected sessions where appropriate. No local patch was identified for this cloud-side incident.\n\n🔗 *Sources*\nMicrosoft official advisory ADV260002:\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260002\n\nGuardio Labs research index:\nhttps://guard.io/labs",
+            "website": "Title: SoftSeal phishing campaign impersonated brands in authenticated mail\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Phishing Campaign\nTLP: CLEAR\nCVE: N/A\n\nOverview: Guardio reported more than 50,000 phishing messages in its own telemetry and 101 impersonated brands. The broader volume is an estimate, not a measured total. Messages could pass common email authentication checks. Microsoft deployed a cloud-side mitigation on 6 December and issued advisory ADV260002. The impersonated brands do not establish which industries the attackers targeted.\n\nAffected Technologies: Microsoft 365 cloud email protection; no local software version identified\n\nMitigation and Immediate Actions:\n1. Review historical mail for suspicious messages and remove confirmed phishing. Verify unexpected requests through a separate trusted channel, even when sender authentication passes.\n2. Investigate suspected credential theft and revoke affected sessions where appropriate. No local patch was identified for this cloud-side incident.\n\nReferences:\nMicrosoft official advisory ADV260002:\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260002\n\nGuardio Labs research index:\nhttps://guard.io/labs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-popup-maker-notice-feed-2026-12",
+      "type": "news",
+      "title": "Compromised Popup Maker notice feed served malicious scripts",
+      "product": "Popup Maker for WordPress",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T22:33:29.247Z",
+      "updated_at": "2026-12-14T22:33:29.247Z",
+      "events": [
+        {
+          "id": "evt-live-popup-maker-notice-feed-2026-12",
+          "type": "Supply-chain Compromise",
+          "reported_at": "2026-12-14T22:33:29.247Z",
+          "title": "Compromised Popup Maker notice feed served malicious scripts",
+          "product": "Popup Maker for WordPress",
+          "summary": "Wordfence identified a compromise of the vendor-controlled notice feed used by older Popup Maker releases. The feed served malicious code to WordPress administrators. Version 1.25.0 no longer uses the affected feed. No particular targeted industry or verified victim count was established.",
+          "recommended_action": "Close open WordPress administration tabs. Ask the host or administrator to upgrade to 1.25.0 or later from outside the WordPress dashboard, or disable the affected plugin from outside the dashboard until it can be updated. Review administrative accounts and site changes for signs of compromise. Updating alone does not remove changes an attacker may already have made.",
+          "sources": [
+            "https://wordpress.org/plugins/popup-maker/",
+            "https://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/"
+          ],
+          "timeline": [
+            "Wordfence published warning and documented ongoing exposure: 14 December 2026 UTC"
+          ],
+          "relevant_audience": "Organizations; WordPress administrators, hosting providers and incident responders",
+          "affected_technologies": [
+            "Popup Maker Core 1.17.1 through 1.24.0"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://wordpress.org/plugins/popup-maker/",
+              "https://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/"
+            ],
+            "checked_at": "2026-12-14T22:33:29.247Z",
+            "reason": "Reviewed public incident and sector reporting; no substantiated industry targeting was established."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Supply-chain Compromise\n\n*Product:* Popup Maker for WordPress\n*Severity:* Not rated\n*CVE:* N/A\n*Affected component / scope:* Popup Maker Core 1.17.1 through 1.24.0\n\n📅 *Timeline*\n- Wordfence published warning and documented ongoing exposure: 14 December 2026 UTC\n\n🎯 *Relevant audience:* Organizations; WordPress administrators, hosting providers and incident responders\n\n📝 *Summary*\nWordfence identified a compromise of the vendor-controlled notice feed used by older Popup Maker releases. The feed served malicious code to WordPress administrators. Version 1.25.0 no longer uses the affected feed. No particular targeted industry or verified victim count was established.\n\n✅ *Required action*\n1. Close open WordPress administration tabs. Ask the host or administrator to upgrade to 1.25.0 or later from outside the WordPress dashboard, or disable the affected plugin from outside the dashboard until it can be updated.\n2. Review administrative accounts and site changes for signs of compromise. Updating alone does not remove changes an attacker may already have made.\n\n🔗 *Sources*\nPopup Maker official download and release history:\nhttps://wordpress.org/plugins/popup-maker/\n\nWordfence defensive advisory:\nhttps://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/",
+            "website": "Title: Compromised Popup Maker notice feed served malicious scripts\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Supply-chain Compromise\nTLP: CLEAR\nCVE: N/A\n\nOverview: Wordfence identified a compromise of the vendor-controlled notice feed used by older Popup Maker releases. The feed served malicious code to WordPress administrators. Version 1.25.0 no longer uses the affected feed. No particular targeted industry or verified victim count was established.\n\nAffected Technologies: Popup Maker Core 1.17.1 through 1.24.0\n\nMitigation and Immediate Actions:\n1. Close open WordPress administration tabs. Ask the host or administrator to upgrade to 1.25.0 or later from outside the WordPress dashboard, or disable the affected plugin from outside the dashboard until it can be updated.\n2. Review administrative accounts and site changes for signs of compromise. Updating alone does not remove changes an attacker may already have made.\n\nReferences:\nPopup Maker official download and release history:\nhttps://wordpress.org/plugins/popup-maker/\n\nWordfence defensive advisory:\nhttps://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-mailbird-next-windows-installer-2026-12",
+      "type": "news",
+      "title": "Some Mailbird Next 4.38.2 Windows packages contained malware",
+      "product": "Mailbird Next for Windows",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-14T22:33:29.247Z",
+      "updated_at": "2026-12-14T22:33:29.247Z",
+      "events": [
+        {
+          "id": "evt-live-mailbird-next-windows-installer-2026-12",
+          "type": "Supply-chain Compromise",
+          "reported_at": "2026-12-14T22:33:29.247Z",
+          "title": "Some Mailbird Next 4.38.2 Windows packages contained malware",
+          "product": "Mailbird Next for Windows",
+          "summary": "Mailbird confirmed that some official 64-bit Windows packages for version 4.38.2 contained malware. Clean and altered packages used the same version number, so seeing 4.38.2 alone does not establish infection. Mailbird says Mac and mobile users were not affected. It did not establish whether information on individual devices was accessed or identify a targeted industry.",
+          "recommended_action": "Update to 4.39.1 or later using Mailbird’s official instructions. Do not reuse old installers. Run a full, updated security scan. If the malware is detected, use a trusted device to reset sensitive credentials and revoke sessions. Preserve evidence and coordinate recovery with IT.",
+          "sources": [
+            "https://nextsupport.getmailbird.com/hc/en-us/articles/45749954894359-Security-notice-Mailbird-Next-for-Windows-4-38-2",
+            "https://cirt.gy/article/al2026_101-malware-discovered-in-official-mailbird-windows-installers-december-14th-2026/"
+          ],
+          "timeline": [
+            "Vendor notice: 12 December 2026",
+            "National CIRT advisory: 14 December 2026"
+          ],
+          "relevant_audience": "Both; Mailbird Next for Windows users and endpoint security teams",
+          "affected_technologies": [
+            "Mailbird Next 4.38.2, 64-bit Windows installers and in-app update packages"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://nextsupport.getmailbird.com/hc/en-us/articles/45749954894359-Security-notice-Mailbird-Next-for-Windows-4-38-2",
+              "https://cirt.gy/article/al2026_101-malware-discovered-in-official-mailbird-windows-installers-december-14th-2026/"
+            ],
+            "checked_at": "2026-12-14T22:33:29.247Z",
+            "reason": "Reviewed public incident and sector reporting; no substantiated industry targeting was established."
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nThe vendor notice preceded detection during the 14 December monitoring pass. The affected Windows version still requires verification and remediation.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Supply-chain Compromise\n\n*Product:* Mailbird Next for Windows\n*Severity:* Not rated\n*CVE:* N/A\n*Affected component / scope:* Mailbird Next 4.38.2, 64-bit Windows installers and in-app update packages\n\n📅 *Timeline*\n- Vendor notice: 12 December 2026\n- National CIRT advisory: 14 December 2026\n\n🎯 *Relevant audience:* Both; Mailbird Next for Windows users and endpoint security teams\n\n📝 *Summary*\nMailbird confirmed that some official 64-bit Windows packages for version 4.38.2 contained malware. Clean and altered packages used the same version number, so seeing 4.38.2 alone does not establish infection. Mailbird says Mac and mobile users were not affected. It did not establish whether information on individual devices was accessed or identify a targeted industry.\n\n✅ *Required action*\n1. Update to 4.39.1 or later using Mailbird’s official instructions. Do not reuse old installers.\n2. Run a full, updated security scan. If the malware is detected, use a trusted device to reset sensitive credentials and revoke sessions. Preserve evidence and coordinate recovery with IT.\n\n🔗 *Sources*\nMailbird security notice:\nhttps://nextsupport.getmailbird.com/hc/en-us/articles/45749954894359-Security-notice-Mailbird-Next-for-Windows-4-38-2\n\nGuyana National CIRT advisory:\nhttps://cirt.gy/article/al2026_101-malware-discovered-in-official-mailbird-windows-installers-december-14th-2026/",
+            "website": "Title: Some Mailbird Next 4.38.2 Windows packages contained malware\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Supply-chain Compromise\nTLP: CLEAR\nCVE: N/A\n\nOverview: Mailbird confirmed that some official 64-bit Windows packages for version 4.38.2 contained malware. Clean and altered packages used the same version number, so seeing 4.38.2 alone does not establish infection. Mailbird says Mac and mobile users were not affected. It did not establish whether information on individual devices was accessed or identify a targeted industry.\n\nAffected Technologies: Mailbird Next 4.38.2, 64-bit Windows installers and in-app update packages\n\nMitigation and Immediate Actions:\n1. Update to 4.39.1 or later using Mailbird’s official instructions. Do not reuse old installers.\n2. Run a full, updated security scan. If the malware is detected, use a trusted device to reset sensitive credentials and revoke sessions. Preserve evidence and coordinate recovery with IT.\n\nReferences:\nMailbird security notice:\nhttps://nextsupport.getmailbird.com/hc/en-us/articles/45749954894359-Security-notice-Mailbird-Next-for-Windows-4-38-2\n\nGuyana National CIRT advisory:\nhttps://cirt.gy/article/al2026_101-malware-discovered-in-official-mailbird-windows-installers-december-14th-2026/"
+          },
+          "delayed_alert": true,
+          "delay_reason": "The vendor notice preceded detection during the 14 December monitoring pass. The affected Windows version still requires verification and remediation."
+        }
+      ]
+    },
     {
       "id": "cve-2026-140097",
       "type": "vulnerability",
@@ -2033,14 +2317,14 @@
     {
       "id": "cve-2026-142748",
       "type": "vulnerability",
-      "title": "Microsoft .NET Framework / ASP.NET on IIS, including affected Exchange deployments — Ransomware Exploitation Update",
+      "title": "NemesIIS campaign compromised U.S. government websites",
       "product": "Microsoft IIS running classic ASP.NET on .NET Framework",
       "cves": [
         "CVE-2026-142748"
       ],
       "severity": "Critical (CVSS 9.8)",
       "first_reported_at": "2026-12-09T18:32:08.065Z",
-      "updated_at": "2026-12-13T05:31:29.099Z",
+      "updated_at": "2026-12-14T22:33:29.247Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "usually_internet_facing",
@@ -2322,6 +2606,83 @@
               "scope": "cve_discussion"
             }
           }
+        },
+        {
+          "id": "evt-live-cve-2026-142748-government-campaign-2026-12-11",
+          "type": "Exploitation Update",
+          "reported_at": "2026-12-14T22:33:29.247Z",
+          "title": "NemesIIS campaign compromised U.S. government websites",
+          "product": "Microsoft IIS running classic ASP.NET on .NET Framework",
+          "summary": "Infrawatch documented a distinct NemesIIS campaign against U.S. federal, state and local government systems. The researchers reported compromises across 81 government servers during 9–10 December. This is their campaign count, not a global count. The finding confirms Government Sector targeting in this campaign and does not establish that every NemesIIS campaign targeted government. The CVE is listed in CISA KEV.",
+          "recommended_action": "Apply the Microsoft security update for the applicable Windows and .NET Framework branch. Prioritize externally exposed IIS applications. Investigate servers exposed before patching, preserve logs and review for unauthorized changes. Rotate potentially exposed ASP.NET machine keys and credentials as part of incident response.",
+          "sources": [
+            "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+            "https://cert.europa.eu/publications/security-advisories/2026-024",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "timeline": [
+            "Microsoft disclosed and patched: 8 December 2026",
+            "CISA KEV inclusion: 9 December 2026; current federal deadline: 12 December 2026",
+            "Campaign activity: 9–10 December 2026",
+            "Infrawatch report: 11 December 2026"
+          ],
+          "relevant_audience": "Organizations; government web administrators, IIS owners and incident response teams",
+          "affected_technologies": [
+            "IIS with affected classic ASP.NET applications on .NET Framework 3.5, 4.6.2–4.7.2, 4.8 or 4.8.1; verify the Windows and framework combination in Microsoft’s advisory"
+          ],
+          "targeting": {
+            "status": "confirmed",
+            "sectors": [
+              "Government Sector"
+            ],
+            "sources": [
+              "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+              "https://cert.europa.eu/publications/security-advisories/2026-024",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            ],
+            "checked_at": "2026-12-14T22:33:29.247Z",
+            "reason": "Original research describes deliberate targeting of government systems in this campaign."
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nInfrawatch’s report predates discovery in the 14 December coverage overlap. The government campaign is distinct from the ransomware cases already recorded.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Exploitation Update\n\n*Product:* Microsoft IIS running classic ASP.NET on .NET Framework\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-142748\n*Affected component / scope:* IIS with affected classic ASP.NET applications on .NET Framework 3.5, 4.6.2–4.7.2, 4.8 or 4.8.1; verify the Windows and framework combination in Microsoft’s advisory\n\n📅 *Timeline*\n- Microsoft disclosed and patched: 8 December 2026\n- CISA KEV inclusion: 9 December 2026; current federal deadline: 12 December 2026\n- Campaign activity: 9–10 December 2026\n- Infrawatch report: 11 December 2026\n\n🎯 *Relevant audience:* Organizations; government web administrators, IIS owners and incident response teams\n\n📝 *Summary*\nInfrawatch documented a distinct NemesIIS campaign against U.S. federal, state and local government systems. The researchers reported compromises across 81 government servers during 9–10 December. This is their campaign count, not a global count. The finding confirms Government Sector targeting in this campaign and does not establish that every NemesIIS campaign targeted government. The CVE is listed in CISA KEV.\n\n✅ *Required action*\n1. Apply the Microsoft security update for the applicable Windows and .NET Framework branch. Prioritize externally exposed IIS applications.\n2. Investigate servers exposed before patching, preserve logs and review for unauthorized changes. Rotate potentially exposed ASP.NET machine keys and credentials as part of incident response.\n\n🔗 *Sources*\nMicrosoft advisory and fixes:\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748\n\nCERT-EU remediation guidance:\nhttps://cert.europa.eu/publications/security-advisories/2026-024\n\nCISA KEV catalog:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "website": "Title: NemesIIS campaign compromised U.S. government websites\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Exploitation Update\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nOverview: Infrawatch documented a distinct NemesIIS campaign against U.S. federal, state and local government systems. The researchers reported compromises across 81 government servers during 9–10 December. This is their campaign count, not a global count. The finding confirms Government Sector targeting in this campaign and does not establish that every NemesIIS campaign targeted government. The CVE is listed in CISA KEV.\n\nAffected Technologies: IIS with affected classic ASP.NET applications on .NET Framework 3.5, 4.6.2–4.7.2, 4.8 or 4.8.1; verify the Windows and framework combination in Microsoft’s advisory\n\nImpacted Sectors: Government Sector\n\nMitigation and Immediate Actions:\n1. Apply the Microsoft security update for the applicable Windows and .NET Framework branch. Prioritize externally exposed IIS applications.\n2. Investigate servers exposed before patching, preserve logs and review for unauthorized changes. Rotate potentially exposed ASP.NET machine keys and credentials as part of incident response.\n\nReferences:\nMicrosoft advisory and fixes:\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748\n\nCERT-EU remediation guidance:\nhttps://cert.europa.eu/publications/security-advisories/2026-024\n\nCISA KEV catalog:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          },
+          "impacted_sectors": [
+            "Government Sector"
+          ],
+          "delayed_alert": true,
+          "delay_reason": "Infrawatch’s report predates discovery in the 14 December coverage overlap. The government campaign is distinct from the ransomware cases already recorded.",
+          "assessment": {
+            "vendor": "Microsoft",
+            "product": "Microsoft IIS running classic ASP.NET on .NET Framework",
+            "exploitability_status": "confirmed_in_the_wild",
+            "typical_exposure": "usually_internet_facing",
+            "configuration_required": "default",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-14T22:33:29.247Z",
+            "social_trend_evidence": {
+              "window_utc": "14 December 2026",
+              "notes": "CVE and alias searches found active reporting but not comparable independent social discussion counts for this window."
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-142748",
+              "status": "listed",
+              "date_added": "2026-12-09",
+              "original_due_date": null,
+              "due_date": "2026-12-12",
+              "current_due_date": "2026-12-12",
+              "original_window_days": null,
+              "current_window_days": 3,
+              "required_action": "Apply Microsoft mitigations and applicable CISA risk-based remediation and forensic triage guidance; discontinue use if mitigations are unavailable.",
+              "known_ransomware_campaign_use": "Known",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-14T22:33:29.247Z"
+            }
+          ]
         }
       ],
       "vendors": [
@@ -66011,21 +66372,21 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-14T20:32:15.407Z"
+    "last_verified_event_at": "2026-12-14T22:33:29.247Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-14T20:32:15.407Z",
+    "checked_at": "2026-12-14T22:33:29.247Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
-      "checked": 14,
-      "unavailable": 12,
+      "checked": 11,
+      "unavailable": 15,
       "unchecked": 0
     },
     "threats": {
-      "detected": 1,
-      "saved": 1
+      "detected": 7,
+      "saved": 7
     },
     "kev": {
       "detected": 0,
@@ -66069,8 +66430,8 @@
       "security_news": {
         "status": "partial",
         "planned": 3,
-        "checked": 1,
-        "unavailable": 2,
+        "checked": 2,
+        "unavailable": 1,
         "unchecked": 0,
         "consecutive_failures": null
       },
@@ -66083,12 +66444,12 @@
         "consecutive_failures": null
       },
       "consumer": {
-        "status": "complete",
+        "status": "partial",
         "planned": 7,
-        "checked": 7,
-        "unavailable": 0,
+        "checked": 3,
+        "unavailable": 4,
         "unchecked": 0,
-        "consecutive_failures": 0
+        "consecutive_failures": null
       },
       "social_trends": {
         "status": "failed",
@@ -66099,11 +66460,11 @@
         "consecutive_failures": null
       }
     },
-    "coverage_pct": 53.8,
+    "coverage_pct": 42.3,
     "consecutive_failures": null,
-    "newly_archived": 1,
+    "newly_archived": 7,
     "recovered_records": 0,
-    "delayed_alerts": 0,
+    "delayed_alerts": 3,
     "oldest_pending_at": "2026-12-14T10:31:55.031Z",
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -66113,16 +66474,16 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 2,
-      "present": 1,
-      "pct": 50
+      "expected": 8,
+      "present": 7,
+      "pct": 87.5
     },
     "completeness": {
-      "events": 32,
-      "chat": 9,
-      "website": 4,
-      "complete": 4,
-      "pct": 12.5
+      "events": 36,
+      "chat": 16,
+      "website": 11,
+      "complete": 11,
+      "pct": 30.6
     },
     "daily_review": {
       "status": "not_due",
@@ -66197,6 +66558,43 @@
           "website": 3,
           "complete": 3,
           "pct": 9.7
+        }
+      },
+      {
+        "checked_at": "2026-12-14T20:32:15.407Z",
+        "coverage_status": "partial",
+        "coverage_pct": 53.8,
+        "sources": {
+          "planned": 26,
+          "checked": 14,
+          "unavailable": 12,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 1,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 1,
+          "pct": 50
+        },
+        "completeness": {
+          "events": 32,
+          "chat": 9,
+          "website": 4,
+          "complete": 4,
+          "pct": 12.5
         }
       }
     ]
