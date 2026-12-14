@@ -215,7 +215,9 @@
   if(ev.target.matches('input[name=pushVulnMode],#pushVuln,#pushNews')){editTouched=true;display('');sync();}
  });
  q('pushImport').onclick=()=>{
-  const next=canonical(window.getCyberAlertFilters?.());
+  const archive=window.getCyberAlertFilters?.();
+  for(const v of list(archive?.vendor))if(allowedVendor(v)&&!vendors.has(vendorKey(v)))vendors.set(vendorKey(v),trim(v));
+  const next=canonical(archive);
   if(!Object.keys(next).length){display('No supported Archive filters are selected. CISA KEV does not transfer.');return;}
   draft=next;editTouched=true;display('Archive selections copied. Save to apply them to notifications.');sync();
  };
