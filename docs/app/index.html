@@ -180,7 +180,7 @@ a,summary{color:var(--brand)}
 .dispatch .entity-mark{width:100%;height:auto;aspect-ratio:1}
 .row>.list-assessment{margin:0;padding:0 .8rem .7rem calc(.8rem + 3px)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.006">
+<meta name="cyber-alerts-release" content="2026.12.14.007">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" href="./icon-192.png">
@@ -515,7 +515,9 @@ function entityMark(record,entry={},kind=record.type){
 }
 async function loadBrandCatalog(){
  try{
-  const res=await fetch(new URL('brands.json',location.href),{credentials:'omit',signal:AbortSignal.timeout(2200)});
+  const catalog=new URL('brands.json',location.href);
+  catalog.searchParams.set('v',document.querySelector('meta[name="cyber-alerts-release"]')?.content||'1');
+  const res=await fetch(catalog,{credentials:'omit',cache:'no-cache',signal:AbortSignal.timeout(2200)});
   if(!res.ok)return false;
   const data=await res.json();
   if(data.schema_version!==1||!Array.isArray(data.organizations)||!Array.isArray(data.products))return false;
