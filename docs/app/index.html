@@ -487,8 +487,9 @@ html:not(.with-labels) .repeated-scope{display:none}
 @media(min-width:901px){.controls #filterSummary{grid-column:3}.controls .views{grid-row:1;grid-column:2}}
 @media(max-width:900px){.controls{grid-template-columns:minmax(0,1fr) auto}.controls .views{grid-column:1/-1;grid-row:2}#filterFields{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){#filterFields{grid-template-columns:1fr}.controls #filtersPanel:not([open]){padding:10px}.filter-footer .muted{display:none}#filterDone{width:100%}}
+#filterFields .multi-count.selected{color:var(--brand)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.022">
+<meta name="cyber-alerts-release" content="2026.12.14.023">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -519,7 +520,7 @@ html:not(.with-labels) .repeated-scope{display:none}
 <section id="reportPage" aria-label="Briefing report" hidden><div class="report-tools"><button id="reportBack" type="button">← Back to briefing</button></div><div id="focusReading"></div></section>
 <section id="archivePage" aria-labelledby="archiveTitle" hidden><h2 id="archiveTitle" class="page-title" tabindex="-1">Alert archive</h2>
 <section class="controls" aria-label="Search and filters">
-<div><label for="search">Search alerts</label><div class="searchline"><input type="search" id="search" placeholder="Product, vendor, CVE or keyword" autocomplete="off" spellcheck="false"><button id="clearSearch" type="button" hidden>Clear</button></div></div>
+<div><label for="search">Search alerts</label><div class="searchline"><input type="search" id="search" placeholder="Search alerts" autocomplete="off" spellcheck="false"><button id="clearSearch" type="button" hidden>Clear</button></div></div>
 <div class="views" role="group" aria-label="Record type">
 <button type="button" data-tab="all" aria-pressed="true">All</button>
 <button type="button" data-tab="vulnerability" aria-pressed="false">Vulnerabilities</button>
