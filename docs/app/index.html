@@ -537,28 +537,77 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 #mhTime,#mhSources{color:var(--secondary);font-weight:500;font-size:.81rem}
 #mhSources{margin-left:auto;display:flex;align-items:center;gap:9px}
 #mhSources i{height:6px;width:74px;border-radius:6px;background:linear-gradient(to right,var(--signal) var(--pct),var(--line) var(--pct))}
-#mhBody{border-top:1px solid var(--line);padding:14px 16px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-#mhBody div{display:grid;gap:3px;align-content:start}
-#mhBody span,#mhBody p{color:var(--secondary);font-size:.8rem;margin:0;line-height:1.5}
-#mhBody strong{font-size:.98rem;color:var(--ink)}
-#mhBody p{grid-column:1/-1}
+#monitor{--ok:#087653;--warn:var(--caution);--bad:var(--alert);--neutral:var(--secondary)}
+[data-theme=dark] #monitor{--ok:#69dbaf}
+#mhBody{border-top:1px solid var(--line);padding:0 18px 15px;line-height:1.48}
+#mhBody :is(p,small),#mhBody .mh-muted{color:var(--secondary);font-size:.8rem}
+#mhNotice{padding:9px 12px;margin-top:12px;background:var(--surface-soft);border-radius:8px;color:var(--secondary);font-size:.82rem}
+#mhNotice[data-warn]{background:color-mix(in srgb,var(--warn) 9%,transparent);color:var(--warn)}
+#mhMetrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0}
+.mh-score{padding:0 22px;display:grid;gap:4px;align-content:start}
+.mh-score:first-child{padding-left:0}
+.mh-score:last-child{padding-right:0}
+.mh-score+.mh-score{border-left:1px solid var(--line)}
+.mh-score b{font-size:.84rem;font-weight:630}
+.mh-score strong{font-size:1.62rem;letter-spacing:-.04em;line-height:1.2}
+.mh-track{height:6px;background:var(--line);border-radius:5px;margin:5px 0;overflow:hidden}
+.mh-track i{display:block;background:var(--fill,var(--brand));height:100%;border-radius:inherit}
+#mhNav{display:flex;gap:22px;border-bottom:1px solid var(--line)}
+#mhNav button{background:none;padding:0 2px;border:0;border-radius:0;color:var(--secondary);font-size:.84rem;font-weight:620;min-height:42px}
+#monitor #mhNav button[aria-pressed=true]{box-shadow:inset 0 -3px var(--brand);color:var(--brand)}
+#mhNav button:hover{color:var(--brand)}
+#mhContent{padding-top:14px}
+#mhContent .mh-panes{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+#mhContent h4{font-size:.93rem;margin:0 0 7px}
+.mh-pair,.mh-group,.mh-historyHead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:5px 0}
+.mh-pair span{color:var(--secondary)}
+.mh-pair b{text-align:right;font-weight:630}
+#mhContent .mh-foot{margin-top:10px}
+#mhContent .mh-muted{padding:5px 0}
+.mh-group{align-items:center;display:grid;grid-template-columns:1fr auto;column-gap:14px;row-gap:3px;border-bottom:1px solid var(--line);padding:10px 0}
+.mh-group small{grid-column:1/-1}
+.mh-group b{font-size:.86rem}
+.mh-group em{color:var(--fill);font-style:normal;font-size:.8rem;font-weight:650}
+#mhContent .mh-historyHead{align-items:center;padding-top:0}
+#mhContent select{width:auto;max-width:100%;font-size:.85rem;background:var(--surface);color:var(--ink);border-color:var(--control)}
+#mhPlot{position:relative;height:76px;margin:12px 0 5px;background:repeating-linear-gradient(to top,var(--line) 0 1px,transparent 1px 50%);border-bottom:1px solid var(--control)}
+#mhPlot button{position:absolute;bottom:0;width:4%;height:100%;padding:0;border:0;min-height:0;min-width:0;background:transparent;box-shadow:none;cursor:pointer}
+#mhPlot i{position:absolute;bottom:0;left:16%;width:68%;border-radius:3px 3px 0 0;background:var(--fill);min-height:2px}
+#mhPlot button:hover i{opacity:.75}
+#mhPlot button[data-picked] i{outline:2px solid var(--ink);outline-offset:2px}
+.mh-axis{display:flex;justify-content:space-between;color:var(--secondary);font-size:.75rem}
+#mhContent .mh-alert{color:var(--alert)}
+#mhContent .mh-warning{color:var(--caution)}
 @media(max-width:840px){
  #monitor summary{display:grid;grid-template-columns:1fr auto auto;gap:6px 9px;padding:10px 12px}
  #monitor summary:after{grid-area:1/3}
  #mhSources{grid-row:2;margin:0;font-size:.75rem}
  #mhSources i{width:42px}
  #mhTime{grid-column:2/-1;text-align:right;font-size:.75rem}
- #mhBody{grid-template-columns:1fr 1fr;padding:12px}
+ #mhBody{padding:0 12px 12px}
+ .mh-score{padding:0 12px}
 }
-@media(max-width:540px){
+@media(max-width:650px){
  #mhTime{grid-column:1/-1;grid-row:2;text-align:left}
  #mhSources{grid-column:1/-1;grid-row:3;gap:12px}
  #mhSources i{width:auto;flex:1;order:2}
  #mhSources:empty{display:none}
  #monitor summary{column-gap:6px}
+ #mhMetrics{grid-template-columns:1fr;gap:11px;margin:13px 0 8px}
+ #mhMetrics .mh-score{grid-template-columns:1fr auto;align-items:center;padding:0;gap:1px 6px;border:0}
+ .mh-score strong{font-size:1.22rem;grid-row:1;grid-column:2}
+ .mh-score .mh-track,.mh-score small{grid-column:1/-1}
+ .mh-score .mh-track{margin:3px 0;height:5px}
+ #mhNav{justify-content:space-between;gap:4px}
+ #mhNav button{font-size:.77rem;line-height:1.22;padding:2px 0;min-height:44px}
+ #mhContent .mh-panes{grid-template-columns:1fr;gap:16px}
+ #mhBody #mhContent .mh-historyHead{flex-wrap:wrap;gap:6px}
+ #mhContent select{width:100%}
 }
+#mhBody [hidden]{display:none!important}
+.mh-overdue{color:var(--alert)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.028">
+<meta name="cyber-alerts-release" content="2026.12.14.029">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -578,7 +627,17 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 <div class="utility-strip"><p class="muted" id="feedStatus" role="status">Connecting to the GitHub feed…</p><button id="refresh" type="button">Refresh</button></div>
 <details id="monitor">
  <summary><span class="mh-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M1 12h6l3-9 4 18 3-9h6"/></svg>Monitoring</span><span id="mhState" role="status">Checking…</span><span id="mhSources"></span><span id="mhTime"></span></summary>
- <div id="mhBody"></div>
+ <div id="mhBody">
+  <div id="mhNotice" hidden></div>
+  <div id="mhMetrics"></div>
+  <div id="mhNav" role="group" aria-label="Monitoring details">
+   <button type="button" data-view="overview" aria-pressed="true" aria-controls="mhContent">Overview</button>
+   <button type="button" data-view="sources" aria-pressed="false" aria-controls="mhContent">Sources</button>
+   <button type="button" data-view="history" aria-pressed="false" aria-controls="mhContent">24h history</button>
+   <button type="button" data-view="review" aria-pressed="false" aria-controls="mhContent">Daily review</button>
+  </div>
+  <div id="mhContent" role="region" aria-label="Monitoring details"></div>
+ </div>
 </details>
 <div id="contentStart" tabindex="-1"></div>
 <section id="releaseBanner" hidden role="status"><strong>App update available.</strong> <button type="button" id="applyRelease">Update now</button></section>
@@ -1826,57 +1885,178 @@ function renderBrief(sample){
  dispatches('briefVuln',latest?[latest,...vulns.filter(r=>r!==latest)]:vulns,'vulnerability');dispatches('briefNews',news,'news');
 }
 
-// The timestamp belongs to the monitor, independent of the archive and browser refresh.
+// Monitoring is read-only. Never infer synchronization from this run's discovery count.
 let healthSnapshot=null,healthOffline=false;
-const healthDate=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bahrain',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-function renderMonitoring(){
- const h=healthSnapshot, now=Date.now(), body=el('mhBody'),sources=el('mhSources');
- body.replaceChildren();sources.replaceChildren();
- const setState=(key,label)=>{
-  el('monitor').dataset.state=key;
+const renderMonitoring=(()=>{
+ const root=el('monitor'), nav=el('mhNav'), panel=el('mhContent'), scores=el('mhMetrics'),notice=el('mhNotice');
+ const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bahrain',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+ const ms=v=>typeof v==='string'&&/T.*(Z|[+-]\d\d:\d\d)$/i.test(v)&&Date.parse(v)<=Date.now()+60000?Date.parse(v):NaN;
+ const stamp=v=>Number.isFinite(ms(v))?fmt.format(ms(v)):'Unknown';
+ const num=v=>Number.isSafeInteger(v)&&v>=0?v:null;
+ const show=v=>num(v)??'—';
+ const labels={complete:'Complete',partial:'Partial',failed:'Failed',unknown:'Unknown',not_due:'Not due',in_progress:'In progress'};
+ const status=v=>Object.hasOwn(labels,v)?labels[v]:'Unknown';
+ const tone=v=>v==='complete'?'ok':v==='failed'?'bad':v==='partial'?'warn':'neutral';
+ const groups={kev:'CISA KEV',national_advisories:'National advisories',vendors:'Vendor advisories',threat_intelligence:'Threat intelligence',security_news:'Security news',ransomware_breaches:'Ransomware & breaches',consumer:'Consumer security',social_trends:'Social trends'};
+ let view='overview',selected=null;
+ const percent=(a,b)=>num(a)===null||!num(b)||a>b?null:a===b?100:Math.min(99.9,Math.round(1000*a/b)/10);
+ const pct=v=>v===null?'—':v.toFixed(1)+'%';
+ function stats(h){
+  const s=h?.sources||{},a=h?.synchronization||{},b=h?.completeness||{};
+  const total=[s.checked,s.unavailable,s.unchecked];
+  const invalid=total.every(x=>num(x)!==null)&&total.reduce((a,b)=>a+b,0)!==s.planned;
+  const coverage=invalid?null:percent(s.checked,s.planned);
+  const state=['complete','partial','failed'].includes(h?.coverage_status)&&!invalid&&
+    (h.coverage_status!=='complete'||coverage===100)?h.coverage_status:'unknown';
+  return {s,a,b,state,coverage,sync:percent(a.present,a.expected),quality:percent(b.complete,b.events)};
+ }
+ function pair(node,key,value,cls=''){
+  const row=text('div','','mh-pair');row.append(text('span',key),text('b',value,cls));node.append(row);
+ }
+ function panes(node,left,right){
+  const wrap=text('div','','mh-panes');node.append(wrap);
+  return [left,right].map(title=>{const d=text('div','');d.append(text('h4',title));wrap.append(d);return d;});
+ }
+ function score(title,value,detail,color){
+  const box=text('div','','mh-score'),track=text('div','','mh-track'),fill=text('i','');
+  fill.style.width=(value??0)+'%';fill.style.setProperty('--fill','var(--'+color+')');
+  track.append(fill);box.append(text('b',title),text('strong',pct(value)),track,text('small',detail));scores.append(box);
+ }
+ function summary(h){
+  const {s,a,b,state,coverage,sync,quality}=stats(h),checked=ms(h?.checked_at);
+  const stale=Date.now()-checked>7200000;
+  const name=healthOffline?'offline':!h?'waiting':!Number.isFinite(checked)?'unknown':stale?'stale':state;
+  const label=healthOffline?(h?'Refresh failed':'Unavailable'):!h?'Awaiting first report':!Number.isFinite(checked)?'Time unknown':stale?'Stale':status(state);
+  root.dataset.state=name;
   if(el('mhState').textContent!==label)el('mhState').textContent=label;
- };
- const note=value=>body.append(text('p',value));
- el('mhTime').textContent='';
- if(!h){
-  setState(healthOffline?'offline':'waiting',healthOffline?'Unavailable':'Awaiting first report');
-  note(healthOffline?'Refresh the feed to check monitoring status.':'The feed has no monitoring report yet. Source coverage and check times will appear here when available.');
-  return;
+  const source=el('mhSources');source.replaceChildren();
+  el('mhTime').textContent=h&&Number.isFinite(checked)?'Last check · '+stamp(h.checked_at)+' AST':'';
+  panel.hidden=nav.hidden=scores.hidden=!h;
+  const notes=[];
+  if(!h)notes.push(healthOffline?'Refresh the feed to retry.':'No monitoring report has been published yet.');
+  if(h){
+   if(coverage!==null){
+    const bar=text('i','');bar.style.setProperty('--pct',coverage+'%');
+    source.append(bar,s.checked+' of '+s.planned+' checks · '+pct(coverage));
+   }else source.append('Coverage unknown');
+   if(healthOffline)notes.push('Refresh failed. Showing the last loaded report.');
+   if(stale)notes.push('Report over two hours old. Refresh to check for updates.');
+   if(stale||healthOffline||!Number.isFinite(checked))notes.push('Last reported coverage: '+status(state)+'.');
+   if(num(h.pending_over_24h)>0){
+    source.append(text('b',h.pending_over_24h+' overdue','mh-overdue'));
+    notes.push(h.pending_over_24h+' pending for more than 24 hours at the last check.');
+   }
+   if(num(h.consecutive_failures)>0)notes.push('Consecutive incomplete checks: '+h.consecutive_failures+'.');
+   scores.replaceChildren();
+   score('Source coverage',coverage,coverage===null?'Check totals unavailable':s.checked+' of '+s.planned+' checks · '+show(s.unavailable)+' unavailable · '+show(s.unchecked)+' unchecked',tone(state));
+   score('Data synchronization',sync,sync!==null?a.present+' of '+a.expected+' due events in the feed':a.expected===0?'No events due':'No sync data reported','brand');
+   score('Data completeness',quality,quality!==null?b.complete+' of '+b.events+' fully documented · 24h':b.events===0?'No live events in 24h':'No completeness data reported',quality===100?'ok':'brand');
+  }
+  notice.hidden=!notes.length;notice.textContent=notes.join(' ');
+  notice.toggleAttribute('data-warn',!!(healthOffline||stale||num(h?.pending_over_24h)>0));
  }
- const parse=v=>typeof v==='string'&&/T.*(Z|[+-]\d\d:\d\d)$/i.test(v)&&Date.parse(v)<=now+60000?Date.parse(v):NaN;
- const checked=parse(h.checked_at),last=parse(h.last_successful_check_at);
- const count=v=>Number.isSafeInteger(v)&&v>=0?v:null;
- const s=h.sources||{},[p,c,u,x]=[s.planned,s.checked,s.unavailable,s.unchecked].map(count);
- const valid=p>0&&c!==null&&c<=p&&([u,x].includes(null)||c+u+x===p);
- const coverage=valid?c+' of '+p+' sources · '+(c===p?100:Math.floor(100*c/p))+'%':'Coverage unknown';
- const state=['complete','partial','failed'].includes(h.coverage_status)?h.coverage_status:'unknown';
- const consistent=state!=='complete'||(valid&&c===p);
- const label=consistent?state:'unknown';
- const stale=now-checked>7200000;
- if(healthOffline)setState('offline','Refresh failed');
- else if(!Number.isFinite(checked))setState('unknown','Time unknown');
- else if(stale)setState('stale','Stale');
- else setState(label,({complete:'Complete',partial:'Partial',failed:'Failed',unknown:'Unknown'})[label]);
- if(valid){
-  const meter=text('i','');meter.style.setProperty('--pct',100*c/p+'%');
-  sources.append(meter);
+ const fraction=o=>num(o?.saved)!==null&&num(o?.detected)!==null&&o.saved>o.detected?'Inconsistent':show(o?.saved)+' / '+show(o?.detected);
+ function overview(h){
+  const [events,queue]=panes(panel,'Latest run','Pending across runs');
+  pair(events,'Newly archived',show(h.newly_archived));
+  pair(events,'Recovered from backlog',show(h.recovered_records));
+  pair(events,'Delayed alerts',show(h.delayed_alerts));
+  pair(events,'New threats · saved / detected',fraction(h.threats));
+  pair(events,'KEV additions · saved / detected',fraction(h.kev));
+  pair(queue,'Outstanding',show(h.pending_records));
+  pair(queue,'Over 24 hours',show(h.pending_over_24h),num(h.pending_over_24h)>0?'mh-alert':'');
+  const start=ms(h.oldest_pending_at),age=Math.floor((ms(h.checked_at)-start)/60000);
+  if(h.pending_records!==0){
+   pair(queue,'Oldest at last check',age>=0?Math.floor(age/60)+'h '+age%60+'m':'Unknown');
+   if(age>=0)pair(queue,'Pending since',stamp(h.oldest_pending_at));
+   if(h.pending_reasons)queue.append(text('p',[['evidence','Evidence'],['identity','Identity'],['sync','Sync'],['other','Other']].map(([k,l])=>l+' '+show(h.pending_reasons[k])).join(' · '),'mh-foot'));
+  }
+  pair(queue,'Last complete check',ms(h.last_successful_check_at)>ms(h.checked_at)?'Unknown':stamp(h.last_successful_check_at));
+  if(h.completeness)panel.append(text('p','Formats in the last 24h · Chat '+show(h.completeness.chat)+' / '+show(h.completeness.events)+' · Public Website '+show(h.completeness.website)+' / '+show(h.completeness.events),'mh-foot'));
+  panel.append(text('p','Bahrain time (UTC+3). Recovered events were detected earlier. KEV additions may overlap with threats.','mh-foot'));
  }
- sources.append(coverage);
- el('mhTime').textContent=Number.isFinite(checked)?'Last check · '+healthDate.format(checked)+' AST':'Check time unavailable';
- const metric=(title,value,detail)=>{
-  const box=text('div','');box.append(text('span',title),text('strong',value),text('span',detail));body.append(box);
- };
- metric('Last complete check',Number.isFinite(last)&&!(last>checked)?healthDate.format(last):'Unknown','Bahrain time · UTC+3');
- metric('Source coverage',valid?c+' / '+p+' checked':'Unknown',(u??'—')+' unavailable · '+(x??'—')+' unchecked');
- for(const [title,obj] of [['Threats',h.threats],['KEV additions',h.kev]]){
-  const saved=count(obj?.saved),found=count(obj?.detected);
-  metric(title,saved!==null&&found!==null&&saved>found?'Inconsistent':(saved??'—')+' / '+(found??'—'),'Saved / detected this run');
+ function sources(h){
+  if(!h.source_groups){panel.append(text('p','The latest report contains source totals only. Group details will appear when reported.'));return;}
+  const [l,r]=panes(panel,'Official & research','Discovery & trends');
+  Object.entries(groups).forEach(([key,title],index)=>{
+   const g=h.source_groups[key]||{},row=text('div','','mh-group');
+   row.style.setProperty('--fill','var(--'+tone(g.status)+')');
+   row.append(text('b',title),text('em',status(g.status)));
+   const detail=g.status==='not_due'?'No checks due':show(g.checked)+' / '+show(g.planned)+' checked · '+show(g.unavailable)+' unavailable · '+show(g.unchecked)+' unchecked';
+   row.append(text('small',detail+' · Failure streak '+show(g.consecutive_failures)));
+   (index<4?l:r).append(row);
+  });
+  panel.append(text('p','Social trends are due every three hours. The other groups are checked hourly.','mh-foot'));
  }
- const backlog=count(h.pending_records);
- note([healthOffline?'Showing the last loaded report.':'',stale?'Over two hours old. Refresh to check for a newer report.':'', stale||healthOffline||!Number.isFinite(checked)?'Reported coverage: '+label+'.':'','Pending across runs: '+(backlog??'unknown')+'.','KEV additions may overlap with threats.'].filter(Boolean).join(' '));
-}
-setInterval(()=>{if(!document.hidden&&healthSnapshot)renderMonitoring()},60000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&healthSnapshot)renderMonitoring()});
+ function review(h){
+  const d=h.daily_review;
+  if(!d){panel.append(text('p','No daily review has been reported yet.'));return;}
+  const [windowBox,results]=panes(panel,'48-hour review','Reconciliation');
+  pair(windowBox,'Status',status(d.status),d.status==='failed'?'mh-alert':'');
+  pair(windowBox,'From',stamp(d.window_start));pair(windowBox,'Through',stamp(d.window_end));
+  pair(windowBox,'Last completed',stamp(d.last_completed_at));
+  pair(results,'Missed events found',show(d.missed_found));
+  pair(results,'Missed events saved',show(d.missed_saved));
+  pair(results,'KEV entries still missing',show(d.kev_missing),num(d.kev_missing)>0?'mh-alert':'');
+  pair(results,'Formats repaired',show(d.formats_repaired));
+  panel.append(text('p','The review starts on the first available run at or after 03:00 Bahrain time.','mh-foot'));
+ }
+ function historyView(h){
+  const end=ms(h.checked_at),hour=3600000;
+  if(!Number.isFinite(end)){panel.append(text('p','No valid report time available.'));return;}
+  const points=new Map();
+  for(const row of [...arr(h.history_24h),h]){
+   const t=ms(row?.checked_at);
+   if(t>end-24*hour&&t<=end)points.set(t,row);
+  }
+  const times=[...points.keys()].sort((a,b)=>b-a),head=text('div','','mh-historyHead'),choose=text('select','');
+  choose.id='mhRun';choose.setAttribute('aria-label','Inspect a monitoring run in Bahrain time');
+  for(const t of times)choose.add(new Option(fmt.format(t)+(t===end?' · Latest':''),String(t)));
+  choose.value=String(points.has(selected)?selected:end);
+  const plot=text('div','','');plot.id='mhPlot';plot.setAttribute('role','group');plot.setAttribute('aria-label','Hourly source coverage');
+  head.append(text('h4','Source coverage · 24h'),choose);
+  const axis=text('div','','mh-axis');axis.append(text('span',fmt.format(end-24*hour)),text('span',fmt.format(end)));
+  const detail=text('div','');panel.append(head,plot,axis,text('p','Bahrain time · '+times.length+(times.length===1?' observation.':' observations.')+' Select a bar to inspect a check. Gaps indicate missing readings.','mh-muted'),detail);
+  const inspect=()=>{
+   const t=Number(choose.value),row=points.get(t),v=stats(row);
+   plot.replaceChildren();detail.replaceChildren();
+   for(const time of times){
+    const m=stats(points.get(time));if(m.coverage===null)continue;
+    const button=text('button',''),bar=text('i','');
+    button.type='button';button.style.left=96*(1-(end-time)/(24*hour))+'%';
+    button.title=fmt.format(time)+' · '+status(m.state)+' · '+pct(m.coverage);
+    button.setAttribute('aria-label',button.title);button.tabIndex=-1;
+    button.onclick=()=>{choose.value=String(time);choose.onchange()};
+    bar.style.height=m.coverage+'%';bar.style.setProperty('--fill','var(--'+tone(m.state)+')');
+    button.toggleAttribute('data-picked',t===time);button.append(bar);plot.append(button);
+   }
+   const [checks,archive]=panes(detail,'Selected check','Event activity');
+   pair(checks,'Coverage · '+status(v.state),pct(v.coverage));
+   pair(checks,'Checked / planned',show(v.s.checked)+' / '+show(v.s.planned));
+   pair(checks,'Synchronization',pct(v.sync));pair(checks,'Completeness',pct(v.quality));
+   pair(checks,'Consecutive failures',show(row.consecutive_failures));
+   pair(archive,'Archived / from backlog',show(row.newly_archived)+' / '+show(row.recovered_records));
+   pair(archive,'New threats · saved / detected',fraction(row.threats));
+   pair(archive,'KEV · saved / detected',fraction(row.kev));
+   pair(archive,'Pending / over 24h',show(row.pending_records)+' / '+show(row.pending_over_24h));
+   pair(archive,'Delayed alerts',show(row.delayed_alerts));
+  };
+  choose.onchange=()=>{selected=Number(choose.value)===end?null:Number(choose.value);inspect()};inspect();
+ }
+ function draw(){
+  const h=healthSnapshot;panel.replaceChildren();
+  if(h)({overview,sources,history:historyView,review})[view](h);
+ }
+ nav.addEventListener('click',e=>{
+  const button=e.target.closest('button[data-view]');if(!button)return;
+  view=button.dataset.view;
+  for(const b of nav.children)b.setAttribute('aria-pressed',String(b===button));
+  draw();
+ });
+ function tick(){if(!document.hidden&&healthSnapshot)summary(healthSnapshot)}
+ setInterval(tick,60000);document.addEventListener('visibilitychange',tick);
+ return ()=>{summary(healthSnapshot);draw()};
+})();
 async function refresh(){
  requestBrandCatalog();
  if(pending)return;pending=true;el('refresh').disabled=true;el('results').setAttribute('aria-busy','true');
