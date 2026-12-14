@@ -22460,10 +22460,10 @@
       "vendor": "Django",
       "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
       "typical_exposure": "unknown",
-      "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "configuration_required": "non_default_required",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-1qlxkgx",
@@ -22473,7 +22473,7 @@
           "sources": [
             "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/"
           ],
-          "summary": "Django patched a server-side file-write flaw nicknamed Django4Shell. Researchers demonstrated that it can lead to code execution in a lab. The application must accept untrusted raster data through the affected field, and code execution depends on the deployment. This is not a general compromise of all Django sites. Real-world exploitation is not verified.",
+          "summary": "Django patched a server-side file-write issue in specific GeoDjango applications. Researchers demonstrated possible code execution in a lab and a public PoC was reported. That does not establish exploitation in the wild. This is not a general compromise of Django sites.",
           "recommended_action": "1. Update to 5.2.20, 6.0.11 or 6.1.4 or a later fixed release on your branch. 2. Validate raster data before accepting it from untrusted sources. Django warns the patch does not eliminate all server-side request risks from untrusted raster input.",
           "product": "Django applications using GeoDjango raster fields",
           "assessment": {
@@ -22481,10 +22481,10 @@
             "product": "Django applications using GeoDjango raster fields",
             "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
             "typical_exposure": "unknown",
-            "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "configuration_required": "non_default_required",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Django"
             ]
@@ -22493,7 +22493,20 @@
       ],
       "vendors": [
         "Django"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
+          "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
+        ],
+        "notes": "The Django security release limits this to applications using the affected GeoDjango raster functionality. Behaviour within an affected application is not the default of a plain Django installation. Public PoC availability was reported; it does not establish production exploitation. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "typical_exposure",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-ioy63l",
@@ -22530,12 +22543,12 @@
       "first_reported_at": "2026-12-03T22:20:12.181Z",
       "updated_at": "2026-12-03T22:20:12.181Z",
       "vendor": "Apple",
-      "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-o7t4bi",
@@ -22552,12 +22565,12 @@
           "assessment": {
             "vendor": "Apple",
             "product": "Apple iPhone (older iOS versions)",
-            "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Apple"
             ]
@@ -22566,7 +22579,21 @@
       ],
       "vendors": [
         "Apple"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://faq.whatsapp.com/239772381906374/?cms_platform=iphone",
+          "https://support.apple.com/en-us/100100"
+        ],
+        "notes": "WhatsApp directly observed infections on older iPhones and identifies the affected platform as iOS, not WhatsApp. This is a client-device issue, not a publicly listening service. The official notice does not name a CVE, exact affected builds or configuration prerequisites; one repost is not a social trend. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-qc7who",
@@ -22659,7 +22686,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-a27t6x",
@@ -22681,16 +22708,84 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Veeam"
+            ],
+            "affected_components": [
+              {
+                "cve": "CVE-2026-58072",
+                "product": "Veeam Service Provider Console management server",
+                "vendor": "Veeam",
+                "source": "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+              },
+              {
+                "cve": "CVE-2026-58073",
+                "product": "Veeam Service Provider Console agent-facing interface",
+                "vendor": "Veeam",
+                "source": "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+              }
             ]
           }
         }
       ],
       "vendors": [
         "Veeam"
-      ]
+      ],
+      "affected_components": [
+        {
+          "cve": "CVE-2026-58072",
+          "product": "Veeam Service Provider Console management server",
+          "vendor": "Veeam",
+          "source": "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+          "typical_exposure": "unknown",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "social_trend": "unknown",
+          "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+        },
+        {
+          "cve": "CVE-2026-58073",
+          "product": "Veeam Service Provider Console agent-facing interface",
+          "vendor": "Veeam",
+          "source": "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+          "typical_exposure": "unknown",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "social_trend": "unknown",
+          "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+        }
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+          "https://www.veeam.com/kb4893"
+        ],
+        "notes": "Canada's Cyber Centre relays open-source reports of active exploitation for both CVEs; its wording is not first-hand confirmation. Vendor KB4893 confirms the affected console and fixes. The two affected pathways are distinct and the advisory does not establish their usual exposure or default applicability. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "exploitability_status",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-wuzbmw",
@@ -22753,12 +22848,12 @@
       "first_reported_at": "2026-12-03T18:10:31.892Z",
       "updated_at": "2026-12-03T18:10:31.892Z",
       "vendor": "Mitel",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-zcsqso",
@@ -22775,12 +22870,12 @@
           "assessment": {
             "vendor": "Mitel",
             "product": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI)",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Mitel"
             ]
@@ -22789,7 +22884,22 @@
       ],
       "vendors": [
         "Mitel"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/"
+        ],
+        "notes": "Mitel confirms active exploitation of vulnerabilities affecting both named products, but does not identify the affected interface or CVEs. Its advice on untrusted networks describes risk rather than normal exposure. Do not transfer this confirmation to the separate November CVEs. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-yr3h7a",
@@ -22828,11 +22938,11 @@
       "updated_at": "2026-12-03T18:09:27.257Z",
       "vendor": "Samsung",
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-10bcu34",
@@ -22851,11 +22961,11 @@
             "vendor": "Samsung",
             "product": "Samsung Galaxy devices with affected Exynos modem code",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Samsung"
             ]
@@ -22864,7 +22974,23 @@
       ],
       "vendors": [
         "Samsung"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://security.samsungmobile.com/securityUpdate.smsb?year=2026",
+          "https://semiconductor.samsung.com/support/quality-support/product-security-updates/cve-2026-58704/",
+          "https://source.android.com/docs/security/bulletin/pixel/2026/2026-09-01"
+        ],
+        "notes": "Samsung identifies affected Exynos modem chipsets and publishes update guidance. Google's evidence of targeted activity relates to its Pixel scope; the Galaxy-specific record cannot inherit that confirmation. This is client radio firmware, not a public Internet service. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "configuration_required",
+          "exploitability_status",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "cve-group-1bkzzpx",
@@ -22929,13 +23055,13 @@
       "severity": "Critical (9.0, WatchGuard)",
       "first_reported_at": "2026-12-03T17:25:46.166Z",
       "updated_at": "2026-12-03T17:25:46.166Z",
-      "vendor": null,
+      "vendor": "WatchGuard",
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-10oqqfo",
@@ -22950,19 +23076,36 @@
           "recommended_action": "1. Update Windows endpoint protection to 8.00.26.0013 or later, and verify the build has reached managed endpoints.",
           "product": "WatchGuard Endpoint Security for Windows",
           "assessment": {
-            "vendor": null,
+            "vendor": "WatchGuard",
             "product": "WatchGuard Endpoint Security for Windows",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
-            "vendor_candidates": []
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+            "vendor_candidates": [
+              "WatchGuard"
+            ]
           }
         }
       ],
-      "vendors": []
+      "vendors": [],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://psirt.watchguard.com/CVE-2026-138716/",
+          "https://www.watchguard.com/support/release-notes/Cloud/Content/en-US/Endpoint-Security/Endpoint-Security-360-resolved_issues.html"
+        ],
+        "notes": "PSIRT identifies the affected Windows Endpoint Security traffic inspection component, not a Firebox or a public mail server. The endpoint client is not normally an Internet-facing service. The vendor does not establish default inspection-policy scope or observed exploitation. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "configuration_required",
+          "exploitability_status",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-1itosij",
@@ -23225,11 +23368,11 @@
       "updated_at": "2026-12-03T14:38:42.585Z",
       "vendor": "IBM",
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-14a29lk",
@@ -23246,20 +23389,86 @@
             "vendor": "IBM",
             "product": "IBM AIX and PowerVM Virtual I/O Server (VIOS)",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "IBM"
+            ],
+            "affected_components": [
+              {
+                "cve": "CVE-2026-119106",
+                "product": "IBM AIX and PowerVM VIOS NFS client",
+                "vendor": "IBM",
+                "source": "https://www.ibm.com/support/pages/node/7298611",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+              },
+              {
+                "cve": "CVE-2026-121835",
+                "product": "IBM AIX and PowerVM VIOS NIM client",
+                "vendor": "IBM",
+                "source": "https://www.ibm.com/support/pages/node/7298611",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+              }
             ]
           }
         }
       ],
       "vendors": [
         "IBM"
-      ]
+      ],
+      "affected_components": [
+        {
+          "cve": "CVE-2026-119106",
+          "product": "IBM AIX and PowerVM VIOS NFS client",
+          "vendor": "IBM",
+          "source": "https://www.ibm.com/support/pages/node/7298611",
+          "typical_exposure": "usually_internal",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "social_trend": "unknown",
+          "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+        },
+        {
+          "cve": "CVE-2026-121835",
+          "product": "IBM AIX and PowerVM VIOS NIM client",
+          "vendor": "IBM",
+          "source": "https://www.ibm.com/support/pages/node/7298611",
+          "typical_exposure": "usually_internal",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "social_trend": "unknown",
+          "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+        }
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://www.ibm.com/support/pages/node/7298611"
+        ],
+        "notes": "IBM assigns the issues to different product components: the NFS client and the NIM client. These are normally internal file-sharing and systems-management components, not published services. The IBM bulletin does not establish default enablement or observed exploitation. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "configuration_required",
+          "exploitability_status",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-zd26in",
@@ -23326,7 +23535,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-1ny9nht",
@@ -23348,7 +23557,7 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Joomla"
             ]
@@ -23357,7 +23566,23 @@
       ],
       "vendors": [
         "Joomla"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://developer.joomla.org/security-centre/1158-20261201-core-php-object-injection-through-file-cache-guard-handling.html",
+          "https://www.cve.org/CVERecord?id=CVE-2026-133347"
+        ],
+        "notes": "The project's security notice scopes the bug to File cache handling. The CNA score indicates high privileges; do not equate the affected path with the normal public site or infer baseline enablement solely from the File cache handler being selectable. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "exploitability_status",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "cve-group-jngnyw",
@@ -23373,11 +23598,11 @@
       "updated_at": "2026-12-03T13:36:58.142Z",
       "vendor": "Exim",
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internet_facing",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-1f1ypp0",
@@ -23395,20 +23620,88 @@
             "vendor": "Exim",
             "product": "Exim, including Exim bundled with cPanel & WHM and WP Squared",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Exim"
+            ],
+            "affected_components": [
+              {
+                "cve": "CVE-2026-137702",
+                "product": "Exim inbound mail handling",
+                "vendor": "Exim",
+                "source": "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-and-CVE-2026-141382-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+              },
+              {
+                "cve": "CVE-2026-141382",
+                "product": "Exim inbound mail handling (follow-up fix)",
+                "vendor": "Exim",
+                "source": "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-and-CVE-2026-141382-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+              }
             ]
           }
         }
       ],
       "vendors": [
         "Exim"
-      ]
+      ],
+      "affected_components": [
+        {
+          "cve": "CVE-2026-137702",
+          "product": "Exim inbound mail handling",
+          "vendor": "Exim",
+          "source": "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-and-CVE-2026-141382-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding",
+          "typical_exposure": "usually_internet_facing",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "social_trend": "unknown",
+          "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+        },
+        {
+          "cve": "CVE-2026-141382",
+          "product": "Exim inbound mail handling (follow-up fix)",
+          "vendor": "Exim",
+          "source": "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-and-CVE-2026-141382-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding",
+          "typical_exposure": "usually_internet_facing",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "social_trend": "unknown",
+          "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+        }
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-and-CVE-2026-141382-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding",
+          "https://exim.org/static/doc/security/EXIM-Security-2026-11-19.1/EXIM-Security-2026-11-19.1.txt",
+          "https://security-tracker.debian.org/tracker/CVE-2026-141382"
+        ],
+        "notes": "Both CVEs affect ordinary inbound mail handling on Exim servers; this interface is normally Internet-facing on public mail gateways. Configuration prerequisites are not proven across implementations. Upstream 4.100.3 and cpanel-exim 4.100.2-2 are distinct release lines. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "configuration_required",
+          "exploitability_status",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-qolkji",
@@ -23444,12 +23737,12 @@
       "first_reported_at": "2026-12-03T13:14:34.632Z",
       "updated_at": "2026-12-03T13:14:34.632Z",
       "vendor": "Zammad",
-      "exploitability_status": "confirmed_in_the_wild",
+      "exploitability_status": "unknown",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-nfs61x",
@@ -23465,12 +23758,12 @@
           "assessment": {
             "vendor": "Zammad",
             "product": "Self-hosted Zammad",
-            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_status": "unknown",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Zammad"
             ]
@@ -23479,7 +23772,22 @@
       ],
       "vendors": [
         "Zammad"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://zammad.com/en/product/releases/7-3-1"
+        ],
+        "notes": "Zammad confirms the December realtime-session issue and fixes. It does not report exploitation of this issue. The previous confirmed tag contradicted the December report and is not supported by the separate September incident. No documented normal Internet placement or installation default for this exact path was established. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "exploitability_status",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-dswacm",
@@ -23791,7 +24099,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-160menv",
@@ -23813,7 +24121,7 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Microsoft"
             ]
@@ -23822,7 +24130,23 @@
       ],
       "vendors": [
         "Microsoft"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85818",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-85818"
+        ],
+        "notes": "Microsoft CNA and NVD establish the Schannel spoofing vulnerability. The archived claim about a particular lab demonstration and certificate-enrollment setup remains uncorroborated by an accessible primary report, so no demonstration or general deployment-default claim was inferred. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "exploitability_status",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "cve-2026-119987",
@@ -23836,12 +24160,12 @@
       "first_reported_at": "2026-12-03T07:08:58.405Z",
       "updated_at": "2026-12-03T07:08:58.405Z",
       "vendor": "Microsoft",
-      "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-03-ijjrif",
@@ -23851,18 +24175,18 @@
           "sources": [
             "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987"
           ],
-          "summary": "A Fortra researcher demonstrated that an attacker who already has low-privilege local access can gain SYSTEM privileges on an unpatched Windows host. This is a known flaw with a patch, not a new vulnerability or a remote entry point. The lab demonstration does not establish exploitation in the wild.",
+          "summary": "Public reporting documents a lab demonstration for an already patched local Windows privilege-escalation issue. This does not establish exploitation in the wild or make the issue a remote entry point.",
           "recommended_action": "1. Install the applicable Microsoft security update or a newer cumulative update. Verify the installed build against Microsoft’s advisory rather than relying on the Windows version label alone.",
           "product": "Microsoft Windows 10, Windows 11 and Windows Server",
           "assessment": {
             "vendor": "Microsoft",
             "product": "Microsoft Windows 10, Windows 11 and Windows Server",
-            "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "Microsoft"
             ]
@@ -23871,7 +24195,21 @@
       ],
       "vendors": [
         "Microsoft"
-      ]
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987",
+          "https://www.ccn-cert.cni.es/es/seguridad-al-dia/vulnerabilidades/view/70046.html",
+          "https://securityonline.info/cve-2026-119987-windows-installservice-privilege-escalation/"
+        ],
+        "notes": "Microsoft CNA and CCN-CERT establish a local privilege-escalation issue, not an inbound Internet service. Contemporary reporting documented a public lab PoC; this is not field exploitation. An affected build alone does not establish all default-install conditions. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "configuration_required",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-65808d",
@@ -24227,13 +24565,13 @@
       "severity": "Critical (CVSS 9.5, TianoCore)",
       "first_reported_at": "2026-12-02T22:26:35.915Z",
       "updated_at": "2026-12-02T22:26:35.915Z",
-      "vendor": null,
-      "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
-      "configuration_required": "unknown",
+      "vendor": "TianoCore",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "typical_exposure": "usually_internal",
+      "configuration_required": "non_default_required",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-02-1pk48c4",
@@ -24248,19 +24586,35 @@
           "recommended_action": "1. Check the hardware or virtualization vendor for a fixed firmware build and apply it where available. 2. Until patched, isolate provisioning networks and disable network boot where it is not needed.",
           "product": "TianoCore EDK II and downstream firmware that uses its vulnerable network-boot driver",
           "assessment": {
-            "vendor": null,
+            "vendor": "TianoCore",
             "product": "TianoCore EDK II and downstream firmware that uses its vulnerable network-boot driver",
-            "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
-            "configuration_required": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "typical_exposure": "usually_internal",
+            "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
-            "vendor_candidates": []
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+            "vendor_candidates": [
+              "TianoCore"
+            ]
           }
         }
       ],
-      "vendors": []
+      "vendors": [],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m",
+          "https://www.anthropic.com/research/server-firmware-vulnerability",
+          "https://enterprise-support.nvidia.com/s/article/cve-2026-97631-uefi-pxe-network-boot-vulnerability"
+        ],
+        "notes": "The vendor and researcher establish a lab demonstration in the affected PXE network-boot path. Network boot must be in use and is normally confined to provisioning networks; firmware defaults vary by OEM. No production exploitation is established. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-lwhww9",
@@ -24475,7 +24829,7 @@
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": null,
+      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
       "events": [
         {
           "id": "evt-2026-12-02-1xipyf4",
@@ -24497,16 +24851,108 @@
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null,
+            "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
             "vendor_candidates": [
               "HPE Aruba Networking"
+            ],
+            "affected_components": [
+              {
+                "cve": "CVE-2026-137285",
+                "product": "HPE Aruba Central On-Premises administrative access",
+                "vendor": "HPE Aruba Networking",
+                "source": "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+                "typical_exposure": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+              },
+              {
+                "cve": "CVE-2026-137304",
+                "product": "HPE Aruba Central On-Premises",
+                "vendor": "HPE Aruba Networking",
+                "source": "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+              },
+              {
+                "cve": "CVE-2026-95799",
+                "product": "HPE Aruba Central On-Premises",
+                "vendor": "HPE Aruba Networking",
+                "source": "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+              }
             ]
           }
         }
       ],
       "vendors": [
         "HPE Aruba Networking"
-      ]
+      ],
+      "affected_components": [
+        {
+          "cve": "CVE-2026-137285",
+          "product": "HPE Aruba Central On-Premises administrative access",
+          "vendor": "HPE Aruba Networking",
+          "source": "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+          "typical_exposure": "usually_internal",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "social_trend": "unknown",
+          "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+        },
+        {
+          "cve": "CVE-2026-137304",
+          "product": "HPE Aruba Central On-Premises",
+          "vendor": "HPE Aruba Networking",
+          "source": "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+          "typical_exposure": "unknown",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "social_trend": "unknown",
+          "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+        },
+        {
+          "cve": "CVE-2026-95799",
+          "product": "HPE Aruba Central On-Premises",
+          "vendor": "HPE Aruba Networking",
+          "source": "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+          "typical_exposure": "unknown",
+          "configuration_required": "unknown",
+          "exploitability_status": "unknown",
+          "public_exploit_status": "unknown",
+          "social_trend": "unknown",
+          "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+        }
+      ],
+      "research_review": {
+        "status": "reviewed_with_gaps",
+        "reviewed_at": "2026-12-14T07:19:08.573Z",
+        "sources": [
+          "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+          "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72339"
+        ],
+        "notes": "HPE's multi-CVE advisory covers distinct interfaces. The on-premises administrative interface is normally internal for the specifically identified appliance-access CVE; no single exposure/default value can be inherited across the full group. No comparable timestamped social measurement established for the original report window.",
+        "field_gaps": [
+          "typical_exposure",
+          "configuration_required",
+          "exploitability_status",
+          "public_exploit_status",
+          "social_trend"
+        ]
+      }
     },
     {
       "id": "news-qqe2yg",
@@ -64280,8 +64726,8 @@
     "status": "in_progress",
     "baseline_records": 1765,
     "baseline_through": "2026-12-13",
-    "reviewed_records": 102,
-    "last_batch_at": "2026-12-14T03:13:25.989Z",
+    "reviewed_records": 116,
+    "last_batch_at": "2026-12-14T07:19:08.573Z",
     "method": "Individual public-source re-research. Unsupported fields stay unknown. News has no vulnerability filters."
   },
   "live_sync": {
