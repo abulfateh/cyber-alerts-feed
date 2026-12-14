@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-14T17:32:03.041Z",
+    "last_included_at": "2026-12-14T19:32:56.648Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,138 @@
     }
   },
   "counts": {
-    "records": 1789,
-    "vulnerability": 456,
+    "records": 1790,
+    "vulnerability": 457,
     "news": 1333,
-    "updates": 1964
+    "updates": 1965
   },
   "items": [
+    {
+      "id": "cve-2026-140097",
+      "type": "vulnerability",
+      "title": "Vite and Vite Plus development servers — Exploitation Update",
+      "product": "Vite and Vite Plus development servers",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "severity": "Critical (vendor)",
+      "first_reported_at": "2026-12-14T19:32:56.648Z",
+      "updated_at": "2026-12-14T19:32:56.648Z",
+      "vendor": "Vite",
+      "exploitability_status": "confirmed_in_the_wild",
+      "typical_exposure": "usually_internal",
+      "configuration_required": "non_default_required",
+      "public_exploit_status": "public_poc",
+      "social_trend": "unknown",
+      "social_trend_checked_at": "2026-12-14T19:32:56.648Z",
+      "social_trend_evidence": {
+        "window_utc": "2026-12-14 through 2026-12-14T19:32:56.648Z",
+        "sources": [
+          "https://cybersecuritytracker.ai/"
+        ],
+        "notes": "Exact CVE searches found recurring coverage, but did not establish comparable independent discussion counts or growth."
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://vite.dev/config/server-options.html"
+        ],
+        "notes": "Development server listens locally by default, not intended as a public production interface.",
+        "reviewed_at": "2026-12-14T19:32:56.648Z"
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.cve.org/CVERecord?id=CVE-2026-140097"
+        ],
+        "notes": "Vendor identifies explicit network exposure as a prerequisite.",
+        "reviewed_at": "2026-12-14T19:32:56.648Z"
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-140097-lupovis-campaign-2026-12-14",
+          "type": "Exploitation Update",
+          "reported_at": "2026-12-14T19:32:56.648Z",
+          "title": "Vite and Vite Plus development servers — Exploitation Update",
+          "product": "Vite and Vite Plus development servers",
+          "summary": "Lupovis reported on 14 December that it observed new variants of credential-stealing malware on 12 December in attacks against vulnerable Vite development servers reachable from the internet. Developer and infrastructure credentials were among the targets; the research does not establish a specific targeted industry. Unit 42 previously confirmed in-the-wild exploitation. Affected development servers require explicit network exposure; this is not enabled by default. CISA added the flaw on 11 December with a 14 December federal deadline.",
+          "recommended_action": "Upgrade Vite to 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6, or a later fixed release on the applicable branch; upgrade Vite Plus to 1.5.1 or later. Restrict development server access. For exposed systems, investigate for compromise; revoke exposed sessions and rotate potentially compromised credentials.",
+          "sources": [
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "https://www.cve.org/CVERecord?id=CVE-2026-140097",
+            "https://github.com/vitejs/vite/releases",
+            "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt"
+          ],
+          "timeline": [
+            "Vendor advisory: 10 November 2026",
+            "CISA KEV inclusion: 11 December 2026",
+            "New campaign activity observed: 12 December 2026",
+            "Lupovis findings reported: 14 December 2026"
+          ],
+          "relevant_audience": "Organizations — development, platform engineering and incident response teams",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            ],
+            "checked_at": "2026-12-14T19:32:56.648Z",
+            "reason": "The observed scope is development infrastructure; no attributable industry selection was established."
+          },
+          "assessment": {
+            "vendor": "Vite",
+            "product": "Vite and Vite Plus development servers",
+            "exploitability_status": "confirmed_in_the_wild",
+            "typical_exposure": "usually_internal",
+            "configuration_required": "non_default_required",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-14T19:32:56.648Z",
+            "social_trend_evidence": {
+              "window_utc": "2026-12-14 through 2026-12-14T19:32:56.648Z",
+              "sources": [
+                "https://cybersecuritytracker.ai/"
+              ],
+              "notes": "Exact CVE searches found recurring coverage, but did not establish comparable independent discussion counts or growth."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://vite.dev/config/server-options.html"
+              ],
+              "notes": "Development server listens locally by default, not intended as a public production interface.",
+              "reviewed_at": "2026-12-14T19:32:56.648Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-140097"
+              ],
+              "notes": "Vendor identifies explicit network exposure as a prerequisite.",
+              "reviewed_at": "2026-12-14T19:32:56.648Z"
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-140097",
+              "status": "listed",
+              "date_added": "2026-12-11",
+              "original_due_date": "2026-12-14",
+              "due_date": "2026-12-14",
+              "current_due_date": "2026-12-14",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Follow vendor mitigation and applicable CISA remediation and forensic triage guidance; discontinue use if mitigations are unavailable.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-14T19:32:56.648Z"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Exploitation Update\n\n*Product:* Vite and Vite Plus development servers\n*Severity:* Critical (vendor)\n*CVE:* CVE-2026-140097\n*Affected versions:* Vite 8.3.0–8.3.6, 8.2.0–8.2.4, 8.0.0–8.1.6, 7.0.0–7.3.7, and 4.0.0–6.4.5; Vite Plus through 1.5.0.\n*Affected component / scope:* Network-reachable development servers\n\n📅 *Timeline*\n- Vendor advisory: 10 November 2026\n- CISA KEV inclusion: 11 December 2026\n- New campaign activity observed: 12 December 2026\n- Lupovis findings reported: 14 December 2026\n\n🎯 *Relevant audience:* Organizations — development, platform engineering and incident response teams\n\n📝 *Summary*\nLupovis reported on 14 December that it observed new variants of credential-stealing malware on 12 December in attacks against vulnerable Vite development servers reachable from the internet. Developer and infrastructure credentials were among the targets; the research does not establish a specific targeted industry. Unit 42 previously confirmed in-the-wild exploitation. Affected development servers require explicit network exposure; this is not enabled by default. CISA added the flaw on 11 December with a 14 December federal deadline.\n\n✅ *Required action*\n1. Upgrade Vite to 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6, or a later fixed release on the applicable branch; upgrade Vite Plus to 1.5.1 or later. Restrict development server access. For exposed systems, investigate for compromise; revoke exposed sessions and rotate potentially compromised credentials.\n\n🔗 *Sources*\nCISA Known Exploited Vulnerabilities Catalog:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\n\nCVE record and vendor releases:\nhttps://www.cve.org/CVERecord?id=CVE-2026-140097\nhttps://github.com/vitejs/vite/releases",
+            "website": "Title: Credential theft in attacks on vulnerable Vite development servers\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Exploitation of vulnerable development infrastructure\nTLP: CLEAR\nCVE: CVE-2026-140097\n\nOverview: Lupovis reported on 14 December that it observed new variants of credential-stealing malware on 12 December in attacks against vulnerable Vite development servers reachable from the internet. Developer and infrastructure credentials were among the targets; the research does not establish a specific targeted industry. Unit 42 previously confirmed in-the-wild exploitation. Affected development servers require explicit network exposure; this is not enabled by default. CISA added the flaw on 11 December with a 14 December federal deadline.\n\nAffected Technologies: Vite 8.3.0–8.3.6, 8.2.0–8.2.4, 8.0.0–8.1.6, 7.0.0–7.3.7, and 4.0.0–6.4.5; Vite Plus through 1.5.0.\n\nMitigation and Immediate Actions:\n1. Upgrade Vite to 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6, or a later fixed release on the applicable branch; upgrade Vite Plus to 1.5.1 or later. Restrict development server access. For exposed systems, investigate for compromise; revoke exposed sessions and rotate potentially compromised credentials.\n\nReferences:\nCISA Known Exploited Vulnerabilities Catalog:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\n\nCVE record and vendor releases:\nhttps://www.cve.org/CVERecord?id=CVE-2026-140097\nhttps://github.com/vitejs/vite/releases"
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-athene-dec14-2026-personal-information",
       "type": "news",
@@ -65811,26 +65937,157 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-14T17:32:03.041Z"
+    "last_verified_event_at": "2026-12-14T19:32:56.648Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-14T17:32:03.041Z",
+    "checked_at": "2026-12-14T19:32:56.648Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
-      "planned": 5,
-      "checked": 3,
-      "unavailable": 2,
+      "planned": 26,
+      "checked": 15,
+      "unavailable": 11,
       "unchecked": 0
     },
     "threats": {
-      "detected": 0,
-      "saved": 0
+      "detected": 1,
+      "saved": 1
     },
     "kev": {
       "detected": 0,
       "saved": 0
     },
-    "pending_records": 1
+    "pending_records": 1,
+    "health_version": 2,
+    "source_groups": {
+      "kev": {
+        "status": "complete",
+        "planned": 1,
+        "checked": 1,
+        "unavailable": 0,
+        "unchecked": 0,
+        "consecutive_failures": 0
+      },
+      "national_advisories": {
+        "status": "partial",
+        "planned": 4,
+        "checked": 3,
+        "unavailable": 1,
+        "unchecked": 0,
+        "consecutive_failures": null
+      },
+      "vendors": {
+        "status": "partial",
+        "planned": 5,
+        "checked": 2,
+        "unavailable": 3,
+        "unchecked": 0,
+        "consecutive_failures": null
+      },
+      "threat_intelligence": {
+        "status": "partial",
+        "planned": 3,
+        "checked": 1,
+        "unavailable": 2,
+        "unchecked": 0,
+        "consecutive_failures": null
+      },
+      "security_news": {
+        "status": "partial",
+        "planned": 3,
+        "checked": 1,
+        "unavailable": 2,
+        "unchecked": 0,
+        "consecutive_failures": null
+      },
+      "ransomware_breaches": {
+        "status": "failed",
+        "planned": 2,
+        "checked": 0,
+        "unavailable": 2,
+        "unchecked": 0,
+        "consecutive_failures": null
+      },
+      "consumer": {
+        "status": "complete",
+        "planned": 7,
+        "checked": 7,
+        "unavailable": 0,
+        "unchecked": 0,
+        "consecutive_failures": 0
+      },
+      "social_trends": {
+        "status": "failed",
+        "planned": 1,
+        "checked": 0,
+        "unavailable": 1,
+        "unchecked": 0,
+        "consecutive_failures": null
+      }
+    },
+    "coverage_pct": 57.7,
+    "consecutive_failures": null,
+    "newly_archived": 1,
+    "recovered_records": 0,
+    "delayed_alerts": 0,
+    "oldest_pending_at": "2026-12-14T10:31:55.031Z",
+    "pending_over_24h": 0,
+    "pending_reasons": {
+      "evidence": 1,
+      "identity": 0,
+      "sync": 0,
+      "other": 0
+    },
+    "synchronization": {
+      "expected": 2,
+      "present": 1,
+      "pct": 50
+    },
+    "completeness": {
+      "events": 31,
+      "chat": 8,
+      "website": 3,
+      "complete": 3,
+      "pct": 9.7
+    },
+    "daily_review": {
+      "status": "not_due",
+      "window_start": null,
+      "window_end": null,
+      "last_completed_at": null,
+      "missed_found": null,
+      "missed_saved": null,
+      "kev_missing": null,
+      "formats_repaired": null
+    },
+    "history_24h": [
+      {
+        "checked_at": "2026-12-14T17:32:03.041Z",
+        "coverage_status": "partial",
+        "coverage_pct": null,
+        "sources": {
+          "planned": 5,
+          "checked": 3,
+          "unavailable": 2,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 0,
+          "saved": 0
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": null,
+        "recovered_records": null,
+        "delayed_alerts": null,
+        "pending_records": 1,
+        "pending_over_24h": null,
+        "consecutive_failures": null,
+        "synchronization": null,
+        "completeness": null
+      }
+    ]
   }
 }
