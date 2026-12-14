@@ -493,12 +493,21 @@ html:not(.with-labels) .repeated-scope{display:none}
 html:not(.with-labels) .list-assessment .signal-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;max-width:336px}
 html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;min-width:0}
 .list-assessment .signal-info .kev-body{width:100%;padding:4px 0 0;margin:0;overflow-wrap:anywhere;min-width:0}
-.list-assessment button.kev-window{background:var(--surface-soft);color:var(--alert);border:0;border-radius:8px;min-height:36px;margin:5px 0 0;padding:5px 10px;max-width:100%;font-size:.8rem;font-weight:650;overflow-wrap:anywhere}
+.kev-meta{display:flex;align-items:center;gap:5px 9px;flex-wrap:wrap;font:550 .78rem/1.45 system-ui;letter-spacing:0;color:var(--secondary);font-variant-numeric:tabular-nums}
+.row-btn>.kev-meta,.dispatch button>.kev-meta{margin-top:6px}
+.kev-meta .kev-tag{color:var(--alert);font-size:.75rem;letter-spacing:.02em}
+.kev-meta .kev-duration,.leading-copy .kev-meta .kev-duration{padding:0;color:inherit;background:none;font-weight:600}
+.kev-meta .kev-due{display:inline-flex;align-items:center;gap:8px;font-weight:650}
+.kev-meta .kev-due:before{content:'';border-left:1px solid currentColor;height:12px;opacity:.38}
+.leading-copy .kev-meta,.leading-copy .kev-meta .kev-due{color:#f2f6ff}
+.leading-copy .kev>summary{gap:8px;padding:6px 0}
+.leading-copy .kev-meta .kev-duration{background:#ffffff17;border-radius:6px;padding:3px 7px}
+.kev-meta .kev-earliest{font-size:.74rem}
 @media(min-width:601px) and (max-width:1040px){#filtersPanel .archive-extra-search{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:365px){html:not(.with-labels) .signal-symbol{transform:scale(.87)}}
 #archiveSectorHint{display:block;margin-top:4px;font-size:.8rem}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.14.025">
+<meta name="cyber-alerts-release" content="2026.12.14.026">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -691,6 +700,24 @@ function relativeDue(due,today){
  if(!n)return 'Due today';
  return Math.abs(n)+(Math.abs(n)===1?' day':' days')+(n>0?' left':' past due');
 }
+function kevWindow(hits){
+ const periods=[...new Set(hits.map(x=>x.days))].sort((a,b)=>a-b);
+ return periods.map(n=>n===null?'Window unknown':n===0?'Same day':n+(n===1?' day':' days')+' allowed').join(' / ');
+}
+function showWindow(parent,hits,ids,lead=false){
+ if(!hits.length)return;
+ const group=text('span','','kev-meta');
+ if(!lead)group.append(text('strong','CISA KEV'+(ids.length>1?' '+hits.length+'/'+ids.length:''),'kev-tag'));
+ group.append(text('span',kevWindow(hits),'kev-duration'));
+ const due=[...new Set(hits.map(h=>h.due).filter(Number.isFinite))].sort((a,b)=>a-b);
+ if(due.length){
+  const timer=text('span',relativeDue(due[0],dayNumber(kevClock.format(Date.now()))),'kev-due');
+  timer.dataset.day=due[0];
+  if(due.length>1)group.append(text('span','Earliest deadline','kev-earliest'));
+  group.append(timer);
+ }
+ parent.append(group);
+}
 function kevBlock(record,full=false){
  const {ids,hits,status}=kevStatus(record);
  const box=text(full?'section':'details','','kev '+status);
@@ -698,10 +725,8 @@ function kevBlock(record,full=false){
  const amount=hits.length>1||ids.length>1?' '+hits.length+'/'+ids.length:'';
  const state=hits.length?'KEV'+amount:status==='absent'?'KEV · Not listed':!ids.length?'KEV · No CVE':'KEV · Unknown';
  heading.append(icon('kev'),text('strong','CISA '+state));
- const periods=[...new Set(hits.map(x=>x.days))];
  if(hits.length){
-  const duration=periods.length>1?'Varies':periods[0]===null?'Unknown':periods[0]===0?'Same day':periods[0]+(periods[0]===1?' day':' days');
-  heading.append(text('span',duration,'kev-duration'));
+  showWindow(heading,hits,ids,true);
   heading.title='CISA action window from catalog entry to due date';
  }
  box.append(heading);
@@ -1312,8 +1337,7 @@ function listAssessment(record,[entry,scope]){
  block.addEventListener('keydown',e=>{if(e.key==='Escape'&&activeButton){e.preventDefault();activeButton.focus();close();}});
  const details=kevBlock(record),{status,hits,ids}=kevStatus(record);
  const listed=hits.length>0,absent=status==='absent';
- const duration=details.querySelector('.kev-duration')?.textContent;
- const value=listed?(ids.length>1?hits.length+'/'+ids.length+' listed':'Listed')+' · '+duration:absent?'Not listed':ids.length?'Unknown':'No CVE';
+ const value=listed?(ids.length>1?hits.length+'/'+ids.length+' listed':'Listed'):absent?'Not listed':ids.length?'Unknown':'No CVE';
  const shield=text('button','','signal tone-'+(listed?'confirmed':absent?'info':'unknown'));
  shield.type='button';shield.title='CISA KEV · '+value;
  shield.setAttribute('aria-label','CISA KEV: '+value);shield.setAttribute('aria-expanded','false');shield.setAttribute('aria-controls',info.id);
@@ -1329,12 +1353,6 @@ function listAssessment(record,[entry,scope]){
  };
  shield.onclick=toggle;
  block.append(vendor,strip);
- if(listed){
-  const windowLabel=text('button','CISA KEV · '+(ids.length>1?hits.length+'/'+ids.length+' listed · ':'')+(duration==='Varies'?'Windows vary':duration==='Unknown'?'Window unknown':duration==='Same day'?'Same day':duration+' allowed'),'kev-window');
-  windowLabel.type='button';windowLabel.setAttribute('aria-controls',info.id);
-  windowLabel.onclick=()=>{shield.focus({preventScroll:true});toggle();};
-  block.append(windowLabel);
- }
  block.append(info);
  if(reportNote(record,entry))block.append(text('p','Exploitation unconfirmed','report-note'));
  if(scope){
@@ -1606,6 +1624,7 @@ function row(r,filters){
  b.append(identity);
  if(arr(r.cves).length)header.prepend(text('span',r.cves.join(' · '),'row-cve'));
  b.append(header);
+ if(isVuln){const {hits,ids}=kevStatus(r);showWindow(header,hits,ids);}
  b.addEventListener('click',()=>{reopenHistory=false;selection=key;reading=true;renderReader(true);saveWorkspace();});
  node.append(b);
  if(isVuln)node.append(listAssessment(r,classification));
@@ -1702,6 +1721,7 @@ function dispatches(where,items,kind){
   const b=briefingAction(listTitle(r),r);
   const extra=arr(r.cves).map(clean).filter(Boolean).join(' · ');
   if(extra)b.append(text('small',extra));
+  if(kind==='vulnerability'){const {hits,ids}=kevStatus(r);showWindow(b,hits,ids);}
   const time=text('time',Number.isFinite(latestTime(r))?shortDate.format(latestTime(r)):'Date unknown');
   if(Number.isFinite(latestTime(r)))time.dateTime=new Date(latestTime(r)).toISOString();
   line.append(mark,b,time);
