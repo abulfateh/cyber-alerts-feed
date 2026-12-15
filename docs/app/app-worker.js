@@ -10,7 +10,15 @@ self.addEventListener('push', e=>{
  const title=String(p?.title||'Cyber Alerts').slice(0,100);
  const body=String(p?.body||'Open Cyber Alerts to check for updates.').slice(0,180);
  const tag=String(p?.tag||'cyber-alerts').slice(0,170),id=eventId(tag);
- const shown=self.registration.showNotification(title,{body,tag,data:{eventId:id},icon:new URL('radar-192.png',self.registration.scope).href,badge:new URL('radar-badge.png',self.registration.scope).href});
+ const shown=(async()=>{
+  let message=body;
+  if(id)try{
+   const cache=await caches.open('cyber-alerts-language-v1');
+   const titles=await cache.match(new URL('./push-ar.json',self.registration.scope).href);
+   const local=titles&&(await titles.json())[id];
+   if(typeof local==='string'&&local)message=local.slice(0,180);
+  }catch{}
+  return self.registration.showNotification(title,{body:message,tag,data:{eventId:id},icon:new URL('ca06-192.png',self.registration.scope).href,badge:new URL('ca06-badge.png',self.registration.scope).href});})();
  e.waitUntil(Promise.all([shown,id&&windows().then(tabs=>{
   for(const t of tabs)t.postMessage({type:'cyber-feed-changed',id});
  }).catch(()=>{})]));
@@ -27,7 +35,7 @@ function sendRoute(client,id){
 self.addEventListener('notificationclick', e=>{
  const id=eventId(e.notification.data?.eventId)||eventId(e.notification.tag);
  const url=new URL('index.html',self.registration.scope);
- url.searchParams.set('release','2026.12.15.007');
+ url.searchParams.set('release','2026.12.15.008');
  if(id)url.hash='event='+id;
  else if(e.notification.tag==='cyber-alerts-test')url.hash='notifications';
  e.notification.close();
