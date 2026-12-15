@@ -72423,7 +72423,7 @@
     "last_verified_event_at": "2026-12-15T02:34:55.168Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-15T04:35:53.320Z",
+    "checked_at": "2026-12-15T06:33:32.491Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -72444,67 +72444,67 @@
     "health_version": 2,
     "source_groups": {
       "national_advisories": {
-        "status": "partial",
         "planned": 4,
         "checked": 2,
         "unavailable": 2,
         "unchecked": 0,
+        "status": "partial",
         "consecutive_failures": null
       },
       "vendors": {
-        "status": "partial",
         "planned": 5,
         "checked": 3,
         "unavailable": 2,
         "unchecked": 0,
+        "status": "partial",
         "consecutive_failures": null
       },
       "threat_intelligence": {
-        "status": "partial",
         "planned": 3,
         "checked": 2,
         "unavailable": 1,
         "unchecked": 0,
+        "status": "partial",
         "consecutive_failures": null
       },
       "security_news": {
-        "status": "complete",
         "planned": 3,
         "checked": 3,
         "unavailable": 0,
         "unchecked": 0,
+        "status": "complete",
         "consecutive_failures": 0
       },
       "ransomware_breaches": {
-        "status": "failed",
         "planned": 2,
         "checked": 0,
         "unavailable": 2,
         "unchecked": 0,
+        "status": "failed",
         "consecutive_failures": null
       },
       "consumer": {
-        "status": "failed",
         "planned": 7,
         "checked": 0,
         "unavailable": 7,
         "unchecked": 0,
+        "status": "failed",
         "consecutive_failures": null
       },
       "social_trends": {
-        "status": "failed",
         "planned": 1,
         "checked": 0,
         "unavailable": 1,
         "unchecked": 0,
+        "status": "failed",
         "consecutive_failures": null
       },
       "kev": {
-        "status": "complete",
         "planned": 1,
         "checked": 1,
         "unavailable": 0,
         "unchecked": 0,
+        "status": "complete",
         "consecutive_failures": 0
       }
     },
@@ -72527,11 +72527,11 @@
       "pct": 0
     },
     "completeness": {
-      "events": 26,
+      "events": 24,
       "chat": 19,
       "website": 15,
-      "complete": 15,
-      "pct": 57.7
+      "complete": null,
+      "pct": null
     },
     "daily_review": {
       "status": "partial",
@@ -72791,6 +72791,43 @@
           "website": 15,
           "complete": 15,
           "pct": 51.7
+        }
+      },
+      {
+        "checked_at": "2026-12-15T04:35:53.320Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 0,
+          "saved": 0
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 0,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 1,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 0,
+          "pct": 0
+        },
+        "completeness": {
+          "events": 26,
+          "chat": 19,
+          "website": 15,
+          "complete": 15,
+          "pct": 57.7
         }
       }
     ]
