@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-15T10:34:29.975Z",
+    "last_included_at": "2026-12-15T11:34:36.788Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -19,7 +19,7 @@
     "records": 1806,
     "vulnerability": 459,
     "news": 1347,
-    "updates": 1985
+    "updates": 1987
   },
   "items": [
     {
@@ -3379,14 +3379,14 @@
     {
       "id": "cve-2026-142748",
       "type": "vulnerability",
-      "title": "NemesIIS exploitation, recovery guidance and US government targeting",
+      "title": "ESET reports self-spreading malware exploiting the NemesIIS vulnerability",
       "product": "Microsoft IIS running classic ASP.NET on .NET Framework",
       "cves": [
         "CVE-2026-142748"
       ],
       "severity": "Critical (CVSS 9.8)",
       "first_reported_at": "2026-12-09T18:32:08.065Z",
-      "updated_at": "2026-12-14T22:33:29.247Z",
+      "updated_at": "2026-12-15T11:34:36.788Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "usually_internet_facing",
@@ -4054,6 +4054,78 @@
           "cves": [
             "CVE-2026-142748"
           ]
+        },
+        {
+          "id": "evt-live-cve-2026-142748-eset-worm-2026-12-14",
+          "type": "Exploitation Update",
+          "reported_at": "2026-12-15T11:34:36.788Z",
+          "title": "ESET reports self-spreading malware exploiting the NemesIIS vulnerability",
+          "product": "Microsoft IIS running classic ASP.NET on .NET Framework",
+          "summary": "ESET identified self-spreading malware exploiting CVE-2026-142748 on exposed IIS servers running affected ASP.NET applications. This is a distinct development from the previously reported government-targeting and ransomware activity. ESET's disclosure does not establish a confirmed victim count, a targeted industry, or a link to those campaigns. Installing the Microsoft update closes the vulnerable path but does not remove an existing compromise.",
+          "recommended_action": "1. Install the applicable Microsoft security updates. Investigate previously exposed affected servers for compromise even if they are now patched, and use Microsoft's recovery guidance if compromise is suspected.",
+          "sources": [
+            "https://x.com/ESETresearch/status/2132531261348487376",
+            "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+          ],
+          "timeline": [
+            "Microsoft patch released: 8 December 2026",
+            "CISA KEV inclusion: 9 December 2026",
+            "ESET research disclosure: 14 December 2026",
+            "Report recorded: 2026-12-15 11:34 UTC"
+          ],
+          "relevant_audience": "Organizations — administrators and incident responders responsible for IIS servers running classic ASP.NET",
+          "affected_technologies": [
+            "Microsoft IIS running classic ASP.NET on .NET Framework"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://x.com/ESETresearch/status/2132531261348487376"
+            ],
+            "checked_at": "2026-12-15T11:34:36.788Z",
+            "reason": "Independent sector discovery and the research disclosure did not establish deliberate industry targeting for this worm. Prior government targeting relates to another campaign."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Exploitation Update\n\n*Product:* Microsoft IIS running classic ASP.NET on .NET Framework\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-142748\n*Affected component / scope:* Microsoft IIS running classic ASP.NET on .NET Framework\n\n📅 *Timeline*\n- Microsoft patch released: 8 December 2026\n- CISA KEV inclusion: 9 December 2026\n- ESET research disclosure: 14 December 2026\n- Report recorded: 2026-12-15 11:34 UTC\n\n🎯 *Relevant audience:* Organizations — administrators and incident responders responsible for IIS servers running classic ASP.NET\n\n📝 *Summary*\nESET identified self-spreading malware exploiting CVE-2026-142748 on exposed IIS servers running affected ASP.NET applications. This is a distinct development from the previously reported government-targeting and ransomware activity. ESET's disclosure does not establish a confirmed victim count, a targeted industry, or a link to those campaigns. Installing the Microsoft update closes the vulnerable path but does not remove an existing compromise.\n\n✅ *Required action*\n1. Install the applicable Microsoft security updates. Investigate previously exposed affected servers for compromise even if they are now patched, and use Microsoft's recovery guidance if compromise is suspected.\n\n🔗 *Sources*\nESET Research initial disclosure:\nhttps://x.com/ESETresearch/status/2132531261348487376\n\nMicrosoft guidance for affected IIS and ASP.NET servers:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+            "website": "Title: ESET reports self-spreading malware exploiting the NemesIIS vulnerability\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Exploitation Update\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nOverview: ESET identified self-spreading malware exploiting CVE-2026-142748 on exposed IIS servers running affected ASP.NET applications. This is a distinct development from the previously reported government-targeting and ransomware activity. ESET's disclosure does not establish a confirmed victim count, a targeted industry, or a link to those campaigns. Installing the Microsoft update closes the vulnerable path but does not remove an existing compromise.\n\nAffected Technologies: Microsoft IIS running classic ASP.NET on .NET Framework\n\nMitigation and Immediate Actions:\n1. Install the applicable Microsoft security updates. Investigate previously exposed affected servers for compromise even if they are now patched, and use Microsoft's recovery guidance if compromise is suspected.\n\nReferences:\nESET Research initial disclosure:\nhttps://x.com/ESETresearch/status/2132531261348487376\n\nMicrosoft guidance for affected IIS and ASP.NET servers:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+          },
+          "delayed_alert": false,
+          "cves": [
+            "CVE-2026-142748"
+          ],
+          "cvss": 9.8,
+          "kev": [
+            {
+              "cve": "CVE-2026-142748",
+              "status": "listed",
+              "date_added": "2026-12-09",
+              "original_due_date": null,
+              "due_date": "2026-12-12",
+              "current_due_date": "2026-12-12",
+              "original_window_days": null,
+              "current_window_days": 3,
+              "required_action": "Apply Microsoft mitigations and applicable CISA risk-based remediation and forensic triage guidance; discontinue use if mitigations are unavailable.",
+              "known_ransomware_campaign_use": "Known",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-15T11:34:36.788Z"
+            }
+          ],
+          "assessment": {
+            "vendor": "Microsoft",
+            "product": "Microsoft IIS running classic ASP.NET on .NET Framework",
+            "exploitability_status": "confirmed_in_the_wild",
+            "typical_exposure": "usually_internet_facing",
+            "configuration_required": "default",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-15T11:34:36.788Z",
+            "social_trend_evidence": {
+              "window_utc": "Rolling 24 hours ending 2026-12-15T11:34:36.788Z",
+              "notes": "Date-bounded reporting, ESET disclosure and tracker panel did not establish comparable independent discussion growth for the interval."
+            }
+          }
         }
       ],
       "vendors": [
@@ -4900,12 +4972,12 @@
     {
       "id": "news-ohw10m",
       "type": "news",
-      "title": "HCP Terraform — Cloud Incident Update",
+      "title": "HashiCorp restores HCP Terraform with automatic applies disabled",
       "product": "HCP Terraform",
       "cves": [],
       "severity": null,
       "first_reported_at": "2026-12-12T21:31:45.462Z",
-      "updated_at": "2026-12-12T21:31:45.462Z",
+      "updated_at": "2026-12-15T11:34:36.788Z",
       "events": [
         {
           "id": "evt-2026-12-12-1yc2ntl",
@@ -4919,8 +4991,59 @@
           "summary": "HashiCorp confirmed that a small subset of customers were affected and notified them directly. The company did not publicly specify what data or resources were affected. HCP Terraform remains suspended while HashiCorp hardens the service before restoration. No restoration time has been announced.",
           "recommended_action": "Check for a direct HashiCorp notice and follow any instructions specific to your account. Keep approved continuity procedures in place until the vendor confirms restoration.",
           "product": "HCP Terraform"
+        },
+        {
+          "id": "evt-live-hcp-terraform-service-restoration-2026-12-15",
+          "type": "Service Restoration Update",
+          "reported_at": "2026-12-15T11:34:36.788Z",
+          "title": "HashiCorp restores HCP Terraform with automatic applies disabled",
+          "product": "HashiCorp HCP Terraform",
+          "summary": "HashiCorp announced that HCP Terraform was fully restored at 05:33 UTC on 15 December. Automatic applies were turned off for all runs and workspaces so customers can decide when to resume. For Standard and Premium tiers, extended audit logs reach back to 26 November and are available until 28 December. HashiCorp found no evidence that its published releases were compromised in its review; third-party providers were outside that verification. Restoration does not establish that every customer's investigation is complete.",
+          "recommended_action": "1. Review workspace state and relevant audit logs before re-enabling automatic applies. Standard and Premium customers should retrieve the extended logs before the temporary retention ends.",
+          "sources": [
+            "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844"
+          ],
+          "timeline": [
+            "Hosted environment compromise disclosed: 9 December 2026",
+            "Hosted service restored: 15 December 2026, 05:33 UTC",
+            "Report recorded: 2026-12-15 11:34 UTC"
+          ],
+          "relevant_audience": "Organizations — HCP Terraform administrators, cloud platform teams and incident responders",
+          "affected_technologies": [
+            "HashiCorp HCP Terraform"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844"
+            ],
+            "checked_at": "2026-12-15T11:34:36.788Z",
+            "reason": "The restoration bulletin does not establish intentional targeting of any sector."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Service Restoration Update\n\n*Product:* HashiCorp HCP Terraform\n*Severity:* Not rated\n*Affected component / scope:* HashiCorp HCP Terraform\n\n📅 *Timeline*\n- Hosted environment compromise disclosed: 9 December 2026\n- Hosted service restored: 15 December 2026, 05:33 UTC\n- Report recorded: 2026-12-15 11:34 UTC\n\n🎯 *Relevant audience:* Organizations — HCP Terraform administrators, cloud platform teams and incident responders\n\n📝 *Summary*\nHashiCorp announced that HCP Terraform was fully restored at 05:33 UTC on 15 December. Automatic applies were turned off for all runs and workspaces so customers can decide when to resume. For Standard and Premium tiers, extended audit logs reach back to 26 November and are available until 28 December. HashiCorp found no evidence that its published releases were compromised in its review; third-party providers were outside that verification. Restoration does not establish that every customer's investigation is complete.\n\n✅ *Required action*\n1. Review workspace state and relevant audit logs before re-enabling automatic applies. Standard and Premium customers should retrieve the extended logs before the temporary retention ends.\n\n🔗 *Sources*\nHashiCorp security bulletin HCSEC-2026-64:\nhttps://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844",
+            "website": "Title: HashiCorp restores HCP Terraform with automatic applies disabled\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Service Restoration Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: HashiCorp announced that HCP Terraform was fully restored at 05:33 UTC on 15 December. Automatic applies were turned off for all runs and workspaces so customers can decide when to resume. For Standard and Premium tiers, extended audit logs reach back to 26 November and are available until 28 December. HashiCorp found no evidence that its published releases were compromised in its review; third-party providers were outside that verification. Restoration does not establish that every customer's investigation is complete.\n\nAffected Technologies: HashiCorp HCP Terraform\nImpacted Sectors: ICT Sector\n\nMitigation and Immediate Actions:\n1. Review workspace state and relevant audit logs before re-enabling automatic applies. Standard and Premium customers should retrieve the extended logs before the temporary retention ends.\n\nReferences:\nHashiCorp security bulletin HCSEC-2026-64:\nhttps://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844"
+          },
+          "delayed_alert": false,
+          "impacted_sectors": [
+            "ICT Sector"
+          ]
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "HCP Terraform",
+        "company": {
+          "name": "HashiCorp",
+          "domain": "hashicorp.com"
+        },
+        "affected_organizations": [
+          {
+            "name": "HashiCorp",
+            "domain": "hashicorp.com"
+          }
+        ]
+      }
     },
     {
       "id": "news-5qaugg",
@@ -72872,10 +72995,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-15T10:34:29.975Z"
+    "last_verified_event_at": "2026-12-15T11:34:36.788Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-15T10:34:29.975Z",
+    "checked_at": "2026-12-15T11:34:36.788Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -72981,7 +73104,7 @@
     "completeness": {
       "events": 26,
       "chat": 26,
-      "website": 23,
+      "website": 25,
       "complete": null,
       "pct": null
     },
@@ -73426,6 +73549,43 @@
           "events": 24,
           "chat": 24,
           "website": 21,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-15T10:34:29.975Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 2,
+          "saved": 2
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 2,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 1,
+        "pending_over_24h": 1,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 3,
+          "present": 2,
+          "pct": 66.7
+        },
+        "completeness": {
+          "events": 26,
+          "chat": 26,
+          "website": 23,
           "complete": null,
           "pct": null
         }
