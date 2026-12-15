@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-15T00:55:49.297Z",
+    "last_included_at": "2026-12-15T02:34:55.168Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,140 @@
     }
   },
   "counts": {
-    "records": 1798,
-    "vulnerability": 458,
+    "records": 1799,
+    "vulnerability": 459,
     "news": 1340,
-    "updates": 1976
+    "updates": 1977
   },
   "items": [
+    {
+      "id": "cve-2026-142383",
+      "type": "vulnerability",
+      "title": "Fortinet expands affected FortiWeb 7.4 range to include 7.4.13",
+      "product": "FortiWeb",
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-15T02:34:55.168Z",
+      "updated_at": "2026-12-15T02:34:55.168Z",
+      "vendor": "Fortinet",
+      "exploitability_status": "unknown",
+      "public_exploit_status": "unknown",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": "2026-12-15T02:34:55.168Z",
+      "social_trend_evidence": {
+        "sources": [
+          "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+        ],
+        "window_utc": "14–15 December 2026",
+        "notes": "Dated technical coverage was identified, but no comparable independent discussion counts were established."
+      },
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.fortiguard.com/psirt/FG-IR-26-280",
+          "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+        ],
+        "notes": "The affected interface is the management GUI; the advisory does not establish typical reachability."
+      },
+      "configuration_required_evidence": {
+        "sources": [
+          "https://www.fortiguard.com/psirt/FG-IR-26-280",
+          "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+        ],
+        "notes": "The CNA identifies affected releases but does not establish default configuration applicability."
+      },
+      "display_identity": {
+        "affected_organizations": [],
+        "product": "FortiWeb",
+        "company": {
+          "name": "Fortinet",
+          "domain": "fortinet.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-142383-fortiweb-affected-range-2026-12-14",
+          "type": "Remediation Update",
+          "reported_at": "2026-12-15T02:34:55.168Z",
+          "title": "Fortinet expands affected FortiWeb 7.4 range to include 7.4.13",
+          "product": "FortiWeb",
+          "summary": "Fortinet’s updated CVE record now includes FortiWeb 7.4.13 in the affected 7.4 range, which previously ended at 7.4.12. The flaw can allow unauthorized administrative actions on affected management interfaces. 7.4.14 remains the minimum fixed version for that branch. No confirmed in-the-wild exploitation was established in the sources checked, and the CVE was not listed in the CISA KEV catalog at this check.",
+          "recommended_action": "Upgrade to 8.0.6, 7.6.10, 7.4.14, or 7.2.13 or later on the applicable branch. If you are on 7.4.13, do not treat that version as fixed. Limit management access to trusted networks pending upgrade and investigate unexpected administrative activity.",
+          "sources": [
+            "https://www.fortiguard.com/psirt/FG-IR-26-280",
+            "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+          ],
+          "timeline": [
+            "Fortinet originally published the advisory: 9 December 2026",
+            "Fortinet updated the CVE affected range: 14 December 2026, 10:13 UTC"
+          ],
+          "relevant_audience": "Organizations; FortiWeb administrators and security operations teams",
+          "affected_technologies": [
+            "FortiWeb management interface: 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.13, and 7.2.12"
+          ],
+          "cves": [
+            "CVE-2026-142383"
+          ],
+          "cvss": 9.8,
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://www.fortiguard.com/psirt/FG-IR-26-280",
+              "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+            ],
+            "checked_at": "2026-12-15T02:34:55.168Z",
+            "reason": "Vendor remediation advisory, not a reported attack."
+          },
+          "assessment": {
+            "vendor": "Fortinet",
+            "product": "FortiWeb",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-15T02:34:55.168Z",
+            "social_trend_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+              ],
+              "window_utc": "14–15 December 2026",
+              "notes": "Dated technical coverage was identified, but no comparable independent discussion counts were established."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.fortiguard.com/psirt/FG-IR-26-280",
+                "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+              ],
+              "notes": "The affected interface is the management GUI; the advisory does not establish typical reachability."
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.fortiguard.com/psirt/FG-IR-26-280",
+                "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+              ],
+              "notes": "The CNA identifies affected releases but does not establish default configuration applicability."
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-142383",
+              "status": "not_listed",
+              "verified_at": "2026-12-15T02:34:55.168Z",
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* FortiWeb\n*Severity:* Critical (Fortinet)\n*CVSS:* 9.8\n*CVE:* CVE-2026-142383\n*Affected component / scope:* FortiWeb management interface: 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.13, and 7.2.12\n\n📅 *Timeline*\n- Fortinet originally published the advisory: 9 December 2026\n- Fortinet updated the CVE affected range: 14 December 2026, 10:13 UTC\n\n🎯 *Relevant audience:* Organizations; FortiWeb administrators and security operations teams\n\n📝 *Summary*\nFortinet’s updated CVE record now includes FortiWeb 7.4.13 in the affected 7.4 range, which previously ended at 7.4.12. The flaw can allow unauthorized administrative actions on affected management interfaces. 7.4.14 remains the minimum fixed version for that branch. No confirmed in-the-wild exploitation was established in the sources checked, and the CVE was not listed in the CISA KEV catalog at this check.\n\n✅ *Required action*\n1. Upgrade to 8.0.6, 7.6.10, 7.4.14, or 7.2.13 or later on the applicable branch. If you are on 7.4.13, do not treat that version as fixed.\n2. Limit management access to trusted networks pending upgrade and investigate unexpected administrative activity.\n\n🔗 *Sources*\nFortinet advisory FG-IR-26-280:\nhttps://www.fortiguard.com/psirt/FG-IR-26-280\n\nFortinet CNA record:\nhttps://www.cve.org/CVERecord?id=CVE-2026-142383",
+            "website": "Title: Fortinet expands affected FortiWeb 7.4 range to include 7.4.13\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: FortiWeb management interface authentication bypass\nTLP: CLEAR\nCVE: CVE-2026-142383\n\nOverview: Fortinet’s updated CVE record now includes FortiWeb 7.4.13 in the affected 7.4 range, which previously ended at 7.4.12. The flaw can allow unauthorized administrative actions on affected management interfaces. 7.4.14 remains the minimum fixed version for that branch. No confirmed in-the-wild exploitation was established in the sources checked, and the CVE was not listed in the CISA KEV catalog at this check.\n\nAffected Technologies: FortiWeb management interface: 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.13, and 7.2.12\n\nMitigation and Immediate Actions:\n1. Upgrade to 8.0.6, 7.6.10, 7.4.14, or 7.2.13 or later on the applicable branch. If you are on 7.4.13, do not treat that version as fixed.\n2. Limit management access to trusted networks pending upgrade and investigate unexpected administrative activity.\n\nReferences:\nFortinet advisory FG-IR-26-280:\nhttps://www.fortiguard.com/psirt/FG-IR-26-280\n\nFortinet CNA record:\nhttps://www.cve.org/CVERecord?id=CVE-2026-142383"
+          }
+        }
+      ]
+    },
     {
       "id": "cve-group-progress-sharefile-szc-2026-12-14",
       "type": "vulnerability",
@@ -283,7 +411,15 @@
             "ICT Sector"
           ]
         }
-      ]
+      ],
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "GMO Internet",
+            "domain": "internet.gmo"
+          }
+        ]
+      }
     },
     {
       "id": "news-live-intellexa-predator-supplier-investigation-2026-12-14",
@@ -423,7 +559,20 @@
             "website": "Title: Compromised DEUTZ SerDia updater delivered credential-stealing malware\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Supply-chain Compromise\nTLP: CLEAR\nCVE: N/A\n\nOverview: Microsoft documented malware delivered via the SerDia software update channel to endpoints across hundreds of organizations in early December. It assessed that the operators used an AI-assisted framework; the report does not establish the full extent of AI involvement. The affected user base includes industrial diagnostic environments, but the evidence reviewed does not establish deliberate targeting of a particular sector.\n\nAffected Technologies: Endpoints running DEUTZ SerDia that received a tampered update; exact version scope not established here\n\nMitigation and Immediate Actions:\n1. Identify endpoints that received the affected update, isolate suspected compromises and preserve evidence. Validate software and update guidance with DEUTZ before resuming use.\n2. Assess credential and session exposure. Rotate potentially compromised credentials and revoke affected sessions from a trusted system.\n\nReferences:\nMicrosoft Security response recommendations:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/#mitigation-protection-and-response-recommendations"
           }
         }
-      ]
+      ],
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "DEUTZ",
+            "domain": "deutz.com"
+          }
+        ],
+        "product": "SerDia",
+        "company": {
+          "name": "DEUTZ",
+          "domain": "deutz.com"
+        }
+      }
     },
     {
       "id": "news-live-softseal-microsoft365-phishing-2026-12-14",
@@ -567,7 +716,20 @@
           "delayed_alert": true,
           "delay_reason": "The vendor notice preceded detection during the 14 December monitoring pass. The affected Windows version still requires verification and remediation."
         }
-      ]
+      ],
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "Mailbird",
+            "domain": "getmailbird.com"
+          }
+        ],
+        "product": "Mailbird Next for Windows",
+        "company": {
+          "name": "Mailbird",
+          "domain": "getmailbird.com"
+        }
+      }
     },
     {
       "id": "cve-2026-140097",
@@ -2004,6 +2166,19 @@
         ],
         "notes": "Etherscan confirmed exploitation during a review of both CVEs; Guyana CIRT attributed both to this incident. Per-host allocation and wider industry targeting are not established.",
         "reviewed_at": "2026-12-15T00:55:49.297Z"
+      },
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "Etherscan",
+            "domain": "etherscan.io"
+          }
+        ],
+        "product": "Windows HTTP.sys",
+        "company": {
+          "name": "Microsoft",
+          "domain": "microsoft.com"
+        }
       }
     },
     {
@@ -66720,16 +66895,16 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-15T00:55:49.297Z"
+    "last_verified_event_at": "2026-12-15T02:34:55.168Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-15T00:55:49.297Z",
+    "checked_at": "2026-12-15T02:34:55.168Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
-      "checked": 12,
-      "unavailable": 14,
+      "checked": 13,
+      "unavailable": 13,
       "unchecked": 0
     },
     "threats": {
@@ -66754,8 +66929,8 @@
       "vendors": {
         "status": "partial",
         "planned": 5,
-        "checked": 2,
-        "unavailable": 3,
+        "checked": 3,
+        "unavailable": 2,
         "unchecked": 0,
         "consecutive_failures": null
       },
@@ -66808,7 +66983,7 @@
         "consecutive_failures": 0
       }
     },
-    "coverage_pct": 46.2,
+    "coverage_pct": 50,
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
@@ -66827,19 +67002,19 @@
       "pct": 50
     },
     "completeness": {
-      "events": 34,
-      "chat": 19,
-      "website": 14,
-      "complete": 14,
-      "pct": 41.2
+      "events": 29,
+      "chat": 20,
+      "website": 15,
+      "complete": 15,
+      "pct": 51.7
     },
     "daily_review": {
       "status": "partial",
       "window_start": "2026-12-13T00:55:49.297Z",
       "window_end": "2026-12-15T00:55:49.297Z",
       "last_completed_at": null,
-      "missed_found": 1,
-      "missed_saved": 1,
+      "missed_found": 2,
+      "missed_saved": 2,
       "kev_missing": 0,
       "formats_repaired": 0
     },
@@ -67017,6 +67192,43 @@
           "website": 13,
           "complete": 13,
           "pct": 36.1
+        }
+      },
+      {
+        "checked_at": "2026-12-15T00:55:49.297Z",
+        "coverage_status": "partial",
+        "coverage_pct": 46.2,
+        "sources": {
+          "planned": 26,
+          "checked": 12,
+          "unavailable": 14,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 1,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 1,
+          "pct": 50
+        },
+        "completeness": {
+          "events": 34,
+          "chat": 19,
+          "website": 14,
+          "complete": 14,
+          "pct": 41.2
         }
       }
     ]
