@@ -19,7 +19,7 @@
     "records": 1807,
     "vulnerability": 459,
     "news": 1348,
-    "updates": 1988
+    "updates": 1989
   },
   "items": [
     {
@@ -33,16 +33,16 @@
       "updated_at": "2026-12-15T12:35:54.600Z",
       "display_identity": {
         "product": "Yotpo reviews and loyalty services for the Lumene webshop",
-        "maker": {
-          "name": "Yotpo",
-          "domain": "yotpo.com"
-        },
         "affected_organizations": [
           {
             "name": "Lumene",
             "domain": "lumene.com"
           }
-        ]
+        ],
+        "company": {
+          "name": "Yotpo",
+          "domain": "yotpo.com"
+        }
       },
       "events": [
         {
@@ -62473,12 +62473,12 @@
     {
       "id": "news-1umnnms",
       "type": "news",
-      "title": "Internet-connected refrigeration controllers, including Danfoss AK-SC/AK-SM and Copeland/Dixell XWEB — Cyberattack Update",
+      "title": "EU adopts sanctions over cyberattacks on French supermarket refrigeration",
       "product": "Internet-connected refrigeration controllers, including Danfoss AK-SC/AK-SM and Copeland/Dixell XWEB",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-09T18:00:42.452Z",
-      "updated_at": "2026-11-09T18:00:42.452Z",
+      "updated_at": "2026-12-15T13:35:22.098Z",
       "events": [
         {
           "id": "evt-2026-11-09-1yy1ucz",
@@ -62492,8 +62492,51 @@
           "summary": "French authorities now report that the previously disclosed attacks affected approximately 700 retail sites in France. Manipulated defrost settings caused significant product losses and at least 15 fires. The report identifies retail and food-processing organizations among the targets and attributes the refrigeration attacks to the IRGC-linked Shahid Kaveh unit. The October attacks are not newly started; the confirmed fires are the material update.",
           "recommended_action": "1. Remove affected controllers from direct internet exposure and use secure remote access. 2. Check controller configuration, especially defrost settings; apply vendor updates and replace default credentials in line with CERT-FR guidance.",
           "product": "Internet-connected refrigeration controllers, including Danfoss AK-SC/AK-SM and Copeland/Dixell XWEB"
+        },
+        {
+          "id": "evt-live-eu-cold-chain-cyberattack-sanctions-2026-12-14",
+          "type": "Cyberattack Update",
+          "reported_at": "2026-12-15T13:35:22.098Z",
+          "title": "EU adopts sanctions over cyberattacks on French supermarket refrigeration",
+          "product": "Supermarket refrigeration control systems",
+          "sources": [
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
+            "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/"
+          ],
+          "summary": "The Council of the EU imposed sanctions on the Iranian cyber unit Shahid Kaveh and three associated individuals. It cited the previously reported disruption of refrigeration systems at around 700 supermarkets in France. The sanctions are new; the Council statement does not report a new refrigeration incident, identify a new vulnerability or establish exposure for any particular controller model.",
+          "recommended_action": "1. Continue to follow CERT-FR and vendor security guidance for refrigeration control systems. Review remote access and verify that safety alarms work independently of remote monitoring.",
+          "relevant_audience": "Organizations — supermarket and cold-chain operators, and industrial security teams",
+          "timeline": [
+            "Previously reported French refrigeration campaign: October 2026",
+            "Council of the EU announced sanctions: 14 December 2026",
+            "Report recorded: 2026-12-15 13:35 UTC"
+          ],
+          "affected_technologies": [
+            "Supermarket refrigeration control systems"
+          ],
+          "impacted_sectors": [
+            "Commercial and Tourism Sector"
+          ],
+          "targeting": {
+            "status": "confirmed",
+            "sectors": [
+              "Commercial and Tourism Sector"
+            ],
+            "sources": [
+              "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/"
+            ],
+            "checked_at": "2026-12-15T13:35:22.098Z",
+            "reason": "The Council attributes deliberate sabotage against supermarket refrigeration systems in France. This alert is scoped to that retail campaign."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyberattack Update\n\n*Product:* Supermarket refrigeration control systems\n*Severity:* Not rated\n*Affected component / scope:* Supermarket refrigeration control systems\n\n📅 *Timeline*\n- Previously reported French refrigeration campaign: October 2026\n- Council of the EU announced sanctions: 14 December 2026\n- Report recorded: 2026-12-15 13:35 UTC\n\n🎯 *Relevant audience:* Organizations — supermarket and cold-chain operators, and industrial security teams\n\n📝 *Summary*\nThe Council of the EU imposed sanctions on the Iranian cyber unit Shahid Kaveh and three associated individuals. It cited the previously reported disruption of refrigeration systems at around 700 supermarkets in France. The sanctions are new; the Council statement does not report a new refrigeration incident, identify a new vulnerability or establish exposure for any particular controller model.\n\n✅ *Required action*\n1. Continue to follow CERT-FR and vendor security guidance for refrigeration control systems. Review remote access and verify that safety alarms work independently of remote monitoring.\n\n🔗 *Sources*\nCouncil of the EU announcement:\nhttps://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/\nCERT-FR defensive advisory:\nhttps://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+            "website": "Title: EU adopts sanctions over cyberattacks on French supermarket refrigeration\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyberattack Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: The Council of the EU imposed sanctions on the Iranian cyber unit Shahid Kaveh and three associated individuals. It cited the previously reported disruption of refrigeration systems at around 700 supermarkets in France. The sanctions are new; the Council statement does not report a new refrigeration incident, identify a new vulnerability or establish exposure for any particular controller model.\n\nAffected Technologies: Supermarket refrigeration control systems\nImpacted Sectors: Commercial and Tourism Sector\n\nMitigation and Immediate Actions:\n1. Continue to follow CERT-FR and vendor security guidance for refrigeration control systems. Review remote access and verify that safety alarms work independently of remote monitoring.\n\nReferences:\nCouncil of the EU announcement:\nhttps://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/\nCERT-FR defensive advisory:\nhttps://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/"
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "affected_organizations": []
+      }
     },
     {
       "id": "cve-2026-116606",
@@ -73057,10 +73100,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-15T12:35:54.600Z"
+    "last_verified_event_at": "2026-12-15T13:35:22.098Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-15T12:35:54.600Z",
+    "checked_at": "2026-12-15T13:35:22.098Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -73149,7 +73192,7 @@
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": null,
+    "delayed_alerts": 1,
     "oldest_pending_at": "2026-12-14T10:31:55.031Z",
     "pending_over_24h": 1,
     "pending_reasons": {
@@ -73164,9 +73207,9 @@
       "pct": 50
     },
     "completeness": {
-      "events": 27,
-      "chat": 27,
-      "website": 26,
+      "events": 28,
+      "chat": 28,
+      "website": 27,
       "complete": null,
       "pct": null
     },
@@ -73685,6 +73728,43 @@
           "events": 26,
           "chat": 26,
           "website": 25,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-15T12:35:54.600Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": null,
+        "pending_records": 1,
+        "pending_over_24h": 1,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 1,
+          "pct": 50
+        },
+        "completeness": {
+          "events": 27,
+          "chat": 27,
+          "website": 26,
           "complete": null,
           "pct": null
         }
