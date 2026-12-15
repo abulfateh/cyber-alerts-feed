@@ -88,7 +88,7 @@
     if(!e||!/^evt-live-[A-Za-z0-9-]{1,150}$/.test(e.id??'')||events.has(e.id)||!trim(e.title)||!Number.isFinite(t)||t>now||t<now-7*86400000)continue;
     const a=e.assessment, parts=list(a?.affected_components).filter(x=>x&&typeof x==='object');
     const revision={...row,events:row.events.slice(0,index+1)},meta=archiveFields(revision);
-    events.set(e.id,{kind:index===0?'newAlerts':'materialUpdates',audience:meta.audience.toLowerCase(),bands:archiveSeverityBands(meta.severity),target:reportTargeting(revision),kev:kevStatus(row).status,ransomware:ransomMatches(revision,t).length?'confirmed':'',type:row.type,t,title:trim(e.title),scope:(parts.length?parts:a?[a]:[]).slice(0,30)});
+    events.set(e.id,{kind:eventIsNew(row,e,index)?'newAlerts':'materialUpdates',audience:meta.audience.toLowerCase(),bands:archiveSeverityBands(meta.severity),target:reportTargeting(revision),kev:kevStatus(row).status,ransomware:ransomMatches(revision,t).length?'confirmed':'',type:row.type,t,title:trim(e.title),scope:(parts.length?parts:a?[a]:[]).slice(0,30)});
    }
   }
   return [...events.values()].sort((a,b)=>b.t-a.t);
