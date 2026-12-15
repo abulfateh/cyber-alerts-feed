@@ -19,7 +19,7 @@
     "records": 1813,
     "vulnerability": 461,
     "news": 1352,
-    "updates": 1995
+    "updates": 1996
   },
   "items": [
     {
@@ -70813,7 +70813,7 @@
       ],
       "severity": "Critical",
       "first_reported_at": "2026-10-24T05:52:41.256Z",
-      "updated_at": "2026-10-26T19:49:07.068Z",
+      "updated_at": "2026-12-15T18:33:20.842Z",
       "vendor": "PHP",
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
@@ -70868,6 +70868,54 @@
             "vendor_candidates": [
               "PHP"
             ]
+          }
+        },
+        {
+          "id": "evt-live-netgear-nighthawk-php2shell-firmware-2026-12-08",
+          "type": "Remediation Update",
+          "title": "NETGEAR lists firmware fixes for PHP2Shell on Nighthawk routers",
+          "product": "NETGEAR Nighthawk routers and modem routers",
+          "reported_at": "2026-12-15T18:33:20.842Z",
+          "cves": [
+            "CVE-2026-109618",
+            "CVE-2026-109619"
+          ],
+          "sources": [
+            "https://kb.netgear.com/000071028/December-2026-NETGEAR-Security-Advisory"
+          ],
+          "summary": "NETGEAR’s December advisory lists model-specific firmware fixes for two PHP2Shell vulnerabilities in the local management interface of certain Nighthawk devices. The affected interface is normally reachable only from the local network, not the public internet by default. NETGEAR rates this product-specific exposure Medium and reports no evidence of exploitation targeting these devices. Those findings do not change the assessment for separately deployed PHP servers.",
+          "recommended_action": "1. Verify the exact router model and install the latest supported firmware from NETGEAR. The vendor’s table lists minimum fixed versions V1.0.16.112 for RAX28/29/30, V1.0.11.86 for RAXE290/300, and V2.3.4.14 for CAX30/30S.\n2. If automatic updates are enabled, verify the installed version rather than assuming the update has applied.",
+          "relevant_audience": "Individuals and organizations — people who administer the listed NETGEAR Nighthawk devices",
+          "timeline": [
+            "Original vendor bulletin: 8 December 2026",
+            "Vendor page lists last update: 15 December 2026; the date the PHP fix table first appeared is not established",
+            "Report recorded: 2026-12-15 18:33 UTC"
+          ],
+          "affected_technologies": [
+            "NETGEAR Nighthawk routers and modem routers"
+          ],
+          "assessment": {
+            "vendor": "NETGEAR",
+            "product": "NETGEAR Nighthawk routers and modem routers",
+            "exploitability_status": "unknown",
+            "typical_exposure": "usually_internal",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-15T18:33:20.842Z"
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://kb.netgear.com/000071028/December-2026-NETGEAR-Security-Advisory"
+            ],
+            "checked_at": "2026-12-15T18:33:20.842Z",
+            "reason": "The vendor reports no evidence of exploitation specific to these router models. No sector targeting is established."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert — Remediation Update\n\n*Product:* NETGEAR Nighthawk routers and modem routers\n*Severity:* Medium (NETGEAR)\n*CVE:* CVE-2026-109618, CVE-2026-109619\n*Affected component / scope:* Local web management on listed models\n\n📅 *Timeline*\n- Original vendor bulletin: 8 December 2026\n- Vendor page lists last update: 15 December 2026; the date the PHP fix table first appeared is not established\n- Report recorded: 2026-12-15 18:33 UTC\n\n🎯 *Relevant audience:* Individuals and organizations — people who administer the listed NETGEAR Nighthawk devices\n\n📝 *Summary*\nNETGEAR’s December advisory lists model-specific firmware fixes for two PHP2Shell vulnerabilities in the local management interface of certain Nighthawk devices. The affected interface is normally reachable only from the local network, not the public internet by default. NETGEAR rates this product-specific exposure Medium and reports no evidence of exploitation targeting these devices. Those findings do not change the assessment for separately deployed PHP servers.\n\n✅ *Required action*\n1. Verify the exact router model and install the latest supported firmware from NETGEAR. The vendor’s table lists minimum fixed versions V1.0.16.112 for RAX28/29/30, V1.0.11.86 for RAXE290/300, and V2.3.4.14 for CAX30/30S.\n2. If automatic updates are enabled, verify the installed version rather than assuming the update has applied.\n\n🔗 *Source*\nhttps://kb.netgear.com/000071028/December-2026-NETGEAR-Security-Advisory",
+            "website": "Title: NETGEAR lists firmware fixes for PHP2Shell on Nighthawk routers\nSeverity Level: Medium (NETGEAR)\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not stated in the NETGEAR product notice\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-109618, CVE-2026-109619\n\nOverview: NETGEAR’s December advisory lists model-specific firmware fixes for two PHP2Shell vulnerabilities in the local management interface of certain Nighthawk devices. The affected interface is normally reachable only from the local network, not the public internet by default. NETGEAR rates this product-specific exposure Medium and reports no evidence of exploitation targeting these devices. Those findings do not change the assessment for separately deployed PHP servers.\n\nAffected Technologies: NETGEAR Nighthawk routers and modem routers\nImpacted Sectors: Not established\n\nMitigation and Immediate Actions:\n1. Verify the exact router model and install the latest supported firmware from NETGEAR. The vendor’s table lists minimum fixed versions V1.0.16.112 for RAX28/29/30, V1.0.11.86 for RAXE290/300, and V2.3.4.14 for CAX30/30S.\n2. If automatic updates are enabled, verify the installed version rather than assuming the update has applied.\n\nReferences:\nhttps://kb.netgear.com/000071028/December-2026-NETGEAR-Security-Advisory"
           }
         }
       ],
@@ -73479,7 +73527,7 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-15T17:33:57.841Z",
+    "checked_at": "2026-12-15T18:33:20.842Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -73489,8 +73537,8 @@
       "unchecked": 0
     },
     "threats": {
-      "detected": 2,
-      "saved": 2
+      "detected": 1,
+      "saved": 1
     },
     "kev": {
       "detected": 0,
@@ -73566,9 +73614,9 @@
     },
     "coverage_pct": 42.3,
     "consecutive_failures": null,
-    "newly_archived": 2,
+    "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": 0,
+    "delayed_alerts": null,
     "oldest_pending_at": "2026-12-14T10:31:55.031Z",
     "pending_over_24h": 1,
     "pending_reasons": {
@@ -73578,14 +73626,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 3,
-      "present": 2,
-      "pct": 66.7
+      "expected": 2,
+      "present": 1,
+      "pct": 50
     },
     "completeness": {
-      "events": 31,
-      "chat": 31,
-      "website": 31,
+      "events": 32,
+      "chat": 32,
+      "website": 32,
       "complete": null,
       "pct": null
     },
@@ -74261,6 +74309,43 @@
         "completeness": {
           "events": 32,
           "chat": 32,
+          "website": 31,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-15T17:33:57.841Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 2,
+          "saved": 2
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 2,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 1,
+        "pending_over_24h": 1,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 3,
+          "present": 2,
+          "pct": 66.7
+        },
+        "completeness": {
+          "events": 31,
+          "chat": 31,
           "website": 31,
           "complete": null,
           "pct": null
