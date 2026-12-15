@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="light" width="192" height="192" viewBox="0 0 192 192">
+ <style>
+  :root{--top:#39335f;--base:#19172d;--edge:#534a80;--lit:#c7bdff;--accent:#9685ff;--core:#f4f2ff;--point:#dfd9ff}
+  :root:target{--top:#f3f1ff;--base:#e5dfff;--edge:#d4caff;--lit:#835ff2;--accent:#6142c8;--core:#30255a;--point:#6641d8}
+ </style>
+ <defs>
+  <linearGradient id="surface" x2=".25" y2="1">
+   <stop stop-color="var(--top)"/><stop offset="1" stop-color="var(--base)"/>
+  </linearGradient>
+  <linearGradient id="track" x2=".7" y2="1">
+   <stop stop-color="var(--lit)"/><stop offset="1" stop-color="var(--accent)"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="1">
+   <stop stop-color="var(--accent)" stop-opacity="0"/><stop offset=".39" stop-color="var(--accent)" stop-opacity=".25"/><stop offset=".72" stop-color="var(--lit)" stop-opacity=".88"/>
+  </linearGradient>
+ </defs>
+ <rect x="2" y="2" width="188" height="188" rx="44" fill="url(#surface)" stroke="var(--edge)" stroke-width="4"/>
+ <path d="M96 96 126 37A66 66 0 0 1 155 66Z" fill="url(#sweep)"/>
+ <g fill="none" stroke-linecap="round">
+  <path d="M121.5 38.4A63 63 0 1 0 153.6 70.5" stroke="url(#track)" stroke-width="10"/>
+  <path d="M105.7 62.4A35 35 0 1 0 130.5 101.6" stroke="var(--core)" stroke-width="8"/>
+ </g>
+ <circle cx="96" cy="96" r="7.3" fill="var(--core)"/>
+ <circle cx="143" cy="49" r="9.5" fill="var(--point)"/>
+</svg>
