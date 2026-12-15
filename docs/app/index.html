@@ -679,6 +679,10 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 #briefPage button.group-cves[aria-pressed=true],#archivePage button.group-cves[aria-pressed=true]{background:var(--brand-soft);border-color:transparent;color:var(--brand)}
 .group-cves[aria-pressed=true]::before{content:"✓"}
 .brief-tools:has([data-brief-kind=news][aria-pressed=true]) .group-cves,.desk-bar:not(:has(+ #results .list-assessment)) .group-cves{display:none}
+#eventMatch{padding:8px 14px 12px}
+.event-hit{display:grid;gap:6px;width:100%;text-align:start;border:1px solid var(--brand);color:var(--ink);background:var(--brand-soft);border-radius:10px;padding:12px;line-height:1.4;overflow-wrap:anywhere}
+.event-hit small{color:var(--brand);font-size:.8rem;font-weight:600}
+.event-hit strong{font-size:.94rem}
 .cve-breakdown{margin:16px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .card .cve-breakdown h3{background:var(--surface-soft);margin:0;padding:10px 12px;font-size:.87rem}
 .cve-detail{padding:10px 12px;display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap;border-top:1px solid var(--line);font-size:.82rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
@@ -686,13 +690,13 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 .cve-detail strong{font-weight:600}
 .cve-detail small{width:100%;color:var(--secondary);line-height:1.45;font-size:.79rem}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.15.004">
+<meta name="cyber-alerts-release" content="2026.12.15.005">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./radar-180.png">
 <script defer src="./client.js"></script>
-<script defer src="./push-settings-v8.js?release=2026.12.15.004"></script> <!-- app lifecycle -->
+<script defer src="./push-settings-v8.js?release=2026.12.15.005"></script> <!-- app lifecycle -->
 </head>
 <body><a class="skip" href="#contentStart">Skip to content</a><main>
 <header>
@@ -773,6 +777,7 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 <label>Sort by <select id="archiveOrder"><option value="activity">Last Updated</option><option value="start">First Reported</option></select></label>
 <label><input type="checkbox" id="updatesOnly">With updates only</label>
 </div>
+<div id="eventMatch" hidden></div>
 <div id="results" aria-label="Alert records" aria-busy="true"></div>
 <div class="pager" id="pager" hidden><button id="more" class="primary" type="button">Show more</button></div>
 </section>
@@ -2171,13 +2176,65 @@ function card(record,filters={}) {
  addFormats(wrapper,record,latest);
  return wrapper;
 }
+function searchText(value){
+ return clean(value).normalize('NFKC').toLowerCase().replace(/[\u2010-\u2015\u2212]/g,'-')
+  .replace(/\bcve[\s-]*(\d{4})[\s-]+(\d{4,})\b/g,'cve-$1-$2')
+  .replace(/[^\p{L}\p{N}-]+/gu,' ').trim();
+}
+function indexRecord(r){
+ const fields=[r.id,r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),archiveSearchData.get(r).audience,archiveSearchData.get(r).severity];
+ for(const e of [r,...arr(r.events),...arr(r.relatedNews)]){
+  const d=e.display_identity;
+  fields.push(e.id,e.originRecord,e.title,e.product,e.summary,e.vendor,e.type,e.severity,d?.product,d?.maker?.name,d?.maker?.domain,
+   ...arr(d?.affected_organizations).flatMap(org=>[org?.name,org?.domain]),
+   ...arr(e.affected_technologies),...arr(e.sources),e.assessment?.vendor,e.assessment?.product);
+ }
+ const search=searchText(fields.map(clean).join(' '));
+ return search+' '+search.replaceAll('-',' ');
+}
+// Keep the archive order intact. Offer a direct link to a unique report
+// title, including updates whose product card has a different headline.
+function suggestEvent(words){
+ const box=el('eventMatch');box.hidden=true;box.replaceChildren();
+ const q=words.join(' ');
+ if(q.length<3||/^cve-\d/i.test(q))return;
+ const exact=[],near=[];
+ for(const r of rawFeed)for(const e of arr(r.events)){
+  if(!validEventId(e.id))continue;
+  const title=searchText(e.title);
+  if(title===q){exact.push(e);continue}
+  if((' '+title+' ').includes(' '+q+' '))exact.push(e);
+  if(!/^[a-z]{3,6}$/.test(q))continue;
+  for(const token of clean(e.title).match(/\b[A-Z]{4,7}\b/g)||[]){
+   if(token.length!==q.length+1)continue;
+   if([...token].some((_,i)=>(token.slice(0,i)+token.slice(i+1)).toLowerCase()===q)){
+    near.push({event:e,token});break;
+   }
+  }
+ }
+ const full=exact.filter(e=>searchText(e.title)===q);
+ const candidate=full.length===1?full[0]:exact.length===1?exact[0]:!exact.length&&near.length===1?near[0].event:null;
+ if(!candidate)return;
+ const label=exact.length?'Matching report':'Possible match · '+near[0].token;
+ const button=text('button','','event-hit');button.type='button';
+ button.append(text('small',label+' · All alerts · '+date(candidate.reported_at,true)),text('strong',candidate.title));
+ button.onclick=()=>requestEvent(candidate.id,true);
+ box.append(button);box.hidden=false;
+}
+function matchesWords(r,words){
+ const index=searchCache.get(r);
+ // A short name like ESET must not match the middle of “reset”.
+ if(words.length===1&&/^[a-z]{2,5}$/.test(words[0]))return (' '+index).includes(' '+words[0]);
+ return words.every(w=>/^cve-\d{4}-\d{4,}$/.test(w)&&r.type==='vulnerability'
+  ?kevIds(r).includes(w.toUpperCase()):index.includes(w)||index.includes(w.replaceAll('-',' ')));
+}
 function matches(r,words,filters,extra){
  const field=archiveSearchData.get(r);
  if(!targetingMatches(field.targeting,extra.sector))return false;
  if(extra.severity&&!field.bands.includes(extra.severity))return false;
  if(extra.audience.length&&!extra.audience.every(w=>field.audienceText.includes(w)))return false;
  if(active!=='all'&&r.type!==active)return false;
- if(!words.every(w=>/^cve-\d{4}-\d{4,}$/i.test(w)&&active!=='news'?kevIds(r).includes(w.toUpperCase()):searchCache.get(r).includes(w)))return false;
+ if(!matchesWords(r,words))return false;
  if(active!=='news'&&el('ransomFilter').value&&!ransomMatches(r).length)return false;
  if(active!=='news'&&el('kevFilter').value&&(r.type!=='vulnerability'||kevStatus(r).status!==el('kevFilter').value))return false;
  const filtersList=Object.entries(filters);
@@ -2258,11 +2315,12 @@ function goBack(){
  (button||el('resultCount')).focus();button?.scrollIntoView({block:'nearest'});saveWorkspace();
 }
 function draw(){
- const words=el('search').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+ const words=searchText(el('search').value).split(/\s+/).filter(Boolean);
  const f=active==='news'?{}:selectsValue();const nf=Object.values(f).reduce((n,v)=>n+v.length,0);
  updateFilterSummary(nf+Number(active!=='news'&&!!el('ransomFilter').value)+Number(active!=='news'&&!!el('kevFilter').value)+Number(!!el('archiveSector').value));
  activeFilters(f);el('clearSearch').hidden=!el('search').value;
  if(!ready)return;
+ suggestEvent(words);
  const extra={audience:archiveWords(el('archiveAudience').value),severity:el('archiveSeverity').value,sector:el('archiveSector').value};
  const only=el('updatesOnly').checked;
  const list=advisoryCards(records.filter(x=>(!only||chronology(x).count>0)&&matches(x,words,f,extra))).sort(alertOrder(el('archiveOrder').value));
@@ -2281,6 +2339,12 @@ function draw(){
  if(!list.length){
   const notice=text('section','','empty');
   notice.append(text('h3',records.length?'No matching alerts':'No alerts in this feed'),text('p',records.length?'Try fewer filters or a shorter search.':'Refresh to check for new reports.','muted'));
+  if(words.length&&records.some(r=>matchesWords(r,words))){
+   notice.querySelector('p').textContent='Your current filters hide matching alerts.';
+   const all=text('button','Search all alerts');all.type='button';
+   all.onclick=()=>{el('reset').click();setTab('all');el('search').focus()};
+   notice.append(all);
+  }
   frag.append(notice);
  }
  el('results').replaceChildren(frag);el('pager').hidden=list.length<=cap;
@@ -2288,8 +2352,10 @@ function draw(){
 }
 function resetResults(){reading=false;clearTimeout(timer);cap=24;draw();}
 const shortDate=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'Asia/Bahrain'});
-let briefReturn=null;
+let briefReturn=null,returnToArchive=false;
 function navigate(page,focus=true){
+ if(page!=='report'){returnToArchive=false;el('reportBack').textContent='← Back to briefing'}
+ if(page!=='report'&&(requestedEvent||routeId()))clearEventRoute();
  for(const name of ['brief','archive','settings','report'])el(name+'Page').hidden=page!==name;
  for(const [name,id] of [['brief','navBrief'],['archive','navArchive'],['settings','jumpPush']]){
   if(page===name||(page==='report'&&name==='brief'))el(id).setAttribute('aria-current','page');
@@ -2306,6 +2372,7 @@ function openBriefReport(record,opener,classification={}){
  el('focusReading').replaceChildren(report);navigate('report',false);window.scrollTo(0,0);title.focus({preventScroll:true});
 }
 function closeBriefReport(){
+ if(returnToArchive){navigate('archive',false);(el('eventMatch').querySelector('button')||el('search')).focus();return}
  navigate('brief',false);
  if(briefReturn?.isConnected)briefReturn.focus();else el('briefTitle').focus();
 }
@@ -2605,24 +2672,127 @@ const renderMonitoring=(()=>{
  setInterval(tick,60000);document.addEventListener('visibilitychange',tick);
  return ()=>{summary(healthSnapshot);draw()};
 })();
+// Resolve the actual event, independent of archive filters, grouping and paging.
+const validEventId=id=>typeof id==='string'&&/^evt-live-[A-Za-z0-9-]{1,150}$/.test(id);
+function routeId(){
+ const id=new URLSearchParams(location.hash.slice(1)).get('event');
+ return validEventId(id)?id:'';
+}
+let lastFeedLoad=0, notifiedId='', requestedEvent='', retryEvent=0, retryTimer=0;
+function clearEventRoute(){
+ requestedEvent='';clearTimeout(retryTimer);
+ if(routeId())history.replaceState(history.state,'',location.pathname+location.search);
+}
+function eventRecord(id){
+ const row=rawFeed.find(r=>arr(r.events).some(e=>e?.id===id));
+ if(!row)return null;
+ const event=row.events.find(e=>e.id===id);
+ const ids=kevIds(event).length?kevIds(event):kevIds(row);
+ const related=records.filter(r=>r.type===row.type&&arr(r.events).some(e=>e?.id===id));
+ const full=related.length===1?related[0]:row;
+ return {row,event,ids,full};
+}
+function showLinkedEvent(id){
+ const hit=eventRecord(id);
+ if(!hit)return false;
+ const {row,event,full,ids}=hit;
+ const latest=arr(full.events).at(-1);
+ const report=text('article','','card');
+ report.dataset.eventId=id;
+ const kind=eventIsNew(row,event,row.events.indexOf(event))?'New alert':'Material update';
+ const tags=text('div','','tags');
+ tags.append(text('span',kind,'tag kind'),text('span',clean(event.type)||row.type,'tag'));
+ const title=text('h2',clean(event.title)||clean(row.title));title.tabIndex=-1;
+ report.append(tags,title,text('p',date(event.reported_at,true),'time-line'));
+ if(ids.length)report.append(text('p',ids.join(' · '),'criteria-note'));
+ const detail=eventCard(event,row.type==='vulnerability');
+ detail.querySelector('h3')?.remove();detail.querySelector('p.muted')?.remove();
+ report.append(detail);
+ if(row.type==='vulnerability'&&ids.length){
+  const scope={...row,cves:ids,events:[event]};
+  if(ids.some(cve=>cveRating(cveDetail(scope,cve))))appendCveDetails(report,{...scope,members:[]});
+  report.append(kevBlock(scope,true));
+ }
+ addFormats(report,row,event);
+ const more=text('button',latest?.id!==id?'View latest report and history':'View full report');
+ more.type='button';more.onclick=()=>{clearEventRoute();openBriefReport(full,null)};
+ report.append(more);
+ clearTimeout(retryTimer);requestedEvent='';briefReturn=null;
+ el('focusReading').replaceChildren(report);navigate('report',false);
+ window.scrollTo(0,0);title.focus({preventScroll:true});
+ return true;
+}
+function routeStatus(message,canRetry=false){
+ const panel=text('article','','card');
+ panel.setAttribute('role','status');
+ panel.append(text('h2',message));
+ if(canRetry){
+  const retry=text('button','Retry this alert');
+  retry.type='button';retry.onclick=()=>requestEvent(requestedEvent,returnToArchive);
+  panel.append(retry);
+ }
+ el('focusReading').replaceChildren(panel);navigate('report',false);window.scrollTo(0,0);
+}
+function requestEvent(id,fromArchive=false){
+ if(!validEventId(id))return;
+ returnToArchive=fromArchive;
+ el('reportBack').textContent=fromArchive?'← Back to results':'← Back to briefing';
+ clearTimeout(retryTimer);retryEvent=0;requestedEvent=id;
+ if(routeId()!==id)history.replaceState(history.state,'',location.pathname+location.search+'#event='+id);
+ if(ready&&showLinkedEvent(id))return;
+ routeStatus('Opening alert…');
+ if(!pending)void refresh();
+}
+function finishEventRequest(){
+ if(!requestedEvent||showLinkedEvent(requestedEvent))return;
+ if(retryEvent++<2){
+  routeStatus('Waiting for this alert to sync…');
+  retryTimer=setTimeout(()=>{if(requestedEvent&&!pending)void refresh()},retryEvent===1?1600:4500);
+ }else routeStatus(healthOffline?'Unable to load this alert. Check your connection.':'This alert is missing from the current feed.',true);
+}
+function resumeFeed(){
+ if(document.hidden||pending||requestedEvent)return;
+ if(notifiedId||Date.now()-lastFeedLoad>60000)void refresh();
+}
+navigator.serviceWorker?.addEventListener('message',e=>{
+ const {type,id}=e.data||{};
+ if(!validEventId(id))return;
+ if(type==='cyber-open-event'){
+  requestEvent(id);e.ports?.[0]?.postMessage(id);
+ }else if(type==='cyber-feed-changed'){
+  notifiedId=id;resumeFeed();
+ }
+});
+window.addEventListener('hashchange',()=>{
+ const id=routeId();
+ if(id)requestEvent(id);
+ else if(location.hash==='#notifications')el('jumpPush').click();
+});
+document.addEventListener('visibilitychange',resumeFeed);
+window.addEventListener('focus',resumeFeed);
+window.addEventListener('online',()=>requestedEvent?requestEvent(requestedEvent,returnToArchive):resumeFeed());
 async function refresh(){
  requestBrandCatalog();
  if(pending)return;pending=true;el('refresh').disabled=true;el('results').setAttribute('aria-busy','true');
  el('feedStatus').removeAttribute('data-stale');el('feedStatus').textContent=ready?'Refreshing the GitHub feed…':'Connecting to the GitHub feed…';
  try {
   const kevRequest=fetchKev();
-  const response=await fetch(source,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(20000)});
+  const feedUrl=new URL(source);
+  if(requestedEvent||notifiedId||ready)feedUrl.searchParams.set('refresh',String(Date.now()));
+  const response=await fetch(feedUrl.href,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(20000)});
   if(!response.ok)throw new Error('Feed unavailable: '+response.status);
   const data=await response.json();
   if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
   kev=await kevRequest;
   rawFeed=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type));
+  lastFeedLoad=Date.now();
+  if(notifiedId&&rawFeed.some(r=>arr(r.events).some(e=>e.id===notifiedId)))notifiedId='';
   firstByCve=firstReports(rawFeed);
   ransomReports=ransomwareIndex(rawFeed);
   records=mergeRecords(rawFeed);
   populateSectorOptions(records);
   archiveSearchData=new Map(records.map(r=>{const f=archiveFields(r);return [r,{...f,targeting:reportTargeting(r),audienceText:f.audience.toLowerCase(),bands:archiveSeverityBands(f.severity)}];}));
-  searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...[...arr(r.events),...arr(r.relatedNews)].flatMap(e=>[e?.title,e?.product,e?.summary]),archiveSearchData.get(r).audience,archiveSearchData.get(r).severity].map(clean).join(' ').toLowerCase()]));
+  searchCache=new Map(records.map(r=>[r,indexRecord(r)]));
   reopenHistory=reopenHistory||!!el('reading').querySelector('details[open]:not(.latest-sources)');ready=true;populateFilters();draw();renderBrief(data.preview_snapshot===true);
   healthSnapshot=data.monitoring_health??null;healthOffline=false;renderMonitoring();
   const span=data.coverage?.first_included_at&&data.coverage?.last_included_at?' · '+date(data.coverage.first_included_at)+' to '+date(data.coverage.last_included_at):'';
@@ -2638,7 +2808,7 @@ async function refresh(){
    retry.type='button';retry.addEventListener('click',()=>{retry.disabled=true;void refresh().then(()=>el('resultCount').focus());});
    el('resultCount').textContent='No records loaded';el('results').replaceChildren(notice);
   }
- }finally{pending=false;el('refresh').disabled=false;el('results').removeAttribute('aria-busy');window.dispatchEvent(new Event('cyber-push-feed'));}
+ }finally{pending=false;el('refresh').disabled=false;el('results').removeAttribute('aria-busy');window.dispatchEvent(new Event('cyber-push-feed'));finishEventRequest();}
 }
 makeFilters();restoreWorkspace();
 for(const b of tabs)b.setAttribute('aria-pressed',String(b.dataset.tab===active));
@@ -2647,7 +2817,7 @@ el('readerBack').addEventListener('click',goBack);
 el('reader').addEventListener('keydown',e=>{if(e.key==='Escape'&&reading&&!e.defaultPrevented){e.preventDefault();goBack();}});
 el('jumpPush').addEventListener('click',()=>{navigate('settings');window.dispatchEvent(new Event('cyber-push-open'));});
 el('navBrief').addEventListener('click',()=>navigate('brief'));
-el('navArchive').addEventListener('click',()=>navigate('archive'));
+el('navArchive').addEventListener('click',()=>{navigate('archive');resumeFeed()});
 const briefButtons=[...document.querySelectorAll('[data-brief-kind]')];
 for(const btn of briefButtons)btn.addEventListener('click',()=>{
  briefKind=btn.dataset.briefKind;
@@ -2667,7 +2837,7 @@ el('reportPage').addEventListener('keydown',e=>{
 el('clearSearch').addEventListener('click',()=>{el('search').value='';resetResults();el('search').focus();});
 window.addEventListener('pagehide',saveWorkspace);
 tabs.forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
-el('search').addEventListener('input',()=>{el('clearSearch').hidden=!el('search').value;clearTimeout(timer);timer=setTimeout(resetResults,125);});
+el('search').addEventListener('input',()=>{resumeFeed();el('clearSearch').hidden=!el('search').value;clearTimeout(timer);timer=setTimeout(resetResults,125);});
 el('archiveAudience').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(resetResults,125);});
 el('archiveSeverity').addEventListener('change',resetResults);
 el('archiveSector').addEventListener('change',resetResults);
@@ -2680,6 +2850,6 @@ el('kevFilter').addEventListener('change',()=>{
 el('reset').addEventListener('click',()=>{el('updatesOnly').checked=false;el('archiveSector').value='';el('archiveSeverity').value='';el('archiveAudience').value='';el('kevFilter').value='';el('ransomFilter').value='';for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
 el('refresh').addEventListener('click',refresh);
 el('more').addEventListener('click',()=>{const prior=cap;cap+=24;draw();const next=el('results').children[prior];if(next){next.querySelector('button')?.focus();}});
-refresh();
+if(routeId())requestEvent(routeId());else refresh();
 </script>
 </body></html>
