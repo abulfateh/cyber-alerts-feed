@@ -660,7 +660,23 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 #briefPage .next-stories{width:100%;min-height:46px;background:transparent;border:none;color:var(--brand);font:620 .86rem system-ui}
 #briefPage .next-stories:hover{background:var(--brand-soft)}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.15.001">
+<style>
+.entity-mark img.local-icon{padding:5px}
+.entity-mark:not(.has-logo){color:var(--brand);background:var(--brand-soft);letter-spacing:.025em}
+.entity-stack{display:inline-block;position:relative;width:44px;height:44px;vertical-align:middle;flex:none}
+.leading h3 .entity-stack{margin:0 10px 3px 0}
+.entity-stack>.entity-mark.entity-mark{position:absolute;top:0;left:0;width:30px;height:30px;margin:0;font-size:.66rem;border-radius:8px;box-shadow:0 0 0 2px var(--surface)}
+.entity-stack>.entity-mark:nth-child(2){top:auto;left:auto;bottom:0;right:0}
+.entity-stack .entity-mark img{padding:3px}
+.more-marks{position:absolute;right:-4px;top:-2px;font:700 10px/16px system-ui;background:var(--brand);color:var(--surface);padding:0 3px;border-radius:8px}
+.affected-panel{margin:14px 0}
+.card .affected-panel h3{font-size:.78rem;margin:0 0 7px;color:var(--secondary);font-weight:600}
+.affected-list{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0;padding:0;list-style:none}
+.affected-list li{display:flex;align-items:center;gap:8px;max-width:100%;overflow-wrap:anywhere;font:600 .88rem/1.4 system-ui}
+.affected-list .entity-mark{width:30px;height:30px}
+.affected-list img.site-icon{padding:3px}
+</style>
+<meta name="cyber-alerts-release" content="2026.12.15.002">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
@@ -1296,6 +1312,37 @@ let catalogReady=false,catalogRequest=null;
 const brandKey=value=>clean(value).normalize('NFKC').replace(/\s*[\p{Dash_Punctuation}\u2212]\s*/gu,'-').replace(/\s+/g,' ').toLowerCase();
 // Match complete names at the start of a product, never arbitrary words in the report.
 const domainTable=[
+ ['GMO Internet','internet.gmo'],['DEUTZ','deutz.com','DEUTZ AG'],['Athene','athene.com','Athene Holding Ltd.'],
+ ['Mailbird','getmailbird.com'],['Popup Maker','wppopupmaker.com'],['Trinity College Dublin','tcd.ie'],
+ ['Shop Pulmuone','shop.pulmuone.co.kr','Pulmuone'],['Ziggo','ziggo.nl'],['Tennis TV','tennistv.com'],
+ ['StreamAMG','streamamg.com','Stream AMG'],['Rakuten Securities','rakuten-sec.co.jp'],
+ ['MARK STYLER','mark-styler.co.jp'],['Mobiliar','mobiliar.ch','Swiss insurer Mobiliar'],['RESE','rese.fr'],
+ ['NHN Techorus','nhn-techorus.com'],['NTT West','ntt-west.co.jp'],['Nishimatsuya','24028.jp'],
+ ['Wizz Air','wizzair.com'],['Vestwell','vestwell.com'],['bravesoft','bravesoft.co.jp'],
+ ['EVE Online','eveonline.com'],['UK Atomic Energy Authority','ukaea.org'],['Deloitte','deloitte.com'],
+ ['HM Hospitales','hmhospitales.com'],['Home Assistant','home-assistant.io'],['Principal Financial Group','principal.com'],
+ ['Gumtree','gumtree.com'],['109 Cinemas','109cinemas.net'],['Woolworths','woolworthsgroup.com.au'],
+ ['Progress','progress.com','Progress Software'],['Vite','vite.dev'],['Mailchimp','mailchimp.com'],
+ ['TP-Link','tp-link.com'],['NETGEAR','netgear.com'],['Ubiquiti','ui.com'],['Docker','docker.com'],
+ ['1Password','1password.com'],['Bitwarden','bitwarden.com'],['LastPass','lastpass.com'],
+ ['Meta','meta.com','Meta Platforms'],['PayPal','paypal.com'],['LinkedIn','linkedin.com'],
+ ['HashiCorp','hashicorp.com'],['Vercel','vercel.com'],['Redis','redis.io'],['MongoDB','mongodb.com'],
+ ['JetBrains','jetbrains.com'],['Check Point','checkpoint.com'],['Barracuda','barracuda.com'],
+ ['OpenSSH','openssh.com'],['Lenovo','lenovo.com'],['HPE','hpe.com','Hewlett Packard Enterprise'],
+ ['ChromeOS','google.com','ChromeOS Flex'],['Latitude.sh','latitude.sh'],['Suntory','suntory.com'],
+ ['FBI','fbi.gov'],['MultiCare Health System','multicare.org'],['Boots Online Doctor','boots.com'],
+ ['Virgin Atlantic','virginatlantic.com'],['Ryanair','ryanair.com'],['Jet2','jet2.com'],
+ ['LOT Polish Airlines','lot.com'],['Prince Philip Dental Hospital','ppdh.org.hk'],
+ ['NetOnNet','netonnet.se'],['Hatena Blog','hatenablog.com'],['ManageMyHealth','managemyhealth.co.nz'],
+ ['Tokyo Disney Resort','tokyodisneyresort.jp'],['RadNet','radnet.com'],['CGI','cgi.com'],
+ ['James Cook University Singapore','jcu.edu.sg'],['New Jersey Department of Labor','nj.gov'],
+ ['LivePocket','livepocket.jp'],['David Jones','davidjones.com'],['City of South Portland','southportland.gov'],
+ ['Global Affairs Canada','international.gc.ca'],['UK Labour Party','labour.org.uk'],
+ ['Singapore Changi Airport','changiairport.com'],['Clinique Bizet','bizet-cliniques-paris.fr'],
+ ['1Bill','originenergy.com.au'],['Zyxel','zyxel.com'],
+ ['Freedesktop.org','freedesktop.org'],['MediaTek','mediatek.com'],['Qualcomm','qualcomm.com'],
+ ['QNAP','qnap.com'],['TOTOLINK','totolink.net'],['AMD','amd.com'],['Honeywell','honeywell.com'],
+ ['Siemens','siemens.com'],['Acronis','acronis.com'],['Broadcom','broadcom.com'],['SonicWall','sonicwall.com'],
  ['enTouch','entouch.co.jp'],['Gaotu Techedu','gaotu.cn','Gaotu'],['JBCC','www.jbcc.co.jp'],
  ['Australia Post','auspost.com.au'],['SU-PAY','su-pay.jp'],['CAINZ','www.cainz.co.jp'],
  ['Aoba-BBT','aoba-bbt.com'],['Australian Finance Group','afgonline.com.au'],['Bunnings','bunnings.com.au'],['Preferred Networks','preferred.jp'],['Monash IVF','monashivf.com'],
@@ -1329,7 +1376,7 @@ for(const [name,domain,...aliases] of domainTable){
 }
 const orderedNames=[...domainAliases.keys()].sort((a,b)=>b.length-a.length);
 function matchesStart(value,key){
- return value===key||(value.startsWith(key)&&/[\s(,:’'|]/u.test(value[key.length]));
+ return value===key||(value.startsWith(key)&&/[\s(,:’'|/;]/u.test(value[key.length]));
 }
 function resolveDomain(record,entry,owner){
  const product=brandKey(clean(entry.product)||clean(record.product)||clean(record.title));
@@ -1337,7 +1384,7 @@ function resolveDomain(record,entry,owner){
  if(match)return match;
  // New organizations need corroboration from a public source matching their name.
  const found=new Map();
- for(const source of arr(arr(record.events).at(-1)?.sources)){
+ for(const source of arr(record.events).flatMap(e=>arr(e?.sources))){
   if(typeof source!=='string')continue;
   let url;try{url=new URL(source);}catch{continue;}
   if(url.protocol!=='https:')continue;
@@ -1353,29 +1400,94 @@ function resolveDomain(record,entry,owner){
  return found.size===1?[...found.values()][0]:null;
 }
 
-function brandFor(record,entry={}){
+// Display data only. Neither feed order nor filtering relies on these fields.
+const legacyNews=new Map([
+ ['news-live-gmo-rental-wing-incident-dec-2026',[['GMO Internet','internet.gmo']]],
+ ['news-live-intellexa-predator-supplier-investigation-2026-12',[]],
+ ['news-live-mailbird-next-windows-installer-2026-12',[['Mailbird','getmailbird.com']]],
+ ['news-live-athene-dec14-2026-personal-information',[['Athene','athene.com']]],
+ ['news-live-2026-12-14-tennis-tv-stream-amg',[['Tennis TV','tennistv.com'],['StreamAMG','streamamg.com']]],
+ ['news-2vhiuj',[['L.L.Bean Japan','llbean.co.jp'],['Toys“R”Us Japan','toysrus.co.jp']]],
+ ['news-1u03mt9',[['Cegedim Outsourcing','cegedim.com']]],
+ ['news-1pw4etp',[['New Look','newlook.com'],['Travis Perkins','travisperkins.co.uk']]],
+ ['news-ucge4f',[['AXA Hong Kong','axa.com.hk'],['Pricerite','pricerite.com.hk']]]
+]);
+function publicHost(input){
+ const host=clean(input).toLowerCase();
+ if(host.length>90||!/^([a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}$/.test(host))return '';
+ return /(^|\.)(?:local|internal|invalid|localhost|test|example|onion|example\.(?:com|org|net))$/.test(host)?'':host;
+}
+const displayData=r=>{
+ const d=r.display_identity;
+ return d&&typeof d==='object'&&!Array.isArray(d)?d:null;
+};
+function affectedMarks(r){
+ if(r.type!=='news')return [];
+ const d=displayData(r);
+ const entries=d?arr(d.affected_organizations):legacyNews.has(r.id)?
+  legacyNews.get(r.id).map(([name,domain])=>({name,domain})):arr(r.affected_organizations);
+ const found=new Map();
+ for(const org of entries){
+  const name=clean(typeof org==='string'?org:org?.name);
+  if(!known(name)||name.length>160||/^(?:unknown|n\/?a|unconfirmed|unspecified|undisclosed|none|null)$/i.test(name))continue;
+  const domain=publicHost(org?.domain);
+  const key=brandKey(name);
+  if(!found.has(key)||(!found.get(key).domain&&domain))found.set(key,{name,domain});
+ }
+ return [...found.values()];
+}
+function organizationBrand(name,domain){
+ const key=brandKey(name);
+ const local=brands.organizations.get(key);
+ const target=domainAliases.get(key)||domainAliases.get(brandKey(local?.name));
+ const parent=local||brands.organizations.get(brandKey(target?.name));
+ const host=publicHost(target?.domain)||publicHost(domain);
+ return {name:parent?.name||target?.name||name,logo:parent?.logo,official:parent?.official,domain:host};
+}
+let productPrefixes=[];
+function productBrand(label,owner){
+ const key=brandKey(label);
+ const direct=brands.products.get(owner+'|'+key)||brands.products.get('|'+key);
+ const candidate=direct?.logo||direct?.official?direct:productPrefixes.find(([prefix])=>matchesStart(key,prefix))?.[1];
+ if(!candidate)return null;
+ // Avoid presenting an arbitrary first mark for a multi-product scope.
+ if(/(?:[,;]|\band\b|\/)\s*/.test(key)&&productPrefixes.some(([prefix,other])=>
+  other!==candidate&&key.split(/(?:[,;]|\band\b|\/)\s*/).slice(1).some(s=>matchesStart(s,prefix))))return null;
+ const vendor=brandKey(candidate.organization);
+ const alias=domainAliases.get(owner);
+ if(owner&&owner!==vendor&&brandKey(alias?.name)!==vendor&&owner!==brandKey(candidate.name)&&owner!==key)return null;
+ return candidate;
+}
+function brandFor(record,entry={},party){
+ if(party)return organizationBrand(party.name,party.domain);
+ const d=displayData(record);
+ if(record.type==='news'&&!d&&legacyNews.has(record.id))return {};
  const names=list=>arr(list).map(x=>typeof x==='string'?x:clean(x?.name)).filter(known);
  const unique=list=>[...new Set(list.filter(known).map(name=>brandKey(brands.organizations.get(brandKey(name))?.name||name)))];
+ const scoped=entry!==record&&record.type==='vulnerability'&&known(entry.product)&&brandKey(entry.product)!==brandKey(record.product);
+ const use=d&&!scoped;
  const declared=unique(values(entry,'vendor'));
- const affected=unique(names(entry.affected_organizations));
- const recordOwners=unique([...values(record,'vendor'),...names(record.affected_organizations),...names(record.vendors),clean(record.organization),clean(record.organization?.name)]);
- const owners=entry===record?recordOwners:declared.length?declared:affected.length?affected:recordOwners;
- if(owners.length>1)return {name:'',logo:''};
- const owner=owners[0];
- const company=brands.organizations.get(owner);
- const exactProduct=clean(entry.product)||clean(record.product);
- const productNames=entry!==record&&known(exactProduct)?[exactProduct]:[exactProduct,...names(entry.affected_products)];
- const productKeys=[...new Set(productNames.filter(known).map(brandKey))];
- const productKey=productKeys[0];
- const product=productKeys.length===1&&(brands.products.get((owner||'')+'|'+productKey)||
-  (!owner||brandKey(company?.name)===productKey?brands.products.get('|'+productKey):null));
- const available=[product,company].find(x=>x?.logo);
- if(available)return available;
- const target=resolveDomain(record,entry,owner);
- const inferred=target&&brands.organizations.get(brandKey(target.name));
- if(inferred?.logo)return inferred;
- if(target)return {...target,official:company?.official||inferred?.official||''};
- return {name:company?.name||owner||'',logo:''};
+ const owners=use?unique([clean(d.company?.name)]):declared.length?declared:unique([...values(record,'vendor'),...names(record.vendors),clean(record.organization),clean(record.organization?.name)]);
+ if(owners.length>1)return {};
+ const owner=owners[0]||'';
+ const products=names(entry.affected_products);
+ const label=use?clean(d.product):clean(entry.product)||clean(record.product)||(products.length===1?products[0]:'');
+ const product=productBrand(label,owner);
+ if(product){
+  const parent=organizationBrand(product.organization,use?d.company?.domain:'');
+  return {...product,parent};
+ }
+ const target=use?null:resolveDomain(record,entry,owner);
+ if(owner||target){
+  const company=organizationBrand(use?clean(d.company?.name):target?.name||clean(entry.vendor)||clean(record.vendor)||owner,use?d.company?.domain:target?.domain);
+  if(!company.logo&&!company.domain&&!company.official&&target?.domain)company.domain=publicHost(target.domain);
+  return company;
+ }
+ if(use&&known(label)){
+  const fallback=domainAliases.get(orderedNames.find(n=>matchesStart(brandKey(label),n)));
+  return fallback?organizationBrand(fallback.name,fallback.domain):{name:label};
+ }
+ return {};
 }
 const iconJobs=new WeakMap();
 const iconObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
@@ -1383,8 +1495,9 @@ const iconObserver=typeof IntersectionObserver==='function'?new IntersectionObse
   iconObserver.unobserve(item.target);iconJobs.get(item.target)?.();
  }
 },{rootMargin:'120px'}):null;
-function paintEntityMark(mark,record,entry,kind){
- const {name,logo,domain,official}=brandFor(record,entry);
+function paintEntityMark(mark,record,entry,kind,party){
+ const item=brandFor(record,entry,party);
+ const name=party?.name||item.name;
  iconObserver?.unobserve(mark);
  mark.classList.remove('has-logo');mark.replaceChildren();
  if(name){
@@ -1395,32 +1508,62 @@ function paintEntityMark(mark,record,entry,kind){
   mark.removeAttribute('role');mark.removeAttribute('aria-label');mark.removeAttribute('title');mark.setAttribute('aria-hidden','true');
  }
  if(!mark.hasChildNodes())mark.append(icon(kind==='vulnerability'?'shield':'newspaper'));
- // For core brands, keep initials if the local catalog is temporarily unavailable.
- const pinned=['Palo Alto Networks','Fortinet','Cisco','Microsoft'].includes(name);
- const sources=[logo,official,!pinned&&domain&&'https://www.google.com/s2/favicons?domain='+encodeURIComponent(domain)+'&sz=64'].filter(Boolean);
+ const sources=[];
+ for(const brand of [item,item.parent].filter(Boolean)){
+  const pinned=['Palo Alto Networks','Fortinet','Cisco','Microsoft'].includes(brand.name);
+  const domain=publicHost(brand.domain);
+  for(const url of [brand.logo,brand.official,!pinned&&domain&&'https://www.google.com/s2/favicons?domain='+domain+'&sz=64']){
+   if(url&&!sources.some(s=>s.url===url))sources.push({url,brand});
+  }
+ }
  const show=()=>{
   if(iconJobs.get(mark)!==show||!sources.length)return;
-  const url=sources.shift();
+  const {url,brand}=sources.shift();
   const image=new Image();image.alt='';image.decoding='async';image.referrerPolicy='no-referrer';
   image.onerror=show;
   image.onload=()=>{
    if(iconJobs.get(mark)!==show)return;
    if(image.naturalWidth<12||image.naturalHeight<8){show();return;}
+   if(brand===item.parent){
+    mark.title=name+' · '+brand.name;
+    mark.setAttribute('aria-label',mark.title);
+   }
    mark.classList.add('has-logo');mark.replaceChildren(image);
   };
-  if(url!==logo)image.className='site-icon';
-  else if(['Microsoft','Google','Apple'].includes(name))image.className='square-mark';
+  image.className=url===brand.logo?'local-icon':'site-icon';
   image.src=url;
  };
  iconJobs.set(mark,show);
- if(logo)show();
+ if(item.logo)show();
  else if(!catalogReady&&catalogRequest)return;
  else if(sources.length&&iconObserver)iconObserver.observe(mark);
  else if(sources.length)show();
 }
-function entityMark(record,entry={},kind=record.type){
+function markNode(record,entry,kind,party){
  const mark=text('span','','entity-mark');
- markScopes.set(mark,[record,entry,kind]);paintEntityMark(mark,record,entry,kind);return mark;
+ markScopes.set(mark,[record,entry,kind,party]);paintEntityMark(mark,record,entry,kind,party);return mark;
+}
+function entityMark(record,entry={},kind=record.type){
+ const parties=affectedMarks(record);
+ if(parties.length<2)return markNode(record,entry,kind,parties[0]);
+ const stack=text('span','','entity-stack');
+ stack.title=parties.map(x=>x.name).join(' · ');
+ for(const org of parties.slice(0,2))stack.append(markNode(record,entry,kind,org));
+ if(parties.length>2)stack.append(text('span','+'+(parties.length-2),'more-marks'));
+ return stack;
+}
+function appendAffected(wrapper,record){
+ const parties=affectedMarks(record);
+ if(!parties.length)return;
+ const panel=text('section','','affected-panel');
+ panel.append(text('h3',parties.length===1?'Affected organization':'Affected organizations'));
+ const list=text('ul','','affected-list');
+ for(const party of parties){
+  const row=text('li','');
+  row.append(markNode(record,{},'news',party),text('span',party.name));
+  list.append(row);
+ }
+ panel.append(list);wrapper.append(panel);
 }
 function requestBrandCatalog(){
  if(catalogReady||catalogRequest)return;
@@ -1443,12 +1586,12 @@ async function loadBrandCatalog(){
   for(const group of ['organizations','products'])for(const item of data[group].slice(0,2000)){
    if(!clean(item?.name))continue;
    const logo=clean(item.logo);
-   const entry={name:item.name,logo:logo.length<150000&&/^data:image\/png;base64,iVBORw0KGgo[A-Za-z0-9+/]+={0,2}$/.test(logo)?logo:''};
+   const entry={name:item.name,organization:clean(item.organization),logo:logo.length<150000&&/^data:image\/png;base64,iVBORw0KGgo[A-Za-z0-9+/]+={0,2}$/.test(logo)?logo:''};
    // A catalog editor can supply a verified image on the company's own domain.
-   if(group==='organizations'&&clean(item.official_logo)){
+   if(clean(item.official_logo)){
     try{
      const url=new URL(item.official_logo);
-     const host=domainAliases.get(brandKey(item.name))?.domain;
+     const host=domainAliases.get(brandKey(group==='products'?item.organization:item.name))?.domain;
      if(host&&url.protocol==='https:'&&!url.username&&!url.password&&!url.port&&
        (url.hostname===host||url.hostname.endsWith('.'+host)))entry.official=url.href;
     }catch{}
@@ -1459,6 +1602,8 @@ async function loadBrandCatalog(){
     if(group==='products'&&item.match_without_organization===true)brands.products.set('|'+brandKey(name),entry);
    }
   }
+  productPrefixes=[...brands.products].filter(([key,p])=>key.startsWith('|')&&(p.logo||p.official))
+    .map(([key,p])=>[key.slice(1),p]).sort((a,b)=>b[0].length-a[0].length);
   return true;
  }catch{return false;}
 }
@@ -1736,8 +1881,9 @@ function card(record,filters={}) {
  const title=clean(arr(record.events).at(-1)?.title)||clean(record.title)||clean(record.product)||'Untitled record';
  const updates=arr(record.events);
  const latest=updates.at(-1);
- tags.prepend(entityMark(record,vulnerable?displayAssessment(record,latest,filters)[0]:{}));
+ if(!affectedMarks(record).length)tags.prepend(entityMark(record,vulnerable?displayAssessment(record,latest,filters)[0]:{}));
  wrapper.append(tags,text('h2',title),timeline(record,true));
+ if(!vulnerable)appendAffected(wrapper,record);
  if(vulnerable){
   const assessment=displayAssessment(record,latest,filters);
 
