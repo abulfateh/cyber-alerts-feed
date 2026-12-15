@@ -1,20 +1,51 @@
 'use strict';
 self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', e=>e.waitUntil(self.clients.claim()));
+// Cloudflare sends the public event ID as the notification tag.
+const eventId=value=>typeof value==='string'&&/^evt-live-[A-Za-z0-9-]{1,150}$/.test(value)?value:'';
+const windows=async()=>(await self.clients.matchAll({type:'window',includeUncontrolled:true}))
+ .filter(client=>client.url.startsWith(self.registration.scope));
 self.addEventListener('push', e=>{
  let p;try{p=e.data?.json();}catch{}
  const title=String(p?.title||'Cyber Alerts').slice(0,100);
  const body=String(p?.body||'Open Cyber Alerts to check for updates.').slice(0,180);
- e.waitUntil(self.registration.showNotification(title,{body,tag:String(p?.tag||'cyber-alerts').slice(0,170),icon:new URL('radar-192.png',self.registration.scope).href,badge:new URL('radar-badge.png',self.registration.scope).href}));
+ const tag=String(p?.tag||'cyber-alerts').slice(0,170),id=eventId(tag);
+ const shown=self.registration.showNotification(title,{body,tag,data:{eventId:id},icon:new URL('radar-192.png',self.registration.scope).href,badge:new URL('radar-badge.png',self.registration.scope).href});
+ e.waitUntil(Promise.all([shown,id&&windows().then(tabs=>{
+  for(const t of tabs)t.postMessage({type:'cyber-feed-changed',id});
+ }).catch(()=>{})]));
 });
+function sendRoute(client,id){
+ return new Promise(resolve=>{
+  const channel=new MessageChannel();
+  const finish=handled=>{clearTimeout(timer);channel.port1.close();resolve(handled)};
+  const timer=setTimeout(()=>finish(false),1100);
+  channel.port1.onmessage=e=>finish(e.data===id);
+  try{client.postMessage({type:'cyber-open-event',id},[channel.port2])}catch{finish(false)}
+ });
+}
 self.addEventListener('notificationclick', e=>{
+ const id=eventId(e.notification.data?.eventId)||eventId(e.notification.tag);
+ const url=new URL('index.html',self.registration.scope);
+ url.searchParams.set('release','2026.12.15.005');
+ if(id)url.hash='event='+id;
+ else if(e.notification.tag==='cyber-alerts-test')url.hash='notifications';
  e.notification.close();
- const scope=self.registration.scope;
  e.waitUntil((async()=>{
-  const tabs=await self.clients.matchAll({type:'window',includeUncontrolled:true});
-  const app=tabs.find(t=>t.url.startsWith(scope));
-  if(app) return app.focus();
-  return self.clients.openWindow(scope);
+  const tabs=await windows().catch(()=>[]);
+  const app=tabs.find(t=>t.focused)||tabs[0];
+  if(app){
+   try{
+    if(id){
+     const focused=app.focus().catch(()=>null);
+     if(await sendRoute(app,id)&&await focused)return;
+    }
+    // A tab with an older app cannot acknowledge. Load the event URL there.
+    const target=await app.navigate(url.href);
+    if(target){await target.focus();return}
+   }catch{}
+  }
+  return self.clients.openWindow(url.href);
  })());
 });
 
