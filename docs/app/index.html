@@ -371,7 +371,7 @@ html:not(.with-labels) .repeated-scope{display:none}
 .kev-line{padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:4px}
 .kev-line strong,.kev-due{color:var(--ink);font-weight:700}
 .kev-body a{display:inline-flex;min-height:36px;align-items:center;width:fit-content}
-#kevFilter{max-width:340px}
+.report-latest{display:block;color:var(--secondary);line-height:1.4;font-size:.84rem;overflow-wrap:anywhere;margin:4px 0}#kevFilter{max-width:340px}
 .kev-options{margin:12px 0}
 .kev-options small{display:block;color:var(--secondary);margin-top:4px}
 .leading-copy .kev{color:var(--ink)}
@@ -676,13 +676,13 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 .affected-list .entity-mark{width:30px;height:30px}
 .affected-list img.site-icon{padding:3px}
 </style>
-<meta name="cyber-alerts-release" content="2026.12.15.002">
+<meta name="cyber-alerts-release" content="2026.12.15.003">
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#0c1521">
 <link rel="icon" type="image/png" sizes="32x32" href="./radar-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./radar-180.png">
 <script defer src="./client.js"></script>
-<script defer src="./push-settings-v7.js"></script> <!-- app lifecycle -->
+<script defer src="./push-settings-v8.js?release=2026.12.15.003"></script> <!-- app lifecycle -->
 </head>
 <body><a class="skip" href="#contentStart">Skip to content</a><main>
 <header>
@@ -744,6 +744,7 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
  <div><label for="archiveSector">Target sector</label><select id="archiveSector" aria-describedby="archiveSectorHint"><option value="">Any target sector</option><option value="status:reported">Any reported sector</option><option value="status:unknown">Unknown after review</option><option value="status:unreviewed">Not yet reviewed</option><option value="status:not_applicable">Not applicable</option></select><small id="archiveSectorHint" class="muted">Source-reported targeting, not impact or audience.</small></div>
  <div><label for="archiveAudience">Target audience</label><input type="search" id="archiveAudience" placeholder="e.g. developers, customers" autocomplete="off"></div>
  <div><label for="archiveSeverity">Severity</label><select id="archiveSeverity"><option value="">Any severity</option><option value="critical">Critical</option><option value="high">High</option><option value="important">Important (vendor rating)</option><option value="medium">Medium</option><option value="moderate">Moderate (vendor rating)</option><option value="low">Low</option><option value="informational">Informational</option><option value="sev-1">SEV-1 (incident rating)</option><option value="unrated">Not rated / not recorded</option><option value="other">Other recorded rating</option></select></div><div class="kev-options"><label for="kevFilter">CISA KEV</label><select id="kevFilter"><option value="">Any</option><option value="listed">Listed · at least one CVE</option><option value="absent">Not listed</option><option value="unknown">Unknown / no CVE</option></select></div>
+ <div><label for="ransomFilter">Ransomware use</label><select id="ransomFilter"><option value="">Any</option><option value="confirmed">Confirmed use</option></select><small class="muted">CISA KEV or a linked report of exploitation in a ransomware attack.</small></div>
 </div>
 
 <div id="vulnOptions">
@@ -759,7 +760,7 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 <section class="feed" aria-labelledby="feed-heading">
 <div class="desk-bar"><h2 id="feed-heading">Reports</h2><button class="label-toggle" aria-label="Labels" type="button" aria-pressed="false" title="Show assessment labels">Labels</button><p id="resultCount" class="muted" role="status" tabindex="-1">Loading alerts…</p></div>
 <div class="order-tools">
-<label>Sort by <select id="archiveOrder"><option value="start">First Reported</option><option value="activity">Last Updated</option></select></label>
+<label>Sort by <select id="archiveOrder"><option value="activity">Last Updated</option><option value="start">First Reported</option></select></label>
 <label><input type="checkbox" id="updatesOnly">With updates only</label>
 </div>
 <div id="results" aria-label="Alert records" aria-busy="true"></div>
@@ -778,7 +779,7 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
      <div class="push-block">
       <fieldset class="push-picks"><legend>Alert types</legend>
        <label class="push-check"><input id="pushVuln" type="checkbox" checked><span><strong>Vulnerabilities</strong><small>Apply the rule below.</small></span></label>
-       <label class="push-check"><input id="pushNews" type="checkbox"><span><strong>Cybersecurity news</strong><small>Match the alert details below. KEV applies only to vulnerabilities.</small></span></label>
+       <label class="push-check"><input id="pushNews" type="checkbox"><span><strong>Cybersecurity news</strong><small>Match the alert details below. KEV and ransomware use apply only to vulnerabilities.</small></span></label>
       </fieldset>
      </div>
      <div class="push-block">
@@ -796,8 +797,9 @@ html:not(.with-labels) .list-assessment .signal-strip button.signal{width:100%;m
 <label>Target sector<select id="pushSector"><option value="">Any target sector</option><option value="status:reported">Any reported sector</option><option value="status:unknown">Unknown after review</option><option value="status:unreviewed">Not yet reviewed</option><option value="status:not_applicable">Not applicable</option></select></label>
 <label>Severity<select id="pushSeverity"><option value="">Any severity</option><option value="critical">Critical</option><option value="high">High</option><option value="important">Important (vendor rating)</option><option value="medium">Medium</option><option value="moderate">Moderate (vendor rating)</option><option value="low">Low</option><option value="informational">Informational</option><option value="sev-1">SEV-1 (incident rating)</option><option value="unrated">Not rated / not recorded</option><option value="other">Other recorded rating</option></select></label>
 <label id="kevRuleLabel">CISA KEV<select id="pushKev"><option value="">Any</option><option value="listed">Listed · at least one CVE</option><option value="absent">Not listed</option><option value="unknown">Unknown / no CVE</option></select></label>
+<label id="ransomRuleLabel">Ransomware use<select id="pushRansom"><option value="">Any</option><option value="confirmed">Confirmed use</option></select></label>
 </div>
-<p class="muted">All selected details must match. Audience matches every word. KEV applies to vulnerabilities only.</p><details id="pickArchive"><summary>Choose from Archive</summary>
+<p class="muted">All selected details must match. Audience matches every word. Confirmed use can come from CISA or a linked incident report. KEV and ransomware use apply to vulnerabilities only.</p><details id="pickArchive"><summary>Choose from Archive</summary>
 <p id="pickHelp" class="muted"></p><div id="pickList"></div>
        <button type="button" id="pushImport">Use selected filters</button></details></section><div class="push-block" id="pushVulnEditor">
       <fieldset class="push-picks"><legend>Vulnerability rule</legend>
@@ -888,9 +890,140 @@ function parseKev(data){
   if(!/^CVE-\d{4}-\d{4,}$/.test(id)||map.has(id))throw Error('Invalid CVE');
   const added=dayNumber(v.dateAdded),due=dayNumber(v.dueDate);
   const days=added!==null&&due!==null&&due>=added?due-added:null;
-  map.set(id,{id,added,due,days,action:clean(v.requiredAction)});
+  map.set(id,{id,added,due,days,ransom:v.knownRansomwareCampaignUse==='Known',action:clean(v.requiredAction)});
  }
  return {map,version:data.catalogVersion};
+}
+// Only sourced, affirmative observations count. Keep the source and the exact CVE together.
+function ransomwareIndex(rows){
+ const index=new Map(), list=x=>Array.isArray(x)?x:[], ids=x=>[...new Set(list(x).map(v=>String(v).toUpperCase()).filter(v=>/^CVE-\d{4}-\d{4,}$/.test(v)))];
+ for(const r of rows)for(const e of list(r.events)){
+  if(!e)continue;
+  const t=Date.parse(e.reported_at);
+  if(!Number.isFinite(t))continue;
+  const add=(id,source)=>{if(!index.has(id))index.set(id,[]);index.get(id).push({t,source})};
+  const urls=list(e.sources).map(s=>typeof s==='string'?s:s?.url).filter(s=>/^https:\/\/[a-z0-9.-]+\//i.test(s));
+  const scope=ids(list(e.cves).length?e.cves:r.cves);
+  for(const k of list(e.kev))if(k?.known_ransomware_campaign_use==='Known'&&scope.includes(k.cve))add(k.cve,'CISA KEV');
+  for(const a of list(e.ransomware_evidence))if(a?.status==='confirmed'&&urls.includes(a.source)&&ids([a.cve]).length&&(!scope.length||scope.includes(a.cve)))add(a.cve,a.source);
+  const report=urls.find(u=>!/^https:\/\/(?:[\w.-]+\.)?(?:cisa\.gov|cve\.org|nist\.gov|github\.com|githubusercontent\.com)\//i.test(u));
+  if(!report)continue;
+  const body=[e.title,e.summary].join('. ');
+  if(!/ransomware/i.test(body))continue;
+  const targets=scope.length?scope:ids(body.match(/CVE-\d{4}-\d{4,}/gi));
+  if(targets.length!==1)continue;
+  const id=targets[0];
+  const uncertain=/\b(?:not|no|never|potential(?:ly)?|risk|rumou?rs?|possible|possibly|could|might|may|attempts?|unconfirmed|unknown|unclear|suspected|unlikely|hypothetical|simulat\w*|denied|without|unverified|retracted|reportedly|claims?|alleged\w*)\b/i;
+  const direct=/\b(?:ransomware (?:operators|actors|affiliates|groups?|gangs?) (?:have |are |actively )?exploit(?:ed|ing|s)?|exploit(?:ed|ation|ing)\b[^.!?]{0,80}?(?:to (?:deploy|deliver|install|spread)|in(?: a| an)?) (?:[\w-]+ ){0,2}ransomware|(?:traced|linked|links|ties|tied) (?:[\w-]+ ){0,3}ransomware (?:deployment )?[^.!?]{0,60}\bto (?:CVE-|(?:the |a |an )?(?:vulnerable|vulnerability|flaw|exploit|[\w-]+ intrusion))|(?:confirmed|observed|documented) (?:active )?ransomware (?:exploitation|use|deployment) (?:of|via|through|using))\b/i;
+  for(const sentence of body.split(/[.!?;\n]+(?:\s+|$)/)){
+   if(!/ransomware/i.test(sentence)||uncertain.test(sentence))continue;
+   const refs=ids(sentence.match(/CVE-\d{4}-\d{4,}/gi));
+   if(refs.some(v=>v!==id)||((r.type==='news'||!scope.length)&&!refs.includes(id)))continue;
+   if(direct.test(sentence)){add(id,report);break}
+  }
+ }
+ return index;
+}
+// Keep incoming event identities and original reports intact. Cards and push have different scopes.
+let rawFeed=[],firstByCve=new Map();
+function firstReports(rows){
+ const first=new Map();
+ for(const row of rows)if(row.type==='vulnerability')for(const event of row.events||[]){
+  const at=Date.parse(event.reported_at);
+  if(!Number.isFinite(at))continue;
+  for(const id of (event.cves?.length?event.cves:row.cves)||[]){
+   const old=first.get(id);
+   if(!old||at<old.at||(at===old.at&&event.id<old.id))first.set(id,{at,id:event.id});
+  }
+ }
+ return first;
+}
+function eventIsNew(row,e,pos){
+ const ids=e.cves?.length?e.cves:row.cves;
+ return row.type==='vulnerability'&&ids?.length?ids.some(id=>firstByCve.get(id)?.id===e.id):pos===0;
+}
+function mergeRecords(rows){
+ const loose=[],groups=new Map(),related=new Map();
+ for(const r of rows){
+  if(r.type==='news'){
+   loose.push(r);
+   for(const e of arr(r.events)){
+    const refs=new Set([...kevIds(e),...kevIds(r),...(([e.title,e.summary].join(' ').toUpperCase()).match(/\bCVE-\d{4}-\d{4,}\b/g)||[])]);
+    for(const id of refs){
+     if(!related.has(id))related.set(id,new Map());
+     related.get(id).set(e.id,{...e,linkedNews:true});
+    }
+   }
+   continue;
+  }
+  const ids=kevIds(r);
+  if(!ids.length){loose.push(r);continue;}
+  for(const id of ids){
+   if(!groups.has(id))groups.set(id,[]);
+   groups.get(id).push(r);
+  }
+ }
+ const cards=[];
+ for(const [id,parents] of groups){
+  const dedicated=parents.filter(x=>kevIds(x).length===1);
+  const base=(dedicated.length?dedicated:parents).slice().sort((a,b)=>Date.parse(a.first_reported_at)-Date.parse(b.first_reported_at))[0];
+  const seen=new Map();
+  for(const row of parents)for(const e of arr(row.events)){
+   if(kevIds(e).length&&!kevIds(e).includes(id))continue;
+   const k=clean(e.id)||JSON.stringify([e.reported_at,e.title,e.summary]);
+   if(seen.has(k))continue;
+   const a=e.assessment,parts=arr(a?.affected_components);
+   const own=parts.filter(p=>clean(p?.cve).toUpperCase()===id);
+   const scoped=own.length?{...own[0],affected_components:own}:parts.length&&parts.some(p=>clean(p?.cve))?null:a;
+   const shared=kevIds(e).length?kevIds(e):kevIds(row);
+   seen.set(k,{...e,assessment:scoped,sharedCves:shared.length>1?shared:[],originRecord:row.id});
+  }
+  const events=[...seen.values()].sort((a,b)=>Date.parse(a.reported_at)-Date.parse(b.reported_at)||(a.id<b.id?-1:a.id>b.id?1:0));
+  if(!events.length)continue;
+  const first=events[0],last=events.at(-1);
+  const specific=events.find(e=>arr(e.assessment?.affected_components).some(c=>c.cve===id));
+  const firstSolo=events.find(e=>!e.sharedCves.length);
+  const name=clean(firstSolo?.product)||clean(specific?.assessment?.product)||clean(base.product)||clean(first.title)||id;
+  const pieces=arr(base.affected_components).filter(a=>clean(a?.cve).toUpperCase()===id||(!a?.cve&&kevIds(base).length===1));
+  const card={...base,id:id.toLowerCase(),cves:[id],title:name,product:name,cardTitle:name,events,affected_components:pieces,
+   first_reported_at:first.reported_at,updated_at:last.reported_at,
+   relatedNews:[...(related.get(id)?.values()||[])].filter(e=>!seen.has(e.id))};
+  if(!dedicated.length&&specific){
+   for(const key of keys)card[key]=specific.assessment[key]||'unknown';
+   card.vendor_candidates=arr(specific.assessment.vendor_candidates);
+   card.social_trend_evidence=specific.assessment.social_trend_evidence;
+  }
+  cards.push(card);
+ }
+ return [...cards,...loose];
+}
+let ransomReports=new Map();
+function ransomMatches(r,at=Infinity){
+ if(r.type!=='vulnerability')return [];
+ const hits=[];
+ for(const id of kevIds(r)){
+  const sources=new Set((ransomReports.get(id)||[]).filter(v=>v.t<=at).map(v=>v.source));
+  if(kev?.map.get(id)?.ransom)sources.add('CISA KEV');
+  if(sources.size)hits.push({id,sources});
+ }
+ return hits;
+}
+function showRansom(parent,r,full=false){
+ const hits=ransomMatches(r);
+ if(!hits.length)return;
+ const line=text(full?'div':'span','','kev-meta');
+ line.append(text('strong','Ransomware use','kev-tag'));
+ for(const {id,sources} of hits){
+  if(kevIds(r).length>1||full)line.append(text('span',id));
+  if(full)for(const source of sources){
+   const cisa=source==='CISA KEV';
+   let url;try{url=new URL(cisa?kevPage+'?search_api_fulltext='+encodeURIComponent(id):source)}catch{continue}
+   if(url.protocol!=='https:')continue;
+   const link=text('a',(cisa?source:url.hostname.replace(/^www\./,''))+' ↗');
+   link.href=url.href;link.rel='noopener noreferrer';link.target='_blank';line.append(link);
+  }
+ }
+ parent.append(line);
 }
 let kev=null;
 async function fetchKev(){
@@ -1035,12 +1168,13 @@ let archiveSearchData=new Map();
 
 const viewKey='cyber-alerts:archive-workspace:v1';
 function saveWorkspace(){
- try{sessionStorage.setItem(viewKey,JSON.stringify({active,order:el('archiveOrder').value,updatesOnly:el('updatesOnly').checked,kevFilter:el('kevFilter').value,query:el('search').value,audience:el('archiveAudience').value,severity:el('archiveSeverity').value,targetSector:el('archiveSector').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
+ try{sessionStorage.setItem(viewKey,JSON.stringify({active,order:el('archiveOrder').value,updatesOnly:el('updatesOnly').checked,kevFilter:el('kevFilter').value,ransom:el('ransomFilter').value,query:el('search').value,audience:el('archiveAudience').value,severity:el('archiveSeverity').value,targetSector:el('archiveSector').value,filters:copyFilters(),selection,reading,cap,history:!!el('reading').querySelector('details[open]:not(.latest-sources)')}));}catch{}
 }
 function restoreWorkspace(){
  try{
   const s=JSON.parse(sessionStorage.getItem(viewKey));
   if(!s)return;
+  if(s.ransom==='confirmed')el('ransomFilter').value=s.ransom;
   if(['listed','absent','unknown'].includes(s.kevFilter))el('kevFilter').value=s.kevFilter;
   if(['all','news','vulnerability'].includes(s.active))active=s.active;
   el('archiveOrder').value=s.order==='activity'?'activity':'start';
@@ -1079,11 +1213,11 @@ function checkPicked(){
  el('pushImport').textContent=n?'Use '+n+' selected':'Use selected filters';
  if(n&&el('pushImport').disabled)el('pushImport').textContent='Limit each criterion to 100 choices';
 }
-const detailSources={audience:'archiveAudience',severity:'archiveSeverity',sector:'archiveSector',kev:'kevFilter'};
+const detailSources={audience:'archiveAudience',severity:'archiveSeverity',sector:'archiveSector',kev:'kevFilter',ransomware:'ransomFilter'};
 function archiveRule(){
  const rule=active==='news'?{}:selectsValue();
  for(const [key,id] of Object.entries(detailSources)){
-  const value=el(id).value.trim();if(value&&(key!=='kev'||active!=='news'))rule[key]=[value];
+  const value=el(id).value.trim();if(value&&(!['kev','ransomware'].includes(key)||active!=='news'))rule[key]=[value];
  }
  return rule;
 }
@@ -1091,7 +1225,7 @@ function fillPicker(){
  const box=el('pickList');box.replaceChildren();
  const filters=archiveRule();
  for(const [k,values] of Object.entries(filters)){
-  const src=el(detailSources[k]);box.append(text('strong',src?({audience:'Target audience',sector:'Target sector',severity:'Severity',kev:'CISA KEV'})[k]:labels[k][0]));
+  const src=el(detailSources[k]);box.append(text('strong',src?({audience:'Target audience',sector:'Target sector',severity:'Severity',kev:'CISA KEV',ransomware:'Ransomware use'})[k]:labels[k][0]));
   for(const v of values){
    const row=text('label','','push-check'),input=document.createElement('input');
    input.type='checkbox';input.dataset.key=k;input.value=v;input.checked=true;
@@ -1111,7 +1245,7 @@ el('choosePush').onclick=()=>{
  focus.focus();focus.scrollIntoView({block:'center'});
 };
 
-window.cyberPushFeed=()=>({records,ready,stale:el('feedStatus').hasAttribute('data-stale')});
+window.cyberPushFeed=()=>({records:rawFeed,ready,stale:el('feedStatus').hasAttribute('data-stale')});
 function sendFilterChange(){window.dispatchEvent(new CustomEvent('cyber-alert-filters-changed',{detail:copyFilters()}));}
 const matchesFilter = (r,a,selected) => {
  const scoped=applicableTrend(r,a);
@@ -1195,7 +1329,7 @@ function populateFilters() {
 function setTab(value){
  active=value;reading=false;selection='';
  for(const b of tabs)b.setAttribute('aria-pressed',String(b.dataset.tab===value));
- el('vulnOptions').hidden=active==='news';el('kevFilter').parentElement.hidden=active==='news';
+ el('vulnOptions').hidden=active==='news';el('kevFilter').parentElement.hidden=el('ransomFilter').parentElement.hidden=active==='news';
  resetResults();
 }
 function sourceList(src) {
@@ -1711,12 +1845,13 @@ function listAssessment(record,[entry,scope]){
  return block;
 }
 function listTitle(record){
- const title=clean(arr(record.events).at(-1)?.title)||clean(record.title)||clean(record.product)||'Untitled record';
+ const title=clean(record.cardTitle)||clean(arr(record.events).at(-1)?.title)||clean(record.title)||clean(record.product)||'Untitled record';
  return record.type==='vulnerability'?title.replace(/\s+—\s+(?:Vulnerability Alert|Vulnerability Update|Security Advisory)$/i,''):title;
 }
 function eventCard(e,showAssessment=false,record=null){
  const wrap=text('section','','event');
- wrap.append(text('h3',clean(e.type)||'Report'),text('p',date(e.reported_at,true),'muted'));
+ wrap.append(text('h3',clean(e.title)||clean(e.type)||'Report'),text('p',[date(e.reported_at,true),e.linkedNews?'Related news':clean(e.type)].filter(Boolean).join(' · '),'muted'));
+ if(e.sharedCves?.length)wrap.append(text('p','Joint report · '+e.sharedCves.join(' · '),'criteria-note'));
  if(e.summary)wrap.append(text('p',clean(e.summary)));
  if(e.recommended_action)wrap.append(text('p','Recommended action: '+clean(e.recommended_action)));
  if(showAssessment&&(e.assessment||keys.some(k=>known(e[k])))){
@@ -1878,15 +2013,19 @@ function card(record,filters={}) {
  const kind=text('span','','tag kind');kind.append(icon(vulnerable?'shield':'newspaper'),text('span',vulnerable?'Vulnerability':'News'));tags.append(kind);
  for(const cve of arr(record.cves)) if(clean(cve))tags.append(text('span',cve,'tag'));
 
- const title=clean(arr(record.events).at(-1)?.title)||clean(record.title)||clean(record.product)||'Untitled record';
+ const title=clean(record.cardTitle)||clean(arr(record.events).at(-1)?.title)||clean(record.title)||clean(record.product)||'Untitled record';
  const updates=arr(record.events);
+ const history=[...updates,...arr(record.relatedNews)].sort((a,b)=>Date.parse(a.reported_at)-Date.parse(b.reported_at));
  const latest=updates.at(-1);
  if(!affectedMarks(record).length)tags.prepend(entityMark(record,vulnerable?displayAssessment(record,latest,filters)[0]:{}));
  wrapper.append(tags,text('h2',title),timeline(record,true));
+ if(record.cardTitle&&latest?.title&&latest.title!==title)wrapper.append(text('p',latest.title,'change-reason'));
+ if(latest?.sharedCves?.length)wrapper.append(text('p','Joint report · '+latest.sharedCves.join(' · '),'criteria-note'));
  if(!vulnerable)appendAffected(wrapper,record);
  if(vulnerable){
   const assessment=displayAssessment(record,latest,filters);
 
+  showRansom(wrapper,record,true);
   wrapper.append(criteria(...assessment),kevBlock(record,true));
   if(reportNote(record,assessment[0]))wrapper.append(text('p','Exploitation report · status unconfirmed','report-note'));
  }
@@ -1907,11 +2046,11 @@ function card(record,filters={}) {
  }
  if(updates.length||arr(record.affected_components).length){
   const details=document.createElement('details');
-  details.append(text('summary',updates.length===1?'Report details':'History ('+updates.length+')'));
+  details.append(text('summary',history.length===1?'Report details':'History ('+history.length+')'));
   let populated=false;
   function populate(){
    if(populated)return;populated=true;
-   for(const update of updates.slice().reverse())if(update)details.append(eventCard(update,vulnerable,record));
+   for(const update of history.slice().reverse())if(update)details.append(eventCard(update,vulnerable&&!update.linkedNews,record));
    if(arr(record.affected_components).length){details.append(text('h3','Additional classification evidence'));for(const c of record.affected_components)details.append(eventCard({...c,type:clean(c.product)||'Affected component'},vulnerable));}
   }
   if(reopenHistory){details.open=true;populate();reopenHistory=false;}
@@ -1927,7 +2066,8 @@ function matches(r,words,filters,extra){
  if(extra.severity&&!field.bands.includes(extra.severity))return false;
  if(extra.audience.length&&!extra.audience.every(w=>field.audienceText.includes(w)))return false;
  if(active!=='all'&&r.type!==active)return false;
- if(!words.every(w=>searchCache.get(r).includes(w)))return false;
+ if(!words.every(w=>/^cve-\d{4}-\d{4,}$/i.test(w)&&active!=='news'?kevIds(r).includes(w.toUpperCase()):searchCache.get(r).includes(w)))return false;
+ if(active!=='news'&&el('ransomFilter').value&&!ransomMatches(r).length)return false;
  if(active!=='news'&&el('kevFilter').value&&(r.type!=='vulnerability'||kevStatus(r).status!==el('kevFilter').value))return false;
  const filtersList=Object.entries(filters);
  if(!filtersList.length)return true;
@@ -1936,11 +2076,11 @@ function matches(r,words,filters,extra){
 }
 function activeFilters(f){
  const chips=el('applied'), chosen=Object.entries(f);
- const select=el('kevFilter');
+ const select=el('kevFilter'),ransom=el('ransomFilter'),showRansom=active!=='news'&&ransom.value;
  const audience=el('archiveAudience'),severity=el('archiveSeverity'),sector=el('archiveSector');
  const show=active!=='news'&&select.value;
- chips.replaceChildren();chips.hidden=!chosen.length&&!show&&!audience.value.trim()&&!severity.value&&!sector.value;
- for(const [field,name,value] of [[sector,'Target sector',sector.value&&sector.selectedOptions[0].textContent],[audience,'Target audience',audience.value.trim()],[severity,'Severity',severity.value&&severity.selectedOptions[0].textContent]]){
+ chips.replaceChildren();chips.hidden=!chosen.length&&!show&&!showRansom&&!audience.value.trim()&&!severity.value&&!sector.value;
+ for(const [field,name,value] of [[ransom,'Ransomware use',showRansom&&ransom.selectedOptions[0].textContent],[sector,'Target sector',sector.value&&sector.selectedOptions[0].textContent],[audience,'Target audience',audience.value.trim()],[severity,'Severity',severity.value&&severity.selectedOptions[0].textContent]]){
   if(!value)continue;
   const clear=text('button',name+' · '+value+' ×');clear.type='button';clear.setAttribute('aria-label','Remove '+name+' filter');
   clear.onclick=()=>{field.value='';resetResults();(el("filtersPanel").hidden?el("filterSummary"):field).focus();};chips.append(clear);
@@ -1973,7 +2113,8 @@ function row(r,filters){
  b.append(identity);
  if(arr(r.cves).length)header.prepend(text('span',r.cves.join(' · '),'row-cve'));
  b.append(header,timeline(r));
- if(isVuln){const {hits,ids}=kevStatus(r);showWindow(b,hits,ids);}
+ if(r.cardTitle&&r.events.at(-1)?.title&&r.events.at(-1).title!==r.cardTitle)b.append(text('small',r.events.at(-1).title,'report-latest'));
+ if(isVuln){const {hits,ids}=kevStatus(r);showWindow(b,hits,ids);showRansom(b,r);}
  b.addEventListener('click',()=>{reopenHistory=false;selection=key;reading=true;renderReader(true);saveWorkspace();});
  node.append(b);
  if(isVuln)node.append(listAssessment(r,classification));
@@ -2008,7 +2149,7 @@ function goBack(){
 function draw(){
  const words=el('search').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
  const f=active==='news'?{}:selectsValue();const nf=Object.values(f).reduce((n,v)=>n+v.length,0);
- updateFilterSummary(nf+Number(active!=='news'&&!!el('kevFilter').value)+Number(!!el('archiveSector').value));
+ updateFilterSummary(nf+Number(active!=='news'&&!!el('ransomFilter').value)+Number(active!=='news'&&!!el('kevFilter').value)+Number(!!el('archiveSector').value));
  activeFilters(f);el('clearSearch').hidden=!el('search').value;
  if(!ready)return;
  const extra={audience:archiveWords(el('archiveAudience').value),severity:el('archiveSeverity').value,sector:el('archiveSector').value};
@@ -2118,11 +2259,13 @@ function dispatches(where,items,updated){
   kicker.append(text('span',updated?c.reason:'New to feed · '+type),time);
   const title=listTitle(r),suffix=' — '+c.reason;
   b.append(kicker,text('span',updated&&title.endsWith(suffix)?title.slice(0,-suffix.length):title,'story-title'));
+  if(r.cardTitle&&c.events.at(-1)?.title&&c.events.at(-1).title!==r.cardTitle)b.append(text('small',c.events.at(-1).title,'report-latest'));
   if(updated)b.append(text('small',type+' · First reported '+date(c.first)+' · '+c.count+(c.count===1?' update':' updates'),'story-origin'));
   const extra=arr(r.cves).map(clean).filter(Boolean).join(' · ');
   if(extra)b.append(text('small',extra));
   if(kind==='vulnerability'){
    const {hits,ids,status}=kevStatus(r);
+   showRansom(b,r);
    if(hits.length)showWindow(b,hits,ids);
    else b.append(text('span','CISA KEV · '+(status==='absent'?'Not listed':ids.length?'Unknown':'No CVE'),'kev-empty'));
   }
@@ -2359,10 +2502,13 @@ async function refresh(){
   const data=await response.json();
   if(!Array.isArray(data.items))throw new Error('Unexpected feed structure');
   kev=await kevRequest;
-  records=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type));
+  rawFeed=data.items.filter(r=>r&&['vulnerability','news'].includes(r.type));
+  firstByCve=firstReports(rawFeed);
+  ransomReports=ransomwareIndex(rawFeed);
+  records=mergeRecords(rawFeed);
   populateSectorOptions(records);
   archiveSearchData=new Map(records.map(r=>{const f=archiveFields(r);return [r,{...f,targeting:reportTargeting(r),audienceText:f.audience.toLowerCase(),bands:archiveSeverityBands(f.severity)}];}));
-  searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...arr(r.events).flatMap(e=>[e?.title,e?.product,e?.summary]),archiveSearchData.get(r).audience,archiveSearchData.get(r).severity].map(clean).join(' ').toLowerCase()]));
+  searchCache=new Map(records.map(r=>[r,[r.title,r.product,r.vendor,...arr(r.vendors),...arr(r.cves),...[...arr(r.events),...arr(r.relatedNews)].flatMap(e=>[e?.title,e?.product,e?.summary]),archiveSearchData.get(r).audience,archiveSearchData.get(r).severity].map(clean).join(' ').toLowerCase()]));
   reopenHistory=reopenHistory||!!el('reading').querySelector('details[open]:not(.latest-sources)');ready=true;populateFilters();draw();renderBrief(data.preview_snapshot===true);
   healthSnapshot=data.monitoring_health??null;healthOffline=false;renderMonitoring();
   const span=data.coverage?.first_included_at&&data.coverage?.last_included_at?' · '+date(data.coverage.first_included_at)+' to '+date(data.coverage.last_included_at):'';
@@ -2382,7 +2528,7 @@ async function refresh(){
 }
 makeFilters();restoreWorkspace();
 for(const b of tabs)b.setAttribute('aria-pressed',String(b.dataset.tab===active));
-el('vulnOptions').hidden=active==='news';el('kevFilter').parentElement.hidden=active==='news';
+el('vulnOptions').hidden=active==='news';el('kevFilter').parentElement.hidden=el('ransomFilter').parentElement.hidden=active==='news';
 el('readerBack').addEventListener('click',goBack);
 el('reader').addEventListener('keydown',e=>{if(e.key==='Escape'&&reading&&!e.defaultPrevented){e.preventDefault();goBack();}});
 el('jumpPush').addEventListener('click',()=>{navigate('settings');window.dispatchEvent(new Event('cyber-push-open'));});
@@ -2411,10 +2557,13 @@ el('search').addEventListener('input',()=>{el('clearSearch').hidden=!el('search'
 el('archiveAudience').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(resetResults,125);});
 el('archiveSeverity').addEventListener('change',resetResults);
 el('archiveSector').addEventListener('change',resetResults);
+el('ransomFilter').addEventListener('change',()=>{
+ if(active==='all'&&el('ransomFilter').value)setTab('vulnerability');else resetResults();
+});
 el('kevFilter').addEventListener('change',()=>{
  if(active==='all'&&el('kevFilter').value)setTab('vulnerability');else resetResults();
 });
-el('reset').addEventListener('click',()=>{el('updatesOnly').checked=false;el('archiveSector').value='';el('archiveSeverity').value='';el('archiveAudience').value='';el('kevFilter').value='';for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
+el('reset').addEventListener('click',()=>{el('updatesOnly').checked=false;el('archiveSector').value='';el('archiveSeverity').value='';el('archiveAudience').value='';el('kevFilter').value='';el('ransomFilter').value='';for(const c of Object.values(controls)){c.chosen.clear();if(c.search)c.search.value='';}populateFilters();resetResults();sendFilterChange();});
 el('refresh').addEventListener('click',refresh);
 el('more').addEventListener('click',()=>{const prior=cap;cap+=24;draw();const next=el('results').children[prior];if(next){next.querySelector('button')?.focus();}});
 refresh();
