@@ -19,7 +19,7 @@
     "records": 1813,
     "vulnerability": 461,
     "news": 1352,
-    "updates": 1997
+    "updates": 1998
   },
   "items": [
     {
@@ -3883,7 +3883,7 @@
       ],
       "severity": "Critical (CVSS 9.8)",
       "first_reported_at": "2026-12-09T18:32:08.065Z",
-      "updated_at": "2026-12-15T11:34:36.788Z",
+      "updated_at": "2026-12-15T20:33:06.711Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "usually_internet_facing",
@@ -4622,6 +4622,56 @@
               "window_utc": "Rolling 24 hours ending 2026-12-15T11:34:36.788Z",
               "notes": "Date-bounded reporting, ESET disclosure and tracker panel did not establish comparable independent discussion growth for the interval."
             }
+          }
+        },
+        {
+          "id": "evt-live-loftware-iis-remediation-scope-2026-12-14",
+          "type": "Remediation Update",
+          "reported_at": "2026-12-15T20:33:06.711Z",
+          "title": "Loftware confirms hosted IIS patches and identifies customer-managed systems to update",
+          "product": "Loftware hosted and self-managed IIS/ASP.NET services",
+          "cves": [
+            "CVE-2026-142748",
+            "CVE-2026-105519"
+          ],
+          "sources": [
+            "https://trust.loftware.com/updates"
+          ],
+          "summary": "Loftware says it applied Microsoft’s IIS and ASP.NET updates to its hosted services, including Loftware Cloud and Loftware Clinical Trials (PRISYM 360). It says Smartflow and Digital Link (BL.INK) are not affected and it found no evidence of unauthorized access to customer data in its hosted services. Customers who run IIS themselves still need to patch affected deployments, including applicable NiceLabel LMS Control Center, Loftware Cloud on-premises components and PRISYM 360 installations.",
+          "recommended_action": "1. If you administer affected self-hosted components, apply Microsoft’s December updates, including the 10 December out-of-band fix, and restart as directed. Prioritize internet-facing IIS systems.\n2. Review affected systems for signs of compromise. Treat web application firewall protection as temporary, not a substitute for patching.",
+          "relevant_audience": "Organizations — Loftware customers and administrators of affected self-managed IIS and ASP.NET systems",
+          "timeline": [
+            "Loftware’s consolidated remediation notice: 14 December 2026 (time not stated)",
+            "Report recorded: 2026-12-15 20:33 UTC"
+          ],
+          "affected_technologies": [
+            "Loftware Cloud",
+            "Loftware Clinical Trials (PRISYM 360)",
+            "NiceLabel LMS Control Center",
+            "Microsoft IIS / ASP.NET"
+          ],
+          "assessment": {
+            "vendor": "Loftware",
+            "product": "Loftware hosted and self-managed IIS/ASP.NET services",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-15T20:33:06.711Z"
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://trust.loftware.com/updates"
+            ],
+            "checked_at": "2026-12-15T20:33:06.711Z",
+            "reason": "Product-specific remediation notice, not a confirmed incident involving Loftware customers. Global exploitation is established separately and is not evidence of Loftware-specific exploitation."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert — Remediation Update\n\n*Product:* Loftware hosted and self-managed IIS/ASP.NET services\n*Severity:* Not separately rated by Loftware\n*CVE:* CVE-2026-142748, CVE-2026-105519\n*Affected component / scope:* Applicable IIS / ASP.NET deployments\n\n📅 *Timeline*\n- Loftware’s consolidated remediation notice: 14 December 2026 (time not stated)\n- Report recorded: 2026-12-15 20:33 UTC\n\n🎯 *Relevant audience:* Organizations — Loftware customers and administrators of affected self-managed IIS and ASP.NET systems\n\n📝 *Summary*\nLoftware says it applied Microsoft’s IIS and ASP.NET updates to its hosted services, including Loftware Cloud and Loftware Clinical Trials (PRISYM 360). It says Smartflow and Digital Link (BL.INK) are not affected and it found no evidence of unauthorized access to customer data in its hosted services. Customers who run IIS themselves still need to patch affected deployments, including applicable NiceLabel LMS Control Center, Loftware Cloud on-premises components and PRISYM 360 installations.\n\n✅ *Required action*\n1. If you administer affected self-hosted components, apply Microsoft’s December updates, including the 10 December out-of-band fix, and restart as directed. Prioritize internet-facing IIS systems.\n2. Review affected systems for signs of compromise. Treat web application firewall protection as temporary, not a substitute for patching.\n\n🔗 *Source*\nhttps://trust.loftware.com/updates",
+            "website": "Title: Loftware confirms hosted IIS patches and identifies customer-managed systems to update\nSeverity Level: Not separately rated by Loftware\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not separately rated by Loftware\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-142748, CVE-2026-105519\n\nOverview: Loftware says it applied Microsoft’s IIS and ASP.NET updates to its hosted services, including Loftware Cloud and Loftware Clinical Trials (PRISYM 360). It says Smartflow and Digital Link (BL.INK) are not affected and it found no evidence of unauthorized access to customer data in its hosted services. Customers who run IIS themselves still need to patch affected deployments, including applicable NiceLabel LMS Control Center, Loftware Cloud on-premises components and PRISYM 360 installations.\n\nAffected Technologies: Loftware hosted and self-managed IIS/ASP.NET services\nImpacted Sectors: No sector targeting established in this update\n\nMitigation and Immediate Actions:\n1. If you administer affected self-hosted components, apply Microsoft’s December updates, including the 10 December out-of-band fix, and restart as directed. Prioritize internet-facing IIS systems.\n2. Review affected systems for signs of compromise. Treat web application firewall protection as temporary, not a substitute for patching.\n\nReferences:\nhttps://trust.loftware.com/updates"
           }
         }
       ],
@@ -73586,7 +73636,7 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-15T19:33:20.426Z",
+    "checked_at": "2026-12-15T20:33:06.711Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -73675,7 +73725,7 @@
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": 0,
+    "delayed_alerts": null,
     "oldest_pending_at": "2026-12-14T10:31:55.031Z",
     "pending_over_24h": 1,
     "pending_reasons": {
@@ -73707,43 +73757,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-14T20:32:15.407Z",
-        "coverage_status": "partial",
-        "coverage_pct": 53.8,
-        "sources": {
-          "planned": 26,
-          "checked": 14,
-          "unavailable": 12,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 1,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 1,
-          "pct": 50
-        },
-        "completeness": {
-          "events": 32,
-          "chat": 9,
-          "website": 4,
-          "complete": 4,
-          "pct": 12.5
-        }
-      },
       {
         "checked_at": "2026-12-14T22:33:29.247Z",
         "coverage_status": "partial",
@@ -74394,6 +74407,43 @@
         "newly_archived": 1,
         "recovered_records": 0,
         "delayed_alerts": null,
+        "pending_records": 1,
+        "pending_over_24h": 1,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 1,
+          "pct": 50
+        },
+        "completeness": {
+          "events": 32,
+          "chat": 32,
+          "website": 32,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-15T19:33:20.426Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
         "pending_records": 1,
         "pending_over_24h": 1,
         "consecutive_failures": null,
