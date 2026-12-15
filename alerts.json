@@ -19,7 +19,7 @@
     "records": 1813,
     "vulnerability": 461,
     "news": 1352,
-    "updates": 1996
+    "updates": 1997
   },
   "items": [
     {
@@ -3204,7 +3204,7 @@
       "cves": [],
       "severity": "Not rated by Ledger",
       "first_reported_at": "2026-12-13T12:31:46.931Z",
-      "updated_at": "2026-12-13T12:31:46.931Z",
+      "updated_at": "2026-12-15T19:33:20.426Z",
       "vendor": "Ledger",
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
@@ -3264,6 +3264,65 @@
             "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Ledger hardware wallets using the Bitcoin app for Taproot\n*Severity:* Not rated by Ledger\n*CVE:* N/A\n*Affected component / scope:* Taproot accounts previously used to send Bitcoin\n\n📅 *Timeline*\n- Report recorded: 2026-12-13 12:31 UTC\n\n🎯 *Relevant audience:* Individuals — Ledger users who have sent Bitcoin from Taproot accounts\n\n📝 *Summary*\nAccording to Ledger, some Bitcoin app versions could expose a private key when sending from a Taproot account. The recovery phrase remains unaffected. Updating protects future use, but funds held under a previously exposed key remain at risk. Other Bitcoin accounts are outside the scope of this warning.\n\n✅ *Required action*\n1. Use Ledger’s official guide to check whether your account is affected. If you sent from Taproot and cannot verify the app version used, Ledger says to treat it as affected.\n2. Follow Ledger’s instructions to update and promptly move affected funds to a new wallet you control. Follow its separate instructions for the original Nano S. Never enter your recovery phrase into a website or share it with anyone.\n\n🔗 *Sources*\nSecurity information from support.ledger.com:\nhttps://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot\n\nSecurity information from support.ledger.com:\nhttps://support.ledger.com/article/Do-I-have-a-Taproot-account-How-to-check",
             "website": "Title: Ledger warns of private key exposure in previously used Taproot accounts\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: N/A\n\nOverview: According to Ledger, some Bitcoin app versions could expose a private key when sending from a Taproot account. The recovery phrase remains unaffected. Updating protects future use, but funds held under a previously exposed key remain at risk. Other Bitcoin accounts are outside the scope of this warning.\n\nAffected Technologies: Ledger hardware wallets using the Bitcoin app for Taproot\n\nMitigation and Immediate Actions:\n1. Use Ledger’s official guide to check whether your account is affected. If you sent from Taproot and cannot verify the app version used, Ledger says to treat it as affected.\n2. Follow Ledger’s instructions to update and promptly move affected funds to a new wallet you control. Follow its separate instructions for the original Nano S. Never enter your recovery phrase into a website or share it with anyone.\n\nReferences:\nSecurity information from support.ledger.com:\nhttps://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot\n\nSecurity information from support.ledger.com:\nhttps://support.ledger.com/article/Do-I-have-a-Taproot-account-How-to-check"
           }
+        },
+        {
+          "id": "evt-live-ledger-os-expanded-affected-device-apps-2026-12-15",
+          "type": "Vulnerability Scope Update",
+          "reported_at": "2026-12-15T19:33:20.426Z",
+          "title": "Ledger confirms seven additional device apps affected by signing flaw",
+          "product": "Ledger OS and affected device apps",
+          "sources": [
+            "https://www.ledger.com/blog-os-randomness-signatures-technical-report",
+            "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot"
+          ],
+          "summary": "Ledger’s 15 December report confirms that the same signing flaw behind its Bitcoin Taproot warning also affected the Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar device apps. Ledger says it released updated device apps and Ledger OS on 11 December. The issue did not affect recovery phrases or the underlying blockchain protocols. Updating protects future signing, but it does not undo exposure of an affected key that previously signed transactions. The report does not establish theft by attackers.",
+          "recommended_action": "1. Follow Ledger’s official guidance to update Ledger OS and reinstall the affected apps. Check the guidance for your device and asset before proceeding.\n2. Follow Ledger’s instructions for moving funds held under previously used affected keys to new accounts you control. Never share your recovery phrase or enter it on a website.",
+          "relevant_audience": "Individuals and organizations — Ledger users and wallet administrators who have signed transactions with an affected device app",
+          "timeline": [
+            "Ledger released the OS and device-app fixes: 11 December 2026",
+            "Ledger published the technical report and consolidated affected-app scope: 15 December 2026",
+            "Report recorded: 2026-12-15 19:33 UTC"
+          ],
+          "affected_technologies": [
+            "Ledger OS",
+            "Ledger Bitcoin app (Taproot)",
+            "Kaspa",
+            "Qtum",
+            "Acre",
+            "Babylon Vault",
+            "Core",
+            "Hashi",
+            "Solar"
+          ],
+          "assessment": {
+            "vendor": "Ledger",
+            "product": "Ledger OS and affected device apps",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "non_default_required",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-15T19:33:20.426Z",
+            "typical_exposure_evidence": {
+              "source": "https://www.ledger.com/blog-os-randomness-signatures-technical-report",
+              "reviewed_at": "2026-12-15T19:33:20.426Z",
+              "notes": "Hardware-wallet signing functionality is not an internet-facing service. The affected usage requires a prior signature from an affected app; third-party theft is not established."
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://www.ledger.com/blog-os-randomness-signatures-technical-report",
+              "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot"
+            ],
+            "checked_at": "2026-12-15T19:33:20.426Z",
+            "reason": "The Ledger update expands verified product scope and does not identify a targeted attack sector."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert — Vulnerability Scope Update\n\n*Product:* Ledger OS and affected device apps\n*Severity:* Not rated by Ledger\n*CVE:* N/A\n*Affected component / scope:* Previously used signing accounts in the affected Ledger device apps\n\n📅 *Timeline*\n- Ledger released the OS and device-app fixes: 11 December 2026\n- Ledger published the technical report and consolidated affected-app scope: 15 December 2026\n- Report recorded: 2026-12-15 19:33 UTC\n\n🎯 *Relevant audience:* Individuals and organizations — Ledger users and wallet administrators who have signed transactions with an affected device app\n\n📝 *Summary*\nLedger’s 15 December report confirms that the same signing flaw behind its Bitcoin Taproot warning also affected the Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar device apps. Ledger says it released updated device apps and Ledger OS on 11 December. The issue did not affect recovery phrases or the underlying blockchain protocols. Updating protects future signing, but it does not undo exposure of an affected key that previously signed transactions. The report does not establish theft by attackers.\n\n✅ *Required action*\n1. Follow Ledger’s official guidance to update Ledger OS and reinstall the affected apps. Check the guidance for your device and asset before proceeding.\n2. Follow Ledger’s instructions for moving funds held under previously used affected keys to new accounts you control. Never share your recovery phrase or enter it on a website.\n\n🔗 *Sources*\nhttps://www.ledger.com/blog-os-randomness-signatures-technical-report\nhttps://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot",
+            "website": "Title: Ledger confirms seven additional device apps affected by signing flaw\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Vulnerability Scope Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Ledger’s 15 December report confirms that the same signing flaw behind its Bitcoin Taproot warning also affected the Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar device apps. Ledger says it released updated device apps and Ledger OS on 11 December. The issue did not affect recovery phrases or the underlying blockchain protocols. Updating protects future signing, but it does not undo exposure of an affected key that previously signed transactions. The report does not establish theft by attackers.\n\nAffected Technologies: Ledger OS and affected device apps\nImpacted Sectors: Not established\n\nMitigation and Immediate Actions:\n1. Follow Ledger’s official guidance to update Ledger OS and reinstall the affected apps. Check the guidance for your device and asset before proceeding.\n2. Follow Ledger’s instructions for moving funds held under previously used affected keys to new accounts you control. Never share your recovery phrase or enter it on a website.\n\nReferences:\nhttps://www.ledger.com/blog-os-randomness-signatures-technical-report\nhttps://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot"
+          }
         }
       ],
       "vendors": [
@@ -3292,7 +3351,7 @@
           "name": "Ledger",
           "domain": "ledger.com"
         },
-        "product": "Ledger Bitcoin app"
+        "product": "Ledger OS and affected device apps"
       }
     },
     {
@@ -73527,7 +73586,7 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-15T18:33:20.842Z",
+    "checked_at": "2026-12-15T19:33:20.426Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -73616,7 +73675,7 @@
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": null,
+    "delayed_alerts": 0,
     "oldest_pending_at": "2026-12-14T10:31:55.031Z",
     "pending_over_24h": 1,
     "pending_reasons": {
@@ -73648,43 +73707,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-14T19:32:56.648Z",
-        "coverage_status": "partial",
-        "coverage_pct": 57.7,
-        "sources": {
-          "planned": 26,
-          "checked": 15,
-          "unavailable": 11,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 1,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 1,
-          "pct": 50
-        },
-        "completeness": {
-          "events": 31,
-          "chat": 8,
-          "website": 3,
-          "complete": 3,
-          "pct": 9.7
-        }
-      },
       {
         "checked_at": "2026-12-14T20:32:15.407Z",
         "coverage_status": "partial",
@@ -74347,6 +74369,43 @@
           "events": 31,
           "chat": 31,
           "website": 31,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-15T18:33:20.842Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": null,
+        "pending_records": 1,
+        "pending_over_24h": 1,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 1,
+          "pct": 50
+        },
+        "completeness": {
+          "events": 32,
+          "chat": 32,
+          "website": 32,
           "complete": null,
           "pct": null
         }
