@@ -16,12 +16,139 @@
     }
   },
   "counts": {
-    "records": 1808,
-    "vulnerability": 460,
-    "news": 1348,
-    "updates": 1990
+    "records": 1810,
+    "vulnerability": 461,
+    "news": 1349,
+    "updates": 1992
   },
   "items": [
+    {
+      "id": "news-live-open-vsx-solidity-extension-campaign-2026-12-15",
+      "type": "news",
+      "title": "Unit 42 identifies 16 malicious Open VSX extensions impersonating Solidity tools",
+      "product": "Open VSX extensions for Solidity development",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-15T15:33:59.067Z",
+      "updated_at": "2026-12-15T15:33:59.067Z",
+      "display_identity": {
+        "affected_organizations": [],
+        "product": "Open VSX extensions for Solidity development"
+      },
+      "events": [
+        {
+          "id": "evt-live-open-vsx-solidity-extension-campaign-2026-12-15",
+          "type": "Software Supply Chain Attack",
+          "reported_at": "2026-12-15T15:33:59.067Z",
+          "title": "Unit 42 identifies 16 malicious Open VSX extensions impersonating Solidity tools",
+          "product": "Open VSX extensions for Solidity development",
+          "sources": [
+            "https://unit42.paloaltonetworks.com/unit-42-all-articles/"
+          ],
+          "summary": "Unit 42 reported a campaign involving 16 malicious Open VSX extensions impersonating Solidity development tools. The extensions were already removed when the investigation began in April 2026. Windows malware execution was analyzed; the report also describes cross-platform persistence. Unit 42 estimates the displayed install count was inflated, so it should not be read as a count of victims or confirmed credential theft.",
+          "recommended_action": "1. Review historical extension installations and remove unauthorized Solidity tooling. If you find a matching installation, isolate the workstation, investigate for compromise and rotate potentially exposed developer credentials from a clean device.",
+          "relevant_audience": "Organizations and developers — teams using Open VSX Solidity extensions or managing developer endpoints",
+          "timeline": [
+            "Extensions already removed when Unit 42 began its investigation: April 2026",
+            "Unit 42 published its findings: 15 December 2026",
+            "Report recorded: 2026-12-15 15:33 UTC"
+          ],
+          "affected_technologies": [
+            "Open VSX extensions for Solidity development"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://unit42.paloaltonetworks.com/unit-42-all-articles/"
+            ],
+            "checked_at": "2026-12-15T15:33:59.067Z",
+            "reason": "The report describes targeting of Solidity developers, but does not establish targeting of a specific industry sector or identify confirmed victims."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Software Supply Chain Attack\n\n*Product:* Open VSX extensions for Solidity development\n*Severity:* Not rated\n*Affected component / scope:* Open VSX extensions for Solidity development\n\n📅 *Timeline*\n- Extensions already removed when Unit 42 began its investigation: April 2026\n- Unit 42 published its findings: 15 December 2026\n- Report recorded: 2026-12-15 15:33 UTC\n\n🎯 *Relevant audience:* Organizations and developers — teams using Open VSX Solidity extensions or managing developer endpoints\n\n📝 *Summary*\nUnit 42 reported a campaign involving 16 malicious Open VSX extensions impersonating Solidity development tools. The extensions were already removed when the investigation began in April 2026. Windows malware execution was analyzed; the report also describes cross-platform persistence. Unit 42 estimates the displayed install count was inflated, so it should not be read as a count of victims or confirmed credential theft.\n\n✅ *Required action*\n1. Review historical extension installations and remove unauthorized Solidity tooling. If you find a matching installation, isolate the workstation, investigate for compromise and rotate potentially exposed developer credentials from a clean device.\n\n🔗 *Sources*\nUnit 42 research index, 15 December entry on Open VSX extensions:\nhttps://unit42.paloaltonetworks.com/unit-42-all-articles/",
+            "website": "Title: Unit 42 identifies 16 malicious Open VSX extensions impersonating Solidity tools\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Software Supply Chain Attack\nTLP: CLEAR\nCVE: N/A\n\nOverview: Unit 42 reported a campaign involving 16 malicious Open VSX extensions impersonating Solidity development tools. The extensions were already removed when the investigation began in April 2026. Windows malware execution was analyzed; the report also describes cross-platform persistence. Unit 42 estimates the displayed install count was inflated, so it should not be read as a count of victims or confirmed credential theft.\n\nAffected Technologies: Open VSX extensions for Solidity development\nImpacted Sectors: Not established\n\nMitigation and Immediate Actions:\n1. Review historical extension installations and remove unauthorized Solidity tooling. If you find a matching installation, isolate the workstation, investigate for compromise and rotate potentially exposed developer credentials from a clean device.\n\nReferences:\nUnit 42 research index, 15 December entry on Open VSX extensions:\nhttps://unit42.paloaltonetworks.com/unit-42-all-articles/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-149134",
+      "type": "vulnerability",
+      "title": "Fortinet adds a workaround for FortiAnalyzer and FortiManager",
+      "product": "FortiAnalyzer, FortiManager and their Cloud editions",
+      "cves": [
+        "CVE-2026-149134"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-15T15:33:59.067Z",
+      "updated_at": "2026-12-15T15:33:59.067Z",
+      "vendor": "Fortinet",
+      "exploitability_status": "unknown",
+      "typical_exposure": "usually_internal",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": "2026-12-15T15:33:59.067Z",
+      "display_identity": {
+        "affected_organizations": [],
+        "product": "FortiAnalyzer, FortiManager and their Cloud editions",
+        "company": {
+          "name": "Fortinet",
+          "domain": "fortinet.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-fortinet-cve-2026-149134-workaround-2026-12-15",
+          "type": "Remediation Update",
+          "reported_at": "2026-12-15T15:33:59.067Z",
+          "title": "Fortinet adds a workaround for FortiAnalyzer and FortiManager",
+          "product": "FortiAnalyzer, FortiManager and their Cloud editions",
+          "sources": [
+            "https://www.fortiguard.com/psirt/FG-IR-26-292"
+          ],
+          "summary": "Fortinet added a temporary workaround to its existing advisory for an issue affecting the web interface in the listed FortiAnalyzer and FortiManager branches, including Cloud editions. Fortinet rates the issue High and lists no known exploitation. This is new mitigation guidance, not evidence of exploitation or a newly disclosed CVE.",
+          "recommended_action": "1. Upgrade using the fixed-version table in Fortinet’s advisory. If an upgrade is not immediately available, assess and apply the vendor’s temporary web-server mode workaround where you manage the instance. Coordinate Cloud changes with the provider as applicable.",
+          "relevant_audience": "Organizations — Fortinet product administrators and security operations teams",
+          "timeline": [
+            "Fortinet first published the advisory: 9 December 2026",
+            "Fortinet added the workaround: 15 December 2026",
+            "Report recorded: 2026-12-15 15:33 UTC"
+          ],
+          "affected_technologies": [
+            "FortiAnalyzer, FortiManager and their Cloud editions"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.fortiguard.com/psirt/FG-IR-26-292"
+            ],
+            "checked_at": "2026-12-15T15:33:59.067Z",
+            "reason": "The vendor advisory does not identify a campaign or targeted sector."
+          },
+          "cves": [
+            "CVE-2026-149134"
+          ],
+          "cvss": 7.5,
+          "assessment": {
+            "vendor": "Fortinet",
+            "product": "FortiAnalyzer, FortiManager and their Cloud editions",
+            "exploitability_status": "unknown",
+            "typical_exposure": "usually_internal",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-15T15:33:59.067Z"
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* FortiAnalyzer, FortiManager and their Cloud editions\n*Severity:* High (Fortinet)\n*CVSS:* 7.5\n*CVE:* CVE-2026-149134\n*Affected component / scope:* FortiAnalyzer, FortiManager and their Cloud editions\n\n📅 *Timeline*\n- Fortinet first published the advisory: 9 December 2026\n- Fortinet added the workaround: 15 December 2026\n- Report recorded: 2026-12-15 15:33 UTC\n\n🎯 *Relevant audience:* Organizations — Fortinet product administrators and security operations teams\n\n📝 *Summary*\nFortinet added a temporary workaround to its existing advisory for an issue affecting the web interface in the listed FortiAnalyzer and FortiManager branches, including Cloud editions. Fortinet rates the issue High and lists no known exploitation. This is new mitigation guidance, not evidence of exploitation or a newly disclosed CVE.\n\n✅ *Required action*\n1. Upgrade using the fixed-version table in Fortinet’s advisory. If an upgrade is not immediately available, assess and apply the vendor’s temporary web-server mode workaround where you manage the instance. Coordinate Cloud changes with the provider as applicable.\n\n🔗 *Sources*\nFortinet PSIRT advisory FG-IR-26-292:\nhttps://www.fortiguard.com/psirt/FG-IR-26-292",
+            "website": "Title: Fortinet adds a workaround for FortiAnalyzer and FortiManager\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.5\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-149134\n\nOverview: Fortinet added a temporary workaround to its existing advisory for an issue affecting the web interface in the listed FortiAnalyzer and FortiManager branches, including Cloud editions. Fortinet rates the issue High and lists no known exploitation. This is new mitigation guidance, not evidence of exploitation or a newly disclosed CVE.\n\nAffected Technologies: FortiAnalyzer, FortiManager and their Cloud editions\nImpacted Sectors: Not established\n\nMitigation and Immediate Actions:\n1. Upgrade using the fixed-version table in Fortinet’s advisory. If an upgrade is not immediately available, assess and apply the vendor’s temporary web-server mode workaround where you manage the instance. Coordinate Cloud changes with the provider as applicable.\n\nReferences:\nFortinet PSIRT advisory FG-IR-26-292:\nhttps://www.fortiguard.com/psirt/FG-IR-26-292"
+          }
+        }
+      ]
+    },
     {
       "id": "vulnerability-live-plesk-obsidian-windows-critical-security-update-2026-12-15",
       "type": "vulnerability",
@@ -73175,10 +73302,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-15T14:33:38.927Z"
+    "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-15T14:33:38.927Z",
+    "checked_at": "2026-12-15T15:33:59.067Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -73188,8 +73315,8 @@
       "unchecked": 0
     },
     "threats": {
-      "detected": 1,
-      "saved": 1
+      "detected": 2,
+      "saved": 2
     },
     "kev": {
       "detected": 0,
@@ -73265,7 +73392,7 @@
     },
     "coverage_pct": 42.3,
     "consecutive_failures": null,
-    "newly_archived": 1,
+    "newly_archived": 2,
     "recovered_records": 0,
     "delayed_alerts": 0,
     "oldest_pending_at": "2026-12-14T10:31:55.031Z",
@@ -73277,14 +73404,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 2,
-      "present": 1,
-      "pct": 50
+      "expected": 3,
+      "present": 2,
+      "pct": 66.7
     },
     "completeness": {
-      "events": 29,
-      "chat": 29,
-      "website": 28,
+      "events": 31,
+      "chat": 31,
+      "website": 30,
       "complete": null,
       "pct": null
     },
@@ -73877,6 +74004,43 @@
           "events": 28,
           "chat": 28,
           "website": 27,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-15T14:33:38.927Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 1,
+        "pending_over_24h": 1,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 1,
+          "pct": 50
+        },
+        "completeness": {
+          "events": 29,
+          "chat": 29,
+          "website": 28,
           "complete": null,
           "pct": null
         }
