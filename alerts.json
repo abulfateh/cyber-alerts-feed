@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-14T23:33:18.983Z",
+    "last_included_at": "2026-12-15T00:55:49.297Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -19,7 +19,7 @@
     "records": 1798,
     "vulnerability": 458,
     "news": 1340,
-    "updates": 1975
+    "updates": 1976
   },
   "items": [
     {
@@ -1823,21 +1823,21 @@
     {
       "id": "cve-2026-145705",
       "type": "vulnerability",
-      "title": "Microsoft Windows HTTP.sys (IIS2Bleed) — Exploitation Report",
+      "title": "Etherscan reports exploitation in incident involving IIS2Bleed and NemesIIS",
       "product": "Microsoft Windows HTTP.sys (IIS2Bleed)",
       "cves": [
         "CVE-2026-145705"
       ],
       "severity": "Important (Microsoft; CVSS 7.5)",
       "first_reported_at": "2026-12-13T14:31:52.690Z",
-      "updated_at": "2026-12-13T14:31:52.690Z",
+      "updated_at": "2026-12-15T00:55:49.297Z",
       "vendor": "Microsoft",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
-      "social_trend": "normal",
-      "social_trend_checked_at": "2026-12-13T22:02:01.349Z",
+      "social_trend": "unknown",
+      "social_trend_checked_at": "2026-12-15T00:55:49.297Z",
       "events": [
         {
           "id": "evt-2026-12-13-qhbhf5",
@@ -1886,6 +1886,89 @@
               "scope": "cve_discussion"
             }
           }
+        },
+        {
+          "id": "evt-live-cve-2026-145705-etherscan-confirmation-2026-12-14",
+          "type": "Exploitation Update",
+          "title": "Etherscan reports exploitation in incident involving IIS2Bleed and NemesIIS",
+          "product": "Microsoft Windows HTTP.sys (IIS2Bleed)",
+          "reported_at": "2026-12-15T00:55:49.297Z",
+          "summary": "Etherscan said it found evidence of exploitation on some of its servers during a review prompted by IIS2Bleed and NemesIIS (CVE-2026-142748). Guyana’s national CIRT attributed exploitation of both flaws to the incident. Etherscan did not specify which flaw was used on each server or establish the full scope. It began patching and rotating credentials. The notices do not confirm theft of user data or assets or targeting of a wider sector. IIS2Bleed was not listed in the CISA KEV catalog checked for this update.",
+          "recommended_action": "Apply the applicable December 2026 Windows cumulative security update or later superseding update. Check Microsoft’s affected-build list, and prioritize exposed services. Investigate systems that were exposed before patching. If sensitive credentials or application keys may have been exposed, rotate them and revoke affected sessions after containment. Etherscan users should use official channels and treat unsolicited requests to connect a wallet or share a recovery phrase as suspicious.",
+          "sources": [
+            "https://status.etherscan.io/incidents/q6ybsk24b2rw",
+            "https://cirt.gy/article/al2026_102-etherscan-servers-compromised-through-microsoft-vulnerabilities-december-14th-2026/",
+            "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+            "https://cert.europa.eu/publications/security-advisories/2026-024"
+          ],
+          "timeline": [
+            "Microsoft published the fix: 8 December 2026",
+            "Etherscan disclosed exploitation: 14 December 2026, 06:17 UTC",
+            "Guyana National CIRT advisory: 14 December 2026"
+          ],
+          "relevant_audience": "Both; Windows web-service administrators and incident responders, and Etherscan users seeking incident guidance",
+          "affected_technologies": [
+            "Windows HTTP.sys on affected Windows 10 (1809, 21H2 and 22H2), Windows 11 (24H2, 25H2, 26H1 and 26H2), and Windows Server 2019, 2022 and 2025 builds. Check Microsoft’s build and edition list."
+          ],
+          "cves": [
+            "CVE-2026-145705"
+          ],
+          "cvss": 7.5,
+          "related_cves": [
+            "CVE-2026-142748"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://status.etherscan.io/incidents/q6ybsk24b2rw",
+              "https://cirt.gy/article/al2026_102-etherscan-servers-compromised-through-microsoft-vulnerabilities-december-14th-2026/"
+            ],
+            "checked_at": "2026-12-15T00:55:49.297Z",
+            "reason": "Search corroborated one cryptocurrency infrastructure victim but did not establish deliberate targeting of a wider industry."
+          },
+          "assessment": {
+            "vendor": "Microsoft",
+            "product": "Microsoft Windows HTTP.sys (IIS2Bleed)",
+            "exploitability_status": "confirmed_in_the_wild",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-15T00:55:49.297Z",
+            "social_trend_evidence": {
+              "sources": [
+                "https://cve.vigilbase.com/trending"
+              ],
+              "window_utc": "14–15 December 2026",
+              "notes": "Exact CVE and alias checks showed reporting but no comparable independent discussion counts for this window."
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://status.etherscan.io/incidents/q6ybsk24b2rw",
+                "https://cirt.gy/article/al2026_102-etherscan-servers-compromised-through-microsoft-vulnerabilities-december-14th-2026/"
+              ],
+              "notes": "Etherscan confirmed exploitation during a review of both CVEs; Guyana CIRT attributed both to this incident. Per-host allocation and wider industry targeting are not established.",
+              "reviewed_at": "2026-12-15T00:55:49.297Z"
+            },
+            "typical_exposure_evidence": {
+              "source": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys",
+              "reviewed_at": "2026-12-13T22:02:01.349Z",
+              "notes": "HTTP.sys is a Windows HTTP component used by multiple services; the advisory does not establish a single normal deployment for the vulnerable listener."
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-145705",
+              "status": "not_listed",
+              "source": "https://github.com/cisagov/kev-data/blob/9ddae622c2df054d26afca1e67846cbeb342b17c/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-15T00:55:49.297Z"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Exploitation Update\n\n*Product:* Microsoft Windows HTTP.sys (IIS2Bleed)\n*Severity:* Important (Microsoft)\n*CVSS:* 7.5\n*CVE:* CVE-2026-145705\n*Affected component / scope:* Windows HTTP.sys on affected Windows 10 (1809, 21H2 and 22H2), Windows 11 (24H2, 25H2, 26H1 and 26H2), and Windows Server 2019, 2022 and 2025 builds. Check Microsoft’s build and edition list.\n\n📅 *Timeline*\n- Microsoft published the fix: 8 December 2026\n- Etherscan disclosed exploitation: 14 December 2026, 06:17 UTC\n- Guyana National CIRT advisory: 14 December 2026\n\n🎯 *Relevant audience:* Both; Windows web-service administrators and incident responders, and Etherscan users seeking incident guidance\n\n📝 *Summary*\nEtherscan said it found evidence of exploitation on some of its servers during a review prompted by IIS2Bleed and NemesIIS (CVE-2026-142748). Guyana’s national CIRT attributed exploitation of both flaws to the incident. Etherscan did not specify which flaw was used on each server or establish the full scope. It began patching and rotating credentials. The notices do not confirm theft of user data or assets or targeting of a wider sector. IIS2Bleed was not listed in the CISA KEV catalog checked for this update.\n\n✅ *Required action*\n1. Apply the applicable December 2026 Windows cumulative security update or later superseding update. Check Microsoft’s affected-build list, and prioritize exposed services.\n2. Investigate systems that were exposed before patching. If sensitive credentials or application keys may have been exposed, rotate them and revoke affected sessions after containment.\n3. Etherscan users should use official channels and treat unsolicited requests to connect a wallet or share a recovery phrase as suspicious.\n\n🔗 *Sources*\nEtherscan incident notice:\nhttps://status.etherscan.io/incidents/q6ybsk24b2rw\n\nGuyana National CIRT advisory:\nhttps://cirt.gy/article/al2026_102-etherscan-servers-compromised-through-microsoft-vulnerabilities-december-14th-2026/\n\nMicrosoft security update:\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\n\nCERT-EU security advisory:\nhttps://cert.europa.eu/publications/security-advisories/2026-024",
+            "website": "Title: Etherscan reports exploitation in incident involving IIS2Bleed and NemesIIS\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.5\nThreat Type: Exploitation of vulnerable Windows web infrastructure\nTLP: CLEAR\nCVE: CVE-2026-145705\n\nOverview: Etherscan said it found evidence of exploitation on some of its servers during a review prompted by IIS2Bleed and NemesIIS (CVE-2026-142748). Guyana’s national CIRT attributed exploitation of both flaws to the incident. Etherscan did not specify which flaw was used on each server or establish the full scope. It began patching and rotating credentials. The notices do not confirm theft of user data or assets or targeting of a wider sector. IIS2Bleed was not listed in the CISA KEV catalog checked for this update.\n\nAffected Technologies: Windows HTTP.sys on affected Windows 10 (1809, 21H2 and 22H2), Windows 11 (24H2, 25H2, 26H1 and 26H2), and Windows Server 2019, 2022 and 2025 builds. Check Microsoft’s build and edition list.\n\nMitigation and Immediate Actions:\n1. Apply the applicable December 2026 Windows cumulative security update or later superseding update. Check Microsoft’s affected-build list, and prioritize exposed services.\n2. Investigate systems that were exposed before patching. If sensitive credentials or application keys may have been exposed, rotate them and revoke affected sessions after containment.\n3. Etherscan users should use official channels and treat unsolicited requests to connect a wallet or share a recovery phrase as suspicious.\n\nReferences:\nEtherscan incident notice:\nhttps://status.etherscan.io/incidents/q6ybsk24b2rw\n\nGuyana National CIRT advisory:\nhttps://cirt.gy/article/al2026_102-etherscan-servers-compromised-through-microsoft-vulnerabilities-december-14th-2026/\n\nMicrosoft security update:\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\n\nCERT-EU security advisory:\nhttps://cert.europa.eu/publications/security-advisories/2026-024"
+          }
         }
       ],
       "vendors": [
@@ -1893,12 +1976,14 @@
       ],
       "research_review": {
         "status": "reviewed",
-        "reviewed_at": "2026-12-13T18:40:00Z",
+        "reviewed_at": "2026-12-15T00:55:49.297Z",
         "sources": [
+          "https://status.etherscan.io/incidents/q6ybsk24b2rw",
+          "https://cirt.gy/article/al2026_102-etherscan-servers-compromised-through-microsoft-vulnerabilities-december-14th-2026/",
           "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
-          "https://www.aha.org/h-isac-white-reports/2026-12-11-actively-exploited-microsoft-iis-and-httpsys-flaws-cve-2026-105519-cve-2026-145705"
+          "https://cert.europa.eu/publications/security-advisories/2026-024"
         ],
-        "notes": "MSRC confirms a network-reachable HTTP.sys information-disclosure flaw; whether the affected service reaches the internet depends on the host deployment. Health-ISAC relays one member report of active exploitation. The public materials reviewed do not establish independently confirmed production exploitation, default applicability, a usable public exploit, or historical social volume."
+        "notes": "Etherscan confirmed exploitation during a review of both CVEs; Guyana CIRT attributed both to this incident. Per-host allocation and wider industry targeting are not established."
       },
       "typical_exposure_evidence": {
         "source": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/httpsys",
@@ -1906,19 +1991,19 @@
         "notes": "HTTP.sys is a Windows HTTP component used by multiple services; the advisory does not establish a single normal deployment for the vulnerable listener."
       },
       "social_trend_evidence": {
-        "source": "https://cve.vigilbase.com/trending",
-        "window_utc": "2026-12-12 05:00 to 2026-12-13 05:00 UTC",
-        "distinct_participants_reported": 8,
-        "rank": 4,
-        "notes": "Discussion was observed, but the sample is much smaller than the leading IIS topics and does not establish a sustained rise."
+        "sources": [
+          "https://cve.vigilbase.com/trending"
+        ],
+        "window_utc": "14–15 December 2026",
+        "notes": "Exact CVE and alias checks showed reporting but no comparable independent discussion counts for this window."
       },
       "exploitability_evidence": {
         "sources": [
-          "https://www.aha.org/h-isac-white-reports/2026-12-11-actively-exploited-microsoft-iis-and-httpsys-flaws-cve-2026-105519-cve-2026-145705",
-          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+          "https://status.etherscan.io/incidents/q6ybsk24b2rw",
+          "https://cirt.gy/article/al2026_102-etherscan-servers-compromised-through-microsoft-vulnerabilities-december-14th-2026/"
         ],
-        "notes": "Reported by one Health-ISAC member; independent confirmation of real-world exploitation was not established.",
-        "reviewed_at": "2026-12-14T01:45:34.709Z"
+        "notes": "Etherscan confirmed exploitation during a review of both CVEs; Guyana CIRT attributed both to this incident. Per-host allocation and wider industry targeting are not established.",
+        "reviewed_at": "2026-12-15T00:55:49.297Z"
       }
     },
     {
@@ -66635,10 +66720,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-14T23:33:18.983Z"
+    "last_verified_event_at": "2026-12-15T00:55:49.297Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-14T23:33:18.983Z",
+    "checked_at": "2026-12-15T00:55:49.297Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -66648,8 +66733,8 @@
       "unchecked": 0
     },
     "threats": {
-      "detected": 2,
-      "saved": 2
+      "detected": 1,
+      "saved": 1
     },
     "kev": {
       "detected": 0,
@@ -66725,7 +66810,7 @@
     },
     "coverage_pct": 46.2,
     "consecutive_failures": null,
-    "newly_archived": 2,
+    "newly_archived": 1,
     "recovered_records": 0,
     "delayed_alerts": 0,
     "oldest_pending_at": "2026-12-14T10:31:55.031Z",
@@ -66737,26 +66822,26 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 3,
-      "present": 2,
-      "pct": 66.7
+      "expected": 2,
+      "present": 1,
+      "pct": 50
     },
     "completeness": {
-      "events": 36,
-      "chat": 18,
-      "website": 13,
-      "complete": 13,
-      "pct": 36.1
+      "events": 34,
+      "chat": 19,
+      "website": 14,
+      "complete": 14,
+      "pct": 41.2
     },
     "daily_review": {
-      "status": "not_due",
-      "window_start": null,
-      "window_end": null,
+      "status": "partial",
+      "window_start": "2026-12-13T00:55:49.297Z",
+      "window_end": "2026-12-15T00:55:49.297Z",
       "last_completed_at": null,
-      "missed_found": null,
-      "missed_saved": null,
-      "kev_missing": null,
-      "formats_repaired": null
+      "missed_found": 1,
+      "missed_saved": 1,
+      "kev_missing": 0,
+      "formats_repaired": 0
     },
     "history_24h": [
       {
@@ -66895,6 +66980,43 @@
           "website": 11,
           "complete": 11,
           "pct": 30.6
+        }
+      },
+      {
+        "checked_at": "2026-12-14T23:33:18.983Z",
+        "coverage_status": "partial",
+        "coverage_pct": 46.2,
+        "sources": {
+          "planned": 26,
+          "checked": 12,
+          "unavailable": 14,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 2,
+          "saved": 2
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 2,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 1,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 3,
+          "present": 2,
+          "pct": 66.7
+        },
+        "completeness": {
+          "events": 36,
+          "chat": 18,
+          "website": 13,
+          "complete": 13,
+          "pct": 36.1
         }
       }
     ]
