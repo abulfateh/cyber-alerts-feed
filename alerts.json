@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 1819,
+    "records": 1820,
     "vulnerability": 463,
-    "news": 1356,
-    "updates": 2004
+    "news": 1357,
+    "updates": 2006
   },
   "items": [
     {
@@ -3945,7 +3945,7 @@
       ],
       "severity": "Critical (CVSS 9.8)",
       "first_reported_at": "2026-12-09T18:32:08.065Z",
-      "updated_at": "2026-12-15T20:33:06.711Z",
+      "updated_at": "2026-12-16T01:33:00.406Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "usually_internet_facing",
@@ -4734,6 +4734,71 @@
           "formats": {
             "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert — Remediation Update\n\n*Product:* Loftware hosted and self-managed IIS/ASP.NET services\n*Severity:* Not separately rated by Loftware\n*CVE:* CVE-2026-142748, CVE-2026-105519\n*Affected component / scope:* Applicable IIS / ASP.NET deployments\n\n📅 *Timeline*\n- Loftware’s consolidated remediation notice: 14 December 2026 (time not stated)\n- Report recorded: 2026-12-15 20:33 UTC\n\n🎯 *Relevant audience:* Organizations — Loftware customers and administrators of affected self-managed IIS and ASP.NET systems\n\n📝 *Summary*\nLoftware says it applied Microsoft’s IIS and ASP.NET updates to its hosted services, including Loftware Cloud and Loftware Clinical Trials (PRISYM 360). It says Smartflow and Digital Link (BL.INK) are not affected and it found no evidence of unauthorized access to customer data in its hosted services. Customers who run IIS themselves still need to patch affected deployments, including applicable NiceLabel LMS Control Center, Loftware Cloud on-premises components and PRISYM 360 installations.\n\n✅ *Required action*\n1. If you administer affected self-hosted components, apply Microsoft’s December updates, including the 10 December out-of-band fix, and restart as directed. Prioritize internet-facing IIS systems.\n2. Review affected systems for signs of compromise. Treat web application firewall protection as temporary, not a substitute for patching.\n\n🔗 *Source*\nhttps://trust.loftware.com/updates",
             "website": "Title: Loftware confirms hosted IIS patches and identifies customer-managed systems to update\nSeverity Level: Not separately rated by Loftware\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not separately rated by Loftware\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-142748, CVE-2026-105519\n\nOverview: Loftware says it applied Microsoft’s IIS and ASP.NET updates to its hosted services, including Loftware Cloud and Loftware Clinical Trials (PRISYM 360). It says Smartflow and Digital Link (BL.INK) are not affected and it found no evidence of unauthorized access to customer data in its hosted services. Customers who run IIS themselves still need to patch affected deployments, including applicable NiceLabel LMS Control Center, Loftware Cloud on-premises components and PRISYM 360 installations.\n\nAffected Technologies: Loftware hosted and self-managed IIS/ASP.NET services\nImpacted Sectors: No sector targeting established in this update\n\nMitigation and Immediate Actions:\n1. If you administer affected self-hosted components, apply Microsoft’s December updates, including the 10 December out-of-band fix, and restart as directed. Prioritize internet-facing IIS systems.\n2. Review affected systems for signs of compromise. Treat web application firewall protection as temporary, not a substitute for patching.\n\nReferences:\nhttps://trust.loftware.com/updates"
+          }
+        },
+        {
+          "id": "evt-live-xerox-nemesiis-hosted-self-managed-2026-12-11",
+          "type": "Vulnerability Alert — Remediation Update",
+          "reported_at": "2026-12-16T01:33:00.406Z",
+          "title": "Xerox identifies affected hosted services and gives patch guidance for self-managed servers",
+          "product": "Xerox and Lexmark hosted services; Xerox software on customer-managed Windows servers",
+          "summary": "Xerox’s publicly indexed 11 December bulletin says certain Xerox and Lexmark hosted services were affected and that containment and patching were under way. It did not identify specific hosted services or state that their customers had been compromised. Customer-managed Windows servers running Xerox software require separate Microsoft updates for Windows and .NET Framework where applicable.",
+          "recommended_action": "1. For hosted services, follow any direct Xerox communication; its bulletin calls for no customer patching action.\n2. On applicable customer-managed servers, apply the 10 December Windows out-of-band update and the 8 December .NET Framework security update. Follow vendor guidance on restart, credential rotation and investigation after prior internet exposure.",
+          "relevant_audience": "Xerox and Lexmark service customers and administrators of customer-managed Xerox software on Windows",
+          "sources": [
+            "https://security.business.xerox.com/en-gb/documents/bulletins/",
+            "https://securitydocs.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-023-for-Microsoft-IIS-and-ASP.NET-Vulnerabilities-NemesIIS.pdf"
+          ],
+          "timeline": [
+            "Original Xerox bulletin: 11 December 2026",
+            "Report recorded: 2026-12-16 01:33 UTC"
+          ],
+          "affected_technologies": [
+            "Xerox and Lexmark hosted services; Xerox software on customer-managed Windows servers"
+          ],
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://security.business.xerox.com/en-gb/documents/bulletins/",
+              "https://securitydocs.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-023-for-Microsoft-IIS-and-ASP.NET-Vulnerabilities-NemesIIS.pdf"
+            ],
+            "checked_at": "2026-12-16T01:33:00.406Z",
+            "reason": "Vendor remediation notice; no attack on the named hosted services established."
+          },
+          "formats": {
+            "chat": "*Delayed alert*\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert — Remediation Update\n\n*Product:* Xerox and Lexmark hosted services; Xerox software on customer-managed Windows servers\n*Severity:* Not rated for this product scope\n*CVE:* CVE-2026-142748, CVE-2026-105519, CVE-2026-145705\n\n📅 *Timeline*\n- Original Xerox bulletin: 11 December 2026\n- Report recorded: 2026-12-16 01:33 UTC\n- Verified after the original disclosure; deployment-specific remediation remains relevant.\n\n🎯 *Relevant audience:* Xerox and Lexmark service customers and administrators of customer-managed Xerox software on Windows\n\n📝 *Summary*\nXerox’s publicly indexed 11 December bulletin says certain Xerox and Lexmark hosted services were affected and that containment and patching were under way. It did not identify specific hosted services or state that their customers had been compromised. Customer-managed Windows servers running Xerox software require separate Microsoft updates for Windows and .NET Framework where applicable.\n\n✅ *Required action*\n1. For hosted services, follow any direct Xerox communication; its bulletin calls for no customer patching action.\n2. On applicable customer-managed servers, apply the 10 December Windows out-of-band update and the 8 December .NET Framework security update. Follow vendor guidance on restart, credential rotation and investigation after prior internet exposure.\n\n🔗 *Sources*\nhttps://security.business.xerox.com/en-gb/documents/bulletins/\nhttps://securitydocs.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-023-for-Microsoft-IIS-and-ASP.NET-Vulnerabilities-NemesIIS.pdf",
+            "website": "Title: Xerox identifies affected hosted services and gives patch guidance for self-managed servers\nSeverity Level: Not rated for this product scope\nReference No.: Not assigned\nDate: No publication date assigned\nCVSS: Not available\nThreat Type: Vulnerability Alert — Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-142748, CVE-2026-105519, CVE-2026-145705\n\nOverview: Xerox’s publicly indexed 11 December bulletin says certain Xerox and Lexmark hosted services were affected and that containment and patching were under way. It did not identify specific hosted services or state that their customers had been compromised. Customer-managed Windows servers running Xerox software require separate Microsoft updates for Windows and .NET Framework where applicable. Original Xerox bulletin: 11 December 2026.\n\nAffected Technologies: Xerox and Lexmark hosted services; Xerox software on customer-managed Windows servers\n\nMitigation and Immediate Actions:\n1. For hosted services, follow any direct Xerox communication; its bulletin calls for no customer patching action.\n2. On applicable customer-managed servers, apply the 10 December Windows out-of-band update and the 8 December .NET Framework security update. Follow vendor guidance on restart, credential rotation and investigation after prior internet exposure.\n\nReferences:\nhttps://security.business.xerox.com/en-gb/documents/bulletins/\nhttps://securitydocs.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-023-for-Microsoft-IIS-and-ASP.NET-Vulnerabilities-NemesIIS.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "Xerox تحدد خدمات مستضافة متأثرة وتوضح تحديثات الخوادم التي يديرها العملاء",
+              "type": "تنبيه ثغرة — تحديث المعالجة",
+              "summary": "تفيد نشرة Xerox المدرجة علناً بتاريخ 11 ديسمبر بأن بعض خدمات Xerox وLexmark المستضافة تأثرت، وأن إجراءات الاحتواء والتحديث كانت جارية. ولم تسمِّ النشرة الخدمات المستضافة المتأثرة أو تذكر أن عملاءها تعرضوا لاختراق. وتتطلب خوادم Windows التي يديرها العملاء وتشغّل برمجيات Xerox تثبيت تحديثَي Microsoft المنفصلين لنظام Windows وإطار عمل .NET Framework عند انطباقهما.",
+              "recommended_action": "1. بالنسبة للخدمات المستضافة، اتبع أي توجيهات مباشرة من Xerox؛ لا تطلب النشرة من العملاء تثبيت تحديثات لهذه الخدمات.\n2. على الخوادم المعنية التي يديرها العملاء، ثبّت تحديث Windows خارج دورة التحديث المعتادة الصادر في 10 ديسمبر، والتحديث الأمني لإطار .NET Framework الصادر في 8 ديسمبر. اتبع إرشادات الشركة بشأن إعادة التشغيل وتغيير بيانات الاعتماد والتحقيق إذا كانت الخوادم مكشوفة للإنترنت قبل التحديث.",
+              "relevant_audience": "عملاء خدمات Xerox وLexmark ومسؤولو برمجيات Xerox على خوادم Windows التي يديرها العملاء",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة — تحديث المعالجة\n\n*المنتج:* خدمات Xerox وLexmark المستضافة؛ وبرمجيات Xerox على خوادم Windows التي يديرها العملاء\n*الخطورة:* لم تُصنّف لهذا النطاق من المنتجات\n*CVE:* CVE-2026-142748, CVE-2026-105519, CVE-2026-145705\n\n📅 *التسلسل الزمني*\n- نشرة Xerox الأصلية: 11 ديسمبر 2026\n- سُجّل التقرير: 2026-12-16 01:33 UTC\n- تم التحقق بعد الإفصاح الأصلي، ولا تزال إرشادات المعالجة الخاصة بطريقة التشغيل ذات صلة.\n\n🎯 *الفئة المعنية:* عملاء خدمات Xerox وLexmark ومسؤولو برمجيات Xerox على خوادم Windows التي يديرها العملاء\n\n📝 *الملخص*\nتفيد نشرة Xerox المدرجة علناً بتاريخ 11 ديسمبر بأن بعض خدمات Xerox وLexmark المستضافة تأثرت، وأن إجراءات الاحتواء والتحديث كانت جارية. ولم تسمِّ النشرة الخدمات المستضافة المتأثرة أو تذكر أن عملاءها تعرضوا لاختراق. وتتطلب خوادم Windows التي يديرها العملاء وتشغّل برمجيات Xerox تثبيت تحديثَي Microsoft المنفصلين لنظام Windows وإطار عمل .NET Framework عند انطباقهما.\n\n✅ *الإجراء المطلوب*\n1. بالنسبة للخدمات المستضافة، اتبع أي توجيهات مباشرة من Xerox؛ لا تطلب النشرة من العملاء تثبيت تحديثات لهذه الخدمات.\n2. على الخوادم المعنية التي يديرها العملاء، ثبّت تحديث Windows خارج دورة التحديث المعتادة الصادر في 10 ديسمبر، والتحديث الأمني لإطار .NET Framework الصادر في 8 ديسمبر. اتبع إرشادات الشركة بشأن إعادة التشغيل وتغيير بيانات الاعتماد والتحقيق إذا كانت الخوادم مكشوفة للإنترنت قبل التحديث.\n\n🔗 *المصادر*\nhttps://security.business.xerox.com/en-gb/documents/bulletins/\nhttps://securitydocs.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-023-for-Microsoft-IIS-and-ASP.NET-Vulnerabilities-NemesIIS.pdf",
+                "website": "العنوان: Xerox تحدد خدمات مستضافة متأثرة وتوضح تحديثات الخوادم التي يديرها العملاء\nمستوى الخطورة: لم تُصنّف لهذا النطاق من المنتجات\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: لم يُحدّد تاريخ نشر\nCVSS: غير متاح\nنوع التهديد: تنبيه ثغرة — تحديث المعالجة\nTLP: CLEAR\nCVE: CVE-2026-142748, CVE-2026-105519, CVE-2026-145705\n\nنظرة عامة: تفيد نشرة Xerox المدرجة علناً بتاريخ 11 ديسمبر بأن بعض خدمات Xerox وLexmark المستضافة تأثرت، وأن إجراءات الاحتواء والتحديث كانت جارية. ولم تسمِّ النشرة الخدمات المستضافة المتأثرة أو تذكر أن عملاءها تعرضوا لاختراق. وتتطلب خوادم Windows التي يديرها العملاء وتشغّل برمجيات Xerox تثبيت تحديثَي Microsoft المنفصلين لنظام Windows وإطار عمل .NET Framework عند انطباقهما. نشرة Xerox الأصلية: 11 ديسمبر 2026.\n\nالتقنيات المتأثرة: خدمات Xerox وLexmark المستضافة؛ وبرمجيات Xerox على خوادم Windows التي يديرها العملاء\n\nالتخفيف والإجراءات الفورية:\n1. بالنسبة للخدمات المستضافة، اتبع أي توجيهات مباشرة من Xerox؛ لا تطلب النشرة من العملاء تثبيت تحديثات لهذه الخدمات.\n2. على الخوادم المعنية التي يديرها العملاء، ثبّت تحديث Windows خارج دورة التحديث المعتادة الصادر في 10 ديسمبر، والتحديث الأمني لإطار .NET Framework الصادر في 8 ديسمبر. اتبع إرشادات الشركة بشأن إعادة التشغيل وتغيير بيانات الاعتماد والتحقيق إذا كانت الخوادم مكشوفة للإنترنت قبل التحديث.\n\nالمراجع:\nhttps://security.business.xerox.com/en-gb/documents/bulletins/\nhttps://securitydocs.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-023-for-Microsoft-IIS-and-ASP.NET-Vulnerabilities-NemesIIS.pdf"
+              }
+            }
+          },
+          "cves": [
+            "CVE-2026-142748",
+            "CVE-2026-105519",
+            "CVE-2026-145705"
+          ],
+          "delayed": true,
+          "delay_reason": "Verified after the original disclosure; deployment-specific remediation remains relevant.",
+          "assessment": {
+            "vendor": "Xerox",
+            "product": "Xerox and Lexmark hosted services; Xerox software on customer-managed Windows servers",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-16T01:33:00.406Z"
           }
         }
       ],
@@ -74081,6 +74146,79 @@
           }
         }
       ]
+    },
+    {
+      "id": "news-live-cj-logistics-o-ne-chatbot-data-breach-2026-12-15",
+      "type": "news",
+      "title": "CJ Logistics confirms breach of parcel recipient data through O-NE chatbot",
+      "product": "O-NE parcel delivery chatbot",
+      "severity": "Not rated",
+      "cves": [],
+      "first_reported_at": "2026-12-16T01:33:00.406Z",
+      "updated_at": "2026-12-16T01:33:00.406Z",
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "CJ Logistics",
+            "domain": "cjlogistics.com"
+          }
+        ],
+        "product": "O-NE",
+        "company": {
+          "name": "CJ Logistics",
+          "domain": "cjlogistics.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-cj-logistics-o-ne-chatbot-data-breach-2026-12-15",
+          "type": "Cyber News – Data Breach",
+          "reported_at": "2026-12-16T01:33:00.406Z",
+          "title": "CJ Logistics confirms breach of parcel recipient data through O-NE chatbot",
+          "product": "O-NE parcel delivery chatbot",
+          "summary": "CJ Logistics confirmed that personal data was exposed through its O-NE parcel delivery chatbot. The data varied by lookup and could include recipient names, neighborhood-level addresses and some telephone numbers. The company said national identification and similar unique identifiers were not implicated as of the notice. The number of affected people and the exact scope are still under investigation. The company plans to notify affected people individually as it identifies them.",
+          "recommended_action": "1. Verify messages about deliveries through official CJ Logistics channels; do not open unexpected links or attachments.\n2. Do not share verification codes or send money in response to an unsolicited message.",
+          "relevant_audience": "People who receive parcels via CJ Logistics O-NE",
+          "sources": [
+            "https://www.cjlogistics.com/ko/newsroom/news/NR_00001417",
+            "https://www.cjlogistics.com/ko/newsroom/news/NR_00001412"
+          ],
+          "timeline": [
+            "Possible exposure notified: 18 November 2026; confirmed exposure disclosed: 15 December 2026 (local time of day not verified)",
+            "Report recorded: 2026-12-16 01:33 UTC"
+          ],
+          "affected_technologies": [
+            "O-NE parcel delivery chatbot"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cjlogistics.com/ko/newsroom/news/NR_00001417",
+              "https://www.cjlogistics.com/ko/newsroom/news/NR_00001412"
+            ],
+            "checked_at": "2026-12-16T01:33:00.406Z",
+            "reason": "The operator confirms its own affected delivery service; wider intentional sector targeting is not established."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach\n\n*Product:* O-NE parcel delivery chatbot\n*Severity:* Not rated for this product scope\n\n📅 *Timeline*\n- Possible exposure notified: 18 November 2026; confirmed exposure disclosed: 15 December 2026 (local time of day not verified)\n- Report recorded: 2026-12-16 01:33 UTC\n\n🎯 *Relevant audience:* People who receive parcels via CJ Logistics O-NE\n\n📝 *Summary*\nCJ Logistics confirmed that personal data was exposed through its O-NE parcel delivery chatbot. The data varied by lookup and could include recipient names, neighborhood-level addresses and some telephone numbers. The company said national identification and similar unique identifiers were not implicated as of the notice. The number of affected people and the exact scope are still under investigation. The company plans to notify affected people individually as it identifies them.\n\n✅ *Required action*\n1. Verify messages about deliveries through official CJ Logistics channels; do not open unexpected links or attachments.\n2. Do not share verification codes or send money in response to an unsolicited message.\n\n🔗 *Sources*\nhttps://www.cjlogistics.com/ko/newsroom/news/NR_00001417\nhttps://www.cjlogistics.com/ko/newsroom/news/NR_00001412",
+            "website": "Title: CJ Logistics confirms breach of parcel recipient data through O-NE chatbot\nSeverity Level: Not rated for this product scope\nReference No.: Not assigned\nDate: No publication date assigned\nCVSS: Not available\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\nCVE: N/A\n\nOverview: CJ Logistics confirmed that personal data was exposed through its O-NE parcel delivery chatbot. The data varied by lookup and could include recipient names, neighborhood-level addresses and some telephone numbers. The company said national identification and similar unique identifiers were not implicated as of the notice. The number of affected people and the exact scope are still under investigation. The company plans to notify affected people individually as it identifies them.\n\nAffected Technologies: O-NE parcel delivery chatbot\nImpacted Sectors: Transportation Sector (parcel delivery; affected)\n\nMitigation and Immediate Actions:\n1. Verify messages about deliveries through official CJ Logistics channels; do not open unexpected links or attachments.\n2. Do not share verification codes or send money in response to an unsolicited message.\n\nReferences:\nhttps://www.cjlogistics.com/ko/newsroom/news/NR_00001417\nhttps://www.cjlogistics.com/ko/newsroom/news/NR_00001412"
+          },
+          "translations": {
+            "ar": {
+              "title": "CJ Logistics تؤكد تسرب بيانات مستلمي الشحنات عبر روبوت المحادثة O-NE",
+              "type": "خبر سيبراني – خرق بيانات",
+              "summary": "أكدت CJ Logistics تسرب بيانات شخصية عبر روبوت المحادثة O-NE الخاص بتوصيل الشحنات. وتختلف البيانات بحسب عملية الاستعلام، وقد تشمل أسماء المستلمين وعناوين على مستوى الحي وبعض أرقام الهواتف. وقالت الشركة إن أرقام الهوية الوطنية والمعرّفات الفريدة المماثلة ليست ضمن البيانات المتأثرة بحسب ما توصلت إليه وقت الإشعار. وما زال التحقيق جارياً لتحديد عدد المتأثرين والنطاق الدقيق. وتعتزم الشركة إخطار المتأثرين بشكل فردي عند تحديدهم.",
+              "recommended_action": "1. تحقّق من رسائل التوصيل عبر القنوات الرسمية لشركة CJ Logistics، ولا تفتح روابط أو مرفقات غير متوقعة.\n2. لا تشارك رموز التحقق ولا ترسل أموالاً استجابةً لرسالة غير مطلوبة.",
+              "relevant_audience": "مستلمو الشحنات عبر خدمة O-NE من CJ Logistics",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – خرق بيانات\n\n*المنتج:* روبوت المحادثة O-NE لتوصيل الشحنات\n*الخطورة:* لم تُصنّف لهذا النطاق من المنتجات\n\n📅 *التسلسل الزمني*\n- إشعار باحتمال التسرب: 18 نوفمبر 2026؛ إعلان تأكيد التسرب: 15 ديسمبر 2026 (لم يُتحقق من ساعة النشر بالتوقيت المحلي)\n- سُجّل التقرير: 2026-12-16 01:33 UTC\n\n🎯 *الفئة المعنية:* مستلمو الشحنات عبر خدمة O-NE من CJ Logistics\n\n📝 *الملخص*\nأكدت CJ Logistics تسرب بيانات شخصية عبر روبوت المحادثة O-NE الخاص بتوصيل الشحنات. وتختلف البيانات بحسب عملية الاستعلام، وقد تشمل أسماء المستلمين وعناوين على مستوى الحي وبعض أرقام الهواتف. وقالت الشركة إن أرقام الهوية الوطنية والمعرّفات الفريدة المماثلة ليست ضمن البيانات المتأثرة بحسب ما توصلت إليه وقت الإشعار. وما زال التحقيق جارياً لتحديد عدد المتأثرين والنطاق الدقيق. وتعتزم الشركة إخطار المتأثرين بشكل فردي عند تحديدهم.\n\n✅ *الإجراء المطلوب*\n1. تحقّق من رسائل التوصيل عبر القنوات الرسمية لشركة CJ Logistics، ولا تفتح روابط أو مرفقات غير متوقعة.\n2. لا تشارك رموز التحقق ولا ترسل أموالاً استجابةً لرسالة غير مطلوبة.\n\n🔗 *المصادر*\nhttps://www.cjlogistics.com/ko/newsroom/news/NR_00001417\nhttps://www.cjlogistics.com/ko/newsroom/news/NR_00001412",
+                "website": "العنوان: CJ Logistics تؤكد تسرب بيانات مستلمي الشحنات عبر روبوت المحادثة O-NE\nمستوى الخطورة: لم تُصنّف لهذا النطاق من المنتجات\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: لم يُحدّد تاريخ نشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – خرق بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت CJ Logistics تسرب بيانات شخصية عبر روبوت المحادثة O-NE الخاص بتوصيل الشحنات. وتختلف البيانات بحسب عملية الاستعلام، وقد تشمل أسماء المستلمين وعناوين على مستوى الحي وبعض أرقام الهواتف. وقالت الشركة إن أرقام الهوية الوطنية والمعرّفات الفريدة المماثلة ليست ضمن البيانات المتأثرة بحسب ما توصلت إليه وقت الإشعار. وما زال التحقيق جارياً لتحديد عدد المتأثرين والنطاق الدقيق. وتعتزم الشركة إخطار المتأثرين بشكل فردي عند تحديدهم.\n\nالتقنيات المتأثرة: روبوت المحادثة O-NE لتوصيل الشحنات\nالقطاعات المتأثرة: قطاع النقل (توصيل الشحنات؛ متأثر)\n\nالتخفيف والإجراءات الفورية:\n1. تحقّق من رسائل التوصيل عبر القنوات الرسمية لشركة CJ Logistics، ولا تفتح روابط أو مرفقات غير متوقعة.\n2. لا تشارك رموز التحقق ولا ترسل أموالاً استجابةً لرسالة غير مطلوبة.\n\nالمراجع:\nhttps://www.cjlogistics.com/ko/newsroom/news/NR_00001417\nhttps://www.cjlogistics.com/ko/newsroom/news/NR_00001412"
+              }
+            }
+          }
+        }
+      ]
     }
   ],
   "enrichment": {
@@ -74096,7 +74234,7 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-16T00:34:20.755Z",
+    "checked_at": "2026-12-16T01:33:00.406Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -74106,8 +74244,8 @@
       "unchecked": 0
     },
     "threats": {
-      "detected": 0,
-      "saved": 0
+      "detected": 2,
+      "saved": 2
     },
     "kev": {
       "detected": 0,
@@ -74183,8 +74321,8 @@
     },
     "coverage_pct": 42.3,
     "consecutive_failures": null,
-    "newly_archived": 3,
-    "recovered_records": 3,
+    "newly_archived": 2,
+    "recovered_records": 0,
     "delayed_alerts": null,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
@@ -74195,14 +74333,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 3,
-      "present": 3,
+      "expected": 2,
+      "present": 2,
       "pct": 100
     },
     "completeness": {
-      "events": 29,
-      "chat": 29,
-      "website": 29,
+      "events": 30,
+      "chat": 30,
+      "website": 30,
       "complete": null,
       "pct": null
     },
@@ -74217,43 +74355,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-15T00:55:49.297Z",
-        "coverage_status": "partial",
-        "coverage_pct": 46.2,
-        "sources": {
-          "planned": 26,
-          "checked": 12,
-          "unavailable": 14,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 1,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 1,
-          "pct": 50
-        },
-        "completeness": {
-          "events": 34,
-          "chat": 19,
-          "website": 14,
-          "complete": 14,
-          "pct": 41.2
-        }
-      },
       {
         "checked_at": "2026-12-15T02:34:55.168Z",
         "coverage_status": "partial",
@@ -74953,6 +75054,43 @@
           "events": 28,
           "chat": 28,
           "website": 28,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-16T00:34:20.755Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 0,
+          "saved": 0
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 3,
+        "recovered_records": 3,
+        "delayed_alerts": null,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 3,
+          "present": 3,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 29,
+          "chat": 29,
+          "website": 29,
           "complete": null,
           "pct": null
         }
