@@ -63,7 +63,29 @@ const pushLook=(()=>{
   const actions=look.actions===false?[]:[{action:'view',title:l('View alert','عرض التنبيه')},{action:'save',title:l('Save','حفظ')}];
   return {title,body:cut(lines.join('\n'),compact?88:216),actions};
  }
- return {format,use,get,put,fields,initial,cacheName,url};
+ function example(sample,ar){
+  const tr=(en,rtl)=>ar?rtl:en;
+  const news=sample==='news';
+  const due=new Date(Date.now()+3*86400000).toISOString().slice(0,10);
+  return {type:news?'news':'vulnerability',info:news?
+   {kind:'newAlerts',subject:'Atlas',headline:'Company confirms a data breach affecting customer records',ar:'الشركة تؤكد تسرّب بيانات من سجلات العملاء',sector:tr('Finance','القطاع المالي')}:
+   {subject:'Atlas Gateway',kind:sample==='new'?'newAlerts':'materialUpdates',severity:sample==='new'?'Critical':'High',headline:sample==='new'?'Security update available for exposed gateways':'Vendor confirms active exploitation',ar:sample==='new'?'تحديث أمني متاح للبوابات المكشوفة للإنترنت':'الشركة تؤكد استغلال الثغرة فعليًا',exploit:'confirmed_in_the_wild',exposure:'usually_internet_facing',listed:true,due,cve:'CVE-0000-1234',score:9.4,sector:tr('Technology','التقنية')}};
+ }
+ // Stable wire order. Only these flags can travel through the test endpoint.
+ const wire=['severity','headline','exploit','exposure','kev','cve','score','sector'];
+ function encodeTest(type,look,ar){
+  const bits=wire.reduce((n,k,i)=>look.fields.includes(k)?n|(1<<i):n,0);
+  return '1'+(type==='news'?'w':type==='update'?'u':'n')+(look.mode==='compact'?'c':look.mode==='custom'?'x':'d')+(ar?'a':'e')+(look.actions===false?'0':'1')+bits.toString(16).padStart(2,'0');
+ }
+ function testPreview(code){
+  if(typeof code!=='string'||!/^1[nuw][cdx][ae][01][0-9a-f]{2}$/.test(code))return null;
+  const sample={n:'new',u:'update',w:'news'}[code[1]],ar=code[3]==='a',mask=parseInt(code.slice(5),16);
+  const look={mode:{c:'compact',d:'detailed',x:'custom'}[code[2]],actions:code[4]==='1',fields:wire.filter((k,i)=>mask&(1<<i))};
+  const value=format(example(sample,ar),look,ar);
+  return {...value,ar,title:(ar?'اختبار · ':'Test · ')+value.title,body:value.body.replace('CVE-0000','CVE-20XX')};
+ }
+
+ return {format,use,get,put,fields,initial,cacheName,url,encodeTest,testPreview};
 })();
 
 'use strict';
@@ -73,6 +95,9 @@ self.addEventListener('activate', e=>e.waitUntil(self.clients.claim()));
 const eventId=value=>typeof value==='string'&&/^evt-live-[A-Za-z0-9-]{1,150}$/.test(value)?value:'';
 const windows=async()=>(await self.clients.matchAll({type:'window',includeUncontrolled:true}))
  .filter(client=>client.url.startsWith(self.registration.scope));
+self.addEventListener('message',e=>{
+ if(e.data?.type==='cyber-sample-version')e.ports?.[0]?.postMessage('sample-v1');
+});
 self.addEventListener('push', e=>{
  let raw;try{raw=e.data?.json()}catch{}
  const p=raw&&typeof raw==='object'?raw:{},tag=String(p.tag||'cyber-alerts').slice(0,170),id=eventId(tag);
@@ -87,11 +112,13 @@ self.addEventListener('push', e=>{
    if(typeof local==='string'&&local){ar=true;p.info={...p.info,ar:local}}
   }catch{}
   let result;
-  try{result=pushLook.format(p,pushLook.use(prefs,p.profile),ar)}
+  const sample=tag==='cyber-alerts-test'&&pushLook.testPreview(p.sampleCode);
+  if(sample)ar=sample.ar;
+  try{result=sample||pushLook.format(p,pushLook.use(prefs,p.profile),ar)}
   catch{result={title:ar?'تنبيه أمني':'Security alert',body:String(p.body||'').slice(0,160),actions:[]}}
   const config={body:result.body,tag,data:{eventId:id},badge:new URL('ca06-badge.png',self.registration.scope).href,lang:ar?'ar':'en',dir:ar?'rtl':'ltr'};
   const count=self.Notification?.maxActions??2;
-  if(id&&count&&result.actions.length)config.actions=count===1?[result.actions[1]]:result.actions;
+  if((id||sample)&&count&&result.actions.length)config.actions=count===1?[result.actions[1]]:result.actions;
   try{await self.registration.showNotification(result.title,config)}
   catch(err){
    if(!config.actions||err.name!=='TypeError')throw err;
@@ -116,12 +143,17 @@ function sendRoute(client,id){
 self.addEventListener('notificationclick', e=>{
  const id=eventId(e.notification.data?.eventId)||eventId(e.notification.tag);
  const url=new URL('index.html',self.registration.scope);
- url.searchParams.set('release','2026.12.16.012');
+ url.searchParams.set('release','2026.12.16.013');
  if(id)url.hash='event='+id;
  else if(e.notification.tag==='cyber-alerts-test')url.hash='notifications';
  e.notification.close();
  e.waitUntil((async()=>{
   const tabs=await windows().catch(()=>[]);
+  if(e.notification.tag==='cyber-alerts-test'){
+   if(e.action==='save')return;
+   const preview=tabs.find(t=>t.url.includes('#notifications'));
+   if(preview)try{await preview.focus();return}catch{}
+  }
   if(e.action==='save'&&id)try{
    await pushLook.put('bookmark/'+id,true);
    for(const t of tabs)t.postMessage({type:'cyber-save-event',id});
