@@ -19,7 +19,7 @@
     "records": 1828,
     "vulnerability": 464,
     "news": 1364,
-    "updates": 2018
+    "updates": 2019
   },
   "items": [
     {
@@ -9327,7 +9327,7 @@
       "cves": [],
       "severity": null,
       "first_reported_at": "2026-12-10T18:32:05.054Z",
-      "updated_at": "2026-12-10T18:32:05.054Z",
+      "updated_at": "2026-12-16T06:33:11.599Z",
       "events": [
         {
           "id": "evt-2026-12-10-10hqld4",
@@ -9340,6 +9340,54 @@
           "summary": "Latitude.sh is rebuilding its platform on new infrastructure after the cyber incident. Customers can delete servers again, but automated deployments and manual server restores are still unavailable. The portal and API remain partially available; virtual machines and remote access are still listed under major outage. There is no confirmed full restoration time.",
           "recommended_action": "If a critical workload needs to be restored now, assess your approved failover or backup options rather than relying on a manual restore ticket. Verify application availability before declaring recovery.",
           "product": "Latitude.sh compute platform"
+        },
+        {
+          "title": "Latitude.sh says existing VM disk images will not return in their current form",
+          "type": "Cyber News – Incident Recovery Update",
+          "product": "Latitude.sh compute platform",
+          "summary": "Latitude.sh moved its incident to monitoring on December 14 and said existing virtual machine disk images would not return in their current form. Active bare-metal servers remained operational. The provider said it had notified known affected customers and isolated their infrastructure. It was rebuilding the automation platform and planning phased restoration after security validation; it did not confirm a full recovery time.",
+          "recommended_action": "1. If you depend on Latitude.sh virtual machines, check the provider’s status and your support notices before planning recovery.\n2. Review verified backups and prepare an alternative restoration plan rather than assuming your existing disk images will return unchanged.",
+          "relevant_audience": "Latitude.sh customers and teams responsible for hosted workloads and recovery",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Incident Recovery Update\n\n*Product:* Latitude.sh compute platform\n*Severity:* Not rated\n\n📅 *Timeline*\n- Incident initially reported: December 7, 2026, 15:16 UTC\n- Material recovery update: December 14, 2026, 14:51 UTC (recorded more than 24 hours later)\n- Report recorded: 2026-12-16 06:33 UTC\n\n🎯 *Relevant audience:* Latitude.sh customers and teams responsible for hosted workloads and recovery\n\n📝 *Summary*\nLatitude.sh moved its incident to monitoring on December 14 and said existing virtual machine disk images would not return in their current form. Active bare-metal servers remained operational. The provider said it had notified known affected customers and isolated their infrastructure. It was rebuilding the automation platform and planning phased restoration after security validation; it did not confirm a full recovery time.\n\n✅ *Required action*\n1. If you depend on Latitude.sh virtual machines, check the provider’s status and your support notices before planning recovery.\n2. Review verified backups and prepare an alternative restoration plan rather than assuming your existing disk images will return unchanged.\n\n🔗 *Sources*\nhttps://status.latitude.sh/status/incidents/a723910e3e094c11b727e16b53f2265f",
+            "website": "Title: Latitude.sh says existing VM disk images will not return in their current form\nSeverity Level: Not rated\nReference No.: Not assigned\nDate: December 14, 2026, 14:51 UTC\nCVSS: Not available\nThreat Type: Cyber News – Incident Recovery Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Latitude.sh moved its incident to monitoring on December 14 and said existing virtual machine disk images would not return in their current form. Active bare-metal servers remained operational. The provider said it had notified known affected customers and isolated their infrastructure. It was rebuilding the automation platform and planning phased restoration after security validation; it did not confirm a full recovery time.\n\nAffected Technologies: Latitude.sh compute platform and virtual machines\nImpacted Sectors: Cloud hosting and its customers\n\nMitigation and Immediate Actions:\n1. If you depend on Latitude.sh virtual machines, check the provider’s status and your support notices before planning recovery.\n2. Review verified backups and prepare an alternative restoration plan rather than assuming your existing disk images will return unchanged.\n\nReferences:\nhttps://status.latitude.sh/status/incidents/a723910e3e094c11b727e16b53f2265f"
+          },
+          "id": "evt-live-latitude-vm-images-recovery-2026-12-14",
+          "reported_at": "2026-12-16T06:33:11.599Z",
+          "sources": [
+            "https://status.latitude.sh/status/incidents/a723910e3e094c11b727e16b53f2265f"
+          ],
+          "timeline": [
+            "Incident initially reported: December 7, 2026, 15:16 UTC",
+            "Material recovery update: December 14, 2026, 14:51 UTC (recorded more than 24 hours later)",
+            "Report recorded: 2026-12-16 06:33 UTC"
+          ],
+          "affected_technologies": [
+            "Latitude.sh compute platform",
+            "Virtual machines"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://status.latitude.sh/status/incidents/a723910e3e094c11b727e16b53f2265f"
+            ],
+            "checked_at": "2026-12-16T06:33:11.599Z",
+            "reason": "The operator confirms service effects; intentional customer-sector targeting is not established."
+          },
+          "translations": {
+            "ar": {
+              "title": "Latitude.sh تعلن أن صور أقراص الآلات الافتراضية الحالية لن تعود بصورتها الحالية",
+              "type": "خبر سيبراني – تحديث بشأن التعافي من حادث",
+              "summary": "نقلت Latitude.sh الحادث إلى مرحلة المراقبة في 14 ديسمبر، وقالت إن صور أقراص الآلات الافتراضية الحالية لن تعود بصورتها الحالية. وظلت الخوادم المادية النشطة قيد التشغيل. وأفاد المزود بأنه أخطر العملاء الذين تبيّن تأثرهم وعزل بنيتهم التحتية. وكان يعيد بناء منصة الأتمتة ويخطط لاستعادة الخدمات تدريجياً بعد التحقق الأمني، دون تأكيد موعد التعافي الكامل.",
+              "recommended_action": "1. إذا كنت تعتمد على آلات Latitude.sh الافتراضية، فراجع صفحة حالة المزود وإشعارات الدعم قبل التخطيط للتعافي.\n2. راجع النسخ الاحتياطية التي تحققت من سلامتها وأعدّ خطة بديلة للاستعادة، بدلاً من افتراض عودة صور الأقراص الحالية من دون تغيير.",
+              "relevant_audience": "عملاء Latitude.sh والفرق المسؤولة عن أعباء العمل المستضافة والتعافي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تحديث بشأن التعافي من حادث\n\n*المنتج:* منصة الحوسبة لدى Latitude.sh\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- الإبلاغ الأول عن الحادث: 7 ديسمبر 2026، 15:16 UTC\n- تحديث جوهري بشأن التعافي: 14 ديسمبر 2026، 14:51 UTC (سُجّل بعد أكثر من 24 ساعة)\n- سُجّل التقرير: 2026-12-16 06:33 UTC\n\n🎯 *الفئة المعنية:* عملاء Latitude.sh والفرق المسؤولة عن أعباء العمل المستضافة والتعافي\n\n📝 *الملخص*\nنقلت Latitude.sh الحادث إلى مرحلة المراقبة في 14 ديسمبر، وقالت إن صور أقراص الآلات الافتراضية الحالية لن تعود بصورتها الحالية. وظلت الخوادم المادية النشطة قيد التشغيل. وأفاد المزود بأنه أخطر العملاء الذين تبيّن تأثرهم وعزل بنيتهم التحتية. وكان يعيد بناء منصة الأتمتة ويخطط لاستعادة الخدمات تدريجياً بعد التحقق الأمني، دون تأكيد موعد التعافي الكامل.\n\n✅ *الإجراء المطلوب*\n1. إذا كنت تعتمد على آلات Latitude.sh الافتراضية، فراجع صفحة حالة المزود وإشعارات الدعم قبل التخطيط للتعافي.\n2. راجع النسخ الاحتياطية التي تحققت من سلامتها وأعدّ خطة بديلة للاستعادة، بدلاً من افتراض عودة صور الأقراص الحالية من دون تغيير.\n\n🔗 *المصادر*\nhttps://status.latitude.sh/status/incidents/a723910e3e094c11b727e16b53f2265f",
+                "website": "العنوان: Latitude.sh تعلن أن صور أقراص الآلات الافتراضية الحالية لن تعود بصورتها الحالية\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 14 ديسمبر 2026، 14:51 UTC\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – تحديث بشأن التعافي من حادث\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: نقلت Latitude.sh الحادث إلى مرحلة المراقبة في 14 ديسمبر، وقالت إن صور أقراص الآلات الافتراضية الحالية لن تعود بصورتها الحالية. وظلت الخوادم المادية النشطة قيد التشغيل. وأفاد المزود بأنه أخطر العملاء الذين تبيّن تأثرهم وعزل بنيتهم التحتية. وكان يعيد بناء منصة الأتمتة ويخطط لاستعادة الخدمات تدريجياً بعد التحقق الأمني، دون تأكيد موعد التعافي الكامل.\n\nالتقنيات المتأثرة: منصة الحوسبة والآلات الافتراضية لدى Latitude.sh\nالقطاعات المتأثرة: الاستضافة السحابية وعملاؤها\n\nالتخفيف والإجراءات الفورية:\n1. إذا كنت تعتمد على آلات Latitude.sh الافتراضية، فراجع صفحة حالة المزود وإشعارات الدعم قبل التخطيط للتعافي.\n2. راجع النسخ الاحتياطية التي تحققت من سلامتها وأعدّ خطة بديلة للاستعادة، بدلاً من افتراض عودة صور الأقراص الحالية من دون تغيير.\n\nالمراجع:\nhttps://status.latitude.sh/status/incidents/a723910e3e094c11b727e16b53f2265f"
+              }
+            }
+          }
         }
       ]
     },
@@ -75034,7 +75082,7 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-16T05:33:41.161Z",
+    "checked_at": "2026-12-16T06:33:11.599Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -75123,7 +75171,7 @@
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": null,
+    "delayed_alerts": 1,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -75138,9 +75186,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 41,
-      "chat": 41,
-      "website": 41,
+      "events": 42,
+      "chat": 42,
+      "website": 42,
       "complete": null,
       "pct": null
     },
@@ -75149,8 +75197,8 @@
       "window_start": "2026-12-14T00:34:20.755Z",
       "window_end": "2026-12-16T00:34:20.755Z",
       "last_completed_at": null,
-      "missed_found": 1,
-      "missed_saved": 1,
+      "missed_found": 2,
+      "missed_saved": 2,
       "kev_missing": 0,
       "formats_repaired": 0
     },
@@ -75965,6 +76013,43 @@
           "events": 40,
           "chat": 40,
           "website": 40,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-16T05:33:41.161Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": null,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 41,
+          "chat": 41,
+          "website": 41,
           "complete": null,
           "pct": null
         }
