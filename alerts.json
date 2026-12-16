@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 1862,
-    "vulnerability": 486,
-    "news": 1376,
-    "updates": 2067
+    "records": 1864,
+    "vulnerability": 487,
+    "news": 1377,
+    "updates": 2070
   },
   "items": [
     {
@@ -79631,9 +79631,9 @@
       "cves": [
         "CVE-2026-131524"
       ],
-      "severity": "Unknown",
+      "severity": "Critical",
       "first_reported_at": "2026-12-16T19:33:15.316Z",
-      "updated_at": "2026-12-16T19:33:15.316Z",
+      "updated_at": "2026-12-16T20:33:39.551Z",
       "vendor": "Cisco",
       "exploitability_status": "confirmed_exploitation",
       "exploitability_evidence": "CISA added CVE-2026-131524 to KEV on 2026-12-16.",
@@ -79746,6 +79746,278 @@
               "verified_at": "2026-12-16T19:33:15.316Z"
             }
           ]
+        },
+        {
+          "id": "evt-live-cve-2026-131524-cisco-fixed-software-2026-12-16",
+          "title": "Cisco publishes fixed software for CVE-2026-131524 and confirms no workaround",
+          "type": "Vulnerability Update",
+          "summary": "Cisco’s advisory rates CVE-2026-131524 Critical (CVSS 10.0), confirms fixed software is available for affected ASA and FTD releases, and states that there is no workaround. The advisory covers affected configurations, not every ASA or FTD installation. CISA separately lists it in KEV, with a US federal deadline of 2026-12-19.",
+          "recommended_action": "1. Use the Fixed Software table in Cisco’s advisory to select the appropriate release and upgrade affected devices promptly.\n2. Follow applicable CISA mitigation and forensic triage guidance; the US federal deadline is 2026-12-19.",
+          "relevant_audience": "Cisco Secure Firewall administrators and incident-response teams",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Update\n\n*Product:* Cisco Secure Firewall ASA and FTD\n*Severity:* Critical\n*CVE:* CVE-2026-131524\n\n📅 *Timeline*\n- Source: 2026-12-16\n- Report recorded: 2026-12-16 20:33 UTC\n\n🎯 *Relevant audience:* Cisco Secure Firewall administrators and incident-response teams\n\n📝 *Summary*\nCisco’s advisory rates CVE-2026-131524 Critical (CVSS 10.0), confirms fixed software is available for affected ASA and FTD releases, and states that there is no workaround. The advisory covers affected configurations, not every ASA or FTD installation. CISA separately lists it in KEV, with a US federal deadline of 2026-12-19.\n\n✅ *Required action*\n1. Use the Fixed Software table in Cisco’s advisory to select the appropriate release and upgrade affected devices promptly.\n2. Follow applicable CISA mitigation and forensic triage guidance; the US federal deadline is 2026-12-19.\n\n🔗 *Sources*\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "website": "Title: Cisco publishes fixed software for CVE-2026-131524 and confirms no workaround\nSeverity Level: Critical\nReference No.: Not assigned\nDate: 2026-12-16\nCVSS: 10.0\nThreat Type: Vulnerability Update\nTLP: CLEAR\nCVE: CVE-2026-131524\n\nOverview: Cisco’s advisory rates CVE-2026-131524 Critical (CVSS 10.0), confirms fixed software is available for affected ASA and FTD releases, and states that there is no workaround. The advisory covers affected configurations, not every ASA or FTD installation. CISA separately lists it in KEV, with a US federal deadline of 2026-12-19.\n\nAffected Technologies: Cisco Secure Firewall ASA and FTD\nImpacted Sectors: Not established\n\nMitigation and Immediate Actions:\n1. Use the Fixed Software table in Cisco’s advisory to select the appropriate release and upgrade affected devices promptly.\n2. Follow applicable CISA mitigation and forensic triage guidance; the US federal deadline is 2026-12-19.\n\nReferences:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          },
+          "reported_at": "2026-12-16T20:33:39.551Z",
+          "source_date": "2026-12-16",
+          "sources": [
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "display_identity": {
+            "product": "Cisco Secure Firewall ASA and FTD",
+            "company": {
+              "name": "Cisco",
+              "domain": "cisco.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Cisco Secure Firewall ASA and FTD"
+          ],
+          "impacted_sectors": [],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            ],
+            "checked_at": "2026-12-16T20:33:39.551Z",
+            "reason": "The reviewed sources do not independently establish deliberate targeting of an industry."
+          },
+          "timeline": [
+            "Source: 2026-12-16",
+            "Report recorded: 2026-12-16 20:33 UTC"
+          ],
+          "translations": {
+            "ar": {
+              "title": "Cisco تنشر إصدارات مصححة للثغرة CVE-2026-131524 وتؤكد عدم توفر حل بديل",
+              "type": "تحديث بشأن ثغرة",
+              "summary": "صنّفت Cisco الثغرة CVE-2026-131524 بأنها حرجة (CVSS 10.0)، وأكدت توفر برمجيات مصححة للإصدارات المتأثرة من ASA وFTD، وعدم توفر حل بديل. ويتعلق التنبيه بالإعدادات المتأثرة، لا بجميع عمليات تثبيت ASA وFTD. وأدرجت CISA الثغرة في قائمة KEV بموعد نهائي فدرالي أمريكي في 2026-12-19.",
+              "recommended_action": "1. استخدم جدول Fixed Software في تنبيه Cisco لاختيار الإصدار المناسب، وحدّث الأجهزة المتأثرة فوراً.\n2. اتبع إرشادات CISA المنطبقة للتخفيف والفرز الجنائي الرقمي؛ الموعد النهائي الفدرالي الأمريكي هو 2026-12-19.",
+              "relevant_audience": "مسؤولو Cisco Secure Firewall وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث بشأن ثغرة\n\n*المنتج:* Cisco Secure Firewall ASA and FTD\n*الخطورة:* حرجة\n*CVE:* CVE-2026-131524\n\n📅 *التسلسل الزمني*\n- المصدر: 2026-12-16\n- سُجّل التقرير: 2026-12-16 20:33 UTC\n\n🎯 *الفئة المعنية:* مسؤولو Cisco Secure Firewall وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nصنّفت Cisco الثغرة CVE-2026-131524 بأنها حرجة (CVSS 10.0)، وأكدت توفر برمجيات مصححة للإصدارات المتأثرة من ASA وFTD، وعدم توفر حل بديل. ويتعلق التنبيه بالإعدادات المتأثرة، لا بجميع عمليات تثبيت ASA وFTD. وأدرجت CISA الثغرة في قائمة KEV بموعد نهائي فدرالي أمريكي في 2026-12-19.\n\n✅ *الإجراء المطلوب*\n1. استخدم جدول Fixed Software في تنبيه Cisco لاختيار الإصدار المناسب، وحدّث الأجهزة المتأثرة فوراً.\n2. اتبع إرشادات CISA المنطبقة للتخفيف والفرز الجنائي الرقمي؛ الموعد النهائي الفدرالي الأمريكي هو 2026-12-19.\n\n🔗 *المصادر*\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "website": "العنوان: Cisco تنشر إصدارات مصححة للثغرة CVE-2026-131524 وتؤكد عدم توفر حل بديل\nمستوى الخطورة: حرجة\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: 10.0\nنوع التهديد: تحديث بشأن ثغرة\nTLP: CLEAR\nCVE: CVE-2026-131524\n\nنظرة عامة: صنّفت Cisco الثغرة CVE-2026-131524 بأنها حرجة (CVSS 10.0)، وأكدت توفر برمجيات مصححة للإصدارات المتأثرة من ASA وFTD، وعدم توفر حل بديل. ويتعلق التنبيه بالإعدادات المتأثرة، لا بجميع عمليات تثبيت ASA وFTD. وأدرجت CISA الثغرة في قائمة KEV بموعد نهائي فدرالي أمريكي في 2026-12-19.\n\nالتقنيات المتأثرة: برمجيات Cisco Secure Firewall ASA وFTD\nالقطاعات المتأثرة: لم يُحدد\n\nالتخفيف والإجراءات الفورية:\n1. استخدم جدول Fixed Software في تنبيه Cisco لاختيار الإصدار المناسب، وحدّث الأجهزة المتأثرة فوراً.\n2. اتبع إرشادات CISA المنطبقة للتخفيف والفرز الجنائي الرقمي؛ الموعد النهائي الفدرالي الأمريكي هو 2026-12-19.\n\nالمراجع:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              },
+              "evidence": {
+                "exploitability_evidence": "تدرج CISA الثغرة CVE-2026-131524 في قائمة KEV."
+              }
+            }
+          },
+          "cves": [
+            "CVE-2026-131524"
+          ],
+          "product": "Cisco Secure Firewall ASA and FTD",
+          "severity": "Critical",
+          "cvss_score": 10,
+          "assessment": {
+            "vendor": "Cisco",
+            "product": "Cisco Secure Firewall ASA and FTD",
+            "exploitability_status": "confirmed_exploitation",
+            "exploitability_evidence": "CISA lists CVE-2026-131524 in KEV.",
+            "typical_exposure": "unknown",
+            "configuration_required": "non_default_required",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-vodafoneziggo-frontwave-2026-12-16",
+      "type": "news",
+      "title": "VodafoneZiggo reports exposure of data relating to around 148,000 customers after a supplier incident",
+      "product": null,
+      "cves": [],
+      "severity": "Unknown",
+      "first_reported_at": "2026-12-16T20:33:39.551Z",
+      "updated_at": "2026-12-16T20:33:39.551Z",
+      "display_identity": {
+        "product": null,
+        "company": null,
+        "affected_organizations": [
+          {
+            "name": "VodafoneZiggo",
+            "domain": "vodafoneziggo.nl"
+          },
+          {
+            "name": "Frontwave",
+            "domain": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-vodafoneziggo-frontwave-disclosure-2026-12-16",
+          "title": "VodafoneZiggo reports exposure of data relating to around 148,000 customers after a supplier incident",
+          "type": "Cyber News – Data Leak",
+          "summary": "VodafoneZiggo told Dutch broadcaster NOS that names and email addresses were exposed after an attack at Frontwave, an external provider that issues vouchers. Reporting puts the affected customer count at around 148,000. The incident was at the provider; the disclosure does not establish compromise of VodafoneZiggo’s own systems.",
+          "recommended_action": "1. Verify unexpected voucher or account messages in the official Vodafone or Ziggo app or through a known support channel. Do not share account codes or follow links from unsolicited messages.",
+          "relevant_audience": "VodafoneZiggo customers who may be affected",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Affected organizations:* VodafoneZiggo / Frontwave\n*Severity:* Not scored\n\n📅 *Timeline*\n- Source: 2026-12-16\n- Report recorded: 2026-12-16 20:33 UTC\n\n🎯 *Relevant audience:* VodafoneZiggo customers who may be affected\n\n📝 *Summary*\nVodafoneZiggo told Dutch broadcaster NOS that names and email addresses were exposed after an attack at Frontwave, an external provider that issues vouchers. Reporting puts the affected customer count at around 148,000. The incident was at the provider; the disclosure does not establish compromise of VodafoneZiggo’s own systems.\n\n✅ *Required action*\n1. Verify unexpected voucher or account messages in the official Vodafone or Ziggo app or through a known support channel. Do not share account codes or follow links from unsolicited messages.\n\n🔗 *Sources*\nhttps://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval\nhttps://tweakers.net/nieuws/255708/hackers-stelen-gegevens-van-148000-vodafoneziggo-klanten-en-werknemers.html",
+            "website": "Title: VodafoneZiggo reports exposure of data relating to around 148,000 customers after a supplier incident\nSeverity Level: Not scored\nReference No.: Not assigned\nDate: 2026-12-16\nCVSS: Not stated here\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: VodafoneZiggo told Dutch broadcaster NOS that names and email addresses were exposed after an attack at Frontwave, an external provider that issues vouchers. Reporting puts the affected customer count at around 148,000. The incident was at the provider; the disclosure does not establish compromise of VodafoneZiggo’s own systems.\n\nAffected Technologies: Voucher service operated by Frontwave\nImpacted Sectors: Telecommunications\n\nMitigation and Immediate Actions:\n1. Verify unexpected voucher or account messages in the official Vodafone or Ziggo app or through a known support channel. Do not share account codes or follow links from unsolicited messages.\n\nReferences:\nhttps://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval\nhttps://tweakers.net/nieuws/255708/hackers-stelen-gegevens-van-148000-vodafoneziggo-klanten-en-werknemers.html"
+          },
+          "reported_at": "2026-12-16T20:33:39.551Z",
+          "source_date": "2026-12-16",
+          "sources": [
+            "https://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval",
+            "https://tweakers.net/nieuws/255708/hackers-stelen-gegevens-van-148000-vodafoneziggo-klanten-en-werknemers.html"
+          ],
+          "display_identity": {
+            "product": null,
+            "company": null,
+            "affected_organizations": [
+              {
+                "name": "VodafoneZiggo",
+                "domain": "vodafoneziggo.nl"
+              },
+              {
+                "name": "Frontwave",
+                "domain": null
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Voucher service operated by Frontwave"
+          ],
+          "impacted_sectors": [
+            "Telecommunications"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval",
+              "https://tweakers.net/nieuws/255708/hackers-stelen-gegevens-van-148000-vodafoneziggo-klanten-en-werknemers.html"
+            ],
+            "checked_at": "2026-12-16T20:33:39.551Z",
+            "reason": "The reviewed sources do not independently establish deliberate targeting of an industry."
+          },
+          "timeline": [
+            "Source: 2026-12-16",
+            "Report recorded: 2026-12-16 20:33 UTC"
+          ],
+          "translations": {
+            "ar": {
+              "title": "VodafoneZiggo تفيد بتسرّب بيانات تخص نحو 148,000 عميل إثر حادث لدى مزوّد",
+              "type": "خبر سيبراني: تسرّب بيانات",
+              "summary": "أفادت VodafoneZiggo لهيئة البث الهولندية NOS بتسرّب أسماء وعناوين بريد إلكتروني إثر هجوم على Frontwave، وهو مزوّد خارجي يصدر القسائم. وتشير التقارير إلى تأثر نحو 148,000 عميل. وقع الحادث لدى المزوّد، ولا يثبت الإفصاح اختراق أنظمة VodafoneZiggo نفسها.",
+              "recommended_action": "1. تحقّق من رسائل القسائم أو الحساب غير المتوقعة عبر التطبيق الرسمي لـVodafone أو Ziggo أو عبر قناة دعم معروفة. لا تشارك رموز الحساب ولا تفتح روابط الرسائل غير المطلوبة.",
+              "relevant_audience": "عملاء VodafoneZiggo الذين قد يكونون متأثرين",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني: تسرّب بيانات\n\n*الجهات المتأثرة:* VodafoneZiggo / Frontwave\n*الخطورة:* لم تُقيّم\n\n📅 *التسلسل الزمني*\n- المصدر: 2026-12-16\n- سُجّل التقرير: 2026-12-16 20:33 UTC\n\n🎯 *الفئة المعنية:* عملاء VodafoneZiggo الذين قد يكونون متأثرين\n\n📝 *الملخص*\nأفادت VodafoneZiggo لهيئة البث الهولندية NOS بتسرّب أسماء وعناوين بريد إلكتروني إثر هجوم على Frontwave، وهو مزوّد خارجي يصدر القسائم. وتشير التقارير إلى تأثر نحو 148,000 عميل. وقع الحادث لدى المزوّد، ولا يثبت الإفصاح اختراق أنظمة VodafoneZiggo نفسها.\n\n✅ *الإجراء المطلوب*\n1. تحقّق من رسائل القسائم أو الحساب غير المتوقعة عبر التطبيق الرسمي لـVodafone أو Ziggo أو عبر قناة دعم معروفة. لا تشارك رموز الحساب ولا تفتح روابط الرسائل غير المطلوبة.\n\n🔗 *المصادر*\nhttps://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval\nhttps://tweakers.net/nieuws/255708/hackers-stelen-gegevens-van-148000-vodafoneziggo-klanten-en-werknemers.html",
+                "website": "العنوان: VodafoneZiggo تفيد بتسرّب بيانات تخص نحو 148,000 عميل إثر حادث لدى مزوّد\nمستوى الخطورة: لم تُقيّم\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: خبر سيبراني: تسرّب بيانات\nTLP: CLEAR\n\nنظرة عامة: أفادت VodafoneZiggo لهيئة البث الهولندية NOS بتسرّب أسماء وعناوين بريد إلكتروني إثر هجوم على Frontwave، وهو مزوّد خارجي يصدر القسائم. وتشير التقارير إلى تأثر نحو 148,000 عميل. وقع الحادث لدى المزوّد، ولا يثبت الإفصاح اختراق أنظمة VodafoneZiggo نفسها.\n\nالتقنيات المتأثرة: خدمة القسائم لدى Frontwave\nالقطاعات المتأثرة: الاتصالات\n\nالتخفيف والإجراءات الفورية:\n1. تحقّق من رسائل القسائم أو الحساب غير المتوقعة عبر التطبيق الرسمي لـVodafone أو Ziggo أو عبر قناة دعم معروفة. لا تشارك رموز الحساب ولا تفتح روابط الرسائل غير المطلوبة.\n\nالمراجع:\nhttps://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval\nhttps://tweakers.net/nieuws/255708/hackers-stelen-gegevens-van-148000-vodafoneziggo-klanten-en-werknemers.html"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-145930",
+      "type": "vulnerability",
+      "title": "Ubuntu publishes CVE-2026-145930 guidance for a Linux kernel privilege escalation",
+      "product": "Linux kernel",
+      "cves": [
+        "CVE-2026-145930"
+      ],
+      "severity": "Medium",
+      "first_reported_at": "2026-12-16T20:33:39.551Z",
+      "updated_at": "2026-12-16T20:33:39.551Z",
+      "display_identity": {
+        "product": "Linux kernel",
+        "company": {
+          "name": "Linux",
+          "domain": null
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Linux",
+      "exploitability_status": "demonstrated_exploitability",
+      "exploitability_evidence": "The researcher reported local escalation in testing; no real-world exploitation was confirmed by the sources reviewed.",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "events": [
+        {
+          "id": "evt-live-cve-2026-145930-linux-disclosure-2026-12-16",
+          "title": "Ubuntu publishes CVE-2026-145930 guidance for a Linux kernel privilege escalation",
+          "type": "Vulnerability Alert",
+          "summary": "Ubuntu published its tracker entry for Linux kernel vulnerability CVE-2026-145930 on 16 December 2026 and rates it Medium. The researcher reported successful local privilege escalation in tests on multiple Linux distributions. This is demonstrated exploitability, not confirmed exploitation in the wild. Package status varies by distribution and kernel build.",
+          "recommended_action": "1. Check the official security tracker for your distribution and running kernel package. Install the vendor’s fixed kernel when available and follow its restart guidance.\n2. Prioritize systems with untrusted local users or workloads.",
+          "relevant_audience": "Linux system administrators and security teams",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Linux kernel\n*Severity:* Medium\n*CVE:* CVE-2026-145930\n\n📅 *Timeline*\n- Source: 2026-12-16\n- Report recorded: 2026-12-16 20:33 UTC\n\n🎯 *Relevant audience:* Linux system administrators and security teams\n\n📝 *Summary*\nUbuntu published its tracker entry for Linux kernel vulnerability CVE-2026-145930 on 16 December 2026 and rates it Medium. The researcher reported successful local privilege escalation in tests on multiple Linux distributions. This is demonstrated exploitability, not confirmed exploitation in the wild. Package status varies by distribution and kernel build.\n\n✅ *Required action*\n1. Check the official security tracker for your distribution and running kernel package. Install the vendor’s fixed kernel when available and follow its restart guidance.\n2. Prioritize systems with untrusted local users or workloads.\n\n🔗 *Sources*\nhttps://ubuntu.com/security/CVE-2026-145930",
+            "website": "Title: Ubuntu publishes CVE-2026-145930 guidance for a Linux kernel privilege escalation\nSeverity Level: Medium\nReference No.: Not assigned\nDate: 2026-12-16\nCVSS: Not stated here\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-145930\n\nOverview: Ubuntu published its tracker entry for Linux kernel vulnerability CVE-2026-145930 on 16 December 2026 and rates it Medium. The researcher reported successful local privilege escalation in tests on multiple Linux distributions. This is demonstrated exploitability, not confirmed exploitation in the wild. Package status varies by distribution and kernel build.\n\nAffected Technologies: Affected Linux kernel packages\nImpacted Sectors: Not established\n\nMitigation and Immediate Actions:\n1. Check the official security tracker for your distribution and running kernel package. Install the vendor’s fixed kernel when available and follow its restart guidance.\n2. Prioritize systems with untrusted local users or workloads.\n\nReferences:\nhttps://ubuntu.com/security/CVE-2026-145930"
+          },
+          "reported_at": "2026-12-16T20:33:39.551Z",
+          "source_date": "2026-12-16",
+          "sources": [
+            "https://ubuntu.com/security/CVE-2026-145930"
+          ],
+          "display_identity": {
+            "product": "Linux kernel",
+            "company": {
+              "name": "Linux",
+              "domain": null
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Affected Linux kernel packages"
+          ],
+          "impacted_sectors": [],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://ubuntu.com/security/CVE-2026-145930"
+            ],
+            "checked_at": "2026-12-16T20:33:39.551Z",
+            "reason": "The reviewed sources do not independently establish deliberate targeting of an industry."
+          },
+          "timeline": [
+            "Source: 2026-12-16",
+            "Report recorded: 2026-12-16 20:33 UTC"
+          ],
+          "translations": {
+            "ar": {
+              "title": "Ubuntu تنشر إرشادات بشأن ثغرة تصعيد الصلاحيات CVE-2026-145930 في نواة Linux",
+              "type": "تنبيه بشأن ثغرة",
+              "summary": "نشرت Ubuntu في 16 ديسمبر 2026 سجل الثغرة CVE-2026-145930 في نواة Linux وصنّفت أولويتها متوسطة. وأفاد الباحث بنجاح تصعيد الصلاحيات محلياً في اختبارات على عدة توزيعات Linux. ويثبت ذلك قابلية الاستغلال في الاختبارات، لا وقوع استغلال فعلي. وتختلف حالة التصحيح بحسب التوزيعة وبنية النواة.",
+              "recommended_action": "1. راجع سجل الأمان الرسمي لتوزيعتك ولحزمة النواة التي تعمل عليها. ثبّت النواة المصححة من المورّد عند توفرها واتبع إرشاداته لإعادة التشغيل.\n2. أعطِ الأولوية للأنظمة التي تستضيف مستخدمين محليين أو أحمال عمل غير موثوق بها.",
+              "relevant_audience": "مسؤولو أنظمة Linux وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه بشأن ثغرة\n\n*المنتج:* Linux kernel\n*الخطورة:* متوسطة (أولوية Ubuntu)\n*CVE:* CVE-2026-145930\n\n📅 *التسلسل الزمني*\n- المصدر: 2026-12-16\n- سُجّل التقرير: 2026-12-16 20:33 UTC\n\n🎯 *الفئة المعنية:* مسؤولو أنظمة Linux وفرق الأمن\n\n📝 *الملخص*\nنشرت Ubuntu في 16 ديسمبر 2026 سجل الثغرة CVE-2026-145930 في نواة Linux وصنّفت أولويتها متوسطة. وأفاد الباحث بنجاح تصعيد الصلاحيات محلياً في اختبارات على عدة توزيعات Linux. ويثبت ذلك قابلية الاستغلال في الاختبارات، لا وقوع استغلال فعلي. وتختلف حالة التصحيح بحسب التوزيعة وبنية النواة.\n\n✅ *الإجراء المطلوب*\n1. راجع سجل الأمان الرسمي لتوزيعتك ولحزمة النواة التي تعمل عليها. ثبّت النواة المصححة من المورّد عند توفرها واتبع إرشاداته لإعادة التشغيل.\n2. أعطِ الأولوية للأنظمة التي تستضيف مستخدمين محليين أو أحمال عمل غير موثوق بها.\n\n🔗 *المصادر*\nhttps://ubuntu.com/security/CVE-2026-145930",
+                "website": "العنوان: Ubuntu تنشر إرشادات بشأن ثغرة تصعيد الصلاحيات CVE-2026-145930 في نواة Linux\nمستوى الخطورة: متوسطة (أولوية Ubuntu)\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: تنبيه بشأن ثغرة\nTLP: CLEAR\nCVE: CVE-2026-145930\n\nنظرة عامة: نشرت Ubuntu في 16 ديسمبر 2026 سجل الثغرة CVE-2026-145930 في نواة Linux وصنّفت أولويتها متوسطة. وأفاد الباحث بنجاح تصعيد الصلاحيات محلياً في اختبارات على عدة توزيعات Linux. ويثبت ذلك قابلية الاستغلال في الاختبارات، لا وقوع استغلال فعلي. وتختلف حالة التصحيح بحسب التوزيعة وبنية النواة.\n\nالتقنيات المتأثرة: حزم نواة Linux المتأثرة\nالقطاعات المتأثرة: لم يُحدد\n\nالتخفيف والإجراءات الفورية:\n1. راجع سجل الأمان الرسمي لتوزيعتك ولحزمة النواة التي تعمل عليها. ثبّت النواة المصححة من المورّد عند توفرها واتبع إرشاداته لإعادة التشغيل.\n2. أعطِ الأولوية للأنظمة التي تستضيف مستخدمين محليين أو أحمال عمل غير موثوق بها.\n\nالمراجع:\nhttps://ubuntu.com/security/CVE-2026-145930"
+              },
+              "evidence": {
+                "exploitability_evidence": "أفاد الباحث بتصعيد الصلاحيات محلياً في الاختبارات؛ لم تؤكد المصادر التي روجعت استغلالاً فعلياً."
+              }
+            }
+          },
+          "cves": [
+            "CVE-2026-145930"
+          ],
+          "product": "Linux kernel",
+          "severity": "Medium",
+          "assessment": {
+            "vendor": "Linux",
+            "product": "Linux kernel",
+            "exploitability_status": "demonstrated_exploitability",
+            "exploitability_evidence": "The researcher reported local escalation in testing; no real-world exploitation was confirmed by the sources reviewed.",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          }
         }
       ]
     }
@@ -79763,22 +80035,22 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-16T19:33:15.316Z",
+    "checked_at": "2026-12-16T20:33:39.551Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
       "checked": 11,
-      "unavailable": 15,
-      "unchecked": 0
+      "unavailable": 14,
+      "unchecked": 1
     },
     "threats": {
-      "detected": 21,
-      "saved": 21
+      "detected": 3,
+      "saved": 3
     },
     "kev": {
-      "detected": 21,
-      "saved": 21
+      "detected": 0,
+      "saved": 0
     },
     "pending_records": 0,
     "health_version": 2,
@@ -79834,9 +80106,9 @@
       "social_trends": {
         "planned": 1,
         "checked": 0,
-        "unavailable": 1,
-        "unchecked": 0,
-        "status": "failed",
+        "unavailable": 0,
+        "unchecked": 1,
+        "status": "unknown",
         "consecutive_failures": null
       },
       "kev": {
@@ -79850,7 +80122,7 @@
     },
     "coverage_pct": 42.3,
     "consecutive_failures": null,
-    "newly_archived": 21,
+    "newly_archived": 3,
     "recovered_records": 0,
     "delayed_alerts": 0,
     "oldest_pending_at": null,
@@ -79862,14 +80134,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 21,
-      "present": 21,
+      "expected": 3,
+      "present": 3,
       "pct": 100
     },
     "completeness": {
-      "events": 71,
-      "chat": 71,
-      "website": 71,
+      "events": 72,
+      "chat": 72,
+      "website": 72,
       "complete": null,
       "pct": null
     },
@@ -79884,80 +80156,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-15T19:33:20.426Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 1,
-        "pending_over_24h": 1,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 1,
-          "pct": 50
-        },
-        "completeness": {
-          "events": 32,
-          "chat": 32,
-          "website": 32,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-15T20:33:06.711Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 1,
-        "pending_over_24h": 1,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 1,
-          "pct": 50
-        },
-        "completeness": {
-          "events": 32,
-          "chat": 32,
-          "website": 32,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-15T21:33:36.121Z",
         "coverage_status": "partial",
@@ -80694,6 +80892,43 @@
           "events": 50,
           "chat": 50,
           "website": 50,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-16T19:33:15.316Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 21,
+          "saved": 21
+        },
+        "kev": {
+          "detected": 21,
+          "saved": 21
+        },
+        "newly_archived": 21,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 21,
+          "present": 21,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 71,
+          "chat": 71,
+          "website": 71,
           "complete": null,
           "pct": null
         }
