@@ -19,7 +19,7 @@
     "records": 1845,
     "vulnerability": 471,
     "news": 1374,
-    "updates": 2043
+    "updates": 2044
   },
   "items": [
     {
@@ -1728,9 +1728,9 @@
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-15T02:34:55.168Z",
-      "updated_at": "2026-12-15T02:34:55.168Z",
+      "updated_at": "2026-12-16T16:34:20.466Z",
       "vendor": "Fortinet",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "public_exploit_status": "unknown",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
@@ -1844,8 +1844,104 @@
             "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* FortiWeb\n*Severity:* Critical (Fortinet)\n*CVSS:* 9.8\n*CVE:* CVE-2026-142383\n*Affected component / scope:* FortiWeb management interface: 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.13, and 7.2.12\n\n📅 *Timeline*\n- Fortinet originally published the advisory: 9 December 2026\n- Fortinet updated the CVE affected range: 14 December 2026, 10:13 UTC\n- Report recorded: 2026-12-15 02:34 UTC\n\n🎯 *Relevant audience:* Organizations; FortiWeb administrators and security operations teams\n\n📝 *Summary*\nFortinet extended the affected 7.4 range through 7.4.13. An attacker could perform administrative actions without authorization on an affected management interface. The first fixed 7.4 release remains 7.4.14. The advisory review found neither confirmed exploitation nor a CISA KEV listing.\n\n✅ *Required action*\n1. Upgrade the affected branch to at least 8.0.6, 7.6.10, 7.4.14 or 7.2.13. Include devices running 7.4.13.\n2. Restrict administration to trusted networks during rollout and investigate unexpected administrative activity.\n\n🔗 *Sources*\nFortinet PSIRT advisory — FG-IR-26-280:\nhttps://www.fortiguard.com/psirt/FG-IR-26-280\n\nCVE Program record — CVE-2026-142383 (CVSS 3.1: 9.8 · 8.0.2 through 8.0.5, 7.6.5 through 7.6.9, 7.4.10 through 7.4.13, 7.2.12):\nhttps://www.cve.org/CVERecord?id=CVE-2026-142383",
             "website": "Title: FortiWeb 7.4.13 remains vulnerable to unauthorized administration\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-142383\n\nOverview: Fortinet extended the affected 7.4 range through 7.4.13. An attacker could perform administrative actions without authorization on an affected management interface. The first fixed 7.4 release remains 7.4.14. The advisory review found neither confirmed exploitation nor a CISA KEV listing.\n\nAffected Technologies: FortiWeb management interface: 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.13, and 7.2.12\n\nMitigation and Immediate Actions:\n1. Upgrade the affected branch to at least 8.0.6, 7.6.10, 7.4.14 or 7.2.13. Include devices running 7.4.13.\n2. Restrict administration to trusted networks during rollout and investigate unexpected administrative activity.\n\nReferences:\nFortinet PSIRT advisory — FG-IR-26-280:\nhttps://www.fortiguard.com/psirt/FG-IR-26-280\n\nCVE Program record — CVE-2026-142383 (CVSS 3.1: 9.8 · 8.0.2 through 8.0.5, 7.6.5 through 7.6.9, 7.4.10 through 7.4.13, 7.2.12):\nhttps://www.cve.org/CVERecord?id=CVE-2026-142383"
           }
+        },
+        {
+          "id": "evt-live-cve-2026-142383-fortiweb-hostile-activity-2026-12-16",
+          "title": "FortiWeb: researchers report hostile exploitation in a monitored environment",
+          "type": "Vulnerability Alert",
+          "summary": "Lava told SecurityWeek that it observed hostile activity targeting CVE-2026-142383 on 15–16 December and recorded unauthorized administrator access in its monitored environment. This goes beyond a researcher demonstration, but does not establish the scale of production compromise. Fortinet’s patched releases remain the remediation baseline; the first fixed 7.4 release is 7.4.14.",
+          "recommended_action": "1. Apply the appropriate fixed FortiWeb release listed by Fortinet. If compromise is suspected, preserve logs and investigate unauthorized administrative activity before relying on patching alone.",
+          "relevant_audience": "FortiWeb administrators and incident response teams",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Fortinet FortiWeb\n*Severity:* Critical\n\n📅 *Timeline*\n- Source: 16 December 2026\n- Report recorded: 2026-12-16 16:34 UTC\n\n🎯 *Relevant audience:* FortiWeb administrators and incident response teams\n\n📝 *Summary*\nLava told SecurityWeek that it observed hostile activity targeting CVE-2026-142383 on 15–16 December and recorded unauthorized administrator access in its monitored environment. This goes beyond a researcher demonstration, but does not establish the scale of production compromise. Fortinet’s patched releases remain the remediation baseline; the first fixed 7.4 release is 7.4.14.\n\n✅ *Required action*\n1. Apply the appropriate fixed FortiWeb release listed by Fortinet. If compromise is suspected, preserve logs and investigate unauthorized administrative activity before relying on patching alone.\n\n🔗 *Sources*\nhttps://www.fortiguard.com/psirt/FG-IR-26-280\nhttps://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+            "website": "Title: FortiWeb: researchers report hostile exploitation in a monitored environment\nSeverity Level: Critical\nReference No.: CVE-2026-142383\nDate: 16 December 2026\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\n\nOverview: Lava told SecurityWeek that it observed hostile activity targeting CVE-2026-142383 on 15–16 December and recorded unauthorized administrator access in its monitored environment. This goes beyond a researcher demonstration, but does not establish the scale of production compromise. Fortinet’s patched releases remain the remediation baseline; the first fixed 7.4 release is 7.4.14.\n\nAffected Technologies: Fortinet FortiWeb\nImpacted Sectors: Unconfirmed\n\nMitigation and Immediate Actions:\n1. Apply the appropriate fixed FortiWeb release listed by Fortinet. If compromise is suspected, preserve logs and investigate unauthorized administrative activity before relying on patching alone.\n\nReferences:\nhttps://www.fortiguard.com/psirt/FG-IR-26-280\nhttps://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+          },
+          "reported_at": "2026-12-16T16:34:20.466Z",
+          "source_date": "2026-12-16",
+          "product": "FortiWeb",
+          "sources": [
+            "https://www.fortiguard.com/psirt/FG-IR-26-280",
+            "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+          ],
+          "assessment": {
+            "vendor": "Fortinet",
+            "product": "FortiWeb",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-15T02:34:55.168Z",
+            "social_trend_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+              ],
+              "window_utc": "14–15 December 2026",
+              "notes": "Dated technical coverage was identified, but no comparable independent discussion counts were established."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.fortiguard.com/psirt/FG-IR-26-280",
+                "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+              ],
+              "notes": "The affected interface is the management GUI; the advisory does not establish typical reachability."
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.fortiguard.com/psirt/FG-IR-26-280",
+                "https://www.cve.org/CVERecord?id=CVE-2026-142383"
+              ],
+              "notes": "The CNA identifies affected releases but does not establish default configuration applicability."
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+              ],
+              "notes": "Directly attributed researcher evidence documents hostile unauthorized administrator access in a monitored environment; production compromise scale is not established."
+            }
+          },
+          "translations": {
+            "ar": {
+              "title": "FortiWeb: باحثون يرصدون استغلالاً عدائياً في بيئة مراقبة",
+              "type": "تنبيه ثغرة أمنية",
+              "summary": "أفادت Lava لـSecurityWeek بأنها رصدت نشاطاً عدائياً يستهدف CVE-2026-142383 في 15 و16 ديسمبر، وسجّلت وصولاً إدارياً غير مصرح به في بيئتها المراقبة. وتتجاوز هذه المشاهدة تجربة الباحثين، لكنها لا تثبت نطاق الاختراق في بيئات الإنتاج. وتظل إصدارات Fortinet المصحّحة أساس المعالجة؛ وأول إصدار مصحّح في سلسلة 7.4 هو 7.4.14.",
+              "recommended_action": "1. ثبّت الإصدار المصحّح المناسب لـFortiWeb وفق إرشادات Fortinet. عند الاشتباه باختراق، احفظ السجلات وحقّق في النشاط الإداري غير المصرح به قبل الاكتفاء بالتحديث.",
+              "relevant_audience": "مسؤولو FortiWeb وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Fortinet FortiWeb\n*الخطورة:* حرجة\n\n📅 *التسلسل الزمني*\n- المصدر: 16 ديسمبر 2026\n- سُجّل التقرير: 2026-12-16 16:34 UTC\n\n🎯 *الفئة المعنية:* مسؤولو FortiWeb وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأفادت Lava لـSecurityWeek بأنها رصدت نشاطاً عدائياً يستهدف CVE-2026-142383 في 15 و16 ديسمبر، وسجّلت وصولاً إدارياً غير مصرح به في بيئتها المراقبة. وتتجاوز هذه المشاهدة تجربة الباحثين، لكنها لا تثبت نطاق الاختراق في بيئات الإنتاج. وتظل إصدارات Fortinet المصحّحة أساس المعالجة؛ وأول إصدار مصحّح في سلسلة 7.4 هو 7.4.14.\n\n✅ *الإجراء المطلوب*\n1. ثبّت الإصدار المصحّح المناسب لـFortiWeb وفق إرشادات Fortinet. عند الاشتباه باختراق، احفظ السجلات وحقّق في النشاط الإداري غير المصرح به قبل الاكتفاء بالتحديث.\n\n🔗 *المصادر*\nhttps://www.fortiguard.com/psirt/FG-IR-26-280\nhttps://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+                "website": "العنوان: FortiWeb: باحثون يرصدون استغلالاً عدائياً في بيئة مراقبة\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-142383\nالتاريخ: 16 ديسمبر 2026\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\n\nنظرة عامة: أفادت Lava لـSecurityWeek بأنها رصدت نشاطاً عدائياً يستهدف CVE-2026-142383 في 15 و16 ديسمبر، وسجّلت وصولاً إدارياً غير مصرح به في بيئتها المراقبة. وتتجاوز هذه المشاهدة تجربة الباحثين، لكنها لا تثبت نطاق الاختراق في بيئات الإنتاج. وتظل إصدارات Fortinet المصحّحة أساس المعالجة؛ وأول إصدار مصحّح في سلسلة 7.4 هو 7.4.14.\n\nالتقنيات المتأثرة: Fortinet FortiWeb\nالقطاعات المتأثرة: غير مؤكدة\n\nالتخفيف والإجراءات الفورية:\n1. ثبّت الإصدار المصحّح المناسب لـFortiWeb وفق إرشادات Fortinet. عند الاشتباه باختراق، احفظ السجلات وحقّق في النشاط الإداري غير المصرح به قبل الاكتفاء بالتحديث.\n\nالمراجع:\nhttps://www.fortiguard.com/psirt/FG-IR-26-280\nhttps://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+              },
+              "evidence": {
+                "exploitability_evidence": "تُوثّق إفادة الباحثين المنسوبة إليهم مباشرةً وصولاً إدارياً عدائياً غير مصرح به في بيئة مراقبة؛ ولم يثبت نطاق اختراق بيئات الإنتاج.",
+                "social_trend_evidence": "رُصدت تغطية تقنية مؤرخة، لكن لم تتوفر مقارنات موثوقة لعدد النقاشات المستقلة.",
+                "typical_exposure_evidence": "الواجهة المتأثرة هي واجهة الإدارة؛ ولا يحدد التنبيه ما إذا كانت متاحة عادةً.",
+                "configuration_required_evidence": "يحدد سجل الجهة المصدرة لمعرّف الثغرة الإصدارات المتأثرة، لكنه لا يثبت انطباقها على الإعداد الافتراضي."
+              }
+            }
+          },
+          "display_identity": {
+            "affected_organizations": [],
+            "product": "FortiWeb",
+            "company": {
+              "name": "Fortinet",
+              "domain": "fortinet.com"
+            }
+          },
+          "affected_technologies": [
+            "Fortinet FortiWeb"
+          ],
+          "timeline": [
+            "Source: 16 December 2026",
+            "Report recorded: 2026-12-16 16:34 UTC"
+          ]
         }
-      ]
+      ],
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+        ],
+        "notes": "Directly attributed researcher evidence documents hostile unauthorized administrator access in a monitored environment; production compromise scale is not established."
+      }
     },
     {
       "id": "cve-group-progress-sharefile-szc-2026-12-14",
@@ -77032,18 +77128,18 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-16T15:34:24.397Z",
+    "checked_at": "2026-12-16T16:34:20.466Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
-      "checked": 8,
+      "checked": 10,
       "unavailable": 16,
-      "unchecked": 2
+      "unchecked": 0
     },
     "threats": {
-      "detected": 0,
-      "saved": 2
+      "detected": 1,
+      "saved": 1
     },
     "kev": {
       "detected": 0,
@@ -77062,8 +77158,8 @@
       },
       "vendors": {
         "planned": 5,
-        "checked": 2,
-        "unavailable": 3,
+        "checked": 3,
+        "unavailable": 2,
         "unchecked": 0,
         "status": "partial",
         "consecutive_failures": null
@@ -77078,11 +77174,11 @@
       },
       "security_news": {
         "planned": 3,
-        "checked": 2,
-        "unavailable": 1,
+        "checked": 3,
+        "unavailable": 0,
         "unchecked": 0,
-        "status": "partial",
-        "consecutive_failures": null
+        "status": "complete",
+        "consecutive_failures": 0
       },
       "ransomware_breaches": {
         "planned": 2,
@@ -77095,17 +77191,17 @@
       "consumer": {
         "planned": 7,
         "checked": 0,
-        "unavailable": 6,
-        "unchecked": 1,
+        "unavailable": 7,
+        "unchecked": 0,
         "status": "failed",
         "consecutive_failures": null
       },
       "social_trends": {
         "planned": 1,
         "checked": 0,
-        "unavailable": 0,
-        "unchecked": 1,
-        "status": "unknown",
+        "unavailable": 1,
+        "unchecked": 0,
+        "status": "failed",
         "consecutive_failures": null
       },
       "kev": {
@@ -77117,11 +77213,11 @@
         "consecutive_failures": 0
       }
     },
-    "coverage_pct": 30.8,
+    "coverage_pct": 38.5,
     "consecutive_failures": null,
-    "newly_archived": 2,
-    "recovered_records": 2,
-    "delayed_alerts": null,
+    "newly_archived": 1,
+    "recovered_records": 0,
+    "delayed_alerts": 0,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -77131,8 +77227,8 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 2,
-      "present": 2,
+      "expected": 1,
+      "present": 1,
       "pct": 100
     },
     "completeness": {
@@ -77153,43 +77249,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-15T16:33:55.836Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 1,
-        "pending_over_24h": 1,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 1,
-          "pct": 50
-        },
-        "completeness": {
-          "events": 32,
-          "chat": 32,
-          "website": 31,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-15T17:33:57.841Z",
         "coverage_status": "partial",
@@ -77926,6 +77985,43 @@
           "events": 53,
           "chat": 53,
           "website": 53,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-16T15:34:24.397Z",
+        "coverage_status": "partial",
+        "coverage_pct": 30.8,
+        "sources": {
+          "planned": 26,
+          "checked": 8,
+          "unavailable": 16,
+          "unchecked": 2
+        },
+        "threats": {
+          "detected": 0,
+          "saved": 2
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 2,
+        "recovered_records": 2,
+        "delayed_alerts": null,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 2,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 51,
+          "chat": 51,
+          "website": 51,
           "complete": null,
           "pct": null
         }
