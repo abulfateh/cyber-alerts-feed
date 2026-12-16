@@ -116,7 +116,9 @@ self.addEventListener('push', e=>{
   if(sample)ar=sample.ar;
   try{result=sample||pushLook.format(p,pushLook.use(prefs,p.profile),ar)}
   catch{result={title:ar?'تنبيه أمني':'Security alert',body:String(p.body||'').slice(0,160),actions:[]}}
-  const config={body:result.body,tag,data:{eventId:id},badge:new URL('ca06-badge.png',self.registration.scope).href,lang:ar?'ar':'en',dir:ar?'rtl':'ltr'};
+  // Chrome on Android can generate a site initial when icon is absent. Keep the badge separate.
+  const icon=new URL('notification-clear-v1.png',self.registration.scope).href;
+  const config={body:result.body,tag,data:{eventId:id},icon,badge:new URL('ca06-badge.png',self.registration.scope).href,lang:ar?'ar':'en',dir:ar?'rtl':'ltr'};
   const count=self.Notification?.maxActions??2;
   if((id||sample)&&count&&result.actions.length)config.actions=count===1?[result.actions[1]]:result.actions;
   try{await self.registration.showNotification(result.title,config)}
@@ -143,7 +145,7 @@ function sendRoute(client,id){
 self.addEventListener('notificationclick', e=>{
  const id=eventId(e.notification.data?.eventId)||eventId(e.notification.tag);
  const url=new URL('index.html',self.registration.scope);
- url.searchParams.set('release','2026.12.16.013');
+ url.searchParams.set('release','2026.12.16.014');
  if(id)url.hash='event='+id;
  else if(e.notification.tag==='cyber-alerts-test')url.hash='notifications';
  e.notification.close();
