@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 1828,
-    "vulnerability": 464,
-    "news": 1364,
-    "updates": 2019
+    "records": 1831,
+    "vulnerability": 465,
+    "news": 1366,
+    "updates": 2024
   },
   "items": [
     {
@@ -4625,7 +4625,7 @@
       ],
       "severity": "Critical (CVSS 9.8)",
       "first_reported_at": "2026-12-09T18:32:08.065Z",
-      "updated_at": "2026-12-16T01:33:00.406Z",
+      "updated_at": "2026-12-16T07:33:43.377Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "usually_internet_facing",
@@ -5480,6 +5480,60 @@
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-16T01:33:00.406Z"
           }
+        },
+        {
+          "title": "JPCERT/CC reports NemesIIS exploitation attempts and incidents in Japan",
+          "type": "Vulnerability Alert",
+          "summary": "JPCERT/CC received reports from organizations in Japan of attempted exploitation and suspected incident impacts involving CVE-2026-142748. This adds Japan-specific evidence to already confirmed global exploitation. The weekly report does not establish that attacks exploiting CVE-2026-105519 are part of the same activity.",
+          "recommended_action": "1. Apply Microsoft’s security updates, then review affected systems for signs of compromise under your incident-response procedures.",
+          "relevant_audience": "Teams operating affected Microsoft .NET Framework applications on IIS",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Microsoft .NET Framework / ASP.NET on IIS\n*Severity:* Critical\n*CVE:* CVE-2026-142748\n\n📅 *Timeline*\n- Source: 15 December 2026 (JPCERT/CC advisory update; 16 December weekly report)\n- Report recorded: 2026-12-16 07:33 UTC\n\n🎯 *Relevant audience:* Teams operating affected Microsoft .NET Framework applications on IIS\n\n📝 *Summary*\nJPCERT/CC received reports from organizations in Japan of attempted exploitation and suspected incident impacts involving CVE-2026-142748. This adds Japan-specific evidence to already confirmed global exploitation. The weekly report does not establish that attacks exploiting CVE-2026-105519 are part of the same activity.\n\n✅ *Required action*\n1. Apply Microsoft’s security updates, then review affected systems for signs of compromise under your incident-response procedures.\n\n🔗 *Sources*\nhttps://www.jpcert.or.jp/m/at/2026/at260039.html\nhttps://www.jpcert.or.jp/wr/2026/wr261216.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+            "website": "Title: JPCERT/CC reports NemesIIS exploitation attempts and incidents in Japan\nSeverity Level: Critical\nReference No.: Not assigned\nDate: 15 December 2026 (JPCERT/CC advisory update; 16 December weekly report)\nCVSS: Not stated here\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nOverview: JPCERT/CC received reports from organizations in Japan of attempted exploitation and suspected incident impacts involving CVE-2026-142748. This adds Japan-specific evidence to already confirmed global exploitation. The weekly report does not establish that attacks exploiting CVE-2026-105519 are part of the same activity.\n\nAffected Technologies: Microsoft .NET Framework / ASP.NET on IIS\nImpacted Sectors: Cross-sector\n\nMitigation and Immediate Actions:\n1. Apply Microsoft’s security updates, then review affected systems for signs of compromise under your incident-response procedures.\n\nReferences:\nhttps://www.jpcert.or.jp/m/at/2026/at260039.html\nhttps://www.jpcert.or.jp/wr/2026/wr261216.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+          },
+          "id": "evt-live-nemesiis-jpcert-japan-2026-12",
+          "product": "Microsoft .NET Framework / ASP.NET on IIS",
+          "reported_at": "2026-12-16T07:33:43.377Z",
+          "sources": [
+            "https://www.jpcert.or.jp/m/at/2026/at260039.html",
+            "https://www.jpcert.or.jp/wr/2026/wr261216.html",
+            "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+          ],
+          "timeline": [
+            "Source: 15 December 2026 (JPCERT/CC advisory update; 16 December weekly report)",
+            "Report recorded: 2026-12-16 07:33 UTC"
+          ],
+          "affected_technologies": [
+            "Microsoft .NET Framework / ASP.NET on IIS"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.jpcert.or.jp/m/at/2026/at260039.html",
+              "https://www.jpcert.or.jp/wr/2026/wr261216.html",
+              "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+            ],
+            "checked_at": "2026-12-16T07:33:43.377Z",
+            "reason": "Public evidence does not establish intentional targeting of a particular sector."
+          },
+          "translations": {
+            "ar": {
+              "title": "JPCERT/CC يفيد بمحاولات استغلال NemesIIS وحوادث مرتبطة بها في اليابان",
+              "type": "تنبيه ثغرة",
+              "summary": "تلقّى JPCERT/CC بلاغات من جهات في اليابان عن محاولات استغلال وآثار حوادث يُشتبه في ارتباطها بالثغرة CVE-2026-142748. ويضيف ذلك أدلة تخص اليابان إلى الاستغلال المؤكد عالمياً. ولا يثبت التقرير الأسبوعي أن الهجمات التي تستغل CVE-2026-105519 جزء من النشاط نفسه.",
+              "recommended_action": "1. طبّق تحديثات Microsoft الأمنية، ثم راجع الأنظمة المتأثرة بحثاً عن مؤشرات اختراق وفق إجراءات الاستجابة للحوادث لديك.",
+              "relevant_audience": "الفرق التي تشغّل تطبيقات Microsoft .NET Framework المتأثرة على IIS",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Microsoft .NET Framework / ASP.NET on IIS\n*الخطورة:* حرجة\n*CVE:* CVE-2026-142748\n\n📅 *التسلسل الزمني*\n- المصدر: 15 ديسمبر 2026 (تحديث إرشاد JPCERT/CC؛ التقرير الأسبوعي في 16 ديسمبر)\n- سُجّل التقرير: 2026-12-16 07:33 UTC\n\n🎯 *الفئة المعنية:* الفرق التي تشغّل تطبيقات Microsoft .NET Framework المتأثرة على IIS\n\n📝 *الملخص*\nتلقّى JPCERT/CC بلاغات من جهات في اليابان عن محاولات استغلال وآثار حوادث يُشتبه في ارتباطها بالثغرة CVE-2026-142748. ويضيف ذلك أدلة تخص اليابان إلى الاستغلال المؤكد عالمياً. ولا يثبت التقرير الأسبوعي أن الهجمات التي تستغل CVE-2026-105519 جزء من النشاط نفسه.\n\n✅ *الإجراء المطلوب*\n1. طبّق تحديثات Microsoft الأمنية، ثم راجع الأنظمة المتأثرة بحثاً عن مؤشرات اختراق وفق إجراءات الاستجابة للحوادث لديك.\n\n🔗 *المصادر*\nhttps://www.jpcert.or.jp/m/at/2026/at260039.html\nhttps://www.jpcert.or.jp/wr/2026/wr261216.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+                "website": "العنوان: JPCERT/CC يفيد بمحاولات استغلال NemesIIS وحوادث مرتبطة بها في اليابان\nمستوى الخطورة: حرجة\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 15 ديسمبر 2026 (تحديث إرشاد JPCERT/CC؛ التقرير الأسبوعي في 16 ديسمبر)\nCVSS: لم يُذكر هنا\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nنظرة عامة: تلقّى JPCERT/CC بلاغات من جهات في اليابان عن محاولات استغلال وآثار حوادث يُشتبه في ارتباطها بالثغرة CVE-2026-142748. ويضيف ذلك أدلة تخص اليابان إلى الاستغلال المؤكد عالمياً. ولا يثبت التقرير الأسبوعي أن الهجمات التي تستغل CVE-2026-105519 جزء من النشاط نفسه.\n\nالتقنيات المتأثرة: Microsoft .NET Framework / ASP.NET on IIS\nالقطاعات المتأثرة: قطاعات متعددة\n\nالتخفيف والإجراءات الفورية:\n1. طبّق تحديثات Microsoft الأمنية، ثم راجع الأنظمة المتأثرة بحثاً عن مؤشرات اختراق وفق إجراءات الاستجابة للحوادث لديك.\n\nالمراجع:\nhttps://www.jpcert.or.jp/m/at/2026/at260039.html\nhttps://www.jpcert.or.jp/wr/2026/wr261216.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+              }
+            }
+          },
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-142748"
+          ]
         }
       ],
       "vendors": [
@@ -52474,7 +52528,7 @@
       ],
       "severity": "Critical (Apache)",
       "first_reported_at": "2026-11-20T09:23:17.761Z",
-      "updated_at": "2026-11-20T09:23:17.761Z",
+      "updated_at": "2026-12-16T07:33:43.377Z",
       "vendor": "Apache",
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
@@ -52509,6 +52563,62 @@
               "Apache"
             ]
           }
+        },
+        {
+          "title": "Apache Tomcat fixed releases are available for CVE-2026-133325",
+          "type": "Vulnerability Alert",
+          "summary": "Apache has released the fixed versions previously listed as pending: 9.0.125 and 11.0.30 on December 8, and 10.1.63 on December 9. This updates the earlier workaround-only guidance for affected Tomcat cluster deployments. Apache’s advisories do not report exploitation in the wild.",
+          "recommended_action": "1. Upgrade affected clusters to 9.0.125, 10.1.63 or 11.0.30 for the relevant branch, or a later supported release.",
+          "relevant_audience": "Administrators of affected Apache Tomcat clusters",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Apache Tomcat\n*Severity:* Critical\n*CVE:* CVE-2026-133325\n\n📅 *Timeline*\n- Source: 8–9 December 2026 (fixed release announcements) (recorded more than 24 hours later)\n- Report recorded: 2026-12-16 07:33 UTC\n\n🎯 *Relevant audience:* Administrators of affected Apache Tomcat clusters\n\n📝 *Summary*\nApache has released the fixed versions previously listed as pending: 9.0.125 and 11.0.30 on December 8, and 10.1.63 on December 9. This updates the earlier workaround-only guidance for affected Tomcat cluster deployments. Apache’s advisories do not report exploitation in the wild.\n\n✅ *Required action*\n1. Upgrade affected clusters to 9.0.125, 10.1.63 or 11.0.30 for the relevant branch, or a later supported release.\n\n🔗 *Sources*\nhttps://tomcat.apache.org/security-9.html\nhttps://tomcat.apache.org/security-10.html\nhttps://tomcat.apache.org/security-11.html\nhttps://tomcat.apache.org/",
+            "website": "Title: Apache Tomcat fixed releases are available for CVE-2026-133325\nSeverity Level: Critical\nReference No.: Not assigned\nDate: 8–9 December 2026 (fixed release announcements)\nCVSS: Not stated here\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-133325\n\nOverview: Apache has released the fixed versions previously listed as pending: 9.0.125 and 11.0.30 on December 8, and 10.1.63 on December 9. This updates the earlier workaround-only guidance for affected Tomcat cluster deployments. Apache’s advisories do not report exploitation in the wild.\n\nAffected Technologies: Apache Tomcat\nImpacted Sectors: Cross-sector\n\nMitigation and Immediate Actions:\n1. Upgrade affected clusters to 9.0.125, 10.1.63 or 11.0.30 for the relevant branch, or a later supported release.\n\nReferences:\nhttps://tomcat.apache.org/security-9.html\nhttps://tomcat.apache.org/security-10.html\nhttps://tomcat.apache.org/security-11.html\nhttps://tomcat.apache.org/"
+          },
+          "id": "evt-live-tomcat-133325-fixed-releases-2026-12",
+          "product": "Apache Tomcat",
+          "reported_at": "2026-12-16T07:33:43.377Z",
+          "sources": [
+            "https://tomcat.apache.org/security-9.html",
+            "https://tomcat.apache.org/security-10.html",
+            "https://tomcat.apache.org/security-11.html",
+            "https://tomcat.apache.org/"
+          ],
+          "timeline": [
+            "Source: 8–9 December 2026 (fixed release announcements) (recorded more than 24 hours later)",
+            "Report recorded: 2026-12-16 07:33 UTC"
+          ],
+          "affected_technologies": [
+            "Apache Tomcat"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://tomcat.apache.org/security-9.html",
+              "https://tomcat.apache.org/security-10.html",
+              "https://tomcat.apache.org/security-11.html",
+              "https://tomcat.apache.org/"
+            ],
+            "checked_at": "2026-12-16T07:33:43.377Z",
+            "reason": "Public evidence does not establish intentional targeting of a particular sector."
+          },
+          "translations": {
+            "ar": {
+              "title": "توفّر إصدارات Apache Tomcat المصححة للثغرة CVE-2026-133325",
+              "type": "تنبيه ثغرة",
+              "summary": "أصدرت Apache الإصدارات المصححة التي كانت بانتظار النشر: 9.0.125 و11.0.30 في 8 ديسمبر، و10.1.63 في 9 ديسمبر. ويحدّث ذلك الإرشادات السابقة التي اقتصرت على حل مؤقت لعمليات نشر مجموعات Tomcat المتأثرة. ولا تذكر إرشادات Apache استغلالاً فعلياً للثغرة.",
+              "recommended_action": "1. حدّث المجموعات المتأثرة إلى 9.0.125 أو 10.1.63 أو 11.0.30 بحسب الفرع المستخدم، أو إلى إصدار مدعوم أحدث.",
+              "relevant_audience": "مسؤولو مجموعات Apache Tomcat المتأثرة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Apache Tomcat\n*الخطورة:* حرجة\n*CVE:* CVE-2026-133325\n\n📅 *التسلسل الزمني*\n- المصدر: 8–9 ديسمبر 2026 (إعلانات الإصدارات المصححة) (سُجّل بعد أكثر من 24 ساعة)\n- سُجّل التقرير: 2026-12-16 07:33 UTC\n\n🎯 *الفئة المعنية:* مسؤولو مجموعات Apache Tomcat المتأثرة\n\n📝 *الملخص*\nأصدرت Apache الإصدارات المصححة التي كانت بانتظار النشر: 9.0.125 و11.0.30 في 8 ديسمبر، و10.1.63 في 9 ديسمبر. ويحدّث ذلك الإرشادات السابقة التي اقتصرت على حل مؤقت لعمليات نشر مجموعات Tomcat المتأثرة. ولا تذكر إرشادات Apache استغلالاً فعلياً للثغرة.\n\n✅ *الإجراء المطلوب*\n1. حدّث المجموعات المتأثرة إلى 9.0.125 أو 10.1.63 أو 11.0.30 بحسب الفرع المستخدم، أو إلى إصدار مدعوم أحدث.\n\n🔗 *المصادر*\nhttps://tomcat.apache.org/security-9.html\nhttps://tomcat.apache.org/security-10.html\nhttps://tomcat.apache.org/security-11.html\nhttps://tomcat.apache.org/",
+                "website": "العنوان: توفّر إصدارات Apache Tomcat المصححة للثغرة CVE-2026-133325\nمستوى الخطورة: حرجة\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 8–9 ديسمبر 2026 (إعلانات الإصدارات المصححة)\nCVSS: لم يُذكر هنا\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-133325\n\nنظرة عامة: أصدرت Apache الإصدارات المصححة التي كانت بانتظار النشر: 9.0.125 و11.0.30 في 8 ديسمبر، و10.1.63 في 9 ديسمبر. ويحدّث ذلك الإرشادات السابقة التي اقتصرت على حل مؤقت لعمليات نشر مجموعات Tomcat المتأثرة. ولا تذكر إرشادات Apache استغلالاً فعلياً للثغرة.\n\nالتقنيات المتأثرة: Apache Tomcat\nالقطاعات المتأثرة: قطاعات متعددة\n\nالتخفيف والإجراءات الفورية:\n1. حدّث المجموعات المتأثرة إلى 9.0.125 أو 10.1.63 أو 11.0.30 بحسب الفرع المستخدم، أو إلى إصدار مدعوم أحدث.\n\nالمراجع:\nhttps://tomcat.apache.org/security-9.html\nhttps://tomcat.apache.org/security-10.html\nhttps://tomcat.apache.org/security-11.html\nhttps://tomcat.apache.org/"
+              }
+            }
+          },
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-133325"
+          ]
         }
       ],
       "vendors": [
@@ -75067,6 +75177,222 @@
           }
         }
       ]
+    },
+    {
+      "id": "news-live-golfdo-online-shop-2026-12-15",
+      "type": "news",
+      "title": "Golf Do confirms online shop data exposure affecting 29,750 people",
+      "product": "Golf Do online shop",
+      "severity": "Not rated",
+      "cves": [],
+      "first_reported_at": "2026-12-16T07:33:43.377Z",
+      "updated_at": "2026-12-16T07:33:43.377Z",
+      "display_identity": {
+        "product": "Golf Do online shop",
+        "company": {
+          "name": "Golf Do",
+          "domain": "golfdo.co.jp"
+        },
+        "affected_organizations": [
+          {
+            "name": "Golf Do",
+            "domain": "golfdo.co.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "title": "Golf Do confirms online shop data exposure affecting 29,750 people",
+          "type": "Cyber News – Data Exposure",
+          "summary": "Golf Do confirmed unauthorized access exposed inquiry data for 29,750 distinct people. Names were included; some inquiries also included email addresses, and addresses or phone numbers could be exposed if written in the inquiry. The company said passwords and payment details were not included. It fixed the affected program on December 14 and had not confirmed unauthorized password changes or account misuse as of the notice.",
+          "recommended_action": "1. Ignore unexpected password-reset messages and verify any request through Golf Do’s official site.",
+          "relevant_audience": "Golf Do online shop customers who submitted inquiries",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Exposure\n\n*Product:* Golf Do online shop\n*Severity:* Not rated\n\n📅 *Timeline*\n- Source: 15 December 2026\n- Report recorded: 2026-12-16 07:33 UTC\n\n🎯 *Relevant audience:* Golf Do online shop customers who submitted inquiries\n\n📝 *Summary*\nGolf Do confirmed unauthorized access exposed inquiry data for 29,750 distinct people. Names were included; some inquiries also included email addresses, and addresses or phone numbers could be exposed if written in the inquiry. The company said passwords and payment details were not included. It fixed the affected program on December 14 and had not confirmed unauthorized password changes or account misuse as of the notice.\n\n✅ *Required action*\n1. Ignore unexpected password-reset messages and verify any request through Golf Do’s official site.\n\n🔗 *Sources*\nhttps://www.golfdo.co.jp/corporate/c_news/other/20261215-826/\nhttps://monex-open-disclose.ifis.co.jp/711/140120261215597326.pdf",
+            "website": "Title: Golf Do confirms online shop data exposure affecting 29,750 people\nSeverity Level: Not rated\nReference No.: Not assigned\nDate: 15 December 2026\nCVSS: Not stated here\nThreat Type: Cyber News – Data Exposure\nTLP: CLEAR\nCVE: N/A\n\nOverview: Golf Do confirmed unauthorized access exposed inquiry data for 29,750 distinct people. Names were included; some inquiries also included email addresses, and addresses or phone numbers could be exposed if written in the inquiry. The company said passwords and payment details were not included. It fixed the affected program on December 14 and had not confirmed unauthorized password changes or account misuse as of the notice.\n\nAffected Technologies: Golf Do online shop\nImpacted Sectors: Retail\n\nMitigation and Immediate Actions:\n1. Ignore unexpected password-reset messages and verify any request through Golf Do’s official site.\n\nReferences:\nhttps://www.golfdo.co.jp/corporate/c_news/other/20261215-826/\nhttps://monex-open-disclose.ifis.co.jp/711/140120261215597326.pdf"
+          },
+          "id": "evt-live-golfdo-online-shop-2026-12-15",
+          "product": "Golf Do online shop",
+          "reported_at": "2026-12-16T07:33:43.377Z",
+          "sources": [
+            "https://www.golfdo.co.jp/corporate/c_news/other/20261215-826/",
+            "https://monex-open-disclose.ifis.co.jp/711/140120261215597326.pdf"
+          ],
+          "timeline": [
+            "Source: 15 December 2026",
+            "Report recorded: 2026-12-16 07:33 UTC"
+          ],
+          "affected_technologies": [
+            "Golf Do online shop"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.golfdo.co.jp/corporate/c_news/other/20261215-826/",
+              "https://monex-open-disclose.ifis.co.jp/711/140120261215597326.pdf"
+            ],
+            "checked_at": "2026-12-16T07:33:43.377Z",
+            "reason": "Public evidence does not establish intentional targeting of a particular sector."
+          },
+          "translations": {
+            "ar": {
+              "title": "Golf Do تؤكد تسرب بيانات 29,750 شخصاً من متجرها الإلكتروني",
+              "type": "خبر سيبراني – انكشاف بيانات",
+              "summary": "أكدت Golf Do أن وصولاً غير مصرّح به أدى إلى تسرب بيانات استفسارات تخص 29,750 شخصاً بعد استبعاد التكرار. وشملت البيانات الأسماء، وتضمنت بعض الاستفسارات عناوين البريد الإلكتروني. وقد تشمل أيضاً العناوين أو أرقام الهواتف إذا كانت مدوّنة في نص الاستفسار. وقالت الشركة إن كلمات المرور وبيانات الدفع لم تكن ضمن البيانات المتأثرة. وأصلحت البرنامج المتأثر في 14 ديسمبر، ولم تؤكد حدوث تغييرات غير مصرّح بها لكلمات المرور أو إساءة استخدام الحسابات حتى وقت الإشعار.",
+              "recommended_action": "1. تجاهل رسائل إعادة تعيين كلمة المرور غير المتوقعة، وتحقّق من أي طلب عبر موقع Golf Do الرسمي.",
+              "relevant_audience": "عملاء متجر Golf Do الإلكتروني الذين أرسلوا استفسارات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – انكشاف بيانات\n\n*المنتج:* متجر Golf Do الإلكتروني\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- المصدر: 15 ديسمبر 2026\n- سُجّل التقرير: 2026-12-16 07:33 UTC\n\n🎯 *الفئة المعنية:* عملاء متجر Golf Do الإلكتروني الذين أرسلوا استفسارات\n\n📝 *الملخص*\nأكدت Golf Do أن وصولاً غير مصرّح به أدى إلى تسرب بيانات استفسارات تخص 29,750 شخصاً بعد استبعاد التكرار. وشملت البيانات الأسماء، وتضمنت بعض الاستفسارات عناوين البريد الإلكتروني. وقد تشمل أيضاً العناوين أو أرقام الهواتف إذا كانت مدوّنة في نص الاستفسار. وقالت الشركة إن كلمات المرور وبيانات الدفع لم تكن ضمن البيانات المتأثرة. وأصلحت البرنامج المتأثر في 14 ديسمبر، ولم تؤكد حدوث تغييرات غير مصرّح بها لكلمات المرور أو إساءة استخدام الحسابات حتى وقت الإشعار.\n\n✅ *الإجراء المطلوب*\n1. تجاهل رسائل إعادة تعيين كلمة المرور غير المتوقعة، وتحقّق من أي طلب عبر موقع Golf Do الرسمي.\n\n🔗 *المصادر*\nhttps://www.golfdo.co.jp/corporate/c_news/other/20261215-826/\nhttps://monex-open-disclose.ifis.co.jp/711/140120261215597326.pdf",
+                "website": "العنوان: Golf Do تؤكد تسرب بيانات 29,750 شخصاً من متجرها الإلكتروني\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 15 ديسمبر 2026\nCVSS: لم يُذكر هنا\nنوع التهديد: خبر سيبراني – انكشاف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت Golf Do أن وصولاً غير مصرّح به أدى إلى تسرب بيانات استفسارات تخص 29,750 شخصاً بعد استبعاد التكرار. وشملت البيانات الأسماء، وتضمنت بعض الاستفسارات عناوين البريد الإلكتروني. وقد تشمل أيضاً العناوين أو أرقام الهواتف إذا كانت مدوّنة في نص الاستفسار. وقالت الشركة إن كلمات المرور وبيانات الدفع لم تكن ضمن البيانات المتأثرة. وأصلحت البرنامج المتأثر في 14 ديسمبر، ولم تؤكد حدوث تغييرات غير مصرّح بها لكلمات المرور أو إساءة استخدام الحسابات حتى وقت الإشعار.\n\nالتقنيات المتأثرة: متجر Golf Do الإلكتروني\nالقطاعات المتأثرة: التجزئة\n\nالتخفيف والإجراءات الفورية:\n1. تجاهل رسائل إعادة تعيين كلمة المرور غير المتوقعة، وتحقّق من أي طلب عبر موقع Golf Do الرسمي.\n\nالمراجع:\nhttps://www.golfdo.co.jp/corporate/c_news/other/20261215-826/\nhttps://monex-open-disclose.ifis.co.jp/711/140120261215597326.pdf"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-osaka-welfare-redaction-2026-12-15",
+      "type": "news",
+      "title": "Osaka City discloses welfare records exposure from faulty PDF redaction",
+      "product": "Osaka City Welfare Bureau PDF disclosures",
+      "severity": "Not rated",
+      "cves": [],
+      "first_reported_at": "2026-12-16T07:33:43.377Z",
+      "updated_at": "2026-12-16T07:33:43.377Z",
+      "display_identity": {
+        "product": "Osaka City Welfare Bureau PDF disclosures",
+        "company": {
+          "name": "Osaka City",
+          "domain": "city.osaka.lg.jp"
+        },
+        "affected_organizations": [
+          {
+            "name": "Osaka City",
+            "domain": "city.osaka.lg.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "title": "Osaka City discloses welfare records exposure from faulty PDF redaction",
+          "type": "Cyber News – Data Exposure",
+          "summary": "Osaka City reported that faulty redaction left nonpublic data readable in PDF documents supplied to three information requesters. The city listed 1,487 entries for one requester and 573 for two others, not a count of unique people. The city supplied corrected documents, and reported no onward disclosure by the first requester and no viewing of the affected personal data by the other two. It did not attribute the incident to a cyberattack.",
+          "recommended_action": "1. Verify that sensitive data is removed from redacted documents before release, and follow official city instructions if contacted.",
+          "relevant_audience": "Public-sector disclosure teams and affected parties contacted by Osaka City",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Exposure\n\n*Product:* Osaka City Welfare Bureau PDF disclosures\n*Severity:* Not rated\n\n📅 *Timeline*\n- Source: 15 December 2026, 05:00 UTC (recorded more than 24 hours later)\n- Report recorded: 2026-12-16 07:33 UTC\n\n🎯 *Relevant audience:* Public-sector disclosure teams and affected parties contacted by Osaka City\n\n📝 *Summary*\nOsaka City reported that faulty redaction left nonpublic data readable in PDF documents supplied to three information requesters. The city listed 1,487 entries for one requester and 573 for two others, not a count of unique people. The city supplied corrected documents, and reported no onward disclosure by the first requester and no viewing of the affected personal data by the other two. It did not attribute the incident to a cyberattack.\n\n✅ *Required action*\n1. Verify that sensitive data is removed from redacted documents before release, and follow official city instructions if contacted.\n\n🔗 *Sources*\nhttps://www.city.osaka.lg.jp/hodoshiryo/fukushi/0000693951.html",
+            "website": "Title: Osaka City discloses welfare records exposure from faulty PDF redaction\nSeverity Level: Not rated\nReference No.: Not assigned\nDate: 15 December 2026, 05:00 UTC\nCVSS: Not stated here\nThreat Type: Cyber News – Data Exposure\nTLP: CLEAR\nCVE: N/A\n\nOverview: Osaka City reported that faulty redaction left nonpublic data readable in PDF documents supplied to three information requesters. The city listed 1,487 entries for one requester and 573 for two others, not a count of unique people. The city supplied corrected documents, and reported no onward disclosure by the first requester and no viewing of the affected personal data by the other two. It did not attribute the incident to a cyberattack.\n\nAffected Technologies: Osaka City Welfare Bureau PDF disclosures\nImpacted Sectors: Government and social services\n\nMitigation and Immediate Actions:\n1. Verify that sensitive data is removed from redacted documents before release, and follow official city instructions if contacted.\n\nReferences:\nhttps://www.city.osaka.lg.jp/hodoshiryo/fukushi/0000693951.html"
+          },
+          "id": "evt-live-osaka-welfare-redaction-2026-12-15",
+          "product": "Osaka City Welfare Bureau PDF disclosures",
+          "reported_at": "2026-12-16T07:33:43.377Z",
+          "sources": [
+            "https://www.city.osaka.lg.jp/hodoshiryo/fukushi/0000693951.html"
+          ],
+          "timeline": [
+            "Source: 15 December 2026, 05:00 UTC (recorded more than 24 hours later)",
+            "Report recorded: 2026-12-16 07:33 UTC"
+          ],
+          "affected_technologies": [
+            "Osaka City Welfare Bureau PDF disclosures"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.city.osaka.lg.jp/hodoshiryo/fukushi/0000693951.html"
+            ],
+            "checked_at": "2026-12-16T07:33:43.377Z",
+            "reason": "Public evidence does not establish intentional targeting of a particular sector."
+          },
+          "translations": {
+            "ar": {
+              "title": "مدينة أوساكا تفصح عن انكشاف سجلات الرعاية الاجتماعية بسبب خلل في حجب بيانات ملفات PDF",
+              "type": "خبر سيبراني – انكشاف بيانات",
+              "summary": "أفادت مدينة أوساكا بأن خللاً في حجب البيانات أبقى معلومات غير عامة قابلة للقراءة في ملفات PDF سُلّمت إلى ثلاثة مقدّمي طلبات معلومات. وأحصت المدينة 1,487 قيداً لمقدّم طلب واحد و573 قيداً لمقدّمَي طلب آخرين، وهو عدد القيود لا عدد الأشخاص الفريدين. وأرسلت المدينة وثائق مصححة، وأفادت بأن مقدّم الطلب الأول لم يشارك المعلومات مع أطراف أخرى، وأن الآخرين لم يطّلعوا على البيانات الشخصية المعنية. ولم تنسب المدينة الحادث إلى هجوم سيبراني.",
+              "recommended_action": "1. تحقّق من إزالة البيانات الحساسة من الوثائق المنقّحة قبل الإفصاح، واتبع تعليمات المدينة الرسمية إذا تواصلت معك.",
+              "relevant_audience": "فرق الإفصاح في القطاع العام والأطراف المتأثرة التي تتواصل معها مدينة أوساكا",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – انكشاف بيانات\n\n*المنتج:* ملفات PDF التي أفصح عنها مكتب الرعاية الاجتماعية في مدينة أوساكا\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- المصدر: 15 ديسمبر 2026، 05:00 UTC (سُجّل بعد أكثر من 24 ساعة)\n- سُجّل التقرير: 2026-12-16 07:33 UTC\n\n🎯 *الفئة المعنية:* فرق الإفصاح في القطاع العام والأطراف المتأثرة التي تتواصل معها مدينة أوساكا\n\n📝 *الملخص*\nأفادت مدينة أوساكا بأن خللاً في حجب البيانات أبقى معلومات غير عامة قابلة للقراءة في ملفات PDF سُلّمت إلى ثلاثة مقدّمي طلبات معلومات. وأحصت المدينة 1,487 قيداً لمقدّم طلب واحد و573 قيداً لمقدّمَي طلب آخرين، وهو عدد القيود لا عدد الأشخاص الفريدين. وأرسلت المدينة وثائق مصححة، وأفادت بأن مقدّم الطلب الأول لم يشارك المعلومات مع أطراف أخرى، وأن الآخرين لم يطّلعوا على البيانات الشخصية المعنية. ولم تنسب المدينة الحادث إلى هجوم سيبراني.\n\n✅ *الإجراء المطلوب*\n1. تحقّق من إزالة البيانات الحساسة من الوثائق المنقّحة قبل الإفصاح، واتبع تعليمات المدينة الرسمية إذا تواصلت معك.\n\n🔗 *المصادر*\nhttps://www.city.osaka.lg.jp/hodoshiryo/fukushi/0000693951.html",
+                "website": "العنوان: مدينة أوساكا تفصح عن انكشاف سجلات الرعاية الاجتماعية بسبب خلل في حجب بيانات ملفات PDF\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 15 ديسمبر 2026، 05:00 UTC\nCVSS: لم يُذكر هنا\nنوع التهديد: خبر سيبراني – انكشاف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت مدينة أوساكا بأن خللاً في حجب البيانات أبقى معلومات غير عامة قابلة للقراءة في ملفات PDF سُلّمت إلى ثلاثة مقدّمي طلبات معلومات. وأحصت المدينة 1,487 قيداً لمقدّم طلب واحد و573 قيداً لمقدّمَي طلب آخرين، وهو عدد القيود لا عدد الأشخاص الفريدين. وأرسلت المدينة وثائق مصححة، وأفادت بأن مقدّم الطلب الأول لم يشارك المعلومات مع أطراف أخرى، وأن الآخرين لم يطّلعوا على البيانات الشخصية المعنية. ولم تنسب المدينة الحادث إلى هجوم سيبراني.\n\nالتقنيات المتأثرة: ملفات PDF التي أفصح عنها مكتب الرعاية الاجتماعية في مدينة أوساكا\nالقطاعات المتأثرة: الحكومة والخدمات الاجتماعية\n\nالتخفيف والإجراءات الفورية:\n1. تحقّق من إزالة البيانات الحساسة من الوثائق المنقّحة قبل الإفصاح، واتبع تعليمات المدينة الرسمية إذا تواصلت معك.\n\nالمراجع:\nhttps://www.city.osaka.lg.jp/hodoshiryo/fukushi/0000693951.html"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-151049",
+      "type": "vulnerability",
+      "title": "Mozilla fixes a high-severity Firefox vulnerability in 162.0.1",
+      "product": "Mozilla Firefox desktop",
+      "severity": "High",
+      "cves": [
+        "CVE-2026-151049"
+      ],
+      "first_reported_at": "2026-12-16T07:33:43.377Z",
+      "updated_at": "2026-12-16T07:33:43.377Z",
+      "display_identity": {
+        "product": "Mozilla Firefox desktop",
+        "company": {
+          "name": "Mozilla",
+          "domain": "mozilla.org"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "title": "Mozilla fixes a high-severity Firefox vulnerability in 162.0.1",
+          "type": "Vulnerability Alert",
+          "summary": "Mozilla published MFSA 2026-142 for CVE-2026-151049, a high-severity issue in Firefox. Mozilla lists Firefox 162.0.1 as the fixed version. The advisory does not report active exploitation and does not establish the same fix for mobile or ESR releases.",
+          "recommended_action": "1. Update desktop Firefox to 162.0.1 or a later supported version, restart it, and verify the installed version.",
+          "relevant_audience": "Firefox desktop users and endpoint administrators",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Mozilla Firefox desktop\n*Severity:* High\n*CVE:* CVE-2026-151049\n\n📅 *Timeline*\n- Source: 15 December 2026\n- Report recorded: 2026-12-16 07:33 UTC\n\n🎯 *Relevant audience:* Firefox desktop users and endpoint administrators\n\n📝 *Summary*\nMozilla published MFSA 2026-142 for CVE-2026-151049, a high-severity issue in Firefox. Mozilla lists Firefox 162.0.1 as the fixed version. The advisory does not report active exploitation and does not establish the same fix for mobile or ESR releases.\n\n✅ *Required action*\n1. Update desktop Firefox to 162.0.1 or a later supported version, restart it, and verify the installed version.\n\n🔗 *Sources*\nhttps://www.mozilla.org/en-US/security/advisories/mfsa2026-142/",
+            "website": "Title: Mozilla fixes a high-severity Firefox vulnerability in 162.0.1\nSeverity Level: High\nReference No.: Not assigned\nDate: 15 December 2026\nCVSS: Not stated here\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-151049\n\nOverview: Mozilla published MFSA 2026-142 for CVE-2026-151049, a high-severity issue in Firefox. Mozilla lists Firefox 162.0.1 as the fixed version. The advisory does not report active exploitation and does not establish the same fix for mobile or ESR releases.\n\nAffected Technologies: Mozilla Firefox desktop\nImpacted Sectors: Cross-sector\n\nMitigation and Immediate Actions:\n1. Update desktop Firefox to 162.0.1 or a later supported version, restart it, and verify the installed version.\n\nReferences:\nhttps://www.mozilla.org/en-US/security/advisories/mfsa2026-142/"
+          },
+          "id": "evt-live-firefox-162-0-1-2026-12-15",
+          "product": "Mozilla Firefox desktop",
+          "reported_at": "2026-12-16T07:33:43.377Z",
+          "sources": [
+            "https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/"
+          ],
+          "timeline": [
+            "Source: 15 December 2026",
+            "Report recorded: 2026-12-16 07:33 UTC"
+          ],
+          "affected_technologies": [
+            "Mozilla Firefox desktop"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/"
+            ],
+            "checked_at": "2026-12-16T07:33:43.377Z",
+            "reason": "Public evidence does not establish intentional targeting of a particular sector."
+          },
+          "translations": {
+            "ar": {
+              "title": "Mozilla تصلح ثغرة عالية الخطورة في Firefox 162.0.1",
+              "type": "تنبيه ثغرة",
+              "summary": "نشرت Mozilla الإرشاد MFSA 2026-142 بشأن الثغرة عالية الخطورة CVE-2026-151049 في Firefox. وحددت Firefox 162.0.1 باعتباره الإصدار المصحح. ولا يذكر الإرشاد استغلالاً فعلياً ولا يثبت توفر الإصلاح نفسه لإصدارات الهواتف أو إصدارات ESR.",
+              "recommended_action": "1. حدّث Firefox على الحواسيب المكتبية إلى 162.0.1 أو إصدار مدعوم أحدث، ثم أعد تشغيله وتحقّق من الإصدار المثبّت.",
+              "relevant_audience": "مستخدمو Firefox على الحواسيب المكتبية ومسؤولو الأجهزة الطرفية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Mozilla Firefox desktop\n*الخطورة:* عالية\n*CVE:* CVE-2026-151049\n\n📅 *التسلسل الزمني*\n- المصدر: 15 ديسمبر 2026\n- سُجّل التقرير: 2026-12-16 07:33 UTC\n\n🎯 *الفئة المعنية:* مستخدمو Firefox على الحواسيب المكتبية ومسؤولو الأجهزة الطرفية\n\n📝 *الملخص*\nنشرت Mozilla الإرشاد MFSA 2026-142 بشأن الثغرة عالية الخطورة CVE-2026-151049 في Firefox. وحددت Firefox 162.0.1 باعتباره الإصدار المصحح. ولا يذكر الإرشاد استغلالاً فعلياً ولا يثبت توفر الإصلاح نفسه لإصدارات الهواتف أو إصدارات ESR.\n\n✅ *الإجراء المطلوب*\n1. حدّث Firefox على الحواسيب المكتبية إلى 162.0.1 أو إصدار مدعوم أحدث، ثم أعد تشغيله وتحقّق من الإصدار المثبّت.\n\n🔗 *المصادر*\nhttps://www.mozilla.org/en-US/security/advisories/mfsa2026-142/",
+                "website": "العنوان: Mozilla تصلح ثغرة عالية الخطورة في Firefox 162.0.1\nمستوى الخطورة: عالية\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 15 ديسمبر 2026\nCVSS: لم يُذكر هنا\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-151049\n\nنظرة عامة: نشرت Mozilla الإرشاد MFSA 2026-142 بشأن الثغرة عالية الخطورة CVE-2026-151049 في Firefox. وحددت Firefox 162.0.1 باعتباره الإصدار المصحح. ولا يذكر الإرشاد استغلالاً فعلياً ولا يثبت توفر الإصلاح نفسه لإصدارات الهواتف أو إصدارات ESR.\n\nالتقنيات المتأثرة: Mozilla Firefox desktop\nالقطاعات المتأثرة: قطاعات متعددة\n\nالتخفيف والإجراءات الفورية:\n1. حدّث Firefox على الحواسيب المكتبية إلى 162.0.1 أو إصدار مدعوم أحدث، ثم أعد تشغيله وتحقّق من الإصدار المثبّت.\n\nالمراجع:\nhttps://www.mozilla.org/en-US/security/advisories/mfsa2026-142/"
+              }
+            }
+          },
+          "severity": "High",
+          "cves": [
+            "CVE-2026-151049"
+          ]
+        }
+      ]
     }
   ],
   "enrichment": {
@@ -75082,7 +75408,7 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-16T06:33:11.599Z",
+    "checked_at": "2026-12-16T07:33:43.377Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -75092,8 +75418,8 @@
       "unchecked": 0
     },
     "threats": {
-      "detected": 1,
-      "saved": 1
+      "detected": 5,
+      "saved": 5
     },
     "kev": {
       "detected": 0,
@@ -75169,9 +75495,9 @@
     },
     "coverage_pct": 42.3,
     "consecutive_failures": null,
-    "newly_archived": 1,
+    "newly_archived": 5,
     "recovered_records": 0,
-    "delayed_alerts": 1,
+    "delayed_alerts": null,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -75181,14 +75507,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 1,
-      "present": 1,
+      "expected": 5,
+      "present": 5,
       "pct": 100
     },
     "completeness": {
-      "events": 42,
-      "chat": 42,
-      "website": 42,
+      "events": 47,
+      "chat": 47,
+      "website": 47,
       "complete": null,
       "pct": null
     },
@@ -75197,49 +75523,12 @@
       "window_start": "2026-12-14T00:34:20.755Z",
       "window_end": "2026-12-16T00:34:20.755Z",
       "last_completed_at": null,
-      "missed_found": 2,
-      "missed_saved": 2,
+      "missed_found": 3,
+      "missed_saved": 3,
       "kev_missing": 0,
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-15T06:33:32.491Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 0,
-          "saved": 0
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 0,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 1,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 0,
-          "pct": 0
-        },
-        "completeness": {
-          "events": 24,
-          "chat": 19,
-          "website": 15,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-15T07:35:51.291Z",
         "coverage_status": "partial",
@@ -76050,6 +76339,43 @@
           "events": 41,
           "chat": 41,
           "website": 41,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-16T06:33:11.599Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 1,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 42,
+          "chat": 42,
+          "website": 42,
           "complete": null,
           "pct": null
         }
