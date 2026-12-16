@@ -16,12 +16,187 @@
     }
   },
   "counts": {
-    "records": 1820,
-    "vulnerability": 463,
-    "news": 1357,
-    "updates": 2006
+    "records": 1822,
+    "vulnerability": 464,
+    "news": 1358,
+    "updates": 2008
   },
   "items": [
+    {
+      "id": "cve-group-live-trellix-hx-console-2026-12-15",
+      "type": "vulnerability",
+      "title": "Trellix HX Console hotfix addresses critical vulnerabilities",
+      "product": "Trellix HX Console",
+      "cves": [
+        "CVE-2026-13403",
+        "CVE-2026-107105",
+        "CVE-2026-107101"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-16T02:34:08.187Z",
+      "updated_at": "2026-12-16T02:34:08.187Z",
+      "display_identity": {
+        "affected_organizations": [],
+        "product": "Trellix HX Console",
+        "company": {
+          "name": "Trellix",
+          "domain": "trellix.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-trellix-hx-console-2026-12-15",
+          "reported_at": "2026-12-16T02:34:08.187Z",
+          "title": "Trellix HX Console hotfix addresses critical vulnerabilities",
+          "type": "Vulnerability Alert",
+          "summary": "Trellix released a hotfix for three vulnerabilities affecting HX Console 10.0.5. The Dutch national cybersecurity authority reports exploitation based on reliable sources but does not identify which CVEs were exploited individually or specify the scope. The issues can compromise system integrity or confidentiality. The authority recommends isolating the management interface on a separate management network.",
+          "recommended_action": "1. Apply the Trellix hotfix for HX Console 10.0.5 using the vendor guidance.\n2. Restrict the management interface to a dedicated management network. Review existing console and network logs for suspicious activity and escalate any signs of compromise.",
+          "relevant_audience": "Organizations — Trellix HX Console administrators and incident response teams",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Vulnerability Alert\n\n*Product:* Trellix HX Console\n*Severity:* Critical\n*Affected component / scope:* Trellix HX Console 10.0.5 prior to the hotfix\n\n📅 *Timeline*\n- Dutch advisory published: 15 December 2026, 13:43 UTC.\n- Report recorded: 2026-12-16T02:34:08.187Z\n\n🎯 *Relevant audience:* Organizations — Trellix HX Console administrators and incident response teams\n\n📝 *Summary*\nTrellix released a hotfix for three vulnerabilities affecting HX Console 10.0.5. The Dutch national cybersecurity authority reports exploitation based on reliable sources but does not identify which CVEs were exploited individually or specify the scope. The issues can compromise system integrity or confidentiality. The authority recommends isolating the management interface on a separate management network.\n\n✅ *Required action*\n1. Apply the Trellix hotfix for HX Console 10.0.5 using the vendor guidance.\n2. Restrict the management interface to a dedicated management network. Review existing console and network logs for suspicious activity and escalate any signs of compromise.\n\n🔗 *Sources*\nhttps://vulnerability.circl.lu/vuln/NCSC-2026-0568\nhttps://support.trellix.com/s/article/000015975\nhttps://www.ncsc.gov.ie/news/",
+            "website": "Title: Trellix HX Console hotfix addresses critical vulnerabilities\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: N/A\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n\nOverview: Trellix released a hotfix for three vulnerabilities affecting HX Console 10.0.5. The Dutch national cybersecurity authority reports exploitation based on reliable sources but does not identify which CVEs were exploited individually or specify the scope. The issues can compromise system integrity or confidentiality. The authority recommends isolating the management interface on a separate management network.\n\nAffected Technologies: Trellix HX Console\nImpacted Sectors: Organizations using Trellix HX Console; deliberate sector targeting not established\n\nMitigation and Immediate Actions:\n1. Apply the Trellix hotfix for HX Console 10.0.5 using the vendor guidance.\n2. Restrict the management interface to a dedicated management network. Review existing console and network logs for suspicious activity and escalate any signs of compromise.\n\nReferences:\nhttps://vulnerability.circl.lu/vuln/NCSC-2026-0568\nhttps://support.trellix.com/s/article/000015975\nhttps://www.ncsc.gov.ie/news/"
+          },
+          "product": "Trellix HX Console",
+          "sources": [
+            "https://vulnerability.circl.lu/vuln/NCSC-2026-0568",
+            "https://support.trellix.com/s/article/000015975",
+            "https://www.ncsc.gov.ie/news/"
+          ],
+          "timeline": [
+            "Dutch advisory published: 15 December 2026, 13:43 UTC.",
+            "Report recorded: 2026-12-16T02:34:08.187Z"
+          ],
+          "affected_technologies": [
+            "Trellix HX Console"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://vulnerability.circl.lu/vuln/NCSC-2026-0568",
+              "https://support.trellix.com/s/article/000015975",
+              "https://www.ncsc.gov.ie/news/"
+            ],
+            "checked_at": "2026-12-16T02:34:08.187Z",
+            "reason": "The cited sources do not establish intentional sector targeting."
+          },
+          "translations": {
+            "ar": {
+              "title": "إصلاح عاجل لثغرات حرجة في Trellix HX Console",
+              "type": "تنبيه ثغرات",
+              "summary": "أصدرت Trellix إصلاحاً عاجلاً لثلاث ثغرات تؤثر في HX Console 10.0.5. وأفادت الهيئة الوطنية الهولندية للأمن السيبراني بوقوع استغلال استناداً إلى مصادر موثوقة، لكنها لم تحدد أيّاً من الثغرات استُغل على حدة أو نطاق الاستغلال. قد تؤثر الثغرات في سلامة النظام أو سرية معلوماته. وتوصي الهيئة بعزل واجهة الإدارة على شبكة إدارة مستقلة.",
+              "recommended_action": "1. طبّق الإصلاح العاجل لـ HX Console 10.0.5 وفق إرشادات Trellix.\n2. اقصر الوصول إلى واجهة الإدارة على شبكة إدارة مخصصة. راجع سجلات وحدة التحكم والشبكة المتاحة بحثاً عن أنشطة مريبة وصعّد أي مؤشرات على اختراق.",
+              "relevant_audience": "الجهات المستخدمة للمنتج: مسؤولو Trellix HX Console وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* تنبيه ثغرات\n\n*المنتج:* Trellix HX Console\n*الخطورة:* حرجة\n*النطاق المتأثر:* Trellix HX Console 10.0.5 قبل تطبيق الإصلاح العاجل\n\n📅 *التسلسل الزمني*\n- نُشر التنبيه الهولندي في 15 ديسمبر 2026، الساعة 13:43 UTC.\n- تاريخ التسجيل: 2026-12-16T02:34:08.187Z\n\n🎯 *الجمهور المعني:* الجهات المستخدمة للمنتج: مسؤولو Trellix HX Console وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأصدرت Trellix إصلاحاً عاجلاً لثلاث ثغرات تؤثر في HX Console 10.0.5. وأفادت الهيئة الوطنية الهولندية للأمن السيبراني بوقوع استغلال استناداً إلى مصادر موثوقة، لكنها لم تحدد أيّاً من الثغرات استُغل على حدة أو نطاق الاستغلال. قد تؤثر الثغرات في سلامة النظام أو سرية معلوماته. وتوصي الهيئة بعزل واجهة الإدارة على شبكة إدارة مستقلة.\n\n✅ *الإجراء المطلوب*\n1. طبّق الإصلاح العاجل لـ HX Console 10.0.5 وفق إرشادات Trellix.\n2. اقصر الوصول إلى واجهة الإدارة على شبكة إدارة مخصصة. راجع سجلات وحدة التحكم والشبكة المتاحة بحثاً عن أنشطة مريبة وصعّد أي مؤشرات على اختراق.\n\n🔗 *المصادر*\nhttps://vulnerability.circl.lu/vuln/NCSC-2026-0568\nhttps://support.trellix.com/s/article/000015975\nhttps://www.ncsc.gov.ie/news/",
+                "website": "العنوان: إصلاح عاجل لثغرات حرجة في Trellix HX Console\nمستوى الخطورة: حرجة\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: N/A\nنوع التهديد: تنبيه ثغرات\nTLP: CLEAR\nCVE: CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n\nنظرة عامة: أصدرت Trellix إصلاحاً عاجلاً لثلاث ثغرات تؤثر في HX Console 10.0.5. وأفادت الهيئة الوطنية الهولندية للأمن السيبراني بوقوع استغلال استناداً إلى مصادر موثوقة، لكنها لم تحدد أيّاً من الثغرات استُغل على حدة أو نطاق الاستغلال. قد تؤثر الثغرات في سلامة النظام أو سرية معلوماته. وتوصي الهيئة بعزل واجهة الإدارة على شبكة إدارة مستقلة.\n\nالتقنيات المتأثرة: Trellix HX Console\nالقطاعات المتأثرة: الجهات المستخدمة لـ Trellix HX Console؛ لم يثبت استهداف قطاع بعينه عمداً\n\nالتخفيف والإجراءات الفورية:\n1. طبّق الإصلاح العاجل لـ HX Console 10.0.5 وفق إرشادات Trellix.\n2. اقصر الوصول إلى واجهة الإدارة على شبكة إدارة مخصصة. راجع سجلات وحدة التحكم والشبكة المتاحة بحثاً عن أنشطة مريبة وصعّد أي مؤشرات على اختراق.\n\nالمراجع:\nhttps://vulnerability.circl.lu/vuln/NCSC-2026-0568\nhttps://support.trellix.com/s/article/000015975\nhttps://www.ncsc.gov.ie/news/"
+              },
+              "evidence": {
+                "exploitability_evidence": "أفادت الهيئة الهولندية بوقوع استغلال على مستوى التنبيه ككل؛ ولم يثبت الاستغلال لكل ثغرة على حدة أو نطاقه."
+              }
+            }
+          },
+          "assessment": {
+            "vendor": "Trellix",
+            "product": "Trellix HX Console",
+            "typical_exposure": "usually_internal",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://vulnerability.circl.lu/vuln/NCSC-2026-0568"
+              ],
+              "notes": "The Dutch authority reports exploitation for the advisory as a whole; per-CVE exploitation and scope were not established.",
+              "reviewed_at": "2026-12-16T02:34:08.187Z"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-mitsui-rehouse-appraisal-breach-2026-12-14",
+      "type": "news",
+      "title": "Mitsui Fudosan Realty confirms appraisal-system data breach",
+      "product": "Mitsui Rehouse real estate appraisal system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-16T02:34:08.187Z",
+      "updated_at": "2026-12-16T02:34:08.187Z",
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "Mitsui Fudosan Realty",
+            "domain": "mf-realty.jp"
+          },
+          {
+            "name": "Mitsui Fudosan Realty Sapporo"
+          },
+          {
+            "name": "Mitsui Fudosan Realty Tohoku"
+          },
+          {
+            "name": "Mitsui Fudosan Realty Chugoku"
+          },
+          {
+            "name": "Mitsui Fudosan Realty Kyushu"
+          }
+        ],
+        "product": "Mitsui Rehouse",
+        "company": {
+          "name": "Mitsui Fudosan Realty",
+          "domain": "mf-realty.jp"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-mitsui-rehouse-appraisal-breach-2026-12-14",
+          "reported_at": "2026-12-16T02:34:08.187Z",
+          "title": "Mitsui Fudosan Realty confirms appraisal-system data breach",
+          "type": "Cyber News – Data Breach",
+          "summary": "Mitsui Fudosan Realty confirmed that an unauthorized party obtained files from its Mitsui Rehouse appraisal system. The company counted 733 affected customer appraisal records containing contact and property appraisal information. The scope of other affected records remains under investigation. The affected customer records did not include payment card details, bank account details, driver’s licence information or Japan’s My Number identifiers. The company suspended the related website feature and plans to notify affected customers individually. It had not confirmed secondary harm as of the disclosure.",
+          "recommended_action": "1. Check the company’s official notice or contact it through a known channel.\n2. Treat unexpected messages about property appraisals as suspicious. Do not open links or attachments or provide personal information before independently verifying the sender.",
+          "relevant_audience": "Mitsui Rehouse appraisal customers and staff supporting affected services",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach\n\n*Product:* Mitsui Rehouse real estate appraisal system\n*Severity:* Not rated\n*Affected component / scope:* Appraisal records and related support service\n\n📅 *Timeline*\n- Unauthorized access detected: 8 December 2026. Company disclosure: 14 December 2026 (Japan; exact time not stated).\n- Report recorded: 2026-12-16T02:34:08.187Z (Delayed alert)\n\n🎯 *Relevant audience:* Mitsui Rehouse appraisal customers and staff supporting affected services\n\n📝 *Summary*\nMitsui Fudosan Realty confirmed that an unauthorized party obtained files from its Mitsui Rehouse appraisal system. The company counted 733 affected customer appraisal records containing contact and property appraisal information. The scope of other affected records remains under investigation. The affected customer records did not include payment card details, bank account details, driver’s licence information or Japan’s My Number identifiers. The company suspended the related website feature and plans to notify affected customers individually. It had not confirmed secondary harm as of the disclosure.\n\n✅ *Required action*\n1. Check the company’s official notice or contact it through a known channel.\n2. Treat unexpected messages about property appraisals as suspicious. Do not open links or attachments or provide personal information before independently verifying the sender.\n\n🔗 *Sources*\nhttps://www.mf-realty.jp/news/2026/re_pdf/20261214_01.pdf",
+            "website": "Title: Mitsui Fudosan Realty confirms appraisal-system data breach\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: N/A\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\nCVE: N/A\n\nOverview: Mitsui Fudosan Realty confirmed that an unauthorized party obtained files from its Mitsui Rehouse appraisal system. The company counted 733 affected customer appraisal records containing contact and property appraisal information. The scope of other affected records remains under investigation. The affected customer records did not include payment card details, bank account details, driver’s licence information or Japan’s My Number identifiers. The company suspended the related website feature and plans to notify affected customers individually. It had not confirmed secondary harm as of the disclosure.\n\nAffected Technologies: Mitsui Rehouse real estate appraisal system\nImpacted Sectors: Real estate services (affected); deliberate sector targeting not established\n\nMitigation and Immediate Actions:\n1. Check the company’s official notice or contact it through a known channel.\n2. Treat unexpected messages about property appraisals as suspicious. Do not open links or attachments or provide personal information before independently verifying the sender.\n\nReferences:\nhttps://www.mf-realty.jp/news/2026/re_pdf/20261214_01.pdf"
+          },
+          "product": "Mitsui Rehouse real estate appraisal system",
+          "sources": [
+            "https://www.mf-realty.jp/news/2026/re_pdf/20261214_01.pdf"
+          ],
+          "timeline": [
+            "Unauthorized access detected: 8 December 2026. Company disclosure: 14 December 2026 (Japan; exact time not stated).",
+            "Report recorded: 2026-12-16T02:34:08.187Z (Delayed alert)"
+          ],
+          "affected_technologies": [
+            "Mitsui Rehouse real estate appraisal system"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.mf-realty.jp/news/2026/re_pdf/20261214_01.pdf"
+            ],
+            "checked_at": "2026-12-16T02:34:08.187Z",
+            "reason": "The cited sources do not establish intentional sector targeting."
+          },
+          "translations": {
+            "ar": {
+              "title": "شركة Mitsui Fudosan Realty تؤكد تسرّب بيانات نظام التقييم العقاري",
+              "type": "خبر سيبراني – تسرّب بيانات",
+              "summary": "أكدت شركة Mitsui Fudosan Realty أن جهة غير مخوّلة حصلت على ملفات من نظام التقييم العقاري Mitsui Rehouse. وأحصت الشركة 733 سجلاً متأثراً لعملاء طلبوا التقييم، تضمنت بيانات اتصال ومعلومات عن تقييم العقارات. ولا يزال نطاق السجلات الأخرى المتأثرة قيد التحقيق. ولم تتضمن سجلات العملاء المتأثرة بيانات بطاقات الدفع أو الحسابات المصرفية أو معلومات رخص القيادة أو معرّفات My Number اليابانية. أوقفت الشركة الميزة ذات الصلة على الموقع وتعتزم إخطار العملاء المتأثرين بشكل فردي. ولم تؤكد وقوع أضرار لاحقة حتى تاريخ الإفصاح.",
+              "recommended_action": "1. راجع إعلان الشركة الرسمي أو تواصل معها عبر قناة معروفة.\n2. تعامل بحذر مع الرسائل غير المتوقعة بشأن التقييم العقاري. لا تفتح روابط أو مرفقات ولا تقدّم معلومات شخصية قبل التحقق من المرسل عبر قناة مستقلة.",
+              "relevant_audience": "عملاء خدمة التقييم Mitsui Rehouse والموظفون الداعمون للخدمات المتأثرة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تسرّب بيانات\n\n*المنتج:* Mitsui Rehouse real estate appraisal system\n*الخطورة:* غير مصنّفة\n*النطاق المتأثر:* سجلات التقييم وخدمة الدعم المرتبطة بها\n\n📅 *التسلسل الزمني*\n- رُصد الوصول غير المصرّح به في 8 ديسمبر 2026. وأفصحت الشركة في 14 ديسمبر 2026 (اليابان؛ لم يُذكر الوقت المحدد).\n- تاريخ التسجيل: 2026-12-16T02:34:08.187Z (تنبيه متأخر)\n\n🎯 *الجمهور المعني:* عملاء خدمة التقييم Mitsui Rehouse والموظفون الداعمون للخدمات المتأثرة\n\n📝 *الملخص*\nأكدت شركة Mitsui Fudosan Realty أن جهة غير مخوّلة حصلت على ملفات من نظام التقييم العقاري Mitsui Rehouse. وأحصت الشركة 733 سجلاً متأثراً لعملاء طلبوا التقييم، تضمنت بيانات اتصال ومعلومات عن تقييم العقارات. ولا يزال نطاق السجلات الأخرى المتأثرة قيد التحقيق. ولم تتضمن سجلات العملاء المتأثرة بيانات بطاقات الدفع أو الحسابات المصرفية أو معلومات رخص القيادة أو معرّفات My Number اليابانية. أوقفت الشركة الميزة ذات الصلة على الموقع وتعتزم إخطار العملاء المتأثرين بشكل فردي. ولم تؤكد وقوع أضرار لاحقة حتى تاريخ الإفصاح.\n\n✅ *الإجراء المطلوب*\n1. راجع إعلان الشركة الرسمي أو تواصل معها عبر قناة معروفة.\n2. تعامل بحذر مع الرسائل غير المتوقعة بشأن التقييم العقاري. لا تفتح روابط أو مرفقات ولا تقدّم معلومات شخصية قبل التحقق من المرسل عبر قناة مستقلة.\n\n🔗 *المصادر*\nhttps://www.mf-realty.jp/news/2026/re_pdf/20261214_01.pdf",
+                "website": "العنوان: شركة Mitsui Fudosan Realty تؤكد تسرّب بيانات نظام التقييم العقاري\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: N/A\nنوع التهديد: خبر سيبراني – تسرّب بيانات\nTLP: CLEAR\nCVE: N/A\n\nنظرة عامة: أكدت شركة Mitsui Fudosan Realty أن جهة غير مخوّلة حصلت على ملفات من نظام التقييم العقاري Mitsui Rehouse. وأحصت الشركة 733 سجلاً متأثراً لعملاء طلبوا التقييم، تضمنت بيانات اتصال ومعلومات عن تقييم العقارات. ولا يزال نطاق السجلات الأخرى المتأثرة قيد التحقيق. ولم تتضمن سجلات العملاء المتأثرة بيانات بطاقات الدفع أو الحسابات المصرفية أو معلومات رخص القيادة أو معرّفات My Number اليابانية. أوقفت الشركة الميزة ذات الصلة على الموقع وتعتزم إخطار العملاء المتأثرين بشكل فردي. ولم تؤكد وقوع أضرار لاحقة حتى تاريخ الإفصاح.\n\nالتقنيات المتأثرة: Mitsui Rehouse real estate appraisal system\nالقطاعات المتأثرة: الخدمات العقارية (متأثرة)؛ لم يثبت استهداف القطاع عمداً\n\nالتخفيف والإجراءات الفورية:\n1. راجع إعلان الشركة الرسمي أو تواصل معها عبر قناة معروفة.\n2. تعامل بحذر مع الرسائل غير المتوقعة بشأن التقييم العقاري. لا تفتح روابط أو مرفقات ولا تقدّم معلومات شخصية قبل التحقق من المرسل عبر قناة مستقلة.\n\nالمراجع:\nhttps://www.mf-realty.jp/news/2026/re_pdf/20261214_01.pdf"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-bon-if-ransomware-ordering-impact-2026-12-15",
       "type": "news",
@@ -74234,13 +74409,13 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-16T01:33:00.406Z",
+    "checked_at": "2026-12-16T02:34:08.187Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
-      "checked": 11,
-      "unavailable": 15,
+      "checked": 10,
+      "unavailable": 16,
       "unchecked": 0
     },
     "threats": {
@@ -74264,8 +74439,8 @@
       },
       "vendors": {
         "planned": 5,
-        "checked": 3,
-        "unavailable": 2,
+        "checked": 2,
+        "unavailable": 3,
         "unchecked": 0,
         "status": "partial",
         "consecutive_failures": null
@@ -74319,11 +74494,11 @@
         "consecutive_failures": 0
       }
     },
-    "coverage_pct": 42.3,
+    "coverage_pct": 38.5,
     "consecutive_failures": null,
     "newly_archived": 2,
     "recovered_records": 0,
-    "delayed_alerts": null,
+    "delayed_alerts": 1,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -74338,9 +74513,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 30,
-      "chat": 30,
-      "website": 30,
+      "events": 32,
+      "chat": 32,
+      "website": 32,
       "complete": null,
       "pct": null
     },
@@ -74349,8 +74524,8 @@
       "window_start": "2026-12-14T00:34:20.755Z",
       "window_end": "2026-12-16T00:34:20.755Z",
       "last_completed_at": null,
-      "missed_found": 0,
-      "missed_saved": 0,
+      "missed_found": 1,
+      "missed_saved": 1,
       "kev_missing": 0,
       "formats_repaired": 0
     },
@@ -75091,6 +75266,43 @@
           "events": 29,
           "chat": 29,
           "website": 29,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-16T01:33:00.406Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 2,
+          "saved": 2
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 2,
+        "recovered_records": 0,
+        "delayed_alerts": null,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 2,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 30,
+          "chat": 30,
+          "website": 30,
           "complete": null,
           "pct": null
         }
