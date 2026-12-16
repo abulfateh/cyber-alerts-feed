@@ -1,6 +1,14 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101119"><link id="tabIcon" rel="icon" href="ui-20261215-008/ca.svg"><meta name="cyber-alerts-release" content="2026.12.16.016"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./ca06-apple.png"><title>Cyber Alerts</title><link rel="stylesheet" href="ui-20261216-016/style.css"><link rel="stylesheet" href="ui-20261216-013/designer.css"><script defer src="ui-20261216-013/push-format.js"></script><script defer src="ui-20261216-016/locale.js"></script><script defer src="ui-20261215-008/icons.js"></script><script defer src="ui-20261215-008/assessment.js"></script><script defer src="ui-20261215-008/filters.js"></script><script defer src="ui-20261215-008/workspace.js"></script><script defer src="ui-20261216-012/runtime.js"></script><script defer src="ui-20261216-013/device.js"></script><script defer src="ui-20261216-012/profiles.js"></script><script defer src="ui-20261216-013/designer.js"></script><script defer src="ui-20261216-016/app.js"></script><script defer src="./client.js?release=2026.12.16.016"></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101119"><link id="tabIcon" rel="icon" href="ui-20261215-008/ca.svg"><meta name="cyber-alerts-release" content="2026.12.16.017"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./ca06-apple.png"><title>Cyber Alerts</title><link rel="stylesheet" href="ui-20261216-017/style.css"><link rel="stylesheet" href="ui-20261216-013/designer.css"><script defer src="ui-20261216-013/push-format.js"></script><script defer src="ui-20261216-017/locale.js"></script><script defer src="ui-20261215-008/icons.js"></script><script defer src="ui-20261215-008/assessment.js"></script><script defer src="ui-20261215-008/filters.js"></script><script defer src="ui-20261215-008/workspace.js"></script><script defer src="ui-20261216-012/runtime.js"></script><script defer src="ui-20261216-013/device.js"></script><script defer src="ui-20261216-012/profiles.js"></script><script defer src="ui-20261216-013/designer.js"></script><script defer src="ui-20261216-017/app.js"></script><script defer src="./client.js?release=2026.12.16.017"></script></head>
 <body><header><button id="brand" data-do="home"><img src="ui-20261215-008/ca.svg" width="39" height="39" alt="">Cyber Alerts</button><nav id="nav"></nav><div id="utilities"></div></header>
+<div id="releaseBanner" hidden>
+ <div class="releaseInner">
+  <span class="releaseIcon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 0 1 14-3l2 2m0-5v5h-5M20 14a8 8 0 0 1-14 3l-2-2m0 5v-5h5"/></svg></span>
+  <span role="status" aria-live="polite">App update available</span>
+  <button id="applyRelease">Update now</button>
+ </div>
+</div>
+<div id="stage">
 <main id="workspace"><aside id="rail"><section id="tools"></section><div id="entries"><div class="empty" role="status">Loading alerts…</div></div><footer id="foot"></footer></aside>
 <article id="reader"></article></main>
 <main hidden id="settings"><div class="settings-inner"><section id="prefs"></section><section id="installArea" class="pref"><div class="split"><small id="installStatus">On iPhone, use Share → Add to Home Screen.</small><button class="outline" id="installApp">Install app</button></div></section>
@@ -20,4 +28,5 @@
 </details>
 <div class="split" id="service"><small id="statusLine"></small><button class="outline" data-do="refresh">Refresh</button></div>
 <p class="small"><a href="./brands.json">Logo credits</a> · <a href="./ui-20261215-008/credits.txt">Design credits</a> · <a href="https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/main/alerts.json">Public JSON</a></p></div></main>
-<div id="releaseBanner" hidden>Update available <button id="applyRelease" class="primary">Update</button></div><dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>
+</div>
+<dialog id="modal"></dialog><div id="toast" role="status" hidden></div></body></html>
