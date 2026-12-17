@@ -71895,7 +71895,7 @@
       "updated_at": "2026-10-29T22:12:51.664Z",
       "vendor": "Cisco",
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internet_facing",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
@@ -71916,14 +71916,21 @@
             "vendor": "Cisco",
             "product": "Cisco Secure Firewall ASA and FTD",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Cisco"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-tunnel-dos-s6mgkb75",
+                "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
+              ],
+              "notes": "Cisco identifies the remote-access SSL VPN login service. The remote-access listener normally uses the outside (Internet-facing) interface. Actual reachability depends on deployment."
+            }
           }
         },
         {
@@ -71942,20 +71949,34 @@
             "vendor": "Cisco",
             "product": "Cisco Secure Firewall ASA and Secure Firewall FTD",
             "exploitability_status": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Cisco"
-            ]
+            ],
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-tunnel-dos-s6mgkb75",
+                "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
+              ],
+              "notes": "Cisco identifies the remote-access SSL VPN login service. The remote-access listener normally uses the outside (Internet-facing) interface. Actual reachability depends on deployment."
+            }
           }
         }
       ],
       "vendors": [
         "Cisco"
-      ]
+      ],
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-tunnel-dos-s6mgkb75",
+          "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
+        ],
+        "notes": "Cisco identifies the remote-access SSL VPN login service. The remote-access listener normally uses the outside (Internet-facing) interface. Actual reachability depends on deployment."
+      }
     },
     {
       "id": "news-1gpfj1r",
@@ -80071,7 +80092,7 @@
       "exploitability_status": "confirmed_exploitation",
       "exploitability_evidence": "CISA added CVE-2026-131524 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internet_facing",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
       "social_trend_checked_at": null,
@@ -80141,10 +80162,17 @@
             "exploitability_status": "confirmed_exploitation",
             "exploitability_evidence": "CISA added CVE-2026-131524 to KEV on 2026-12-16.",
             "configuration_required": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internet_facing",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+                "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
+              ],
+              "notes": "Cisco identifies the VPN web server used by SSL VPN or IKEv2 remote access with client services. The remote-access listener normally uses the outside (Internet-facing) interface. Actual reachability depends on deployment."
+            }
           },
           "translations": {
             "ar": {
@@ -80250,14 +80278,28 @@
             "product": "Cisco Secure Firewall ASA and FTD",
             "exploitability_status": "confirmed_exploitation",
             "exploitability_evidence": "CISA lists CVE-2026-131524 in KEV.",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+                "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
+              ],
+              "notes": "Cisco identifies the VPN web server used by SSL VPN or IKEv2 remote access with client services. The remote-access listener normally uses the outside (Internet-facing) interface. Actual reachability depends on deployment."
+            }
           }
         }
-      ]
+      ],
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+          "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
+        ],
+        "notes": "Cisco identifies the VPN web server used by SSL VPN or IKEv2 remote access with client services. The remote-access listener normally uses the outside (Internet-facing) interface. Actual reachability depends on deployment."
+      }
     },
     {
       "id": "news-live-vodafoneziggo-frontwave-2026-12-16",
