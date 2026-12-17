@@ -19,7 +19,7 @@
     "records": 1885,
     "vulnerability": 495,
     "news": 1390,
-    "updates": 2096
+    "updates": 2097
   },
   "items": [
     {
@@ -82091,7 +82091,7 @@
         "affected_organizations": []
       },
       "first_reported_at": "2026-12-17T09:33:39.207Z",
-      "updated_at": "2026-12-17T14:33:41.684Z",
+      "updated_at": "2026-12-17T18:33:45.906Z",
       "events": [
         {
           "id": "evt-live-php-announce-520-advance-2026-12-17",
@@ -82191,6 +82191,61 @@
               }
             }
           }
+        },
+        {
+          "id": "evt-live-php-cpanel-packages-2026-12-17",
+          "title": "cPanel identifies fixed packages for the December 17 PHP security release",
+          "type": "Material Update",
+          "summary": "cPanel published fixed package versions for cPanel & WHM and EasyApache 4 after the December 17 upstream PHP release. For cPanel & WHM, the advisory lists PHP 8.4.29 for v134 and v138, PHP 8.5.14 for v140, and PHP 8.1.34-4 as a backport for v110. The highest severity in the upstream release is Critical; not every fix has that rating.",
+          "recommended_action": "1. Install the applicable cPanel & WHM and EasyApache 4 package updates using cPanel’s supported update procedure.\n2. Check the vendor’s fixed-package table against the PHP version running for each service; check the bundled PHP and hosted-site packages separately.",
+          "relevant_audience": "Administrators of cPanel & WHM, EasyApache 4 and hosting providers",
+          "reported_at": "2026-12-17T18:33:45.906Z",
+          "source_date": "2026-12-17",
+          "product": "PHP in cPanel & WHM and EasyApache 4",
+          "severity": "Critical",
+          "sources": [
+            "https://support.cpanel.net/hc/en-us/articles/45888463377431-Security-Critical-PHP-Security-Release-on-December-17-2026",
+            "https://www.php.net/archive/2026.php"
+          ],
+          "affected_technologies": [
+            "cPanel & WHM",
+            "EasyApache 4"
+          ],
+          "fixed_versions": [
+            "cPanel & WHM v110: PHP 8.1.34-4",
+            "cPanel & WHM v134 and v138: PHP 8.4.29",
+            "cPanel & WHM v140: PHP 8.5.14",
+            "EasyApache 4 ea-php82: 8.2.37",
+            "EasyApache 4 ea-php83: 8.3.38",
+            "EasyApache 4 ea-php84: 8.4.29",
+            "EasyApache 4 ea-php85: 8.5.14",
+            "EasyApache 4 ea-php86: 8.6.1"
+          ],
+          "display_identity": {
+            "product": "cPanel & WHM",
+            "company": {
+              "name": "cPanel",
+              "domain": "cpanel.net"
+            },
+            "affected_organizations": []
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Material Update\n\n*Product:* PHP in cPanel & WHM and EasyApache 4\n*Severity:* Critical (highest rating in the upstream release)\n*Disclosure date:* 2026-12-17\n\n🎯 *Relevant audience:* Administrators of cPanel & WHM, EasyApache 4 and hosting providers\n\n📝 *Summary*\ncPanel published fixed package versions for cPanel & WHM and EasyApache 4 after the December 17 upstream PHP release. For cPanel & WHM, the advisory lists PHP 8.4.29 for v134 and v138, PHP 8.5.14 for v140, and PHP 8.1.34-4 as a backport for v110. The highest severity in the upstream release is Critical; not every fix has that rating.\n\n✅ *Required action*\n1. Install the applicable cPanel & WHM and EasyApache 4 package updates using cPanel’s supported update procedure.\n2. Check the vendor’s fixed-package table against the PHP version running for each service; check the bundled PHP and hosted-site packages separately.\n\n🔗 *Sources*\nhttps://support.cpanel.net/hc/en-us/articles/45888463377431-Security-Critical-PHP-Security-Release-on-December-17-2026\nhttps://www.php.net/archive/2026.php",
+            "website": "Title: cPanel identifies fixed packages for the December 17 PHP security release\nSeverity Level: Critical (highest rating in the upstream release)\nReference No.: Not assigned\nDate: 2026-12-17\nCVSS: Not specified for the bundle\nThreat Type: Material Update\nTLP: CLEAR\nCVE: See vendor bulletin and PHP changelog\n\nOverview: cPanel published fixed package versions for cPanel & WHM and EasyApache 4 after the December 17 upstream PHP release. For cPanel & WHM, the advisory lists PHP 8.4.29 for v134 and v138, PHP 8.5.14 for v140, and PHP 8.1.34-4 as a backport for v110. The highest severity in the upstream release is Critical; not every fix has that rating.\n\nAffected Technologies: PHP in cPanel & WHM and EasyApache 4\n\nMitigation and Immediate Actions:\n1. Install the applicable cPanel & WHM and EasyApache 4 package updates using cPanel’s supported update procedure.\n2. Check the vendor’s fixed-package table against the PHP version running for each service; check the bundled PHP and hosted-site packages separately.\n\nReferences:\nhttps://support.cpanel.net/hc/en-us/articles/45888463377431-Security-Critical-PHP-Security-Release-on-December-17-2026\nhttps://www.php.net/archive/2026.php"
+          },
+          "translations": {
+            "ar": {
+              "title": "cPanel تحدد الحزم المصحّحة لتحديث PHP الأمني الصادر في 17 ديسمبر",
+              "type": "تحديث جوهري",
+              "summary": "نشرت cPanel إصدارات الحزم المصحّحة لـ cPanel & WHM وEasyApache 4 عقب إصدار PHP الأمني في 17 ديسمبر. وتحدد النشرة لـ cPanel & WHM إصدار PHP 8.4.29 للنسختين v134 وv138، وإصدار PHP 8.5.14 للنسخة v140، وإصدار PHP 8.1.34-4 الذي نُقلت إليه الإصلاحات للنسخة v110. أعلى مستوى خطورة في إصدار PHP هو حرج (Critical)، ولا ينطبق هذا التصنيف على جميع الإصلاحات.",
+              "recommended_action": "1. ثبّت تحديثات حزم cPanel & WHM وEasyApache 4 المنطبقة وفق إجراءات التحديث التي تدعمها cPanel.\n2. قارن إصدار PHP الفعلي لكل خدمة بجدول الحزم المصحّحة لدى الشركة، وتحقق من إصدار PHP المضمّن وحزم المواقع المستضافة كلٍّ على حدة.",
+              "relevant_audience": "مسؤولو cPanel & WHM وEasyApache 4 ومزوّدو خدمات الاستضافة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث جوهري\n\n*المنتج:* PHP ضمن cPanel & WHM وEasyApache 4\n*الخطورة:* حرج (أعلى تصنيف في إصدار PHP)\n*تاريخ الإفصاح:* 2026-12-17\n\n🎯 *الجمهور المعني:* مسؤولو cPanel & WHM وEasyApache 4 ومزوّدو خدمات الاستضافة\n\n📝 *الملخص*\nنشرت cPanel إصدارات الحزم المصحّحة لـ cPanel & WHM وEasyApache 4 عقب إصدار PHP الأمني في 17 ديسمبر. وتحدد النشرة لـ cPanel & WHM إصدار PHP 8.4.29 للنسختين v134 وv138، وإصدار PHP 8.5.14 للنسخة v140، وإصدار PHP 8.1.34-4 الذي نُقلت إليه الإصلاحات للنسخة v110. أعلى مستوى خطورة في إصدار PHP هو حرج (Critical)، ولا ينطبق هذا التصنيف على جميع الإصلاحات.\n\n✅ *الإجراء المطلوب*\n1. ثبّت تحديثات حزم cPanel & WHM وEasyApache 4 المنطبقة وفق إجراءات التحديث التي تدعمها cPanel.\n2. قارن إصدار PHP الفعلي لكل خدمة بجدول الحزم المصحّحة لدى الشركة، وتحقق من إصدار PHP المضمّن وحزم المواقع المستضافة كلٍّ على حدة.\n\n🔗 *المصادر*\nhttps://support.cpanel.net/hc/en-us/articles/45888463377431-Security-Critical-PHP-Security-Release-on-December-17-2026\nhttps://www.php.net/archive/2026.php",
+                "website": "العنوان: cPanel تحدد الحزم المصحّحة لتحديث PHP الأمني الصادر في 17 ديسمبر\nمستوى الخطورة: حرج (أعلى تصنيف في إصدار PHP)\nالرقم المرجعي: لم يُخصّص\nالتاريخ: 2026-12-17\nCVSS: غير محدد لمجموعة الإصلاحات\nنوع التهديد: تحديث جوهري\nTLP: CLEAR\nCVE: راجع نشرة الشركة وسجل تغييرات PHP\n\nنظرة عامة: نشرت cPanel إصدارات الحزم المصحّحة لـ cPanel & WHM وEasyApache 4 عقب إصدار PHP الأمني في 17 ديسمبر. وتحدد النشرة لـ cPanel & WHM إصدار PHP 8.4.29 للنسختين v134 وv138، وإصدار PHP 8.5.14 للنسخة v140، وإصدار PHP 8.1.34-4 الذي نُقلت إليه الإصلاحات للنسخة v110. أعلى مستوى خطورة في إصدار PHP هو حرج (Critical)، ولا ينطبق هذا التصنيف على جميع الإصلاحات.\n\nالتقنيات المتأثرة: PHP ضمن cPanel & WHM وEasyApache 4\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت تحديثات حزم cPanel & WHM وEasyApache 4 المنطبقة وفق إجراءات التحديث التي تدعمها cPanel.\n2. قارن إصدار PHP الفعلي لكل خدمة بجدول الحزم المصحّحة لدى الشركة، وتحقق من إصدار PHP المضمّن وحزم المواقع المستضافة كلٍّ على حدة.\n\nالمراجع:\nhttps://support.cpanel.net/hc/en-us/articles/45888463377431-Security-Critical-PHP-Security-Release-on-December-17-2026\nhttps://www.php.net/archive/2026.php"
+              }
+            }
+          }
         }
       ]
     }
@@ -82205,10 +82260,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-17T17:34:04.776Z"
+    "last_verified_event_at": "2026-12-17T18:33:45.906Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T17:34:36.229Z",
+    "checked_at": "2026-12-17T18:33:57.515Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -82312,9 +82367,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 51,
-      "chat": 51,
-      "website": 51,
+      "events": 52,
+      "chat": 52,
+      "website": 52,
       "complete": null,
       "pct": null
     },
@@ -83034,6 +83089,43 @@
       },
       {
         "checked_at": "2026-12-17T16:34:36.267Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 28,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 51,
+          "chat": 51,
+          "website": 51,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T17:34:36.229Z",
         "coverage_status": "partial",
         "coverage_pct": 3.4,
         "sources": {
