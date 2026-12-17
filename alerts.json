@@ -16,12 +16,150 @@
     }
   },
   "counts": {
-    "records": 1881,
-    "vulnerability": 493,
+    "records": 1883,
+    "vulnerability": 495,
     "news": 1388,
-    "updates": 2092
+    "updates": 2094
   },
   "items": [
+    {
+      "id": "cve-2026-150691",
+      "type": "vulnerability",
+      "title": "PHP patches a Critical flaw in its JIT compiler",
+      "product": "PHP runtime",
+      "vendor": "PHP",
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-150691"
+      ],
+      "first_reported_at": "2026-12-17T15:35:28.212Z",
+      "updated_at": "2026-12-17T15:35:28.212Z",
+      "display_identity": {
+        "product": "PHP runtime",
+        "company": {
+          "name": "PHP",
+          "domain": "php.net"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-150691-advisory-2026-12-17",
+          "title": "PHP patches a Critical flaw in its JIT compiler",
+          "type": "Vulnerability Alert",
+          "summary": "PHP rates a memory-corruption flaw in its JIT compiler Critical and has issued fixes for all five supported branches. The affected component is the JIT compiler, not a finding that every PHP deployment is exploitable. Active exploitation was not confirmed in the sources reviewed.",
+          "relevant_audience": "PHP administrators and hosting providers",
+          "recommended_action": "1. Identify your PHP branch and apply the corresponding security release: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. Verify the version running in the service after patching.",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* PHP\n*Severity:* Critical\n*CVE:* CVE-2026-150691\n*Publication date:* 2026-12-17\n\n🎯 *Relevant audience:* PHP administrators and hosting providers\n\n📝 *Summary*\nPHP rates a memory-corruption flaw in its JIT compiler Critical and has issued fixes for all five supported branches. The affected component is the JIT compiler, not a finding that every PHP deployment is exploitable. Active exploitation was not confirmed in the sources reviewed.\n\n✅ *Required action*\n1. Identify your PHP branch and apply the corresponding security release: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. Verify the version running in the service after patching.\n\n🔗 *Sources*\nhttps://www.php.net/ChangeLog-8.php\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php",
+            "website": "Title: PHP patches a Critical flaw in its JIT compiler\nSeverity: Critical\nDate: 2026-12-17\nType: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-150691\n\nOverview: PHP rates a memory-corruption flaw in its JIT compiler Critical and has issued fixes for all five supported branches. The affected component is the JIT compiler, not a finding that every PHP deployment is exploitable. Active exploitation was not confirmed in the sources reviewed.\n\nImmediate Actions:\n1. Identify your PHP branch and apply the corresponding security release: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. Verify the version running in the service after patching.\n\nReferences:\nhttps://www.php.net/ChangeLog-8.php\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php"
+          },
+          "reported_at": "2026-12-17T15:35:28.212Z",
+          "source_date": "2026-12-17",
+          "sources": [
+            "https://www.php.net/ChangeLog-8.php",
+            "https://www.php.net/archive/2026.php",
+            "https://www.php.net/downloads.php"
+          ],
+          "cves": [
+            "CVE-2026-150691"
+          ],
+          "product": "PHP runtime",
+          "severity": "Critical",
+          "display_identity": {
+            "product": "PHP runtime",
+            "company": {
+              "name": "PHP",
+              "domain": "php.net"
+            },
+            "affected_organizations": []
+          },
+          "translations": {
+            "ar": {
+              "title": "PHP يصلح ثغرة حرجة في المترجم الفوري (JIT)",
+              "type": "تنبيه ثغرة",
+              "summary": "يصنّف فريق PHP خللاً في الذاكرة داخل المترجم الفوري (JIT) على أنه حرج، ونشر إصلاحات للفروع الخمسة المدعومة. الخلل في المترجم الفوري؛ ولا يعني ذلك أن كل بيئة PHP قابلة للاستغلال. لم تؤكد المصادر التي روجعت وقوع استغلال فعلي.",
+              "relevant_audience": "مسؤولو PHP ومقدمو الاستضافة",
+              "recommended_action": "1. حدّد فرع PHP لديك وحدّثه إلى الإصدار الأمني المناسب: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. تحقّق من الإصدار الذي تشغّله الخدمة بعد التحديث.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* PHP\n*الخطورة:* حرجة\n*CVE:* CVE-2026-150691\n*تاريخ النشر:* 2026-12-17\n\n🎯 *الجمهور المعني:* مسؤولو PHP ومقدمو الاستضافة\n\n📝 *الملخص*\nيصنّف فريق PHP خللاً في الذاكرة داخل المترجم الفوري (JIT) على أنه حرج، ونشر إصلاحات للفروع الخمسة المدعومة. الخلل في المترجم الفوري؛ ولا يعني ذلك أن كل بيئة PHP قابلة للاستغلال. لم تؤكد المصادر التي روجعت وقوع استغلال فعلي.\n\n✅ *الإجراء المطلوب*\n1. حدّد فرع PHP لديك وحدّثه إلى الإصدار الأمني المناسب: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. تحقّق من الإصدار الذي تشغّله الخدمة بعد التحديث.\n\n🔗 *المصادر*\nhttps://www.php.net/ChangeLog-8.php\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php",
+                "website": "العنوان: PHP يصلح ثغرة حرجة في المترجم الفوري (JIT)\nالخطورة: حرجة\nالتاريخ: 2026-12-17\nالنوع: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-150691\n\nالملخص: يصنّف فريق PHP خللاً في الذاكرة داخل المترجم الفوري (JIT) على أنه حرج، ونشر إصلاحات للفروع الخمسة المدعومة. الخلل في المترجم الفوري؛ ولا يعني ذلك أن كل بيئة PHP قابلة للاستغلال. لم تؤكد المصادر التي روجعت وقوع استغلال فعلي.\n\nالإجراءات الفورية:\n1. حدّد فرع PHP لديك وحدّثه إلى الإصدار الأمني المناسب: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. تحقّق من الإصدار الذي تشغّله الخدمة بعد التحديث.\n\nالمراجع:\nhttps://www.php.net/ChangeLog-8.php\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-php-apache-2026-12-17",
+      "type": "vulnerability",
+      "title": "PHP fixes two Critical flaws in its Apache module",
+      "product": "PHP runtime",
+      "vendor": "PHP",
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-151113",
+        "CVE-2026-150630"
+      ],
+      "first_reported_at": "2026-12-17T15:35:28.212Z",
+      "updated_at": "2026-12-17T15:35:28.212Z",
+      "display_identity": {
+        "product": "PHP runtime",
+        "company": {
+          "name": "PHP",
+          "domain": "php.net"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-php-apache-2026-12-17-advisory-2026-12-17",
+          "title": "PHP fixes two Critical flaws in its Apache module",
+          "type": "Vulnerability Alert",
+          "summary": "PHP rates both flaws Critical. They affect PHP running inside Apache via mod_php (apache2handler), not PHP-FPM merely because Apache is used in front of it. The publisher demonstrated command execution under specific, non-default application or server conditions; this is not confirmation of exploitation in the wild.",
+          "relevant_audience": "PHP administrators and hosting providers",
+          "recommended_action": "1. Identify your PHP branch and apply the corresponding security release: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. Verify the version running in the service after patching.",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* PHP\n*Severity:* Critical\n*CVE:* CVE-2026-151113, CVE-2026-150630\n*Publication date:* 2026-12-17\n\n🎯 *Relevant audience:* PHP administrators and hosting providers\n\n📝 *Summary*\nPHP rates both flaws Critical. They affect PHP running inside Apache via mod_php (apache2handler), not PHP-FPM merely because Apache is used in front of it. The publisher demonstrated command execution under specific, non-default application or server conditions; this is not confirmation of exploitation in the wild.\n\n✅ *Required action*\n1. Identify your PHP branch and apply the corresponding security release: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. Verify the version running in the service after patching.\n\n🔗 *Sources*\nhttps://www.php.net/ChangeLog-8.php\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php",
+            "website": "Title: PHP fixes two Critical flaws in its Apache module\nSeverity: Critical\nDate: 2026-12-17\nType: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-151113, CVE-2026-150630\n\nOverview: PHP rates both flaws Critical. They affect PHP running inside Apache via mod_php (apache2handler), not PHP-FPM merely because Apache is used in front of it. The publisher demonstrated command execution under specific, non-default application or server conditions; this is not confirmation of exploitation in the wild.\n\nImmediate Actions:\n1. Identify your PHP branch and apply the corresponding security release: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. Verify the version running in the service after patching.\n\nReferences:\nhttps://www.php.net/ChangeLog-8.php\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php"
+          },
+          "reported_at": "2026-12-17T15:35:28.212Z",
+          "source_date": "2026-12-17",
+          "sources": [
+            "https://www.php.net/ChangeLog-8.php",
+            "https://www.php.net/archive/2026.php",
+            "https://www.php.net/downloads.php"
+          ],
+          "cves": [
+            "CVE-2026-151113",
+            "CVE-2026-150630"
+          ],
+          "product": "PHP runtime",
+          "severity": "Critical",
+          "display_identity": {
+            "product": "PHP runtime",
+            "company": {
+              "name": "PHP",
+              "domain": "php.net"
+            },
+            "affected_organizations": []
+          },
+          "translations": {
+            "ar": {
+              "title": "PHP يصلح ثغرتين حرجتين في وحدة Apache",
+              "type": "تنبيه ثغرة",
+              "summary": "يصنّف فريق PHP الثغرتين على أنهما حرجتان. وتتأثر بيئات PHP التي تعمل داخل Apache عبر mod_php (apache2handler)، وليس PHP-FPM لمجرد أن Apache يعمل أمامه. أثبت الناشر إمكانية تنفيذ أوامر ضمن شروط محددة وغير افتراضية في التطبيق أو الخادم؛ وهذا لا يؤكد وقوع استغلال فعلي.",
+              "relevant_audience": "مسؤولو PHP ومقدمو الاستضافة",
+              "recommended_action": "1. حدّد فرع PHP لديك وحدّثه إلى الإصدار الأمني المناسب: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. تحقّق من الإصدار الذي تشغّله الخدمة بعد التحديث.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* PHP\n*الخطورة:* حرجة\n*CVE:* CVE-2026-151113, CVE-2026-150630\n*تاريخ النشر:* 2026-12-17\n\n🎯 *الجمهور المعني:* مسؤولو PHP ومقدمو الاستضافة\n\n📝 *الملخص*\nيصنّف فريق PHP الثغرتين على أنهما حرجتان. وتتأثر بيئات PHP التي تعمل داخل Apache عبر mod_php (apache2handler)، وليس PHP-FPM لمجرد أن Apache يعمل أمامه. أثبت الناشر إمكانية تنفيذ أوامر ضمن شروط محددة وغير افتراضية في التطبيق أو الخادم؛ وهذا لا يؤكد وقوع استغلال فعلي.\n\n✅ *الإجراء المطلوب*\n1. حدّد فرع PHP لديك وحدّثه إلى الإصدار الأمني المناسب: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. تحقّق من الإصدار الذي تشغّله الخدمة بعد التحديث.\n\n🔗 *المصادر*\nhttps://www.php.net/ChangeLog-8.php\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php",
+                "website": "العنوان: PHP يصلح ثغرتين حرجتين في وحدة Apache\nالخطورة: حرجة\nالتاريخ: 2026-12-17\nالنوع: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-151113, CVE-2026-150630\n\nالملخص: يصنّف فريق PHP الثغرتين على أنهما حرجتان. وتتأثر بيئات PHP التي تعمل داخل Apache عبر mod_php (apache2handler)، وليس PHP-FPM لمجرد أن Apache يعمل أمامه. أثبت الناشر إمكانية تنفيذ أوامر ضمن شروط محددة وغير افتراضية في التطبيق أو الخادم؛ وهذا لا يؤكد وقوع استغلال فعلي.\n\nالإجراءات الفورية:\n1. حدّد فرع PHP لديك وحدّثه إلى الإصدار الأمني المناسب: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1.\n2. تحقّق من الإصدار الذي تشغّله الخدمة بعد التحديث.\n\nالمراجع:\nhttps://www.php.net/ChangeLog-8.php\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "cve-2026-127227",
       "type": "vulnerability",
@@ -81919,10 +82057,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-17T14:33:41.684Z"
+    "last_verified_event_at": "2026-12-17T15:35:28.212Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T14:34:07.851Z",
+    "checked_at": "2026-12-17T15:35:28.212Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -81932,8 +82070,8 @@
       "unchecked": 0
     },
     "threats": {
-      "detected": 1,
-      "saved": 1
+      "detected": 2,
+      "saved": 2
     },
     "kev": {
       "detected": 0,
@@ -82009,7 +82147,7 @@
     },
     "coverage_pct": 3.4,
     "consecutive_failures": null,
-    "newly_archived": 1,
+    "newly_archived": 2,
     "recovered_records": 0,
     "delayed_alerts": 0,
     "oldest_pending_at": null,
@@ -82021,8 +82159,8 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 1,
-      "present": 1,
+      "expected": 2,
+      "present": 2,
       "pct": 100
     },
     "completeness": {
@@ -82043,43 +82181,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-16T15:34:24.397Z",
-        "coverage_status": "partial",
-        "coverage_pct": 30.8,
-        "sources": {
-          "planned": 26,
-          "checked": 8,
-          "unavailable": 16,
-          "unchecked": 2
-        },
-        "threats": {
-          "detected": 0,
-          "saved": 2
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 2,
-        "recovered_records": 2,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 2,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 51,
-          "chat": 51,
-          "website": 51,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-16T16:34:20.466Z",
         "coverage_status": "partial",
@@ -82779,6 +82880,43 @@
           "events": 50,
           "chat": 50,
           "website": 50,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T14:34:07.851Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 28,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 51,
+          "chat": 51,
+          "website": 51,
           "complete": null,
           "pct": null
         }
