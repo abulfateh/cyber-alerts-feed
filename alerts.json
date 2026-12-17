@@ -19,7 +19,7 @@
     "records": 1875,
     "vulnerability": 487,
     "news": 1388,
-    "updates": 2082
+    "updates": 2083
   },
   "items": [
     {
@@ -4064,7 +4064,7 @@
       ],
       "severity": "Important (Microsoft; CVSS 7.5)",
       "first_reported_at": "2026-12-13T14:31:52.690Z",
-      "updated_at": "2026-12-15T00:55:49.297Z",
+      "updated_at": "2026-12-17T01:32:02.817Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
@@ -4233,6 +4233,96 @@
           "formats": {
             "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Exploitation Update\n\n*Product:* Microsoft Windows HTTP.sys (IIS2Bleed)\n*Severity:* Important (Microsoft)\n*CVSS:* 7.5\n*CVE:* CVE-2026-145705\n*Affected component / scope:* Windows HTTP.sys on affected Windows 10 (1809, 21H2 and 22H2), Windows 11 (24H2, 25H2, 26H1 and 26H2), and Windows Server 2019, 2022 and 2025 builds. Check Microsoft’s build and edition list.\n\n📅 *Timeline*\n- Microsoft published the fix: 8 December 2026\n- Etherscan disclosed exploitation: 14 December 2026, 06:17 UTC\n- Guyana National CIRT advisory: 14 December 2026\n- Report recorded: 2026-12-15 00:55 UTC\n\n🎯 *Relevant audience:* Both; Windows web-service administrators and incident responders, and Etherscan users seeking incident guidance\n\n📝 *Summary*\nEtherscan found evidence of exploitation on some servers while reviewing IIS2Bleed and NemesIIS (CVE-2026-142748). Guyana’s national CIRT attributed both flaws to the incident. Etherscan began patching and rotating credentials without identifying the flaw used on each server. The disclosures did not confirm theft of user data or assets, wider sector targeting or a KEV listing for IIS2Bleed.\n\n✅ *Required action*\n1. Check affected builds against Microsoft’s matrix and install the applicable December Windows cumulative update or a superseding release. Prioritize exposed services.\n2. Investigate previously exposed systems. After containment, revoke affected sessions and rotate credentials and application keys at risk.\n3. Etherscan users should use official channels and distrust unsolicited requests to connect wallets or disclose recovery phrases.\n\n🔗 *Sources*\nEtherscan incident update:\nhttps://status.etherscan.io/incidents/q6ybsk24b2rw\n\nGuyana National CIRT bulletin:\nhttps://cirt.gy/article/al2026_102-etherscan-servers-compromised-through-microsoft-vulnerabilities-december-14th-2026/\n\nMicrosoft Security Response Center — CVE-2026-145705:\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\n\nCERT-EU advisory:\nhttps://cert.europa.eu/publications/security-advisories/2026-024\n\nCVE Program record — CVE-2026-145705 (CVSS 3.1: 7.5):\nhttps://www.cve.org/CVERecord?id=CVE-2026-145705",
             "website": "Title: Etherscan reports server compromise during investigation of two Windows flaws\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.5\nThreat Type: Exploitation Update\nTLP: CLEAR\nCVE: CVE-2026-145705\n\nOverview: Etherscan found evidence of exploitation on some servers while reviewing IIS2Bleed and NemesIIS (CVE-2026-142748). Guyana’s national CIRT attributed both flaws to the incident. Etherscan began patching and rotating credentials without identifying the flaw used on each server. The disclosures did not confirm theft of user data or assets, wider sector targeting or a KEV listing for IIS2Bleed.\n\nAffected Technologies: Windows HTTP.sys on affected Windows 10 (1809, 21H2 and 22H2), Windows 11 (24H2, 25H2, 26H1 and 26H2), and Windows Server 2019, 2022 and 2025 builds. Check Microsoft’s build and edition list.\n\nMitigation and Immediate Actions:\n1. Check affected builds against Microsoft’s matrix and install the applicable December Windows cumulative update or a superseding release. Prioritize exposed services.\n2. Investigate previously exposed systems. After containment, revoke affected sessions and rotate credentials and application keys at risk.\n3. Etherscan users should use official channels and distrust unsolicited requests to connect wallets or disclose recovery phrases.\n\nReferences:\nEtherscan incident update:\nhttps://status.etherscan.io/incidents/q6ybsk24b2rw\n\nGuyana National CIRT bulletin:\nhttps://cirt.gy/article/al2026_102-etherscan-servers-compromised-through-microsoft-vulnerabilities-december-14th-2026/\n\nMicrosoft Security Response Center — CVE-2026-145705:\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\n\nCERT-EU advisory:\nhttps://cert.europa.eu/publications/security-advisories/2026-024\n\nCVE Program record — CVE-2026-145705 (CVSS 3.1: 7.5):\nhttps://www.cve.org/CVERecord?id=CVE-2026-145705"
+          }
+        },
+        {
+          "id": "evt-live-cve-2026-145705-kev-added-2026-12-16",
+          "title": "CISA adds Windows HTTP.sys CVE-2026-145705 to KEV",
+          "type": "CISA KEV Addition",
+          "summary": "CISA added CVE-2026-145705 to its Known Exploited Vulnerabilities (KEV) catalog on 2026-12-16. This Windows HTTP.sys flaw can expose sensitive memory. The addition confirms known exploitation, not the extent of targeting or the impact on any particular organization. CISA lists ransomware use as unknown and does not flag this entry for forensic triage.",
+          "recommended_action": "1. Apply the applicable Microsoft security update or superseding fix and assess internet exposure. Follow applicable CISA BOD 26-04 requirements and discontinue use if mitigations are unavailable.\n2. For covered US federal agencies, the KEV deadline is 2026-12-19 (3 days after listing).",
+          "relevant_audience": "Organizations running affected Windows systems, especially web service administrators and incident responders",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Microsoft Windows HTTP.sys\n*Severity:* Important (Microsoft)\n*CVSS:* 7.5\n*CVE:* CVE-2026-145705\n\n📅 *Timeline*\n- Original disclosure: 2026-12-08\n- CISA KEV addition: 2026-12-16; US federal deadline: 2026-12-19 (3 days)\n\n🎯 *Relevant audience:* Organizations running affected Windows systems, especially web service administrators and incident responders\n\n📝 *Summary*\nCISA added CVE-2026-145705 to its Known Exploited Vulnerabilities (KEV) catalog on 2026-12-16. This Windows HTTP.sys flaw can expose sensitive memory. The addition confirms known exploitation, not the extent of targeting or the impact on any particular organization. CISA lists ransomware use as unknown and does not flag this entry for forensic triage.\n\n✅ *Required action*\n1. Apply the applicable Microsoft security update or superseding fix and assess internet exposure. Follow applicable CISA BOD 26-04 requirements and discontinue use if mitigations are unavailable.\n2. For covered US federal agencies, the KEV deadline is 2026-12-19 (3 days after listing).\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+            "website": "Title: CISA adds Windows HTTP.sys CVE-2026-145705 to KEV\nSeverity Level: Important (Microsoft)\nReference No.: Not assigned\nDate: 2026-12-16\nCVSS: 7.5\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-145705\n\nOverview: CISA added CVE-2026-145705 to its Known Exploited Vulnerabilities (KEV) catalog on 2026-12-16. This Windows HTTP.sys flaw can expose sensitive memory. The addition confirms known exploitation, not the extent of targeting or the impact on any particular organization. CISA lists ransomware use as unknown and does not flag this entry for forensic triage.\n\nAffected Technologies: Microsoft Windows HTTP.sys\nImpacted Sectors: No specific sector established\n\nTimeline:\n- Original disclosure: 2026-12-08\n- CISA KEV addition: 2026-12-16; US federal deadline: 2026-12-19 (3 days)\n\nMitigation and Immediate Actions:\n1. Apply the applicable Microsoft security update or superseding fix and assess internet exposure. Follow applicable CISA BOD 26-04 requirements and discontinue use if mitigations are unavailable.\n2. For covered US federal agencies, the KEV deadline is 2026-12-19 (3 days after listing).\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+          },
+          "product": "Microsoft Windows HTTP.sys",
+          "reported_at": "2026-12-17T01:32:02.817Z",
+          "source_date": "2026-12-16",
+          "cvss": 7.5,
+          "cves": [
+            "CVE-2026-145705"
+          ],
+          "affected_technologies": [
+            "Microsoft Windows HTTP.sys"
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json",
+            "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+            "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+          ],
+          "timeline": [
+            "Original disclosure: 2026-12-08",
+            "CISA KEV addition: 2026-12-16; US federal deadline: 2026-12-19 (3 days)"
+          ],
+          "display_identity": {
+            "product": "Microsoft Windows HTTP.sys",
+            "company": "Microsoft",
+            "affected_organizations": []
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json",
+              "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+            ],
+            "checked_at": "2026-12-17T01:32:02.817Z",
+            "reason": "The listing does not establish targeting of a specific sector."
+          },
+          "assessment": {
+            "vendor": "Microsoft",
+            "product": "Microsoft Windows HTTP.sys",
+            "exploitability_status": "confirmed_exploitation",
+            "exploitability_evidence": "CISA added CVE-2026-145705 to KEV on 2026-12-16.",
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-145705",
+              "status": "listed",
+              "date_added": "2026-12-16",
+              "original_due_date": "2026-12-19",
+              "due_date": "2026-12-19",
+              "current_due_date": "2026-12-19",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": false,
+              "source": "https://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-17T01:32:02.817Z"
+            }
+          ],
+          "translations": {
+            "ar": {
+              "title": "أدرجت CISA ثغرة Windows HTTP.sys CVE-2026-145705 في قائمة KEV",
+              "type": "إدراج في قائمة الثغرات المستغلة المعروفة (CISA KEV)",
+              "summary": "أدرجت CISA الثغرة CVE-2026-145705 في قائمة الثغرات المستغلة المعروفة (KEV) بتاريخ 2026-12-16. قد تؤدي هذه الثغرة في Windows HTTP.sys إلى كشف محتوى حساس من الذاكرة. يؤكد الإدراج وجود استغلال معروف، لكنه لا يحدد نطاق الاستهداف أو الأثر على أي جهة بعينها. وصنّفت CISA استخدامها في حملات برامج الفدية بأنه غير معروف، ولم تضع على هذا الإدراج علامة تستوجب الفرز الجنائي الرقمي.",
+              "recommended_action": "1. طبّق تحديث الأمان المناسب من Microsoft أو تحديثًا لاحقًا يتضمن الإصلاح، وقيّم مدى الانكشاف على الإنترنت. اتبع متطلبات CISA BOD 26-04 حيث تنطبق، وأوقف الاستخدام إذا لم تتوفر تدابير تخفيف.\n2. الموعد النهائي في قائمة KEV للجهات الفيدرالية الأمريكية المشمولة هو 2026-12-19 (بعد 3 أيام من الإدراج).",
+              "relevant_audience": "الجهات التي تشغّل أنظمة Windows المتأثرة، خصوصًا مسؤولي خدمات الويب وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في قائمة الثغرات المستغلة المعروفة (CISA KEV)\n\n*المنتج:* Microsoft Windows HTTP.sys\n*الخطورة:* مهمة (Microsoft)\n*CVSS:* 7.5\n*CVE:* CVE-2026-145705\n\n📅 *التسلسل الزمني*\n- الإفصاح الأول: 2026-12-08\n- الإدراج في CISA KEV: 2026-12-16؛ الموعد النهائي الفيدرالي الأمريكي: 2026-12-19 (3 أيام)\n\n🎯 *الجمهور المعني:* الجهات التي تشغّل أنظمة Windows المتأثرة، خصوصًا مسؤولي خدمات الويب وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأدرجت CISA الثغرة CVE-2026-145705 في قائمة الثغرات المستغلة المعروفة (KEV) بتاريخ 2026-12-16. قد تؤدي هذه الثغرة في Windows HTTP.sys إلى كشف محتوى حساس من الذاكرة. يؤكد الإدراج وجود استغلال معروف، لكنه لا يحدد نطاق الاستهداف أو الأثر على أي جهة بعينها. وصنّفت CISA استخدامها في حملات برامج الفدية بأنه غير معروف، ولم تضع على هذا الإدراج علامة تستوجب الفرز الجنائي الرقمي.\n\n✅ *الإجراء المطلوب*\n1. طبّق تحديث الأمان المناسب من Microsoft أو تحديثًا لاحقًا يتضمن الإصلاح، وقيّم مدى الانكشاف على الإنترنت. اتبع متطلبات CISA BOD 26-04 حيث تنطبق، وأوقف الاستخدام إذا لم تتوفر تدابير تخفيف.\n2. الموعد النهائي في قائمة KEV للجهات الفيدرالية الأمريكية المشمولة هو 2026-12-19 (بعد 3 أيام من الإدراج).\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+                "website": "العنوان: أدرجت CISA ثغرة Windows HTTP.sys CVE-2026-145705 في قائمة KEV\nمستوى الخطورة: مهمة (Microsoft)\nالرقم المرجعي: لم يُخصّص\nالتاريخ: 2026-12-16\nCVSS: 7.5\nنوع التهديد: إدراج في قائمة الثغرات المستغلة المعروفة (CISA KEV)\nTLP: CLEAR\nCVE: CVE-2026-145705\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2026-145705 في قائمة الثغرات المستغلة المعروفة (KEV) بتاريخ 2026-12-16. قد تؤدي هذه الثغرة في Windows HTTP.sys إلى كشف محتوى حساس من الذاكرة. يؤكد الإدراج وجود استغلال معروف، لكنه لا يحدد نطاق الاستهداف أو الأثر على أي جهة بعينها. وصنّفت CISA استخدامها في حملات برامج الفدية بأنه غير معروف، ولم تضع على هذا الإدراج علامة تستوجب الفرز الجنائي الرقمي.\n\nالتقنيات المتأثرة: Microsoft Windows HTTP.sys\nالقطاعات المتأثرة: لم يثبت استهداف قطاع محدد\n\nالتسلسل الزمني:\n- الإفصاح الأول: 2026-12-08\n- الإدراج في CISA KEV: 2026-12-16؛ الموعد النهائي الفيدرالي الأمريكي: 2026-12-19 (3 أيام)\n\nإجراءات التخفيف والإجراءات الفورية:\n1. طبّق تحديث الأمان المناسب من Microsoft أو تحديثًا لاحقًا يتضمن الإصلاح، وقيّم مدى الانكشاف على الإنترنت. اتبع متطلبات CISA BOD 26-04 حيث تنطبق، وأوقف الاستخدام إذا لم تتوفر تدابير تخفيف.\n2. الموعد النهائي في قائمة KEV للجهات الفيدرالية الأمريكية المشمولة هو 2026-12-19 (بعد 3 أيام من الإدراج).\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+              },
+              "evidence": {
+                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-145705 في قائمة KEV بتاريخ 2026-12-16."
+              }
+            }
           }
         }
       ],
@@ -81002,22 +81092,22 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T00:33:28.282Z",
+    "checked_at": "2026-12-17T01:33:02.028Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
-      "checked": 11,
-      "unavailable": 15,
+      "checked": 9,
+      "unavailable": 17,
       "unchecked": 0
     },
     "threats": {
-      "detected": 0,
-      "saved": 0
+      "detected": 1,
+      "saved": 1
     },
     "kev": {
-      "detected": 0,
-      "saved": 0
+      "detected": 1,
+      "saved": 1
     },
     "pending_records": 0,
     "health_version": 2,
@@ -81032,8 +81122,8 @@
       },
       "vendors": {
         "planned": 5,
-        "checked": 3,
-        "unavailable": 2,
+        "checked": 2,
+        "unavailable": 3,
         "unchecked": 0,
         "status": "partial",
         "consecutive_failures": null
@@ -81048,11 +81138,11 @@
       },
       "security_news": {
         "planned": 3,
-        "checked": 3,
-        "unavailable": 0,
+        "checked": 2,
+        "unavailable": 1,
         "unchecked": 0,
-        "status": "complete",
-        "consecutive_failures": 0
+        "status": "partial",
+        "consecutive_failures": null
       },
       "ransomware_breaches": {
         "planned": 2,
@@ -81075,7 +81165,7 @@
         "checked": 0,
         "unavailable": 1,
         "unchecked": 0,
-        "status": "partial",
+        "status": "failed",
         "consecutive_failures": null
       },
       "kev": {
@@ -81087,9 +81177,9 @@
         "consecutive_failures": 0
       }
     },
-    "coverage_pct": 42.3,
+    "coverage_pct": 34.6,
     "consecutive_failures": null,
-    "newly_archived": 0,
+    "newly_archived": 1,
     "recovered_records": 0,
     "delayed_alerts": 0,
     "oldest_pending_at": null,
@@ -81101,14 +81191,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 0,
-      "present": 0,
-      "pct": null
+      "expected": 1,
+      "present": 1,
+      "pct": 100
     },
     "completeness": {
-      "events": 81,
-      "chat": 81,
-      "website": 81,
+      "events": 77,
+      "chat": 77,
+      "website": 77,
       "complete": null,
       "pct": null
     },
@@ -81123,80 +81213,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-16T00:34:20.755Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 0,
-          "saved": 0
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 3,
-        "recovered_records": 3,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 3,
-          "present": 3,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 29,
-          "chat": 29,
-          "website": 29,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-16T01:33:00.406Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 2,
-          "saved": 2
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 2,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 2,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 30,
-          "chat": 30,
-          "website": 30,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-16T02:34:08.187Z",
         "coverage_status": "partial",
@@ -81965,6 +81981,43 @@
           "expected": 2,
           "present": 2,
           "pct": 100
+        },
+        "completeness": {
+          "events": 81,
+          "chat": 81,
+          "website": 81,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T00:33:28.282Z",
+        "coverage_status": "partial",
+        "coverage_pct": 42.3,
+        "sources": {
+          "planned": 26,
+          "checked": 11,
+          "unavailable": 15,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 0,
+          "saved": 0
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 0,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 0,
+          "present": 0,
+          "pct": null
         },
         "completeness": {
           "events": 81,
