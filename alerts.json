@@ -41,7 +41,7 @@
       "exploitability_evidence": "Cisco PSIRT reports it is not aware of malicious use for these four vulnerabilities.",
       "configuration_required": "non_default_required",
       "configuration_required_evidence": "Cisco limits the affected scope to specified remote-access SSL VPN configurations.",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internet_facing",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
       "social_trend_checked_at": null,
@@ -109,10 +109,17 @@
             "exploitability_evidence": "Cisco PSIRT reports it is not aware of malicious use for these four vulnerabilities.",
             "configuration_required": "non_default_required",
             "configuration_required_evidence": "Cisco limits the affected scope to specified remote-access SSL VPN configurations.",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internet_facing",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x",
+                "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
+              ],
+              "notes": "Cisco identifies the affected feature as remote-access SSL VPN. Its client-facing listener normally uses the outside (Internet-facing) interface. This describes typical deployment, not verified exposure of any specific device."
+            }
           },
           "formats": {
             "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Cisco Secure Firewall ASA and FTD, Cisco Secure Access\n*Severity:* High (highest Cisco rating)\n*CVSS:* 7.4 (CVE-2026-131525)\n*CVE:* CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529\n*Affected component / scope:* Remote-access SSL VPN in specified configurations\n\n📅 *Timeline*\n- Original disclosure: 2026-12-16 16:00 UTC\n- Report recorded: 2026-12-17 10:33 UTC\n\n🎯 *Relevant audience:* Organizations operating Cisco Secure Firewall ASA or FTD with remote-access SSL VPN; firewall administrators and response teams\n\n📝 *Summary*\nCisco published fixes for four vulnerabilities affecting certain remote-access SSL VPN configurations. The highest-rated issue (CVE-2026-131525, High, CVSS 7.4) can allow unauthorized VPN access. Cisco reports no known malicious use of these four issues and no workaround. They are distinct from CVE-2026-131524, already tracked separately. Cisco has already fixed the cloud-based Secure Access service.\n\n✅ *Required action*\n1. Use Cisco’s Fixed Software table to identify and install the appropriate update for affected ASA or FTD releases.\n2. Cisco says no customer action is required for the cloud-based Secure Access service.\n\n🔗 *Sources*\nCisco PSIRT:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x",
@@ -136,7 +143,14 @@
             }
           }
         }
-      ]
+      ],
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x",
+          "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
+        ],
+        "notes": "Cisco identifies the affected feature as remote-access SSL VPN. Its client-facing listener normally uses the outside (Internet-facing) interface. This describes typical deployment, not verified exposure of any specific device."
+      }
     },
     {
       "id": "cve-2026-151084",
