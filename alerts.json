@@ -47241,12 +47241,12 @@
     {
       "id": "news-1rjmt5w",
       "type": "news",
-      "title": "1Password — Password Manager Provider Breach",
+      "title": "1Password publishes root-cause analysis of November security incident",
       "product": "1Password",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-25T19:41:47.119Z",
-      "updated_at": "2026-11-25T19:41:47.119Z",
+      "updated_at": "2026-12-17T22:34:00.623Z",
       "events": [
         {
           "id": "evt-2026-11-25-1gwmgrq",
@@ -47259,8 +47259,87 @@
           "summary": "1Password confirmed that an attacker used a compromised employee GitHub account to modify backend code and copy account records for a subset of customers. The records included names, sign-in emails, account metadata and some invitation, provisioning and recovery-link tokens. Those tokens alone cannot grant account access. The company has not published an affected-customer count and found no evidence of customer account takeover. 1Password says customer vault data, including encrypted vault contents, was not affected. Account passwords, Secret Keys, recovery keys, apps and browser extensions were also unaffected. The company restored clean backend code and rotated potentia",
           "recommended_action": "1. No blanket password or Secret Key change is required, according to 1Password. If you received a direct notification, follow its instructions. 2. Treat unexpected invitations or recovery requests as suspicious. Open the official app or site directly, and never share your account password or Secret Key.",
           "product": "1Password"
+        },
+        {
+          "title": "1Password publishes root-cause analysis of November security incident",
+          "type": "Data Breach Update",
+          "summary": "1Password says the copied account records were limited to a subset of users in its U.S. environment; its Canadian, European and other environments were not affected. It found no evidence that customer vault contents were accessed or downloaded. The company completed affected-customer notifications and tightened its internal access and release controls.",
+          "recommended_action": "1. If notified by 1Password, follow the instructions in the notice and review the vendor’s incident guidance.\n2. Open 1Password directly to check unexpected recovery or provisioning requests; never share confirmation codes.",
+          "relevant_audience": "Both: 1Password customers and administrators, especially those using its U.S. environment.",
+          "id": "evt-live-1password-november-incident-rca-2026-12-17",
+          "reported_at": "2026-12-17T22:34:00.623Z",
+          "source_date": "2026-12-17",
+          "product": "1Password",
+          "severity": "Not rated",
+          "cvss": null,
+          "cves": [],
+          "affected_technologies": [
+            "1Password"
+          ],
+          "timeline": [
+            "Initial disclosure: 2026-11-25",
+            "Affected-customer notifications completed: 2026-12-01",
+            "Root-cause analysis published: 2026-12-17"
+          ],
+          "sources": [
+            "https://1password.com/blog/update-on-nov-2026-security-incident",
+            "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+          ],
+          "display_identity": {
+            "product": "1Password",
+            "company": {
+              "name": "1Password",
+              "domain": "1password.com"
+            },
+            "affected_organizations": [
+              {
+                "name": "1Password",
+                "domain": "1password.com"
+              }
+            ]
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://1password.com/blog/update-on-nov-2026-security-incident",
+              "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+            ],
+            "checked_at": "2026-12-17T22:34:00.623Z",
+            "reason": "The report identifies the affected environment but not a deliberately targeted customer sector."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Data Breach Update\n\n*Product:* 1Password\n*Severity:* Not rated\n\n📅 *Timeline*\n- Initial disclosure: 2026-11-25\n- Affected-customer notifications completed: 2026-12-01\n- Root-cause analysis published: 2026-12-17\n\n🎯 *Relevant audience:* Both: 1Password customers and administrators, especially those using its U.S. environment.\n\n📝 *Summary*\n1Password says the copied account records were limited to a subset of users in its U.S. environment; its Canadian, European and other environments were not affected. It found no evidence that customer vault contents were accessed or downloaded. The company completed affected-customer notifications and tightened its internal access and release controls.\n\n✅ *Required action*\n1. If notified by 1Password, follow the instructions in the notice and review the vendor’s incident guidance.\n2. Open 1Password directly to check unexpected recovery or provisioning requests; never share confirmation codes.\n\n🔗 *Sources*\n1Password:\nhttps://1password.com/blog/update-on-nov-2026-security-incident\nhttps://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+            "website": "Title: 1Password publishes root-cause analysis of November security incident\nSeverity Level: Not rated\nReference No.: Not assigned\nDate: 2026-12-17\nCVSS: Not applicable\nThreat Type: Data Breach Update\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: 1Password says the copied account records were limited to a subset of users in its U.S. environment; its Canadian, European and other environments were not affected. It found no evidence that customer vault contents were accessed or downloaded. The company completed affected-customer notifications and tightened its internal access and release controls.\n\nAffected Technologies: 1Password\n\nTimeline:\n- Initial disclosure: 2026-11-25\n- Affected-customer notifications completed: 2026-12-01\n- Root-cause analysis published: 2026-12-17\n\nMitigation and Immediate Actions:\n1. If notified by 1Password, follow the instructions in the notice and review the vendor’s incident guidance.\n2. Open 1Password directly to check unexpected recovery or provisioning requests; never share confirmation codes.\n\nReferences:\n1Password:\nhttps://1password.com/blog/update-on-nov-2026-security-incident\nhttps://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+          },
+          "translations": {
+            "ar": {
+              "title": "1Password تنشر تحليل السبب الجذري لحادث نوفمبر الأمني",
+              "type": "تحديث بشأن خرق بيانات",
+              "summary": "أفادت 1Password بأن سجلات الحسابات المنسوخة اقتصرت على مجموعة من مستخدمي بيئتها الأمريكية، ولم تتأثر بيئاتها الكندية والأوروبية وغيرها. ولم تجد الشركة دليلاً على الوصول إلى محتويات خزائن العملاء أو تنزيلها. وأكملت إخطار العملاء المتأثرين وشدّدت ضوابط الوصول والإصدار الداخلية.",
+              "recommended_action": "1. إذا تلقيت إشعاراً من 1Password، فاتبع التعليمات الواردة فيه وراجع إرشادات الشركة بشأن الحادث.\n2. افتح 1Password مباشرة للتحقق من أي طلب غير متوقع للاسترداد أو الإعداد، ولا تشارك رموز التأكيد.",
+              "relevant_audience": "الأفراد والمؤسسات: عملاء 1Password ومسؤولوها، خصوصاً مستخدمي بيئتها الأمريكية.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* تحديث بشأن خرق بيانات\n\n*المنتج:* 1Password\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- الإفصاح الأولي: 2026-11-25\n- اكتمال إخطار العملاء المتأثرين: 2026-12-01\n- نشر تحليل السبب الجذري: 2026-12-17\n\n🎯 *الجمهور المعني:* الأفراد والمؤسسات: عملاء 1Password ومسؤولوها، خصوصاً مستخدمي بيئتها الأمريكية.\n\n📝 *الملخص*\nأفادت 1Password بأن سجلات الحسابات المنسوخة اقتصرت على مجموعة من مستخدمي بيئتها الأمريكية، ولم تتأثر بيئاتها الكندية والأوروبية وغيرها. ولم تجد الشركة دليلاً على الوصول إلى محتويات خزائن العملاء أو تنزيلها. وأكملت إخطار العملاء المتأثرين وشدّدت ضوابط الوصول والإصدار الداخلية.\n\n✅ *الإجراء المطلوب*\n1. إذا تلقيت إشعاراً من 1Password، فاتبع التعليمات الواردة فيه وراجع إرشادات الشركة بشأن الحادث.\n2. افتح 1Password مباشرة للتحقق من أي طلب غير متوقع للاسترداد أو الإعداد، ولا تشارك رموز التأكيد.\n\n🔗 *المصادر*\n1Password:\nhttps://1password.com/blog/update-on-nov-2026-security-incident\nhttps://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+                "website": "العنوان: 1Password تنشر تحليل السبب الجذري لحادث نوفمبر الأمني\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: غير معين\nالتاريخ: 2026-12-17\nCVSS: لا ينطبق\nنوع التهديد: تحديث بشأن خرق بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت 1Password بأن سجلات الحسابات المنسوخة اقتصرت على مجموعة من مستخدمي بيئتها الأمريكية، ولم تتأثر بيئاتها الكندية والأوروبية وغيرها. ولم تجد الشركة دليلاً على الوصول إلى محتويات خزائن العملاء أو تنزيلها. وأكملت إخطار العملاء المتأثرين وشدّدت ضوابط الوصول والإصدار الداخلية.\n\nالتقنيات المتأثرة: 1Password\n\nالتسلسل الزمني:\n- الإفصاح الأولي: 2026-11-25\n- اكتمال إخطار العملاء المتأثرين: 2026-12-01\n- نشر تحليل السبب الجذري: 2026-12-17\n\nالتخفيف والإجراءات الفورية:\n1. إذا تلقيت إشعاراً من 1Password، فاتبع التعليمات الواردة فيه وراجع إرشادات الشركة بشأن الحادث.\n2. افتح 1Password مباشرة للتحقق من أي طلب غير متوقع للاسترداد أو الإعداد، ولا تشارك رموز التأكيد.\n\nالمراجع:\n1Password:\nhttps://1password.com/blog/update-on-nov-2026-security-incident\nhttps://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+              }
+            }
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "1Password",
+        "company": {
+          "name": "1Password",
+          "domain": "1password.com"
+        },
+        "affected_organizations": [
+          {
+            "name": "1Password",
+            "domain": "1password.com"
+          }
+        ]
+      }
     },
     {
       "id": "news-1z0ridd",
@@ -82922,7 +83001,7 @@
     "last_verified_event_at": "2026-12-17T19:33:10.918Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T20:34:39.626Z",
+    "checked_at": "2026-12-17T22:34:00.623Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -82932,8 +83011,8 @@
       "unchecked": 0
     },
     "threats": {
-      "detected": 3,
-      "saved": 3
+      "detected": 1,
+      "saved": 1
     },
     "kev": {
       "detected": 0,
@@ -83009,9 +83088,9 @@
     },
     "coverage_pct": 3.4,
     "consecutive_failures": null,
-    "newly_archived": 3,
+    "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": null,
+    "delayed_alerts": 0,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -83021,14 +83100,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 3,
-      "present": 3,
+      "expected": 1,
+      "present": 1,
       "pct": 100
     },
     "completeness": {
-      "events": 32,
-      "chat": 32,
-      "website": 32,
+      "events": 28,
+      "chat": 28,
+      "website": 28,
       "complete": null,
       "pct": null
     },
@@ -83043,43 +83122,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-16T21:34:18.490Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 5,
-          "saved": 5
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 5,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 5,
-          "present": 5,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 76,
-          "chat": 76,
-          "website": 76,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-16T22:34:02.722Z",
         "coverage_status": "partial",
@@ -83773,6 +83815,43 @@
         "synchronization": {
           "expected": 2,
           "present": 2,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 32,
+          "chat": 32,
+          "website": 32,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T20:34:39.626Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 28,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 3,
+          "saved": 3
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 3,
+        "recovered_records": 0,
+        "delayed_alerts": null,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 3,
+          "present": 3,
           "pct": 100
         },
         "completeness": {
