@@ -1,0 +1,90 @@
+name: Recover one missed notification
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/relay-recovery-154269.yml]
+permissions: {}
+jobs:
+  relay:
+    if: github.repository == 'abulfateh/cyber-alerts-feed' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      RELAY_TOKEN: ${{ secrets.CLOUDFLARE_PUSH_RELAY }}
+    steps:
+      - name: Relay one existing event with duplicate protection
+        shell: bash
+        run: |
+          node --input-type=module <<'NODE'
+          const token=process.env.RELAY_TOKEN;
+          if(!/^[A-Za-z0-9_-]{43}$/.test(token??''))throw Error('Missing relay configuration');
+          const revision='3cb99a2c320a030b42a8835cc25d5a7330069ad2';
+          const res=await fetch('https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/'+revision+'/alerts.json',{redirect:'error',signal:AbortSignal.timeout(15000)});
+          if(!res.ok)throw Error('Feed unavailable');
+          const feed=await res.json();
+          if(feed.test_mode!==false||feed.schema_version!==1||feed.import_mode!=='historical_silent')throw Error('Unexpected feed');
+          const list=x=>Array.isArray(x)?x:[];
+          const seen=new Set(), queue=[], now=Date.now();
+          const grades=new Set(['default','non_default_required','usually_internal','usually_internet_facing','unknown','trending','normal','low','public_poc','not_observed','confirmed_in_the_wild','demonstrated_not_confirmed_in_the_wild']);
+          const fresh=t=>Number.isFinite(t)&&t>=now-55*60000&&t<=now+60000;
+          function archiveSeverityBands(value){
+           if(!value||/^(?:not (?:rated|disclosed|applicable|assigned|published|stated|available)|unknown|unrated|undetermined|none|n\/a)\b/i.test(value))return ['unrated'];
+           const parts=value.replace(/\([^)]*\)/g,' ');
+           const out=[...parts.matchAll(/(?:^|[:;|,]|\b(?:and|or|rated|for individual CVE)\b)\s*(?:up to\s+)?(?:highly\s+)?(critical|high|important|medium|moderate|low|informational|sev-1)(?![\w-])/gi)].map(m=>m[1].toLowerCase());
+           return out.length?[...new Set(out)]:['other'];
+          }
+          function scopedBands(part,event,ids,fallback){
+           const id=part.cve, ratings=Array.isArray(event.cve_assessments)?event.cve_assessments:[];
+           const rating=id&&ratings.find(v=>v.cve===id);
+           const named=part.severity||rating?.severity;
+           if(typeof named==='string'&&named.trim())return archiveSeverityBands(named);
+           if(ids.length<=1)return fallback;
+           if(!id)return [];
+           const line=String(event.formats?.chat||'').split('\n').find(s=>/^\*?CVSS:\*?/i.test(s))||'';
+           const pairs=[...line.matchAll(/\b(CVE-\d{4}-\d{4,})\s*[-–—:]\s*(?:CVSS\s*(?:v?\d\.\d)?\s*:\s*)?(\d+(?:\.\d+)?)\b/gi)];
+           const hit=pairs.find(m=>m[1].toUpperCase()===id);
+           const score=part.cvss_score??rating?.cvss_score??(hit?Number(hit[2]):NaN);
+           if(Number.isFinite(score)&&score>=0&&score<=10)return [score>=9?'critical':score>=7?'high':score>=4?'medium':score>0?'low':'unrated'];
+           return [];
+          }
+          function scopedParts(parts,ids,event,base){
+           if(parts.length)return parts;
+           if(ids.length<=1)return [base];
+           const line=String(event.formats?.chat||'').split('\n').find(s=>/^\*?CVSS:\*?/i.test(s))||'';
+           const single=line.match(/^\*?CVSS:\*?\s*(\d+(?:\.\d+)?)\s*\((CVE-\d{4}-\d{4,})\)\s*$/i);
+           return ids.map(cve=>({...base,cve,severity:null,cvss_score:single&&single[2]===cve?Number(single[1]):null}));
+          }
+          function scopeFor(row,e){
+            const a=e.assessment||{}, last=e===row.events.at(-1)?row:{};
+            const components=list(a.affected_components??last.affected_components).filter(x=>x&&typeof x==='object');
+            const listed=new Set(list(e.kev).filter(k=>k.status==='listed').map(k=>k.cve));
+            const ids=list(e.cves).length?e.cves:list(row.cves);
+            const fallback=archiveSeverityBands(e.severity||row.severity);
+            return scopedParts(components,ids,e,{...last,...a}).slice(0,30).map(x=>{
+              const out={bands:scopedBands(x,e,ids,fallback)};
+              if(typeof x.cve==='string')out.cve=x.cve.slice(0,32);
+              if(typeof x.vendor==='string')out.vendor=x.vendor.slice(0,100);
+              out.vendor_candidates=list(x.vendor_candidates).filter(y=>typeof y==='string').slice(0,12).map(y=>y.slice(0,100));
+              for(const k of ['configuration_required','typical_exposure','social_trend','exploitability_status','public_exploit_status']){
+                out[k]=grades.has(x[k])?x[k]:x[k]==='public_usable_confirmed'?'public_poc':'unknown';
+              }
+              if(x.exploitability_status==='confirmed_exploitation'||listed.has(x.cve)||(!x.cve&&!components.length&&listed.size&&list(e.cves??row.cves).some(id=>listed.has(id))))out.exploitability_status='confirmed_in_the_wild';
+              return out;
+            });
+          }
+          
+          const row=feed.items.find(r=>r.id==='cve-2026-154269'&&r.type==='vulnerability');
+          const e=row.events.find(x=>x.id==='evt-live-cve-2026-154269-kev-added-2026-12-17');
+          if(!e.kev.some(k=>k.cve==='CVE-2026-154269'&&k.status==='listed'))throw Error('No matching KEV');
+          const retryEvent={id:e.id,recordId:row.id,recordType:row.type,revision,t:Date.parse(e.reported_at),title:e.title.trim().slice(0,120),scope:scopeFor(row,e)};
+          const body=JSON.stringify({events:[],retryEvent});
+          for(let attempt=1;attempt<=3;attempt++){
+           const receipt=await fetch('https://cyber-alerts-push.ahmed-abulfateh.workers.dev/api/relay',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body,redirect:'error',signal:AbortSignal.timeout(24000)});
+           if(receipt.status===503&&attempt<3){await new Promise(resolve=>setTimeout(resolve,4000));continue}
+           if(!receipt.ok)throw Error('HTTP '+receipt.status);
+           const result=await receipt.json();
+           console.log('Provider response:',Number(result.provider)||0,'Accepted:',Number(result.sent)||0);
+           if(result.sent!==1)throw Error('Single notification was not accepted');
+           break;
+          }
+          NODE
