@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-17T07:32:39.760Z",
+    "last_included_at": "2026-12-17T09:33:39.207Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 1878,
-    "vulnerability": 488,
-    "news": 1390,
-    "updates": 2088
+    "records": 1879,
+    "vulnerability": 491,
+    "news": 1388,
+    "updates": 2089
   },
   "items": [
     {
@@ -56950,7 +56950,7 @@
     },
     {
       "id": "news-1vysgj2",
-      "type": "news",
+      "type": "vulnerability",
       "title": "PHP runtime — Patch Advance Notice",
       "product": "PHP runtime",
       "cves": [],
@@ -74595,7 +74595,7 @@
     },
     {
       "id": "news-15rnml2",
-      "type": "news",
+      "type": "vulnerability",
       "title": "FortiOS, FortiManager, FortiAnalyzer, FortiMail and FortiAuthenticator — Urgent advance security-release advisory",
       "product": "FortiOS, FortiManager, FortiAnalyzer, FortiMail and FortiAuthenticator",
       "cves": [],
@@ -81498,6 +81498,73 @@
           }
         }
       ]
+    },
+    {
+      "id": "vuln-live-php-critical-release-2026-12-17",
+      "type": "vulnerability",
+      "title": "PHP schedules security releases for 17 December, with fixes rated Critical",
+      "product": "PHP runtime",
+      "cves": [],
+      "severity": "Critical",
+      "display_identity": {
+        "product": "PHP runtime",
+        "company": {
+          "name": "PHP",
+          "domain": "php.net"
+        },
+        "affected_organizations": []
+      },
+      "first_reported_at": "2026-12-17T09:33:39.207Z",
+      "updated_at": "2026-12-17T09:33:39.207Z",
+      "events": [
+        {
+          "id": "evt-live-php-announce-520-advance-2026-12-17",
+          "title": "PHP schedules security releases for 17 December, with fixes rated Critical",
+          "type": "Patch Advance Notice",
+          "summary": "The PHP Security Team scheduled security releases covering all supported PHP branches for 2026-12-17 at 14:00–14:30 UTC (17:00–17:30 Bahrain). Critical is the highest rating announced, and the Critical issues require non-default configurations or uncommon setups. The notice did not disclose CVEs, exact affected or fixed versions, or confirmed exploitation.",
+          "recommended_action": "1. Inventory supported PHP deployments and arrange a maintenance window.\n2. Check the official PHP release details once available, then apply the applicable vendor-confirmed security updates promptly.",
+          "relevant_audience": "Administrators and hosting providers responsible for PHP deployments",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Patch Advance Notice\n\n*Product:* PHP runtime\n*Severity:* Critical (highest vendor rating)\n*CVE:* Not yet disclosed\n\n📅 *Timeline*\n- Official advance notice: 2026-12-16 18:54:57 UTC\n- Scheduled release: 2026-12-17 14:00–14:30 UTC (17:00–17:30 Bahrain)\n- Report recorded: 2026-12-17 09:33 UTC\n\n🎯 *Relevant audience:* Administrators and hosting providers responsible for PHP deployments\n\n📝 *Summary*\nThe PHP Security Team scheduled security releases covering all supported PHP branches for 2026-12-17 at 14:00–14:30 UTC (17:00–17:30 Bahrain). Critical is the highest rating announced, and the Critical issues require non-default configurations or uncommon setups. The notice did not disclose CVEs, exact affected or fixed versions, or confirmed exploitation.\n\n✅ *Required action*\n1. Inventory supported PHP deployments and arrange a maintenance window.\n2. Check the official PHP release details once available, then apply the applicable vendor-confirmed security updates promptly.\n\n🔗 *Sources*\nhttps://news-web.php.net/php.announce/520\nhttps://www.php.net/archive/2026.php",
+            "website": "Title: PHP schedules security releases for 17 December, with fixes rated Critical\nSeverity Level: Critical (highest vendor rating)\nReference No.: Not assigned\nDate: 2026-12-16\nCVSS: Not disclosed\nThreat Type: Patch Advance Notice\nTLP: CLEAR\nCVE: Not yet disclosed\n\nOverview: The PHP Security Team scheduled security releases covering all supported PHP branches for 2026-12-17 at 14:00–14:30 UTC (17:00–17:30 Bahrain). Critical is the highest rating announced, and the Critical issues require non-default configurations or uncommon setups. The notice did not disclose CVEs, exact affected or fixed versions, or confirmed exploitation.\n\nAffected Technologies: Supported PHP branches; exact affected versions not disclosed\nImpacted Sectors: Not specified\n\nMitigation and Immediate Actions:\n1. Inventory supported PHP deployments and arrange a maintenance window.\n2. Check the official PHP release details once available, then apply the applicable vendor-confirmed security updates promptly.\n\nReferences:\nhttps://news-web.php.net/php.announce/520\nhttps://www.php.net/archive/2026.php"
+          },
+          "reported_at": "2026-12-17T09:33:39.207Z",
+          "source_date": "2026-12-16",
+          "sources": [
+            "https://news-web.php.net/php.announce/520",
+            "https://www.php.net/archive/2026.php"
+          ],
+          "display_identity": {
+            "product": "PHP runtime",
+            "company": {
+              "name": "PHP",
+              "domain": "php.net"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Supported PHP branches"
+          ],
+          "timeline": [
+            "Official advance notice: 2026-12-16 18:54:57 UTC",
+            "Scheduled release: 2026-12-17 14:00–14:30 UTC (17:00–17:30 Bahrain)",
+            "Report recorded: 2026-12-17 09:33 UTC"
+          ],
+          "translations": {
+            "ar": {
+              "title": "يحدد فريق PHP موعد إصدارات أمنية في 17 ديسمبر تتضمن إصلاحات حرجة",
+              "type": "إشعار مسبق بتحديث أمني (Patch Advance Notice)",
+              "summary": "حدد فريق أمن PHP موعد إصدارات أمنية تشمل جميع فروع PHP المدعومة في 2026-12-17 من 14:00 إلى 14:30 UTC (17:00 إلى 17:30 بتوقيت البحرين). والحرجة (Critical) أعلى درجة خطورة معلنة؛ وتتطلب المشكلات المصنفة حرجة إعدادات غير افتراضية أو بيئات تشغيل غير شائعة. ولم يفصح الإشعار عن معرّفات CVE أو أرقام الإصدارات المتأثرة أو المصححة على وجه التحديد، ولم يؤكد وقوع استغلال فعلي.",
+              "recommended_action": "1. احصر بيئات PHP المدعومة وحدد نافذة صيانة.\n2. راجع تفاصيل إصدار PHP الرسمية عند نشرها، ثم طبّق سريعاً التحديثات الأمنية المناسبة التي يؤكدها المورّد.",
+              "relevant_audience": "مسؤولو الأنظمة ومقدمو الاستضافة المسؤولون عن بيئات PHP",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إشعار مسبق بتحديث أمني (Patch Advance Notice)\n\n*المنتج:* بيئة تشغيل PHP\n*الخطورة:* حرجة (أعلى تصنيف للمورّد)\n*CVE:* لم يُعلن بعد\n\n📅 *التسلسل الزمني*\n- الإشعار الرسمي المسبق: 2026-12-16 18:54:57 UTC\n- موعد الإصدار المعلن: 2026-12-17 من 14:00 إلى 14:30 UTC (17:00 إلى 17:30 بتوقيت البحرين)\n- توثيق التقرير: 2026-12-17 09:33 UTC\n\n🎯 *الجمهور المعني:* مسؤولو الأنظمة ومقدمو الاستضافة المسؤولون عن بيئات PHP\n\n📝 *الملخص*\nحدد فريق أمن PHP موعد إصدارات أمنية تشمل جميع فروع PHP المدعومة في 2026-12-17 من 14:00 إلى 14:30 UTC (17:00 إلى 17:30 بتوقيت البحرين). والحرجة (Critical) أعلى درجة خطورة معلنة؛ وتتطلب المشكلات المصنفة حرجة إعدادات غير افتراضية أو بيئات تشغيل غير شائعة. ولم يفصح الإشعار عن معرّفات CVE أو أرقام الإصدارات المتأثرة أو المصححة على وجه التحديد، ولم يؤكد وقوع استغلال فعلي.\n\n✅ *الإجراء المطلوب*\n1. احصر بيئات PHP المدعومة وحدد نافذة صيانة.\n2. راجع تفاصيل إصدار PHP الرسمية عند نشرها، ثم طبّق سريعاً التحديثات الأمنية المناسبة التي يؤكدها المورّد.\n\n🔗 *المصادر*\nhttps://news-web.php.net/php.announce/520\nhttps://www.php.net/archive/2026.php",
+                "website": "العنوان: يحدد فريق PHP موعد إصدارات أمنية في 17 ديسمبر تتضمن إصلاحات حرجة\nمستوى الخطورة: حرجة (أعلى تصنيف للمورّد)\nالرقم المرجعي: لم يُخصّص\nالتاريخ: 2026-12-16\nCVSS: لم يُعلن\nنوع التهديد: إشعار مسبق بتحديث أمني (Patch Advance Notice)\nTLP: CLEAR\nCVE: لم يُعلن بعد\n\nنظرة عامة: حدد فريق أمن PHP موعد إصدارات أمنية تشمل جميع فروع PHP المدعومة في 2026-12-17 من 14:00 إلى 14:30 UTC (17:00 إلى 17:30 بتوقيت البحرين). والحرجة (Critical) أعلى درجة خطورة معلنة؛ وتتطلب المشكلات المصنفة حرجة إعدادات غير افتراضية أو بيئات تشغيل غير شائعة. ولم يفصح الإشعار عن معرّفات CVE أو أرقام الإصدارات المتأثرة أو المصححة على وجه التحديد، ولم يؤكد وقوع استغلال فعلي.\n\nالتقنيات المتأثرة: فروع PHP المدعومة؛ لم يُعلن عن الإصدارات المتأثرة على وجه التحديد\nالقطاعات المتأثرة: غير محددة\n\nإجراءات التخفيف والإجراءات الفورية:\n1. احصر بيئات PHP المدعومة وحدد نافذة صيانة.\n2. راجع تفاصيل إصدار PHP الرسمية عند نشرها، ثم طبّق سريعاً التحديثات الأمنية المناسبة التي يؤكدها المورّد.\n\nالمراجع:\nhttps://news-web.php.net/php.announce/520\nhttps://www.php.net/archive/2026.php"
+              }
+            }
+          }
+        }
+      ]
     }
   ],
   "enrichment": {
@@ -81513,13 +81580,13 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T07:32:39.760Z",
+    "checked_at": "2026-12-17T09:33:39.207Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
-      "planned": 26,
+      "planned": 29,
       "checked": 8,
-      "unavailable": 18,
+      "unavailable": 21,
       "unchecked": 0
     },
     "threats": {
@@ -81542,9 +81609,9 @@
         "consecutive_failures": null
       },
       "vendors": {
-        "planned": 5,
+        "planned": 8,
         "checked": 2,
-        "unavailable": 3,
+        "unavailable": 6,
         "unchecked": 0,
         "status": "partial",
         "consecutive_failures": null
@@ -81598,11 +81665,11 @@
         "consecutive_failures": 0
       }
     },
-    "coverage_pct": 30.8,
+    "coverage_pct": 27.6,
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": 1,
+    "delayed_alerts": 0,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -81617,9 +81684,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 69,
-      "chat": 69,
-      "website": 69,
+      "events": 58,
+      "chat": 58,
+      "website": 58,
       "complete": null,
       "pct": null
     },
@@ -81628,86 +81695,12 @@
       "window_start": "2026-12-15T00:33:28.282Z",
       "window_end": "2026-12-17T00:33:28.282Z",
       "last_completed_at": null,
-      "missed_found": 2,
-      "missed_saved": 2,
+      "missed_found": 3,
+      "missed_saved": 3,
       "kev_missing": 0,
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-16T07:33:43.377Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 5,
-          "saved": 5
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 5,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 5,
-          "present": 5,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 47,
-          "chat": 47,
-          "website": 47,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-16T08:35:25.000Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 7,
-          "saved": 7
-        },
-        "kev": {
-          "detected": 2,
-          "saved": 2
-        },
-        "newly_archived": 7,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 7,
-          "present": 7,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 53,
-          "chat": 53,
-          "website": 53,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-16T09:34:35.000Z",
         "coverage_status": "partial",
@@ -82469,6 +82462,43 @@
         "newly_archived": 1,
         "recovered_records": 0,
         "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 69,
+          "chat": 69,
+          "website": 69,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T07:32:39.760Z",
+        "coverage_status": "partial",
+        "coverage_pct": 30.8,
+        "sources": {
+          "planned": 26,
+          "checked": 8,
+          "unavailable": 18,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 1,
         "pending_records": 0,
         "pending_over_24h": 0,
         "consecutive_failures": null,
