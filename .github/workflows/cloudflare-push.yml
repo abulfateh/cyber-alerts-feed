@@ -45,26 +45,56 @@ jobs:
           const old=new Set(oldFile.items.flatMap(r=>list(r.events).map(e=>e.id)));
           const seen=new Set(), queue=[], now=Date.now();
           const grades=new Set(['default','non_default_required','usually_internal','usually_internet_facing','unknown','trending','normal','low','public_poc','not_observed','confirmed_in_the_wild','demonstrated_not_confirmed_in_the_wild']);
+          const prior=new Map(oldFile.items.map(row=>[row.id,row]));
+          const changedAt=Date.parse(event.head_commit?.timestamp);
+          const fresh=t=>Number.isFinite(t)&&t>=now-55*60000&&t<=now+60000;
+          function scopeFor(row,e){
+            const a=e.assessment||{}, last=e===row.events.at(-1)?row:{};
+            const components=list(a.affected_components??last.affected_components).filter(x=>x&&typeof x==='object');
+            const listed=new Set(list(e.kev).filter(k=>k.status==='listed').map(k=>k.cve));
+            return (components.length?components:[{...last,...a}]).slice(0,30).map(x=>{
+              const out={};
+              if(typeof x.vendor==='string')out.vendor=x.vendor.slice(0,100);
+              out.vendor_candidates=list(x.vendor_candidates).filter(y=>typeof y==='string').slice(0,12).map(y=>y.slice(0,100));
+              for(const k of ['configuration_required','typical_exposure','social_trend','exploitability_status','public_exploit_status']){
+                out[k]=grades.has(x[k])?x[k]:x[k]==='public_usable_confirmed'?'public_poc':'unknown';
+              }
+              if(x.exploitability_status==='confirmed_exploitation'||listed.has(x.cve)||(!components.length&&listed.size&&list(e.cves??row.cves).some(id=>listed.has(id))))out.exploitability_status='confirmed_in_the_wild';
+              return out;
+            });
+          }
+          function classification(row,e,scope){
+            return JSON.stringify([scope,e.severity??row.severity,e.cve_assessments,e.targeting,
+              e.target_audience,e.relevant_audience,e.audience]);
+          }
           for(const row of newFile.items){
             if(!['news','vulnerability'].includes(row.type)||!/^[A-Za-z0-9-]{1,120}$/.test(row.id??''))continue;
             for(const e of list(row.events)){
               const t=Date.parse(e.reported_at);
-              if(old.has(e.id)||seen.has(e.id)||!/^evt-live-[A-Za-z0-9-]{1,150}$/.test(e.id??'')||!Number.isFinite(t)||t<now-55*60000||t>now+60000||typeof e.title!=='string'||!e.title.trim())continue;
+              if(seen.has(e.id)||!/^evt-live-[A-Za-z0-9-]{1,150}$/.test(e.id??'')||!Number.isFinite(t)||typeof e.title!=='string'||!e.title.trim())continue;
+              const item={id:e.id,recordId:row.id,recordType:row.type,t,title:e.title.trim().slice(0,120)};
+              if(old.has(e.id)){
+                // Compare only the latest live event. Never replay an archive or an older revision.
+                if(row.type!=='vulnerability'||e!==row.events.at(-1)||!fresh(changedAt)||t>changedAt+60000)continue;
+                const prev=prior.get(row.id),before=list(prev?.events).at(-1);
+                if(prev?.type!==row.type||before?.id!==e.id||before.reported_at!==e.reported_at)continue;
+                const oldScope=scopeFor(prev,before);
+                item.scope=scopeFor(row,e);
+                if(classification(prev,before,oldScope)===classification(row,e,item.scope))continue;
+                item.correction={before:event.before,after:event.after,oldScope};
+                item.t=changedAt;
+              }else{
+                if(!fresh(t))continue;
+                item.scope=scopeFor(row,e);
+              }
               seen.add(e.id);
-              const a=e.assessment;const components=list(a?.affected_components).filter(x=>x&&typeof x==='object');
-              const scope=(components.length?components:a?[a]:[]).slice(0,30).map(x=>{
-                const out={};if(typeof x.vendor==='string')out.vendor=x.vendor.slice(0,100);
-                out.vendor_candidates=list(x.vendor_candidates).filter(y=>typeof y==='string').slice(0,12).map(y=>y.slice(0,100));
-                for(const k of ['configuration_required','typical_exposure','social_trend','exploitability_status','public_exploit_status'])out[k]=grades.has(x[k])?x[k]:x[k]==='public_usable_confirmed'?'public_poc':'unknown';
-                return out;
-              });
-              queue.push({id:e.id,recordId:row.id,recordType:row.type,t,title:e.title.trim().slice(0,120),scope});
+              queue.push(item);
             }
           }
           queue.sort((a,b)=>a.t-b.t);
           const batchSize=20;
           let failures=0;
-          console.log(queue.length+' new eligible events to check.');
+          console.log(queue.length+' eligible events (including corrections) to check.');
           batches: for(let start=0;start<queue.length;start+=batchSize){
             console.log('Processing batch '+(start/batchSize+1)+' of '+Math.ceil(queue.length/batchSize));
             for(const e of queue.slice(start,start+batchSize)){
