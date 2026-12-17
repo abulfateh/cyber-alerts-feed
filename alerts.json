@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-17T09:33:39.207Z",
+    "last_included_at": "2026-12-17T10:33:25.117Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,128 @@
     }
   },
   "counts": {
-    "records": 1879,
-    "vulnerability": 491,
+    "records": 1880,
+    "vulnerability": 492,
     "news": 1388,
-    "updates": 2089
+    "updates": 2090
   },
   "items": [
+    {
+      "id": "vuln-live-cisco-asaftd-ssl-vpn-2026-12-16",
+      "type": "vulnerability",
+      "title": "Cisco patches four SSL VPN vulnerabilities in Secure Firewall ASA and FTD",
+      "product": "Cisco Secure Firewall ASA and FTD, Cisco Secure Access",
+      "cves": [
+        "CVE-2026-131525",
+        "CVE-2026-131526",
+        "CVE-2026-131527",
+        "CVE-2026-131529"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-17T10:33:25.117Z",
+      "updated_at": "2026-12-17T10:33:25.117Z",
+      "vendor": "Cisco",
+      "exploitability_status": "unknown",
+      "exploitability_evidence": "Cisco PSIRT reports it is not aware of malicious use for these four vulnerabilities.",
+      "configuration_required": "non_default_required",
+      "configuration_required_evidence": "Cisco limits the affected scope to specified remote-access SSL VPN configurations.",
+      "typical_exposure": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "display_identity": {
+        "product": "Cisco Secure Firewall ASA and FTD, Cisco Secure Access",
+        "company": {
+          "name": "Cisco",
+          "domain": "cisco.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-cisco-asaftd-ssl-vpn-2026-12-16",
+          "title": "Cisco patches four SSL VPN vulnerabilities in Secure Firewall ASA and FTD",
+          "type": "Vulnerability Alert",
+          "summary": "Cisco published fixes for four vulnerabilities affecting certain remote-access SSL VPN configurations. The highest-rated issue (CVE-2026-131525, High, CVSS 7.4) can allow unauthorized VPN access. Cisco reports no known malicious use of these four issues and no workaround. They are distinct from CVE-2026-131524, already tracked separately. Cisco has already fixed the cloud-based Secure Access service.",
+          "recommended_action": "1. Use Cisco’s Fixed Software table to identify and install the appropriate update for affected ASA or FTD releases.\n2. Cisco says no customer action is required for the cloud-based Secure Access service.",
+          "relevant_audience": "Organizations operating Cisco Secure Firewall ASA or FTD with remote-access SSL VPN; firewall administrators and response teams",
+          "reported_at": "2026-12-17T10:33:25.117Z",
+          "source_date": "2026-12-16",
+          "sources": [
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+          ],
+          "product": "Cisco Secure Firewall ASA and FTD, Cisco Secure Access",
+          "cves": [
+            "CVE-2026-131525",
+            "CVE-2026-131526",
+            "CVE-2026-131527",
+            "CVE-2026-131529"
+          ],
+          "severity": "High",
+          "cvss_score": 7.4,
+          "display_identity": {
+            "product": "Cisco Secure Firewall ASA and FTD, Cisco Secure Access",
+            "company": {
+              "name": "Cisco",
+              "domain": "cisco.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Cisco Secure Firewall ASA Software",
+            "Cisco Secure Firewall FTD Software",
+            "Cisco Secure Access"
+          ],
+          "impacted_sectors": [],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+            ],
+            "checked_at": "2026-12-17T10:33:25.117Z",
+            "reason": "Cisco PSIRT does not identify a targeted sector for these four vulnerabilities."
+          },
+          "timeline": [
+            "Original disclosure: 2026-12-16 16:00 UTC",
+            "Report recorded: 2026-12-17 10:33 UTC"
+          ],
+          "assessment": {
+            "vendor": "Cisco",
+            "product": "Cisco Secure Firewall ASA and FTD, Cisco Secure Access",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "Cisco PSIRT reports it is not aware of malicious use for these four vulnerabilities.",
+            "configuration_required": "non_default_required",
+            "configuration_required_evidence": "Cisco limits the affected scope to specified remote-access SSL VPN configurations.",
+            "typical_exposure": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Cisco Secure Firewall ASA and FTD, Cisco Secure Access\n*Severity:* High (highest Cisco rating)\n*CVSS:* 7.4 (CVE-2026-131525)\n*CVE:* CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529\n*Affected component / scope:* Remote-access SSL VPN in specified configurations\n\n📅 *Timeline*\n- Original disclosure: 2026-12-16 16:00 UTC\n- Report recorded: 2026-12-17 10:33 UTC\n\n🎯 *Relevant audience:* Organizations operating Cisco Secure Firewall ASA or FTD with remote-access SSL VPN; firewall administrators and response teams\n\n📝 *Summary*\nCisco published fixes for four vulnerabilities affecting certain remote-access SSL VPN configurations. The highest-rated issue (CVE-2026-131525, High, CVSS 7.4) can allow unauthorized VPN access. Cisco reports no known malicious use of these four issues and no workaround. They are distinct from CVE-2026-131524, already tracked separately. Cisco has already fixed the cloud-based Secure Access service.\n\n✅ *Required action*\n1. Use Cisco’s Fixed Software table to identify and install the appropriate update for affected ASA or FTD releases.\n2. Cisco says no customer action is required for the cloud-based Secure Access service.\n\n🔗 *Sources*\nCisco PSIRT:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x",
+            "website": "Title: Cisco patches four SSL VPN vulnerabilities in Secure Firewall ASA and FTD\nSeverity Level: High (highest Cisco rating)\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.4\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529\n\nOverview: Cisco published fixes for four vulnerabilities affecting certain remote-access SSL VPN configurations. The highest-rated issue (CVE-2026-131525, High, CVSS 7.4) can allow unauthorized VPN access. Cisco reports no known malicious use of these four issues and no workaround. They are distinct from CVE-2026-131524, already tracked separately. Cisco has already fixed the cloud-based Secure Access service.\nAffected Technologies: Cisco Secure Firewall ASA and FTD, Cisco Secure Access; see Cisco’s table for affected and fixed releases.\n\nTimeline:\n- Original disclosure: 2026-12-16 16:00 UTC\n- Report recorded: 2026-12-17 10:33 UTC\n\nMitigation and Immediate Actions:\n1. Use Cisco’s Fixed Software table to identify and install the appropriate update for affected ASA or FTD releases.\n2. Cisco says no customer action is required for the cloud-based Secure Access service.\n\nReferences:\nCisco PSIRT (7.4: CVE-2026-131525):\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+          },
+          "translations": {
+            "ar": {
+              "title": "Cisco تصلح أربع ثغرات في SSL VPN في Secure Firewall ASA وFTD",
+              "type": "تنبيه بشأن ثغرة",
+              "summary": "نشرت Cisco إصلاحات لأربع ثغرات تؤثر في بعض إعدادات SSL VPN للوصول عن بُعد. وقد تتيح الثغرة الأعلى تصنيفاً (CVE-2026-131525، عالية الخطورة، CVSS 7.4) وصولاً غير مصرح به إلى VPN. وتفيد Cisco بأنها لا تعلم بوجود استغلال ضار لهذه الثغرات الأربع ولا يوجد حل بديل. وهي منفصلة عن الثغرة CVE-2026-131524 التي يجري تتبعها بشكل مستقل. وأصلحت Cisco بالفعل خدمة Secure Access السحابية.",
+              "recommended_action": "1. استخدم جدول البرمجيات المصححة (Fixed Software) لدى Cisco لتحديد التحديث المناسب لإصدارات ASA أو FTD المتأثرة وتثبيته.\n2. تفيد Cisco بأنه لا يلزم العملاء اتخاذ إجراء بشأن خدمة Secure Access السحابية.",
+              "relevant_audience": "المؤسسات التي تستخدم Cisco Secure Firewall ASA أو FTD مع SSL VPN للوصول عن بُعد، ومسؤولو جدران الحماية وفرق الاستجابة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه بشأن ثغرة\n\n*المنتج:* Cisco Secure Firewall ASA and FTD, Cisco Secure Access\n*الخطورة:* عالية (أعلى تصنيف لدى Cisco)\n*CVSS:* 7.4 (CVE-2026-131525)\n*CVE:* CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529\n*المكوّن المتأثر / النطاق:* SSL VPN للوصول عن بُعد في إعدادات محددة\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-16 16:00 UTC\n- سُجّل التقرير: 2026-12-17 10:33 UTC\n\n🎯 *الفئة المعنية:* المؤسسات التي تستخدم Cisco Secure Firewall ASA أو FTD مع SSL VPN للوصول عن بُعد، ومسؤولو جدران الحماية وفرق الاستجابة\n\n📝 *الملخص*\nنشرت Cisco إصلاحات لأربع ثغرات تؤثر في بعض إعدادات SSL VPN للوصول عن بُعد. وقد تتيح الثغرة الأعلى تصنيفاً (CVE-2026-131525، عالية الخطورة، CVSS 7.4) وصولاً غير مصرح به إلى VPN. وتفيد Cisco بأنها لا تعلم بوجود استغلال ضار لهذه الثغرات الأربع ولا يوجد حل بديل. وهي منفصلة عن الثغرة CVE-2026-131524 التي يجري تتبعها بشكل مستقل. وأصلحت Cisco بالفعل خدمة Secure Access السحابية.\n\n✅ *الإجراء المطلوب*\n1. استخدم جدول البرمجيات المصححة (Fixed Software) لدى Cisco لتحديد التحديث المناسب لإصدارات ASA أو FTD المتأثرة وتثبيته.\n2. تفيد Cisco بأنه لا يلزم العملاء اتخاذ إجراء بشأن خدمة Secure Access السحابية.\n\n🔗 *المصادر*\nCisco PSIRT:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x",
+                "website": "العنوان: Cisco تصلح أربع ثغرات في SSL VPN في Secure Firewall ASA وFTD\nمستوى الخطورة: عالية (أعلى تصنيف لدى Cisco)\nالرقم المرجعي: بانتظار الإسناد\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 7.4\nنوع التهديد: تنبيه بشأن ثغرة\nTLP: CLEAR\nCVE: CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529\n\nنظرة عامة: نشرت Cisco إصلاحات لأربع ثغرات تؤثر في بعض إعدادات SSL VPN للوصول عن بُعد. وقد تتيح الثغرة الأعلى تصنيفاً (CVE-2026-131525، عالية الخطورة، CVSS 7.4) وصولاً غير مصرح به إلى VPN. وتفيد Cisco بأنها لا تعلم بوجود استغلال ضار لهذه الثغرات الأربع ولا يوجد حل بديل. وهي منفصلة عن الثغرة CVE-2026-131524 التي يجري تتبعها بشكل مستقل. وأصلحت Cisco بالفعل خدمة Secure Access السحابية.\nالتقنيات المتأثرة: Cisco Secure Firewall ASA and FTD, Cisco Secure Access؛ راجع جدول Cisco لمعرفة الإصدارات المتأثرة والمصححة.\n\nالتسلسل الزمني:\n- الإفصاح الأصلي: 2026-12-16 16:00 UTC\n- سُجّل التقرير: 2026-12-17 10:33 UTC\n\nالتخفيف والإجراءات الفورية:\n1. استخدم جدول البرمجيات المصححة (Fixed Software) لدى Cisco لتحديد التحديث المناسب لإصدارات ASA أو FTD المتأثرة وتثبيته.\n2. تفيد Cisco بأنه لا يلزم العملاء اتخاذ إجراء بشأن خدمة Secure Access السحابية.\n\nالمراجع:\nCisco PSIRT (7.4: CVE-2026-131525):\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+              },
+              "evidence": {
+                "exploitability_evidence": "أفاد فريق Cisco PSIRT بأنه لا يعلم بوجود استغلال ضار لهذه الثغرات الأربع.",
+                "configuration_required_evidence": "تحصر Cisco نطاق التأثر في إعدادات محددة لخدمة SSL VPN للوصول عن بُعد."
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "cve-2026-151084",
       "type": "vulnerability",
@@ -81577,17 +81693,17 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-15T15:33:59.067Z"
+    "last_verified_event_at": "2026-12-17T10:33:25.117Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T09:33:39.207Z",
+    "checked_at": "2026-12-17T10:33:25.117Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 29,
-      "checked": 8,
-      "unavailable": 21,
-      "unchecked": 0
+      "checked": 6,
+      "unavailable": 22,
+      "unchecked": 1
     },
     "threats": {
       "detected": 1,
@@ -81600,6 +81716,14 @@
     "pending_records": 0,
     "health_version": 2,
     "source_groups": {
+      "kev": {
+        "planned": 1,
+        "checked": 1,
+        "unavailable": 0,
+        "unchecked": 0,
+        "status": "complete",
+        "consecutive_failures": 0
+      },
       "national_advisories": {
         "planned": 4,
         "checked": 1,
@@ -81610,8 +81734,8 @@
       },
       "vendors": {
         "planned": 8,
-        "checked": 2,
-        "unavailable": 6,
+        "checked": 1,
+        "unavailable": 7,
         "unchecked": 0,
         "status": "partial",
         "consecutive_failures": null
@@ -81626,11 +81750,11 @@
       },
       "security_news": {
         "planned": 3,
-        "checked": 3,
-        "unavailable": 0,
+        "checked": 2,
+        "unavailable": 1,
         "unchecked": 0,
-        "status": "complete",
-        "consecutive_failures": 0
+        "status": "partial",
+        "consecutive_failures": null
       },
       "ransomware_breaches": {
         "planned": 2,
@@ -81651,21 +81775,13 @@
       "social_trends": {
         "planned": 1,
         "checked": 0,
-        "unavailable": 1,
-        "unchecked": 0,
+        "unavailable": 0,
+        "unchecked": 1,
         "status": "failed",
         "consecutive_failures": null
-      },
-      "kev": {
-        "planned": 1,
-        "checked": 1,
-        "unavailable": 0,
-        "unchecked": 0,
-        "status": "complete",
-        "consecutive_failures": 0
       }
     },
-    "coverage_pct": 27.6,
+    "coverage_pct": 20.7,
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
@@ -81684,9 +81800,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 58,
-      "chat": 58,
-      "website": 58,
+      "events": 54,
+      "chat": 54,
+      "website": 54,
       "complete": null,
       "pct": null
     },
@@ -81701,43 +81817,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-16T09:34:35.000Z",
-        "coverage_status": "partial",
-        "coverage_pct": 38.5,
-        "sources": {
-          "planned": 26,
-          "checked": 10,
-          "unavailable": 16,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 5,
-          "saved": 5
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 5,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 5,
-          "present": 5,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 56,
-          "chat": 56,
-          "website": 56,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-16T10:34:20.000Z",
         "coverage_status": "partial",
@@ -82511,6 +82590,43 @@
           "events": 69,
           "chat": 69,
           "website": 69,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T09:33:39.207Z",
+        "coverage_status": "partial",
+        "coverage_pct": 27.6,
+        "sources": {
+          "planned": 29,
+          "checked": 8,
+          "unavailable": 21,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 58,
+          "chat": 58,
+          "website": 58,
           "complete": null,
           "pct": null
         }
