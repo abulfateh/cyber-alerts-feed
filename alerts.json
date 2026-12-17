@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 1875,
-    "vulnerability": 487,
+    "records": 1876,
+    "vulnerability": 488,
     "news": 1388,
-    "updates": 2083
+    "updates": 2084
   },
   "items": [
     {
@@ -81077,6 +81077,95 @@
           }
         }
       ]
+    },
+    {
+      "id": "cve-2026-154224",
+      "type": "vulnerability",
+      "title": "Devolutions discloses passkey authentication risk in Password Manager",
+      "product": "Devolutions Password Manager",
+      "vendor": "Devolutions",
+      "cves": [
+        "CVE-2026-154224"
+      ],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-17T02:32:38.869Z",
+      "updated_at": "2026-12-17T02:32:38.869Z",
+      "display_identity": {
+        "product": "Devolutions Password Manager",
+        "company": "Devolutions",
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-devolutions-cve-2026-154224-2026-12-16",
+          "title": "Devolutions discloses passkey authentication risk in Password Manager",
+          "type": "Vulnerability Alert",
+          "summary": "Devolutions reported that a flaw in its Password Manager browser extensions can disclose a passkey authentication response under certain conditions. The vendor’s CVE record lists browser extension versions through 2026.3.7.11 and the macOS Safari extension before 2027.1.0 as affected. The record does not establish that passkey private keys or vault data were exposed, or that the flaw was exploited in the wild.",
+          "relevant_audience": "Individuals using affected extensions and organizations managing those installations",
+          "recommended_action": "1. Verify installed extension versions. Use 2027.1.0 or later for the macOS Safari extension and confirm the fixed version separately for the other browser extension with Devolutions.\n2. If a fixed version cannot be verified, temporarily disable the affected extension and use an approved alternative sign-in method.",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Devolutions Password Manager\n*Severity:* Not rated\n*CVE:* CVE-2026-154224\n\n📅 *Timeline*\n- Vendor CVE publication: 2026-12-16T16:34:25.172Z\n\n🎯 *Relevant audience:* Individuals using affected extensions and organizations managing those installations\n\n📝 *Summary*\nDevolutions reported that a flaw in its Password Manager browser extensions can disclose a passkey authentication response under certain conditions. The vendor’s CVE record lists browser extension versions through 2026.3.7.11 and the macOS Safari extension before 2027.1.0 as affected. The record does not establish that passkey private keys or vault data were exposed, or that the flaw was exploited in the wild.\n\n✅ *Required action*\n1. Verify installed extension versions. Use 2027.1.0 or later for the macOS Safari extension and confirm the fixed version separately for the other browser extension with Devolutions.\n2. If a fixed version cannot be verified, temporarily disable the affected extension and use an approved alternative sign-in method.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/154xxx/CVE-2026-154224.json\nhttps://devolutions.net/security/advisories/DEVO-2026-0053/",
+            "website": "Title: Devolutions discloses passkey authentication risk in Password Manager\nSeverity Level: Not rated\nReference No.: DEVO-2026-0053\nDate: 2026-12-16\nCVSS: Not rated\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-154224\n\nOverview: Devolutions reported that a flaw in its Password Manager browser extensions can disclose a passkey authentication response under certain conditions. The vendor’s CVE record lists browser extension versions through 2026.3.7.11 and the macOS Safari extension before 2027.1.0 as affected. The record does not establish that passkey private keys or vault data were exposed, or that the flaw was exploited in the wild.\n\nAffected Technologies: Devolutions Password Manager\nImpacted Sectors: No specific sector established\n\nMitigation and Immediate Actions:\n1. Verify installed extension versions. Use 2027.1.0 or later for the macOS Safari extension and confirm the fixed version separately for the other browser extension with Devolutions.\n2. If a fixed version cannot be verified, temporarily disable the affected extension and use an approved alternative sign-in method.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/154xxx/CVE-2026-154224.json\nhttps://devolutions.net/security/advisories/DEVO-2026-0053/"
+          },
+          "product": "Devolutions Password Manager",
+          "reported_at": "2026-12-17T02:32:38.869Z",
+          "source_date": "2026-12-16",
+          "source_published_at": "2026-12-16T16:34:25.172Z",
+          "timeline": [
+            "Vendor CVE publication: 2026-12-16T16:34:25.172Z"
+          ],
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/154xxx/CVE-2026-154224.json",
+            "https://devolutions.net/security/advisories/DEVO-2026-0053/"
+          ],
+          "cves": [
+            "CVE-2026-154224"
+          ],
+          "affected_technologies": [
+            "Devolutions Password Manager"
+          ],
+          "display_identity": {
+            "product": "Devolutions Password Manager",
+            "company": "Devolutions",
+            "affected_organizations": []
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/154xxx/CVE-2026-154224.json"
+            ],
+            "checked_at": "2026-12-17T02:32:38.869Z",
+            "reason": "The vendor record describes a vulnerability, not targeting of a particular sector."
+          },
+          "assessment": {
+            "vendor": "Devolutions",
+            "product": "Devolutions Password Manager",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": "The vendor confirms the flaw can disclose an authentication response; proof of exploitation in the wild or a public demonstration was not verified."
+          },
+          "translations": {
+            "ar": {
+              "title": "Devolutions تكشف عن خطر يمس المصادقة بمفاتيح المرور في Password Manager",
+              "type": "تنبيه ثغرة",
+              "summary": "أفادت Devolutions بأن ثغرة في إضافات المتصفح لبرنامج Password Manager قد تكشف استجابة المصادقة بمفتاح مرور (Passkey) في ظروف معينة. ويحدد سجل الثغرة الصادر عن الشركة الإصدارات حتى 2026.3.7.11 من إضافة المتصفح، وإصدارات إضافة Safari على macOS الأقدم من 2027.1.0، باعتبارها متأثرة. ولا يثبت السجل كشف المفاتيح الخاصة أو بيانات الخزنة أو استغلال الثغرة فعليًا.",
+              "relevant_audience": "الأفراد الذين يستخدمون الإضافات المتأثرة والجهات التي تديرها",
+              "recommended_action": "1. تحقّق من إصدارات الإضافات المثبتة. استخدم الإصدار 2027.1.0 أو أحدث لإضافة Safari على macOS، وتحقّق بشكل منفصل من الإصدار المصحح لإضافة المتصفح الأخرى لدى Devolutions.\n2. إذا تعذّر التحقق من وجود إصدار مصحح، عطّل الإضافة المتأثرة مؤقتًا واستخدم طريقة تسجيل دخول بديلة معتمدة.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Devolutions Password Manager\n*الخطورة:* غير مصنّفة\n*CVE:* CVE-2026-154224\n\n📅 *التسلسل الزمني*\n- نشر سجل الثغرة من الشركة: 2026-12-16T16:34:25.172Z\n\n🎯 *الجمهور المعني:* الأفراد الذين يستخدمون الإضافات المتأثرة والجهات التي تديرها\n\n📝 *الملخص*\nأفادت Devolutions بأن ثغرة في إضافات المتصفح لبرنامج Password Manager قد تكشف استجابة المصادقة بمفتاح مرور (Passkey) في ظروف معينة. ويحدد سجل الثغرة الصادر عن الشركة الإصدارات حتى 2026.3.7.11 من إضافة المتصفح، وإصدارات إضافة Safari على macOS الأقدم من 2027.1.0، باعتبارها متأثرة. ولا يثبت السجل كشف المفاتيح الخاصة أو بيانات الخزنة أو استغلال الثغرة فعليًا.\n\n✅ *الإجراء المطلوب*\n1. تحقّق من إصدارات الإضافات المثبتة. استخدم الإصدار 2027.1.0 أو أحدث لإضافة Safari على macOS، وتحقّق بشكل منفصل من الإصدار المصحح لإضافة المتصفح الأخرى لدى Devolutions.\n2. إذا تعذّر التحقق من وجود إصدار مصحح، عطّل الإضافة المتأثرة مؤقتًا واستخدم طريقة تسجيل دخول بديلة معتمدة.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/154xxx/CVE-2026-154224.json\nhttps://devolutions.net/security/advisories/DEVO-2026-0053/",
+                "website": "العنوان: Devolutions تكشف عن خطر يمس المصادقة بمفاتيح المرور في Password Manager\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: DEVO-2026-0053\nالتاريخ: 2026-12-16\nCVSS: غير مصنّف\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-154224\n\nنظرة عامة: أفادت Devolutions بأن ثغرة في إضافات المتصفح لبرنامج Password Manager قد تكشف استجابة المصادقة بمفتاح مرور (Passkey) في ظروف معينة. ويحدد سجل الثغرة الصادر عن الشركة الإصدارات حتى 2026.3.7.11 من إضافة المتصفح، وإصدارات إضافة Safari على macOS الأقدم من 2027.1.0، باعتبارها متأثرة. ولا يثبت السجل كشف المفاتيح الخاصة أو بيانات الخزنة أو استغلال الثغرة فعليًا.\n\nالتقنيات المتأثرة: Devolutions Password Manager\nالقطاعات المتأثرة: لم يثبت تأثر قطاع محدد\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقّق من إصدارات الإضافات المثبتة. استخدم الإصدار 2027.1.0 أو أحدث لإضافة Safari على macOS، وتحقّق بشكل منفصل من الإصدار المصحح لإضافة المتصفح الأخرى لدى Devolutions.\n2. إذا تعذّر التحقق من وجود إصدار مصحح، عطّل الإضافة المتأثرة مؤقتًا واستخدم طريقة تسجيل دخول بديلة معتمدة.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/154xxx/CVE-2026-154224.json\nhttps://devolutions.net/security/advisories/DEVO-2026-0053/"
+              },
+              "evidence": {
+                "exploitability_evidence": "تؤكد الشركة أن الثغرة قد تكشف استجابة المصادقة، ولم يثبت استغلالها فعليًا أو نشر إثبات مفهوم لها."
+              }
+            }
+          }
+        }
+      ]
     }
   ],
   "enrichment": {
@@ -81092,13 +81181,13 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T01:33:02.028Z",
+    "checked_at": "2026-12-17T02:32:38.871Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
-      "checked": 9,
-      "unavailable": 17,
+      "checked": 10,
+      "unavailable": 16,
       "unchecked": 0
     },
     "threats": {
@@ -81106,8 +81195,8 @@
       "saved": 1
     },
     "kev": {
-      "detected": 1,
-      "saved": 1
+      "detected": 0,
+      "saved": 0
     },
     "pending_records": 0,
     "health_version": 2,
@@ -81138,11 +81227,11 @@
       },
       "security_news": {
         "planned": 3,
-        "checked": 2,
-        "unavailable": 1,
+        "checked": 3,
+        "unavailable": 0,
         "unchecked": 0,
-        "status": "partial",
-        "consecutive_failures": null
+        "status": "complete",
+        "consecutive_failures": 0
       },
       "ransomware_breaches": {
         "planned": 2,
@@ -81177,7 +81266,7 @@
         "consecutive_failures": 0
       }
     },
-    "coverage_pct": 34.6,
+    "coverage_pct": 38.5,
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
@@ -81196,9 +81285,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 77,
-      "chat": 77,
-      "website": 77,
+      "events": 78,
+      "chat": 78,
+      "website": 78,
       "complete": null,
       "pct": null
     },
@@ -82023,6 +82112,43 @@
           "events": 81,
           "chat": 81,
           "website": 81,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T01:33:02.028Z",
+        "coverage_status": "partial",
+        "coverage_pct": 34.6,
+        "sources": {
+          "planned": 26,
+          "checked": 9,
+          "unavailable": 17,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 1,
+          "saved": 1
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 77,
+          "chat": 77,
+          "website": 77,
           "complete": null,
           "pct": null
         }
