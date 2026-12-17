@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-17T10:33:25.117Z",
+    "last_included_at": "2026-12-17T13:34:03.618Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,130 @@
     }
   },
   "counts": {
-    "records": 1880,
-    "vulnerability": 492,
+    "records": 1881,
+    "vulnerability": 493,
     "news": 1388,
-    "updates": 2090
+    "updates": 2091
   },
   "items": [
+    {
+      "id": "cve-2026-127227",
+      "type": "vulnerability",
+      "title": "Keycloak fixes critical authentication bypass in external identity brokering",
+      "product": "Keycloak and Red Hat identity products",
+      "cves": [
+        "CVE-2026-127227"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-17T13:34:03.618Z",
+      "updated_at": "2026-12-17T13:34:03.618Z",
+      "vendor": "Red Hat",
+      "exploitability_status": "unknown",
+      "exploitability_evidence": "The reviewed advisories do not establish real-world exploitation.",
+      "configuration_required": "non_default_required",
+      "configuration_required_evidence": "CERT-EU identifies deployment with external identity brokering as the affected scope.",
+      "typical_exposure": "unknown",
+      "typical_exposure_evidence": "The reviewed sources do not establish typical placement for this affected identity endpoint across deployment models.",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "display_identity": {
+        "product": "Keycloak and Red Hat identity products",
+        "company": {
+          "name": "Red Hat",
+          "domain": "redhat.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-127227-keycloak-security-fixes-2026-12-17",
+          "title": "Keycloak fixes critical authentication bypass in external identity brokering",
+          "type": "Vulnerability Alert",
+          "summary": "CERT-EU highlights CVE-2026-127227, a critical authentication bypass affecting deployments that use external identity brokering. It can allow unauthorized access as another local user, including an administrator. The reviewed advisories do not establish exploitation in the wild.",
+          "recommended_action": "1. Update affected upstream Keycloak deployments to 26.8.3 or a later supported release with the fix.\n2. For Red Hat products, apply the relevant errata for the installed branch using the Red Hat advisory.",
+          "relevant_audience": "Organizations using Keycloak or Red Hat identity products with external identity brokering; identity and security administrators",
+          "source_date": "2026-12-15",
+          "reported_at": "2026-12-17T13:34:03.618Z",
+          "cves": [
+            "CVE-2026-127227"
+          ],
+          "severity": "Critical",
+          "cvss_score": 9.6,
+          "product": "Keycloak and Red Hat identity products",
+          "sources": [
+            "https://cert.europa.eu/publications/security-advisories/2026-029/",
+            "https://access.redhat.com/security/cve/cve-2026-127227",
+            "https://www.keycloak.org/2026/12/keycloak-2683-released"
+          ],
+          "affected_technologies": [
+            "Keycloak 26.8.2",
+            "Red Hat build of Keycloak 26.4 and 26.6",
+            "Red Hat Single Sign-On 7.6"
+          ],
+          "display_identity": {
+            "product": "Keycloak and Red Hat identity products",
+            "company": {
+              "name": "Red Hat",
+              "domain": "redhat.com"
+            },
+            "affected_organizations": []
+          },
+          "timeline": [
+            "Original disclosure: 2026-12-15",
+            "CERT-EU advisory: 2026-12-17 10:31:50 UTC",
+            "Report recorded: 2026-12-17 13:34 UTC"
+          ],
+          "delay_reason": "First verified for this feed after a later CERT-EU advisory brought the existing upstream disclosure to attention. Apply the available fixes to affected deployments.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "The reviewed advisories do not establish sector targeting.",
+            "sources": [
+              "https://cert.europa.eu/publications/security-advisories/2026-029/",
+              "https://access.redhat.com/security/cve/cve-2026-127227",
+              "https://www.keycloak.org/2026/12/keycloak-2683-released"
+            ],
+            "checked_at": "2026-12-17T13:34:03.618Z"
+          },
+          "assessment": {
+            "vendor": "Red Hat",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "The reviewed advisories do not establish real-world exploitation.",
+            "configuration_required": "non_default_required",
+            "configuration_required_evidence": "CERT-EU identifies deployment with external identity brokering as the affected scope.",
+            "typical_exposure": "unknown",
+            "typical_exposure_evidence": "The reviewed sources do not establish typical placement for this affected identity endpoint across deployment models.",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "product": "Keycloak and Red Hat identity products"
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nFirst verified for this feed after a later CERT-EU advisory brought the existing upstream disclosure to attention. Apply the available fixes to affected deployments.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Keycloak and Red Hat identity products\n*Severity:* Critical\n*CVSS:* 9.6\n*CVE:* CVE-2026-127227\n*Affected versions:* Keycloak 26.8.2; Red Hat build of Keycloak 26.4 and 26.6; Red Hat Single Sign-On 7.6 (full range not established for upstream Keycloak)\n\n📅 *Timeline*\n- Original disclosure: 2026-12-15\n- CERT-EU advisory: 2026-12-17 10:31:50 UTC\n- Report recorded: 2026-12-17 13:34 UTC\n\n🎯 *Relevant audience:* Organizations using Keycloak or Red Hat identity products with external identity brokering; identity and security administrators\n\n📝 *Summary*\nCERT-EU highlights CVE-2026-127227, a critical authentication bypass affecting deployments that use external identity brokering. It can allow unauthorized access as another local user, including an administrator. The reviewed advisories do not establish exploitation in the wild.\n\n✅ *Required action*\n1. Update affected upstream Keycloak deployments to 26.8.3 or a later supported release with the fix.\n2. For Red Hat products, apply the relevant errata for the installed branch using the Red Hat advisory.\n\n🔗 *Sources*\nCERT-EU Security Advisory 2026-029 (CVSS 9.6):\nhttps://cert.europa.eu/publications/security-advisories/2026-029/\n\nRed Hat Product Security:\nhttps://access.redhat.com/security/cve/cve-2026-127227\n\nKeycloak release announcement:\nhttps://www.keycloak.org/2026/12/keycloak-2683-released",
+            "website": "Title: Keycloak fixes critical authentication bypass in external identity brokering\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.6\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-127227\n\nOverview: CERT-EU highlights CVE-2026-127227, a critical authentication bypass affecting deployments that use external identity brokering. It can allow unauthorized access as another local user, including an administrator. The reviewed advisories do not establish exploitation in the wild.\nAffected Technologies: Keycloak 26.8.2; Red Hat build of Keycloak 26.4 and 26.6; Red Hat Single Sign-On 7.6. The full affected range for upstream Keycloak is not established.\n\nTimeline:\n- Original disclosure: 2026-12-15\n- CERT-EU advisory: 2026-12-17 10:31:50 UTC\n- Report recorded: 2026-12-17 13:34 UTC\n\nMitigation and Immediate Actions:\n1. Update affected upstream Keycloak deployments to 26.8.3 or a later supported release with the fix.\n2. For Red Hat products, apply the relevant errata for the installed branch using the Red Hat advisory.\n\nReferences:\nCERT-EU Security Advisory 2026-029 (CVSS 9.6):\nhttps://cert.europa.eu/publications/security-advisories/2026-029/\n\nRed Hat Product Security:\nhttps://access.redhat.com/security/cve/cve-2026-127227\n\nKeycloak release announcement:\nhttps://www.keycloak.org/2026/12/keycloak-2683-released"
+          },
+          "translations": {
+            "ar": {
+              "title": "Keycloak يصلح ثغرة حرجة في المصادقة عند استخدام وسيط هوية خارجي",
+              "type": "تنبيه بشأن ثغرة",
+              "summary": "سلّط CERT-EU الضوء على CVE-2026-127227، وهي ثغرة حرجة لتجاوز المصادقة تؤثر في البيئات التي تستخدم وسيط هوية خارجي. وقد تتيح الوصول غير المصرح به بهوية مستخدم محلي آخر، بما في ذلك مسؤول. ولا تثبت التنبيهات التي روجعت وقوع استغلال فعلي.",
+              "recommended_action": "1. حدّث بيئات Keycloak الأصلية المتأثرة إلى 26.8.3 أو إصدار مدعوم أحدث يتضمن الإصلاح.\n2. لمنتجات Red Hat، طبّق التصحيحات المناسبة للفرع المثبّت وفق تنبيه Red Hat.",
+              "relevant_audience": "المؤسسات التي تستخدم Keycloak أو منتجات إدارة الهوية من Red Hat مع وسيط هوية خارجي، ومسؤولو الهوية والأمن",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتم التحقق منها لأول مرة لهذا السجل بعد أن لفت تنبيه لاحق من CERT-EU الانتباه إلى الإفصاح الأصلي. طبّق الإصلاحات المتاحة على البيئات المتأثرة.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه بشأن ثغرة\n\n*المنتج:* Keycloak ومنتجات إدارة الهوية من Red Hat\n*الخطورة:* حرجة\n*CVSS:* 9.6\n*CVE:* CVE-2026-127227\n*الإصدارات المتأثرة:* Keycloak 26.8.2؛ Red Hat build of Keycloak 26.4 و26.6؛ Red Hat Single Sign-On 7.6 (لم يُحدد النطاق الكامل لإصدارات Keycloak الأصلية)\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-15\n- تنبيه CERT-EU: 2026-12-17 10:31:50 UTC\n- سُجّل التقرير: 2026-12-17 13:34 UTC\n\n🎯 *الفئة المعنية:* المؤسسات التي تستخدم Keycloak أو منتجات إدارة الهوية من Red Hat مع وسيط هوية خارجي، ومسؤولو الهوية والأمن\n\n📝 *الملخص*\nسلّط CERT-EU الضوء على CVE-2026-127227، وهي ثغرة حرجة لتجاوز المصادقة تؤثر في البيئات التي تستخدم وسيط هوية خارجي. وقد تتيح الوصول غير المصرح به بهوية مستخدم محلي آخر، بما في ذلك مسؤول. ولا تثبت التنبيهات التي روجعت وقوع استغلال فعلي.\n\n✅ *الإجراء المطلوب*\n1. حدّث بيئات Keycloak الأصلية المتأثرة إلى 26.8.3 أو إصدار مدعوم أحدث يتضمن الإصلاح.\n2. لمنتجات Red Hat، طبّق التصحيحات المناسبة للفرع المثبّت وفق تنبيه Red Hat.\n\n🔗 *المصادر*\nتنبيه CERT-EU رقم 2026-029 (CVSS 9.6):\nhttps://cert.europa.eu/publications/security-advisories/2026-029/\n\nأمن المنتجات لدى Red Hat:\nhttps://access.redhat.com/security/cve/cve-2026-127227\n\nإعلان الإصدار من Keycloak:\nhttps://www.keycloak.org/2026/12/keycloak-2683-released",
+                "website": "العنوان: Keycloak يصلح ثغرة حرجة في المصادقة عند استخدام وسيط هوية خارجي\nمستوى الخطورة: حرجة\nالرقم المرجعي: بانتظار الإسناد\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.6\nنوع التهديد: تنبيه بشأن ثغرة\nTLP: CLEAR\nCVE: CVE-2026-127227\n\nنظرة عامة: سلّط CERT-EU الضوء على CVE-2026-127227، وهي ثغرة حرجة لتجاوز المصادقة تؤثر في البيئات التي تستخدم وسيط هوية خارجي. وقد تتيح الوصول غير المصرح به بهوية مستخدم محلي آخر، بما في ذلك مسؤول. ولا تثبت التنبيهات التي روجعت وقوع استغلال فعلي.\nالتقنيات المتأثرة: Keycloak 26.8.2؛ Red Hat build of Keycloak 26.4 و26.6؛ Red Hat Single Sign-On 7.6. لم يُحدد النطاق الكامل لإصدارات Keycloak الأصلية المتأثرة.\n\nالتسلسل الزمني:\n- الإفصاح الأصلي: 2026-12-15\n- تنبيه CERT-EU: 2026-12-17 10:31:50 UTC\n- سُجّل التقرير: 2026-12-17 13:34 UTC\n\nالتخفيف والإجراءات الفورية:\n1. حدّث بيئات Keycloak الأصلية المتأثرة إلى 26.8.3 أو إصدار مدعوم أحدث يتضمن الإصلاح.\n2. لمنتجات Red Hat، طبّق التصحيحات المناسبة للفرع المثبّت وفق تنبيه Red Hat.\n\nالمراجع:\nتنبيه CERT-EU رقم 2026-029 (CVSS 9.6):\nhttps://cert.europa.eu/publications/security-advisories/2026-029/\n\nأمن المنتجات لدى Red Hat:\nhttps://access.redhat.com/security/cve/cve-2026-127227\n\nإعلان الإصدار من Keycloak:\nhttps://www.keycloak.org/2026/12/keycloak-2683-released"
+              },
+              "evidence": {
+                "exploitability_evidence": "لا تثبت التنبيهات التي روجعت وقوع استغلال فعلي.",
+                "configuration_required_evidence": "يحدد CERT-EU البيئات التي تستخدم وسيط هوية خارجياً باعتبارها النطاق المتأثر.",
+                "typical_exposure_evidence": "لا تثبت المصادر التي روجعت موضع النشر المعتاد لنقطة الهوية المتأثرة عبر نماذج النشر المختلفة."
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "vuln-live-cisco-asaftd-ssl-vpn-2026-12-16",
       "type": "vulnerability",
@@ -81749,17 +81867,17 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-17T10:33:25.117Z"
+    "last_verified_event_at": "2026-12-17T13:34:03.618Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T10:33:25.117Z",
+    "checked_at": "2026-12-17T13:34:03.618Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 29,
       "checked": 6,
-      "unavailable": 22,
-      "unchecked": 1
+      "unavailable": 23,
+      "unchecked": 0
     },
     "threats": {
       "detected": 1,
@@ -81831,8 +81949,8 @@
       "social_trends": {
         "planned": 1,
         "checked": 0,
-        "unavailable": 0,
-        "unchecked": 1,
+        "unavailable": 1,
+        "unchecked": 0,
         "status": "failed",
         "consecutive_failures": null
       }
@@ -81841,7 +81959,7 @@
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": 0,
+    "delayed_alerts": 1,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -81856,9 +81974,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 54,
-      "chat": 54,
-      "website": 54,
+      "events": 50,
+      "chat": 50,
+      "website": 50,
       "complete": null,
       "pct": null
     },
@@ -81873,154 +81991,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-16T10:34:20.000Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 3,
-          "saved": 3
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 3,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 3,
-          "present": 3,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 56,
-          "chat": 56,
-          "website": 56,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-16T11:33:22.966Z",
-        "coverage_status": "partial",
-        "coverage_pct": 34.6,
-        "sources": {
-          "planned": 26,
-          "checked": 9,
-          "unavailable": 17,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 55,
-          "chat": 55,
-          "website": 55,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-16T12:32:40.300Z",
-        "coverage_status": "partial",
-        "coverage_pct": 38.5,
-        "sources": {
-          "planned": 26,
-          "checked": 10,
-          "unavailable": 16,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 54,
-          "chat": 54,
-          "website": 54,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-16T13:33:31.197Z",
-        "coverage_status": "partial",
-        "coverage_pct": 38.5,
-        "sources": {
-          "planned": 26,
-          "checked": 10,
-          "unavailable": 16,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 0,
-          "saved": 0
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 0,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 0,
-          "present": 0,
-          "pct": null
-        },
-        "completeness": {
-          "events": 53,
-          "chat": 53,
-          "website": 53,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-16T15:34:24.397Z",
         "coverage_status": "partial",
@@ -82683,6 +82653,43 @@
           "events": 58,
           "chat": 58,
           "website": 58,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T10:33:25.117Z",
+        "coverage_status": "partial",
+        "coverage_pct": 20.7,
+        "sources": {
+          "planned": 29,
+          "checked": 6,
+          "unavailable": 22,
+          "unchecked": 1
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 54,
+          "chat": 54,
+          "website": 54,
           "complete": null,
           "pct": null
         }
