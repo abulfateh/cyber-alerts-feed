@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-17T03:34:15.329Z",
+    "last_included_at": "2026-12-17T04:33:00.067Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -19,7 +19,7 @@
     "records": 1876,
     "vulnerability": 488,
     "news": 1388,
-    "updates": 2085
+    "updates": 2086
   },
   "items": [
     {
@@ -53994,12 +53994,12 @@
     {
       "id": "news-bb3rn5",
       "type": "news",
-      "title": "YMIRLINK Cuenote FC and Cuenote BASE — Supplier Breach Scope Update",
+      "title": "YMIRLINK revises its Cuenote FC breach total to 27,224,015 records",
       "product": "YMIRLINK Cuenote FC and Cuenote BASE",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-20T03:49:02.816Z",
-      "updated_at": "2026-11-20T03:49:02.816Z",
+      "updated_at": "2026-12-17T04:33:00.067Z",
       "events": [
         {
           "id": "evt-2026-11-20-w2gbt4",
@@ -54012,8 +54012,83 @@
           "summary": "YMIRLINK confirmed that 47,864,147 aggregate recipient records were taken from 49 Cuenote FC systems, replacing the earlier estimate of up to 51.6 million. These are records, not unique people. The confirmed data includes 226,158 password hashes and 420,419 credential records for an unnamed customer-run service that closed in February 2026. Plaintext password exposure and payment-data theft were not established. Most Cuenote FC systems resumed service; Cuenote BASE remained paused as of the update. The credential findings still matter if passwords were reused.",
           "recommended_action": "1. Review YMIRLINK’s customer notification to identify affected datasets. Reset exposed or reused passwords on any service where they still work. 2. Treat unexpected messages using the exposed contact details as potential phishing.",
           "product": "YMIRLINK Cuenote FC and Cuenote BASE"
+        },
+        {
+          "id": "evt-live-ymirlink-fourth-disclosure-2026-12-15",
+          "title": "YMIRLINK revises its Cuenote FC breach total to 27,224,015 records",
+          "type": "Cyber News – Data Leak",
+          "summary": "YMIRLINK revised the confirmed aggregate number of Cuenote FC recipient records exposed across 49 systems from 47,864,147 to 27,224,015. This is a count of records, not unique people. The separate Cuenote BASE figure remains 190 records. YMIRLINK has not confirmed any payment information exposure. Some Cuenote FC systems remain offline for forensic investigation, and Cuenote BASE remains suspended. This correction is relevant to organizations updating their breach assessments.",
+          "recommended_action": "1. Use the revised figures in incident records and coordinate with YMIRLINK to confirm which of your records were affected.\n2. Verify unexpected messages through known channels and follow official incident notices.",
+          "relevant_audience": "Organizations using Cuenote FC or Cuenote BASE and their incident response and privacy teams",
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Affected organizations:* YMIRLINK\n*Severity:* Not rated\n*Affected scope:* Cuenote FC and Cuenote BASE\n\n📅 *Timeline*\n- Original disclosure: 2026-10-19\n- Material update: 2026-12-15\n- Report recorded: 2026-12-17 04:33 UTC\n\n🎯 *Relevant audience:* Organizations using Cuenote FC or Cuenote BASE and their incident response and privacy teams\n\n📝 *Summary*\nYMIRLINK revised the confirmed aggregate number of Cuenote FC recipient records exposed across 49 systems from 47,864,147 to 27,224,015. This is a count of records, not unique people. The separate Cuenote BASE figure remains 190 records. YMIRLINK has not confirmed any payment information exposure. Some Cuenote FC systems remain offline for forensic investigation, and Cuenote BASE remains suspended. This correction is relevant to organizations updating their breach assessments.\n\n✅ *Required action*\n1. Use the revised figures in incident records and coordinate with YMIRLINK to confirm which of your records were affected.\n2. Verify unexpected messages through known channels and follow official incident notices.\n\n🔗 *Sources*\nhttps://www.ymir.co.jp/info/ymir-information20261215.html",
+            "website": "Title: YMIRLINK revises its Cuenote FC breach total to 27,224,015 records\nSeverity Level: Not rated\nReference No.: Not assigned\nDate: 2026-12-15\nCVSS: Not applicable\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: YMIRLINK revised the confirmed aggregate number of Cuenote FC recipient records exposed across 49 systems from 47,864,147 to 27,224,015. This is a count of records, not unique people. The separate Cuenote BASE figure remains 190 records. YMIRLINK has not confirmed any payment information exposure. Some Cuenote FC systems remain offline for forensic investigation, and Cuenote BASE remains suspended. This correction is relevant to organizations updating their breach assessments.\n\nAffected Technologies: Cuenote FC and Cuenote BASE\nImpacted Sectors: Email delivery services\n\nMitigation and Immediate Actions:\n1. Use the revised figures in incident records and coordinate with YMIRLINK to confirm which of your records were affected.\n2. Verify unexpected messages through known channels and follow official incident notices.\n\nReferences:\nhttps://www.ymir.co.jp/info/ymir-information20261215.html"
+          },
+          "reported_at": "2026-12-17T04:33:00.067Z",
+          "source_date": "2026-12-15",
+          "sources": [
+            "https://www.ymir.co.jp/info/ymir-information20261215.html"
+          ],
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "YMIRLINK",
+                "domain": "ymir.co.jp"
+              }
+            ],
+            "company": {
+              "name": "YMIRLINK",
+              "domain": "ymir.co.jp"
+            }
+          },
+          "affected_technologies": [
+            "Cuenote FC",
+            "Cuenote BASE"
+          ],
+          "impacted_sectors": [
+            "Email delivery services"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.ymir.co.jp/info/ymir-information20261215.html"
+            ],
+            "checked_at": "2026-12-17T04:33:00.067Z",
+            "reason": "The issuer did not establish deliberate targeting of a sector."
+          },
+          "timeline": [
+            "Original disclosure: 2026-10-19",
+            "Material update: 2026-12-15",
+            "Report recorded: 2026-12-17 04:33 UTC"
+          ],
+          "translations": {
+            "ar": {
+              "title": "YMIRLINK تعدّل حصيلة تسرب Cuenote FC إلى 27,224,015 سجلاً",
+              "type": "خبر سيبراني: تسرب بيانات",
+              "summary": "عدّلت YMIRLINK العدد الإجمالي المؤكد لسجلات مستلِمي الرسائل التي تسربت من 49 نظاماً لخدمة Cuenote FC، من 47,864,147 إلى 27,224,015. يمثل الرقم عدد السجلات لا عدد الأشخاص الفريدين. ويظل الرقم المنفصل لخدمة Cuenote BASE عند 190 سجلاً. ولم تؤكد YMIRLINK تسرب معلومات دفع. ولا تزال بعض أنظمة Cuenote FC متوقفة لأغراض التحقيق الجنائي الرقمي، فيما تظل خدمة Cuenote BASE معلّقة. يهم هذا التصحيح الجهات التي تحدّث تقييماتها للحادث.",
+              "recommended_action": "1. استخدم الأرقام المعدّلة في سجلات الحادث ونسّق مع YMIRLINK لتحديد سجلاتك المتأثرة.\n2. تحقّق من الرسائل غير المتوقعة عبر قنوات معروفة وتابع الإشعارات الرسمية للحادث.",
+              "relevant_audience": "الجهات التي تستخدم Cuenote FC أو Cuenote BASE وفرق الاستجابة للحوادث والخصوصية لديها",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسرب بيانات\n\n*الجهات المتأثرة:* YMIRLINK\n*الخطورة:* غير مصنّفة\n*النطاق المتأثر:* Cuenote FC وCuenote BASE\n\n📅 *التسلسل الزمني*\n- الإفصاح الأولي: 2026-10-19\n- التحديث الجوهري: 2026-12-15\n- توثيق التقرير: 2026-12-17 04:33 UTC\n\n🎯 *الجمهور المعني:* الجهات التي تستخدم Cuenote FC أو Cuenote BASE وفرق الاستجابة للحوادث والخصوصية لديها\n\n📝 *الملخص*\nعدّلت YMIRLINK العدد الإجمالي المؤكد لسجلات مستلِمي الرسائل التي تسربت من 49 نظاماً لخدمة Cuenote FC، من 47,864,147 إلى 27,224,015. يمثل الرقم عدد السجلات لا عدد الأشخاص الفريدين. ويظل الرقم المنفصل لخدمة Cuenote BASE عند 190 سجلاً. ولم تؤكد YMIRLINK تسرب معلومات دفع. ولا تزال بعض أنظمة Cuenote FC متوقفة لأغراض التحقيق الجنائي الرقمي، فيما تظل خدمة Cuenote BASE معلّقة. يهم هذا التصحيح الجهات التي تحدّث تقييماتها للحادث.\n\n✅ *الإجراء المطلوب*\n1. استخدم الأرقام المعدّلة في سجلات الحادث ونسّق مع YMIRLINK لتحديد سجلاتك المتأثرة.\n2. تحقّق من الرسائل غير المتوقعة عبر قنوات معروفة وتابع الإشعارات الرسمية للحادث.\n\n🔗 *المصادر*\nhttps://www.ymir.co.jp/info/ymir-information20261215.html",
+                "website": "العنوان: YMIRLINK تعدّل حصيلة تسرب Cuenote FC إلى 27,224,015 سجلاً\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: لم يُخصّص\nالتاريخ: 2026-12-15\nدرجة CVSS: لا تنطبق\nنوع التهديد: خبر سيبراني: تسرب بيانات\nTLP: CLEAR\nCVE: N/A\n\nنظرة عامة: عدّلت YMIRLINK العدد الإجمالي المؤكد لسجلات مستلِمي الرسائل التي تسربت من 49 نظاماً لخدمة Cuenote FC، من 47,864,147 إلى 27,224,015. يمثل الرقم عدد السجلات لا عدد الأشخاص الفريدين. ويظل الرقم المنفصل لخدمة Cuenote BASE عند 190 سجلاً. ولم تؤكد YMIRLINK تسرب معلومات دفع. ولا تزال بعض أنظمة Cuenote FC متوقفة لأغراض التحقيق الجنائي الرقمي، فيما تظل خدمة Cuenote BASE معلّقة. يهم هذا التصحيح الجهات التي تحدّث تقييماتها للحادث.\n\nالتقنيات المتأثرة: Cuenote FC وCuenote BASE\nالقطاعات المتأثرة: خدمات إرسال البريد الإلكتروني\n\nإجراءات التخفيف والإجراءات الفورية:\n1. استخدم الأرقام المعدّلة في سجلات الحادث ونسّق مع YMIRLINK لتحديد سجلاتك المتأثرة.\n2. تحقّق من الرسائل غير المتوقعة عبر قنوات معروفة وتابع الإشعارات الرسمية للحادث.\n\nالمراجع:\nhttps://www.ymir.co.jp/info/ymir-information20261215.html"
+              }
+            }
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "YMIRLINK",
+            "domain": "ymir.co.jp"
+          }
+        ],
+        "company": {
+          "name": "YMIRLINK",
+          "domain": "ymir.co.jp"
+        }
+      }
     },
     {
       "id": "news-1v3knc2",
@@ -81170,7 +81245,10 @@
       "updated_at": "2026-12-17T02:32:38.869Z",
       "display_identity": {
         "product": "Devolutions Password Manager",
-        "company": "Devolutions",
+        "company": {
+          "name": "Devolutions",
+          "domain": "devolutions.net"
+        },
         "affected_organizations": []
       },
       "events": [
@@ -81259,7 +81337,7 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T03:34:15.329Z",
+    "checked_at": "2026-12-17T04:33:00.067Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -81363,9 +81441,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 72,
-      "chat": 72,
-      "website": 72,
+      "events": 73,
+      "chat": 73,
+      "website": 73,
       "complete": null,
       "pct": null
     },
@@ -81374,8 +81452,8 @@
       "window_start": "2026-12-15T00:33:28.282Z",
       "window_end": "2026-12-17T00:33:28.282Z",
       "last_completed_at": null,
-      "missed_found": 0,
-      "missed_saved": 0,
+      "missed_found": 1,
+      "missed_saved": 1,
       "kev_missing": 0,
       "formats_repaired": 0
     },
@@ -82190,6 +82268,43 @@
           "events": 78,
           "chat": 78,
           "website": 78,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T03:34:15.329Z",
+        "coverage_status": "partial",
+        "coverage_pct": 30.8,
+        "sources": {
+          "planned": 26,
+          "checked": 8,
+          "unavailable": 18,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 1,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 72,
+          "chat": 72,
+          "website": 72,
           "complete": null,
           "pct": null
         }
