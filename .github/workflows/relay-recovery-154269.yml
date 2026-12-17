@@ -73,10 +73,42 @@ jobs:
             });
           }
           
+          function addEventContext(out,file,row,event){
+            // Pass just the metadata used by the Worker, from the same verified snapshot.
+            const keep=(obj,keys)=>Object.fromEntries(keys.filter(k=>obj?.[k]!==undefined).map(k=>[k,obj[k]]));
+            const fields=['id','type','cves','vendor','product','target_audience','relevant_audience','audience','targeting','severity','typical_exposure','exploitability_status'];
+            const seed=keep(row,fields);
+            seed.display_identity=row.display_identity;
+            const slim=e=>{
+              const v=keep(e,[...fields,'reported_at','title','summary','cvss','affected_technologies','ransomware_evidence']);
+              v.assessment=keep(e.assessment,['vendor','product','vendor_candidates','typical_exposure','exploitability_status']);
+              v.cve_assessments=list(e.cve_assessments).map(c=>keep(c,['cve','severity']));
+              v.kev=list(e.kev).map(k=>keep(k,['cve','status','date_added','due_date','current_due_date','current_window_days','original_window_days','known_ransomware_campaign_use','verified_at','source']));
+              v.sources=list(e.sources).map(x=>typeof x==='string'?x:x?.url).filter(Boolean);
+              if(e.translations?.ar?.title)v.translations={ar:{title:e.translations.ar.title}};
+              return v;
+            };
+            seed.events=row.events.map(slim);
+            const ids=new Set([...list(row.cves),...list(event.cves)]);
+            const related=[];
+            if(row.type==='vulnerability'&&ids.size)for(const r of file.items){
+              if(r===row)continue;
+              const events=list(r.events).filter(v=>{
+                const scope=list(v.cves).length?v.cves:list(r.cves);
+                if(scope.some(id=>ids.has(id)))return true;
+                return !scope.length&&([v.title,v.summary].join(' ').match(/CVE-\d{4}-\d{4,}/gi)||[]).some(id=>ids.has(id.toUpperCase()));
+              });
+              if(events.length)related.push({id:r.id,type:r.type,cves:r.cves,events:events.map(slim)});
+            }
+            const snapshot=[seed,...related];
+            if(Buffer.byteLength(JSON.stringify({events:[{...out,snapshot}]}))<47500)out.snapshot=snapshot;
+          }
           const row=feed.items.find(r=>r.id==='cve-2026-154269'&&r.type==='vulnerability');
           const e=row.events.find(x=>x.id==='evt-live-cve-2026-154269-kev-added-2026-12-17');
           if(!e.kev.some(k=>k.cve==='CVE-2026-154269'&&k.status==='listed'))throw Error('No matching KEV');
           const retryEvent={id:e.id,recordId:row.id,recordType:row.type,revision,t:Date.parse(e.reported_at),title:e.title.trim().slice(0,120),scope:scopeFor(row,e)};
+          addEventContext(retryEvent,feed,row,e);
+          if(!retryEvent.snapshot)throw Error('Context unavailable');
           const body=JSON.stringify({events:[],retryEvent});
           for(let attempt=1;attempt<=3;attempt++){
            const receipt=await fetch('https://cyber-alerts-push.ahmed-abulfateh.workers.dev/api/relay',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body,redirect:'error',signal:AbortSignal.timeout(24000)});
