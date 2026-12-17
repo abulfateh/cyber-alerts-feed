@@ -23,6 +23,147 @@
   },
   "items": [
     {
+      "id": "cve-2026-133146",
+      "type": "vulnerability",
+      "title": "CISA adds Ping Identity PingAM CVE-2026-133146 to KEV",
+      "product": "Ping Identity PingAM",
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "severity": "Not verified",
+      "first_reported_at": "2026-12-17T23:32:53.556Z",
+      "updated_at": "2026-12-17T23:32:53.556Z",
+      "display_identity": {
+        "product": "Ping Identity PingAM",
+        "company": {
+          "name": "Ping Identity",
+          "domain": "pingidentity.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Ping Identity",
+        "product": "Ping Identity PingAM",
+        "exploitability_status": "confirmed_exploitation",
+        "exploitability_evidence": "CISA added CVE-2026-133146 to KEV on 2026-12-17.",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "kev": [
+        {
+          "cve": "CVE-2026-133146",
+          "status": "listed",
+          "date_added": "2026-12-17",
+          "original_due_date": "2026-12-20",
+          "due_date": "2026-12-20",
+          "current_due_date": "2026-12-20",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "verified_at": "2026-12-17T23:32:53.556Z"
+        }
+      ],
+      "events": [
+        {
+          "id": "evt-live-cve-2026-133146-kev-added-2026-12-17",
+          "title": "CISA adds Ping Identity PingAM CVE-2026-133146 to KEV",
+          "type": "CISA KEV Addition",
+          "summary": "CISA confirmed exploitation by adding this privilege-escalation vulnerability to KEV. Its scope includes certain self-hosted PingAM deployments, including some using PingIDM or ForgeOps. CISA does not establish a targeted sector or ransomware use.",
+          "recommended_action": "1. Review the Ping Identity advisory and apply vendor-recommended mitigations or updates. If mitigations are unavailable, follow applicable guidance on discontinuing use.\n2. Covered U.S. federal agencies: follow CISA’s forensics triage requirements and remediate by 2026-12-20 (3 days after listing).",
+          "relevant_audience": "Organizations: PingAM administrators and incident responders.",
+          "reported_at": "2026-12-17T23:32:53.556Z",
+          "source_date": "2026-12-17",
+          "product": "Ping Identity PingAM",
+          "severity": "Not verified",
+          "cvss": null,
+          "cves": [
+            "CVE-2026-133146"
+          ],
+          "affected_technologies": [
+            "Ping Identity PingAM"
+          ],
+          "sources": [
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments"
+          ],
+          "timeline": [
+            "CISA KEV addition: 2026-12-17; U.S. federal deadline: 2026-12-20 (3 days)."
+          ],
+          "display_identity": {
+            "product": "Ping Identity PingAM",
+            "company": {
+              "name": "Ping Identity",
+              "domain": "pingidentity.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Ping Identity",
+            "product": "Ping Identity PingAM",
+            "exploitability_status": "confirmed_exploitation",
+            "exploitability_evidence": "CISA added CVE-2026-133146 to KEV on 2026-12-17.",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-133146",
+              "status": "listed",
+              "date_added": "2026-12-17",
+              "original_due_date": "2026-12-20",
+              "due_date": "2026-12-20",
+              "current_due_date": "2026-12-20",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+              "verified_at": "2026-12-17T23:32:53.556Z"
+            }
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            ],
+            "checked_at": "2026-12-17T23:32:53.556Z",
+            "reason": "The CISA listing does not identify a targeted sector."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Ping Identity PingAM\n*Severity:* Not verified\n*CVE:* CVE-2026-133146\n\n📅 *Timeline*\n- CISA KEV addition: 2026-12-17; U.S. federal deadline: 2026-12-20 (3 days).\n\n🎯 *Relevant audience:* Organizations: PingAM administrators and incident responders.\n\n📝 *Summary*\nCISA confirmed exploitation by adding this privilege-escalation vulnerability to KEV. Its scope includes certain self-hosted PingAM deployments, including some using PingIDM or ForgeOps. CISA does not establish a targeted sector or ransomware use.\n\n✅ *Required action*\n1. Review the Ping Identity advisory and apply vendor-recommended mitigations or updates. If mitigations are unavailable, follow applicable guidance on discontinuing use.\n2. Covered U.S. federal agencies: follow CISA’s forensics triage requirements and remediate by 2026-12-20 (3 days after listing).\n\n🔗 *Sources*\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
+            "website": "Title: CISA adds Ping Identity PingAM CVE-2026-133146 to KEV\nSeverity Level: Not verified\nReference No.: CVE-2026-133146\nDate: 2026-12-17\nCVSS: Not available\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-133146\n\nOverview: CISA confirmed exploitation by adding this privilege-escalation vulnerability to KEV. Its scope includes certain self-hosted PingAM deployments, including some using PingIDM or ForgeOps. CISA does not establish a targeted sector or ransomware use.\n\nAffected Technologies: Ping Identity PingAM\n\nTimeline:\n- CISA KEV addition: 2026-12-17; U.S. federal deadline: 2026-12-20 (3 days).\n\nMitigation and Immediate Actions:\n1. Review the Ping Identity advisory and apply vendor-recommended mitigations or updates. If mitigations are unavailable, follow applicable guidance on discontinuing use.\n2. Covered U.S. federal agencies: follow CISA’s forensics triage requirements and remediate by 2026-12-20 (3 days after listing).\n\nReferences:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تدرج ثغرة Ping Identity PingAM CVE-2026-133146 ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "summary": "أكدت CISA الاستغلال بإدراج ثغرة تصعيد الصلاحيات هذه ضمن KEV. يشمل نطاقها بعض عمليات نشر PingAM ذاتية الاستضافة، بما فيها بعض البيئات التي تستخدم PingIDM أو ForgeOps. ولم تحدد CISA قطاعاً مستهدفاً أو استخدام الثغرة في هجمات فدية.",
+              "recommended_action": "1. راجع نشرة Ping Identity وطبّق التخفيف أو التحديثات التي توصي بها الشركة. إذا لم يتوفر تخفيف، فاتبع الإرشادات المنطبقة بشأن وقف الاستخدام.\n2. على الجهات الفدرالية الأمريكية المشمولة اتباع متطلبات الفرز الجنائي الرقمي لدى CISA وإتمام المعالجة بحلول 2026-12-20 (3 أيام بعد الإدراج).",
+              "relevant_audience": "المؤسسات: مسؤولو PingAM وفرق الاستجابة للحوادث.",
+              "evidence": {
+                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-133146 ضمن KEV بتاريخ 2026-12-17."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Ping Identity PingAM\n*الخطورة:* غير مؤكدة\n*CVE:* CVE-2026-133146\n\n📅 *التسلسل الزمني*\n- الإدراج في CISA KEV: 2026-12-17؛ الموعد النهائي الفدرالي الأمريكي: 2026-12-20 (3 أيام).\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو PingAM وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nأكدت CISA الاستغلال بإدراج ثغرة تصعيد الصلاحيات هذه ضمن KEV. يشمل نطاقها بعض عمليات نشر PingAM ذاتية الاستضافة، بما فيها بعض البيئات التي تستخدم PingIDM أو ForgeOps. ولم تحدد CISA قطاعاً مستهدفاً أو استخدام الثغرة في هجمات فدية.\n\n✅ *الإجراء المطلوب*\n1. راجع نشرة Ping Identity وطبّق التخفيف أو التحديثات التي توصي بها الشركة. إذا لم يتوفر تخفيف، فاتبع الإرشادات المنطبقة بشأن وقف الاستخدام.\n2. على الجهات الفدرالية الأمريكية المشمولة اتباع متطلبات الفرز الجنائي الرقمي لدى CISA وإتمام المعالجة بحلول 2026-12-20 (3 أيام بعد الإدراج).\n\n🔗 *المصادر*\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
+                "website": "العنوان: CISA تدرج ثغرة Ping Identity PingAM CVE-2026-133146 ضمن KEV\nمستوى الخطورة: غير مؤكدة\nالرقم المرجعي: CVE-2026-133146\nالتاريخ: 2026-12-17\nCVSS: غير متاح\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-133146\n\nنظرة عامة: أكدت CISA الاستغلال بإدراج ثغرة تصعيد الصلاحيات هذه ضمن KEV. يشمل نطاقها بعض عمليات نشر PingAM ذاتية الاستضافة، بما فيها بعض البيئات التي تستخدم PingIDM أو ForgeOps. ولم تحدد CISA قطاعاً مستهدفاً أو استخدام الثغرة في هجمات فدية.\n\nالتقنيات المتأثرة: Ping Identity PingAM\n\nالتسلسل الزمني:\n- الإدراج في CISA KEV: 2026-12-17؛ الموعد النهائي الفدرالي الأمريكي: 2026-12-20 (3 أيام).\n\nالتخفيف والإجراءات الفورية:\n1. راجع نشرة Ping Identity وطبّق التخفيف أو التحديثات التي توصي بها الشركة. إذا لم يتوفر تخفيف، فاتبع الإرشادات المنطبقة بشأن وقف الاستخدام.\n2. على الجهات الفدرالية الأمريكية المشمولة اتباع متطلبات الفرز الجنائي الرقمي لدى CISA وإتمام المعالجة بحلول 2026-12-20 (3 أيام بعد الإدراج).\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "vuln-live-chromeos-lts150-security-release-2026-12-17",
       "type": "vulnerability",
       "title": "Google releases ChromeOS LTS-150 with fixes for critical vulnerabilities",
@@ -83001,7 +83142,7 @@
     "last_verified_event_at": "2026-12-17T19:33:10.918Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T22:34:00.623Z",
+    "checked_at": "2026-12-17T23:32:53.556Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -83015,8 +83156,8 @@
       "saved": 1
     },
     "kev": {
-      "detected": 0,
-      "saved": 0
+      "detected": 1,
+      "saved": 1
     },
     "pending_records": 0,
     "health_version": 2,
@@ -83105,9 +83246,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 28,
-      "chat": 28,
-      "website": 28,
+      "events": 24,
+      "chat": 24,
+      "website": 24,
       "complete": null,
       "pct": null
     },
@@ -83122,43 +83263,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-16T22:34:02.722Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 14,
-          "unchecked": 1
-        },
-        "threats": {
-          "detected": 5,
-          "saved": 5
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 5,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 5,
-          "present": 5,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 79,
-          "chat": 79,
-          "website": 79,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-16T23:34:03.597Z",
         "coverage_status": "partial",
@@ -83858,6 +83962,43 @@
           "events": 32,
           "chat": 32,
           "website": 32,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T22:34:00.623Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 28,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 28,
+          "chat": 28,
+          "website": 28,
           "complete": null,
           "pct": null
         }
