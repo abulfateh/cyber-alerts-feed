@@ -19,7 +19,7 @@
     "records": 1881,
     "vulnerability": 493,
     "news": 1388,
-    "updates": 2091
+    "updates": 2092
   },
   "items": [
     {
@@ -81792,7 +81792,7 @@
     {
       "id": "vuln-live-php-critical-release-2026-12-17",
       "type": "vulnerability",
-      "title": "PHP schedules security releases for 17 December, with fixes rated Critical",
+      "title": "PHP publishes the security updates announced for 17 December",
       "product": "PHP runtime",
       "cves": [],
       "severity": "Critical",
@@ -81805,7 +81805,7 @@
         "affected_organizations": []
       },
       "first_reported_at": "2026-12-17T09:33:39.207Z",
-      "updated_at": "2026-12-17T09:33:39.207Z",
+      "updated_at": "2026-12-17T14:33:41.684Z",
       "events": [
         {
           "id": "evt-live-php-announce-520-advance-2026-12-17",
@@ -81853,6 +81853,58 @@
               }
             }
           }
+        },
+        {
+          "id": "evt-live-php-security-release-2026-12-17",
+          "title": "PHP publishes the security updates announced for 17 December",
+          "type": "Material Update",
+          "summary": "The PHP team announced availability of security releases 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1. Among other fixes, the changelogs document two Apache module fixes (CVE-2026-151113 and CVE-2026-150630). Critical was the highest rating in the advance notice, not a rating for every fix in this release.",
+          "recommended_action": "1. Identify your PHP branch and apply the corresponding security release.\n2. After patching, verify the PHP version actually running in the service.",
+          "relevant_audience": "PHP administrators and hosting providers",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Material Update\n\n*Product:* PHP runtime\n*Severity:* Critical (highest advance-notice rating)\n\n📅 *Timeline*\n- Release announced: 2026-12-17\n- Update recorded: 2026-12-17 14:33 UTC\n\n🎯 *Relevant audience:* PHP administrators and hosting providers\n\n📝 *Summary*\nThe PHP team announced availability of security releases 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1. Among other fixes, the changelogs document two Apache module fixes (CVE-2026-151113 and CVE-2026-150630). Critical was the highest rating in the advance notice, not a rating for every fix in this release.\n\n✅ *Required action*\n1. Identify your PHP branch and apply the corresponding security release.\n2. After patching, verify the PHP version actually running in the service.\n\n🔗 *Sources*\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php\nhttps://www.php.net/ChangeLog-8.php",
+            "website": "Title: PHP publishes the security updates announced for 17 December\nSeverity Level: Critical (highest advance-notice rating)\nReference No.: Not assigned to release bundle\nDate: 2026-12-17\nCVSS: No single score for the bundle\nThreat Type: Material Update\nTLP: CLEAR\n\nOverview: The PHP team announced availability of security releases 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1. Among other fixes, the changelogs document two Apache module fixes (CVE-2026-151113 and CVE-2026-150630). Critical was the highest rating in the advance notice, not a rating for every fix in this release.\n\nAffected Technologies: PHP branches 8.2, 8.3, 8.4, 8.5, 8.6\nImpacted Sectors: Not specified\n\nMitigation and Immediate Actions:\n1. Identify your PHP branch and apply the corresponding security release.\n2. After patching, verify the PHP version actually running in the service.\n\nReferences:\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php\nhttps://www.php.net/ChangeLog-8.php"
+          },
+          "reported_at": "2026-12-17T14:33:41.684Z",
+          "source_date": "2026-12-17",
+          "product": "PHP runtime",
+          "severity": "Critical",
+          "sources": [
+            "https://www.php.net/archive/2026.php",
+            "https://www.php.net/downloads.php",
+            "https://www.php.net/ChangeLog-8.php"
+          ],
+          "affected_technologies": [
+            "PHP branches 8.2, 8.3, 8.4, 8.5, 8.6"
+          ],
+          "fixed_versions": [
+            "8.2.37",
+            "8.3.38",
+            "8.4.29",
+            "8.5.14",
+            "8.6.1"
+          ],
+          "display_identity": {
+            "product": "PHP runtime",
+            "company": {
+              "name": "PHP",
+              "domain": "php.net"
+            },
+            "affected_organizations": []
+          },
+          "translations": {
+            "ar": {
+              "title": "PHP ينشر التحديثات الأمنية المعلن عنها في 17 ديسمبر",
+              "type": "تحديث أمني جوهري",
+              "summary": "أعلن فريق PHP إتاحة الإصدارات الأمنية 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1. وتوثّق سجلات التغييرات، من بين إصلاحات أخرى، إصلاحين في وحدة Apache (CVE-2026-151113 وCVE-2026-150630). وكان تصنيف «حرجة» أعلى تصنيف في الإشعار المسبق، وليس تصنيفاً لكل إصلاح في هذه الإصدارات.",
+              "recommended_action": "1. حدّد فرع PHP المستخدم وطبّق الإصدار الأمني المناسب لفرعك.\n2. تحقّق بعد التحديث من إصدار PHP الذي تشغّله الخدمة فعلياً.",
+              "relevant_audience": "مسؤولو بيئات PHP ومقدمو الاستضافة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث أمني جوهري\n\n*المنتج:* بيئة تشغيل PHP\n*الخطورة:* حرجة (أعلى تصنيف في الإشعار المسبق)\n\n📅 *التسلسل الزمني*\n- إعلان الإتاحة: 2026-12-17\n- تسجيل التحديث: 2026-12-17 14:33 UTC\n\n🎯 *الجمهور المعني:* مسؤولو بيئات PHP ومقدمو الاستضافة\n\n📝 *الملخص*\nأعلن فريق PHP إتاحة الإصدارات الأمنية 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1. وتوثّق سجلات التغييرات، من بين إصلاحات أخرى، إصلاحين في وحدة Apache (CVE-2026-151113 وCVE-2026-150630). وكان تصنيف «حرجة» أعلى تصنيف في الإشعار المسبق، وليس تصنيفاً لكل إصلاح في هذه الإصدارات.\n\n✅ *الإجراء المطلوب*\n1. حدّد فرع PHP المستخدم وطبّق الإصدار الأمني المناسب لفرعك.\n2. تحقّق بعد التحديث من إصدار PHP الذي تشغّله الخدمة فعلياً.\n\n🔗 *المصادر*\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php\nhttps://www.php.net/ChangeLog-8.php",
+                "website": "العنوان: PHP ينشر التحديثات الأمنية المعلن عنها في 17 ديسمبر\nمستوى الخطورة: حرجة (أعلى تصنيف في الإشعار المسبق)\nالرقم المرجعي: لم يُخصّص للإصدار ككل\nالتاريخ: 2026-12-17\nCVSS: لا توجد درجة موحّدة للإصدار\nنوع التهديد: تحديث أمني جوهري\nTLP: CLEAR\n\nنظرة عامة: أعلن فريق PHP إتاحة الإصدارات الأمنية 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1. وتوثّق سجلات التغييرات، من بين إصلاحات أخرى، إصلاحين في وحدة Apache (CVE-2026-151113 وCVE-2026-150630). وكان تصنيف «حرجة» أعلى تصنيف في الإشعار المسبق، وليس تصنيفاً لكل إصلاح في هذه الإصدارات.\n\nالتقنيات المتأثرة: فروع PHP 8.2، 8.3، 8.4، 8.5، 8.6\nالقطاعات المتأثرة: لم تُحدّد\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّد فرع PHP المستخدم وطبّق الإصدار الأمني المناسب لفرعك.\n2. تحقّق بعد التحديث من إصدار PHP الذي تشغّله الخدمة فعلياً.\n\nالمراجع:\nhttps://www.php.net/archive/2026.php\nhttps://www.php.net/downloads.php\nhttps://www.php.net/ChangeLog-8.php"
+              }
+            }
+          }
         }
       ]
     }
@@ -81867,16 +81919,16 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-17T13:34:03.618Z"
+    "last_verified_event_at": "2026-12-17T14:33:41.684Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T13:34:03.618Z",
+    "checked_at": "2026-12-17T14:34:07.851Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 29,
-      "checked": 6,
-      "unavailable": 23,
+      "checked": 1,
+      "unavailable": 28,
       "unchecked": 0
     },
     "threats": {
@@ -81900,34 +81952,34 @@
       },
       "national_advisories": {
         "planned": 4,
-        "checked": 1,
-        "unavailable": 3,
+        "checked": 0,
+        "unavailable": 4,
         "unchecked": 0,
-        "status": "partial",
+        "status": "failed",
         "consecutive_failures": null
       },
       "vendors": {
         "planned": 8,
-        "checked": 1,
-        "unavailable": 7,
+        "checked": 0,
+        "unavailable": 8,
         "unchecked": 0,
-        "status": "partial",
+        "status": "failed",
         "consecutive_failures": null
       },
       "threat_intelligence": {
         "planned": 3,
-        "checked": 1,
-        "unavailable": 2,
+        "checked": 0,
+        "unavailable": 3,
         "unchecked": 0,
-        "status": "partial",
+        "status": "failed",
         "consecutive_failures": null
       },
       "security_news": {
         "planned": 3,
-        "checked": 2,
-        "unavailable": 1,
+        "checked": 0,
+        "unavailable": 3,
         "unchecked": 0,
-        "status": "partial",
+        "status": "failed",
         "consecutive_failures": null
       },
       "ransomware_breaches": {
@@ -81955,11 +82007,11 @@
         "consecutive_failures": null
       }
     },
-    "coverage_pct": 20.7,
+    "coverage_pct": 3.4,
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": 1,
+    "delayed_alerts": 0,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -81974,9 +82026,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 50,
-      "chat": 50,
-      "website": 50,
+      "events": 51,
+      "chat": 51,
+      "website": 51,
       "complete": null,
       "pct": null
     },
@@ -82690,6 +82742,43 @@
           "events": 54,
           "chat": 54,
           "website": 54,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T13:34:03.618Z",
+        "coverage_status": "partial",
+        "coverage_pct": 20.7,
+        "sources": {
+          "planned": 29,
+          "checked": 6,
+          "unavailable": 23,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 1,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 50,
+          "chat": 50,
+          "website": 50,
           "complete": null,
           "pct": null
         }
