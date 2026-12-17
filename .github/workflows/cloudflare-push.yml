@@ -9,7 +9,7 @@ jobs:
   relay:
     if: github.repository == 'abulfateh/cyber-alerts-feed' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 12
     env:
       RELAY_TOKEN: ${{ secrets.CLOUDFLARE_PUSH_RELAY }}
     steps:
@@ -61,7 +61,21 @@ jobs:
               queue.push({id:e.id,recordId:row.id,recordType:row.type,t,title:e.title.trim().slice(0,120),scope});
             }
           }
-          if(queue.length>20)throw Error('Too many new events for one commit; review the archive diff.');
+          queue.sort((a,b)=>a.t-b.t);
+          const batchSize=20;
+          let failures=0;
           console.log(queue.length+' new eligible events to check.');
-          for(const e of queue.sort((a,b)=>a.t-b.t))if(!await relay([e]))break;
+          batches: for(let start=0;start<queue.length;start+=batchSize){
+            console.log('Processing batch '+(start/batchSize+1)+' of '+Math.ceil(queue.length/batchSize));
+            for(const e of queue.slice(start,start+batchSize)){
+              try{
+                // One request per event preserves independent matching and notifications.
+                if(!await relay([e]))break batches;
+              }catch(err){
+                failures++;
+                console.error('Relay failed for '+e.id+' ('+err.name+')');
+              }
+            }
+          }
+          if(failures)throw Error(failures+' event(s) failed to relay. Review the run before retrying.');
           NODE
