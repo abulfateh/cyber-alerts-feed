@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-15T11:34:36.788Z",
+    "last_included_at": "2026-12-17T03:34:15.329Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -19,7 +19,7 @@
     "records": 1876,
     "vulnerability": 488,
     "news": 1388,
-    "updates": 2084
+    "updates": 2085
   },
   "items": [
     {
@@ -6078,12 +6078,12 @@
     {
       "id": "news-1u2x9wp",
       "type": "news",
-      "title": "Pocket Marche marketplace (Japan) — Data Breach and Service Suspension",
+      "title": "Pocket Marche confirms substantially wider exposure in its 2026-12-14 update",
       "product": "Pocket Marche marketplace (Japan)",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-13T04:31:34.968Z",
-      "updated_at": "2026-12-13T04:31:34.968Z",
+      "updated_at": "2026-12-17T03:34:15.329Z",
       "events": [
         {
           "id": "evt-2026-12-13-1uml7oz",
@@ -6096,8 +6096,86 @@
           "summary": "The operator confirmed exposure affecting 1,696 people, including producer registration documents and consumer contact or profile details. It reports encrypted passwords for 15 people and partial card details for four; it does not store full card numbers or security codes. The latest filing reviewed says the marketplace remained suspended. This is a separate incident from November’s KARTE supplier breach.",
           "recommended_action": "Check official notices and verify unexpected messages about orders or payments through known channels. If notified that your password was affected and you reused it elsewhere, change it on those services.",
           "product": "Pocket Marche marketplace (Japan)"
+        },
+        {
+          "id": "evt-live-pocket-marche-third-disclosure-2026-12-14",
+          "title": "Pocket Marche confirms substantially wider exposure in its 2026-12-14 update",
+          "type": "Cyber News – Data Leak",
+          "summary": "Amekaze Taiyo confirmed additional exposure involving 385,024 consumers and 6,771 producers; the two groups may overlap. Confirmed exposure includes consumer delivery or order information and producer payout amounts and dates, not full card numbers or producer bank-account details. The company listed encrypted passwords and other data as potentially exposed, not confirmed taken. The service remained suspended as of the update.",
+          "recommended_action": "1. Follow the operator’s official notices and change your Pocket Marche password as it recommends. Change it on other services if you reused it.\n2. Verify unexpected messages about orders or payouts through known official channels.",
+          "relevant_audience": "Pocket Marche customers and producers in Japan",
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Affected organizations:* Amekaze Taiyo (Pocket Marche)\n*Severity:* Not rated\n*Affected scope:* Pocket Marche marketplace in Japan\n\n📅 *Timeline*\n- Original disclosure: 2026-12-10\n- Material update: 2026-12-14\n- Publication attempt: 2026-12-17 03:34 UTC\n\n🎯 *Relevant audience:* Pocket Marche customers and producers in Japan\n\n📝 *Summary*\nAmekaze Taiyo confirmed additional exposure involving 385,024 consumers and 6,771 producers; the two groups may overlap. Confirmed exposure includes consumer delivery or order information and producer payout amounts and dates, not full card numbers or producer bank-account details. The company listed encrypted passwords and other data as potentially exposed, not confirmed taken. The service remained suspended as of the update. The newly confirmed exposure and operator guidance remain relevant to customers and producers.\n\n✅ *Required action*\n1. Follow the operator’s official notices and change your Pocket Marche password as it recommends. Change it on other services if you reused it.\n2. Verify unexpected messages about orders or payouts through known official channels.\n\n🔗 *Sources*\nhttps://ame-kaze-taiyo.jp/news/2026121022124596/\nhttps://www.city.hokota.lg.jp/page/page008364.html",
+            "website": "Title: Pocket Marche confirms substantially wider exposure in its 2026-12-14 update\nSeverity Level: Not rated\nReference No.: Not assigned\nDate: 2026-12-14\nCVSS: Not applicable\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: Amekaze Taiyo confirmed additional exposure involving 385,024 consumers and 6,771 producers; the two groups may overlap. Confirmed exposure includes consumer delivery or order information and producer payout amounts and dates, not full card numbers or producer bank-account details. The company listed encrypted passwords and other data as potentially exposed, not confirmed taken. The service remained suspended as of the update. The newly confirmed exposure and operator guidance remain relevant to customers and producers.\n\nAffected Technologies: Pocket Marche marketplace in Japan\nImpacted Sectors: E-commerce\n\nMitigation and Immediate Actions:\n1. Follow the operator’s official notices and change your Pocket Marche password as it recommends. Change it on other services if you reused it.\n2. Verify unexpected messages about orders or payouts through known official channels.\n\nReferences:\nhttps://ame-kaze-taiyo.jp/news/2026121022124596/\nhttps://www.city.hokota.lg.jp/page/page008364.html"
+          },
+          "reported_at": "2026-12-17T03:34:15.329Z",
+          "source_date": "2026-12-14",
+          "sources": [
+            "https://ame-kaze-taiyo.jp/news/2026121022124596/",
+            "https://www.city.hokota.lg.jp/page/page008364.html"
+          ],
+          "display_identity": {
+            "product": "Pocket Marche",
+            "company": {
+              "name": "Amekaze Taiyo",
+              "domain": "ame-kaze-taiyo.jp"
+            },
+            "affected_organizations": [
+              {
+                "name": "Amekaze Taiyo",
+                "domain": "ame-kaze-taiyo.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Pocket Marche marketplace in Japan"
+          ],
+          "impacted_sectors": [
+            "E-commerce"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://ame-kaze-taiyo.jp/news/2026121022124596/",
+              "https://www.city.hokota.lg.jp/page/page008364.html"
+            ],
+            "checked_at": "2026-12-17T03:34:15.329Z",
+            "reason": "The issuer and city identify the affected service, not deliberate sector targeting."
+          },
+          "timeline": [
+            "Original disclosure: 2026-12-10",
+            "Material update: 2026-12-14",
+            "Publication attempt: 2026-12-17 03:34 UTC"
+          ],
+          "translations": {
+            "ar": {
+              "title": "Pocket Marche تؤكد اتساع نطاق تسرب البيانات في تحديث 2026-12-14",
+              "type": "خبر سيبراني: تسرب بيانات",
+              "summary": "أكدت Amekaze Taiyo تسرب بيانات إضافية تخص 385,024 مستهلكاً و6,771 منتجاً، وقد تتداخل المجموعتان. يشمل التسرب المؤكد معلومات التوصيل أو الطلبات للمستهلكين ومبالغ المستحقات ومواعيدها للمنتجين، ولا يشمل أرقام البطاقات الكاملة أو تفاصيل الحسابات المصرفية للمنتجين. وذكرت الشركة أن كلمات المرور المشفرة وبيانات أخرى ربما تسربت، من دون تأكيد الاستيلاء عليها. وظلت الخدمة متوقفة وقت التحديث.",
+              "recommended_action": "1. تابع الإشعارات الرسمية للمشغّل وغيّر كلمة مرور Pocket Marche وفق توصيته. غيّرها في الخدمات الأخرى إذا كنت تستخدم كلمة المرور نفسها.\n2. تحقّق من الرسائل غير المتوقعة بشأن الطلبات أو المستحقات عبر قنوات رسمية معروفة.",
+              "relevant_audience": "عملاء Pocket Marche والمنتجون الذين يستخدمونها في اليابان",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسرب بيانات\n\n*الجهات المتأثرة:* Amekaze Taiyo (Pocket Marche)\n*الخطورة:* غير مصنّفة\n*النطاق المتأثر:* منصة Pocket Marche في اليابان\n\n📅 *التسلسل الزمني*\n- الإفصاح الأولي: 2026-12-10\n- التحديث الجوهري: 2026-12-14\n- محاولة النشر: 2026-12-17 03:34 UTC\n\n🎯 *الجمهور المعني:* عملاء Pocket Marche والمنتجون الذين يستخدمونها في اليابان\n\n📝 *الملخص*\nأكدت Amekaze Taiyo تسرب بيانات إضافية تخص 385,024 مستهلكاً و6,771 منتجاً، وقد تتداخل المجموعتان. يشمل التسرب المؤكد معلومات التوصيل أو الطلبات للمستهلكين ومبالغ المستحقات ومواعيدها للمنتجين، ولا يشمل أرقام البطاقات الكاملة أو تفاصيل الحسابات المصرفية للمنتجين. وذكرت الشركة أن كلمات المرور المشفرة وبيانات أخرى ربما تسربت، من دون تأكيد الاستيلاء عليها. وظلت الخدمة متوقفة وقت التحديث. لا يزال التسرب المؤكد حديثاً وإرشادات المشغّل مهمَّين للعملاء والمنتجين.\n\n✅ *الإجراء المطلوب*\n1. تابع الإشعارات الرسمية للمشغّل وغيّر كلمة مرور Pocket Marche وفق توصيته. غيّرها في الخدمات الأخرى إذا كنت تستخدم كلمة المرور نفسها.\n2. تحقّق من الرسائل غير المتوقعة بشأن الطلبات أو المستحقات عبر قنوات رسمية معروفة.\n\n🔗 *المصادر*\nhttps://ame-kaze-taiyo.jp/news/2026121022124596/\nhttps://www.city.hokota.lg.jp/page/page008364.html",
+                "website": "العنوان: Pocket Marche تؤكد اتساع نطاق تسرب البيانات في تحديث 2026-12-14\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: لم يُخصّص\nالتاريخ: 2026-12-14\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: تسرب بيانات\nTLP: CLEAR\nCVE: N/A\n\nنظرة عامة: أكدت Amekaze Taiyo تسرب بيانات إضافية تخص 385,024 مستهلكاً و6,771 منتجاً، وقد تتداخل المجموعتان. يشمل التسرب المؤكد معلومات التوصيل أو الطلبات للمستهلكين ومبالغ المستحقات ومواعيدها للمنتجين، ولا يشمل أرقام البطاقات الكاملة أو تفاصيل الحسابات المصرفية للمنتجين. وذكرت الشركة أن كلمات المرور المشفرة وبيانات أخرى ربما تسربت، من دون تأكيد الاستيلاء عليها. وظلت الخدمة متوقفة وقت التحديث. لا يزال التسرب المؤكد حديثاً وإرشادات المشغّل مهمَّين للعملاء والمنتجين.\n\nالتقنيات المتأثرة: منصة Pocket Marche في اليابان\nالقطاعات المتأثرة: التجارة الإلكترونية\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تابع الإشعارات الرسمية للمشغّل وغيّر كلمة مرور Pocket Marche وفق توصيته. غيّرها في الخدمات الأخرى إذا كنت تستخدم كلمة المرور نفسها.\n2. تحقّق من الرسائل غير المتوقعة بشأن الطلبات أو المستحقات عبر قنوات رسمية معروفة.\n\nالمراجع:\nhttps://ame-kaze-taiyo.jp/news/2026121022124596/\nhttps://www.city.hokota.lg.jp/page/page008364.html"
+              }
+            }
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Pocket Marche",
+        "company": {
+          "name": "Amekaze Taiyo",
+          "domain": "ame-kaze-taiyo.jp"
+        },
+        "affected_organizations": [
+          {
+            "name": "Amekaze Taiyo",
+            "domain": "ame-kaze-taiyo.jp"
+          }
+        ]
+      }
     },
     {
       "id": "news-h2axas",
@@ -81181,13 +81259,13 @@
     "last_verified_event_at": "2026-12-15T15:33:59.067Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T02:32:38.871Z",
+    "checked_at": "2026-12-17T03:34:15.329Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 26,
-      "checked": 10,
-      "unavailable": 16,
+      "checked": 8,
+      "unavailable": 18,
       "unchecked": 0
     },
     "threats": {
@@ -81203,8 +81281,8 @@
     "source_groups": {
       "national_advisories": {
         "planned": 4,
-        "checked": 2,
-        "unavailable": 2,
+        "checked": 1,
+        "unavailable": 3,
         "unchecked": 0,
         "status": "partial",
         "consecutive_failures": null
@@ -81219,8 +81297,8 @@
       },
       "threat_intelligence": {
         "planned": 3,
-        "checked": 2,
-        "unavailable": 1,
+        "checked": 1,
+        "unavailable": 2,
         "unchecked": 0,
         "status": "partial",
         "consecutive_failures": null
@@ -81266,11 +81344,11 @@
         "consecutive_failures": 0
       }
     },
-    "coverage_pct": 38.5,
+    "coverage_pct": 30.8,
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": 0,
+    "delayed_alerts": 1,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -81285,9 +81363,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 78,
-      "chat": 78,
-      "website": 78,
+      "events": 72,
+      "chat": 72,
+      "website": 72,
       "complete": null,
       "pct": null
     },
@@ -81302,80 +81380,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-16T02:34:08.187Z",
-        "coverage_status": "partial",
-        "coverage_pct": 38.5,
-        "sources": {
-          "planned": 26,
-          "checked": 10,
-          "unavailable": 16,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 2,
-          "saved": 2
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 2,
-        "recovered_records": 0,
-        "delayed_alerts": 1,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 2,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 32,
-          "chat": 32,
-          "website": 32,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-16T03:33:22.637Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 5,
-          "saved": 5
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 5,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 5,
-          "present": 5,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 36,
-          "chat": 36,
-          "website": 36,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-16T04:33:24.229Z",
         "coverage_status": "partial",
@@ -82149,6 +82153,43 @@
           "events": 77,
           "chat": 77,
           "website": 77,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T02:32:38.871Z",
+        "coverage_status": "partial",
+        "coverage_pct": 38.5,
+        "sources": {
+          "planned": 26,
+          "checked": 10,
+          "unavailable": 16,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 78,
+          "chat": 78,
+          "website": 78,
           "complete": null,
           "pct": null
         }
