@@ -76,8 +76,12 @@ class Client:
             time.sleep(delay)
         self._next = time.monotonic() + self._interval
 
-    def get(self, url: str) -> bytes:
+    def get(self, url: str, *, as_json=False) -> bytes:
         host, path, accept, limit_mb = _target(url)
+        if as_json:
+            if accept != "application/xml":
+                raise FetchError("JSON option only valid for monthly documents")
+            accept = "application/json"
         self._wait()
         limit = limit_mb * 1024 * 1024
         headers = {"Accept": accept, "User-Agent": "MSRC-Revision-Trial/1.0"}

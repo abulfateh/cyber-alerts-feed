@@ -47,7 +47,12 @@ jobs:
               echo "::error::No previous snapshot restored. Stopping before any network request."
               exit 1
             fi
-            python3 tools/msrc_trial/collect.py
+            case "$(head -n1 tools/msrc_trial/request.txt)" in
+              collect) python3 tools/msrc_trial/collect.py ;;
+              audit) python3 tools/msrc_trial/audit.py ;;
+              incremental) python3 tools/msrc_trial/incremental.py ;;
+              *) exit 1 ;;
+            esac
           fi
       - name: Save resumable progress
         if: always() && steps.collect.outcome != 'skipped'
