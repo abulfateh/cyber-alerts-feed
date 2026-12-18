@@ -1,0 +1,20 @@
+.actionbox .remedy-note {
+  --note-color:var(--blue);
+  margin-block-start:14px;
+  padding:13px 15px;
+  border-inline-start:3px solid var(--note-color);
+  border-radius:10px;
+  background:var(--panel);
+  background:color-mix(in srgb,var(--note-color) 7%,var(--panel));
+  text-align:start;
+  color:var(--text);
+  overflow-wrap:anywhere;
+}
+.actionbox .remedy-note.exposure{--note-color:var(--yellow)}
+.actionbox .remedy-note.not_required{--note-color:var(--green)}
+.actionbox .remedy-note strong{color:var(--note-color);font-size:.94rem;line-height:1.5}
+.actionbox .remedy-note p{margin:5px 0 0;color:var(--ink);font-size:.94rem;line-height:1.62;white-space:pre-line}
+.actionbox .remedy-note:lang(ar) p{line-height:1.85}
+.actionbox .remedy-note a{display:inline-flex;gap:6px;align-items:center;color:var(--blue);min-height:34px;margin-top:4px;font-size:.86rem;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.actionbox .remedy-note a .icon{height:14px;width:14px}
+@media(max-width:500px){.actionbox .remedy-note{padding:11px 12px}}
