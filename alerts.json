@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-17T13:34:03.618Z",
+    "last_included_at": "2026-12-18T08:34:34.371Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -19,7 +19,7 @@
     "records": 1887,
     "vulnerability": 497,
     "news": 1390,
-    "updates": 2099
+    "updates": 2100
   },
   "items": [
     {
@@ -82247,13 +82247,13 @@
     },
     {
       "id": "news-live-redis-development-breach-2026-12-16",
-      "title": "Redis reports development-system compromise and access to customer backups",
+      "title": "Redis completes release review and finds no software tampering",
       "type": "news",
       "product": "Redis",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-16T21:34:18.490Z",
-      "updated_at": "2026-12-16T21:34:18.490Z",
+      "updated_at": "2026-12-18T08:34:34.371Z",
       "display_identity": {
         "product": null,
         "company": null,
@@ -82320,6 +82320,63 @@
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حادث في سلسلة التوريد\n\n*الجهات المتأثرة:* Redis\n*الخطورة:* غير مصنّفة\n*النطاق المتأثر:* أنظمة تطوير Redis والنسخ الاحتياطية للعملاء\n\n📅 *التسلسل الزمني*\n- الإفصاح: 2026-12-16\n- توثيق التقرير: 2026-12-16 21:34 UTC\n\n🎯 *الجمهور المعني:* عملاء Redis والفرق التي تدير عمليات نشرها\n\n📝 *الملخص*\nأفاد The Hacker News بأن Redis أكدت انكشاف بيانات اعتماد لمستودعات داخلية، وأن المهاجم حصل على بيانات نسخ احتياطية من 26 قاعدة بيانات لعملاء. وقالت Redis إن مراجعتها حتى الآن لم تؤكد العبث بحزمها البرمجية أو صور الحاويات، وإن مراجعة الإصدارات مستمرة.\n\n✅ *الإجراء المطلوب*\n1. تابع التحديثات الأمنية من Redis وتحقق من الحزم البرمجية عبر القنوات الموثوقة المعتادة. إذا أخطرتك Redis بتأثر إحدى قواعد بياناتك، فاتبع تعليماتها الخاصة بالحادث.\n\n🔗 *المصادر*\nhttps://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
                 "website": "العنوان: Redis تفيد باختراق أنظمة التطوير والوصول إلى نسخ احتياطية لعملاء\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: لم يُخصّص\nالتاريخ: 2026-12-16\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حادث في سلسلة التوريد\nTLP: CLEAR\nCVE: N/A\n\nنظرة عامة: أفاد The Hacker News بأن Redis أكدت انكشاف بيانات اعتماد لمستودعات داخلية، وأن المهاجم حصل على بيانات نسخ احتياطية من 26 قاعدة بيانات لعملاء. وقالت Redis إن مراجعتها حتى الآن لم تؤكد العبث بحزمها البرمجية أو صور الحاويات، وإن مراجعة الإصدارات مستمرة.\n\nالتقنيات المتأثرة: أنظمة تطوير Redis والنسخ الاحتياطية للعملاء\nالقطاعات المتأثرة: البرمجيات والخدمات السحابية\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تابع التحديثات الأمنية من Redis وتحقق من الحزم البرمجية عبر القنوات الموثوقة المعتادة. إذا أخطرتك Redis بتأثر إحدى قواعد بياناتك، فاتبع تعليماتها الخاصة بالحادث.\n\nالمراجع:\nhttps://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+              }
+            }
+          }
+        },
+        {
+          "id": "evt-live-redis-release-review-complete-2026-12-17",
+          "title": "Redis completes release review and finds no software tampering",
+          "type": "Supply-chain Incident Update",
+          "summary": "Redis completed its review of software releases and found that the attacker had not modified, replaced or published Redis software. This finding covers official packages, container images, client libraries and the Redis Cloud Terraform provider. It does not reverse the earlier disclosure that the attacker accessed customer backups. New releases remained paused at the time of the update.",
+          "recommended_action": "1. If you install Redis Open Source from packages.redis.io, replace the old signing key using Redis’s APT or RPM instructions before the next install or update. Verify package signatures against the replacement key.\n2. Redis advises that no rollback, version pinning or reinstall is needed because of this incident. If Redis notified your organization about backup access, continue assessing that exposure separately.",
+          "relevant_audience": "Organizations: Redis administrators, release engineers and incident responders.",
+          "reported_at": "2026-12-18T08:34:34.371Z",
+          "source_date": "2026-12-17",
+          "product": "Redis",
+          "affected_technologies": [
+            "Redis"
+          ],
+          "sources": [
+            "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+          ],
+          "timeline": [
+            "Original disclosure: 2026-12-16 16:14 UTC",
+            "Release review completed: 2026-12-17 23:26 UTC"
+          ],
+          "display_identity": {
+            "product": null,
+            "company": null,
+            "affected_organizations": [
+              {
+                "name": "Redis",
+                "domain": "redis.io"
+              }
+            ]
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+            ],
+            "checked_at": "2026-12-18T08:34:34.371Z",
+            "reason": "Redis did not identify a targeted sector."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Supply-chain Incident Update\n\n*Product:* Redis\n*Development type:* Redis completes release review and finds no software tampering\n\n📅 *Timeline*\n- Original disclosure: 2026-12-16 16:14 UTC\n- Release review completed: 2026-12-17 23:26 UTC\n\n🎯 *Relevant audience:* Organizations: Redis administrators, release engineers and incident responders.\n\n📝 *Summary*\nRedis completed its review of software releases and found that the attacker had not modified, replaced or published Redis software. This finding covers official packages, container images, client libraries and the Redis Cloud Terraform provider. It does not reverse the earlier disclosure that the attacker accessed customer backups. New releases remained paused at the time of the update.\n\n✅ *Required action*\n1. If you install Redis Open Source from packages.redis.io, replace the old signing key using Redis’s APT or RPM instructions before the next install or update. Verify package signatures against the replacement key.\n2. Redis advises that no rollback, version pinning or reinstall is needed because of this incident. If Redis notified your organization about backup access, continue assessing that exposure separately.\n\n🔗 *Sources*\nRedis:\nhttps://redis.io/blog/security-incident-redis-development-systems-122026/",
+            "website": "Title: Redis completes release review and finds no software tampering\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Supply-chain Incident Update\nTLP: CLEAR\n\nOverview: Redis completed its review of software releases and found that the attacker had not modified, replaced or published Redis software. This finding covers official packages, container images, client libraries and the Redis Cloud Terraform provider. It does not reverse the earlier disclosure that the attacker accessed customer backups. New releases remained paused at the time of the update.\n\nAffected Technologies: Redis\n\nTimeline:\n- Original disclosure: 2026-12-16 16:14 UTC\n- Release review completed: 2026-12-17 23:26 UTC\n\nMitigation and Immediate Actions:\n1. If you install Redis Open Source from packages.redis.io, replace the old signing key using Redis’s APT or RPM instructions before the next install or update. Verify package signatures against the replacement key.\n2. Redis advises that no rollback, version pinning or reinstall is needed because of this incident. If Redis notified your organization about backup access, continue assessing that exposure separately.\n\nReferences:\nRedis: https://redis.io/blog/security-incident-redis-development-systems-122026/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Redis تستكمل مراجعة إصداراتها ولا ترصد تلاعباً بالبرمجيات",
+              "type": "تحديث بشأن حادثة في سلسلة التوريد",
+              "summary": "استكملت Redis مراجعة إصداراتها وخلصت إلى أن المهاجم لم يعدّل برمجياتها أو يستبدلها أو ينشرها. ويشمل ذلك الحزم الرسمية وصور الحاويات ومكتبات العملاء وموفّر Redis Cloud لـTerraform. ولا تلغي هذه النتيجة الإفصاح السابق عن وصول المهاجم إلى نسخ احتياطية لعملاء. وظل نشر الإصدارات الجديدة معلقاً وقت التحديث.",
+              "recommended_action": "1. إذا كنت تثبّت Redis Open Source من packages.redis.io، فاستبدل مفتاح التوقيع القديم باتباع إرشادات Redis الخاصة بـAPT أو RPM قبل التثبيت أو التحديث التالي. تحقّق من توقيعات الحزم باستخدام المفتاح البديل.\n2. توضح Redis أن الحادثة لا تستدعي الرجوع إلى إصدار سابق أو تثبيت إصدار بعينه أو إعادة التثبيت. إذا أخطرت Redis مؤسستك بالوصول إلى النسخ الاحتياطية، فواصل تقييم ذلك التعرّض على نحو مستقل.",
+              "relevant_audience": "المؤسسات: مسؤولو Redis ومهندسو الإصدارات وفرق الاستجابة للحوادث.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* تحديث بشأن حادثة في سلسلة التوريد\n\n*المنتج:* Redis\n*التطور:* Redis تستكمل مراجعة إصداراتها ولا ترصد تلاعباً بالبرمجيات\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-16 16:14 UTC\n- اكتمال مراجعة الإصدارات: 2026-12-17 23:26 UTC\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو Redis ومهندسو الإصدارات وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nاستكملت Redis مراجعة إصداراتها وخلصت إلى أن المهاجم لم يعدّل برمجياتها أو يستبدلها أو ينشرها. ويشمل ذلك الحزم الرسمية وصور الحاويات ومكتبات العملاء وموفّر Redis Cloud لـTerraform. ولا تلغي هذه النتيجة الإفصاح السابق عن وصول المهاجم إلى نسخ احتياطية لعملاء. وظل نشر الإصدارات الجديدة معلقاً وقت التحديث.\n\n✅ *الإجراء المطلوب*\n1. إذا كنت تثبّت Redis Open Source من packages.redis.io، فاستبدل مفتاح التوقيع القديم باتباع إرشادات Redis الخاصة بـAPT أو RPM قبل التثبيت أو التحديث التالي. تحقّق من توقيعات الحزم باستخدام المفتاح البديل.\n2. توضح Redis أن الحادثة لا تستدعي الرجوع إلى إصدار سابق أو تثبيت إصدار بعينه أو إعادة التثبيت. إذا أخطرت Redis مؤسستك بالوصول إلى النسخ الاحتياطية، فواصل تقييم ذلك التعرّض على نحو مستقل.\n\n🔗 *المصادر*\nRedis:\nhttps://redis.io/blog/security-incident-redis-development-systems-122026/",
+                "website": "العنوان: Redis تستكمل مراجعة إصداراتها ولا ترصد تلاعباً بالبرمجيات\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: تحديث بشأن حادثة في سلسلة التوريد\nTLP: CLEAR\n\nنظرة عامة: استكملت Redis مراجعة إصداراتها وخلصت إلى أن المهاجم لم يعدّل برمجياتها أو يستبدلها أو ينشرها. ويشمل ذلك الحزم الرسمية وصور الحاويات ومكتبات العملاء وموفّر Redis Cloud لـTerraform. ولا تلغي هذه النتيجة الإفصاح السابق عن وصول المهاجم إلى نسخ احتياطية لعملاء. وظل نشر الإصدارات الجديدة معلقاً وقت التحديث.\n\nالتقنيات المتأثرة: Redis\n\nالتسلسل الزمني:\n- الإفصاح الأصلي: 2026-12-16 16:14 UTC\n- اكتمال مراجعة الإصدارات: 2026-12-17 23:26 UTC\n\nالتخفيف والإجراءات الفورية:\n1. إذا كنت تثبّت Redis Open Source من packages.redis.io، فاستبدل مفتاح التوقيع القديم باتباع إرشادات Redis الخاصة بـAPT أو RPM قبل التثبيت أو التحديث التالي. تحقّق من توقيعات الحزم باستخدام المفتاح البديل.\n2. توضح Redis أن الحادثة لا تستدعي الرجوع إلى إصدار سابق أو تثبيت إصدار بعينه أو إعادة التثبيت. إذا أخطرت Redis مؤسستك بالوصول إلى النسخ الاحتياطية، فواصل تقييم ذلك التعرّض على نحو مستقل.\n\nالمراجع:\nRedis: https://redis.io/blog/security-incident-redis-development-systems-122026/"
               }
             }
           }
@@ -83524,10 +83581,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-17T19:33:10.918Z"
+    "last_verified_event_at": "2026-12-18T08:34:34.371Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-17T23:32:53.556Z",
+    "checked_at": "2026-12-18T08:34:34.371Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -83541,8 +83598,8 @@
       "saved": 1
     },
     "kev": {
-      "detected": 1,
-      "saved": 1
+      "detected": 0,
+      "saved": 0
     },
     "pending_records": 0,
     "health_version": 2,
@@ -83614,8 +83671,8 @@
     },
     "coverage_pct": 3.4,
     "consecutive_failures": null,
-    "newly_archived": 1,
-    "recovered_records": 0,
+    "newly_archived": 0,
+    "recovered_records": 1,
     "delayed_alerts": 0,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
@@ -83631,9 +83688,9 @@
       "pct": 100
     },
     "completeness": {
-      "events": 24,
-      "chat": 24,
-      "website": 24,
+      "events": 17,
+      "chat": 17,
+      "website": 17,
       "complete": null,
       "pct": null
     },
@@ -83648,339 +83705,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-16T23:34:03.597Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 14,
-          "unchecked": 1
-        },
-        "threats": {
-          "detected": 2,
-          "saved": 2
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 2,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 2,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 81,
-          "chat": 81,
-          "website": 81,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T00:33:28.282Z",
-        "coverage_status": "partial",
-        "coverage_pct": 42.3,
-        "sources": {
-          "planned": 26,
-          "checked": 11,
-          "unavailable": 15,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 0,
-          "saved": 0
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 0,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 0,
-          "present": 0,
-          "pct": null
-        },
-        "completeness": {
-          "events": 81,
-          "chat": 81,
-          "website": 81,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T01:33:02.028Z",
-        "coverage_status": "partial",
-        "coverage_pct": 34.6,
-        "sources": {
-          "planned": 26,
-          "checked": 9,
-          "unavailable": 17,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 1,
-          "saved": 1
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 77,
-          "chat": 77,
-          "website": 77,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T02:32:38.871Z",
-        "coverage_status": "partial",
-        "coverage_pct": 38.5,
-        "sources": {
-          "planned": 26,
-          "checked": 10,
-          "unavailable": 16,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 78,
-          "chat": 78,
-          "website": 78,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T03:34:15.329Z",
-        "coverage_status": "partial",
-        "coverage_pct": 30.8,
-        "sources": {
-          "planned": 26,
-          "checked": 8,
-          "unavailable": 18,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 1,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 72,
-          "chat": 72,
-          "website": 72,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T04:33:00.067Z",
-        "coverage_status": "partial",
-        "coverage_pct": 30.8,
-        "sources": {
-          "planned": 26,
-          "checked": 8,
-          "unavailable": 18,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 1,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 73,
-          "chat": 73,
-          "website": 73,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T05:32:50.405Z",
-        "coverage_status": "partial",
-        "coverage_pct": 30.8,
-        "sources": {
-          "planned": 26,
-          "checked": 8,
-          "unavailable": 18,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 0,
-          "saved": 0
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 0,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 0,
-          "present": 0,
-          "pct": null
-        },
-        "completeness": {
-          "events": 69,
-          "chat": 69,
-          "website": 69,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T06:32:40.673Z",
-        "coverage_status": "partial",
-        "coverage_pct": 30.8,
-        "sources": {
-          "planned": 26,
-          "checked": 8,
-          "unavailable": 18,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 69,
-          "chat": 69,
-          "website": 69,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T07:32:39.760Z",
-        "coverage_status": "partial",
-        "coverage_pct": 30.8,
-        "sources": {
-          "planned": 26,
-          "checked": 8,
-          "unavailable": 18,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 1,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 69,
-          "chat": 69,
-          "website": 69,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-17T09:33:39.207Z",
         "coverage_status": "partial",
@@ -84384,6 +84108,43 @@
           "events": 28,
           "chat": 28,
           "website": 28,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-17T23:32:53.556Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 28,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 1,
+          "saved": 1
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 24,
+          "chat": 24,
+          "website": 24,
           "complete": null,
           "pct": null
         }
