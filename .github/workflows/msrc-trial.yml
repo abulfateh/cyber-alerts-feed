@@ -67,6 +67,14 @@ jobs:
               *) exit 1 ;;
             esac
           fi
+      - name: Verify public metadata handoff
+        id: handoff
+        if: success()
+        run: |
+          if grep -qx 'shadow-pair-02' tools/msrc_trial/request.txt; then
+            python3 tools/msrc_trial/transfer.py export
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Save resumable progress
         if: always() && steps.collect.outcome != 'skipped'
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -81,3 +89,13 @@ jobs:
           path: trial-results/
           retention-days: 7
           if-no-files-found: warn
+
+      - name: Save verified public metadata for the parallel reader
+        if: steps.handoff.outputs.ready == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: msrc-shadow-seed-${{ github.run_id }}
+          path: seed.json.gz
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
