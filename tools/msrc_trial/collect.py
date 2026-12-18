@@ -90,7 +90,8 @@ def doc_id(path):
     return identity(path.split("/")[-1].removesuffix(".json"))
 
 
-def history(kind, path, body):
+def history(kind, path, body, *, start=None, end=None):
+    start, end = start or START, end or END
     fingerprint = None
     if kind == "cvrf":
         count, rows = parse_month(body, path)
@@ -113,7 +114,7 @@ def history(kind, path, body):
     relevant = []
     for row in rows:
         stamp = instant(row["at"])
-        if START <= stamp <= END:
+        if start <= stamp <= end:
             relevant.append([identity(row["id"]), stamp, version(row["version"]),
                              str(row["version"]), str(row.get("native", row["version"]))])
     return dict(items=count, revisions=len(rows), matches=relevant,

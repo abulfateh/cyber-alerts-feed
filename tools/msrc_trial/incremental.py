@@ -1,0 +1,234 @@
+"""Experimental MSRC delta ingestion, independent of production and the frozen scan."""
+import json
+import os
+import time
+from collections import defaultdict
+from datetime import datetime, timedelta
+
+from audit import baseline
+from collect import (API, CSAF, START, END, INDEXES, FEEDS, STATE, OUT, doc_id,
+                     digest, history, instant, parse_index, put, utc)
+from transport import Client, Cooldown, FetchError
+
+OVERLAP = timedelta(hours=1)
+
+
+def floor(watermark):
+    return max(START, instant((datetime.fromisoformat(watermark) - OVERLAP).isoformat()))
+
+
+def choose(previous, current, watermark):
+    """Compare all rows, including new paths carrying old dates and backdated changes."""
+    lo = floor(watermark)
+    removed, selected = [], set()
+    for kind, entries in current.items():
+        old = previous[kind]
+        prefix = "cvrf" if kind == "updates" else kind
+        removed.extend(prefix + "/" + path for path in old.keys() - entries.keys())
+        for path, value in entries.items():
+            dates = value if kind == "updates" else [value]
+            # Include entries revised after cutoff to inspect their earlier history.
+            if old.get(path) != value or max(dates) >= lo:
+                selected.add(prefix + "/" + path)
+    return selected, sorted(removed)
+
+
+def related(index, ids):
+    return {kind + "/" + path for kind in FEEDS for path in index[kind] if doc_id(path) in ids}
+
+
+def url_for(key):
+    kind, path = key.split("/", 1)
+    return API + "cvrf/" + path if kind == "cvrf" else CSAF + key
+
+
+def evidence(records, aliases, until):
+    """Group equivalent versions only under the reviewed, source-specific mapping."""
+    result = defaultdict(set)
+    for src, record in records.items():
+        for key, at, ver, raw, native in record["matches"]:
+            if at <= until:
+                canonical = aliases.get((src, key, at, raw, native), ver)
+                result[key, at, canonical].add((src, raw, native))
+    return result
+
+
+def merge(old, fresh):
+    result = defaultdict(set, {k: set(v) for k, v in old.items()})
+    for k, v in fresh.items():
+        result[k].update(v)
+    return result
+
+
+def serialize(events):
+    return [[*key, sorted(group)] for key, group in sorted(events.items())]
+
+
+def restore(data):
+    return {(k, t, v): {tuple(p) for p in sources} for k, t, v, sources in data}
+
+
+def conflicts(events):
+    versions = defaultdict(set)
+    for key, at, ver in events:
+        versions[key, at].add(ver)
+    return [list(k) for k, v in versions.items() if len(v) > 1]
+
+
+def aliases_from(audit, docs):
+    aliases = {}
+    for entry in audit["version_reviews"]:
+        if not entry["resolved"]:
+            continue
+        for src in entry["sources"]:
+            for key, at, _, raw, native in docs[src]["matches"]:
+                if (key, at) == (entry["id"], entry["at"]):
+                    aliases[src, key, at, raw, native] = entry["canonical"]
+    return aliases
+
+
+def metadata_only(review):
+    """No readable vulnerability rows, anomalous document dates, no claim about history."""
+    x = review.get("xml") or {}
+    return (review.get("reason") in ("no_explicit_json_array", "empty_anomalous_dates")
+            and review.get("xml_items") == 0 and review.get("json_items") in (None, 0)
+            and x == review.get("json") and x.get("id_matches") and x.get("sentinel")
+            and x["first"] == review["index_dates"][0] and review["index_dates"][1] < x["first"]
+            and bool(review.get("xml_sha")) and bool(review.get("json_sha")))
+
+
+def replay(index, docs, aliases, split, cutoff):
+    """Hold out the later rows, select using the frozen indexes, compare to a full read."""
+    full = evidence(docs, aliases, cutoff)
+    prior = evidence(docs, aliases, split)
+    selected, _ = choose(index, index, split)
+    available = {k: docs[k] for k in selected if k in docs}
+    ids = {k for k, t, v in evidence(available, aliases, cutoff) if t >= floor(split)}
+    selected |= related(index, ids)
+    picked = {k: docs[k] for k in selected if k in docs}
+    fresh = evidence(picked, aliases, cutoff)
+    result = merge(prior, fresh)
+    retry = merge(result, fresh)
+    return dict(after=split, until=cutoff, reads=len(selected), missing_documents=len(selected - docs.keys()),
+                expected_new=len(full.keys() - prior.keys()), detected_new=len(result.keys() - prior.keys()),
+                distinct=len(result), missed=len(full.keys() - result.keys()), extra=len(result.keys() - full.keys()),
+                same_evidence=full == result, duplicate_keys_on_retry=len(retry.keys() - result.keys()),
+                identical_retry=retry == result, version_conflicts=len(conflicts(result)))
+
+
+def validate_replay(r):
+    return (r["expected_new"] > 0 and r["same_evidence"] and not r["missing_documents"]
+            and r["identical_retry"] and not r["missed"] and not r["extra"] and not r["version_conflicts"])
+
+
+def run(client, cap, cutoff):
+    clock = time.monotonic()
+    saved, frozen, docs, signature = baseline()
+    audit = json.loads((STATE / "audit.json").read_text())
+    if audit["snapshot"] != signature or audit["documents"].keys() != saved["failed"].keys():
+        raise ValueError("audit mismatch")
+    aliases = aliases_from(audit, docs)
+    reference = evidence(docs, aliases, END)
+    review = {p: v for p, v in audit["documents"].items() if metadata_only(v)}
+    checks = [
+        replay(frozen, docs, aliases, instant(a), instant(b)) for a, b in [
+            ("2026-12-18T00:35:00Z", "2026-12-18T01:35:00Z"),
+            ("2026-12-18T01:00:00Z", "2026-12-18T01:15:00Z"),
+            ("2026-12-18T01:15:00Z", END),
+            ("2026-12-17T14:00:00Z", "2026-12-17T15:00:00Z")]]
+    report = dict(reference_keys=len(reference), version_conflicts=len(conflicts(reference)),
+                  historical_metadata_only=len(review), historical_coverage="unverified",
+                  historical_exceptions=len(saved["failed"]), replays=checks,
+                  unchanged_production=True, cutoff=cutoff)
+    put(OUT / "review.json", dict(audit=audit, retained_metadata_only=sorted(review)))
+    put(OUT / "canonical.json", serialize(reference))
+    if (not all(map(validate_replay, checks)) or conflicts(reference)
+            or len(review) != len(saved["failed"])):
+        report["status"] = "review_required"
+        return report
+    cursor = STATE / "delta.json"
+    if cursor.exists():
+        previous = json.loads(cursor.read_text())
+        if previous["baseline"] != signature:
+            raise ValueError("previous scope differs")
+        prior, watermark = previous["index"], previous["cutoff"]
+        known = restore(previous["events"])
+    else:
+        prior, watermark, known = frozen, END, reference
+    if cutoff < watermark:
+        raise ValueError("cutoff moved backwards")
+    # Only the trial cursor can move. A changed historical file reopens its review.
+    report.update(previous_cutoff=watermark, overlap_from=floor(watermark), prior_keys=len(known))
+    scan = time.monotonic()
+    current, retrieved, pending = {}, {}, []
+    try:
+        for name, url in INDEXES.items():
+            current[name] = parse_index(name, client.get(url))
+        selected, removed = choose(prior, current, watermark)
+        report.update(index_rows={k: len(v) for k, v in current.items()}, removed_paths=len(removed))
+        if removed:
+            put(OUT / "disappeared.json", removed)
+            report["status"] = "index_review_required"
+            return report
+        report["changed_index_rows"] = sum(val != prior[k].get(path) for k, feed in current.items()
+                                            for path, val in feed.items())
+        ids = set()
+        while True:
+            pending = sorted(selected - retrieved.keys())
+            if not pending:
+                break
+            for key in pending:
+                if len(retrieved) >= cap or time.monotonic() - scan > 460:
+                    report["status"] = "work_remaining"
+                    return report
+                kind, path = key.split("/", 1)
+                record = history(kind, path, client.get(url_for(key)), start=START, end=cutoff)
+                retrieved[key] = record
+                for item, at, ver, raw, native in record["matches"]:
+                    if at >= floor(watermark) or (item, at, ver) not in known:
+                        ids.add(item)
+            selected |= related(current, ids)
+        fresh = evidence(retrieved, aliases, cutoff)
+        merged = merge(known, fresh)
+        added = fresh.keys() - known.keys()
+        changes = {k: merged[k] for k in merged if merged[k] != known.get(k)}
+        unmatched = {(doc_id(p), d) for f in FEEDS for p, d in current[f].items()
+                     if floor(watermark) <= d <= cutoff} - {(k, at) for k, at, v in fresh}
+        put(OUT / "delta.json", serialize(changes))
+        put(OUT / "review-queue.json", {"unmatched": sorted(unmatched), "conflicts": conflicts(merged)})
+        report.update(new_keys=len(added), late_keys=sum(k[1] <= watermark for k in added),
+                      evidence_updates=len(changes) - len(added), known_keys=len(merged),
+                      unmatched=len(unmatched), version_conflicts=len(conflicts(merged)))
+        if conflicts(merged) or unmatched:
+            report["status"] = "unresolved_delta"
+            return report
+        # Advance atomically only after every selected source and comparison passed.
+        put(cursor, dict(baseline=signature, index=current, cutoff=cutoff, events=serialize(merged)))
+        report["status"] = "delta_checked"
+    except Cooldown as exc:
+        report.update(status="cooldown", retry_after=utc(exc.until))
+    except (FetchError, ValueError, TypeError, KeyError, OverflowError) as exc:
+        report.update(status="incomplete", error=str(exc) if isinstance(exc, FetchError) else type(exc).__name__)
+    finally:
+        report.update(indexes_read=len(current), documents_read=len(retrieved),
+                      live_seconds=round(time.monotonic() - scan, 3),
+                      elapsed_seconds=round(time.monotonic() - clock, 3))
+        put(OUT / "reads.json", retrieved)
+        put(OUT / "pending.json", sorted(set(pending) - retrieved.keys()))
+    return report
+
+
+if __name__ == "__main__":
+    args = Path(__file__).with_name("request.txt").read_text().splitlines()
+    if len(args) != 3 or args[0] != "incremental" or not 1 <= int(args[1]) <= 200:
+        raise ValueError("invalid trial request")
+    result = run(Client(STATE, min_interval=1.5), int(args[1]), instant(utc(time.time())))
+    put(OUT / "incremental.json", result)
+    print("DELTA", json.dumps(result, sort_keys=True))
+    if "GITHUB_STEP_SUMMARY" in os.environ:
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as dest:
+            print("### MSRC incremental trial", file=dest)
+            print("Trial evidence only. Historical coverage remains unverified.", file=dest)
+            print("\n```json\n" + json.dumps(result, indent=2) + "\n```", file=dest)
+    if result["status"] != "delta_checked":
+        raise SystemExit(1)
