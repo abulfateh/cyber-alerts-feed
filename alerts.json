@@ -16,12 +16,107 @@
     }
   },
   "counts": {
-    "records": 1891,
-    "vulnerability": 501,
+    "records": 1892,
+    "vulnerability": 502,
     "news": 1390,
     "updates": 2107
   },
   "items": [
+    {
+      "id": "cve-2026-138442",
+      "type": "vulnerability",
+      "title": "ServiceNow patches a critical sandbox issue in AI Platform",
+      "product": "ServiceNow AI Platform",
+      "vendor": "ServiceNow",
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "first_reported_at": "2026-12-18T14:33:15.970Z",
+      "updated_at": "2026-12-18T14:33:15.970Z",
+      "display_identity": {
+        "product": "ServiceNow AI Platform",
+        "company": {
+          "name": "ServiceNow",
+          "domain": "servicenow.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "ServiceNow",
+        "product": "ServiceNow AI Platform",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "ServiceNow’s advisory says it did not identify malicious exploitation; this does not rule out exploitation elsewhere.",
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-138442-servicenow-advisory-2026-12-17",
+          "title": "ServiceNow patches a critical sandbox issue in AI Platform",
+          "type": "Vulnerability Alert",
+          "summary": "ServiceNow issued CVE-2026-138442 on December 17 and rated it Critical. The flaw affects script isolation in the AI Platform and does not require authentication. ServiceNow says it found no evidence of malicious exploitation.",
+          "relevant_audience": "Organizations: ServiceNow platform administrators and vulnerability management teams",
+          "recommended_action": "1. For self-hosted instances, check the exact release and patch identifier against advisory KB3241765. If affected, promptly apply the vendor-listed patch for that release or upgrade to a fixed release.\n2. Verify that the instance reports a fixed build listed in the advisory. If ServiceNow manages the instance, confirm its patch status with the provider.",
+          "reported_at": "2026-12-18T14:33:15.970Z",
+          "source_date": "2026-12-17",
+          "timeline": [
+            "ServiceNow dates the advisory’s first publication to 2026-12-16 and issuance of the CVE to 2026-12-17. Canada’s Cyber Centre published its advisory on 2026-12-18."
+          ],
+          "sources": [
+            "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+            "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
+          ],
+          "product": "ServiceNow AI Platform",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-138442"
+          ],
+          "display_identity": {
+            "product": "ServiceNow AI Platform",
+            "company": {
+              "name": "ServiceNow",
+              "domain": "servicenow.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "ServiceNow",
+            "product": "ServiceNow AI Platform",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "ServiceNow’s advisory says it did not identify malicious exploitation; this does not rule out exploitation elsewhere.",
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* ServiceNow AI Platform\n*Severity:* Critical\n*CVE:* CVE-2026-138442\n\n📅 *Timeline*\nServiceNow dates the advisory’s first publication to 2026-12-16 and issuance of the CVE to 2026-12-17. Canada’s Cyber Centre published its advisory on 2026-12-18.\n\n🎯 *Relevant audience:* Organizations: ServiceNow platform administrators and vulnerability management teams\n\n📝 *Summary*\nServiceNow issued CVE-2026-138442 on December 17 and rated it Critical. The flaw affects script isolation in the AI Platform and does not require authentication. ServiceNow says it found no evidence of malicious exploitation.\n\n✅ *Required action*\n1. For self-hosted instances, check the exact release and patch identifier against advisory KB3241765. If affected, promptly apply the vendor-listed patch for that release or upgrade to a fixed release.\n2. Verify that the instance reports a fixed build listed in the advisory. If ServiceNow manages the instance, confirm its patch status with the provider.\n\n🔗 *Sources*\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765\nhttps://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+            "website": "Title: ServiceNow patches a critical sandbox issue in AI Platform\nSeverity Level: Critical\nReference No.: CVE-2026-138442\nDate: 2026-12-18\nCVSS: Not verified\nThreat Type: Sandbox escape\nTLP: CLEAR\nCVE: CVE-2026-138442\n\nOverview: ServiceNow issued CVE-2026-138442 on December 17 and rated it Critical. The flaw affects script isolation in the AI Platform and does not require authentication. ServiceNow says it found no evidence of malicious exploitation.\n\nAffected Technologies: ServiceNow AI Platform; consult KB3241765 for release-specific scope.\n\nTimeline: ServiceNow dates the advisory’s first publication to 2026-12-16 and issuance of the CVE to 2026-12-17. Canada’s Cyber Centre published its advisory on 2026-12-18.\n\nMitigation and Immediate Actions:\n1. For self-hosted instances, check the exact release and patch identifier against advisory KB3241765. If affected, promptly apply the vendor-listed patch for that release or upgrade to a fixed release.\n2. Verify that the instance reports a fixed build listed in the advisory. If ServiceNow manages the instance, confirm its patch status with the provider.\n\nReferences:\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765\nhttps://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
+          },
+          "translations": {
+            "ar": {
+              "title": "ServiceNow تعالج ثغرة حرجة في عزل تنفيذ البرامج بمنصة AI Platform",
+              "type": "تنبيه ثغرة",
+              "summary": "أعلنت ServiceNow عن الثغرة CVE-2026-138442 في 17 ديسمبر وصنّفتها حرجة. تمس الثغرة عزل تنفيذ البرامج في منصة AI Platform ولا تتطلب مصادقة. وأفادت ServiceNow بأنها لم تجد دليلاً على استغلال خبيث.",
+              "relevant_audience": "المؤسسات: مسؤولو منصة ServiceNow وفرق إدارة الثغرات",
+              "recommended_action": "1. للبيئات ذاتية الاستضافة، طابق معرّف الإصدار والتصحيح الفعليين مع نشرة KB3241765. إذا كانت البيئة متأثرة، فطبّق سريعاً التصحيح المحدد لذلك الإصدار أو حدّث إلى إصدار مصحح.\n2. تحقّق من أن البيئة تُظهر رقم بناء مصححاً مدرجاً في النشرة. وإذا كانت ServiceNow تدير البيئة، فأكّد حالة التصحيح معها.",
+              "evidence": {
+                "exploitability_evidence": "أفادت نشرة ServiceNow بأنها لم ترصد استغلالاً خبيثاً؛ ولا ينفي ذلك احتمال وقوع استغلال في بيئات أخرى."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* ServiceNow AI Platform\n*الخطورة:* حرجة\n*CVE:* CVE-2026-138442\n\n📅 *التسلسل الزمني*\nيؤرخ المورّد النشر الأول للنشرة في 2026-12-16 وإصدار معرّف الثغرة في 2026-12-17. ونشر المركز الكندي للأمن السيبراني نشرته في 2026-12-18.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو منصة ServiceNow وفرق إدارة الثغرات\n\n📝 *الملخص*\nأعلنت ServiceNow عن الثغرة CVE-2026-138442 في 17 ديسمبر وصنّفتها حرجة. تمس الثغرة عزل تنفيذ البرامج في منصة AI Platform ولا تتطلب مصادقة. وأفادت ServiceNow بأنها لم تجد دليلاً على استغلال خبيث.\n\n✅ *الإجراء المطلوب*\n1. للبيئات ذاتية الاستضافة، طابق معرّف الإصدار والتصحيح الفعليين مع نشرة KB3241765. إذا كانت البيئة متأثرة، فطبّق سريعاً التصحيح المحدد لذلك الإصدار أو حدّث إلى إصدار مصحح.\n2. تحقّق من أن البيئة تُظهر رقم بناء مصححاً مدرجاً في النشرة. وإذا كانت ServiceNow تدير البيئة، فأكّد حالة التصحيح معها.\n\n🔗 *المصادر*\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765\nhttps://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+                "website": "العنوان: ServiceNow تعالج ثغرة حرجة في عزل تنفيذ البرامج بمنصة AI Platform\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-138442\nالتاريخ: 2026-12-18\nCVSS: غير مؤكد\nنوع التهديد: تجاوز عزل التنفيذ\nTLP: CLEAR\nCVE: CVE-2026-138442\n\nنظرة عامة: أعلنت ServiceNow عن الثغرة CVE-2026-138442 في 17 ديسمبر وصنّفتها حرجة. تمس الثغرة عزل تنفيذ البرامج في منصة AI Platform ولا تتطلب مصادقة. وأفادت ServiceNow بأنها لم تجد دليلاً على استغلال خبيث.\n\nالتقنيات المتأثرة: ServiceNow AI Platform؛ راجع KB3241765 لتحديد النطاق حسب الإصدار.\n\nالتسلسل الزمني: يؤرخ المورّد النشر الأول للنشرة في 2026-12-16 وإصدار معرّف الثغرة في 2026-12-17. ونشر المركز الكندي للأمن السيبراني نشرته في 2026-12-18.\n\nالتخفيف والإجراءات الفورية:\n1. للبيئات ذاتية الاستضافة، طابق معرّف الإصدار والتصحيح الفعليين مع نشرة KB3241765. إذا كانت البيئة متأثرة، فطبّق سريعاً التصحيح المحدد لذلك الإصدار أو حدّث إلى إصدار مصحح.\n2. تحقّق من أن البيئة تُظهر رقم بناء مصححاً مدرجاً في النشرة. وإذا كانت ServiceNow تدير البيئة، فأكّد حالة التصحيح معها.\n\nالمراجع:\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765\nhttps://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "cve-2026-128988",
       "type": "vulnerability",
@@ -83749,10 +83844,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-18T11:33:48.032Z"
+    "last_verified_event_at": "2026-12-18T14:33:15.970Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-18T13:35:24.019Z",
+    "checked_at": "2026-12-18T14:33:15.970Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -83762,8 +83857,8 @@
       "unchecked": 2
     },
     "threats": {
-      "detected": 0,
-      "saved": 0
+      "detected": 1,
+      "saved": 1
     },
     "kev": {
       "detected": 0,
@@ -83839,7 +83934,7 @@
     },
     "coverage_pct": 3.4,
     "consecutive_failures": null,
-    "newly_archived": 0,
+    "newly_archived": 1,
     "recovered_records": 0,
     "delayed_alerts": 0,
     "oldest_pending_at": null,
@@ -83851,14 +83946,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 0,
-      "present": 0,
-      "pct": null
+      "expected": 1,
+      "present": 1,
+      "pct": 100
     },
     "completeness": {
-      "events": 16,
-      "chat": 16,
-      "website": 16,
+      "events": 17,
+      "chat": 17,
+      "website": 17,
       "complete": null,
       "pct": null
     },
@@ -84349,6 +84444,43 @@
           "events": 17,
           "chat": 17,
           "website": 17,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-18T13:35:24.019Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 26,
+          "unchecked": 2
+        },
+        "threats": {
+          "detected": 0,
+          "saved": 0
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 0,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 0,
+          "present": 0,
+          "pct": null
+        },
+        "completeness": {
+          "events": 16,
+          "chat": 16,
+          "website": 16,
           "complete": null,
           "pct": null
         }
