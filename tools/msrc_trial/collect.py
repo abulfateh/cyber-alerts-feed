@@ -174,7 +174,27 @@ def report(index, done):
                    missing_index_timestamp=sum(not e["exact_index_time"] for e in matches),
                    version_conflicts=sum(len(v) > 1 for v in versions.values()),
                    paired_content_differences=sum(pairs), paired_comparisons=len(pairs))
+    # The positive controls measure point-in-time recall, never coverage.
+    controls = {
+        "publication": ("CVE-2026-124115", ["2026-12-17T08:00:00Z"]),
+        "old_month": ("CVE-2007-3205", ["2026-12-18T01:10:28Z"]),
+        "stale_index": ("CVE-2022-4064", ["2026-12-18T01:10:53Z"]),
+        "legacy": ("CVE-2022-2879", ["2026-12-18T01:10:45Z"]),
+        "two_versions": ("CVE-2026-146057", ["2026-12-18T01:05:35Z", "2026-12-18T01:28:23Z"]),
+    }
+    summary["controls"] = {
+        label: [len(versions.get((key, instant(t)), set())) for t in dates]
+        for label, (key, dates) in controls.items()
+    }
     return summary, matches
+
+
+def priority(key, failed, pairs):
+    kind, path = key.split("/", 1)
+    order = 0 if kind == "cvrf" else 1 if kind == "advisories" else 2 if path in pairs else 3
+    if kind == "vex" and doc_id(path) in {"CVE-2022-4064", "CVE-2022-2879", "CVE-2007-3205", "CVE-2026-146057"}:
+        order = 2
+    return failed.get(key, {}).get("attempts", 0), order
 
 
 def run(client, limit, seconds=480):
@@ -216,8 +236,8 @@ def run(client, limit, seconds=480):
         while True:
             tasks, _, _ = plan(index, done)
             pending = [k for k in tasks if k not in done and k not in attempted]
-            pending.sort(key=lambda k: (cache["failed"].get(k, {}).get("attempts", 0),
-                                        0 if k.startswith("cvrf/") else 1 if k.startswith("advisories/") else 2))
+            pairs = {p for p, date in index["advisories"].items() if START <= date <= END}
+            pending.sort(key=lambda k: priority(k, cache["failed"], pairs))
             if not pending:
                 break
             for key in pending:

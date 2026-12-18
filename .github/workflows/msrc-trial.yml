@@ -31,6 +31,7 @@ jobs:
           restore-keys: msrc-dec18-trial-v1-
       - name: Run the requested bounded trial
         id: collect
+        timeout-minutes: 10
         shell: bash
         run: |
           mkdir -p msrc-state trial-results
@@ -42,6 +43,10 @@ jobs:
             echo "Preflight only. No requests sent to Microsoft." > trial-results/preflight.txt
             cat trial-results/preflight.txt
           else
+            if ! test -s msrc-state/snapshot.json; then
+              echo "::error::No previous snapshot restored. Stopping before any network request."
+              exit 1
+            fi
             python3 tools/msrc_trial/collect.py
           fi
       - name: Save resumable progress
