@@ -266,13 +266,17 @@ def run(client, limit, seconds=480):
         attempted = set()
         while True:
             tasks, _, _ = plan(index, done)
-            pending = [k for k in tasks if k not in done and k not in attempted]
+            # Do not loop on documents already rejected twice by the parser.
+            pending = [k for k in tasks if k not in done and k not in attempted
+                       and cache["failed"].get(k, {}).get("attempts", 0) < 2]
             pairs = {p for p, date in index["advisories"].items() if START <= date <= END}
             # Prioritize index timestamps without corroboration in another document.
             matched = {(r[0], r[1]) for rec in done.values() for r in rec["matches"]}
             gaps = {p for p, date in index["vex"].items() if (doc_id(p), date) not in matched}
             pending.sort(key=lambda k: priority(k, cache["failed"], pairs, gaps))
             if not pending:
+                if tasks.keys() - done.keys():
+                    reason = "unresolved_documents"
                 break
             for key in pending:
                 if attempts >= limit or time.monotonic() - start >= seconds:
@@ -318,7 +322,11 @@ def run(client, limit, seconds=480):
         put(OUT / "revisions.json", matches)
         put(OUT / "documents.json", done)
         put(OUT / "outstanding.json", sorted(plan(index, done)[0].keys() - done.keys()))
-    status = "bounded_queue_checked" if summary and not summary["outstanding"] and not summary["version_conflicts"] else "partial"
+    status = "partial"
+    if (summary and not summary["outstanding"] and not summary["version_conflicts"]
+            and not summary["uncorroborated_index_times"]
+            and all(n == 1 for counts in summary["controls"].values() for n in counts)):
+        status = "bounded_queue_checked"
     summary.update(status=status, reason=reason, restored=restored, verified_now=len(done) - restored,
                    start=START, cutoff=END, started_at=started_at, elapsed_seconds=round(time.monotonic() - start, 2),
                    errors=dict(errors), resume_after=cache.get("resume_after"), unresolved_errors=len(cache["failed"]))

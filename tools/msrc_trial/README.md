@@ -10,7 +10,7 @@ Inspect the most recent report, including any server cooldown. To resume a saved
 
 The workflow restores the most recent trial cache. A missing prior snapshot stops a continuation before network access. GitHub caches are temporary. Preserve the run artifacts for review. If a cache expires, review the last artifacts and any rate limit before authorizing a new snapshot. Never use this trial's state as a production checkpoint.
 
-The client stops on HTTP 429 or 503. It saves the server's Retry-After deadline or a conservative fallback of 15 minutes. A continuation respects that state. Do not loop on errors. Inspect failures before continuing. The collector validates identities, timestamps and the end of each downloaded document before recording progress.
+The client stops on HTTP 429 or 503. It saves the server's Retry-After deadline or a conservative fallback of 15 minutes. A continuation respects that state. Documents that fail twice stay open and are held out of automatic retries. Do not loop on errors. Inspect failures before continuing. The collector validates identities, timestamps and the end of each downloaded document before recording progress.
 
 ## Reading results
 

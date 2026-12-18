@@ -61,7 +61,9 @@ class TestCollector(unittest.TestCase):
         self.assertEqual(b["unique_revision_keys"], 2)
         self.assertEqual(b["evidence_rows"], 3)
         self.assertEqual(b["missing_index_timestamp"], 2)
-        self.assertEqual(b["status"], "bounded_queue_checked")
+        self.assertEqual(b["outstanding"], 0)
+        # A tiny fixture cannot satisfy the live positive controls.
+        self.assertEqual(b["status"], "partial")
 
     def test_early_cutoff_and_post_cutoff_document(self):
         client = Fake()
@@ -86,6 +88,22 @@ class TestCollector(unittest.TestCase):
         self.assertEqual(result["reason"], "server_cooldown")
         self.assertEqual(result["outstanding"], 1)
         self.assertEqual(c.run(Fake(), 5)["restored"], 1)
+
+    def test_no_loop_on_empty_legacy_file(self):
+        client = Fake()
+        client.files[c.API + "cvrf/" + MONTH] = XML[:-8]
+        c.run(client, 5)
+        c.run(client, 5)
+        last = Fake()
+        outcome = c.run(last, 5)
+        self.assertEqual(last.calls, [])
+        self.assertEqual(outcome["reason"], "unresolved_documents")
+        self.assertEqual(outcome["outstanding"], 1)
+
+    def test_priority(self):
+        key = "vex/" + DOC
+        self.assertLess(c.priority(key, {}, set(), {DOC}),
+                        c.priority(key, {}, set(), set()))
 
     def test_conflict_keeps_both_versions_open(self):
         client = Fake()
