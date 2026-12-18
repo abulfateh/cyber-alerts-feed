@@ -6,6 +6,7 @@ import json
 import os
 import re
 import time
+from xml.etree import ElementTree as ET
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -157,6 +158,8 @@ def report(index, done):
         for key, at, ver, raw, native in record["matches"]:
             events[key, at, ver].append([source, raw, native])
             versions[key, at].add(ver)
+    # A matching timestamp helps prioritize work. It never certifies another document.
+    missing = sorted(by_date - set(versions))
     matches = [dict(id=key, at=at, version=ver, evidence=proof,
                     exact_index_time=(key, at) in by_date, conflicting_versions=len(versions[key, at]) > 1)
                for (key, at, ver), proof in sorted(events.items())]
@@ -165,7 +168,8 @@ def report(index, done):
         a, v = done.get("advisories/" + p), done.get("vex/" + p)
         if a and v and a["content"] and v["content"]:
             pairs.append(a["content"] != v["content"])
-    summary = dict(index_rows={k: len(v) for k, v in index.items()}, in_window=counts,
+    summary = dict(distinct_index_times=len(by_date), uncorroborated_index_times=len(missing),
+                   index_rows={k: len(v) for k, v in index.items()}, in_window=counts,
                    monthly_missing=[m for m in selected if "cvrf/" + m not in done],
                    monthly_records=sum(v["items"] for k, v in done.items() if k.startswith("cvrf/")),
                    histories_read=sum(v["revisions"] for v in done.values()),
@@ -186,15 +190,42 @@ def report(index, done):
         label: [len(versions.get((key, instant(t)), set())) for t in dates]
         for label, (key, dates) in controls.items()
     }
-    return summary, matches
+    return summary, matches, missing
 
 
-def priority(key, failed, pairs):
+def explain_month(body, exc, path):
+    """Keep only counts and fixed reason codes when validation fails."""
+    reason = str(exc)
+    if not re.fullmatch(r"[A-Za-z ]{3,50}", reason):
+        reason = "invalid CVRF data"
+    if b"<!DOCTYPE" in body or b"\x00" in body:
+        return "unsupported CVRF markup"
+    info = Counter()
+    try:
+        for _, node in ET.iterparse(io.BytesIO(body)):
+            tag = node.tag.split("}")[-1]
+            if tag == "DocumentTracking":
+                info["id_matches"] = int((node.findtext("{*}Identification/{*}ID") or "").casefold() == path.casefold())
+                info["document_revisions"] = len(node.findall("{*}RevisionHistory/{*}Revision"))
+            if tag == "Vulnerability":
+                info["items"] += 1
+                info["without_history"] += int(not node.findall("{*}RevisionHistory/{*}Revision"))
+                info["without_id"] += int(not node.findtext("{*}CVE"))
+                node.clear()
+    except ET.ParseError:
+        return "malformed XML"
+    return reason + " " + json.dumps(dict(info), sort_keys=True)
+
+
+def priority(key, failed, pairs, gaps):
     kind, path = key.split("/", 1)
-    order = 0 if kind == "cvrf" else 1 if kind == "advisories" else 2 if path in pairs else 3
+    order = 0 if kind == "cvrf" else 1 if kind == "advisories" else 2 if path in pairs else 3 if path in gaps else 4
     if kind == "vex" and doc_id(path) in {"CVE-2022-4064", "CVE-2022-2879", "CVE-2007-3205", "CVE-2026-146057"}:
         order = 2
-    return failed.get(key, {}).get("attempts", 0), order
+    failures = failed.get(key, {}).get("attempts", 0)
+    if kind == "cvrf" and failures == 1:
+        return 0, order
+    return failures, order
 
 
 def run(client, limit, seconds=480):
@@ -237,7 +268,10 @@ def run(client, limit, seconds=480):
             tasks, _, _ = plan(index, done)
             pending = [k for k in tasks if k not in done and k not in attempted]
             pairs = {p for p, date in index["advisories"].items() if START <= date <= END}
-            pending.sort(key=lambda k: priority(k, cache["failed"], pairs))
+            # Prioritize index timestamps without corroboration in another document.
+            matched = {(r[0], r[1]) for rec in done.values() for r in rec["matches"]}
+            gaps = {p for p, date in index["vex"].items() if (doc_id(p), date) not in matched}
+            pending.sort(key=lambda k: priority(k, cache["failed"], pairs, gaps))
             if not pending:
                 break
             for key in pending:
@@ -248,9 +282,12 @@ def run(client, limit, seconds=480):
                 attempts += 1
                 kind, path = key.split("/", 1)
                 try:
-                    record = history(kind, path, client.get(tasks[key]))
+                    body = client.get(tasks[key])
+                    record = history(kind, path, body)
                 except (FetchError, ValueError, KeyError, TypeError, OverflowError) as exc:
                     error = str(exc) if isinstance(exc, FetchError) else type(exc).__name__
+                    if kind == "cvrf" and isinstance(exc, ValueError):
+                        error = explain_month(body, exc, path)
                     errors[error] += 1
                     previous = cache["failed"].get(key, {}).get("attempts", 0)
                     cache["failed"][key] = dict(attempts=previous + 1, error=error)
@@ -276,7 +313,8 @@ def run(client, limit, seconds=480):
     put(manifest, cache)
     summary = {}
     if len(index) == len(INDEXES):
-        summary, matches = report(index, done)
+        summary, matches, missing = report(index, done)
+        put(OUT / "unmatched.json", missing)
         put(OUT / "revisions.json", matches)
         put(OUT / "documents.json", done)
         put(OUT / "outstanding.json", sorted(plan(index, done)[0].keys() - done.keys()))
@@ -284,6 +322,8 @@ def run(client, limit, seconds=480):
     summary.update(status=status, reason=reason, restored=restored, verified_now=len(done) - restored,
                    start=START, cutoff=END, started_at=started_at, elapsed_seconds=round(time.monotonic() - start, 2),
                    errors=dict(errors), resume_after=cache.get("resume_after"), unresolved_errors=len(cache["failed"]))
+    if cache["failed"]:
+        print("MSRC failure reasons", dict(Counter(r["error"] for r in cache["failed"].values())))
     put(OUT / "report.json", summary)
     put(OUT / "snapshot.json", cache)
     line = json.dumps(summary, sort_keys=True)
