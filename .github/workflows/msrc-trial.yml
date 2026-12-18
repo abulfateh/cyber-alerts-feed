@@ -29,7 +29,19 @@ jobs:
           path: msrc-state
           key: msrc-dec18-trial-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: msrc-dec18-trial-v1-
+      - name: Read the current public feed for comparison
+        id: feed
+        if: hashFiles('tools/msrc_trial/shadow.py') != ''
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          path: published
+          persist-credentials: false
+          sparse-checkout: /alerts.json
+          sparse-checkout-cone-mode: false
       - name: Run the requested bounded trial
+        env:
+          FEED_SHA: ${{ steps.feed.outputs.commit }}
         id: collect
         timeout-minutes: 10
         shell: bash
@@ -51,6 +63,7 @@ jobs:
               collect) python3 tools/msrc_trial/collect.py ;;
               audit) python3 tools/msrc_trial/audit.py ;;
               incremental) python3 tools/msrc_trial/incremental.py ;;
+              shadow) python3 tools/msrc_trial/shadow.py ;;
               *) exit 1 ;;
             esac
           fi
