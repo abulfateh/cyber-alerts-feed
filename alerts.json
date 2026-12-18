@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-18T09:35:04.807Z",
+    "last_included_at": "2026-12-18T11:33:48.032Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,116 @@
     }
   },
   "counts": {
-    "records": 1887,
-    "vulnerability": 497,
+    "records": 1891,
+    "vulnerability": 501,
     "news": 1390,
-    "updates": 2101
+    "updates": 2107
   },
   "items": [
+    {
+      "id": "cve-2026-128988",
+      "type": "vulnerability",
+      "title": "PHP fixes critical command injection on systems using legacy character sets",
+      "product": "PHP runtime",
+      "vendor": "PHP",
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-128988"
+      ],
+      "first_reported_at": "2026-12-18T11:33:48.032Z",
+      "updated_at": "2026-12-18T11:33:48.032Z",
+      "display_identity": {
+        "product": "PHP runtime",
+        "company": {
+          "name": "PHP",
+          "domain": "php.net"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "PHP",
+        "product": "PHP runtime",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "The official advisory describes vulnerability conditions; Cal-CSIC reported no known exploitation.",
+        "configuration_required": "non_default_required",
+        "configuration_required_evidence": "Cal-CSIC specifies legacy multibyte locale and affected application behavior; the default C or UTF-8 locale was not affected by the demonstrated path.",
+        "typical_exposure": "unknown",
+        "typical_exposure_evidence": "The affected processing is application-dependent; the advisory does not establish usual external reachability for the affected application path.",
+        "public_exploit_status": "unknown",
+        "public_exploit_evidence": "Cal-CSIC reports conflicting public PoC availability.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No verified trend baseline for this issue.",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-128988-php-security-advisory-2026-12-17",
+          "title": "PHP fixes critical command injection on systems using legacy character sets",
+          "type": "Vulnerability Alert",
+          "summary": "PHP disclosed a critical flaw in its standard extension on December 17. It can allow command execution in certain web applications using legacy character sets; it does not affect every PHP installation. The California Cybersecurity Integration Center reported no known exploitation and conflicting reports of a public proof of concept.",
+          "relevant_audience": "Organizations: PHP application administrators and hosting providers",
+          "recommended_action": "1. Upgrade the affected branch to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1, as applicable. Verify the version actually running in the web service after deployment.\n2. If you cannot patch immediately, assess whether PHP and its shell use a legacy locale. Where compatible, use C or UTF-8 and keep untrusted request data out of shell and mail command arguments.",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* PHP runtime\n*Severity:* Critical\n*CVSS:* 9.2 (4.0)\n*CVE:* CVE-2026-128988\n*Affected versions:* <8.2.37; 8.3.0–8.3.37; 8.4.0–8.4.28; 8.5.0–8.5.13; 8.6.0\n*Affected component:* Standard extension under specific legacy locale and application conditions\n*Attack type:* Command injection\n\n📅 *Timeline*\n- Original disclosure: 2026-12-17\n\n🎯 *Relevant audience:* Organizations: PHP application administrators and hosting providers\n\n📝 *Summary*\nPHP disclosed a critical flaw in its standard extension on December 17. It can allow command execution in certain web applications using legacy character sets; it does not affect every PHP installation. The California Cybersecurity Integration Center reported no known exploitation and conflicting reports of a public proof of concept.\n\n✅ *Required action*\n1. Upgrade the affected branch to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1, as applicable. Verify the version actually running in the web service after deployment.\n2. If you cannot patch immediately, assess whether PHP and its shell use a legacy locale. Where compatible, use C or UTF-8 and keep untrusted request data out of shell and mail command arguments.\n\n🔗 *Sources*\nPHP changelog:\nhttps://www.php.net/ChangeLog-8.php\nCalifornia Cybersecurity Integration Center advisory:\nhttps://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Command-Injection-Vulnerability-in-PHP-Shell-Escaping-Functions.pdf",
+            "website": "Title: PHP fixes critical command injection on systems using legacy character sets\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.2\nThreat Type: Command injection\nTLP: CLEAR\nCVE: CVE-2026-128988\n\nOverview: PHP disclosed a critical flaw in its standard extension on December 17. It can allow command execution in certain web applications using legacy character sets; it does not affect every PHP installation. The California Cybersecurity Integration Center reported no known exploitation and conflicting reports of a public proof of concept.\n\nAffected Technologies: PHP runtime (<8.2.37; 8.3.0–8.3.37; 8.4.0–8.4.28; 8.5.0–8.5.13; 8.6.0).\n\nMitigation and Immediate Actions:\n1. Upgrade the affected branch to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1, as applicable. Verify the version actually running in the web service after deployment.\n2. If you cannot patch immediately, assess whether PHP and its shell use a legacy locale. Where compatible, use C or UTF-8 and keep untrusted request data out of shell and mail command arguments.\n\nReferences:\nPHP changelog:\nhttps://www.php.net/ChangeLog-8.php\nCalifornia Cybersecurity Integration Center advisory:\nhttps://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Command-Injection-Vulnerability-in-PHP-Shell-Escaping-Functions.pdf"
+          },
+          "reported_at": "2026-12-18T11:33:48.032Z",
+          "source_date": "2026-12-17",
+          "sources": [
+            "https://www.php.net/ChangeLog-8.php",
+            "https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Command-Injection-Vulnerability-in-PHP-Shell-Escaping-Functions.pdf"
+          ],
+          "cves": [
+            "CVE-2026-128988"
+          ],
+          "product": "PHP runtime",
+          "severity": "Critical",
+          "display_identity": {
+            "product": "PHP runtime",
+            "company": {
+              "name": "PHP",
+              "domain": "php.net"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "PHP",
+            "product": "PHP runtime",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "The official advisory describes vulnerability conditions; Cal-CSIC reported no known exploitation.",
+            "configuration_required": "non_default_required",
+            "configuration_required_evidence": "Cal-CSIC specifies legacy multibyte locale and affected application behavior; the default C or UTF-8 locale was not affected by the demonstrated path.",
+            "typical_exposure": "unknown",
+            "typical_exposure_evidence": "The affected processing is application-dependent; the advisory does not establish usual external reachability for the affected application path.",
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "Cal-CSIC reports conflicting public PoC availability.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No verified trend baseline for this issue.",
+            "social_trend_checked_at": null
+          },
+          "translations": {
+            "ar": {
+              "title": "PHP يصلح ثغرة حرجة لحقن الأوامر في الأنظمة التي تستخدم ترميزات أحرف قديمة",
+              "type": "تنبيه ثغرة",
+              "summary": "كشف فريق PHP في 17 ديسمبر عن ثغرة حرجة في امتداده القياسي قد تسمح بتنفيذ أوامر في بعض تطبيقات الويب التي تستخدم ترميزات أحرف قديمة؛ ولا تتأثر بها جميع بيئات PHP. أفاد مركز كاليفورنيا لتكامل الأمن السيبراني بعدم وجود استغلال فعلي معروف، وبتضارب التقارير عن إتاحة إثبات مفهوم علني.",
+              "relevant_audience": "المؤسسات: مسؤولو تطبيقات PHP ومقدمو الاستضافة",
+              "recommended_action": "1. حدّث الفرع المتأثر إلى الإصدار المناسب من PHP: 8.2.37 أو 8.3.38 أو 8.4.29 أو 8.5.14 أو 8.6.1. تحقّق بعد النشر من الإصدار الذي تشغّله خدمة الويب فعلياً.\n2. إذا تعذّر التحديث فوراً، تحقّق مما إذا كانت PHP وصدفة الأوامر تستخدمان إعداداً محلياً بترميز قديم. استخدم C أو UTF-8 حيث يكون ذلك متوافقاً، ولا تمرّر بيانات الطلبات غير الموثوقة إلى وسائط أوامر الصدفة أو البريد.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* بيئة تشغيل PHP\n*الخطورة:* حرجة\n*CVSS:* 9.2 (4.0)\n*CVE:* CVE-2026-128988\n*الإصدارات المتأثرة:* <8.2.37; 8.3.0–8.3.37; 8.4.0–8.4.28; 8.5.0–8.5.13; 8.6.0\n*المكوّن المتأثر:* الامتداد القياسي في ظروف محددة تتعلق بإعدادات الترميز القديمة والتطبيق\n*نوع الهجوم:* حقن الأوامر\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-17\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو تطبيقات PHP ومقدمو الاستضافة\n\n📝 *الملخص*\nكشف فريق PHP في 17 ديسمبر عن ثغرة حرجة في امتداده القياسي قد تسمح بتنفيذ أوامر في بعض تطبيقات الويب التي تستخدم ترميزات أحرف قديمة؛ ولا تتأثر بها جميع بيئات PHP. أفاد مركز كاليفورنيا لتكامل الأمن السيبراني بعدم وجود استغلال فعلي معروف، وبتضارب التقارير عن إتاحة إثبات مفهوم علني.\n\n✅ *الإجراء المطلوب*\n1. حدّث الفرع المتأثر إلى الإصدار المناسب من PHP: 8.2.37 أو 8.3.38 أو 8.4.29 أو 8.5.14 أو 8.6.1. تحقّق بعد النشر من الإصدار الذي تشغّله خدمة الويب فعلياً.\n2. إذا تعذّر التحديث فوراً، تحقّق مما إذا كانت PHP وصدفة الأوامر تستخدمان إعداداً محلياً بترميز قديم. استخدم C أو UTF-8 حيث يكون ذلك متوافقاً، ولا تمرّر بيانات الطلبات غير الموثوقة إلى وسائط أوامر الصدفة أو البريد.\n\n🔗 *المصادر*\nسجل تغييرات PHP:\nhttps://www.php.net/ChangeLog-8.php\nتنبيه مركز كاليفورنيا لتكامل الأمن السيبراني:\nhttps://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Command-Injection-Vulnerability-in-PHP-Shell-Escaping-Functions.pdf",
+                "website": "العنوان: PHP يصلح ثغرة حرجة لحقن الأوامر في الأنظمة التي تستخدم ترميزات أحرف قديمة\nمستوى الخطورة: حرجة\nالرقم المرجعي: بانتظار التعيين\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.2\nنوع التهديد: حقن الأوامر\nTLP: CLEAR\nCVE: CVE-2026-128988\n\nنظرة عامة: كشف فريق PHP في 17 ديسمبر عن ثغرة حرجة في امتداده القياسي قد تسمح بتنفيذ أوامر في بعض تطبيقات الويب التي تستخدم ترميزات أحرف قديمة؛ ولا تتأثر بها جميع بيئات PHP. أفاد مركز كاليفورنيا لتكامل الأمن السيبراني بعدم وجود استغلال فعلي معروف، وبتضارب التقارير عن إتاحة إثبات مفهوم علني.\n\nالتقنيات المتأثرة: بيئة تشغيل PHP (<8.2.37; 8.3.0–8.3.37; 8.4.0–8.4.28; 8.5.0–8.5.13; 8.6.0).\n\nالتخفيف والإجراءات الفورية:\n1. حدّث الفرع المتأثر إلى الإصدار المناسب من PHP: 8.2.37 أو 8.3.38 أو 8.4.29 أو 8.5.14 أو 8.6.1. تحقّق بعد النشر من الإصدار الذي تشغّله خدمة الويب فعلياً.\n2. إذا تعذّر التحديث فوراً، تحقّق مما إذا كانت PHP وصدفة الأوامر تستخدمان إعداداً محلياً بترميز قديم. استخدم C أو UTF-8 حيث يكون ذلك متوافقاً، ولا تمرّر بيانات الطلبات غير الموثوقة إلى وسائط أوامر الصدفة أو البريد.\n\nالمراجع:\nسجل تغييرات PHP:\nhttps://www.php.net/ChangeLog-8.php\nتنبيه مركز كاليفورنيا لتكامل الأمن السيبراني:\nhttps://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Command-Injection-Vulnerability-in-PHP-Shell-Escaping-Functions.pdf"
+              },
+              "evidence": {
+                "exploitability_evidence": "يوضّح التنبيه الرسمي شروط الثغرة، وأفاد مركز كاليفورنيا لتكامل الأمن السيبراني بعدم وجود استغلال فعلي معروف.",
+                "configuration_required_evidence": "يحدّد مركز كاليفورنيا إعداداً محلياً قديماً متعدد البايتات وسلوكاً محدداً للتطبيق؛ ولم يتأثر الإعداد الافتراضي C أو UTF-8 بالمسار الذي جرى إثباته.",
+                "typical_exposure_evidence": "تعتمد المعالجة المتأثرة على التطبيق؛ ولا يثبت التنبيه أن المسار المتأثر متاح عادةً من خارج الشبكة.",
+                "public_exploit_evidence": "أفاد مركز كاليفورنيا بتضارب التقارير عن إتاحة إثبات مفهوم علني.",
+                "social_trend_evidence": "لا يوجد خط أساس موثّق لقياس تداول هذه الثغرة."
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "cve-2026-133146",
       "type": "vulnerability",
@@ -83645,10 +83749,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-18T09:35:04.807Z"
+    "last_verified_event_at": "2026-12-18T11:33:48.032Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-18T09:35:04.807Z",
+    "checked_at": "2026-12-18T11:33:48.032Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -83737,7 +83841,7 @@
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": 0,
+    "delayed_alerts": null,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -83769,43 +83873,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-17T10:33:25.117Z",
-        "coverage_status": "partial",
-        "coverage_pct": 20.7,
-        "sources": {
-          "planned": 29,
-          "checked": 6,
-          "unavailable": 22,
-          "unchecked": 1
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 54,
-          "chat": 54,
-          "website": 54,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-17T13:34:03.618Z",
         "coverage_status": "partial",
@@ -84199,6 +84266,42 @@
         "delayed_alerts": 0,
         "pending_records": 0,
         "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 17,
+          "chat": 17,
+          "website": 17,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-18T09:35:04.807Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 28,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
         "consecutive_failures": null,
         "synchronization": {
           "expected": 1,
