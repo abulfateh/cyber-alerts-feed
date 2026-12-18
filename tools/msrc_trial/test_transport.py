@@ -77,6 +77,13 @@ class TransportTest(unittest.TestCase):
             with self.assertRaises(FetchError):
                 self.client.get(API + "updates")
 
+    def test_gateway_with_retry_deadline_must_stop(self):
+        self.response.status = 502
+        self.headers["Retry-After"] = "65"
+        with self.assertRaises(Cooldown) as raised:
+            self.client.get(VEX + "changes.csv")
+        self.assertEqual(raised.exception.until, 1_700_000_065)
+
 
 if __name__ == "__main__":
     unittest.main()

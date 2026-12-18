@@ -89,8 +89,8 @@ class Client:
             with closing(HTTPSConnection(host, timeout=60)) as conn:
                 conn.request("GET", "/" + path, headers=headers)
                 with conn.getresponse() as response:
-                    if response.status in (429, 503):
-                        retry = response.getheader("Retry-After", "").strip()
+                    retry = response.getheader("Retry-After", "").strip()
+                    if response.status in (429, 503) or (response.status in (502, 504) and retry):
                         until = _retry_time(retry, time.time())
                         with NamedTemporaryFile("w", dir=self._pause.parent, delete=False) as fp:
                             fp.write(str(until))

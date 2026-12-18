@@ -29,3 +29,24 @@ class ShadowTests(unittest.TestCase):
                         "2026-12-18T12:18:00Z", {}, "a"*40)
             self.assertEqual(r["status"], reason)
             self.assertEqual(checkpoint(r, {}), {})
+
+    def test_gateway_recovery_is_bounded(self):
+        from unittest.mock import Mock, patch
+        from shadow import ParallelReader, FetchError
+        from transport import Cooldown
+        from collect import INDEXES
+        reader = Mock()
+        reader.get.side_effect = [FetchError("HTTP 502"), b"csv", FetchError("HTTP 504")]
+        client = ParallelReader(reader)
+        with patch("shadow.time.sleep") as delay, patch("builtins.print"):
+            self.assertEqual(client.get(INDEXES["vex"]), b"csv")
+            self.assertEqual(client.last_source, "vex")
+            with self.assertRaises(FetchError):
+                client.get(INDEXES["advisories"])
+            delay.assert_called_once_with(15)
+            self.assertEqual(reader.get.call_count, 3)
+            for error in (FetchError("HTTP 404"), Cooldown(1900000000)):
+                reader.get.side_effect = error
+                with self.assertRaises(type(error)):
+                    ParallelReader(reader).get(INDEXES["vex"])
+            self.assertEqual(delay.call_count, 1)

@@ -9,10 +9,30 @@ from pathlib import Path
 import incremental as inc
 from collect import END, OUT, START, STATE, digest, instant, put, utc
 from shadow_compare import compare
-from transport import Client
+from transport import Client, FetchError
 
 LEDGER = "shadow.json"
 BASE = instant((datetime.fromisoformat(START) - timedelta(microseconds=1)).isoformat())
+
+
+class ParallelReader:
+    """One bounded retry for a gateway error, never override a server cooldown."""
+    def __init__(self, reader):
+        self.reader = reader
+        self.retries = 0
+        self.last_source = None
+
+    def get(self, url):
+        self.last_source = next((kind for kind, src in inc.INDEXES.items() if src == url), "document")
+        try:
+            return self.reader.get(url)
+        except FetchError as error:
+            if self.retries or str(error) not in ("HTTP 502", "HTTP 504"):
+                raise
+            self.retries += 1
+            print("Gateway retry after 15 seconds", self.last_source, str(error))
+            time.sleep(15)
+            return self.reader.get(url)
 
 
 def results(feed, events, committed, previous, sha):
@@ -82,7 +102,11 @@ def main():
     ledger_path = STATE / LEDGER
     before = json.loads(state.read_text())
     previous = json.loads(ledger_path.read_text()) if ledger_path.exists() else {}
-    scan = inc.run(Client(STATE, min_interval=1.5), 200, instant(utc(time.time())))
+    reader = ParallelReader(Client(STATE, min_interval=1.5))
+    scan = inc.run(reader, 200, instant(utc(time.time())))
+    scan["gateway_retries"] = reader.retries
+    if scan["status"] in ("incomplete", "cooldown"):
+        scan["last_source"] = reader.last_source
     put(OUT / "incremental.json", scan)
     if scan["status"] != "delta_checked":
         print("SHADOW pending", scan["status"])
