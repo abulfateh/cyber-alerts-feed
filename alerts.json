@@ -16,12 +16,204 @@
     }
   },
   "counts": {
-    "records": 1892,
-    "vulnerability": 502,
+    "records": 1894,
+    "vulnerability": 504,
     "news": 1390,
     "updates": 2107
   },
   "items": [
+    {
+      "id": "cve-2026-152654",
+      "type": "vulnerability",
+      "title": "SonicWall urges action on a critical SMA 1000 management flaw",
+      "product": "SonicWall SMA 1000 Series",
+      "vendor": "SonicWall",
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "first_reported_at": "2026-12-18T15:33:06.205Z",
+      "updated_at": "2026-12-18T15:33:06.205Z",
+      "display_identity": {
+        "product": "SonicWall SMA 1000 Series",
+        "company": {
+          "name": "SonicWall",
+          "domain": "sonicwall.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "SonicWall",
+        "product": "SonicWall SMA 1000 Series",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "Vendor reports suspected attempts, not confirmed exploitation of customer systems.",
+        "typical_exposure": "usually_internal",
+        "typical_exposure_evidence": "SonicWall says the affected management interface should be restricted to administrative networks.",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-152654-2026-12-17",
+          "title": "SonicWall urges action on a critical SMA 1000 management flaw",
+          "type": "Vulnerability Alert",
+          "source_date": "2026-12-17",
+          "reported_at": "2026-12-18T15:33:06.205Z",
+          "product": "SonicWall SMA 1000 Series",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-152654"
+          ],
+          "summary": "SonicWall disclosed a critical authentication bypass in the management interface of certain SMA 1000 appliances running firmware 12.4.x. The vendor reports suspected attempts, but says successful exploitation of customer systems remains unconfirmed. The affected component is the management API, not the user-facing VPN listener.",
+          "relevant_audience": "SonicWall SMA 1000 administrators and incident responders",
+          "recommended_action": "1. Check models 6210, 7210 and 8200v against the advisory. For affected builds through 12.4.3-03670, apply 12.4.3-04052 or later as directed by SonicWall, and verify the running version.\n2. Restrict management access to trusted administrative networks and limit SSH upstream. Review management and authentication logs for unexpected successful requests, configuration exports or changes, and unauthorized access. Preserve evidence and contain the appliance if compromise is suspected; continue urgent remediation even if no indicators are found.",
+          "sources": [
+            "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+          ],
+          "display_identity": {
+            "product": "SonicWall SMA 1000 Series",
+            "company": {
+              "name": "SonicWall",
+              "domain": "sonicwall.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "SonicWall",
+            "product": "SonicWall SMA 1000 Series",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "Vendor reports suspected attempts, not confirmed exploitation of customer systems.",
+            "typical_exposure": "usually_internal",
+            "typical_exposure_evidence": "SonicWall says the affected management interface should be restricted to administrative networks.",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* SonicWall SMA 1000 Series\n*Severity:* Critical\n*CVSS:* 9.8 (CVSS v3)\n*CVE:* CVE-2026-152654\n\n📅 *Timeline*\n2026-12-17: SonicWall advisory. No verified publication hour.\n\n🎯 *Relevant audience:* SonicWall SMA 1000 administrators and incident responders\n\n📝 *Summary*\nSonicWall disclosed a critical authentication bypass in the management interface of certain SMA 1000 appliances running firmware 12.4.x. The vendor reports suspected attempts, but says successful exploitation of customer systems remains unconfirmed. The affected component is the management API, not the user-facing VPN listener.\n\n✅ *Required action*\n1. Check models 6210, 7210 and 8200v against the advisory. For affected builds through 12.4.3-03670, apply 12.4.3-04052 or later as directed by SonicWall, and verify the running version.\n2. Restrict management access to trusted administrative networks and limit SSH upstream. Review management and authentication logs for unexpected successful requests, configuration exports or changes, and unauthorized access. Preserve evidence and contain the appliance if compromise is suspected; continue urgent remediation even if no indicators are found.\n\n🔗 *References*\nhttps://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+            "website": "Title: SonicWall urges action on a critical SMA 1000 management flaw\nSeverity: Critical\nReference No.: CVE-2026-152654\nDate: 2026-12-17\nCVSS: 9.8 (CVSS v3)\nTLP: CLEAR\nCVE: CVE-2026-152654\n\nOverview: SonicWall disclosed a critical authentication bypass in the management interface of certain SMA 1000 appliances running firmware 12.4.x. The vendor reports suspected attempts, but says successful exploitation of customer systems remains unconfirmed. The affected component is the management API, not the user-facing VPN listener.\n\nAffected Technologies: SonicWall SMA 1000 Series\n\nTimeline: 2026-12-17: SonicWall advisory. No verified publication hour.\n\nRequired action:\n1. Check models 6210, 7210 and 8200v against the advisory. For affected builds through 12.4.3-03670, apply 12.4.3-04052 or later as directed by SonicWall, and verify the running version.\n2. Restrict management access to trusted administrative networks and limit SSH upstream. Review management and authentication logs for unexpected successful requests, configuration exports or changes, and unauthorized access. Preserve evidence and contain the appliance if compromise is suspected; continue urgent remediation even if no indicators are found.\n\nReferences:\nhttps://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+          },
+          "translations": {
+            "ar": {
+              "title": "SonicWall تدعو لمعالجة ثغرة حرجة في واجهة إدارة SMA 1000",
+              "type": "تنبيه ثغرة",
+              "summary": "كشفت SonicWall عن ثغرة حرجة لتجاوز المصادقة في واجهة إدارة بعض أجهزة SMA 1000 التي تعمل ببرنامج ثابت من فرع 12.4.x. أبلغ المورّد عن محاولات مشتبه بها، لكنه لم يؤكد نجاح استغلال أنظمة العملاء. المكوّن المتأثر هو واجهة الإدارة (API)، وليس واجهة VPN المخصصة للمستخدمين.",
+              "relevant_audience": "مسؤولو أجهزة SonicWall SMA 1000 وفرق الاستجابة للحوادث",
+              "recommended_action": "1. طابق الطرز 6210 و7210 و8200v مع النشرة. للإصدارات المتأثرة حتى 12.4.3-03670، طبّق 12.4.3-04052 أو إصداراً أحدث بحسب توجيه SonicWall، وتحقّق من الإصدار الفعلي.\n2. احصر الوصول الإداري في الشبكات الموثوقة وقيّد SSH من جدار الحماية أمام الجهاز. راجع سجلات الإدارة والمصادقة بحثاً عن طلبات ناجحة غير معتادة أو تصدير أو تغيير غير متوقع للتهيئة أو دخول غير مصرح به. احفظ الأدلة واحتوِ الجهاز عند الاشتباه باختراق، وواصل المعالجة العاجلة حتى لو لم ترصد مؤشرات.",
+              "evidence": {
+                "exploitability_evidence": "أفاد المورّد بمحاولات مشتبه بها ولم يؤكد استغلال أنظمة العملاء.",
+                "typical_exposure_evidence": "توصي SonicWall بقصر الوصول إلى واجهة الإدارة المتأثرة على شبكات الإدارة."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* SonicWall SMA 1000 Series\n*الخطورة:* حرجة\n*CVSS:* 9.8 (CVSS v3)\n*CVE:* CVE-2026-152654\n\n📅 *التسلسل الزمني*\n2026-12-17: نشرة SonicWall. لم تُتحقق ساعة النشر.\n\n🎯 *الجمهور المعني:* مسؤولو أجهزة SonicWall SMA 1000 وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nكشفت SonicWall عن ثغرة حرجة لتجاوز المصادقة في واجهة إدارة بعض أجهزة SMA 1000 التي تعمل ببرنامج ثابت من فرع 12.4.x. أبلغ المورّد عن محاولات مشتبه بها، لكنه لم يؤكد نجاح استغلال أنظمة العملاء. المكوّن المتأثر هو واجهة الإدارة (API)، وليس واجهة VPN المخصصة للمستخدمين.\n\n✅ *الإجراءات*\n1. طابق الطرز 6210 و7210 و8200v مع النشرة. للإصدارات المتأثرة حتى 12.4.3-03670، طبّق 12.4.3-04052 أو إصداراً أحدث بحسب توجيه SonicWall، وتحقّق من الإصدار الفعلي.\n2. احصر الوصول الإداري في الشبكات الموثوقة وقيّد SSH من جدار الحماية أمام الجهاز. راجع سجلات الإدارة والمصادقة بحثاً عن طلبات ناجحة غير معتادة أو تصدير أو تغيير غير متوقع للتهيئة أو دخول غير مصرح به. احفظ الأدلة واحتوِ الجهاز عند الاشتباه باختراق، وواصل المعالجة العاجلة حتى لو لم ترصد مؤشرات.\n\n🔗 *المراجع*\nhttps://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+                "website": "العنوان: SonicWall تدعو لمعالجة ثغرة حرجة في واجهة إدارة SMA 1000\nالخطورة: حرجة\nالرقم المرجعي: CVE-2026-152654\nالتاريخ: 2026-12-17\nCVSS: 9.8 (CVSS v3)\nTLP: CLEAR\nCVE: CVE-2026-152654\n\nنظرة عامة: كشفت SonicWall عن ثغرة حرجة لتجاوز المصادقة في واجهة إدارة بعض أجهزة SMA 1000 التي تعمل ببرنامج ثابت من فرع 12.4.x. أبلغ المورّد عن محاولات مشتبه بها، لكنه لم يؤكد نجاح استغلال أنظمة العملاء. المكوّن المتأثر هو واجهة الإدارة (API)، وليس واجهة VPN المخصصة للمستخدمين.\n\nالتقنيات المتأثرة: SonicWall SMA 1000 Series\n\nالتسلسل الزمني: 2026-12-17: نشرة SonicWall. لم تُتحقق ساعة النشر.\n\nالإجراءات:\n1. طابق الطرز 6210 و7210 و8200v مع النشرة. للإصدارات المتأثرة حتى 12.4.3-03670، طبّق 12.4.3-04052 أو إصداراً أحدث بحسب توجيه SonicWall، وتحقّق من الإصدار الفعلي.\n2. احصر الوصول الإداري في الشبكات الموثوقة وقيّد SSH من جدار الحماية أمام الجهاز. راجع سجلات الإدارة والمصادقة بحثاً عن طلبات ناجحة غير معتادة أو تصدير أو تغيير غير متوقع للتهيئة أو دخول غير مصرح به. احفظ الأدلة واحتوِ الجهاز عند الاشتباه باختراق، وواصل المعالجة العاجلة حتى لو لم ترصد مؤشرات.\n\nالمراجع:\nhttps://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-vmware-vmsa-2026-0012",
+      "type": "vulnerability",
+      "title": "Broadcom patches three critical VMware vulnerabilities",
+      "product": "VMware ESX, Workstation and Fusion",
+      "vendor": "Broadcom",
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-149556",
+        "CVE-2026-149557",
+        "CVE-2026-149558"
+      ],
+      "first_reported_at": "2026-12-18T15:33:06.205Z",
+      "updated_at": "2026-12-18T15:33:06.205Z",
+      "display_identity": {
+        "product": "VMware ESX, Workstation and Fusion",
+        "company": {
+          "name": "Broadcom",
+          "domain": "broadcom.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Broadcom",
+        "product": "VMware ESX, Workstation and Fusion",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "The vendor describes the risk and patch; it does not report real-world exploitation.",
+        "typical_exposure": "usually_internal",
+        "typical_exposure_evidence": "The affected boundary is between a guest virtual machine and its host, not a public listener.",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-vuln-live-vmware-vmsa-2026-0012-2026-12-17",
+          "title": "Broadcom patches three critical VMware vulnerabilities",
+          "type": "Vulnerability Alert",
+          "source_date": "2026-12-17",
+          "reported_at": "2026-12-18T15:33:06.205Z",
+          "product": "VMware ESX, Workstation and Fusion",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-149556",
+            "CVE-2026-149557",
+            "CVE-2026-149558"
+          ],
+          "summary": "Broadcom published VMSA-2026-0012 on December 17. Three vulnerabilities rated Critical can affect isolation between a guest virtual machine and its host in the configurations described by the vendor. The advisory covers additional issues separately and does not report exploitation in the wild.",
+          "relevant_audience": "VMware virtualization administrators",
+          "recommended_action": "1. Apply the build listed for your platform in the Broadcom response matrix. Examples are ESXi-9.1.2.0-25946735, ESXi-9.0.2.0200-25953133 and ESXi80U3m-25926933 for the corresponding ESX branches, and 26H2 for Workstation and Fusion. Use the platform-specific matrix for Cloud Foundation and Telco deployments.\n2. Follow the release-specific installation and activation instructions. Verify the active build on each affected host or workstation.",
+          "sources": [
+            "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/VMSA-2026-0012--VMware-ESX--vCenter--Workstation--Fusion--and-Remote-Console-updates-address-multiple-vulnerabilities--CVE-2026-149556--CVE-2026-149557--CVE-2026-149558--CVE-2026-149559--CVE-2026-149560--CVE-2026-149561--CVE-2026-149562--CVE-2026-149563--CVE-2026-149564--CVE-2026-149565--CVE-2026-149566--CVE-2026-149567--CVE-2026-149568-/39937"
+          ],
+          "display_identity": {
+            "product": "VMware ESX, Workstation and Fusion",
+            "company": {
+              "name": "Broadcom",
+              "domain": "broadcom.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Broadcom",
+            "product": "VMware ESX, Workstation and Fusion",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "The vendor describes the risk and patch; it does not report real-world exploitation.",
+            "typical_exposure": "usually_internal",
+            "typical_exposure_evidence": "The affected boundary is between a guest virtual machine and its host, not a public listener.",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* VMware ESX, Workstation and Fusion\n*Severity:* Critical\n*CVSS:* 9.3 (CVSS v3.1)\n*CVE:* CVE-2026-149556, CVE-2026-149557, CVE-2026-149558\n\n📅 *Timeline*\n2026-12-17: Original advisory. 2026-12-18: Revision 1 added a fixed build for vCenter, a separate part of the advisory.\n\n🎯 *Relevant audience:* VMware virtualization administrators\n\n📝 *Summary*\nBroadcom published VMSA-2026-0012 on December 17. Three vulnerabilities rated Critical can affect isolation between a guest virtual machine and its host in the configurations described by the vendor. The advisory covers additional issues separately and does not report exploitation in the wild.\n\n✅ *Required action*\n1. Apply the build listed for your platform in the Broadcom response matrix. Examples are ESXi-9.1.2.0-25946735, ESXi-9.0.2.0200-25953133 and ESXi80U3m-25926933 for the corresponding ESX branches, and 26H2 for Workstation and Fusion. Use the platform-specific matrix for Cloud Foundation and Telco deployments.\n2. Follow the release-specific installation and activation instructions. Verify the active build on each affected host or workstation.\n\n🔗 *References*\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/VMSA-2026-0012--VMware-ESX--vCenter--Workstation--Fusion--and-Remote-Console-updates-address-multiple-vulnerabilities--CVE-2026-149556--CVE-2026-149557--CVE-2026-149558--CVE-2026-149559--CVE-2026-149560--CVE-2026-149561--CVE-2026-149562--CVE-2026-149563--CVE-2026-149564--CVE-2026-149565--CVE-2026-149566--CVE-2026-149567--CVE-2026-149568-/39937",
+            "website": "Title: Broadcom patches three critical VMware vulnerabilities\nSeverity: Critical\nReference No.: CVE-2026-149556\nDate: 2026-12-17\nCVSS: 9.3 (CVSS v3.1)\nTLP: CLEAR\nCVE: CVE-2026-149556, CVE-2026-149557, CVE-2026-149558\n\nOverview: Broadcom published VMSA-2026-0012 on December 17. Three vulnerabilities rated Critical can affect isolation between a guest virtual machine and its host in the configurations described by the vendor. The advisory covers additional issues separately and does not report exploitation in the wild.\n\nAffected Technologies: VMware ESX, Workstation and Fusion\n\nTimeline: 2026-12-17: Original advisory. 2026-12-18: Revision 1 added a fixed build for vCenter, a separate part of the advisory.\n\nRequired action:\n1. Apply the build listed for your platform in the Broadcom response matrix. Examples are ESXi-9.1.2.0-25946735, ESXi-9.0.2.0200-25953133 and ESXi80U3m-25926933 for the corresponding ESX branches, and 26H2 for Workstation and Fusion. Use the platform-specific matrix for Cloud Foundation and Telco deployments.\n2. Follow the release-specific installation and activation instructions. Verify the active build on each affected host or workstation.\n\nReferences:\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/VMSA-2026-0012--VMware-ESX--vCenter--Workstation--Fusion--and-Remote-Console-updates-address-multiple-vulnerabilities--CVE-2026-149556--CVE-2026-149557--CVE-2026-149558--CVE-2026-149559--CVE-2026-149560--CVE-2026-149561--CVE-2026-149562--CVE-2026-149563--CVE-2026-149564--CVE-2026-149565--CVE-2026-149566--CVE-2026-149567--CVE-2026-149568-/39937"
+          },
+          "translations": {
+            "ar": {
+              "title": "Broadcom تصحح ثلاث ثغرات حرجة في منتجات VMware",
+              "type": "تنبيه ثغرة",
+              "summary": "نشرت Broadcom النشرة VMSA-2026-0012 في 17 ديسمبر. قد تؤثر ثلاث ثغرات حرجة في العزل بين الجهاز الافتراضي والمضيف ضمن التهيئات التي حددها المورّد. وتتناول النشرة ثغرات أخرى، ولا تفيد برصد استغلال فعلي.",
+              "relevant_audience": "مسؤولو بيئات VMware الافتراضية",
+              "recommended_action": "1. طبّق البناء المحدد لمنصتك في جدول Broadcom. من أمثلته ESXi-9.1.2.0-25946735 وESXi-9.0.2.0200-25953133 وESXi80U3m-25926933 للفروع المقابلة من ESX، و26H2 لمنتجي Workstation وFusion. راجع الجدول الخاص ببيئات Cloud Foundation وTelco.\n2. اتبع تعليمات التثبيت والتفعيل الخاصة بالإصدار، وتحقّق من رقم البناء الفعلي على كل مضيف أو محطة عمل متأثرة.",
+              "evidence": {
+                "exploitability_evidence": "تصف نشرة المورّد الخطر والتصحيح ولا تشير إلى استغلال فعلي.",
+                "typical_exposure_evidence": "الحد المتأثر يقع بين الجهاز الافتراضي والمضيف وليس واجهة استقبال عامة."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* VMware ESX, Workstation and Fusion\n*الخطورة:* حرجة\n*CVSS:* 9.3 (CVSS v3.1)\n*CVE:* CVE-2026-149556, CVE-2026-149557, CVE-2026-149558\n\n📅 *التسلسل الزمني*\n2026-12-17: النشرة الأولى. 2026-12-18: أضافت المراجعة 1 بناءً مصححاً لـvCenter في قسم منفصل من النشرة.\n\n🎯 *الجمهور المعني:* مسؤولو بيئات VMware الافتراضية\n\n📝 *الملخص*\nنشرت Broadcom النشرة VMSA-2026-0012 في 17 ديسمبر. قد تؤثر ثلاث ثغرات حرجة في العزل بين الجهاز الافتراضي والمضيف ضمن التهيئات التي حددها المورّد. وتتناول النشرة ثغرات أخرى، ولا تفيد برصد استغلال فعلي.\n\n✅ *الإجراءات*\n1. طبّق البناء المحدد لمنصتك في جدول Broadcom. من أمثلته ESXi-9.1.2.0-25946735 وESXi-9.0.2.0200-25953133 وESXi80U3m-25926933 للفروع المقابلة من ESX، و26H2 لمنتجي Workstation وFusion. راجع الجدول الخاص ببيئات Cloud Foundation وTelco.\n2. اتبع تعليمات التثبيت والتفعيل الخاصة بالإصدار، وتحقّق من رقم البناء الفعلي على كل مضيف أو محطة عمل متأثرة.\n\n🔗 *المراجع*\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/VMSA-2026-0012--VMware-ESX--vCenter--Workstation--Fusion--and-Remote-Console-updates-address-multiple-vulnerabilities--CVE-2026-149556--CVE-2026-149557--CVE-2026-149558--CVE-2026-149559--CVE-2026-149560--CVE-2026-149561--CVE-2026-149562--CVE-2026-149563--CVE-2026-149564--CVE-2026-149565--CVE-2026-149566--CVE-2026-149567--CVE-2026-149568-/39937",
+                "website": "العنوان: Broadcom تصحح ثلاث ثغرات حرجة في منتجات VMware\nالخطورة: حرجة\nالرقم المرجعي: CVE-2026-149556\nالتاريخ: 2026-12-17\nCVSS: 9.3 (CVSS v3.1)\nTLP: CLEAR\nCVE: CVE-2026-149556, CVE-2026-149557, CVE-2026-149558\n\nنظرة عامة: نشرت Broadcom النشرة VMSA-2026-0012 في 17 ديسمبر. قد تؤثر ثلاث ثغرات حرجة في العزل بين الجهاز الافتراضي والمضيف ضمن التهيئات التي حددها المورّد. وتتناول النشرة ثغرات أخرى، ولا تفيد برصد استغلال فعلي.\n\nالتقنيات المتأثرة: VMware ESX, Workstation and Fusion\n\nالتسلسل الزمني: 2026-12-17: النشرة الأولى. 2026-12-18: أضافت المراجعة 1 بناءً مصححاً لـvCenter في قسم منفصل من النشرة.\n\nالإجراءات:\n1. طبّق البناء المحدد لمنصتك في جدول Broadcom. من أمثلته ESXi-9.1.2.0-25946735 وESXi-9.0.2.0200-25953133 وESXi80U3m-25926933 للفروع المقابلة من ESX، و26H2 لمنتجي Workstation وFusion. راجع الجدول الخاص ببيئات Cloud Foundation وTelco.\n2. اتبع تعليمات التثبيت والتفعيل الخاصة بالإصدار، وتحقّق من رقم البناء الفعلي على كل مضيف أو محطة عمل متأثرة.\n\nالمراجع:\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/VMSA-2026-0012--VMware-ESX--vCenter--Workstation--Fusion--and-Remote-Console-updates-address-multiple-vulnerabilities--CVE-2026-149556--CVE-2026-149557--CVE-2026-149558--CVE-2026-149559--CVE-2026-149560--CVE-2026-149561--CVE-2026-149562--CVE-2026-149563--CVE-2026-149564--CVE-2026-149565--CVE-2026-149566--CVE-2026-149567--CVE-2026-149568-/39937"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "cve-2026-138442",
       "type": "vulnerability",
@@ -83844,10 +84036,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-18T14:33:15.970Z"
+    "last_verified_event_at": "2026-12-18T15:33:06.205Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-18T14:33:15.970Z",
+    "checked_at": "2026-12-18T15:33:06.205Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -83857,8 +84049,8 @@
       "unchecked": 2
     },
     "threats": {
-      "detected": 1,
-      "saved": 1
+      "detected": 2,
+      "saved": 2
     },
     "kev": {
       "detected": 0,
@@ -83934,7 +84126,7 @@
     },
     "coverage_pct": 3.4,
     "consecutive_failures": null,
-    "newly_archived": 1,
+    "newly_archived": 2,
     "recovered_records": 0,
     "delayed_alerts": 0,
     "oldest_pending_at": null,
@@ -83946,14 +84138,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 1,
-      "present": 1,
+      "expected": 2,
+      "present": 2,
       "pct": 100
     },
     "completeness": {
-      "events": 17,
-      "chat": 17,
-      "website": 17,
+      "events": 18,
+      "chat": 18,
+      "website": 18,
       "complete": null,
       "pct": null
     },
@@ -83968,43 +84160,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-17T14:34:07.851Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": 28,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 51,
-          "chat": 51,
-          "website": 51,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-17T15:35:28.212Z",
         "coverage_status": "partial",
@@ -84481,6 +84636,43 @@
           "events": 16,
           "chat": 16,
           "website": 16,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-18T14:33:15.970Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 26,
+          "unchecked": 2
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 17,
+          "chat": 17,
+          "website": 17,
           "complete": null,
           "pct": null
         }
