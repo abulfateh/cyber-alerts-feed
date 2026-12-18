@@ -44,15 +44,22 @@
         "product": "Node.js",
         "exploitability_status": "unknown",
         "configuration_required": "unknown",
-        "typical_exposure": "unknown",
+        "typical_exposure": "usually_internet_facing",
         "public_exploit_status": "unknown",
         "social_trend": "unknown",
         "social_trend_checked_at": "2026-12-18T16:34:10.918Z",
         "exploitability_evidence": "The vendor reproduced remote code execution under test conditions; exploitation in the wild was not verified.",
-        "typical_exposure_evidence": "The parser is an application runtime component, not a listener; exposure depends on how the application accepts input.",
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+          ],
+          "notes": "A public web application or API can expose the affected parser if it accepts untrusted JSON and passes it to Node.js. Check the application's input paths to determine actual exposure.",
+          "reviewed_at": "2026-12-18T17:13:33.579Z"
+        },
         "configuration_required_evidence": "The runtime has no single default application deployment; ability to supply untrusted JSON depends on the application.",
         "public_exploit_evidence": "The vendor reports a private demonstration; independently verified public availability was not established.",
-        "social_trend_evidence": "Exact-CVE searches surfaced discussion but an independent time-bounded comparison was not established."
+        "social_trend_evidence": "Exact-CVE searches surfaced discussion but an independent time-bounded comparison was not established.",
+        "exposure_detail": "potentially_internet_facing"
       },
       "vendor": "OpenJS Foundation",
       "first_reported_at": "2026-12-18T16:34:10.918Z",
@@ -80,15 +87,22 @@
             "product": "Node.js",
             "exploitability_status": "unknown",
             "configuration_required": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internet_facing",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-18T16:34:10.918Z",
             "exploitability_evidence": "The vendor reproduced remote code execution under test conditions; exploitation in the wild was not verified.",
-            "typical_exposure_evidence": "The parser is an application runtime component, not a listener; exposure depends on how the application accepts input.",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+              ],
+              "notes": "A public web application or API can expose the affected parser if it accepts untrusted JSON and passes it to Node.js. Check the application's input paths to determine actual exposure.",
+              "reviewed_at": "2026-12-18T17:13:33.579Z"
+            },
             "configuration_required_evidence": "The runtime has no single default application deployment; ability to supply untrusted JSON depends on the application.",
             "public_exploit_evidence": "The vendor reports a private demonstration; independently verified public availability was not established.",
-            "social_trend_evidence": "Exact-CVE searches surfaced discussion but an independent time-bounded comparison was not established."
+            "social_trend_evidence": "Exact-CVE searches surfaced discussion but an independent time-bounded comparison was not established.",
+            "exposure_detail": "potentially_internet_facing"
           },
           "summary": "Node.js reproduced remote code execution in a controlled test. The flaw can crash applications that parse untrusted JSON. Real-world exploitation was not verified. Node.js 22 and 24 are unaffected.",
           "relevant_audience": "Organizations: Node.js application owners and platform and security teams",
@@ -127,7 +141,7 @@
               },
               "evidence": {
                 "exploitability_evidence": "أعاد المورّد إثبات تنفيذ تعليمات برمجية عن بُعد ضمن شروط الاختبار، ولم يُتحقق من استغلال فعلي.",
-                "typical_exposure_evidence": "المحلل مكوّن ضمن بيئة تشغيل التطبيق وليس واجهة استقبال؛ ويتوقف التعرض على كيفية تلقي التطبيق للمدخلات.",
+                "typical_exposure_evidence": "قد تصل بيانات JSON غير الموثوقة إلى المحلّل المتأثر عبر تطبيق ويب أو واجهة API متاحة للإنترنت. تحقّق من مسارات إدخال البيانات في تطبيقك لتحديد مدى التعرّض الفعلي.",
                 "configuration_required_evidence": "لا يوجد نمط نشر افتراضي موحد لبيئة التشغيل؛ وتعتمد إمكانية إدخال بيانات JSON غير موثوقة على التطبيق.",
                 "public_exploit_evidence": "ذكر المورّد إثباتاً أُبلغ به بشكل خاص؛ ولم يُتحقق بصورة مستقلة من توفره علناً.",
                 "social_trend_evidence": "ظهر نقاش في البحث بمعرّف الثغرة، لكن لم تتوفر مقارنة مستقلة ضمن مدة محددة."
@@ -135,7 +149,16 @@
             }
           }
         }
-      ]
+      ],
+      "typical_exposure": "usually_internet_facing",
+      "exposure_detail": "potentially_internet_facing",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+        ],
+        "notes": "A public web application or API can expose the affected parser if it accepts untrusted JSON and passes it to Node.js. Check the application's input paths to determine actual exposure.",
+        "reviewed_at": "2026-12-18T17:13:33.579Z"
+      }
     },
     {
       "id": "cve-2026-152654",
