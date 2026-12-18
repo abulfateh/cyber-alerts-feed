@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-18T08:34:34.371Z",
+    "last_included_at": "2026-12-18T09:35:04.807Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -19,7 +19,7 @@
     "records": 1887,
     "vulnerability": 497,
     "news": 1390,
-    "updates": 2100
+    "updates": 2101
   },
   "items": [
     {
@@ -303,7 +303,7 @@
     {
       "id": "vuln-live-chrome-desktop-security-release-2026-12-17",
       "type": "vulnerability",
-      "title": "Google patches critical Chrome desktop vulnerability in Stable and Extended Stable",
+      "title": "Google confirms the Chrome security update is also rolling out to Android",
       "product": "Google Chrome for desktop",
       "cves": [
         "CVE-2026-155242",
@@ -332,7 +332,7 @@
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-17T20:34:39.626Z",
-      "updated_at": "2026-12-17T20:34:39.626Z",
+      "updated_at": "2026-12-18T09:35:04.807Z",
       "assessment": {
         "vendor": "Google",
         "product": "Google Chrome for desktop",
@@ -457,6 +457,70 @@
             "en": "Relaunch Chrome on desktop to apply the update. Check the running version in About Google Chrome against the fixed release for your platform and channel.",
             "ar": "أعد تشغيل متصفح Chrome على الكمبيوتر لتفعيل التحديث. من «حول Google Chrome»، طابق الإصدار الجاري مع الإصدار المصحّح لنظامك وقناة التحديث.",
             "source": "https://support.google.com/chrome/a/answer/9838774?hl=en-1"
+          }
+        },
+        {
+          "id": "evt-live-chrome-android-security-rollout-159-2026-12-17",
+          "title": "Google confirms the Chrome security update is also rolling out to Android",
+          "type": "Remediation Update",
+          "summary": "Google released Chrome 159.0.8154.112 for Android and announced a phased Google Play rollout. Its Android notice links to the corresponding desktop Stable release for security fixes. This adds the Android rollout and version to the earlier desktop alert; it does not extend that notice to Chrome for iOS or Android WebView.",
+          "recommended_action": "1. Update Chrome from Google Play when offered, including on managed Android devices. Check the installed Chrome version in Android’s app information against 159.0.8154.112 or a newer supported build.",
+          "relevant_audience": "Individuals and organizations: Chrome users and Android device administrators.",
+          "product": "Google Chrome for Android",
+          "reported_at": "2026-12-18T09:35:04.807Z",
+          "source_date": "2026-12-17",
+          "sources": [
+            "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html",
+            "https://chromereleases.googleblog.com/2026/12/"
+          ],
+          "timeline": [
+            "Dec. 17, 2026: Google announced Chrome 159.0.8154.112 for Android."
+          ],
+          "cves": [
+            "CVE-2026-155242"
+          ],
+          "affected_technologies": [
+            "Google Chrome for Android"
+          ],
+          "severity": "Not rated for Android in the release notice",
+          "assessment": {
+            "vendor": "Google",
+            "product": "Chrome for Android",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "typical_exposure_evidence": "The release is for Android browser client software; the source does not establish the usual exposure of the affected per-CVE interface.",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html"
+            ],
+            "checked_at": "2026-12-18T09:35:04.807Z",
+            "reason": "The release notice does not identify a targeted sector."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* Google Chrome (Android)\n*CVE:* CVE-2026-155242\n\n📅 *Timeline*\n- Dec. 17, 2026: Google announced Chrome 159.0.8154.112 for Android.\n\n🎯 *Relevant audience:* Individuals and organizations: Chrome users and Android device administrators.\n\n📝 *Summary*\nGoogle released Chrome 159.0.8154.112 for Android and announced a phased Google Play rollout. Its Android notice links to the corresponding desktop Stable release for security fixes. This adds the Android rollout and version to the earlier desktop alert; it does not extend that notice to Chrome for iOS or Android WebView.\n\n✅ *Required action*\n1. Update Chrome from Google Play when offered, including on managed Android devices. Check the installed Chrome version in Android’s app information against 159.0.8154.112 or a newer supported build.\n\n🔗 *Sources*\nGoogle Chrome Releases:\nhttps://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html\n\nGoogle Chrome Releases (December 2026):\nhttps://chromereleases.googleblog.com/2026/12/",
+            "website": "Title: Google confirms the Chrome security update is also rolling out to Android\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-155242\n\nOverview: Google released Chrome 159.0.8154.112 for Android and announced a phased Google Play rollout. Its Android notice links to the corresponding desktop Stable release for security fixes. This adds the Android rollout and version to the earlier desktop alert; it does not extend that notice to Chrome for iOS or Android WebView.\n\nAffected Technologies: Google Chrome (Android)\n\nTimeline:\n- Dec. 17, 2026: Google announced Chrome 159.0.8154.112 for Android.\n\nMitigation and Immediate Actions:\n1. Update Chrome from Google Play when offered, including on managed Android devices. Check the installed Chrome version in Android’s app information against 159.0.8154.112 or a newer supported build.\n\nReferences:\nGoogle Chrome Releases: https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html\nGoogle Chrome Releases (December 2026): https://chromereleases.googleblog.com/2026/12/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Google تؤكد بدء طرح تحديث أمان Chrome على Android أيضاً",
+              "type": "تحديث بشأن المعالجة",
+              "summary": "أصدرت Google إصدار Chrome 159.0.8154.112 لنظام Android وأعلنت طرحه تدريجياً عبر Google Play. وتحيل نشرة Android إلى إصدار Stable المقابل لأجهزة الكمبيوتر للاطلاع على الإصلاحات الأمنية. يضيف هذا التحديث إصدار Android وطرحه التدريجي إلى التنبيه السابق الخاص بأجهزة الكمبيوتر، ولا يشمل Chrome لنظام iOS أو Android WebView.",
+              "recommended_action": "1. حدّث Chrome من Google Play عند إتاحة التحديث، بما في ذلك على أجهزة Android المُدارة. تحقّق من الإصدار المثبّت في معلومات تطبيق Chrome في Android وقارنه بالإصدار 159.0.8154.112 أو بإصدار مدعوم أحدث.",
+              "relevant_audience": "الأفراد والمؤسسات: مستخدمو Chrome ومسؤولو أجهزة Android.",
+              "evidence": {
+                "typical_exposure_evidence": "يخص الإصدار برنامج متصفح Android. ولا يحدد المصدر نمط التعرّض المعتاد للواجهة المتأثرة بكل ثغرة."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث بشأن المعالجة\n\n*المنتج:* Google Chrome (Android)\n*CVE:* CVE-2026-155242\n\n📅 *التسلسل الزمني*\n- 17 ديسمبر 2026: أعلنت Google إصدار Chrome 159.0.8154.112 لنظام Android.\n\n🎯 *الجمهور المعني:* الأفراد والمؤسسات: مستخدمو Chrome ومسؤولو أجهزة Android.\n\n📝 *الملخص*\nأصدرت Google إصدار Chrome 159.0.8154.112 لنظام Android وأعلنت طرحه تدريجياً عبر Google Play. وتحيل نشرة Android إلى إصدار Stable المقابل لأجهزة الكمبيوتر للاطلاع على الإصلاحات الأمنية. يضيف هذا التحديث إصدار Android وطرحه التدريجي إلى التنبيه السابق الخاص بأجهزة الكمبيوتر، ولا يشمل Chrome لنظام iOS أو Android WebView.\n\n✅ *الإجراء المطلوب*\n1. حدّث Chrome من Google Play عند إتاحة التحديث، بما في ذلك على أجهزة Android المُدارة. تحقّق من الإصدار المثبّت في معلومات تطبيق Chrome في Android وقارنه بالإصدار 159.0.8154.112 أو بإصدار مدعوم أحدث.\n\n🔗 *المصادر*\nGoogle Chrome Releases:\nhttps://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html\n\nGoogle Chrome Releases (December 2026):\nhttps://chromereleases.googleblog.com/2026/12/",
+                "website": "العنوان: Google تؤكد بدء طرح تحديث أمان Chrome على Android أيضاً\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: تحديث بشأن المعالجة\nTLP: CLEAR\nCVE: CVE-2026-155242\n\nنظرة عامة: أصدرت Google إصدار Chrome 159.0.8154.112 لنظام Android وأعلنت طرحه تدريجياً عبر Google Play. وتحيل نشرة Android إلى إصدار Stable المقابل لأجهزة الكمبيوتر للاطلاع على الإصلاحات الأمنية. يضيف هذا التحديث إصدار Android وطرحه التدريجي إلى التنبيه السابق الخاص بأجهزة الكمبيوتر، ولا يشمل Chrome لنظام iOS أو Android WebView.\n\nالتقنيات المتأثرة: Google Chrome (Android)\n\nالتسلسل الزمني:\n- 17 ديسمبر 2026: أعلنت Google إصدار Chrome 159.0.8154.112 لنظام Android.\n\nالتخفيف والإجراءات الفورية:\n1. حدّث Chrome من Google Play عند إتاحة التحديث، بما في ذلك على أجهزة Android المُدارة. تحقّق من الإصدار المثبّت في معلومات تطبيق Chrome في Android وقارنه بالإصدار 159.0.8154.112 أو بإصدار مدعوم أحدث.\n\nالمراجع:\nGoogle Chrome Releases: https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html\nGoogle Chrome Releases (December 2026): https://chromereleases.googleblog.com/2026/12/"
+              }
+            }
           }
         }
       ]
@@ -83581,10 +83645,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-18T08:34:34.371Z"
+    "last_verified_event_at": "2026-12-18T09:35:04.807Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-18T08:34:34.371Z",
+    "checked_at": "2026-12-18T09:35:04.807Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -83671,8 +83735,8 @@
     },
     "coverage_pct": 3.4,
     "consecutive_failures": null,
-    "newly_archived": 0,
-    "recovered_records": 1,
+    "newly_archived": 1,
+    "recovered_records": 0,
     "delayed_alerts": 0,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
@@ -83705,43 +83769,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-17T09:33:39.207Z",
-        "coverage_status": "partial",
-        "coverage_pct": 27.6,
-        "sources": {
-          "planned": 29,
-          "checked": 8,
-          "unavailable": 21,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 58,
-          "chat": 58,
-          "website": 58,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-17T10:33:25.117Z",
         "coverage_status": "partial",
@@ -84145,6 +84172,43 @@
           "events": 24,
           "chat": 24,
           "website": 24,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-18T08:34:34.371Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 28,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 0,
+        "recovered_records": 1,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 17,
+          "chat": 17,
+          "website": 17,
           "complete": null,
           "pct": null
         }
