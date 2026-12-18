@@ -4,11 +4,12 @@ on:
     - cron: '43 * * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/msrc-shadow.yml']
+    paths:
+      - alerts.json
+      - .github/workflows/msrc-shadow.yml
 
 permissions:
   contents: read
-  actions: read
 
 concurrency:
   group: msrc-parallel-comparison-v1
@@ -23,7 +24,7 @@ jobs:
       - name: Check out the reviewed reader at a fixed commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 1239e0f7f6f48d98e2b26c9648fab5a846238f7e
+          ref: 62fddc5b47e592039e1b03ecb0d3d2f8398074af
           persist-credentials: false
           sparse-checkout: tools/msrc_trial
       - name: Read only the public feed from the triggering commit
@@ -42,19 +43,6 @@ jobs:
           path: msrc-state
           key: msrc-parallel-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: msrc-parallel-v1-
-      - name: Import validated trial evidence only at initial deployment
-        if: github.event_name == 'push'
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          SEED_SHA: 72a4575406e5235036445179f45a161325c2a0a810919eac8fef9bbe5d0db80b
-        run: |
-          set -euo pipefail
-          if ! test -e msrc-state; then
-            gh run download 50296514661 --repo abulfateh/cyber-alerts-feed --name msrc-shadow-seed-50296514661 --dir .
-            unset GH_TOKEN
-            python3 -B tools/msrc_trial/transfer.py restore
-          fi
       - name: Require both checkpoints before fetching
         run: |
           test -s msrc-state/shadow.json
@@ -68,7 +56,7 @@ jobs:
           FEED_SHA: ${{ github.sha }}
         run: python3 -B tools/msrc_trial/shadow.py
       - name: Keep the isolated cursor and any pending work
-        if: always() && (steps.compare.outcome == 'success' || steps.compare.outcome == 'failure')
+        if: always() && steps.compare.outputs.unchanged != 'true' && (steps.compare.outcome == 'success' || steps.compare.outcome == 'failure')
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
           path: msrc-state
