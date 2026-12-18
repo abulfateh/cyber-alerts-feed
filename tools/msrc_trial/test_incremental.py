@@ -79,3 +79,13 @@ class Incremental(unittest.TestCase):
                 self.client.files[INDEXES["vex"]] = b'wrong'
                 self.assertEqual(inc.run(self.client, 3, cutoff)["status"], "incomplete")
                 self.assertEqual((tmp / "delta.json").read_bytes(), state)
+
+    def test_command_entry(self):
+        with TemporaryDirectory() as root, patch.dict(inc.os.environ, {}, clear=True):
+            file = Path(root) / "request.txt"
+            file.write_text("incremental\n5\ntest\n")
+            with patch.multiple(inc, __file__=str(Path(root) / "incremental.py"), OUT=Path(root)), \
+                    patch.object(inc, "Client"), patch.object(inc, "run", return_value={"status": "delta_checked"}), \
+                    patch("builtins.print"):
+                inc.main()
+                self.assertEqual(json.loads((Path(root) / "incremental.json").read_text())["status"], "delta_checked")

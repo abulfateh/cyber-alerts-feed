@@ -2,6 +2,7 @@
 import json
 import os
 import time
+from pathlib import Path
 from collections import defaultdict
 from datetime import datetime, timedelta
 
@@ -218,7 +219,7 @@ def run(client, cap, cutoff):
     return report
 
 
-if __name__ == "__main__":
+def main():
     args = Path(__file__).with_name("request.txt").read_text().splitlines()
     if len(args) != 3 or args[0] != "incremental" or not 1 <= int(args[1]) <= 200:
         raise ValueError("invalid trial request")
@@ -232,3 +233,7 @@ if __name__ == "__main__":
             print("\n```json\n" + json.dumps(result, indent=2) + "\n```", file=dest)
     if result["status"] != "delta_checked":
         raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()
