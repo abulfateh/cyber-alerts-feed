@@ -30,11 +30,10 @@ def acquire(repo, start):
     Path(repo).mkdir()
     git(repo, 'init', '-q', '--bare')
     git(repo, 'remote', 'add', 'origin', UPSTREAM)
-    git(repo, 'config', 'remote.origin.promisor', 'true')
-    git(repo, 'config', 'remote.origin.partialclonefilter', 'blob:none')
-    git(repo, 'fetch', '-q', '--no-tags', '--no-recurse-submodules', '--filter=blob:none',
+    # Download the bounded history in one pack. The source is never checked out.
+    git(repo, 'fetch', '-q', '--no-tags', '--no-recurse-submodules',
         '--shallow-since=' + iso(start - 86400), 'origin', '+refs/heads/main:refs/remotes/origin/main',
-        timeout=270)
+        timeout=540)
 
 
 def changes(repo, start, end, base, tip):
@@ -82,15 +81,10 @@ def changes(repo, start, end, base, tip):
                            operations=dict(stats), unique_ids=len(revisions))
 
 
-def blobs(repo, revisions, prefetch=True):
+def blobs(repo, revisions):
     """Batch fetch required objects only. No external URLs from the records."""
     keys = sorted({v['oid'] for changes in revisions.values() for v in changes if v['oid'] != ZERO})
     print('Revision payloads:', len(keys), flush=True)
-    if prefetch:
-        for offset in range(0, len(keys), 1800):
-            want = ''.join(key+'\n' for key in keys[offset:offset+1800]).encode()
-            git(repo, 'fetch', '-q', '--no-tags', '--no-write-fetch-head', '--no-recurse-submodules',
-                '--filter=blob:none', '--stdin', 'origin', data=want)
     records = {}
     for offset in range(0, len(keys), 160):
         chunk = keys[offset:offset+160]

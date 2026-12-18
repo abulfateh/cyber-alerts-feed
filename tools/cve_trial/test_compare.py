@@ -62,6 +62,6 @@ class Reconcile(unittest.TestCase):
             start, end = epoch('2026-12-17T16:00:00Z'),epoch(T)
             v, audit=changes(tmp,start,end,base,tip)
             self.assertEqual(audit['commits'],2)
-            self.assertEqual(join(v,blobs(tmp,v,False),EMPTY)[0]['score'],9.8)
+            self.assertEqual(join(v,blobs(tmp,v),EMPTY)[0]['score'],9.8)
             with self.assertRaises(ValueError):
                 changes(tmp,start,end,base,later)
