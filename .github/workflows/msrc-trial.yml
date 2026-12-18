@@ -1,0 +1,60 @@
+name: MSRC coverage trial
+on:
+  push:
+    branches: [trial/msrc-coverage-20261218]
+    paths: ['tools/msrc_trial/request.txt']
+
+permissions:
+  contents: read
+concurrency:
+  group: msrc-coverage-trial-20261218
+  cancel-in-progress: false
+
+jobs:
+  trial:
+    if: github.repository == 'abulfateh/cyber-alerts-feed' && github.ref == 'refs/heads/trial/msrc-coverage-20261218'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: tools/msrc_trial
+      - name: Offline checks
+        run: |
+          python3 --version
+          python3 -m unittest discover -s tools/msrc_trial -v
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: msrc-state
+          key: msrc-dec18-trial-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: msrc-dec18-trial-v1-
+      - name: Run the requested bounded trial
+        id: collect
+        shell: bash
+        run: |
+          mkdir -p msrc-state trial-results
+          if test -e msrc-state/previous; then
+            echo "Previous run state restored"
+          fi
+          echo "$GITHUB_RUN_ID" > msrc-state/previous
+          if grep -qx 'preflight' tools/msrc_trial/request.txt; then
+            echo "Preflight only. No requests sent to Microsoft." > trial-results/preflight.txt
+            cat trial-results/preflight.txt
+          else
+            python3 tools/msrc_trial/collect.py
+          fi
+      - name: Save resumable progress
+        if: always() && steps.collect.outcome != 'skipped'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: msrc-state
+          key: msrc-dec18-trial-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Save test evidence
+        if: always() && steps.collect.outcome != 'skipped'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: msrc-trial-${{ github.run_id }}-${{ github.run_attempt }}
+          path: trial-results/
+          retention-days: 7
+          if-no-files-found: warn
