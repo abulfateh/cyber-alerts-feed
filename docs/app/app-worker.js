@@ -39,7 +39,10 @@ const pushLook=(()=>{
     else if(info.exploit==='demonstrated_not_confirmed_in_the_wild')facts.push(l('Demonstrated only','استغلال تجريبي فقط'));
    }
    if(has('exposure')){
-    if(info.exposure==='usually_internet_facing')facts.push(l('Usually internet-facing','عادةً مكشوف للإنترنت'));
+    if(info.exposure==='usually_internet_facing')facts.push(
+     info.exposure_detail==='potentially_internet_facing'?l('Potentially internet-facing','قد يتعرّض للإنترنت'):
+     info.exposure_detail==='usually_internet_facing'?l('Usually internet-facing','متاح عادةً للإنترنت'):
+     l('Internet exposure risk','احتمال التعرّض للإنترنت'));
     if(info.exposure==='usually_internal')facts.push(l('Usually internal','عادةً داخلي'));
    }
    if(has('kev')&&info.listed===true){
