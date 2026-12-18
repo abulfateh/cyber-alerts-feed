@@ -16,12 +16,127 @@
     }
   },
   "counts": {
-    "records": 1894,
-    "vulnerability": 504,
+    "records": 1895,
+    "vulnerability": 505,
     "news": 1390,
-    "updates": 2107
+    "updates": 2108
   },
   "items": [
+    {
+      "id": "cve-2026-143945",
+      "title": "Node.js fixes a critical JSON.parse vulnerability",
+      "type": "Vulnerability Alert",
+      "product": "Node.js",
+      "severity": "Critical",
+      "cves": [
+        "CVE-2026-143945"
+      ],
+      "display_identity": {
+        "product": "Node.js",
+        "company": {
+          "name": "OpenJS Foundation",
+          "domain": "openjsf.org"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "OpenJS Foundation",
+        "product": "Node.js",
+        "exploitability_status": "unknown",
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": "2026-12-18T16:34:10.918Z",
+        "exploitability_evidence": "The vendor reproduced remote code execution under test conditions; exploitation in the wild was not verified.",
+        "typical_exposure_evidence": "The parser is an application runtime component, not a listener; exposure depends on how the application accepts input.",
+        "configuration_required_evidence": "The runtime has no single default application deployment; ability to supply untrusted JSON depends on the application.",
+        "public_exploit_evidence": "The vendor reports a private demonstration; independently verified public availability was not established.",
+        "social_trend_evidence": "Exact-CVE searches surfaced discussion but an independent time-bounded comparison was not established."
+      },
+      "vendor": "OpenJS Foundation",
+      "first_reported_at": "2026-12-18T16:34:10.918Z",
+      "updated_at": "2026-12-18T16:34:10.918Z",
+      "events": [
+        {
+          "id": "evt-live-cve-2026-143945-nodejs-2026-12-17",
+          "title": "Node.js fixes a critical JSON.parse vulnerability",
+          "type": "Vulnerability Alert",
+          "product": "Node.js",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-143945"
+          ],
+          "display_identity": {
+            "product": "Node.js",
+            "company": {
+              "name": "OpenJS Foundation",
+              "domain": "openjsf.org"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "OpenJS Foundation",
+            "product": "Node.js",
+            "exploitability_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-18T16:34:10.918Z",
+            "exploitability_evidence": "The vendor reproduced remote code execution under test conditions; exploitation in the wild was not verified.",
+            "typical_exposure_evidence": "The parser is an application runtime component, not a listener; exposure depends on how the application accepts input.",
+            "configuration_required_evidence": "The runtime has no single default application deployment; ability to supply untrusted JSON depends on the application.",
+            "public_exploit_evidence": "The vendor reports a private demonstration; independently verified public availability was not established.",
+            "social_trend_evidence": "Exact-CVE searches surfaced discussion but an independent time-bounded comparison was not established."
+          },
+          "summary": "Node.js reproduced remote code execution in a controlled test. The flaw can crash applications that parse untrusted JSON. Real-world exploitation was not verified. Node.js 22 and 24 are unaffected.",
+          "relevant_audience": "Organizations: Node.js application owners and platform and security teams",
+          "recommended_action": "1. Check deployed runtimes with node --version. Update affected 26.x deployments to 26.15.1 or later and affected 27 alpha deployments to 27.0.0-alpha.0.4.0 or later.\n2. Restart every affected Node.js process after updating. Rebuild and redeploy containers with older images; verify the running version in each deployment.",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Node.js\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-143945\n*Affected versions:* 26.x through 26.15.0; 27 alpha through 27.0.0-alpha.0.3.0.\n\n📅 *Timeline*\n2026-12-17: Node.js released 26.15.1 and explained the security impact; OpenJS published the CVE.\n\n🎯 *Relevant audience:* Organizations: Node.js application owners and platform and security teams\n\n📝 *Summary*\nNode.js reproduced remote code execution in a controlled test. The flaw can crash applications that parse untrusted JSON. Real-world exploitation was not verified. Node.js 22 and 24 are unaffected.\n\n✅ *Required action*\n1. Check deployed runtimes with node --version. Update affected 26.x deployments to 26.15.1 or later and affected 27 alpha deployments to 27.0.0-alpha.0.4.0 or later.\n2. Restart every affected Node.js process after updating. Rebuild and redeploy containers with older images; verify the running version in each deployment.\n\n🔗 *Sources*\nhttps://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\nhttps://www.cve.org/CVERecord?id=CVE-2026-143945",
+            "website": "Title: Node.js fixes a critical JSON.parse vulnerability\nSeverity Level: Critical\nReference No.: CVE-2026-143945\nDate: 2026-12-18\nCVSS: 9.8\nThreat Type: Memory corruption\nTLP: CLEAR\nCVE: CVE-2026-143945\n\nOverview: Node.js reproduced remote code execution in a controlled test. The flaw can crash applications that parse untrusted JSON. Real-world exploitation was not verified. Node.js 22 and 24 are unaffected.\n\nAffected Technologies: Node.js 26.x through 26.15.0; 27 alpha through 27.0.0-alpha.0.3.0.\n\nTimeline: 2026-12-17: Node.js released 26.15.1 and explained the security impact; OpenJS published the CVE.\n\nMitigation and Immediate Actions:\n1. Check deployed runtimes with node --version. Update affected 26.x deployments to 26.15.1 or later and affected 27 alpha deployments to 27.0.0-alpha.0.4.0 or later.\n2. Restart every affected Node.js process after updating. Rebuild and redeploy containers with older images; verify the running version in each deployment.\n\nReferences:\nhttps://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\nhttps://www.cve.org/CVERecord?id=CVE-2026-143945"
+          },
+          "reported_at": "2026-12-18T16:34:10.918Z",
+          "source_date": "2026-12-17",
+          "timeline": [
+            "2026-12-17: Node.js released 26.15.1 and explained the security impact; OpenJS published the CVE."
+          ],
+          "sources": [
+            "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+            "https://www.cve.org/CVERecord?id=CVE-2026-143945"
+          ],
+          "cvss": 9.8,
+          "website_severity": "Critical",
+          "post_patch": {
+            "status": "required",
+            "en": "Restart every affected Node.js process after updating. Rebuild and redeploy containers with older images; verify the running version in each deployment.",
+            "ar": "أعِد تشغيل كل عمليات Node.js المتأثرة بعد التحديث. أعِد بناء الحاويات ذات الصور القديمة ونشرها، وتحقّق من الإصدار العامل في كل بيئة نشر.",
+            "source": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+          },
+          "translations": {
+            "ar": {
+              "title": "Node.js تعالج ثغرة حرجة في JSON.parse",
+              "type": "تنبيه ثغرة",
+              "summary": "أعاد مشروع Node.js إثبات إمكانية تنفيذ تعليمات برمجية عن بُعد في اختبار مضبوط. قد تتعطل التطبيقات التي تحلل بيانات JSON غير موثوقة. لم يُتحقق من استغلال فعلي. الإصداران Node.js 22 و24 غير متأثرين.",
+              "relevant_audience": "المؤسسات: مسؤولو تطبيقات Node.js وفرق المنصات والأمن",
+              "recommended_action": "1. تحقّق من إصدارات التشغيل باستخدام node --version. حدّث إصدارات 26.x المتأثرة إلى 26.15.1 أو أحدث، وإصدارات 27 التجريبية المتأثرة إلى 27.0.0-alpha.0.4.0 أو أحدث.\n2. أعِد تشغيل كل عمليات Node.js المتأثرة بعد التحديث. أعِد بناء الحاويات ذات الصور القديمة ونشرها، وتحقّق من الإصدار العامل في كل بيئة نشر.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Node.js\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-143945\n*الإصدارات المتأثرة:* 26.x حتى 26.15.0؛ و27 التجريبي حتى 27.0.0-alpha.0.3.0.\n\n📅 *التسلسل الزمني*\n2026-12-17: أصدر مشروع Node.js الإصدار 26.15.1 وبيّن الأثر الأمني، ونشرت OpenJS سجل الثغرة.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو تطبيقات Node.js وفرق المنصات والأمن\n\n📝 *الملخص*\nأعاد مشروع Node.js إثبات إمكانية تنفيذ تعليمات برمجية عن بُعد في اختبار مضبوط. قد تتعطل التطبيقات التي تحلل بيانات JSON غير موثوقة. لم يُتحقق من استغلال فعلي. الإصداران Node.js 22 و24 غير متأثرين.\n\n✅ *الإجراء المطلوب*\n1. تحقّق من إصدارات التشغيل باستخدام node --version. حدّث إصدارات 26.x المتأثرة إلى 26.15.1 أو أحدث، وإصدارات 27 التجريبية المتأثرة إلى 27.0.0-alpha.0.4.0 أو أحدث.\n2. أعِد تشغيل كل عمليات Node.js المتأثرة بعد التحديث. أعِد بناء الحاويات ذات الصور القديمة ونشرها، وتحقّق من الإصدار العامل في كل بيئة نشر.\n\n🔗 *المصادر*\nhttps://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\nhttps://www.cve.org/CVERecord?id=CVE-2026-143945",
+                "website": "العنوان: Node.js تعالج ثغرة حرجة في JSON.parse\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-143945\nالتاريخ: 2026-12-18\nCVSS: 9.8\nنوع التهديد: خلل في الذاكرة\nTLP: CLEAR\nCVE: CVE-2026-143945\n\nنظرة عامة: أعاد مشروع Node.js إثبات إمكانية تنفيذ تعليمات برمجية عن بُعد في اختبار مضبوط. قد تتعطل التطبيقات التي تحلل بيانات JSON غير موثوقة. لم يُتحقق من استغلال فعلي. الإصداران Node.js 22 و24 غير متأثرين.\n\nالتقنيات المتأثرة: Node.js 26.x حتى 26.15.0؛ و27 التجريبي حتى 27.0.0-alpha.0.3.0.\n\nالتسلسل الزمني: 2026-12-17: أصدر مشروع Node.js الإصدار 26.15.1 وبيّن الأثر الأمني، ونشرت OpenJS سجل الثغرة.\n\nالتخفيف والإجراءات الفورية:\n1. تحقّق من إصدارات التشغيل باستخدام node --version. حدّث إصدارات 26.x المتأثرة إلى 26.15.1 أو أحدث، وإصدارات 27 التجريبية المتأثرة إلى 27.0.0-alpha.0.4.0 أو أحدث.\n2. أعِد تشغيل كل عمليات Node.js المتأثرة بعد التحديث. أعِد بناء الحاويات ذات الصور القديمة ونشرها، وتحقّق من الإصدار العامل في كل بيئة نشر.\n\nالمراجع:\nhttps://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\nhttps://www.cve.org/CVERecord?id=CVE-2026-143945"
+              },
+              "evidence": {
+                "exploitability_evidence": "أعاد المورّد إثبات تنفيذ تعليمات برمجية عن بُعد ضمن شروط الاختبار، ولم يُتحقق من استغلال فعلي.",
+                "typical_exposure_evidence": "المحلل مكوّن ضمن بيئة تشغيل التطبيق وليس واجهة استقبال؛ ويتوقف التعرض على كيفية تلقي التطبيق للمدخلات.",
+                "configuration_required_evidence": "لا يوجد نمط نشر افتراضي موحد لبيئة التشغيل؛ وتعتمد إمكانية إدخال بيانات JSON غير موثوقة على التطبيق.",
+                "public_exploit_evidence": "ذكر المورّد إثباتاً أُبلغ به بشكل خاص؛ ولم يُتحقق بصورة مستقلة من توفره علناً.",
+                "social_trend_evidence": "ظهر نقاش في البحث بمعرّف الثغرة، لكن لم تتوفر مقارنة مستقلة ضمن مدة محددة."
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "cve-2026-152654",
       "type": "vulnerability",
@@ -84036,10 +84151,10 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-18T15:33:06.205Z"
+    "last_verified_event_at": "2026-12-18T16:34:10.918Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-18T15:33:06.205Z",
+    "checked_at": "2026-12-18T16:34:10.918Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -84049,8 +84164,8 @@
       "unchecked": 2
     },
     "threats": {
-      "detected": 2,
-      "saved": 2
+      "detected": 1,
+      "saved": 1
     },
     "kev": {
       "detected": 0,
@@ -84126,8 +84241,8 @@
     },
     "coverage_pct": 3.4,
     "consecutive_failures": null,
-    "newly_archived": 2,
-    "recovered_records": 0,
+    "newly_archived": 1,
+    "recovered_records": 1,
     "delayed_alerts": 0,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
@@ -84138,14 +84253,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 2,
-      "present": 2,
+      "expected": 1,
+      "present": 1,
       "pct": 100
     },
     "completeness": {
-      "events": 18,
-      "chat": 18,
-      "website": 18,
+      "events": 16,
+      "chat": 16,
+      "website": 16,
       "complete": null,
       "pct": null
     },
@@ -84160,43 +84275,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-17T15:35:28.212Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": 28,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 2,
-          "saved": 2
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 2,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 2,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 51,
-          "chat": 51,
-          "website": 51,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-17T16:34:36.267Z",
         "coverage_status": "partial",
@@ -84673,6 +84751,43 @@
           "events": 17,
           "chat": 17,
           "website": 17,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-18T15:33:06.205Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 26,
+          "unchecked": 2
+        },
+        "threats": {
+          "detected": 2,
+          "saved": 2
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 2,
+        "recovered_records": 0,
+        "delayed_alerts": 0,
+        "pending_records": 0,
+        "pending_over_24h": 0,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": 2,
+          "present": 2,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 18,
+          "chat": 18,
+          "website": 18,
           "complete": null,
           "pct": null
         }
