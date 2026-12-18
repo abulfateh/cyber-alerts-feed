@@ -98,19 +98,74 @@ def metadata_only(review):
             and bool(review.get("xml_sha")) and bool(review.get("json_sha")))
 
 
-def replay(index, docs, aliases, split, cutoff):
-    """Hold out the later rows, select using the frozen indexes, compare to a full read."""
+def drain(index, selected, retrieved, known, watermark, aliases, cutoff, read, cap, deadline):
+    """Read each path once across bounded batches, then expand by related IDs."""
+    lower = floor(watermark)
+    budget = cap
+    while True:
+        ids = {k for k, t, v in evidence(retrieved, aliases, cutoff)
+               if t >= lower or (k, t, v) not in known}
+        if ids:
+            selected.update(related(index, ids))
+        pending = sorted(selected - retrieved.keys())
+        if not pending:
+            return True
+        if not budget or time.monotonic() >= deadline:
+            return False
+        for key in pending[:budget]:
+            if time.monotonic() >= deadline:
+                return False
+            retrieved[key] = read(key)
+            budget -= 1
+
+
+def read_document(client, key, cutoff):
+    kind, path = key.split("/", 1)
+    return history(kind, path, client.get(url_for(key)), start=START, end=cutoff)
+
+
+def recovery_control(client, frozen, reference, docs, aliases, target, month):
+    """Withhold one event and one index path in memory. Use fresh network evidence only."""
+    begin = time.monotonic()
+    prior = {k: v for k, v in reference.items() if k != target}
+    before = dict(frozen, updates=dict(frozen["updates"]))
+    del before["updates"][month]
+    selected, removed = choose(before, frozen, END)
+    if target not in reference or removed or selected != {"cvrf/" + month}:
+        raise ValueError("unexpected control inputs")
+    obtained = {}
+    success = drain(frozen, selected, obtained, prior, END, aliases, END,
+                    lambda key: read_document(client, key, END), 2, begin + 120)
+    fresh = evidence(obtained, aliases, END)
+    merged = merge(prior, fresh)
+    names = sorted(obtained)
+    checks = dict(complete=success, same_evidence=merged == reference,
+                  one_recovered=set(merged) - prior.keys() == {target},
+                  both_sources=len(obtained) == 2 and len(fresh.get(target, set())) == 2,
+                  identical_retry=merge(merged, fresh) == merged)
+    return dict(simulated_omission=True, live_source_reads=names, recovered_key=target,
+                checks=checks, passed=all(checks.values()), elapsed_seconds=round(time.monotonic()-begin, 3),
+                same_bytes={k: docs[k]["sha256"] == obtained[k]["sha256"] for k in names})
+
+
+def replay(index, docs, aliases, split, cutoff, cap=80):
+    """Use the live batching algorithm on cached histories, not live request timings."""
     full = evidence(docs, aliases, cutoff)
     prior = evidence(docs, aliases, split)
     selected, _ = choose(index, index, split)
-    available = {k: docs[k] for k in selected if k in docs}
-    ids = {k for k, t, v in evidence(available, aliases, cutoff) if t >= floor(split)}
-    selected |= related(index, ids)
-    picked = {k: docs[k] for k in selected if k in docs}
+    picked = {}
+    batches = 0
+    while True:
+        batches += 1
+        if drain(index, selected, picked, prior, split, aliases, cutoff,
+                 lambda key: docs.get(key, {"matches": []}), cap, float("inf")):
+            break
+        # Round-trip through JSON just like the trial's cache between batches.
+        picked = json.loads(json.dumps(picked))
     fresh = evidence(picked, aliases, cutoff)
     result = merge(prior, fresh)
     retry = merge(result, fresh)
-    return dict(after=split, until=cutoff, reads=len(selected), missing_documents=len(selected - docs.keys()),
+    return dict(after=split, until=cutoff, batches=batches, reads=len(selected), missing_documents=len(selected - docs.keys()),
                 expected_new=len(full.keys() - prior.keys()), detected_new=len(result.keys() - prior.keys()),
                 distinct=len(result), missed=len(full.keys() - result.keys()), extra=len(result.keys() - full.keys()),
                 same_evidence=full == result, duplicate_keys_on_retry=len(retry.keys() - result.keys()),
@@ -122,7 +177,7 @@ def validate_replay(r):
             and r["identical_retry"] and not r["missed"] and not r["extra"] and not r["version_conflicts"])
 
 
-def run(client, cap, cutoff):
+def run(client, cap, cutoff, control=False):
     clock = time.monotonic()
     saved, frozen, docs, signature = baseline()
     audit = json.loads((STATE / "audit.json").read_text())
@@ -132,7 +187,7 @@ def run(client, cap, cutoff):
     reference = evidence(docs, aliases, END)
     review = {p: v for p, v in audit["documents"].items() if metadata_only(v)}
     checks = [
-        replay(frozen, docs, aliases, instant(a), instant(b)) for a, b in [
+        replay(frozen, docs, aliases, instant(a), instant(b), cap) for a, b in [
             ("2026-12-18T00:35:00Z", "2026-12-18T01:35:00Z"),
             ("2026-12-18T01:00:00Z", "2026-12-18T01:15:00Z"),
             ("2026-12-18T01:15:00Z", END),
@@ -161,10 +216,30 @@ def run(client, cap, cutoff):
     # Only the trial cursor can move. A changed historical file reopens its review.
     report.update(previous_cutoff=watermark, overlap_from=floor(watermark), prior_keys=len(known))
     scan = time.monotonic()
-    current, retrieved, pending = {}, {}, []
+    current, retrieved, selected = {}, {}, set()
+    spool = STATE / "in-flight.json"
+    token = digest(cursor.read_bytes()) if cursor.exists() else signature
+    restored, fetched = 0, 0
     try:
-        for name, url in INDEXES.items():
-            current[name] = parse_index(name, client.get(url))
+        if control:
+            target = ("CVE-2022-4064", instant("2026-12-18T01:10:53Z"), "3")
+            check = recovery_control(client, frozen, reference, docs, aliases, target, "2022-Nov")
+            report["control"] = check
+            if not check["passed"]:
+                report["status"] = "control_failed"
+                return report
+            scan = time.monotonic()
+        if spool.exists():
+            batch = json.loads(spool.read_text())
+            if batch["prior"] != token or not watermark <= batch["cutoff"] <= cutoff:
+                raise ValueError("partial scan does not match previous cursor")
+            current, retrieved, cutoff = batch["index"], batch["read"], batch["cutoff"]
+            restored = len(retrieved)
+            report["cutoff"] = cutoff
+        else:
+            for name, url in INDEXES.items():
+                current[name] = parse_index(name, client.get(url))
+                fetched += 1
         selected, removed = choose(prior, current, watermark)
         report.update(index_rows={k: len(v) for k, v in current.items()}, removed_paths=len(removed))
         if removed:
@@ -173,22 +248,10 @@ def run(client, cap, cutoff):
             return report
         report["changed_index_rows"] = sum(val != prior[k].get(path) for k, feed in current.items()
                                             for path, val in feed.items())
-        ids = set()
-        while True:
-            pending = sorted(selected - retrieved.keys())
-            if not pending:
-                break
-            for key in pending:
-                if len(retrieved) >= cap or time.monotonic() - scan > 460:
-                    report["status"] = "work_remaining"
-                    return report
-                kind, path = key.split("/", 1)
-                record = history(kind, path, client.get(url_for(key)), start=START, end=cutoff)
-                retrieved[key] = record
-                for item, at, ver, raw, native in record["matches"]:
-                    if at >= floor(watermark) or (item, at, ver) not in known:
-                        ids.add(item)
-            selected |= related(current, ids)
+        if not drain(current, selected, retrieved, known, watermark, aliases, cutoff,
+                     lambda key: read_document(client, key, cutoff), cap, scan + 460):
+            report["status"] = "work_remaining"
+            return report
         fresh = evidence(retrieved, aliases, cutoff)
         merged = merge(known, fresh)
         added = fresh.keys() - known.keys()
@@ -205,17 +268,20 @@ def run(client, cap, cutoff):
             return report
         # Advance atomically only after every selected source and comparison passed.
         put(cursor, dict(baseline=signature, index=current, cutoff=cutoff, events=serialize(merged)))
+        spool.unlink(missing_ok=True)
         report["status"] = "delta_checked"
     except Cooldown as exc:
         report.update(status="cooldown", retry_after=utc(exc.until))
     except (FetchError, ValueError, TypeError, KeyError, OverflowError) as exc:
         report.update(status="incomplete", error=str(exc) if isinstance(exc, FetchError) else type(exc).__name__)
     finally:
-        report.update(indexes_read=len(current), documents_read=len(retrieved),
+        if report.get("status") in ("work_remaining", "cooldown", "incomplete") and selected:
+            put(spool, dict(prior=token, cutoff=cutoff, index=current, read=retrieved))
+        report.update(indexes_read=fetched, documents_restored=restored, documents_read=len(retrieved)-restored,
                       live_seconds=round(time.monotonic() - scan, 3),
                       elapsed_seconds=round(time.monotonic() - clock, 3))
         put(OUT / "reads.json", retrieved)
-        put(OUT / "pending.json", sorted(set(pending) - retrieved.keys()))
+        put(OUT / "pending.json", sorted(selected - retrieved.keys()))
     return report
 
 
@@ -223,7 +289,8 @@ def main():
     args = Path(__file__).with_name("request.txt").read_text().splitlines()
     if len(args) != 3 or args[0] != "incremental" or not 1 <= int(args[1]) <= 200:
         raise ValueError("invalid trial request")
-    result = run(Client(STATE, min_interval=1.5), int(args[1]), instant(utc(time.time())))
+    result = run(Client(STATE, min_interval=1.5), int(args[1]), instant(utc(time.time())),
+                 control=args[2].startswith("live-control-"))
     put(OUT / "incremental.json", result)
     print("DELTA", json.dumps(result, sort_keys=True))
     if "GITHUB_STEP_SUMMARY" in os.environ:

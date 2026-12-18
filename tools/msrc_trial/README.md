@@ -28,3 +28,15 @@ Run offline tests from the repository root with Python 3.11 or newer.
 ```sh
 python3 -B -m unittest discover -s tools/msrc_trial -v
 ```
+
+## Exception review and incremental trial
+
+The audit mode checks the original snapshot against `baseline.sha256`. It reads the anomalous months from Microsoft in XML and JSON and compares conflicting version histories across CVRF and VEX. The raw evidence is retained. The reviewed alias applies only to the matching source, identifier, UTC time and version labels. A document with no readable rows and anomalous dates stays in the historical exception register. Its contents cannot establish historical coverage.
+
+For incremental tests, use `incremental` on the first line, a cap of 1–200 documents per batch on the second and a new trial label on the third. A label starting with `live-control-` also tests one simulated omission in memory before the scan. That test withholds a known revision and an index path, then reads a real monthly file and related VEX document from Microsoft. Those reads count separately from the live delta. The control cannot move a cursor or create an alert.
+
+Each fresh delta compares three full indexes against the last completed trial snapshot, looks back one hour and follows related paths. New paths, changed dates and dates beyond the cutoff all trigger review. The first scan starts at the fixed window's end. If work exceeds the cap, a separate cache retains the frozen indexes, cutoff and successful reads. A continuation finishes that scope before the next fresh scan. Missing paths, unmatched index dates and conflicting revisions block completion. A completed trial cursor advances only the trial. Verify continuity by matching the previous cutoff to the preceding successful run. A lost cache can break continuity.
+
+* `incremental.json` records wall time, requests, the optional control and four overlapping replays. Replay counts must be read separately. Each replay uses the frozen final indexes and cached histories with later rows withheld from the starting state. It compares the delta with all eligible reference rows and their provenance. No historical index snapshots or busy-period network timings are implied.
+* `canonical.json` contains the reviewed reference, while `delta.json` contains added keys and evidence changes in this scan. They are publication and revision metadata. Alert eligibility is evaluated outside this experiment.
+* `review.json`, `review-queue.json`, `reads.json` and `pending.json` provide audit details and open issues. A successful delta can coexist with unverified historical coverage. A silent edit without any change in the consulted indexes or a related path can escape a delta. Reconciliation against independent sources and periodic full checks remain necessary before adoption.
