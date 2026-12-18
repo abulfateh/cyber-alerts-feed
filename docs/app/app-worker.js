@@ -145,7 +145,7 @@ function sendRoute(client,id){
 self.addEventListener('notificationclick', e=>{
  const id=eventId(e.notification.data?.eventId)||eventId(e.notification.tag);
  const url=new URL('index.html',self.registration.scope);
- url.searchParams.set('release','2026.12.18.022');
+ url.searchParams.set('release','2026.12.18.023');
  if(id)url.hash='event='+id;
  else if(e.notification.tag==='cyber-alerts-test')url.hash='notifications';
  e.notification.close();
@@ -177,7 +177,21 @@ self.addEventListener('notificationclick', e=>{
  })());
 });
 
-// Cache only public site icons. No navigation, feed or notification requests.
+// Revalidate the two app entry points when launching from the home screen
+// or a deep link. Leave feed, asset, update-check and push traffic alone.
+const startPage = new URL('./', self.registration.scope).href;
+const indexPage = new URL('./index.html', self.registration.scope).href;
+self.addEventListener('fetch', event => {
+ const req = event.request;
+ if (req.method !== 'GET' || req.mode !== 'navigate') return;
+ const url = new URL(req.url);
+ url.search = '';
+ url.hash = '';
+ if (url.href !== startPage && url.href !== indexPage) return;
+ event.respondWith(fetch(req, {cache:'no-cache'}).catch(() => fetch(req)));
+});
+
+// Only public site icons are stored in this icon cache.
 const iconStore='cyber-alerts-icons-v1';
 let writes=Promise.resolve();
 self.addEventListener('fetch',event=>{
