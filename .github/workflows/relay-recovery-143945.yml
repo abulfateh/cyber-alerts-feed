@@ -1,0 +1,175 @@
+name: Recover single Node.js exposure correction
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/relay-recovery-143945.yml]
+permissions: {}
+jobs:
+  relay:
+    if: github.repository == 'abulfateh/cyber-alerts-feed' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event.before == '26fc545da008e04da3d7a3c9ffcc4f0061c4201f'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    env:
+      RELAY_TOKEN: ${{ secrets.CLOUDFLARE_PUSH_RELAY }}
+    steps:
+      - name: Retry one pinned correction with the existing delivery key
+        shell: bash
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFile } from 'node:fs/promises';
+          const token=process.env.RELAY_TOKEN;
+          import { createHash } from 'node:crypto';
+          const dry=false;
+          if(!/^[A-Za-z0-9_-]{43}$/.test(token??''))throw Error('Missing relay configuration');
+          async function get(url,init={}){return fetch(url,{...init,redirect:'error',signal:AbortSignal.timeout(15000)});}
+          async function relay(events){
+            const body=JSON.stringify({events});
+            const id=events[0]?.id||'dry-run';
+            // Retry the identical event, never mint a new delivery key.
+            const delays=events[0]?.correction?[4000,12000,30000]:[4000,8000];
+            for(let attempt=0;attempt<=delays.length;attempt++){
+              let res;
+              try{
+                res=await get('https://cyber-alerts-push.ahmed-abulfateh.workers.dev/api/relay',{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json'},body});
+              }catch{}
+              if(res?.status===409){console.log('Cloudflare reached and authenticated; live sending is off.');return false;}
+              if(res?.ok){
+                const data=await res.json();
+                if(!Number.isInteger(data.sent)||(dry&&data.sent!==0))throw Error('Unexpected relay receipt');
+                console.log(dry?'Empty test accepted; no notifications sent.':id+' push service accepted: '+data.sent);
+                return true;
+              }
+              const transient=!res||res.status===429||res.status>=500;
+              const reason=res?'HTTP '+res.status:'network';
+              if(!transient||attempt===delays.length){
+                console.error(id+' relay stopped: '+reason+' after '+(attempt+1)+' attempt(s)');
+                throw Error('Relay failed');
+              }
+              console.warn(id+' transient relay failure '+reason+'; retry '+(attempt+1)+' in '+delays[attempt]+' ms');
+              await new Promise(resolve=>setTimeout(resolve,delays[attempt]));
+            }
+          }
+          const request=JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
+          const t=Date.parse(request.head_commit?.timestamp);
+          if(request.ref!=='refs/heads/main'||request.forced||request.created||request.deleted||request.before!=='26fc545da008e04da3d7a3c9ffcc4f0061c4201f'||request.after!==process.env.GITHUB_SHA||process.env.GITHUB_RUN_ATTEMPT!=='1')throw Error('Unexpected recovery trigger');
+          if(!Number.isFinite(t)||Math.abs(Date.now()-t)>15*60*1000||Date.now()>Date.parse('2026-12-19T01:35:00Z'))throw Error('Recovery expired');
+          const event={before:'dd01018407160b3411a965e1d19c56452a628efb',after:'c6ce970a622c1cce9f17b441f9f0795fb773d092'};
+          async function snapshot(rev){
+            const res=await get('https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/'+rev+'/alerts.json');
+            if(!res.ok)throw Error('Archive could not be read: HTTP '+res.status);
+            const j=await res.json();if(j.test_mode!==false||j.schema_version!==1||j.import_mode!=='historical_silent'||!Array.isArray(j.items))throw Error('Invalid alert feed.');return j;
+          }
+          const [oldFile,newFile]=await Promise.all([snapshot(event.before),snapshot(event.after)]);
+          const list=x=>Array.isArray(x)?x:[];
+          const digest=v=>createHash('sha256').update(JSON.stringify(v)).digest('hex');
+          const grades=new Set(['default','non_default_required','usually_internal','usually_internet_facing','unknown','trending','normal','low','public_poc','not_observed','confirmed_in_the_wild','demonstrated_not_confirmed_in_the_wild']);
+          function archiveSeverityBands(value){
+           if(!value||/^(?:not (?:rated|disclosed|applicable|assigned|published|stated|available)|unknown|unrated|undetermined|none|n\/a)\b/i.test(value))return ['unrated'];
+           const parts=value.replace(/\([^)]*\)/g,' ');
+           const out=[...parts.matchAll(/(?:^|[:;|,]|\b(?:and|or|rated|for individual CVE)\b)\s*(?:up to\s+)?(?:highly\s+)?(critical|high|important|medium|moderate|low|informational|sev-1)(?![\w-])/gi)].map(m=>m[1].toLowerCase());
+           return out.length?[...new Set(out)]:['other'];
+          }
+          function scopedBands(part,event,ids,fallback){
+           const id=part.cve, ratings=Array.isArray(event.cve_assessments)?event.cve_assessments:[];
+           const rating=id&&ratings.find(v=>v.cve===id);
+           const named=part.severity||rating?.severity;
+           if(typeof named==='string'&&named.trim())return archiveSeverityBands(named);
+           if(ids.length<=1)return fallback;
+           if(!id)return [];
+           const line=String(event.formats?.chat||'').split('\n').find(s=>/^\*?CVSS:\*?/i.test(s))||'';
+           const pairs=[...line.matchAll(/\b(CVE-\d{4}-\d{4,})\s*[-–—:]\s*(?:CVSS\s*(?:v?\d\.\d)?\s*:\s*)?(\d+(?:\.\d+)?)\b/gi)];
+           const hit=pairs.find(m=>m[1].toUpperCase()===id);
+           const score=part.cvss_score??rating?.cvss_score??(hit?Number(hit[2]):NaN);
+           if(Number.isFinite(score)&&score>=0&&score<=10)return [score>=9?'critical':score>=7?'high':score>=4?'medium':score>0?'low':'unrated'];
+           return [];
+          }
+          function scopedParts(parts,ids,event,base){
+           if(parts.length)return parts;
+           if(ids.length<=1)return [base];
+           const line=String(event.formats?.chat||'').split('\n').find(s=>/^\*?CVSS:\*?/i.test(s))||'';
+           const single=line.match(/^\*?CVSS:\*?\s*(\d+(?:\.\d+)?)\s*\((CVE-\d{4}-\d{4,})\)\s*$/i);
+           return ids.map(cve=>({...base,cve,severity:null,cvss_score:single&&single[2]===cve?Number(single[1]):null}));
+          }
+          function scopeFor(row,e){
+            const a=e.assessment||{}, last=e===row.events.at(-1)?row:{};
+            const components=list(a.affected_components??last.affected_components).filter(x=>x&&typeof x==='object');
+            const listed=new Set(list(e.kev).filter(k=>k.status==='listed').map(k=>k.cve));
+            const ids=list(e.cves).length?e.cves:list(row.cves);
+            const fallback=archiveSeverityBands(e.severity||row.severity);
+            return scopedParts(components,ids,e,{...last,...a}).slice(0,30).map(x=>{
+              const out={bands:scopedBands(x,e,ids,fallback)};
+              if(typeof x.cve==='string')out.cve=x.cve.slice(0,32);
+              if(typeof x.vendor==='string')out.vendor=x.vendor.slice(0,100);
+              out.vendor_candidates=list(x.vendor_candidates).filter(y=>typeof y==='string').slice(0,12).map(y=>y.slice(0,100));
+              for(const k of ['configuration_required','typical_exposure','social_trend','exploitability_status','public_exploit_status']){
+                out[k]=grades.has(x[k])?x[k]:x[k]==='public_usable_confirmed'?'public_poc':'unknown';
+              }
+              if(x.exploitability_status==='confirmed_exploitation'||listed.has(x.cve)||(!x.cve&&!components.length&&listed.size&&list(e.cves??row.cves).some(id=>listed.has(id))))out.exploitability_status='confirmed_in_the_wild';
+              return out;
+            });
+          }
+          function eventContext(file,row,event){
+            // Pass just the metadata used by the Worker, from the same verified snapshot.
+            const keep=(obj,keys)=>Object.fromEntries(keys.filter(k=>obj?.[k]!==undefined).map(k=>[k,obj[k]]));
+            const fields=['id','type','cves','vendor','product','target_audience','relevant_audience','audience','targeting','severity','typical_exposure','exploitability_status'];
+            const seed=keep(row,fields);
+            seed.display_identity=row.display_identity;
+            const slim=e=>{
+              const v=keep(e,[...fields,'reported_at','title','summary','cvss','affected_technologies','ransomware_evidence']);
+              v.assessment=keep(e.assessment,['vendor','product','vendor_candidates','typical_exposure','exploitability_status']);
+              v.cve_assessments=list(e.cve_assessments).map(c=>keep(c,['cve','severity']));
+              v.kev=list(e.kev).map(k=>keep(k,['cve','status','date_added','due_date','current_due_date','current_window_days','original_window_days','known_ransomware_campaign_use','verified_at','source']));
+              v.sources=list(e.sources).map(x=>typeof x==='string'?x:x?.url).filter(Boolean);
+              if(e.translations?.ar?.title)v.translations={ar:{title:e.translations.ar.title}};
+              return v;
+            };
+            seed.events=row.events.map(slim);
+            const ids=new Set([...list(row.cves),...list(event.cves)]);
+            const related=[];
+            if(row.type==='vulnerability'&&ids.size)for(const r of file.items){
+              if(r===row)continue;
+              const events=list(r.events).filter(v=>{
+                const scope=list(v.cves).length?v.cves:list(r.cves);
+                if(scope.some(id=>ids.has(id)))return true;
+                return !scope.length&&([v.title,v.summary].join(' ').match(/CVE-\d{4}-\d{4,}/gi)||[]).some(id=>ids.has(id.toUpperCase()));
+              });
+              if(events.length)related.push({id:r.id,type:r.type,cves:r.cves,events:events.map(slim)});
+            }
+            return [seed,...related];
+          }
+          function attachContext(item,context){
+            // Enforce the byte limit on the whole authenticated request, including UTF-8.
+            const target=item.correction||item;
+            const key=item.correction?'snapshots':'snapshot';
+            target[key]=context;
+            const overBudget=()=>Buffer.byteLength(JSON.stringify({events:[item]}))>=47500;
+            if(item.correction&&overBudget()){
+              // The prior comparison reuses current KEV and ransomware facts. Historical
+              // events only supply first-report ordering, severity, audience and targeting.
+              const history=new Set(['id','reported_at','cves','severity','target_audience','relevant_audience','audience','targeting']);
+              for(const row of context.before)row.events=row.events.map(e=>e.id===item.id?e:
+                Object.fromEntries(Object.entries(e).filter(([k])=>history.has(k))));
+            }
+            if(overBudget()){
+              delete target[key];
+              console.warn(item.id+' metadata over budget; using pinned revision lookup');
+            }
+          }
+          const id='evt-live-cve-2026-143945-nodejs-2026-12-17',recordId='cve-2026-143945';
+          function one(feed){
+            const rows=feed.items.filter(r=>r.id===recordId);
+            if(rows.length!==1||rows[0].type!=='vulnerability'||rows[0].events?.length!==1||rows[0].events[0].id!==id||feed.items.flatMap(r=>list(r.events)).filter(e=>e.id===id).length!==1)throw Error('Ambiguous event');
+            return rows[0];
+          }
+          const prev=one(oldFile),row=one(newFile),e=row.events[0],prior=prev.events[0];
+          if(digest(row)!=='7503f727ff2e62fdb736c4f033f8e92740f853c97d3caadb098e18255d074df8'||digest(one(await snapshot(request.after)))!==digest(row))throw Error('The current alert changed');
+          if(e.reported_at!==prior.reported_at||prior.assessment.typical_exposure!=='unknown'||e.assessment.exposure_detail!=='potentially_internet_facing')throw Error('Unexpected correction');
+          // t is the authorized recovery request time. The original event ID and reportedAt are unchanged.
+          const item={id,recordId,recordType:row.type,t,title:e.title.trim().slice(0,120)};
+          item.scope=scopeFor(row,e);
+          item.correction={before:event.before,after:event.after,oldScope:scopeFor(prev,prior),reportedAt:e.reported_at};
+          attachContext(item,{before:eventContext(oldFile,prev,prior),after:eventContext(newFile,row,e)});
+          if(!item.correction.snapshots||digest({events:[{...item,t:0}]})!=='d106739a2a8555c6d384096affd6374c00970f8a6764458a42b0841045673a61')throw Error('Unexpected event payload');
+          console.log('Verified one correction with paired snapshots and original event ID.');
+          if(!await relay([item]))throw Error('Live sending disabled');
+          NODE
