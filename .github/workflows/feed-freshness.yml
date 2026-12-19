@@ -1,0 +1,81 @@
+name: Cyber Alerts feed freshness
+
+on:
+  schedule:
+    - cron: '50 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/feed-freshness.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cyber-alerts-feed-freshness
+  cancel-in-progress: false
+
+jobs:
+  freshness:
+    name: Check the published monitoring time
+    if: github.repository == 'abulfateh/cyber-alerts-feed' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Check current main even when the scheduled job is queued.
+      - name: Read only alerts.json from main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: /alerts.json
+          sparse-checkout-cone-mode: false
+      - name: Fail if the report is invalid or over two hours old
+        shell: bash
+        run: |
+          python3 -I -B - <<'PY'
+          from datetime import datetime, timedelta, timezone
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import sys
+
+          def read_stamp(raw):
+              value = json.loads(raw)["monitoring_health"]["checked_at"]
+              if not isinstance(value, str) or not re.fullmatch(
+                  r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,6})?(?:Z|\+00:00)", value
+              ):
+                  raise ValueError("Missing or invalid UTC timestamp")
+              return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+          def check(stamp, now):
+              age = now - stamp
+              if age < timedelta(0):
+                  return "Invalid", "The published check is dated in the future."
+              if age > timedelta(hours=2):
+                  return "Stale", "The published monitoring check is over two hours old."
+              return "Current", "The published monitoring check is at most two hours old."
+
+          if __name__ == "__main__":
+              now = datetime.now(timezone.utc)
+              try:
+                  stamp = read_stamp(Path("alerts.json").read_bytes())
+                  state, note = check(stamp, now)
+                  local = stamp.astimezone(timezone(timedelta(hours=3)))
+                  last = local.strftime("%Y-%m-%d %H:%M:%S") + " Bahrain"
+                  if now >= stamp:
+                      minutes = int((now - stamp).total_seconds() // 60)
+                      last += f" ({minutes // 60}h {minutes % 60}m ago)"
+              except (KeyError, ValueError, TypeError, OSError, OverflowError):
+                  state, note = "Invalid", "Cannot read a valid monitoring timestamp from alerts.json."
+                  last = "Unavailable"
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+                  print(f"### Published monitoring report — {state}\n\n{note}\n", file=summary)
+                  print(f"- Last published check — {last}\n- Evaluated in UTC — {now.isoformat()}\n", file=summary)
+                  print("This check measures report age. Source coverage and alert delivery are assessed separately.", file=summary)
+              print(state, last, now.isoformat())
+              if state != "Current":
+                  print(f"::error title=Cyber Alerts monitoring report {state}::{note} Last check — {last}.")
+                  sys.exit(1)
+          PY
