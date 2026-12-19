@@ -98,12 +98,62 @@ self.addEventListener('activate', e=>e.waitUntil(self.clients.claim()));
 const eventId=value=>typeof value==='string'&&/^evt-live-[A-Za-z0-9-]{1,150}$/.test(value)?value:'';
 const windows=async()=>(await self.clients.matchAll({type:'window',includeUncontrolled:true}))
  .filter(client=>client.url.startsWith(self.registration.scope));
+const pairTag=value=>typeof value==='string'&&/^cyber-alerts-pair-([a-f0-9]{16})-([12])$/.exec(value);
+
+// Each receipt gets its own key, even for simultaneous pushes with the same tag.
+// Serialize pruning and changes in one transaction. Never revive a cleared entry.
+async function deviceHistory(op,data){
+ const result=await new Promise((resolve,reject)=>{
+  const open=indexedDB.open('cyber-alerts-device-history-v1',1);
+  open.onupgradeneeded=()=>open.result.createObjectStore('receipts',{keyPath:'key',autoIncrement:true});
+  open.onerror=()=>reject();
+  open.onsuccess=()=>{
+   const db=open.result;
+   try{
+    const tx=db.transaction('receipts','readwrite'),store=tx.objectStore('receipts');
+    let result=[];
+    tx.oncomplete=()=>resolve(result);
+    tx.onabort=()=>reject();
+    if(op==='clear'){store.clear();return}
+    if(op==='start'){
+     const entry=store.add(data);
+     entry.onsuccess=()=>{result=entry.result};
+    }
+    const list=store.getAll();
+    list.onsuccess=()=>{
+     const cutoff=Date.now()-7*86400000,rows=[];
+     for(const row of list.result.sort((a,b)=>b.receivedAt-a.receivedAt||b.key-a.key)){
+      if(row.receivedAt<cutoff||rows.length>=50){store.delete(row.key);continue}
+      if(op==='finish'&&row.key===data.key)store.put({...row,...data});
+      rows.push(row);
+     }
+     if(op==='read')result=rows;
+    };
+   }catch{reject()}finally{db.close()}
+  };
+ });
+ if(op!=='read')await windows().then(tabs=>{
+  for(const tab of tabs)tab.postMessage({type:'cyber-history-changed'});
+ }).catch(()=>{});
+ return result;
+}
 self.addEventListener('message',e=>{
- if(e.data?.type==='cyber-sample-version')e.ports?.[0]?.postMessage('sample-v1');
+ const port=e.ports?.[0],type=e.data?.type;
+ if(!port||e.source?.type!=='window'||!e.source.url.startsWith(self.registration.scope))return;
+ if(type==='cyber-sample-version')return port.postMessage('sample-v1');
+ if(type==='cyber-pair-version')return port.postMessage('pair-v1');
+ if(type!=='cyber-history-read'&&type!=='cyber-history-clear')return;
+ e.waitUntil(deviceHistory(type==='cyber-history-clear'?'clear':'read').then(
+  rows=>port.postMessage({ok:true,rows}),()=>port.postMessage({ok:false})
+ ));
 });
 self.addEventListener('push', e=>{
+ const receivedAt=Date.now();
  let raw;try{raw=e.data?.json()}catch{}
- const p=raw&&typeof raw==='object'?raw:{},tag=String(p.tag||'cyber-alerts').slice(0,170),id=eventId(tag);
+ const p=raw&&typeof raw==='object'?raw:{},tag=typeof p.tag==='string'&&p.tag?p.tag.slice(0,170):'cyber-alerts',id=eventId(tag);
+ const match=pairTag(tag),pair=match?.[1]||'',part=Number(match?.[2]||0);
+ let title='Cyber Alerts';
+ const receipt=deviceHistory('start',{eventId:id,title,receivedAt,shownAt:0,error:'',pair,part}).catch(()=>0);
  const shown=(async()=>{
   let prefs,lang;
   try{[prefs,lang]=await Promise.all([pushLook.get('settings'),pushLook.get('language')])}catch{}
@@ -117,8 +167,12 @@ self.addEventListener('push', e=>{
   let result;
   const sample=tag==='cyber-alerts-test'&&pushLook.testPreview(p.sampleCode);
   if(sample)ar=sample.ar;
-  try{result=sample||pushLook.format(p,pushLook.use(prefs,p.profile),ar)}
+  if(pair){
+   const label=ar?(part===1?'الإشعار الأول':'الإشعار الثاني'):(part===1?'First notification':'Second notification');
+   result={title:ar?'اختبار '+part+' من 2':'Test '+part+' of 2',body:'Cyber Alerts · '+label,actions:[]};
+  }else try{result=sample||pushLook.format(p,pushLook.use(prefs,p.profile),ar)}
   catch{result={title:ar?'تنبيه أمني':'Security alert',body:String(p.body||'').slice(0,160),actions:[]}}
+  title=result.title;
   // Chrome on Android can generate a site initial when icon is absent. Keep the badge separate.
   const icon=new URL('notification-clear-v1.png',self.registration.scope).href;
   const config={body:result.body,tag,data:{eventId:id},icon,badge:new URL('ca06-badge.png',self.registration.scope).href,lang:ar?'ar':'en',dir:ar?'rtl':'ltr'};
@@ -130,7 +184,17 @@ self.addEventListener('push', e=>{
    delete config.actions;await self.registration.showNotification(result.title,config);
   }
  })();
- e.waitUntil(Promise.all([shown,id&&windows().then(tabs=>{
+ // Display proceeds independently of storage. Success means the browser API resolved.
+ async function finish(error){
+  const shownAt=error?0:Date.now(),key=await receipt;
+  if(key)await deviceHistory('finish',{key,title,shownAt,error}).catch(()=>{});
+ }
+ const tracked=shown.then(()=>finish(''),async err=>{
+  const names=['AbortError','DataCloneError','InvalidStateError','NotAllowedError','NotSupportedError','SecurityError','TypeError'];
+  await finish(names.includes(err?.name)?err.name:'Error');
+  throw err;
+ });
+ e.waitUntil(Promise.all([tracked,id&&windows().then(tabs=>{
   for(const t of tabs)t.postMessage({type:'cyber-feed-changed',id});
  }).catch(()=>{})]));
 });
@@ -147,14 +211,15 @@ function sendRoute(client,id){
 }
 self.addEventListener('notificationclick', e=>{
  const id=eventId(e.notification.data?.eventId)||eventId(e.notification.tag);
+ const test=e.notification.tag==='cyber-alerts-test'||pairTag(e.notification.tag);
  const url=new URL('index.html',self.registration.scope);
- url.searchParams.set('release','2026.12.18.023');
+ url.searchParams.set('release','2026.12.19.025');
  if(id)url.hash='event='+id;
- else if(e.notification.tag==='cyber-alerts-test')url.hash='notifications';
+ else if(test)url.hash='notifications';
  e.notification.close();
  e.waitUntil((async()=>{
   const tabs=await windows().catch(()=>[]);
-  if(e.notification.tag==='cyber-alerts-test'){
+  if(test){
    if(e.action==='save')return;
    const preview=tabs.find(t=>t.url.includes('#notifications'));
    if(preview)try{await preview.focus();return}catch{}

@@ -1,0 +1,32 @@
+#deliveryLog{font-size:.9rem;line-height:1.5}
+#deliveryLog [hidden]{display:none}
+.dlPair{border-radius:14px;background:var(--wash);border:1px solid var(--lines);padding:15px}
+.dlTestIntro,.dlToolbar,#dlConfirm{display:flex;align-items:center;gap:9px}
+.dlTestIntro .icon{color:var(--purple)}
+.dlTestIntro strong,.dlToolbar strong{font-size:.97rem}
+#pairHint,.dlNote,.dlEmpty{color:var(--text);font-size:.84rem}
+#pairHint{margin:5px 0 14px}
+#pairTest{min-height:44px;width:100%}
+#deliveryLog button:disabled{opacity:.6;cursor:default}
+#pairStatus{margin-top:12px;color:var(--ink);font-size:.85rem;font-variant-numeric:tabular-nums}
+.dlToolbar{padding-top:12px}
+.dlToolbar strong{margin-inline-end:auto}
+.dlToolbar button,#dlConfirm button{color:var(--purple);min-height:42px;min-width:42px;font-size:.85rem}
+#dlConfirm{flex-wrap:wrap;font-size:.85rem;margin:0 0 8px;border-block:1px solid var(--lines)}
+#dlConfirm span{margin-inline-end:auto}
+#dlConfirm #eraseLog{color:var(--red)}
+.dlNote{margin:0 0 14px}
+.dlEmpty{padding:24px 8px;text-align:center;margin:0}
+#receiptRows{margin:0;padding:0;list-style:none}
+.dlItem{padding:14px 0;border-top:1px solid var(--lines);font-variant-numeric:tabular-nums}
+.dlTitle,.dlTitle button{font-size:.92rem;font-weight:600;line-height:1.45;overflow-wrap:anywhere}
+.dlTitle button{display:block;width:100%;min-height:32px}
+.dlTimes,.dlState{font-size:.81rem;line-height:1.6}
+.dlTimes{color:var(--muted);margin-top:4px}
+.dlState{color:var(--yellow)}
+.success .dlState{color:var(--green)}
+.failed .dlState{color:var(--red)}
+.dlMetrics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;text-align:center;border-top:1px solid var(--lines);padding-top:10px}
+.dlMetrics span{font-size:.78rem;color:var(--text);line-height:1.45;font-weight:500}
+.dlMetrics span+span{border-inline-start:1px solid var(--lines)}
+.dlMetrics b{display:block;font-size:1rem;color:var(--ink);font-variant-numeric:tabular-nums;margin-bottom:2px}
