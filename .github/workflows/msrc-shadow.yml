@@ -54,7 +54,40 @@ jobs:
         timeout-minutes: 10
         env:
           FEED_SHA: ${{ github.sha }}
-        run: python3 -B tools/msrc_trial/shadow.py
+        run: |
+          python3 -B - <<'PY'
+          import json, os, subprocess, sys, time
+          from pathlib import Path
+
+          out = Path('trial-results')
+          state = Path('msrc-state')
+          cmd = [sys.executable, '-B', 'tools/msrc_trial/shadow.py']
+          start = time.monotonic()
+          rc = subprocess.run(cmd).returncode
+          if rc != 1 or not (out / 'comparison.json').is_file():
+              sys.exit(rc)
+
+          # A completed, resumed batch can precede the pinned feed. Allow one
+          # fresh comparison in the same job, only with a full scan budget left.
+          pair = json.loads((out / 'comparison.json').read_text())
+          scan = json.loads((out / 'incremental.json').read_text())
+          if not (pair['status'] == 'pending_newer_snapshot'
+                  and pair['published_feed_sha'] == os.environ['FEED_SHA']
+                  and pair['public_window']['status'] == pair['cumulative']['status'] == 'compared'
+                  and scan['status'] == 'delta_checked' and scan['indexes_read'] == 0
+                  and scan['gateway_retries'] == 0 and scan['cutoff'] < scan['feed_checked_at']
+                  and not (state / 'in-flight.json').exists()
+                  and time.monotonic() - start < 50):
+              sys.exit(rc)
+
+          print('Completed prior MSRC batch. Checking the pinned snapshot once.', flush=True)
+          archive = out / 'resumed'
+          archive.mkdir()
+          for file in out.glob('*.json'):
+              file.rename(archive / file.name)
+          time.sleep(1.5)
+          sys.exit(subprocess.run(cmd).returncode)
+          PY
       - name: Keep the isolated cursor and any pending work
         if: always() && steps.compare.outputs.unchanged != 'true' && (steps.compare.outcome == 'success' || steps.compare.outcome == 'failure')
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
