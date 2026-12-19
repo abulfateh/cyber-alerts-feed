@@ -52387,12 +52387,12 @@
     {
       "id": "news-1oms9ey",
       "type": "news",
-      "title": "LaLiga fan-services platform — Data Breach",
+      "title": "LaLiga confirms which fan account data was exposed",
       "product": "LaLiga fan-services platform",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-23T13:26:23.925Z",
-      "updated_at": "2026-11-23T13:26:23.925Z",
+      "updated_at": "2026-12-19T05:32:45.823Z",
       "events": [
         {
           "id": "evt-2026-11-23-1r4dt7f",
@@ -52405,8 +52405,79 @@
           "summary": "LaLiga confirmed that an attacker copied personal data from one platform serving the league and some clubs. LaLiga blocked the access on 16 November and says the incident did not affect its other systems or the competition. It has not named the clubs, counted affected users, or disclosed the data fields. Password or payment-data exposure is not established.",
           "recommended_action": "1. Check official LaLiga and club channels for updates. Verify any message about the breach directly rather than using links in unsolicited messages.",
           "product": "LaLiga fan-services platform"
+        },
+        {
+          "id": "evt-live-laliga-fan-data-official-scope-2026-12-17",
+          "type": "Cyber News – Data Leak",
+          "title": "LaLiga confirms which fan account data was exposed",
+          "product": "LaLiga fan-services platform",
+          "severity": "Not rated",
+          "reported_at": "2026-12-19T05:32:45.823Z",
+          "source_date": "2026-12-17",
+          "cves": [],
+          "sources": [
+            "https://assets.laliga.com/assets/2026/12/17/originals/9654b7b31a8cfa09e5186f148564e064.pdf",
+            "https://assets.laliga.com/assets/2026/12/17/originals/439f26b3f21b5c70dee9139a4a0e905e.pdf"
+          ],
+          "summary": "LaLiga’s notice confirms that user IDs and registration email addresses were exposed for affected accounts. Other registration details, including identity and contact information, may have been exposed depending on what each person supplied. LaLiga says passwords and bank or card details were not included based on its current information. The notice does not give an affected-user total or establish deliberate sector targeting.",
+          "recommended_action": "1. Verify messages about the breach directly through official LaLiga or club channels. Do not share passwords, verification codes or banking details, or pay anyone who contacts you about the incident.\n2. Watch for suspicious account, loan or mobile-service activity and report it directly to the relevant provider.",
+          "relevant_audience": "LaLiga supporters notified of the incident and users of affected club services",
+          "display_identity": {
+            "product": null,
+            "company": null,
+            "affected_organizations": [
+              {
+                "name": "LaLiga",
+                "domain": "laliga.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "LaLiga fan-services platform"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://assets.laliga.com/assets/2026/12/17/originals/9654b7b31a8cfa09e5186f148564e064.pdf",
+              "https://assets.laliga.com/assets/2026/12/17/originals/439f26b3f21b5c70dee9139a4a0e905e.pdf"
+            ],
+            "checked_at": "2026-12-19T05:32:45.823Z",
+            "reason": "The official sources do not establish deliberate sector targeting."
+          },
+          "timeline": [
+            "Official source published: 2026-12-17",
+            "Verified detection: 2026-12-19T05:32:45.823Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* LaLiga fan-services platform\n*Severity:* Not rated\n\n🎯 *Relevant audience:* LaLiga supporters notified of the incident and users of affected club services\n\n📝 *Summary*\nLaLiga’s notice confirms that user IDs and registration email addresses were exposed for affected accounts. Other registration details, including identity and contact information, may have been exposed depending on what each person supplied. LaLiga says passwords and bank or card details were not included based on its current information. The notice does not give an affected-user total or establish deliberate sector targeting.\n\n✅ *Required action*\n1. Verify messages about the breach directly through official LaLiga or club channels. Do not share passwords, verification codes or banking details, or pay anyone who contacts you about the incident.\n2. Watch for suspicious account, loan or mobile-service activity and report it directly to the relevant provider.\n\n🔗 *Sources*\nhttps://assets.laliga.com/assets/2026/12/17/originals/9654b7b31a8cfa09e5186f148564e064.pdf\nhttps://assets.laliga.com/assets/2026/12/17/originals/439f26b3f21b5c70dee9139a4a0e905e.pdf",
+            "website": "Title: LaLiga confirms which fan account data was exposed\nSeverity: Not rated\nSource date: 2026-12-17\nType: Cyber News – Data Leak\nTLP: CLEAR\nProduct: LaLiga fan-services platform\n\nOverview: LaLiga’s notice confirms that user IDs and registration email addresses were exposed for affected accounts. Other registration details, including identity and contact information, may have been exposed depending on what each person supplied. LaLiga says passwords and bank or card details were not included based on its current information. The notice does not give an affected-user total or establish deliberate sector targeting.\n\nImmediate actions:\n1. Verify messages about the breach directly through official LaLiga or club channels. Do not share passwords, verification codes or banking details, or pay anyone who contacts you about the incident.\n2. Watch for suspicious account, loan or mobile-service activity and report it directly to the relevant provider.\n\nSources:\nhttps://assets.laliga.com/assets/2026/12/17/originals/9654b7b31a8cfa09e5186f148564e064.pdf\nhttps://assets.laliga.com/assets/2026/12/17/originals/439f26b3f21b5c70dee9139a4a0e905e.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "LaLiga تؤكد أنواع بيانات حسابات المشجّعين التي انكشفت",
+              "type": "خبر سيبراني: تسرّب بيانات",
+              "summary": "أكد إخطار LaLiga انكشاف معرّفات المستخدمين وعناوين البريد الإلكتروني المسجّلة للحسابات المتأثرة. وقد تكون بيانات تسجيل أخرى، منها بيانات الهوية والاتصال، قد انكشفت بحسب ما قدّمه كل شخص. وتقول LaLiga إن كلمات المرور والبيانات المصرفية أو بيانات البطاقات لم تكن ضمن البيانات المتأثرة وفق المعلومات المتاحة لديها. ولم يذكر الإخطار إجمالي المتأثرين أو يثبت استهداف قطاع بعينه عمداً.",
+              "recommended_action": "1. تحقّق من الرسائل المتعلقة بالحادث مباشرة عبر قنوات LaLiga أو النادي الرسمية. لا تفصح عن كلمات المرور أو رموز التحقق أو البيانات المصرفية، ولا تدفع لمن يتواصل معك بشأن الحادث.\n2. راقب أي نشاط مشبوه يتعلق بحساباتك أو القروض أو خدمات الهاتف، وأبلغ المزوّد المعني مباشرة.",
+              "relevant_audience": "مشجّعو LaLiga الذين تلقّوا إخطاراً ومستخدمو خدمات الأندية المتأثرة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني: تسرّب بيانات\n\n*المنتج:* LaLiga fan-services platform\n*الخطورة:* غير مصنّفة\n\n🎯 *الجمهور المعني:* مشجّعو LaLiga الذين تلقّوا إخطاراً ومستخدمو خدمات الأندية المتأثرة\n\n📝 *الملخص*\nأكد إخطار LaLiga انكشاف معرّفات المستخدمين وعناوين البريد الإلكتروني المسجّلة للحسابات المتأثرة. وقد تكون بيانات تسجيل أخرى، منها بيانات الهوية والاتصال، قد انكشفت بحسب ما قدّمه كل شخص. وتقول LaLiga إن كلمات المرور والبيانات المصرفية أو بيانات البطاقات لم تكن ضمن البيانات المتأثرة وفق المعلومات المتاحة لديها. ولم يذكر الإخطار إجمالي المتأثرين أو يثبت استهداف قطاع بعينه عمداً.\n\n✅ *الإجراء المطلوب*\n1. تحقّق من الرسائل المتعلقة بالحادث مباشرة عبر قنوات LaLiga أو النادي الرسمية. لا تفصح عن كلمات المرور أو رموز التحقق أو البيانات المصرفية، ولا تدفع لمن يتواصل معك بشأن الحادث.\n2. راقب أي نشاط مشبوه يتعلق بحساباتك أو القروض أو خدمات الهاتف، وأبلغ المزوّد المعني مباشرة.\n\n🔗 *المصادر*\nhttps://assets.laliga.com/assets/2026/12/17/originals/9654b7b31a8cfa09e5186f148564e064.pdf\nhttps://assets.laliga.com/assets/2026/12/17/originals/439f26b3f21b5c70dee9139a4a0e905e.pdf",
+                "website": "العنوان: LaLiga تؤكد أنواع بيانات حسابات المشجّعين التي انكشفت\nالخطورة: غير مصنّفة\nتاريخ المصدر: 2026-12-17\nالنوع: خبر سيبراني: تسرّب بيانات\nTLP: CLEAR\nالمنتج: LaLiga fan-services platform\n\nنظرة عامة: أكد إخطار LaLiga انكشاف معرّفات المستخدمين وعناوين البريد الإلكتروني المسجّلة للحسابات المتأثرة. وقد تكون بيانات تسجيل أخرى، منها بيانات الهوية والاتصال، قد انكشفت بحسب ما قدّمه كل شخص. وتقول LaLiga إن كلمات المرور والبيانات المصرفية أو بيانات البطاقات لم تكن ضمن البيانات المتأثرة وفق المعلومات المتاحة لديها. ولم يذكر الإخطار إجمالي المتأثرين أو يثبت استهداف قطاع بعينه عمداً.\n\nالإجراءات الفورية:\n1. تحقّق من الرسائل المتعلقة بالحادث مباشرة عبر قنوات LaLiga أو النادي الرسمية. لا تفصح عن كلمات المرور أو رموز التحقق أو البيانات المصرفية، ولا تدفع لمن يتواصل معك بشأن الحادث.\n2. راقب أي نشاط مشبوه يتعلق بحساباتك أو القروض أو خدمات الهاتف، وأبلغ المزوّد المعني مباشرة.\n\nالمصادر:\nhttps://assets.laliga.com/assets/2026/12/17/originals/9654b7b31a8cfa09e5186f148564e064.pdf\nhttps://assets.laliga.com/assets/2026/12/17/originals/439f26b3f21b5c70dee9139a4a0e905e.pdf"
+              }
+            }
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": null,
+        "company": null,
+        "affected_organizations": [
+          {
+            "name": "LaLiga",
+            "domain": "laliga.com"
+          }
+        ]
+      }
     },
     {
       "id": "news-i3ie7w",
@@ -85275,6 +85346,99 @@
               }
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-litellm-proxy-december-18-2026",
+      "title": "LiteLLM Proxy maintainers publish four security fixes",
+      "type": "vulnerability",
+      "product": "LiteLLM Proxy",
+      "cves": [],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-19T04:33:16.169Z",
+      "updated_at": "2026-12-19T04:33:16.169Z",
+      "display_identity": {
+        "product": {
+          "name": "LiteLLM Proxy"
+        },
+        "company": {
+          "name": "BerriAI",
+          "domain": "litellm.ai"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-litellm-proxy-december-18-2026",
+          "type": "Vulnerability Alert",
+          "title": "LiteLLM Proxy maintainers publish four security fixes",
+          "product": "LiteLLM Proxy",
+          "severity": "Critical",
+          "reported_at": "2026-12-19T04:33:16.169Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+            "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg",
+            "https://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv",
+            "https://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x"
+          ],
+          "summary": "The maintainers published one Critical and three High advisories on December 18. Depending on the issue and deployment, impact can include exposure of provider credentials, unauthorized administrative access or service disruption. The advisories do not establish confirmed exploitation in the wild.",
+          "recommended_action": "1. Upgrade to the fixed release for your branch (1.108.33, 1.112.9, 1.113.7, or 1.114.1) or a later supported fixed release. Check the affected ranges in the maintainer advisories.\n2. Verify the running version on every proxy instance. Review proxy and provider logs for unusual administrative or credential activity. If compromise is suspected, preserve evidence, contain affected instances and rotate affected credentials.",
+          "relevant_audience": "Administrators and incident responders for LiteLLM Proxy deployments",
+          "display_identity": {
+            "product": {
+              "name": "LiteLLM Proxy"
+            },
+            "company": {
+              "name": "BerriAI",
+              "domain": "litellm.ai"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "LiteLLM Proxy"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+              "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg",
+              "https://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv",
+              "https://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x"
+            ],
+            "checked_at": "2026-12-19T04:33:16.169Z",
+            "reason": "The official sources do not establish deliberate sector targeting."
+          },
+          "timeline": [
+            "Official source published: 2026-12-18",
+            "Verified detection: 2026-12-19T04:33:16.169Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* LiteLLM Proxy\n*Severity:* Critical\n\n🎯 *Relevant audience:* Administrators and incident responders for LiteLLM Proxy deployments\n\n📝 *Summary*\nThe maintainers published one Critical and three High advisories on December 18. Depending on the issue and deployment, impact can include exposure of provider credentials, unauthorized administrative access or service disruption. The advisories do not establish confirmed exploitation in the wild.\n\n✅ *Required action*\n1. Upgrade to the fixed release for your branch (1.108.33, 1.112.9, 1.113.7, or 1.114.1) or a later supported fixed release. Check the affected ranges in the maintainer advisories.\n2. Verify the running version on every proxy instance. Review proxy and provider logs for unusual administrative or credential activity. If compromise is suspected, preserve evidence, contain affected instances and rotate affected credentials.\n\n🔗 *Sources*\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x",
+            "website": "Title: LiteLLM Proxy maintainers publish four security fixes\nSeverity: Critical\nSource date: 2026-12-18\nType: Vulnerability Alert\nTLP: CLEAR\nProduct: LiteLLM Proxy\n\nOverview: The maintainers published one Critical and three High advisories on December 18. Depending on the issue and deployment, impact can include exposure of provider credentials, unauthorized administrative access or service disruption. The advisories do not establish confirmed exploitation in the wild.\n\nImmediate actions:\n1. Upgrade to the fixed release for your branch (1.108.33, 1.112.9, 1.113.7, or 1.114.1) or a later supported fixed release. Check the affected ranges in the maintainer advisories.\n2. Verify the running version on every proxy instance. Review proxy and provider logs for unusual administrative or credential activity. If compromise is suspected, preserve evidence, contain affected instances and rotate affected credentials.\n\nSources:\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x"
+          },
+          "translations": {
+            "ar": {
+              "title": "مطوّرو LiteLLM Proxy ينشرون إصلاحات لأربع ثغرات أمنية",
+              "type": "تنبيه ثغرة أمنية",
+              "summary": "نشر المطوّرون في 18 ديسمبر نشرة واحدة بدرجة حرجة وثلاث نشرات بدرجة عالية. وقد تشمل الآثار، بحسب الثغرة وطريقة النشر، انكشاف بيانات اعتماد المزوّدين أو وصولاً إدارياً غير مصرح به أو تعطّل الخدمة. ولا تثبت النشرات وقوع استغلال فعلي مؤكّد.",
+              "recommended_action": "1. حدّث إلى الإصدار المصحّح لمسارك (1.108.33 أو 1.112.9 أو 1.113.7 أو 1.114.1) أو إصدار مصحّح أحدث ومدعوم. راجع نطاقات الإصدارات المتأثرة في نشرات المطوّر.\n2. تحقّق من الإصدار الذي يعمل فعلياً على كل مثيل. راجع سجلات الوكيل والمزوّد بحثاً عن نشاط إداري أو استخدام غير معتاد لبيانات الاعتماد. عند الاشتباه في اختراق، احفظ الأدلة واحتوِ المثيلات المتأثرة وغيّر بيانات الاعتماد المتأثرة.",
+              "relevant_audience": "مسؤولو الأنظمة وفرق الاستجابة للحوادث في الجهات التي تشغّل LiteLLM Proxy",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* LiteLLM Proxy\n*الخطورة:* حرجة (أعلى تصنيف)\n\n🎯 *الجمهور المعني:* مسؤولو الأنظمة وفرق الاستجابة للحوادث في الجهات التي تشغّل LiteLLM Proxy\n\n📝 *الملخص*\nنشر المطوّرون في 18 ديسمبر نشرة واحدة بدرجة حرجة وثلاث نشرات بدرجة عالية. وقد تشمل الآثار، بحسب الثغرة وطريقة النشر، انكشاف بيانات اعتماد المزوّدين أو وصولاً إدارياً غير مصرح به أو تعطّل الخدمة. ولا تثبت النشرات وقوع استغلال فعلي مؤكّد.\n\n✅ *الإجراء المطلوب*\n1. حدّث إلى الإصدار المصحّح لمسارك (1.108.33 أو 1.112.9 أو 1.113.7 أو 1.114.1) أو إصدار مصحّح أحدث ومدعوم. راجع نطاقات الإصدارات المتأثرة في نشرات المطوّر.\n2. تحقّق من الإصدار الذي يعمل فعلياً على كل مثيل. راجع سجلات الوكيل والمزوّد بحثاً عن نشاط إداري أو استخدام غير معتاد لبيانات الاعتماد. عند الاشتباه في اختراق، احفظ الأدلة واحتوِ المثيلات المتأثرة وغيّر بيانات الاعتماد المتأثرة.\n\n🔗 *المصادر*\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x",
+                "website": "العنوان: مطوّرو LiteLLM Proxy ينشرون إصلاحات لأربع ثغرات أمنية\nالخطورة: حرجة (أعلى تصنيف)\nتاريخ المصدر: 2026-12-18\nالنوع: تنبيه ثغرة أمنية\nTLP: CLEAR\nالمنتج: LiteLLM Proxy\n\nنظرة عامة: نشر المطوّرون في 18 ديسمبر نشرة واحدة بدرجة حرجة وثلاث نشرات بدرجة عالية. وقد تشمل الآثار، بحسب الثغرة وطريقة النشر، انكشاف بيانات اعتماد المزوّدين أو وصولاً إدارياً غير مصرح به أو تعطّل الخدمة. ولا تثبت النشرات وقوع استغلال فعلي مؤكّد.\n\nالإجراءات الفورية:\n1. حدّث إلى الإصدار المصحّح لمسارك (1.108.33 أو 1.112.9 أو 1.113.7 أو 1.114.1) أو إصدار مصحّح أحدث ومدعوم. راجع نطاقات الإصدارات المتأثرة في نشرات المطوّر.\n2. تحقّق من الإصدار الذي يعمل فعلياً على كل مثيل. راجع سجلات الوكيل والمزوّد بحثاً عن نشاط إداري أو استخدام غير معتاد لبيانات الاعتماد. عند الاشتباه في اختراق، احفظ الأدلة واحتوِ المثيلات المتأثرة وغيّر بيانات الاعتماد المتأثرة.\n\nالمصادر:\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv\nhttps://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x"
+              }
+            }
+          },
+          "advisory_ids": [
+            "GHSA-6g5v-v6mm-qqfv",
+            "GHSA-w3rf-r5cc-8jcg",
+            "GHSA-9wxp-g93x-vmcv",
+            "GHSA-p8hg-wgxh-3m7x"
+          ]
         }
       ]
     }
