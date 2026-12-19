@@ -16,12 +16,242 @@
     }
   },
   "counts": {
-    "records": 1895,
-    "vulnerability": 505,
+    "records": 1897,
+    "vulnerability": 507,
     "news": 1390,
-    "updates": 2108
+    "updates": 2115
   },
   "items": [
+    {
+      "id": "vuln-live-apache-traffic-server-2026-12-security-release",
+      "type": "vulnerability",
+      "title": "Apache Traffic Server fixes 39 security issues",
+      "product": "Apache Traffic Server",
+      "cves": [
+        "CVE-2026-150534",
+        "CVE-2026-150536",
+        "CVE-2026-150543",
+        "CVE-2026-150577",
+        "CVE-2026-150582"
+      ],
+      "severity": "Varies",
+      "first_reported_at": "2026-12-19T01:25:29.387Z",
+      "updated_at": "2026-12-19T01:25:29.387Z",
+      "display_identity": {
+        "product": "Apache Traffic Server",
+        "company": {
+          "name": "Apache",
+          "domain": "apache.org"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Apache",
+        "product": "Apache Traffic Server",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "The source verifies the release; active exploitation is not established by the evidence for this event.",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "kev": [],
+      "events": [
+        {
+          "id": "evt-live-apache-traffic-server-2026-12-security-release",
+          "title": "Apache Traffic Server fixes 39 security issues",
+          "type": "Vulnerability Alert",
+          "summary": "The December security bundle fixes 39 issues. The five CVEs listed here are the issues Apache rates Important; some technical base scores reach CVSS 3.1 10.0. This is not a whole-bundle score.",
+          "recommended_action": "Upgrade affected installations to 9.2.17 or 10.2.2 as applicable. Move affected 10.1.x installations to 10.2.2 per Apache. Confirm the running version and validate proxy routing after remediation.",
+          "relevant_audience": "Organizations: administrators of affected deployments and incident responders.",
+          "reported_at": "2026-12-19T01:25:29.387Z",
+          "source_date": "2026-12-17",
+          "product": "Apache Traffic Server",
+          "severity": "Varies",
+          "cvss": null,
+          "cves": [
+            "CVE-2026-150534",
+            "CVE-2026-150536",
+            "CVE-2026-150543",
+            "CVE-2026-150577",
+            "CVE-2026-150582"
+          ],
+          "affected_technologies": [
+            "Apache Traffic Server"
+          ],
+          "sources": [
+            "https://trafficserver.apache.org/security-2026-12.html",
+            "https://www.cve.org/CVERecord?id=CVE-2026-150536"
+          ],
+          "timeline": [
+            "2026-12-17: Vendor security advisory, revision or rollout."
+          ],
+          "display_identity": {
+            "product": "Apache Traffic Server",
+            "company": {
+              "name": "Apache",
+              "domain": "apache.org"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Apache",
+            "product": "Apache Traffic Server",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "The source verifies the release; active exploitation is not established by the evidence for this event.",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://trafficserver.apache.org/security-2026-12.html",
+              "https://www.cve.org/CVERecord?id=CVE-2026-150536"
+            ],
+            "checked_at": "2026-12-19T01:25:29.387Z",
+            "reason": "No targeted sector established by the verified evidence."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Apache Traffic Server\n*Severity:* Varies\n*CVE:* CVE-2026-150534, CVE-2026-150536, CVE-2026-150543, CVE-2026-150577, CVE-2026-150582\n\n📅 *Timeline*\n- 2026-12-17: Vendor security advisory, revision or rollout.\n\n🎯 *Relevant audience:* Organizations: administrators of affected deployments and incident responders.\n\n📝 *Summary*\nThe December security bundle fixes 39 issues. The five CVEs listed here are the issues Apache rates Important; some technical base scores reach CVSS 3.1 10.0. This is not a whole-bundle score.\n\n✅ *Required action*\nUpgrade affected installations to 9.2.17 or 10.2.2 as applicable. Move affected 10.1.x installations to 10.2.2 per Apache. Confirm the running version and validate proxy routing after remediation.\n\n🔗 *Sources*\nhttps://trafficserver.apache.org/security-2026-12.html\nhttps://www.cve.org/CVERecord?id=CVE-2026-150536",
+            "website": "Title: Apache Traffic Server fixes 39 security issues\nSeverity Level: Varies\nReference No.: CVE-2026-150534, CVE-2026-150536, CVE-2026-150543, CVE-2026-150577, CVE-2026-150582\nDate: 2026-12-17\nCVSS: See references for individual scores\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-150534, CVE-2026-150536, CVE-2026-150543, CVE-2026-150577, CVE-2026-150582\n\nOverview: The December security bundle fixes 39 issues. The five CVEs listed here are the issues Apache rates Important; some technical base scores reach CVSS 3.1 10.0. This is not a whole-bundle score.\n\nAffected Technologies: Apache Traffic Server\n\nTimeline:\n- 2026-12-17: Vendor security advisory, revision or rollout.\n\nMitigation and Immediate Actions:\nUpgrade affected installations to 9.2.17 or 10.2.2 as applicable. Move affected 10.1.x installations to 10.2.2 per Apache. Confirm the running version and validate proxy routing after remediation.\n\nReferences:\nhttps://trafficserver.apache.org/security-2026-12.html\nhttps://www.cve.org/CVERecord?id=CVE-2026-150536"
+          },
+          "translations": {
+            "ar": {
+              "title": "Apache Traffic Server يعالج 39 ثغرة أمنية",
+              "type": "تنبيه ثغرة",
+              "summary": "تعالج الحزمة الأمنية لشهر ديسمبر 39 ثغرة. والمعرّفات الخمسة الواردة هنا هي ما صنّفته Apache بدرجة Important؛ وتصل بعض الدرجات الفنية الأساسية إلى 10.0 وفق CVSS 3.1. وهذه ليست درجة الحزمة كاملة.",
+              "recommended_action": "حدّث البيئات المتأثرة إلى 9.2.17 أو 10.2.2 بحسب الفرع. انقل البيئات المتأثرة من 10.1.x إلى 10.2.2 وفق Apache. تحقّق من الإصدار العامل واختبر توجيه حركة الوكيل بعد المعالجة.",
+              "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
+              "evidence": {
+                "exploitability_evidence": "يثبت المصدر نشر الإصدار، ولا يثبت دليل هذا الحدث استغلالاً فعلياً."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Apache Traffic Server\n*الخطورة:* تختلف حسب الثغرة\n*CVE:* CVE-2026-150534, CVE-2026-150536, CVE-2026-150543, CVE-2026-150577, CVE-2026-150582\n\n📅 *التسلسل الزمني*\n- 2026-12-17: نشر المورّد نشرة أمنية أو تحديثاً لها أو بدأ طرح الإصلاح.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nتعالج الحزمة الأمنية لشهر ديسمبر 39 ثغرة. والمعرّفات الخمسة الواردة هنا هي ما صنّفته Apache بدرجة Important؛ وتصل بعض الدرجات الفنية الأساسية إلى 10.0 وفق CVSS 3.1. وهذه ليست درجة الحزمة كاملة.\n\n✅ *الإجراء المطلوب*\nحدّث البيئات المتأثرة إلى 9.2.17 أو 10.2.2 بحسب الفرع. انقل البيئات المتأثرة من 10.1.x إلى 10.2.2 وفق Apache. تحقّق من الإصدار العامل واختبر توجيه حركة الوكيل بعد المعالجة.\n\n🔗 *المصادر*\nhttps://trafficserver.apache.org/security-2026-12.html\nhttps://www.cve.org/CVERecord?id=CVE-2026-150536",
+                "website": "العنوان: Apache Traffic Server يعالج 39 ثغرة أمنية\nمستوى الخطورة: تختلف حسب الثغرة\nالرقم المرجعي: CVE-2026-150534, CVE-2026-150536, CVE-2026-150543, CVE-2026-150577, CVE-2026-150582\nالتاريخ: 2026-12-17\nCVSS: راجع المراجع للاطلاع على الدرجات الفردية\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-150534, CVE-2026-150536, CVE-2026-150543, CVE-2026-150577, CVE-2026-150582\n\nنظرة عامة: تعالج الحزمة الأمنية لشهر ديسمبر 39 ثغرة. والمعرّفات الخمسة الواردة هنا هي ما صنّفته Apache بدرجة Important؛ وتصل بعض الدرجات الفنية الأساسية إلى 10.0 وفق CVSS 3.1. وهذه ليست درجة الحزمة كاملة.\n\nالتقنيات المتأثرة: Apache Traffic Server\n\nالتسلسل الزمني:\n- 2026-12-17: نشر المورّد نشرة أمنية أو تحديثاً لها أو بدأ طرح الإصلاح.\n\nالتخفيف والإجراءات الفورية:\nحدّث البيئات المتأثرة إلى 9.2.17 أو 10.2.2 بحسب الفرع. انقل البيئات المتأثرة من 10.1.x إلى 10.2.2 وفق Apache. تحقّق من الإصدار العامل واختبر توجيه حركة الوكيل بعد المعالجة.\n\nالمراجع:\nhttps://trafficserver.apache.org/security-2026-12.html\nhttps://www.cve.org/CVERecord?id=CVE-2026-150536"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-apache-spamassassin-4-0-3-2026-12-17",
+      "type": "vulnerability",
+      "title": "Apache SpamAssassin 4.0.3 fixes mail-filtering vulnerabilities",
+      "product": "Apache SpamAssassin",
+      "cves": [
+        "CVE-2026-116373",
+        "CVE-2026-138228"
+      ],
+      "severity": "Varies",
+      "first_reported_at": "2026-12-19T01:25:29.387Z",
+      "updated_at": "2026-12-19T01:25:29.387Z",
+      "display_identity": {
+        "product": "Apache SpamAssassin",
+        "company": {
+          "name": "Apache",
+          "domain": "apache.org"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Apache",
+        "product": "Apache SpamAssassin",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "The source verifies the release; active exploitation is not established by the evidence for this event.",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "kev": [],
+      "events": [
+        {
+          "id": "evt-live-apache-spamassassin-4-0-3-2026-12-17",
+          "title": "Apache SpamAssassin 4.0.3 fixes mail-filtering vulnerabilities",
+          "type": "Vulnerability Alert",
+          "summary": "The upstream security release addresses vulnerabilities affecting mail-filtering availability. For CVE-2026-116373 the CNA prose says Moderate while the CVSS 4.0 score is 10.0; neither is the rating of the bundle.",
+          "recommended_action": "Update to 4.0.3 or a supported vendor package that backports the fixes. Verify the running version and test mail filtering after the update.",
+          "relevant_audience": "Organizations: administrators of affected deployments and incident responders.",
+          "reported_at": "2026-12-19T01:25:29.387Z",
+          "source_date": "2026-12-17",
+          "product": "Apache SpamAssassin",
+          "severity": "Varies",
+          "cvss": null,
+          "cves": [
+            "CVE-2026-116373",
+            "CVE-2026-138228"
+          ],
+          "affected_technologies": [
+            "Apache SpamAssassin"
+          ],
+          "sources": [
+            "https://lists.apache.org/thread/7o6skkx9zto3jdtofrtns0qkwd8yoq99",
+            "https://spamassassin.apache.org/security.html"
+          ],
+          "timeline": [
+            "2026-12-17: Vendor security advisory, revision or rollout."
+          ],
+          "display_identity": {
+            "product": "Apache SpamAssassin",
+            "company": {
+              "name": "Apache",
+              "domain": "apache.org"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Apache",
+            "product": "Apache SpamAssassin",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "The source verifies the release; active exploitation is not established by the evidence for this event.",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://lists.apache.org/thread/7o6skkx9zto3jdtofrtns0qkwd8yoq99",
+              "https://spamassassin.apache.org/security.html"
+            ],
+            "checked_at": "2026-12-19T01:25:29.387Z",
+            "reason": "No targeted sector established by the verified evidence."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Apache SpamAssassin\n*Severity:* Varies\n*CVE:* CVE-2026-116373, CVE-2026-138228\n\n📅 *Timeline*\n- 2026-12-17: Vendor security advisory, revision or rollout.\n\n🎯 *Relevant audience:* Organizations: administrators of affected deployments and incident responders.\n\n📝 *Summary*\nThe upstream security release addresses vulnerabilities affecting mail-filtering availability. For CVE-2026-116373 the CNA prose says Moderate while the CVSS 4.0 score is 10.0; neither is the rating of the bundle.\n\n✅ *Required action*\nUpdate to 4.0.3 or a supported vendor package that backports the fixes. Verify the running version and test mail filtering after the update.\n\n🔗 *Sources*\nhttps://lists.apache.org/thread/7o6skkx9zto3jdtofrtns0qkwd8yoq99\nhttps://spamassassin.apache.org/security.html",
+            "website": "Title: Apache SpamAssassin 4.0.3 fixes mail-filtering vulnerabilities\nSeverity Level: Varies\nReference No.: CVE-2026-116373, CVE-2026-138228\nDate: 2026-12-17\nCVSS: See references for individual scores\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-116373, CVE-2026-138228\n\nOverview: The upstream security release addresses vulnerabilities affecting mail-filtering availability. For CVE-2026-116373 the CNA prose says Moderate while the CVSS 4.0 score is 10.0; neither is the rating of the bundle.\n\nAffected Technologies: Apache SpamAssassin\n\nTimeline:\n- 2026-12-17: Vendor security advisory, revision or rollout.\n\nMitigation and Immediate Actions:\nUpdate to 4.0.3 or a supported vendor package that backports the fixes. Verify the running version and test mail filtering after the update.\n\nReferences:\nhttps://lists.apache.org/thread/7o6skkx9zto3jdtofrtns0qkwd8yoq99\nhttps://spamassassin.apache.org/security.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "Apache SpamAssassin 4.0.3 يعالج ثغرات في تصفية البريد",
+              "type": "تنبيه ثغرة",
+              "summary": "يعالج الإصدار الأمني ثغرات تؤثر في توافر تصفية البريد. يصف نص جهة ترقيم الثغرات CVE-2026-116373 بأنها متوسطة، بينما درجتها وفق CVSS 4.0 هي 10.0؛ ولا يمثل أيّ منهما تصنيف الحزمة بأكملها.",
+              "recommended_action": "حدّث إلى 4.0.3 أو حزمة مدعومة تتضمن الإصلاحات. تحقّق من الإصدار العامل واختبر تصفية البريد بعد التحديث.",
+              "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
+              "evidence": {
+                "exploitability_evidence": "يثبت المصدر نشر الإصدار، ولا يثبت دليل هذا الحدث استغلالاً فعلياً."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Apache SpamAssassin\n*الخطورة:* تختلف حسب الثغرة\n*CVE:* CVE-2026-116373, CVE-2026-138228\n\n📅 *التسلسل الزمني*\n- 2026-12-17: نشر المورّد نشرة أمنية أو تحديثاً لها أو بدأ طرح الإصلاح.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nيعالج الإصدار الأمني ثغرات تؤثر في توافر تصفية البريد. يصف نص جهة ترقيم الثغرات CVE-2026-116373 بأنها متوسطة، بينما درجتها وفق CVSS 4.0 هي 10.0؛ ولا يمثل أيّ منهما تصنيف الحزمة بأكملها.\n\n✅ *الإجراء المطلوب*\nحدّث إلى 4.0.3 أو حزمة مدعومة تتضمن الإصلاحات. تحقّق من الإصدار العامل واختبر تصفية البريد بعد التحديث.\n\n🔗 *المصادر*\nhttps://lists.apache.org/thread/7o6skkx9zto3jdtofrtns0qkwd8yoq99\nhttps://spamassassin.apache.org/security.html",
+                "website": "العنوان: Apache SpamAssassin 4.0.3 يعالج ثغرات في تصفية البريد\nمستوى الخطورة: تختلف حسب الثغرة\nالرقم المرجعي: CVE-2026-116373, CVE-2026-138228\nالتاريخ: 2026-12-17\nCVSS: راجع المراجع للاطلاع على الدرجات الفردية\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-116373, CVE-2026-138228\n\nنظرة عامة: يعالج الإصدار الأمني ثغرات تؤثر في توافر تصفية البريد. يصف نص جهة ترقيم الثغرات CVE-2026-116373 بأنها متوسطة، بينما درجتها وفق CVSS 4.0 هي 10.0؛ ولا يمثل أيّ منهما تصنيف الحزمة بأكملها.\n\nالتقنيات المتأثرة: Apache SpamAssassin\n\nالتسلسل الزمني:\n- 2026-12-17: نشر المورّد نشرة أمنية أو تحديثاً لها أو بدأ طرح الإصلاح.\n\nالتخفيف والإجراءات الفورية:\nحدّث إلى 4.0.3 أو حزمة مدعومة تتضمن الإصلاحات. تحقّق من الإصدار العامل واختبر تصفية البريد بعد التحديث.\n\nالمراجع:\nhttps://lists.apache.org/thread/7o6skkx9zto3jdtofrtns0qkwd8yoq99\nhttps://spamassassin.apache.org/security.html"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "cve-2026-143945",
       "title": "Node.js fixes a critical JSON.parse vulnerability",
@@ -832,8 +1062,8 @@
     {
       "id": "vuln-live-chrome-desktop-security-release-2026-12-17",
       "type": "vulnerability",
-      "title": "Google confirms the Chrome security update is also rolling out to Android",
-      "product": "Google Chrome for desktop",
+      "title": "Google rolls out ChromeOS and ChromeOS Flex Stable security fixes",
+      "product": "ChromeOS / ChromeOS Flex Stable",
       "cves": [
         "CVE-2026-155242",
         "CVE-2026-155243",
@@ -857,16 +1087,17 @@
         "CVE-2026-153232",
         "CVE-2026-153233",
         "CVE-2026-153311",
-        "CVE-2026-121189"
+        "CVE-2026-121189",
+        "CVE-2026-147984"
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-17T20:34:39.626Z",
-      "updated_at": "2026-12-18T09:35:04.807Z",
+      "updated_at": "2026-12-19T01:25:29.387Z",
       "assessment": {
         "vendor": "Google",
-        "product": "Google Chrome for desktop",
+        "product": "ChromeOS / ChromeOS Flex Stable",
         "exploitability_status": "unknown",
-        "exploitability_evidence": "Google labels CVE-2026-155242 Critical in both release notes; neither post confirms exploitation.",
+        "exploitability_evidence": "The source verifies the release; active exploitation is not established by the evidence for this event.",
         "typical_exposure": "unknown",
         "configuration_required": "unknown",
         "public_exploit_status": "unknown",
@@ -874,7 +1105,7 @@
         "social_trend_checked_at": null
       },
       "display_identity": {
-        "product": "Google Chrome for desktop",
+        "product": "ChromeOS / ChromeOS Flex Stable",
         "company": {
           "name": "Google",
           "domain": "google.com"
@@ -1048,6 +1279,83 @@
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث بشأن المعالجة\n\n*المنتج:* Google Chrome (Android)\n*CVE:* CVE-2026-155242\n\n📅 *التسلسل الزمني*\n- 17 ديسمبر 2026: أعلنت Google إصدار Chrome 159.0.8154.112 لنظام Android.\n\n🎯 *الجمهور المعني:* الأفراد والمؤسسات: مستخدمو Chrome ومسؤولو أجهزة Android.\n\n📝 *الملخص*\nأصدرت Google إصدار Chrome 159.0.8154.112 لنظام Android وأعلنت طرحه تدريجياً عبر Google Play. وتحيل نشرة Android إلى إصدار Stable المقابل لأجهزة الكمبيوتر للاطلاع على الإصلاحات الأمنية. يضيف هذا التحديث إصدار Android وطرحه التدريجي إلى التنبيه السابق الخاص بأجهزة الكمبيوتر، ولا يشمل Chrome لنظام iOS أو Android WebView.\n\n✅ *الإجراء المطلوب*\n1. حدّث Chrome من Google Play عند إتاحة التحديث، بما في ذلك على أجهزة Android المُدارة. تحقّق من الإصدار المثبّت في معلومات تطبيق Chrome في Android وقارنه بالإصدار 159.0.8154.112 أو بإصدار مدعوم أحدث.\n\n🔗 *المصادر*\nGoogle Chrome Releases:\nhttps://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html\n\nGoogle Chrome Releases (December 2026):\nhttps://chromereleases.googleblog.com/2026/12/",
                 "website": "العنوان: Google تؤكد بدء طرح تحديث أمان Chrome على Android أيضاً\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: تحديث بشأن المعالجة\nTLP: CLEAR\nCVE: CVE-2026-155242\n\nنظرة عامة: أصدرت Google إصدار Chrome 159.0.8154.112 لنظام Android وأعلنت طرحه تدريجياً عبر Google Play. وتحيل نشرة Android إلى إصدار Stable المقابل لأجهزة الكمبيوتر للاطلاع على الإصلاحات الأمنية. يضيف هذا التحديث إصدار Android وطرحه التدريجي إلى التنبيه السابق الخاص بأجهزة الكمبيوتر، ولا يشمل Chrome لنظام iOS أو Android WebView.\n\nالتقنيات المتأثرة: Google Chrome (Android)\n\nالتسلسل الزمني:\n- 17 ديسمبر 2026: أعلنت Google إصدار Chrome 159.0.8154.112 لنظام Android.\n\nالتخفيف والإجراءات الفورية:\n1. حدّث Chrome من Google Play عند إتاحة التحديث، بما في ذلك على أجهزة Android المُدارة. تحقّق من الإصدار المثبّت في معلومات تطبيق Chrome في Android وقارنه بالإصدار 159.0.8154.112 أو بإصدار مدعوم أحدث.\n\nالمراجع:\nGoogle Chrome Releases: https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html\nGoogle Chrome Releases (December 2026): https://chromereleases.googleblog.com/2026/12/"
+              }
+            }
+          }
+        },
+        {
+          "id": "evt-live-chromeos-stable-16868-42-0-2026-12-18",
+          "title": "Google rolls out ChromeOS and ChromeOS Flex Stable security fixes",
+          "type": "Material Update",
+          "summary": "Google reports that ChromeOS and ChromeOS Flex Stable are rolling out OS 16868.42.0 with browser 158.0.8127.138. The release includes Critical and High fixes. This adds a separate platform and fixed build, not a second Chrome Desktop or Android alert.",
+          "recommended_action": "Apply the managed Stable update when available. Restart when prompted and verify the installed OS and browser builds. Check update policy if an affected device has not received the rollout.",
+          "relevant_audience": "Organizations: administrators of affected deployments and incident responders.",
+          "reported_at": "2026-12-19T01:25:29.387Z",
+          "source_date": "2026-12-18",
+          "product": "ChromeOS / ChromeOS Flex Stable",
+          "severity": "Critical",
+          "cvss": null,
+          "cves": [
+            "CVE-2026-155242",
+            "CVE-2026-147984"
+          ],
+          "affected_technologies": [
+            "ChromeOS / ChromeOS Flex Stable"
+          ],
+          "sources": [
+            "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
+            "https://chromereleases.googleblog.com/"
+          ],
+          "timeline": [
+            "2026-12-18: Vendor security advisory, revision or rollout."
+          ],
+          "display_identity": {
+            "product": "ChromeOS / ChromeOS Flex Stable",
+            "company": {
+              "name": "Google",
+              "domain": "google.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Google",
+            "product": "ChromeOS / ChromeOS Flex Stable",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "The source verifies the release; active exploitation is not established by the evidence for this event.",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
+              "https://chromereleases.googleblog.com/"
+            ],
+            "checked_at": "2026-12-19T01:25:29.387Z",
+            "reason": "No targeted sector established by the verified evidence."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Material Update\n\n*Product:* ChromeOS / ChromeOS Flex Stable\n*Severity:* Critical\n*CVE:* CVE-2026-155242, CVE-2026-147984\n\n📅 *Timeline*\n- 2026-12-18: Vendor security advisory, revision or rollout.\n\n🎯 *Relevant audience:* Organizations: administrators of affected deployments and incident responders.\n\n📝 *Summary*\nGoogle reports that ChromeOS and ChromeOS Flex Stable are rolling out OS 16868.42.0 with browser 158.0.8127.138. The release includes Critical and High fixes. This adds a separate platform and fixed build, not a second Chrome Desktop or Android alert.\n\n✅ *Required action*\nApply the managed Stable update when available. Restart when prompted and verify the installed OS and browser builds. Check update policy if an affected device has not received the rollout.\n\n🔗 *Sources*\nhttps://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html\nhttps://chromereleases.googleblog.com/",
+            "website": "Title: Google rolls out ChromeOS and ChromeOS Flex Stable security fixes\nSeverity Level: Critical\nReference No.: CVE-2026-155242, CVE-2026-147984\nDate: 2026-12-18\nCVSS: See references for individual scores\nThreat Type: Material Update\nTLP: CLEAR\nCVE: CVE-2026-155242, CVE-2026-147984\n\nOverview: Google reports that ChromeOS and ChromeOS Flex Stable are rolling out OS 16868.42.0 with browser 158.0.8127.138. The release includes Critical and High fixes. This adds a separate platform and fixed build, not a second Chrome Desktop or Android alert.\n\nAffected Technologies: ChromeOS / ChromeOS Flex Stable\n\nTimeline:\n- 2026-12-18: Vendor security advisory, revision or rollout.\n\nMitigation and Immediate Actions:\nApply the managed Stable update when available. Restart when prompted and verify the installed OS and browser builds. Check update policy if an affected device has not received the rollout.\n\nReferences:\nhttps://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html\nhttps://chromereleases.googleblog.com/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Google تطرح إصلاحات أمنية لـ ChromeOS وChromeOS Flex على القناة المستقرة",
+              "type": "تحديث جوهري",
+              "summary": "تعلن Google طرح إصدار النظام 16868.42.0 والمتصفح 158.0.8127.138 لـ ChromeOS وChromeOS Flex على القناة المستقرة. يتضمن الإصدار إصلاحات حرجة وعالية. وهذا تحديث لمنصة وإصدار مختلفين، وليس تنبيهاً مكرراً لمتصفح Chrome لسطح المكتب أو Android.",
+              "recommended_action": "طبّق تحديث القناة المستقرة المُدار عند توفره. أعد التشغيل إذا طلب الجهاز ذلك، ثم تحقّق من إصداري النظام والمتصفح. راجع سياسة التحديث إذا لم يصل الإصدار إلى جهاز متأثر.",
+              "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
+              "evidence": {
+                "exploitability_evidence": "يثبت المصدر نشر الإصدار، ولا يثبت دليل هذا الحدث استغلالاً فعلياً."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث جوهري\n\n*المنتج:* ChromeOS / ChromeOS Flex Stable\n*الخطورة:* حرجة\n*CVE:* CVE-2026-155242, CVE-2026-147984\n\n📅 *التسلسل الزمني*\n- 2026-12-18: نشر المورّد نشرة أمنية أو تحديثاً لها أو بدأ طرح الإصلاح.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nتعلن Google طرح إصدار النظام 16868.42.0 والمتصفح 158.0.8127.138 لـ ChromeOS وChromeOS Flex على القناة المستقرة. يتضمن الإصدار إصلاحات حرجة وعالية. وهذا تحديث لمنصة وإصدار مختلفين، وليس تنبيهاً مكرراً لمتصفح Chrome لسطح المكتب أو Android.\n\n✅ *الإجراء المطلوب*\nطبّق تحديث القناة المستقرة المُدار عند توفره. أعد التشغيل إذا طلب الجهاز ذلك، ثم تحقّق من إصداري النظام والمتصفح. راجع سياسة التحديث إذا لم يصل الإصدار إلى جهاز متأثر.\n\n🔗 *المصادر*\nhttps://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html\nhttps://chromereleases.googleblog.com/",
+                "website": "العنوان: Google تطرح إصلاحات أمنية لـ ChromeOS وChromeOS Flex على القناة المستقرة\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-155242, CVE-2026-147984\nالتاريخ: 2026-12-18\nCVSS: راجع المراجع للاطلاع على الدرجات الفردية\nنوع التهديد: تحديث جوهري\nTLP: CLEAR\nCVE: CVE-2026-155242, CVE-2026-147984\n\nنظرة عامة: تعلن Google طرح إصدار النظام 16868.42.0 والمتصفح 158.0.8127.138 لـ ChromeOS وChromeOS Flex على القناة المستقرة. يتضمن الإصدار إصلاحات حرجة وعالية. وهذا تحديث لمنصة وإصدار مختلفين، وليس تنبيهاً مكرراً لمتصفح Chrome لسطح المكتب أو Android.\n\nالتقنيات المتأثرة: ChromeOS / ChromeOS Flex Stable\n\nالتسلسل الزمني:\n- 2026-12-18: نشر المورّد نشرة أمنية أو تحديثاً لها أو بدأ طرح الإصلاح.\n\nالتخفيف والإجراءات الفورية:\nطبّق تحديث القناة المستقرة المُدار عند توفره. أعد التشغيل إذا طلب الجهاز ذلك، ثم تحقّق من إصداري النظام والمتصفح. راجع سياسة التحديث إذا لم يصل الإصدار إلى جهاز متأثر.\n\nالمراجع:\nhttps://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html\nhttps://chromereleases.googleblog.com/"
               }
             }
           }
@@ -27872,22 +28180,22 @@
     {
       "id": "cve-group-1eipcte",
       "type": "vulnerability",
-      "title": "CISA adds two exploited PingIDM vulnerabilities to KEV",
+      "title": "CISA catalog no longer lists two PingIDM vulnerabilities",
       "product": "Ping Identity PingIDM",
       "cves": [
         "CVE-2026-80325",
         "CVE-2026-80326"
       ],
-      "severity": "Critical (Ping Identity, 9.3 for each CVE)",
+      "severity": "Critical",
       "first_reported_at": "2026-12-04T21:28:03.794Z",
-      "updated_at": "2026-12-04T21:28:03.794Z",
+      "updated_at": "2026-12-19T01:25:29.387Z",
       "vendor": "Ping Identity",
-      "exploitability_status": "confirmed_in_the_wild",
+      "exploitability_status": "unknown",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
+      "social_trend_checked_at": null,
       "events": [
         {
           "id": "evt-2026-12-04-8ogres",
@@ -28154,23 +28462,123 @@
             "CVE-2026-80325",
             "CVE-2026-80326"
           ]
+        },
+        {
+          "id": "evt-live-pingidm-kev-status-correction-2026-12-18",
+          "title": "CISA catalog no longer lists two PingIDM vulnerabilities",
+          "type": "Material Update",
+          "summary": "The official catalog revision removed both previously listed CVEs. Their original inclusion remains in the historical event. The removal supersedes the earlier listing as evidence of current status; it neither establishes the reason for removal nor rules out exploitation.",
+          "recommended_action": "Continue following the vendor’s patch and mitigation guidance. Verify the running version and do not undo remediation solely because of the catalog change.",
+          "relevant_audience": "Organizations: administrators of affected deployments and incident responders.",
+          "reported_at": "2026-12-19T01:25:29.387Z",
+          "source_date": "2026-12-18",
+          "product": "Ping Identity PingIDM",
+          "severity": "Critical",
+          "cvss": null,
+          "cves": [
+            "CVE-2026-80325",
+            "CVE-2026-80326"
+          ],
+          "affected_technologies": [
+            "Ping Identity PingIDM"
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+            "https://github.com/cisagov/kev-data/blob/abd6ec49e5b0d3685a0a54ecca02c8dc8731c9d2/known_exploited_vulnerabilities.json",
+            "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+          ],
+          "timeline": [
+            "2026-12-04: Original KEV inclusion.",
+            "2026-12-18: Removal verified by comparing the official catalog revisions."
+          ],
+          "display_identity": {
+            "product": "Ping Identity PingIDM",
+            "company": {
+              "name": "Ping Identity",
+              "domain": "pingidentity.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Ping Identity",
+            "product": "Ping Identity PingIDM",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "The official catalog revision removed both CVEs; independent exploitation evidence was not established by this check.",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-80325",
+              "status": "not_listed",
+              "date_added": "2026-12-04",
+              "original_due_date": "2026-12-07",
+              "due_date": null,
+              "current_due_date": null,
+              "original_window_days": 3,
+              "current_window_days": null,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            },
+            {
+              "cve": "CVE-2026-80326",
+              "status": "not_listed",
+              "date_added": "2026-12-04",
+              "original_due_date": "2026-12-07",
+              "due_date": null,
+              "current_due_date": null,
+              "original_window_days": 3,
+              "current_window_days": null,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            }
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "https://github.com/cisagov/kev-data/blob/abd6ec49e5b0d3685a0a54ecca02c8dc8731c9d2/known_exploited_vulnerabilities.json",
+              "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+            ],
+            "checked_at": "2026-12-19T01:25:29.387Z",
+            "reason": "No targeted sector established by the verified evidence."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Material Update\n\n*Product:* Ping Identity PingIDM\n*Severity:* Critical\n*CVE:* CVE-2026-80325, CVE-2026-80326\n\n📅 *Timeline*\n- 2026-12-04: Original KEV inclusion.\n- 2026-12-18: Removal verified by comparing the official catalog revisions.\n\n🎯 *Relevant audience:* Organizations: administrators of affected deployments and incident responders.\n\n📝 *Summary*\nThe official catalog revision removed both previously listed CVEs. Their original inclusion remains in the historical event. The removal supersedes the earlier listing as evidence of current status; it neither establishes the reason for removal nor rules out exploitation.\n\n✅ *Required action*\nContinue following the vendor’s patch and mitigation guidance. Verify the running version and do not undo remediation solely because of the catalog change.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://github.com/cisagov/kev-data/blob/abd6ec49e5b0d3685a0a54ecca02c8dc8731c9d2/known_exploited_vulnerabilities.json\nhttps://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+            "website": "Title: CISA catalog no longer lists two PingIDM vulnerabilities\nSeverity Level: Critical\nReference No.: CVE-2026-80325, CVE-2026-80326\nDate: 2026-12-18\nCVSS: See references for individual scores\nThreat Type: Material Update\nTLP: CLEAR\nCVE: CVE-2026-80325, CVE-2026-80326\n\nOverview: The official catalog revision removed both previously listed CVEs. Their original inclusion remains in the historical event. The removal supersedes the earlier listing as evidence of current status; it neither establishes the reason for removal nor rules out exploitation.\n\nAffected Technologies: Ping Identity PingIDM\n\nTimeline:\n- 2026-12-04: Original KEV inclusion.\n- 2026-12-18: Removal verified by comparing the official catalog revisions.\n\nMitigation and Immediate Actions:\nContinue following the vendor’s patch and mitigation guidance. Verify the running version and do not undo remediation solely because of the catalog change.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://github.com/cisagov/kev-data/blob/abd6ec49e5b0d3685a0a54ecca02c8dc8731c9d2/known_exploited_vulnerabilities.json\nhttps://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+          },
+          "translations": {
+            "ar": {
+              "title": "قائمة CISA لم تعد تتضمن ثغرتين في PingIDM",
+              "type": "تحديث جوهري",
+              "summary": "أزالت المراجعة الرسمية للقائمة الثغرتين المدرجتين سابقاً. ويظل الإدراج الأصلي محفوظاً في الحدث التاريخي. ولا يصح الاستناد إلى الإدراج السابق لإثبات الحالة الحالية؛ كما أن الإزالة لا تثبت سببها ولا تنفي الاستغلال.",
+              "recommended_action": "واصل اتباع إرشادات المورّد للتصحيح والتخفيف. تحقّق من الإصدار العامل ولا تتراجع عن المعالجة لمجرد تغيّر حالة الإدراج.",
+              "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
+              "evidence": {
+                "exploitability_evidence": "أزالت مراجعة القائمة الرسمية الثغرتين؛ ولم يثبت هذا الفحص دليلاً مستقلاً على الاستغلال."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث جوهري\n\n*المنتج:* Ping Identity PingIDM\n*الخطورة:* حرجة\n*CVE:* CVE-2026-80325, CVE-2026-80326\n\n📅 *التسلسل الزمني*\n- 2026-12-04: الإدراج الأصلي في KEV.\n- 2026-12-18: تأكدت الإزالة بمقارنة نسختَي القائمة الرسمية.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nأزالت المراجعة الرسمية للقائمة الثغرتين المدرجتين سابقاً. ويظل الإدراج الأصلي محفوظاً في الحدث التاريخي. ولا يصح الاستناد إلى الإدراج السابق لإثبات الحالة الحالية؛ كما أن الإزالة لا تثبت سببها ولا تنفي الاستغلال.\n\n✅ *الإجراء المطلوب*\nواصل اتباع إرشادات المورّد للتصحيح والتخفيف. تحقّق من الإصدار العامل ولا تتراجع عن المعالجة لمجرد تغيّر حالة الإدراج.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://github.com/cisagov/kev-data/blob/abd6ec49e5b0d3685a0a54ecca02c8dc8731c9d2/known_exploited_vulnerabilities.json\nhttps://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+                "website": "العنوان: قائمة CISA لم تعد تتضمن ثغرتين في PingIDM\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-80325, CVE-2026-80326\nالتاريخ: 2026-12-18\nCVSS: راجع المراجع للاطلاع على الدرجات الفردية\nنوع التهديد: تحديث جوهري\nTLP: CLEAR\nCVE: CVE-2026-80325, CVE-2026-80326\n\nنظرة عامة: أزالت المراجعة الرسمية للقائمة الثغرتين المدرجتين سابقاً. ويظل الإدراج الأصلي محفوظاً في الحدث التاريخي. ولا يصح الاستناد إلى الإدراج السابق لإثبات الحالة الحالية؛ كما أن الإزالة لا تثبت سببها ولا تنفي الاستغلال.\n\nالتقنيات المتأثرة: Ping Identity PingIDM\n\nالتسلسل الزمني:\n- 2026-12-04: الإدراج الأصلي في KEV.\n- 2026-12-18: تأكدت الإزالة بمقارنة نسختَي القائمة الرسمية.\n\nالتخفيف والإجراءات الفورية:\nواصل اتباع إرشادات المورّد للتصحيح والتخفيف. تحقّق من الإصدار العامل ولا تتراجع عن المعالجة لمجرد تغيّر حالة الإدراج.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://github.com/cisagov/kev-data/blob/abd6ec49e5b0d3685a0a54ecca02c8dc8731c9d2/known_exploited_vulnerabilities.json\nhttps://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+              }
+            }
+          }
         }
       ],
       "vendors": [
         "Ping Identity"
       ],
-      "exploitability_evidence": {
-        "sources": [
-          "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-          "https://www.cve.org/CVERecord?id=CVE-2026-80325",
-          "https://www.cve.org/CVERecord?id=CVE-2026-80326"
-        ],
-        "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
-        "reviewed_at": "2026-12-14T03:13:25.989Z"
-      },
+      "exploitability_evidence": "The official catalog revision removed both CVEs; independent exploitation evidence was not established by this check.",
       "typical_exposure_evidence": {
         "sources": [
           "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
@@ -28235,13 +28643,56 @@
         ]
       },
       "display_identity": {
-        "affected_organizations": [],
+        "product": "Ping Identity PingIDM",
         "company": {
           "name": "Ping Identity",
           "domain": "pingidentity.com"
         },
-        "product": "Ping Identity PingIDM"
-      }
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Ping Identity",
+        "product": "Ping Identity PingIDM",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "The official catalog revision removed both CVEs; independent exploitation evidence was not established by this check.",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "kev": [
+        {
+          "cve": "CVE-2026-80325",
+          "status": "not_listed",
+          "date_added": "2026-12-04",
+          "original_due_date": "2026-12-07",
+          "due_date": null,
+          "current_due_date": null,
+          "original_window_days": 3,
+          "current_window_days": null,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        },
+        {
+          "cve": "CVE-2026-80326",
+          "status": "not_listed",
+          "date_added": "2026-12-04",
+          "original_due_date": "2026-12-07",
+          "due_date": null,
+          "current_due_date": null,
+          "original_window_days": 3,
+          "current_window_days": null,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        }
+      ]
     },
     {
       "id": "news-kn4bmj",
@@ -31945,21 +32396,23 @@
     {
       "id": "cve-2026-87887",
       "type": "vulnerability",
-      "title": "Acronis reports targeted exploitation of its cPanel backup plugin",
-      "product": "Acronis Backup integrations for cPanel & WHM and Plesk (Linux)",
+      "title": "CISA adds two Acronis Backup plugin vulnerabilities to KEV",
+      "product": "Acronis Backup plugin for cPanel & WHM",
       "cves": [
-        "CVE-2026-87887"
+        "CVE-2026-87887",
+        "CVE-2026-152070",
+        "CVE-2026-152079"
       ],
-      "severity": "High (7.5, Acronis)",
+      "severity": "Varies",
       "first_reported_at": "2026-12-04T02:56:36.503Z",
-      "updated_at": "2026-12-04T02:56:36.503Z",
+      "updated_at": "2026-12-19T01:25:29.387Z",
       "vendor": "Acronis",
-      "exploitability_status": "confirmed_in_the_wild",
+      "exploitability_status": "confirmed_exploitation",
       "typical_exposure": "unknown",
-      "configuration_required": "non_default_required",
+      "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": "2026-12-14T03:13:25.989Z",
+      "social_trend_checked_at": null,
       "events": [
         {
           "id": "evt-2026-12-04-1ga1r3v",
@@ -32184,21 +32637,120 @@
           "cves": [
             "CVE-2026-87887"
           ]
+        },
+        {
+          "id": "evt-live-acronis-kev-152070-152079-2026-12-18",
+          "title": "CISA adds two Acronis Backup plugin vulnerabilities to KEV",
+          "type": "CISA KEV Addition",
+          "summary": "The catalog adds CVE-2026-152070 and CVE-2026-152079. Acronis reports limited targeted exploitation. These are distinct from CVE-2026-87887 previously covered for the same plugin.",
+          "recommended_action": "On branch 1.9.3 install vendor build 1.9.3.1039 and verify the installed plugin. For 1.9.4 follow the vendor’s latest branch guidance; do not assume the 1.9.3 build applies directly. Review prior exposure and investigate suspicious activity without delaying remediation.",
+          "relevant_audience": "Organizations: administrators of affected deployments and incident responders.",
+          "reported_at": "2026-12-19T01:25:29.387Z",
+          "source_date": "2026-12-18",
+          "product": "Acronis Backup plugin for cPanel & WHM",
+          "severity": "Varies",
+          "cvss": null,
+          "cves": [
+            "CVE-2026-152070",
+            "CVE-2026-152079"
+          ],
+          "affected_technologies": [
+            "Acronis Backup plugin for cPanel & WHM"
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+            "https://security-advisory.acronis.com/UPD-2612-a721-d5bc"
+          ],
+          "timeline": [
+            "2026-12-18: CISA KEV addition; U.S. federal due date: 2027-01-01 (14 days)."
+          ],
+          "display_identity": {
+            "product": "Acronis Backup plugin for cPanel & WHM",
+            "company": {
+              "name": "Acronis",
+              "domain": "acronis.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Acronis",
+            "product": "Acronis Backup plugin for cPanel & WHM",
+            "exploitability_status": "confirmed_exploitation",
+            "exploitability_evidence": "Official KEV catalog version 2026.12.18 lists CVE-2026-152070, CVE-2026-152079.",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-152070",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2027-01-01",
+              "current_due_date": "2027-01-01",
+              "due_date": "2027-01-01",
+              "original_window_days": 14,
+              "current_window_days": 14,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": false,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            },
+            {
+              "cve": "CVE-2026-152079",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2027-01-01",
+              "current_due_date": "2027-01-01",
+              "due_date": "2027-01-01",
+              "original_window_days": 14,
+              "current_window_days": 14,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": false,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            }
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "https://security-advisory.acronis.com/UPD-2612-a721-d5bc"
+            ],
+            "checked_at": "2026-12-19T01:25:29.387Z",
+            "reason": "No targeted sector established by the verified evidence."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Acronis Backup plugin for cPanel & WHM\n*Severity:* Varies\n*CVE:* CVE-2026-152070, CVE-2026-152079\n\n📅 *Timeline*\n- 2026-12-18: CISA KEV addition; U.S. federal due date: 2027-01-01 (14 days).\n\n🎯 *Relevant audience:* Organizations: administrators of affected deployments and incident responders.\n\n📝 *Summary*\nThe catalog adds CVE-2026-152070 and CVE-2026-152079. Acronis reports limited targeted exploitation. These are distinct from CVE-2026-87887 previously covered for the same plugin.\n\n✅ *Required action*\nOn branch 1.9.3 install vendor build 1.9.3.1039 and verify the installed plugin. For 1.9.4 follow the vendor’s latest branch guidance; do not assume the 1.9.3 build applies directly. Review prior exposure and investigate suspicious activity without delaying remediation.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://security-advisory.acronis.com/UPD-2612-a721-d5bc",
+            "website": "Title: CISA adds two Acronis Backup plugin vulnerabilities to KEV\nSeverity Level: Varies\nReference No.: CVE-2026-152070, CVE-2026-152079\nDate: 2026-12-18\nCVSS: See references for individual scores\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-152070, CVE-2026-152079\n\nOverview: The catalog adds CVE-2026-152070 and CVE-2026-152079. Acronis reports limited targeted exploitation. These are distinct from CVE-2026-87887 previously covered for the same plugin.\n\nAffected Technologies: Acronis Backup plugin for cPanel & WHM\n\nTimeline:\n- 2026-12-18: CISA KEV addition; U.S. federal due date: 2027-01-01 (14 days).\n\nMitigation and Immediate Actions:\nOn branch 1.9.3 install vendor build 1.9.3.1039 and verify the installed plugin. For 1.9.4 follow the vendor’s latest branch guidance; do not assume the 1.9.3 build applies directly. Review prior exposure and investigate suspicious activity without delaying remediation.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://security-advisory.acronis.com/UPD-2612-a721-d5bc"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تدرج ثغرتين في إضافة Acronis Backup ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "summary": "تضيف القائمة CVE-2026-152070 وCVE-2026-152079. وأفادت Acronis باستغلال محدود وموجّه. والثغرتان منفصلتان عن CVE-2026-87887 التي تناولها التنبيه السابق للإضافة نفسها.",
+              "recommended_action": "ثبّت إصدار المورّد 1.9.3.1039 على فرع 1.9.3 وتحقّق من إصدار الإضافة المثبّت. لفرع 1.9.4 اتبع أحدث إرشادات المورّد الخاصة بالفرع ولا تفترض انطباق إصدار 1.9.3 عليه مباشرةً. راجع التعرّض السابق وحقّق في النشاط المشبوه دون تأخير المعالجة.",
+              "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
+              "evidence": {
+                "exploitability_evidence": "تدرج النسخة الرسمية 2026.12.18 من KEV الثغرات: CVE-2026-152070, CVE-2026-152079."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Acronis Backup plugin for cPanel & WHM\n*الخطورة:* تختلف حسب الثغرة\n*CVE:* CVE-2026-152070, CVE-2026-152079\n\n📅 *التسلسل الزمني*\n- 2026-12-18: إدراج في CISA KEV؛ الموعد الفدرالي الأمريكي: 2027-01-01 (14 أيام).\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nتضيف القائمة CVE-2026-152070 وCVE-2026-152079. وأفادت Acronis باستغلال محدود وموجّه. والثغرتان منفصلتان عن CVE-2026-87887 التي تناولها التنبيه السابق للإضافة نفسها.\n\n✅ *الإجراء المطلوب*\nثبّت إصدار المورّد 1.9.3.1039 على فرع 1.9.3 وتحقّق من إصدار الإضافة المثبّت. لفرع 1.9.4 اتبع أحدث إرشادات المورّد الخاصة بالفرع ولا تفترض انطباق إصدار 1.9.3 عليه مباشرةً. راجع التعرّض السابق وحقّق في النشاط المشبوه دون تأخير المعالجة.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://security-advisory.acronis.com/UPD-2612-a721-d5bc",
+                "website": "العنوان: CISA تدرج ثغرتين في إضافة Acronis Backup ضمن KEV\nمستوى الخطورة: تختلف حسب الثغرة\nالرقم المرجعي: CVE-2026-152070, CVE-2026-152079\nالتاريخ: 2026-12-18\nCVSS: راجع المراجع للاطلاع على الدرجات الفردية\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-152070, CVE-2026-152079\n\nنظرة عامة: تضيف القائمة CVE-2026-152070 وCVE-2026-152079. وأفادت Acronis باستغلال محدود وموجّه. والثغرتان منفصلتان عن CVE-2026-87887 التي تناولها التنبيه السابق للإضافة نفسها.\n\nالتقنيات المتأثرة: Acronis Backup plugin for cPanel & WHM\n\nالتسلسل الزمني:\n- 2026-12-18: إدراج في CISA KEV؛ الموعد الفدرالي الأمريكي: 2027-01-01 (14 أيام).\n\nالتخفيف والإجراءات الفورية:\nثبّت إصدار المورّد 1.9.3.1039 على فرع 1.9.3 وتحقّق من إصدار الإضافة المثبّت. لفرع 1.9.4 اتبع أحدث إرشادات المورّد الخاصة بالفرع ولا تفترض انطباق إصدار 1.9.3 عليه مباشرةً. راجع التعرّض السابق وحقّق في النشاط المشبوه دون تأخير المعالجة.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://security-advisory.acronis.com/UPD-2612-a721-d5bc"
+              }
+            }
+          }
         }
       ],
       "vendors": [
         "Acronis"
       ],
-      "exploitability_evidence": {
-        "sources": [
-          "https://security-advisory.acronis.com/advisories/SEC-12645",
-          "https://www.cve.org/CVERecord?id=CVE-2026-87887",
-          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-          "https://www.csec.ba/security-advisories?advisory=cve-2026-87887"
-        ],
-        "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
-        "reviewed_at": "2026-12-14T03:13:25.989Z"
-      },
+      "exploitability_evidence": "Official KEV catalog version 2026.12.18 lists CVE-2026-152070, CVE-2026-152079.",
       "typical_exposure_evidence": {
         "sources": [
           "https://security-advisory.acronis.com/advisories/SEC-12645",
@@ -32254,13 +32806,56 @@
         ]
       },
       "display_identity": {
-        "affected_organizations": [],
+        "product": "Acronis Backup plugin for cPanel & WHM",
         "company": {
           "name": "Acronis",
           "domain": "acronis.com"
         },
-        "product": "Acronis Backup integrations for cPanel & WHM and Plesk (Linux)"
-      }
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Acronis",
+        "product": "Acronis Backup plugin for cPanel & WHM",
+        "exploitability_status": "confirmed_exploitation",
+        "exploitability_evidence": "Official KEV catalog version 2026.12.18 lists CVE-2026-152070, CVE-2026-152079.",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "kev": [
+        {
+          "cve": "CVE-2026-152070",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2027-01-01",
+          "current_due_date": "2027-01-01",
+          "due_date": "2027-01-01",
+          "original_window_days": 14,
+          "current_window_days": 14,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": false,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        },
+        {
+          "cve": "CVE-2026-152079",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2027-01-01",
+          "current_due_date": "2027-01-01",
+          "due_date": "2027-01-01",
+          "original_window_days": 14,
+          "current_window_days": 14,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": false,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        }
+      ]
     },
     {
       "id": "news-3xttbm",
@@ -33578,19 +34173,28 @@
     {
       "id": "vulnerability-1apggsc",
       "type": "vulnerability",
-      "title": "Mitel confirms active exploitation affecting MiCollab and MiVB SVI",
-      "product": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI)",
-      "cves": [],
-      "severity": "Critical (Mitel)",
+      "title": "CISA adds eight Mitel vulnerabilities to KEV",
+      "product": "MiCollab / MiVB SVI",
+      "cves": [
+        "CVE-2026-146888",
+        "CVE-2026-146879",
+        "CVE-2026-146868",
+        "CVE-2026-146859",
+        "CVE-2026-146857",
+        "CVE-2026-155117",
+        "CVE-2026-155111",
+        "CVE-2026-155112"
+      ],
+      "severity": "Critical",
       "first_reported_at": "2026-12-03T18:10:31.892Z",
-      "updated_at": "2026-12-03T18:10:31.892Z",
+      "updated_at": "2026-12-19T01:25:29.387Z",
       "vendor": "Mitel",
-      "exploitability_status": "confirmed_in_the_wild",
+      "exploitability_status": "confirmed_exploitation",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
-      "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+      "social_trend_checked_at": null,
       "events": [
         {
           "id": "evt-2026-12-03-zcsqso",
@@ -33639,6 +34243,296 @@
             "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Exploitation Update\n\n*Product:* Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI)\n*Severity:* Critical\n*CVE:* Not confirmed\n\n📅 *Timeline*\n- Report recorded: 2026-12-03 18:10 UTC\n\n🎯 *Relevant audience:* Organizations — messaging administrators and incident responders\n\n📝 *Summary*\nMitel issued urgent hardening guidance for both products while security fixes were in development. The advisory did not disclose the attack method or start date, or link the activity to the five MiCollab vulnerabilities reported in November.\n\n✅ *Required action*\n1. Apply Mitel’s hardening guidance in KB000129466 without delay. Mitel directs users to update to MiCollab 10.3 or MiVB SVI R2.1.0.9-2 as applicable before applying the mitigations; those versions are not fixes by themselves.\n2. Prioritize systems reachable from untrusted networks. Account for the possible service impact when applying the mitigations.\n\n🔗 *Sources*\nSecurity information from mitel.com:\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n\nCERT-FR advisory:\nhttps://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
             "website": "Title: Mitel confirms active exploitation affecting MiCollab and MiVB SVI\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Exploitation Update\nTLP: CLEAR\nCVE: Not confirmed\n\nOverview: Mitel issued urgent hardening guidance for both products while security fixes were in development. The advisory did not disclose the attack method or start date, or link the activity to the five MiCollab vulnerabilities reported in November.\n\nAffected Technologies: Mitel MiCollab\nMiVoice Business Solution Virtual Instance\n\nMitigation and Immediate Actions:\n1. Apply Mitel’s hardening guidance in KB000129466 without delay. Mitel directs users to update to MiCollab 10.3 or MiVB SVI R2.1.0.9-2 as applicable before applying the mitigations; those versions are not fixes by themselves.\n2. Prioritize systems reachable from untrusted networks. Account for the possible service impact when applying the mitigations.\n\nReferences:\nSecurity information from mitel.com:\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\n\nCERT-FR advisory:\nhttps://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/"
           }
+        },
+        {
+          "id": "evt-live-mitel-misa-2026-0015-v3-2026-12-17",
+          "title": "Mitel updates remediation for exploited MiCollab and MiVB SVI flaws",
+          "type": "Material Update",
+          "summary": "Mitel’s revised advisory confirms active exploitation of the eight listed CVEs and identifies fixes and hardening. The evidence does not establish exploitation of other CVEs in the advisory.",
+          "recommended_action": "Install MiCollab 10.3 HF1 (10.3.0.105) or later. For MiVB SVI use the current fix specified in the vendor’s affected-products table for your installed branch; the advisory’s general text and table list different SVI branch numbers. Confirm the installed build after upgrading. If an immediate update is not possible, review the service-impacting hardening in KB000129466. Assess prior exposure, preserve suspicious evidence and coordinate incident response without delaying patching. Updating alone does not remove an existing compromise.",
+          "relevant_audience": "Organizations: administrators of affected deployments and incident responders.",
+          "reported_at": "2026-12-19T01:25:29.387Z",
+          "source_date": "2026-12-17",
+          "product": "MiCollab / MiVB SVI",
+          "severity": "Critical",
+          "cvss": null,
+          "cves": [
+            "CVE-2026-146888",
+            "CVE-2026-146879",
+            "CVE-2026-146868",
+            "CVE-2026-146859",
+            "CVE-2026-146857",
+            "CVE-2026-155117",
+            "CVE-2026-155111",
+            "CVE-2026-155112"
+          ],
+          "affected_technologies": [
+            "MiCollab / MiVB SVI"
+          ],
+          "sources": [
+            "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "https://digital.nhs.uk/cyber-alerts/2026/cc-4925"
+          ],
+          "timeline": [
+            "2026-12-17: Vendor security advisory, revision or rollout."
+          ],
+          "display_identity": {
+            "product": "MiCollab / MiVB SVI",
+            "company": {
+              "name": "Mitel",
+              "domain": "mitel.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Mitel",
+            "product": "MiCollab / MiVB SVI",
+            "exploitability_status": "confirmed_exploitation",
+            "exploitability_evidence": "Mitel confirms exploitation of the CVEs listed in this event.",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+              "https://digital.nhs.uk/cyber-alerts/2026/cc-4925"
+            ],
+            "checked_at": "2026-12-19T01:25:29.387Z",
+            "reason": "No targeted sector established by the verified evidence."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Material Update\n\n*Product:* MiCollab / MiVB SVI\n*Severity:* Critical\n*CVE:* CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\n📅 *Timeline*\n- 2026-12-17: Vendor security advisory, revision or rollout.\n\n🎯 *Relevant audience:* Organizations: administrators of affected deployments and incident responders.\n\n📝 *Summary*\nMitel’s revised advisory confirms active exploitation of the eight listed CVEs and identifies fixes and hardening. The evidence does not establish exploitation of other CVEs in the advisory.\n\n✅ *Required action*\nInstall MiCollab 10.3 HF1 (10.3.0.105) or later. For MiVB SVI use the current fix specified in the vendor’s affected-products table for your installed branch; the advisory’s general text and table list different SVI branch numbers. Confirm the installed build after upgrading. If an immediate update is not possible, review the service-impacting hardening in KB000129466. Assess prior exposure, preserve suspicious evidence and coordinate incident response without delaying patching. Updating alone does not remove an existing compromise.\n\n🔗 *Sources*\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+            "website": "Title: Mitel updates remediation for exploited MiCollab and MiVB SVI flaws\nSeverity Level: Critical\nReference No.: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\nDate: 2026-12-17\nCVSS: See references for individual scores\nThreat Type: Material Update\nTLP: CLEAR\nCVE: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\nOverview: Mitel’s revised advisory confirms active exploitation of the eight listed CVEs and identifies fixes and hardening. The evidence does not establish exploitation of other CVEs in the advisory.\n\nAffected Technologies: MiCollab / MiVB SVI\n\nTimeline:\n- 2026-12-17: Vendor security advisory, revision or rollout.\n\nMitigation and Immediate Actions:\nInstall MiCollab 10.3 HF1 (10.3.0.105) or later. For MiVB SVI use the current fix specified in the vendor’s affected-products table for your installed branch; the advisory’s general text and table list different SVI branch numbers. Confirm the installed build after upgrading. If an immediate update is not possible, review the service-impacting hardening in KB000129466. Assess prior exposure, preserve suspicious evidence and coordinate incident response without delaying patching. Updating alone does not remove an existing compromise.\n\nReferences:\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925"
+          },
+          "translations": {
+            "ar": {
+              "title": "Mitel تحدّث معالجة ثغرات مستغلّة في MiCollab وMiVB SVI",
+              "type": "تحديث جوهري",
+              "summary": "تؤكد نشرة Mitel المحدّثة استغلال الثغرات الثماني المدرجة وتحدد الإصلاحات وإجراءات التحصين. ولا يثبت الدليل استغلال بقية ثغرات النشرة.",
+              "recommended_action": "ثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.",
+              "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
+              "evidence": {
+                "exploitability_evidence": "تؤكد Mitel استغلال الثغرات الواردة في هذا الحدث."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث جوهري\n\n*المنتج:* MiCollab / MiVB SVI\n*الخطورة:* حرجة\n*CVE:* CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\n📅 *التسلسل الزمني*\n- 2026-12-17: نشر المورّد نشرة أمنية أو تحديثاً لها أو بدأ طرح الإصلاح.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nتؤكد نشرة Mitel المحدّثة استغلال الثغرات الثماني المدرجة وتحدد الإصلاحات وإجراءات التحصين. ولا يثبت الدليل استغلال بقية ثغرات النشرة.\n\n✅ *الإجراء المطلوب*\nثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.\n\n🔗 *المصادر*\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+                "website": "العنوان: Mitel تحدّث معالجة ثغرات مستغلّة في MiCollab وMiVB SVI\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\nالتاريخ: 2026-12-17\nCVSS: راجع المراجع للاطلاع على الدرجات الفردية\nنوع التهديد: تحديث جوهري\nTLP: CLEAR\nCVE: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\nنظرة عامة: تؤكد نشرة Mitel المحدّثة استغلال الثغرات الثماني المدرجة وتحدد الإصلاحات وإجراءات التحصين. ولا يثبت الدليل استغلال بقية ثغرات النشرة.\n\nالتقنيات المتأثرة: MiCollab / MiVB SVI\n\nالتسلسل الزمني:\n- 2026-12-17: نشر المورّد نشرة أمنية أو تحديثاً لها أو بدأ طرح الإصلاح.\n\nالتخفيف والإجراءات الفورية:\nثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.\n\nالمراجع:\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925"
+              }
+            }
+          }
+        },
+        {
+          "id": "evt-live-mitel-kev-eight-cves-2026-12-18",
+          "title": "CISA adds eight Mitel vulnerabilities to KEV",
+          "type": "CISA KEV Addition",
+          "summary": "The catalog adds eight CVEs covered by Mitel’s revised advisory. Product scope and forensic requirements vary by CVE. Catalog inclusion is a separate development from the prior vendor exploitation update.",
+          "recommended_action": "Install MiCollab 10.3 HF1 (10.3.0.105) or later. For MiVB SVI use the current fix specified in the vendor’s affected-products table for your installed branch; the advisory’s general text and table list different SVI branch numbers. Confirm the installed build after upgrading. If an immediate update is not possible, review the service-impacting hardening in KB000129466. Assess prior exposure, preserve suspicious evidence and coordinate incident response without delaying patching. Updating alone does not remove an existing compromise.",
+          "relevant_audience": "Organizations: administrators of affected deployments and incident responders.",
+          "reported_at": "2026-12-19T01:25:29.387Z",
+          "source_date": "2026-12-18",
+          "product": "MiCollab / MiVB SVI",
+          "severity": "Critical",
+          "cvss": null,
+          "cves": [
+            "CVE-2026-146888",
+            "CVE-2026-146879",
+            "CVE-2026-146868",
+            "CVE-2026-146859",
+            "CVE-2026-146857",
+            "CVE-2026-155117",
+            "CVE-2026-155111",
+            "CVE-2026-155112"
+          ],
+          "affected_technologies": [
+            "MiCollab / MiVB SVI"
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+            "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "https://digital.nhs.uk/cyber-alerts/2026/cc-4925"
+          ],
+          "timeline": [
+            "2026-12-18: CISA KEV addition; U.S. federal due date: 2026-12-21 (3 days).",
+            "Catalog forensic triage marked Yes for: CVE-2026-146888, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112."
+          ],
+          "display_identity": {
+            "product": "MiCollab / MiVB SVI",
+            "company": {
+              "name": "Mitel",
+              "domain": "mitel.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Mitel",
+            "product": "MiCollab / MiVB SVI",
+            "exploitability_status": "confirmed_exploitation",
+            "exploitability_evidence": "Official KEV catalog version 2026.12.18 lists CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112.",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-146888",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2026-12-21",
+              "current_due_date": "2026-12-21",
+              "due_date": "2026-12-21",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            },
+            {
+              "cve": "CVE-2026-146879",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2026-12-21",
+              "current_due_date": "2026-12-21",
+              "due_date": "2026-12-21",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": false,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            },
+            {
+              "cve": "CVE-2026-146868",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2026-12-21",
+              "current_due_date": "2026-12-21",
+              "due_date": "2026-12-21",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            },
+            {
+              "cve": "CVE-2026-146859",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2026-12-21",
+              "current_due_date": "2026-12-21",
+              "due_date": "2026-12-21",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            },
+            {
+              "cve": "CVE-2026-146857",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2026-12-21",
+              "current_due_date": "2026-12-21",
+              "due_date": "2026-12-21",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            },
+            {
+              "cve": "CVE-2026-155117",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2026-12-21",
+              "current_due_date": "2026-12-21",
+              "due_date": "2026-12-21",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            },
+            {
+              "cve": "CVE-2026-155111",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2026-12-21",
+              "current_due_date": "2026-12-21",
+              "due_date": "2026-12-21",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            },
+            {
+              "cve": "CVE-2026-155112",
+              "status": "listed",
+              "date_added": "2026-12-18",
+              "original_due_date": "2026-12-21",
+              "current_due_date": "2026-12-21",
+              "due_date": "2026-12-21",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-19T01:25:29.387Z"
+            }
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+              "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+              "https://digital.nhs.uk/cyber-alerts/2026/cc-4925"
+            ],
+            "checked_at": "2026-12-19T01:25:29.387Z",
+            "reason": "No targeted sector established by the verified evidence."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* MiCollab / MiVB SVI\n*Severity:* Critical\n*CVE:* CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\n📅 *Timeline*\n- 2026-12-18: CISA KEV addition; U.S. federal due date: 2026-12-21 (3 days).\n- Catalog forensic triage marked Yes for: CVE-2026-146888, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112.\n\n🎯 *Relevant audience:* Organizations: administrators of affected deployments and incident responders.\n\n📝 *Summary*\nThe catalog adds eight CVEs covered by Mitel’s revised advisory. Product scope and forensic requirements vary by CVE. Catalog inclusion is a separate development from the prior vendor exploitation update.\n\n✅ *Required action*\nInstall MiCollab 10.3 HF1 (10.3.0.105) or later. For MiVB SVI use the current fix specified in the vendor’s affected-products table for your installed branch; the advisory’s general text and table list different SVI branch numbers. Confirm the installed build after upgrading. If an immediate update is not possible, review the service-impacting hardening in KB000129466. Assess prior exposure, preserve suspicious evidence and coordinate incident response without delaying patching. Updating alone does not remove an existing compromise.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+            "website": "Title: CISA adds eight Mitel vulnerabilities to KEV\nSeverity Level: Critical\nReference No.: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\nDate: 2026-12-18\nCVSS: See references for individual scores\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\nOverview: The catalog adds eight CVEs covered by Mitel’s revised advisory. Product scope and forensic requirements vary by CVE. Catalog inclusion is a separate development from the prior vendor exploitation update.\n\nAffected Technologies: MiCollab / MiVB SVI\n\nTimeline:\n- 2026-12-18: CISA KEV addition; U.S. federal due date: 2026-12-21 (3 days).\n- Catalog forensic triage marked Yes for: CVE-2026-146888, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112.\n\nMitigation and Immediate Actions:\nInstall MiCollab 10.3 HF1 (10.3.0.105) or later. For MiVB SVI use the current fix specified in the vendor’s affected-products table for your installed branch; the advisory’s general text and table list different SVI branch numbers. Confirm the installed build after upgrading. If an immediate update is not possible, review the service-impacting hardening in KB000129466. Assess prior exposure, preserve suspicious evidence and coordinate incident response without delaying patching. Updating alone does not remove an existing compromise.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تدرج ثماني ثغرات من Mitel ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "summary": "تضيف القائمة ثماني ثغرات تشملها نشرة Mitel المحدّثة. ويختلف نطاق المنتجات ومتطلبات الفحص الجنائي بحسب الثغرة. والإدراج تطوّر مستقل عن تحديث المورّد السابق بشأن الاستغلال.",
+              "recommended_action": "ثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.",
+              "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
+              "evidence": {
+                "exploitability_evidence": "تدرج النسخة الرسمية 2026.12.18 من KEV الثغرات: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* MiCollab / MiVB SVI\n*الخطورة:* حرجة\n*CVE:* CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\n📅 *التسلسل الزمني*\n- 2026-12-18: إدراج في CISA KEV؛ الموعد الفدرالي الأمريكي: 2026-12-21 (3 أيام).\n- حددت القائمة الفحص الجنائي الرقمي للثغرات: CVE-2026-146888, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nتضيف القائمة ثماني ثغرات تشملها نشرة Mitel المحدّثة. ويختلف نطاق المنتجات ومتطلبات الفحص الجنائي بحسب الثغرة. والإدراج تطوّر مستقل عن تحديث المورّد السابق بشأن الاستغلال.\n\n✅ *الإجراء المطلوب*\nثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+                "website": "العنوان: CISA تدرج ثماني ثغرات من Mitel ضمن KEV\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\nالتاريخ: 2026-12-18\nCVSS: راجع المراجع للاطلاع على الدرجات الفردية\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\nنظرة عامة: تضيف القائمة ثماني ثغرات تشملها نشرة Mitel المحدّثة. ويختلف نطاق المنتجات ومتطلبات الفحص الجنائي بحسب الثغرة. والإدراج تطوّر مستقل عن تحديث المورّد السابق بشأن الاستغلال.\n\nالتقنيات المتأثرة: MiCollab / MiVB SVI\n\nالتسلسل الزمني:\n- 2026-12-18: إدراج في CISA KEV؛ الموعد الفدرالي الأمريكي: 2026-12-21 (3 أيام).\n- حددت القائمة الفحص الجنائي الرقمي للثغرات: CVE-2026-146888, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112.\n\nالتخفيف والإجراءات الفورية:\nثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925"
+              }
+            }
+          }
         }
       ],
       "vendors": [
@@ -33660,12 +34554,146 @@
         ]
       },
       "display_identity": {
-        "affected_organizations": [],
+        "product": "MiCollab / MiVB SVI",
         "company": {
           "name": "Mitel",
           "domain": "mitel.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Mitel",
+        "product": "MiCollab / MiVB SVI",
+        "exploitability_status": "confirmed_exploitation",
+        "exploitability_evidence": "Official KEV catalog version 2026.12.18 lists CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112.",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "kev": [
+        {
+          "cve": "CVE-2026-146888",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2026-12-21",
+          "current_due_date": "2026-12-21",
+          "due_date": "2026-12-21",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        },
+        {
+          "cve": "CVE-2026-146879",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2026-12-21",
+          "current_due_date": "2026-12-21",
+          "due_date": "2026-12-21",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": false,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        },
+        {
+          "cve": "CVE-2026-146868",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2026-12-21",
+          "current_due_date": "2026-12-21",
+          "due_date": "2026-12-21",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        },
+        {
+          "cve": "CVE-2026-146859",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2026-12-21",
+          "current_due_date": "2026-12-21",
+          "due_date": "2026-12-21",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        },
+        {
+          "cve": "CVE-2026-146857",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2026-12-21",
+          "current_due_date": "2026-12-21",
+          "due_date": "2026-12-21",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        },
+        {
+          "cve": "CVE-2026-155117",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2026-12-21",
+          "current_due_date": "2026-12-21",
+          "due_date": "2026-12-21",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        },
+        {
+          "cve": "CVE-2026-155111",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2026-12-21",
+          "current_due_date": "2026-12-21",
+          "due_date": "2026-12-21",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
+        },
+        {
+          "cve": "CVE-2026-155112",
+          "status": "listed",
+          "date_added": "2026-12-18",
+          "original_due_date": "2026-12-21",
+          "current_due_date": "2026-12-21",
+          "due_date": "2026-12-21",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-19T01:25:29.387Z"
         }
-      }
+      ]
     },
     {
       "id": "news-yr3h7a",
@@ -84174,21 +85202,21 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-18T16:34:10.918Z"
+    "last_verified_event_at": "2026-12-19T01:25:29.387Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-18T16:34:10.918Z",
+    "checked_at": "2026-12-19T01:25:29.387Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
       "planned": 29,
       "checked": 1,
-      "unavailable": 26,
-      "unchecked": 2
+      "unavailable": null,
+      "unchecked": null
     },
     "threats": {
-      "detected": 1,
-      "saved": 1
+      "detected": 0,
+      "saved": 0
     },
     "kev": {
       "detected": 0,
@@ -84208,65 +85236,65 @@
       "national_advisories": {
         "planned": 4,
         "checked": 0,
-        "unavailable": 4,
-        "unchecked": 0,
+        "unavailable": null,
+        "unchecked": null,
         "status": "partial",
         "consecutive_failures": null
       },
       "vendors": {
         "planned": 8,
         "checked": 0,
-        "unavailable": 6,
-        "unchecked": 2,
+        "unavailable": null,
+        "unchecked": null,
         "status": "partial",
         "consecutive_failures": null
       },
       "threat_intelligence": {
         "planned": 3,
         "checked": 0,
-        "unavailable": 3,
-        "unchecked": 0,
+        "unavailable": null,
+        "unchecked": null,
         "status": "partial",
         "consecutive_failures": null
       },
       "security_news": {
         "planned": 3,
         "checked": 0,
-        "unavailable": 3,
-        "unchecked": 0,
+        "unavailable": null,
+        "unchecked": null,
         "status": "partial",
         "consecutive_failures": null
       },
       "ransomware_breaches": {
         "planned": 2,
         "checked": 0,
-        "unavailable": 2,
-        "unchecked": 0,
+        "unavailable": null,
+        "unchecked": null,
         "status": "partial",
         "consecutive_failures": null
       },
       "consumer": {
         "planned": 7,
         "checked": 0,
-        "unavailable": 7,
-        "unchecked": 0,
+        "unavailable": null,
+        "unchecked": null,
         "status": "partial",
         "consecutive_failures": null
       },
       "social_trends": {
         "planned": 1,
         "checked": 0,
-        "unavailable": 1,
-        "unchecked": 0,
+        "unavailable": null,
+        "unchecked": null,
         "status": "partial",
         "consecutive_failures": null
       }
     },
     "coverage_pct": 3.4,
     "consecutive_failures": null,
-    "newly_archived": 1,
-    "recovered_records": 1,
-    "delayed_alerts": 0,
+    "newly_archived": 7,
+    "recovered_records": 7,
+    "delayed_alerts": null,
     "oldest_pending_at": null,
     "pending_over_24h": 0,
     "pending_reasons": {
@@ -84276,14 +85304,14 @@
       "other": 0
     },
     "synchronization": {
-      "expected": 1,
-      "present": 1,
+      "expected": 7,
+      "present": 7,
       "pct": 100
     },
     "completeness": {
-      "events": 16,
-      "chat": 16,
-      "website": 16,
+      "events": 14,
+      "chat": 14,
+      "website": 14,
       "complete": null,
       "pct": null
     },
@@ -84298,265 +85326,6 @@
       "formats_repaired": 0
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-17T16:34:36.267Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": 28,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 51,
-          "chat": 51,
-          "website": 51,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T17:34:36.229Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": 28,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 51,
-          "chat": 51,
-          "website": 51,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T18:33:57.515Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": 28,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 52,
-          "chat": 52,
-          "website": 52,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T19:33:22.717Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": 28,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 2,
-          "saved": 2
-        },
-        "kev": {
-          "detected": 2,
-          "saved": 2
-        },
-        "newly_archived": 2,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 2,
-          "present": 2,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 32,
-          "chat": 32,
-          "website": 32,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T20:34:39.626Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": 28,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 3,
-          "saved": 3
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 3,
-        "recovered_records": 0,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 3,
-          "present": 3,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 32,
-          "chat": 32,
-          "website": 32,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T22:34:00.623Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": 28,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 28,
-          "chat": 28,
-          "website": 28,
-          "complete": null,
-          "pct": null
-        }
-      },
-      {
-        "checked_at": "2026-12-17T23:32:53.556Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": 28,
-          "unchecked": 0
-        },
-        "threats": {
-          "detected": 1,
-          "saved": 1
-        },
-        "kev": {
-          "detected": 1,
-          "saved": 1
-        },
-        "newly_archived": 1,
-        "recovered_records": 0,
-        "delayed_alerts": 0,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 1,
-          "present": 1,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 24,
-          "chat": 24,
-          "website": 24,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-18T08:34:34.371Z",
         "coverage_status": "partial",
@@ -84813,6 +85582,128 @@
           "website": 18,
           "complete": null,
           "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-18T16:34:10.918Z",
+        "last_successful_check_at": null,
+        "coverage_status": "partial",
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": 26,
+          "unchecked": 2
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "pending_records": 0,
+        "health_version": 2,
+        "source_groups": {
+          "kev": {
+            "planned": 1,
+            "checked": 1,
+            "unavailable": 0,
+            "unchecked": 0,
+            "status": "complete",
+            "consecutive_failures": 0
+          },
+          "national_advisories": {
+            "planned": 4,
+            "checked": 0,
+            "unavailable": 4,
+            "unchecked": 0,
+            "status": "partial",
+            "consecutive_failures": null
+          },
+          "vendors": {
+            "planned": 8,
+            "checked": 0,
+            "unavailable": 6,
+            "unchecked": 2,
+            "status": "partial",
+            "consecutive_failures": null
+          },
+          "threat_intelligence": {
+            "planned": 3,
+            "checked": 0,
+            "unavailable": 3,
+            "unchecked": 0,
+            "status": "partial",
+            "consecutive_failures": null
+          },
+          "security_news": {
+            "planned": 3,
+            "checked": 0,
+            "unavailable": 3,
+            "unchecked": 0,
+            "status": "partial",
+            "consecutive_failures": null
+          },
+          "ransomware_breaches": {
+            "planned": 2,
+            "checked": 0,
+            "unavailable": 2,
+            "unchecked": 0,
+            "status": "partial",
+            "consecutive_failures": null
+          },
+          "consumer": {
+            "planned": 7,
+            "checked": 0,
+            "unavailable": 7,
+            "unchecked": 0,
+            "status": "partial",
+            "consecutive_failures": null
+          },
+          "social_trends": {
+            "planned": 1,
+            "checked": 0,
+            "unavailable": 1,
+            "unchecked": 0,
+            "status": "partial",
+            "consecutive_failures": null
+          }
+        },
+        "coverage_pct": 3.4,
+        "consecutive_failures": null,
+        "newly_archived": 1,
+        "recovered_records": 1,
+        "delayed_alerts": 0,
+        "oldest_pending_at": null,
+        "pending_over_24h": 0,
+        "pending_reasons": {
+          "evidence": 0,
+          "identity": 0,
+          "sync": 0,
+          "other": 0
+        },
+        "synchronization": {
+          "expected": 1,
+          "present": 1,
+          "pct": 100
+        },
+        "completeness": {
+          "events": 16,
+          "chat": 16,
+          "website": 16,
+          "complete": null,
+          "pct": null
+        },
+        "daily_review": {
+          "status": "partial",
+          "window_start": "2026-12-15T00:33:28.282Z",
+          "window_end": "2026-12-17T00:33:28.282Z",
+          "last_completed_at": null,
+          "missed_found": 3,
+          "missed_saved": 3,
+          "kev_missing": 0,
+          "formats_repaired": 0
         }
       }
     ]
