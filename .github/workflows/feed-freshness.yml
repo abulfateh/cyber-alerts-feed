@@ -23,12 +23,14 @@ jobs:
     timeout-minutes: 5
     steps:
       # Check current main even when the scheduled job is queued.
-      - name: Read only alerts.json from main
+      - name: Read only alerts.json and health.json from main
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: main
           persist-credentials: false
-          sparse-checkout: /alerts.json
+          sparse-checkout: |
+            /alerts.json
+            /health.json
           sparse-checkout-cone-mode: false
       - name: Fail if the report is invalid or over two hours old
         shell: bash
@@ -60,7 +62,13 @@ jobs:
           if __name__ == "__main__":
               now = datetime.now(timezone.utc)
               try:
-                  stamp = read_stamp(Path("alerts.json").read_bytes())
+                  stamps = [read_stamp(Path("alerts.json").read_bytes())]
+                  if Path("health.json").is_file():
+                      try:
+                          stamps.append(read_stamp(Path("health.json").read_bytes()))
+                      except (KeyError, ValueError, TypeError):
+                          print("::warning title=health.json unreadable::Using alerts.json only.")
+                  stamp = max(stamps)
                   state, note = check(stamp, now)
                   local = stamp.astimezone(timezone(timedelta(hours=3)))
                   last = local.strftime("%Y-%m-%d %H:%M:%S") + " Bahrain"
