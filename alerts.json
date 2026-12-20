@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-20T17:57:09.136Z",
+    "last_included_at": "2026-12-20T18:59:30.285Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -4134,14 +4134,14 @@
     {
       "id": "cve-2026-142383",
       "type": "vulnerability",
-      "title": "FortiWeb 7.4.13 remains vulnerable to unauthorized administration",
+      "title": "Fortinet confirms FortiWeb exploitation and publishes additional mitigation guidance",
       "product": "FortiWeb",
       "cves": [
         "CVE-2026-142383"
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-15T02:34:55.168Z",
-      "updated_at": "2026-12-16T19:33:15.316Z",
+      "updated_at": "2026-12-20T18:59:30.285Z",
       "vendor": "Fortinet",
       "exploitability_status": "confirmed_in_the_wild",
       "public_exploit_status": "unknown",
@@ -4443,13 +4443,92 @@
               "verified_at": "2026-12-16T19:33:15.316Z"
             }
           ]
+        },
+        {
+          "id": "evt-live-cve-2026-142383-fortiweb-vendor-known-exploited-2026-12-18",
+          "type": "Exploitation Update",
+          "title": "Fortinet confirms FortiWeb exploitation and publishes additional mitigation guidance",
+          "reported_at": "2026-12-20T18:59:30.285Z",
+          "source_date": "2026-12-18",
+          "product": "FortiWeb",
+          "severity": "Critical",
+          "cvss": 9.8,
+          "cves": [
+            "CVE-2026-142383"
+          ],
+          "summary": "Fortinet revised advisory FG-IR-26-280 on 18 December to confirm known exploitation of CVE-2026-142383. It now provides indicators for investigation and specific temporary mitigation. This is an official vendor update to the previously reported exploitation and KEV inclusion; the scale of compromise is not established.",
+          "recommended_action": "1. Upgrade FortiWeb to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 or later in the affected branch; confirm the running version.\n2. Until upgrade, follow Fortinet's guidance to disable HTTP/HTTPS on internet-facing interfaces. Restrict administrative access to trusted networks.\n3. Review prior exposure and logs for unusual administrative activity using the indicators in Fortinet's advisory. Patching does not rule out prior compromise. Preserve evidence and coordinate containment if suspicious activity is found.",
+          "relevant_audience": "Organizations; FortiWeb administrators and incident response teams",
+          "affected_technologies": [
+            "FortiWeb 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.13, and 7.2.12"
+          ],
+          "timeline": [
+            "Original disclosure: 9 December 2026",
+            "Vendor confirmation: 18 December 2026 (date only)",
+            "Report recorded: 20 December 2026, 18:59 UTC"
+          ],
+          "sources": [
+            "https://fortiguard.fortinet.com/psirt/FG-IR-26-280"
+          ],
+          "assessment": {
+            "vendor": "Fortinet",
+            "product": "FortiWeb",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://fortiguard.fortinet.com/psirt/FG-IR-26-280"
+              ],
+              "notes": "Revision dated 18 December adds Known Exploited Yes and investigation indicators; compromise scale not established."
+            },
+            "public_exploit_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "social_trend": "unknown"
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://fortiguard.fortinet.com/psirt/FG-IR-26-280"
+            ],
+            "checked_at": "2026-12-20T18:59:30.285Z",
+            "reason": "Vendor exploitation confirmation does not establish targeted sectors."
+          },
+          "display_identity": {
+            "affected_organizations": [],
+            "product": "FortiWeb",
+            "company": {
+              "name": "Fortinet",
+              "domain": "fortinet.com"
+            }
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal update: 18 December 2026; still relevant for affected deployments. Vendor revision dated 18 December; identified during extended source recovery. Exact revision time not published.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Exploitation Update\n\n*Product:* Fortinet FortiWeb\n*Severity:* Critical (Fortinet)\n*CVSS:* 9.8\n*CVE:* CVE-2026-142383\n*Affected versions:* FortiWeb 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.13, and 7.2.12\n\n📅 *Timeline*\n- Original disclosure: 9 December 2026\n- Vendor confirmation: 18 December 2026 (date only)\n- Report recorded: 20 December 2026, 18:59 UTC\n\n🎯 *Relevant audience:* Organizations; FortiWeb administrators and incident response teams\n\n📝 *Summary*\nFortinet revised advisory FG-IR-26-280 on 18 December to confirm known exploitation of CVE-2026-142383. It now provides indicators for investigation and specific temporary mitigation. This is an official vendor update to the previously reported exploitation and KEV inclusion; the scale of compromise is not established.\n\n✅ *Required action*\n1. Upgrade FortiWeb to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 or later in the affected branch; confirm the running version.\n2. Until upgrade, follow Fortinet's guidance to disable HTTP/HTTPS on internet-facing interfaces. Restrict administrative access to trusted networks.\n3. Review prior exposure and logs for unusual administrative activity using the indicators in Fortinet's advisory. Patching does not rule out prior compromise. Preserve evidence and coordinate containment if suspicious activity is found.\n\n🔗 *Sources*\nFortinet PSIRT advisory FG-IR-26-280:\nhttps://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+            "website": "Title: Fortinet confirms FortiWeb exploitation and publishes additional mitigation guidance\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Exploitation Update\nTLP: CLEAR\nCVE: CVE-2026-142383\n\nOverview: Fortinet revised advisory FG-IR-26-280 on 18 December to confirm known exploitation of CVE-2026-142383. It now provides indicators for investigation and specific temporary mitigation. This is an official vendor update to the previously reported exploitation and KEV inclusion; the scale of compromise is not established. Original disclosure: 9 December 2026; vendor update: 18 December 2026 (date only).\n\nAffected Technologies: FortiWeb 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.13, and 7.2.12\n\nMitigation and Immediate Actions:\n1. Upgrade FortiWeb to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 or later in the affected branch; confirm the running version.\n2. Until upgrade, follow Fortinet's guidance to disable HTTP/HTTPS on internet-facing interfaces. Restrict administrative access to trusted networks.\n3. Review prior exposure and logs for unusual administrative activity using the indicators in Fortinet's advisory. Patching does not rule out prior compromise. Preserve evidence and coordinate containment if suspicious activity is found.\n\nReferences:\nFortinet PSIRT advisory FG-IR-26-280:\nhttps://fortiguard.fortinet.com/psirt/FG-IR-26-280"
+          },
+          "translations": {
+            "ar": {
+              "title": "تؤكد Fortinet استغلال ثغرة FortiWeb وتنشر إرشادات تخفيف إضافية",
+              "type": "تحديث بشأن استغلال ثغرة",
+              "summary": "حدّثت Fortinet التنبيه FG-IR-26-280 في 18 ديسمبر لتأكيد الاستغلال المعروف للثغرة CVE-2026-142383. ويتضمن الآن مؤشرات للتحقيق وتدابير تخفيف مؤقتة محددة. ويُعد ذلك تحديثاً رسمياً من الشركة للاستغلال والإدراج في قائمة KEV اللذين سبق الإبلاغ عنهما؛ ولم يُثبت نطاق الاختراق.",
+              "recommended_action": "1. حدّث FortiWeb إلى 8.0.6 أو 7.6.10 أو 7.4.14 أو 7.2.13 أو إصدار أحدث ضمن الفرع المتأثر، وتحقق من الإصدار الفعلي.\n2. إلى حين التحديث، اتبع إرشادات Fortinet لتعطيل HTTP/HTTPS على الواجهات المتصلة بالإنترنت. واقصر الوصول الإداري على الشبكات الموثوقة.\n3. راجع التعرض السابق والسجلات للكشف عن النشاط الإداري غير المعتاد باستخدام المؤشرات الواردة في تنبيه Fortinet. لا يستبعد التحديث حدوث اختراق سابق. احفظ الأدلة ونسّق الاحتواء إذا رُصد نشاط مشبوه.",
+              "relevant_audience": "المؤسسات؛ مسؤولو FortiWeb وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nالتحديث الأصلي: 18 ديسمبر 2026؛ لا يزال ذا صلة بالبيئات المتأثرة. رُصد التحديث أثناء استكمال فحص المصادر؛ لم يُنشر توقيت محدد للمراجعة.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث بشأن استغلال ثغرة\n\n*المنتج:* Fortinet FortiWeb\n*الخطورة:* حرجة (Fortinet)\n*CVSS:* 9.8\n*CVE:* CVE-2026-142383\n*الإصدارات المتأثرة:* FortiWeb 8.0.2–8.0.5، 7.6.5–7.6.9، 7.4.10–7.4.13، و7.2.12\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 9 ديسمبر 2026\n- تأكيد الشركة: 18 ديسمبر 2026 (التاريخ فقط)\n- تسجيل التقرير: 20 ديسمبر 2026، 18:59 UTC\n\n🎯 *الفئة المعنية:* المؤسسات؛ مسؤولو FortiWeb وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nحدّثت Fortinet التنبيه FG-IR-26-280 في 18 ديسمبر لتأكيد الاستغلال المعروف للثغرة CVE-2026-142383. ويتضمن الآن مؤشرات للتحقيق وتدابير تخفيف مؤقتة محددة. ويُعد ذلك تحديثاً رسمياً من الشركة للاستغلال والإدراج في قائمة KEV اللذين سبق الإبلاغ عنهما؛ ولم يُثبت نطاق الاختراق.\n\n✅ *الإجراء المطلوب*\n1. حدّث FortiWeb إلى 8.0.6 أو 7.6.10 أو 7.4.14 أو 7.2.13 أو إصدار أحدث ضمن الفرع المتأثر، وتحقق من الإصدار الفعلي.\n2. إلى حين التحديث، اتبع إرشادات Fortinet لتعطيل HTTP/HTTPS على الواجهات المتصلة بالإنترنت. واقصر الوصول الإداري على الشبكات الموثوقة.\n3. راجع التعرض السابق والسجلات للكشف عن النشاط الإداري غير المعتاد باستخدام المؤشرات الواردة في تنبيه Fortinet. لا يستبعد التحديث حدوث اختراق سابق. احفظ الأدلة ونسّق الاحتواء إذا رُصد نشاط مشبوه.\n\n🔗 *المصادر*\nتنبيه Fortinet PSIRT FG-IR-26-280:\nhttps://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+                "website": "العنوان: تؤكد Fortinet استغلال ثغرة FortiWeb وتنشر إرشادات تخفيف إضافية\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التعيين\nالتاريخ: بانتظار الموافقة على النشر\nCVSS: 9.8\nنوع التهديد: تحديث بشأن استغلال ثغرة\nTLP: CLEAR\nCVE: CVE-2026-142383\n\nنظرة عامة: حدّثت Fortinet التنبيه FG-IR-26-280 في 18 ديسمبر لتأكيد الاستغلال المعروف للثغرة CVE-2026-142383. ويتضمن الآن مؤشرات للتحقيق وتدابير تخفيف مؤقتة محددة. ويُعد ذلك تحديثاً رسمياً من الشركة للاستغلال والإدراج في قائمة KEV اللذين سبق الإبلاغ عنهما؛ ولم يُثبت نطاق الاختراق. الإفصاح الأصلي: 9 ديسمبر 2026؛ تحديث الشركة: 18 ديسمبر 2026 (التاريخ فقط).\n\nالتقنيات المتأثرة: FortiWeb 8.0.2–8.0.5، 7.6.5–7.6.9، 7.4.10–7.4.13، و7.2.12\n\nالتخفيف والإجراءات الفورية:\n1. حدّث FortiWeb إلى 8.0.6 أو 7.6.10 أو 7.4.14 أو 7.2.13 أو إصدار أحدث ضمن الفرع المتأثر، وتحقق من الإصدار الفعلي.\n2. إلى حين التحديث، اتبع إرشادات Fortinet لتعطيل HTTP/HTTPS على الواجهات المتصلة بالإنترنت. واقصر الوصول الإداري على الشبكات الموثوقة.\n3. راجع التعرض السابق والسجلات للكشف عن النشاط الإداري غير المعتاد باستخدام المؤشرات الواردة في تنبيه Fortinet. لا يستبعد التحديث حدوث اختراق سابق. احفظ الأدلة ونسّق الاحتواء إذا رُصد نشاط مشبوه.\n\nالمراجع:\nتنبيه Fortinet PSIRT FG-IR-26-280:\nhttps://fortiguard.fortinet.com/psirt/FG-IR-26-280"
+              },
+              "evidence": {
+                "exploitability_evidence": "أضافت Fortinet تأكيد الاستغلال المعروف إلى التنبيه بتاريخ 18 ديسمبر؛ لم يثبت نطاق الاختراق."
+              }
+            }
+          }
         }
       ],
       "exploitability_evidence": {
         "sources": [
-          "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+          "https://fortiguard.fortinet.com/psirt/FG-IR-26-280"
         ],
-        "notes": "Directly attributed researcher evidence documents hostile unauthorized administrator access in a monitored environment; production compromise scale is not established."
+        "notes": "Revision dated 18 December adds Known Exploited Yes and investigation indicators; compromise scale not established."
       }
     },
     {
