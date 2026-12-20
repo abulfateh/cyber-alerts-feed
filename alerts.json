@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-20T18:59:30.285Z",
+    "last_included_at": "2026-12-20T20:55:14.301Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -3057,7 +3057,7 @@
     {
       "id": "cve-group-live-trellix-hx-console-2026-12-15",
       "type": "vulnerability",
-      "title": "Trellix HX Console hotfix addresses critical vulnerabilities",
+      "title": "Trellix HX: vendor confirms exploitation and issues critical HX-DMZ remediation",
       "product": "Trellix HX Console",
       "cves": [
         "CVE-2026-13403",
@@ -3066,7 +3066,7 @@
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-16T02:34:08.187Z",
-      "updated_at": "2026-12-16T02:34:08.187Z",
+      "updated_at": "2026-12-20T20:55:14.301Z",
       "display_identity": {
         "affected_organizations": [],
         "product": "Trellix HX Console",
@@ -3143,8 +3143,119 @@
               "reviewed_at": "2026-12-16T02:34:08.187Z"
             }
           }
+        },
+        {
+          "id": "evt-live-trellix-hx-vendor-dmz-remediation-2026-12-16",
+          "type": "Remediation Update",
+          "title": "Trellix HX: vendor confirms exploitation and issues critical HX-DMZ remediation",
+          "reported_at": "2026-12-20T20:55:14.301Z",
+          "source_published_at": "2026-12-17T00:35:00Z",
+          "source_date": "2026-12-16",
+          "product": "Trellix HX Console",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-13403",
+            "CVE-2026-107105",
+            "CVE-2026-107101"
+          ],
+          "summary": "Trellix's 16 December advisory revision confirms that a vulnerability affecting its HX appliances was exploited in a small number of customer environments. Its updated guidance includes additional security content and a critical HX-DMZ hotfix. The vendor lists CVE-2026-13403, CVE-2026-107105 and CVE-2026-107101; it does not attribute observed exploitation to each CVE separately. Internet-exposed HX controllers face higher risk, but Trellix recommends updating all HX appliances.",
+          "recommended_action": "1. For HX-DMZ 10.0.4 or 10.0.5, disconnect from the network immediately and apply HX-DMZ Hotfix 1; verify Security Content 999.110 (999.210 for Managed Defense) or higher.\n2. For HX Primary, verify Security Content 999.108/999.208 or higher for 10.0.1, 10.0.2, 10.0.4, 10.0.5 and 5.3.3; use 999.109/999.209 or higher for 5.3.0–5.3.2. Follow the vendor's version-specific table; contact Trellix if the installed version is below the requirement.\n3. Limit direct internet access to the controller and restrict management access to trusted networks. Obtain the official indicators from Trellix and investigate earlier exposure; on-appliance checks may be unreliable if compromised. Use the vendor's check or offline disk images. Trellix states that a clean hunting result is confirmed only after a reboot; the automatic hotfix itself does not require reboot. If indicators are found, coordinate response, rotate PKI keys and redeploy agents as directed.",
+          "relevant_audience": "Organizations; Trellix HX administrators, security operations and incident response teams",
+          "affected_technologies": [
+            "Trellix HX Primary and HX-DMZ appliances (version-specific requirements in the advisory)"
+          ],
+          "timeline": [
+            "Vendor confirmed exploitation: 5 December 2026",
+            "Original public post: 14 December 2026",
+            "Vendor updated guidance: 16 December 2026, 19:35 ET (17 December 00:35 UTC)",
+            "Report recorded: 2026-12-20 20:55 UTC"
+          ],
+          "sources": [
+            "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+          ],
+          "assessment": {
+            "vendor": "Trellix",
+            "product": "Trellix HX Console",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "Vendor reports exploitation on product level in small number of customer environments; no per-CVE attribution."
+            },
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "Vendor confirms agent-facing service is typically reachable on Internet-exposed deployments; strictly isolated deployments have reduced exposure. Not a claim all appliances are public."
+            },
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+            ],
+            "checked_at": "2026-12-20T20:55:14.301Z",
+            "reason": "Vendor describes a small number of customers, without targeted-sector evidence."
+          },
+          "display_identity": {
+            "affected_organizations": [],
+            "product": "Trellix HX Console",
+            "company": {
+              "name": "Trellix",
+              "domain": "trellix.com"
+            }
+          },
+          "post_patch": {
+            "status": "conditional",
+            "en": "The automatic hotfix does not require reboot. If conducting the vendor-directed prior-exploitation check, Trellix says a clean result can be confirmed only after reboot.",
+            "ar": "لا يتطلب الإصلاح التلقائي إعادة التشغيل. عند إجراء فحص الاستغلال السابق وفق توجيهات الشركة، تؤكد Trellix أن نتيجة الفحص النظيفة لا يتم تأكيدها إلا بعد إعادة التشغيل.",
+            "source": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nVendor update: 16 December 2026 (19:35 ET / 17 December 00:35 UTC). Still relevant; identified during recovery of source updates.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* Trellix HX Primary and HX-DMZ\n*Severity:* Critical (HX-DMZ hotfix)\n*CVE:* CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n*Affected component / scope:* Trellix HX Primary and HX-DMZ appliances (version-specific requirements in the advisory)\n\n📅 *Timeline*\n- Vendor confirmed exploitation: 5 December 2026\n- Original public post: 14 December 2026\n- Vendor updated guidance: 16 December 2026, 19:35 ET (17 December 00:35 UTC)\n- Report recorded: 2026-12-20 20:55 UTC\n\n🎯 *Relevant audience:* Organizations; Trellix HX administrators, security operations and incident response teams\n\n📝 *Summary*\nTrellix's 16 December advisory revision confirms that a vulnerability affecting its HX appliances was exploited in a small number of customer environments. Its updated guidance includes additional security content and a critical HX-DMZ hotfix. The vendor lists CVE-2026-13403, CVE-2026-107105 and CVE-2026-107101; it does not attribute observed exploitation to each CVE separately. Internet-exposed HX controllers face higher risk, but Trellix recommends updating all HX appliances.\n\n✅ *Required action*\n1. For HX-DMZ 10.0.4 or 10.0.5, disconnect from the network immediately and apply HX-DMZ Hotfix 1; verify Security Content 999.110 (999.210 for Managed Defense) or higher.\n2. For HX Primary, verify Security Content 999.108/999.208 or higher for 10.0.1, 10.0.2, 10.0.4, 10.0.5 and 5.3.3; use 999.109/999.209 or higher for 5.3.0–5.3.2. Follow the vendor's version-specific table; contact Trellix if the installed version is below the requirement.\n3. Limit direct internet access to the controller and restrict management access to trusted networks. Obtain the official indicators from Trellix and investigate earlier exposure; on-appliance checks may be unreliable if compromised. Use the vendor's check or offline disk images. Trellix states that a clean hunting result is confirmed only after a reboot; the automatic hotfix itself does not require reboot. If indicators are found, coordinate response, rotate PKI keys and redeploy agents as directed.\n\n🔗 *Sources*\nTrellix security update:\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+            "website": "Title: Trellix HX: vendor confirms exploitation and issues critical HX-DMZ remediation\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n\nOverview: Trellix's 16 December advisory revision confirms that a vulnerability affecting its HX appliances was exploited in a small number of customer environments. Its updated guidance includes additional security content and a critical HX-DMZ hotfix. The vendor lists CVE-2026-13403, CVE-2026-107105 and CVE-2026-107101; it does not attribute observed exploitation to each CVE separately. Internet-exposed HX controllers face higher risk, but Trellix recommends updating all HX appliances. Original post: 14 December 2026. Updated guidance: 16 December 2026, 19:35 ET (17 December 00:35 UTC).\n\nAffected Technologies: Trellix HX Primary and HX-DMZ appliances (version-specific requirements in the advisory)\n\nMitigation and Immediate Actions:\n1. For HX-DMZ 10.0.4 or 10.0.5, disconnect from the network immediately and apply HX-DMZ Hotfix 1; verify Security Content 999.110 (999.210 for Managed Defense) or higher.\n2. For HX Primary, verify Security Content 999.108/999.208 or higher for 10.0.1, 10.0.2, 10.0.4, 10.0.5 and 5.3.3; use 999.109/999.209 or higher for 5.3.0–5.3.2. Follow the vendor's version-specific table; contact Trellix if the installed version is below the requirement.\n3. Limit direct internet access to the controller and restrict management access to trusted networks. Obtain the official indicators from Trellix and investigate earlier exposure; on-appliance checks may be unreliable if compromised. Use the vendor's check or offline disk images. Trellix states that a clean hunting result is confirmed only after a reboot; the automatic hotfix itself does not require reboot. If indicators are found, coordinate response, rotate PKI keys and redeploy agents as directed.\n\nReferences:\nTrellix security update:\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Trellix HX: تأكيد الاستغلال وإصدار إصلاح حرج لأجهزة HX-DMZ",
+              "type": "تحديث المعالجة",
+              "summary": "يؤكد تحديث تنبيه Trellix في 16 ديسمبر استغلال ثغرة تؤثر في أجهزة HX لدى عدد محدود من العملاء. وتشمل الإرشادات المحدّثة محتوى أمنياً إضافياً وإصلاحاً حرجاً لأجهزة HX-DMZ. وتورد الشركة الثغرات CVE-2026-13403 وCVE-2026-107105 وCVE-2026-107101، لكنها لا تنسب الاستغلال المرصود إلى كل ثغرة على حدة. وتتعرّض وحدات التحكم HX المتاحة مباشرة عبر الإنترنت لخطر أعلى، إلا أن Trellix توصي بتحديث جميع أجهزة HX.",
+              "recommended_action": "1. بالنسبة إلى HX-DMZ 10.0.4 أو 10.0.5، افصل الأجهزة عن الشبكة فوراً وثبّت HX-DMZ Hotfix 1؛ وتحقق من Security Content 999.110 (999.210 لعملاء Managed Defense) أو أحدث.\n2. بالنسبة إلى HX Primary، تحقق من Security Content 999.108/999.208 أو أحدث للإصدارات 10.0.1 و10.0.2 و10.0.4 و10.0.5 و5.3.3؛ واستخدم 999.109/999.209 أو أحدث للإصدارات 5.3.0–5.3.2. اتبع جدول الإصدارات في تنبيه الشركة، وتواصل مع Trellix إذا كان الإصدار المثبت أدنى من المطلوب.\n3. حدّ من الوصول المباشر إلى وحدة التحكم عبر الإنترنت واقصر الإدارة على الشبكات الموثوقة. احصل على مؤشرات الاختراق الرسمية من Trellix وحقّق في التعرض السابق؛ فقد لا تكون نتائج الفحص على الجهاز المخترق موثوقة. استخدم فحص الشركة أو صور الأقراص غير المتصلة. وتوضح Trellix أن تأكيد نتيجة الفحص النظيفة لا يتم إلا بعد إعادة التشغيل؛ أما الإصلاح التلقائي نفسه فلا يتطلب إعادة التشغيل. عند العثور على مؤشرات، نسّق الاستجابة ودوّر مفاتيح PKI وأعد نشر الوكلاء وفق التوجيهات.",
+              "relevant_audience": "المؤسسات؛ مسؤولو Trellix HX وفرق العمليات الأمنية والاستجابة للحوادث",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتحديث الشركة: 16 ديسمبر 2026 (19:35 ET / 17 ديسمبر 00:35 UTC). لا يزال ذا صلة؛ رُصد أثناء استكمال مراجعة تحديثات المصادر.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث المعالجة\n\n*المنتج:* Trellix HX Primary وHX-DMZ\n*الخطورة:* حرجة (إصلاح HX-DMZ)\n*CVE:* CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n*النطاق المتأثر:* أجهزة Trellix HX Primary وHX-DMZ (متطلبات خاصة بالإصدار في التنبيه)\n\n📅 *التسلسل الزمني*\n- تأكيد الشركة للاستغلال: 5 ديسمبر 2026\n- النشر الأصلي: 14 ديسمبر 2026\n- تحديث إرشادات الشركة: 16 ديسمبر 2026، 19:35 ET (17 ديسمبر 00:35 UTC)\n- تسجيل التقرير: 2026-12-20 20:55 UTC\n\n🎯 *الفئة المعنية:* المؤسسات؛ مسؤولو Trellix HX وفرق العمليات الأمنية والاستجابة للحوادث\n\n📝 *الملخص*\nيؤكد تحديث تنبيه Trellix في 16 ديسمبر استغلال ثغرة تؤثر في أجهزة HX لدى عدد محدود من العملاء. وتشمل الإرشادات المحدّثة محتوى أمنياً إضافياً وإصلاحاً حرجاً لأجهزة HX-DMZ. وتورد الشركة الثغرات CVE-2026-13403 وCVE-2026-107105 وCVE-2026-107101، لكنها لا تنسب الاستغلال المرصود إلى كل ثغرة على حدة. وتتعرّض وحدات التحكم HX المتاحة مباشرة عبر الإنترنت لخطر أعلى، إلا أن Trellix توصي بتحديث جميع أجهزة HX.\n\n✅ *الإجراء المطلوب*\n1. بالنسبة إلى HX-DMZ 10.0.4 أو 10.0.5، افصل الأجهزة عن الشبكة فوراً وثبّت HX-DMZ Hotfix 1؛ وتحقق من Security Content 999.110 (999.210 لعملاء Managed Defense) أو أحدث.\n2. بالنسبة إلى HX Primary، تحقق من Security Content 999.108/999.208 أو أحدث للإصدارات 10.0.1 و10.0.2 و10.0.4 و10.0.5 و5.3.3؛ واستخدم 999.109/999.209 أو أحدث للإصدارات 5.3.0–5.3.2. اتبع جدول الإصدارات في تنبيه الشركة، وتواصل مع Trellix إذا كان الإصدار المثبت أدنى من المطلوب.\n3. حدّ من الوصول المباشر إلى وحدة التحكم عبر الإنترنت واقصر الإدارة على الشبكات الموثوقة. احصل على مؤشرات الاختراق الرسمية من Trellix وحقّق في التعرض السابق؛ فقد لا تكون نتائج الفحص على الجهاز المخترق موثوقة. استخدم فحص الشركة أو صور الأقراص غير المتصلة. وتوضح Trellix أن تأكيد نتيجة الفحص النظيفة لا يتم إلا بعد إعادة التشغيل؛ أما الإصلاح التلقائي نفسه فلا يتطلب إعادة التشغيل. عند العثور على مؤشرات، نسّق الاستجابة ودوّر مفاتيح PKI وأعد نشر الوكلاء وفق التوجيهات.\n\n🔗 *المصادر*\nتحديث Trellix الأمني:\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                "website": "العنوان: Trellix HX: تأكيد الاستغلال وإصدار إصلاح حرج لأجهزة HX-DMZ\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التعيين\nالتاريخ: بانتظار الموافقة على النشر\nCVSS: غير متاح\nنوع التهديد: تحديث المعالجة\nTLP: CLEAR\nCVE: CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n\nنظرة عامة: يؤكد تحديث تنبيه Trellix في 16 ديسمبر استغلال ثغرة تؤثر في أجهزة HX لدى عدد محدود من العملاء. وتشمل الإرشادات المحدّثة محتوى أمنياً إضافياً وإصلاحاً حرجاً لأجهزة HX-DMZ. وتورد الشركة الثغرات CVE-2026-13403 وCVE-2026-107105 وCVE-2026-107101، لكنها لا تنسب الاستغلال المرصود إلى كل ثغرة على حدة. وتتعرّض وحدات التحكم HX المتاحة مباشرة عبر الإنترنت لخطر أعلى، إلا أن Trellix توصي بتحديث جميع أجهزة HX. النشر الأصلي: 14 ديسمبر 2026. تحديث الإرشادات: 16 ديسمبر 2026، 19:35 ET (17 ديسمبر 00:35 UTC).\n\nالتقنيات المتأثرة: أجهزة Trellix HX Primary وHX-DMZ (متطلبات خاصة بالإصدار في التنبيه)\n\nالتخفيف والإجراءات الفورية:\n1. بالنسبة إلى HX-DMZ 10.0.4 أو 10.0.5، افصل الأجهزة عن الشبكة فوراً وثبّت HX-DMZ Hotfix 1؛ وتحقق من Security Content 999.110 (999.210 لعملاء Managed Defense) أو أحدث.\n2. بالنسبة إلى HX Primary، تحقق من Security Content 999.108/999.208 أو أحدث للإصدارات 10.0.1 و10.0.2 و10.0.4 و10.0.5 و5.3.3؛ واستخدم 999.109/999.209 أو أحدث للإصدارات 5.3.0–5.3.2. اتبع جدول الإصدارات في تنبيه الشركة، وتواصل مع Trellix إذا كان الإصدار المثبت أدنى من المطلوب.\n3. حدّ من الوصول المباشر إلى وحدة التحكم عبر الإنترنت واقصر الإدارة على الشبكات الموثوقة. احصل على مؤشرات الاختراق الرسمية من Trellix وحقّق في التعرض السابق؛ فقد لا تكون نتائج الفحص على الجهاز المخترق موثوقة. استخدم فحص الشركة أو صور الأقراص غير المتصلة. وتوضح Trellix أن تأكيد نتيجة الفحص النظيفة لا يتم إلا بعد إعادة التشغيل؛ أما الإصلاح التلقائي نفسه فلا يتطلب إعادة التشغيل. عند العثور على مؤشرات، نسّق الاستجابة ودوّر مفاتيح PKI وأعد نشر الوكلاء وفق التوجيهات.\n\nالمراجع:\nتحديث Trellix الأمني:\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              },
+              "evidence": {
+                "exploitability_evidence": "تؤكد Trellix الاستغلال لدى عدد محدود من العملاء على مستوى أجهزة HX؛ ولم تنسب الاستغلال إلى كل CVE على حدة.",
+                "typical_exposure_evidence": "توضح الشركة أن خدمة الوكلاء على وحدة التحكم HX يمكن الوصول إليها عادة عند تعريض الجهاز للإنترنت، وأن البيئات المعزولة أقل تعرضاً."
+              }
+            }
+          }
         }
-      ]
+      ],
+      "exploitability_status": "confirmed_in_the_wild",
+      "exploitability_evidence": {
+        "sources": [
+          "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+        ],
+        "notes": "Vendor reports exploitation on product level in small number of customer environments; no per-CVE attribution."
+      },
+      "typical_exposure": "usually_internet_facing",
+      "exposure_detail": "potentially_internet_facing",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+        ],
+        "notes": "Vendor confirms agent-facing service is typically reachable on Internet-exposed deployments; strictly isolated deployments have reduced exposure. Not a claim all appliances are public."
+      }
     },
     {
       "id": "news-live-mitsui-rehouse-appraisal-breach-2026-12-14",
