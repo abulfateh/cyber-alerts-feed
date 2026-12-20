@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-19T02:32:57.494Z",
+    "last_included_at": "2026-12-20T01:56:20.646Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 1900,
+    "records": 1901,
     "vulnerability": 508,
-    "news": 1392,
+    "news": 1393,
     "updates": 2116
   },
   "items": [
@@ -85524,6 +85524,78 @@
           }
         }
       ]
+    },
+    {
+      "id": "news-live-unit42-the-com-identity-extortion-2026-12",
+      "title": "Unit 42 documents identity-focused extortion across six clusters linked to The Com",
+      "type": "news",
+      "product": "Enterprise identities and cloud services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-20T01:56:20.646Z",
+      "updated_at": "2026-12-20T01:56:20.646Z",
+      "display_identity": {
+        "product": {
+          "name": "Enterprise identities and cloud services"
+        },
+        "company": null,
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-unit42-the-com-identity-extortion-2026-12-18",
+          "title": "Unit 42 documents identity-focused extortion across six clusters linked to The Com",
+          "type": "Cyber News – Extortion Campaign",
+          "summary": "Unit 42 documented identity-focused extortion involving six activity clusters affiliated with The Com in 2026. Its investigations describe misuse of compromised identities to reach enterprise cloud services and sensitive data. The research is evidence of real incidents, not evidence of compromise at any specific reader’s organization.",
+          "recommended_action": "Review identity-provider sign-in and session logs and cloud audit logs for anomalous access or sensitive data activity. If compromise is suspected, preserve evidence, revoke affected sessions and review permissions. Use phishing-resistant MFA and verify identity independently before sensitive help-desk account changes.",
+          "relevant_audience": "Enterprise identity, security operations and help-desk teams",
+          "reported_at": "2026-12-20T01:56:20.646Z",
+          "source_date": "2026-12-18",
+          "sources": [
+            "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+          ],
+          "display_identity": {
+            "product": {
+              "name": "Enterprise identities and cloud services"
+            },
+            "company": null,
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Enterprise identities and cloud services"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+            ],
+            "checked_at": "2026-12-20T01:56:20.646Z",
+            "reason": "The source describes several industries; deliberate sector targeting is not established for the combined clusters."
+          },
+          "timeline": [
+            "Investigated activity: 2026",
+            "Original Unit 42 report: 2026-12-18"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Extortion Campaign\n\n*Product:* Enterprise identities and cloud services\n*Severity:* Not rated\n*Affected component / scope:* Identity accounts and cloud services in the investigated organizations\n\n📅 *Timeline*\n- Activity documented in: 2026\n- Unit 42 public report: 2026-12-18\n\n🎯 *Relevant audience:* Enterprise identity, security operations and help-desk teams\n\n📝 *Summary*\nUnit 42 documented identity-focused extortion involving six activity clusters affiliated with The Com in 2026. Its investigations describe misuse of compromised identities to reach enterprise cloud services and sensitive data. The research is evidence of real incidents, not evidence of compromise at any specific reader’s organization.\n\n✅ *Required action*\n1. Review identity-provider sign-in and session logs and cloud audit logs for anomalous access or sensitive data activity. If compromise is suspected, preserve evidence, revoke affected sessions and review permissions.\n2. Use phishing-resistant MFA and verify identity independently before sensitive help-desk account changes.\n\n🔗 *Sources*\nPalo Alto Networks Unit 42:\nhttps://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+            "website": "Title: Unit 42 documents identity-focused extortion across six clusters linked to The Com\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Extortion Campaign\nTLP: CLEAR\nCVE: N/A\n\nOverview: Unit 42 documented identity-focused extortion involving six activity clusters affiliated with The Com in 2026. Its investigations describe misuse of compromised identities to reach enterprise cloud services and sensitive data. The research is evidence of real incidents, not evidence of compromise at any specific reader’s organization. Unit 42 published the report on 18 December 2026.\n\nAffected Technologies: Enterprise identities and cloud services\n\nMitigation and Immediate Actions:\n1. Review identity-provider sign-in and session logs and cloud audit logs for anomalous access or sensitive data activity. If compromise is suspected, preserve evidence, revoke affected sessions and review permissions.\n2. Use phishing-resistant MFA and verify identity independently before sensitive help-desk account changes.\n\nReferences:\nPalo Alto Networks Unit 42:\nhttps://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Unit 42 توثّق حملات ابتزاز تستهدف الهويات عبر ست مجموعات مرتبطة بـ The Com",
+              "type": "خبر سيبراني: حملة ابتزاز",
+              "summary": "وثّقت Unit 42 نشاط ابتزاز يستهدف الهويات خلال عام 2026، وشمل ست مجموعات نشاط مرتبطة بـ The Com. وتصف التحقيقات إساءة استخدام هويات مخترقة للوصول إلى خدمات سحابية مؤسسية وبيانات حساسة. يوثّق التقرير حوادث فعلية، ولا يثبت اختراق أي جهة بعينها من الجهات التي تطّلع عليه.",
+              "recommended_action": "راجع سجلات تسجيل الدخول والجلسات لدى مزوّد الهوية وسجلات التدقيق السحابي بحثاً عن وصول غير معتاد أو نشاط يتعلق ببيانات حساسة. عند الاشتباه باختراق، احفظ الأدلة وألغِ الجلسات المتأثرة وراجع الصلاحيات. استخدم مصادقة متعددة العوامل مقاومة للتصيّد، وتحقّق من الهوية عبر قناة مستقلة قبل إجراء تغييرات حساسة على الحسابات عن طريق الدعم الفني.",
+              "relevant_audience": "فرق إدارة الهوية والعمليات الأمنية والدعم الفني في المؤسسات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حملة ابتزاز\n\n*المنتج:* هويات المؤسسات وخدماتها السحابية\n*الخطورة:* غير مصنّفة\n*المكوّن أو النطاق المتأثر:* حسابات الهوية والخدمات السحابية لدى الجهات التي شملها التحقيق\n\n📅 *التسلسل الزمني*\n- النشاط الموثّق: 2026\n- نشر تقرير Unit 42: 2026-12-18\n\n🎯 *الجمهور المعني:* فرق إدارة الهوية والعمليات الأمنية والدعم الفني في المؤسسات\n\n📝 *الملخص*\nوثّقت Unit 42 نشاط ابتزاز يستهدف الهويات خلال عام 2026، وشمل ست مجموعات نشاط مرتبطة بـ The Com. وتصف التحقيقات إساءة استخدام هويات مخترقة للوصول إلى خدمات سحابية مؤسسية وبيانات حساسة. يوثّق التقرير حوادث فعلية، ولا يثبت اختراق أي جهة بعينها من الجهات التي تطّلع عليه.\n\n✅ *الإجراء المطلوب*\n1. راجع سجلات تسجيل الدخول والجلسات لدى مزوّد الهوية وسجلات التدقيق السحابي بحثاً عن وصول غير معتاد أو نشاط يتعلق ببيانات حساسة. عند الاشتباه باختراق، احفظ الأدلة وألغِ الجلسات المتأثرة وراجع الصلاحيات.\n2. استخدم مصادقة متعددة العوامل مقاومة للتصيّد، وتحقّق من الهوية عبر قناة مستقلة قبل إجراء تغييرات حساسة على الحسابات عن طريق الدعم الفني.\n\n🔗 *المصادر*\nPalo Alto Networks Unit 42:\nhttps://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+                "website": "العنوان: Unit 42 توثّق حملات ابتزاز تستهدف الهويات عبر ست مجموعات مرتبطة بـ The Com\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: حملة ابتزاز\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: وثّقت Unit 42 نشاط ابتزاز يستهدف الهويات خلال عام 2026، وشمل ست مجموعات نشاط مرتبطة بـ The Com. وتصف التحقيقات إساءة استخدام هويات مخترقة للوصول إلى خدمات سحابية مؤسسية وبيانات حساسة. يوثّق التقرير حوادث فعلية، ولا يثبت اختراق أي جهة بعينها من الجهات التي تطّلع عليه. نشرت Unit 42 التقرير في 18 ديسمبر 2026.\n\nالتقنيات المتأثرة: هويات المؤسسات وخدماتها السحابية\n\nإجراءات التخفيف والإجراءات الفورية:\n1. راجع سجلات تسجيل الدخول والجلسات لدى مزوّد الهوية وسجلات التدقيق السحابي بحثاً عن وصول غير معتاد أو نشاط يتعلق ببيانات حساسة. عند الاشتباه باختراق، احفظ الأدلة وألغِ الجلسات المتأثرة وراجع الصلاحيات.\n2. استخدم مصادقة متعددة العوامل مقاومة للتصيّد، وتحقّق من الهوية عبر قناة مستقلة قبل إجراء تغييرات حساسة على الحسابات عن طريق الدعم الفني.\n\nالمراجع:\nPalo Alto Networks Unit 42:\nhttps://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+              }
+            }
+          }
+        }
+      ]
     }
   ],
   "enrichment": {
@@ -85539,7 +85611,7 @@
     "last_verified_event_at": "2026-12-19T02:32:57.494Z"
   },
   "monitoring_health": {
-    "checked_at": "2026-12-20T00:57:29.235Z",
+    "checked_at": "2026-12-20T01:56:39.984Z",
     "last_successful_check_at": null,
     "coverage_status": "partial",
     "sources": {
@@ -85628,7 +85700,7 @@
     "consecutive_failures": null,
     "newly_archived": 1,
     "recovered_records": 0,
-    "delayed_alerts": 1,
+    "delayed_alerts": null,
     "oldest_pending_at": null,
     "pending_over_24h": null,
     "pending_reasons": {
@@ -85660,43 +85732,6 @@
       "formats_repaired": null
     },
     "history_24h": [
-      {
-        "checked_at": "2026-12-19T01:25:29.387Z",
-        "coverage_status": "partial",
-        "coverage_pct": 3.4,
-        "sources": {
-          "planned": 29,
-          "checked": 1,
-          "unavailable": null,
-          "unchecked": null
-        },
-        "threats": {
-          "detected": 0,
-          "saved": 0
-        },
-        "kev": {
-          "detected": 0,
-          "saved": 0
-        },
-        "newly_archived": 7,
-        "recovered_records": 7,
-        "delayed_alerts": null,
-        "pending_records": 0,
-        "pending_over_24h": 0,
-        "consecutive_failures": null,
-        "synchronization": {
-          "expected": 7,
-          "present": 7,
-          "pct": 100
-        },
-        "completeness": {
-          "events": 14,
-          "chat": 14,
-          "website": 14,
-          "complete": null,
-          "pct": null
-        }
-      },
       {
         "checked_at": "2026-12-19T02:32:57.494Z",
         "coverage_status": "partial",
@@ -85755,6 +85790,43 @@
         "newly_archived": 0,
         "recovered_records": 0,
         "delayed_alerts": null,
+        "pending_records": null,
+        "pending_over_24h": null,
+        "consecutive_failures": null,
+        "synchronization": {
+          "expected": null,
+          "present": null,
+          "pct": null
+        },
+        "completeness": {
+          "events": null,
+          "chat": null,
+          "website": null,
+          "complete": null,
+          "pct": null
+        }
+      },
+      {
+        "checked_at": "2026-12-20T00:57:29.235Z",
+        "coverage_status": "partial",
+        "coverage_pct": 3.4,
+        "sources": {
+          "planned": 29,
+          "checked": 1,
+          "unavailable": null,
+          "unchecked": 0
+        },
+        "threats": {
+          "detected": 1,
+          "saved": 1
+        },
+        "kev": {
+          "detected": 0,
+          "saved": 0
+        },
+        "newly_archived": 1,
+        "recovered_records": 0,
+        "delayed_alerts": 1,
         "pending_records": null,
         "pending_over_24h": null,
         "consecutive_failures": null,
