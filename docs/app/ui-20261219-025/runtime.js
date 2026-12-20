@@ -1,5 +1,6 @@
 'use strict';
 const feedURL='https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/main/alerts.json';
+const healthURL='https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/main/health.json';
 const kevURL='https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json';
 const el=$id=>document.getElementById($id);
 function text(tag,value,cls=''){const n=document.createElement(tag);n.textContent=value;n.className=cls;return n}
@@ -9,6 +10,7 @@ async function getJSON(url,timeout=18000){
  if(!res.ok)throw Error('Service unavailable');
  return res.json();
 }
+function newerHealth(a,b){const t=h=>Date.parse(h?.checked_at);if(!b||!Number.isFinite(t(b)))return a;if(!a||!Number.isFinite(t(a)))return b;return t(b)>t(a)?b:a}
 function catalog(raw){
  if(!raw.count||raw.count!==arr(raw.vulnerabilities).length||!raw.catalogVersion||!Number.isFinite(Date.parse(raw.dateReleased)))throw Error('Invalid catalog');
  const map=new Map();
@@ -79,14 +81,15 @@ function refresh(force=false){
   const href=new URL(feedURL);href.searchParams.set('refresh',Date.now());
   const prev=data;
   try{
-   const [raw,liveKev]=await Promise.all([getJSON(href),getJSON(kevURL,6500).then(catalog).catch(()=>null),loadArabic()]);
+   const hHref=new URL(healthURL);hHref.searchParams.set('refresh',Date.now());
+   const [raw,liveKev,,liveHealth]=await Promise.all([getJSON(href),getJSON(kevURL,6500).then(catalog).catch(()=>null),loadArabic(),getJSON(hHref,6500).then(h=>h&&h.schema_version===1&&h.monitoring_health&&typeof h.monitoring_health==='object'?h.monitoring_health:null).catch(()=>null)]);
    const next=normalize(raw);
    if(!force&&prev&&$('modal').open)return;
    const old=[data,all,now,kevMap,notices];
    try{
     now=Date.now();kevMap=liveKev;data=next;all=data.items.map(enrich);prepare();indexArabic();startArchive();
    }catch(e){[data,all,now,kevMap,notices]=old;throw e}
-   restoreSplitBookmarks();lastRead=Date.now();healthOffline=false;healthSnapshot=data.health;renderMonitoring();
+   restoreSplitBookmarks();lastRead=Date.now();healthOffline=false;healthSnapshot=newerHealth(data.health,liveHealth);renderMonitoring();
    if(!prev){go('feed');if(location.hash&&!queuedEvent)queueMicrotask(openById)}else redraw();
   }catch(e){
    healthOffline=true;renderMonitoring();
