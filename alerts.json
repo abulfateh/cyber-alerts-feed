@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-20T05:55:17.951Z",
+    "last_included_at": "2026-12-20T14:58:32.462Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,90 @@
     }
   },
   "counts": {
-    "records": 1901,
+    "records": 1902,
     "vulnerability": 508,
-    "news": 1393,
+    "news": 1394,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-elastic-suomirat-campaign-2026-12-18",
+      "type": "news",
+      "title": "Elastic reports evolving SUOMIRAT malware campaign",
+      "product": "Windows endpoints",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-20T14:58:32.462Z",
+      "updated_at": "2026-12-20T14:58:32.462Z",
+      "display_identity": {
+        "product": {
+          "name": "Windows",
+          "domain": "microsoft.com"
+        },
+        "company": null,
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-elastic-suomirat-campaign-2026-12-18",
+          "type": "Cyber News – Malware Campaign",
+          "title": "Elastic reports evolving SUOMIRAT malware campaign",
+          "product": "Windows endpoints",
+          "severity": "Not rated",
+          "reported_at": "2026-12-20T14:58:32.462Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+          ],
+          "summary": "Elastic Security Labs reported active SUOMIRAT infections and newly observed propagation capabilities. The campaign uses deceptive prompts on compromised websites. In two weeks of sinkhole telemetry, the researchers observed connections from 170 distinct IP addresses across ten countries; that is not a verified victim count. The researchers describe opportunistic delivery, not deliberate targeting of a specific sector.",
+          "recommended_action": "1. Warn users not to run unexpected instructions from websites. Investigate unusual execution after browser activity using endpoint telemetry.\n2. Use Elastic's published detection guidance to review endpoints and network logs. Isolate suspected compromised devices, preserve evidence and review potentially affected authentication sessions.",
+          "relevant_audience": "Organizations operating Windows endpoints, and individuals using Windows",
+          "display_identity": {
+            "product": {
+              "name": "Windows",
+              "domain": "microsoft.com"
+            },
+            "company": null,
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Windows endpoints"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+            ],
+            "checked_at": "2026-12-20T14:58:32.462Z",
+            "reason": "Researchers characterize delivery as opportunistic; observed sectors do not establish targeting."
+          },
+          "timeline": [
+            "Development publication: 2026-12-18",
+            "Verified detection: 2026-12-20T14:58:32.462Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Development published 2026-12-18; verification was recorded on December 20. The warning remains relevant for prevention and response.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Malware Campaign\n\n*Product:* Windows endpoints\n*Severity:* Not rated\n\n📅 *Timeline*\n- Development published: 2026-12-18\n- Verification recorded: 2026-12-20T14:58:32.462Z\n\n🎯 *Relevant audience:* Organizations operating Windows endpoints, and individuals using Windows\n\n📝 *Summary*\nElastic Security Labs reported active SUOMIRAT infections and newly observed propagation capabilities. The campaign uses deceptive prompts on compromised websites. In two weeks of sinkhole telemetry, the researchers observed connections from 170 distinct IP addresses across ten countries; that is not a verified victim count. The researchers describe opportunistic delivery, not deliberate targeting of a specific sector.\n\n✅ *Required action*\n1. Warn users not to run unexpected instructions from websites. Investigate unusual execution after browser activity using endpoint telemetry.\n2. Use Elastic's published detection guidance to review endpoints and network logs. Isolate suspected compromised devices, preserve evidence and review potentially affected authentication sessions.\n\n🔗 *Sources*\nhttps://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+            "website": "Title: Elastic reports evolving SUOMIRAT malware campaign\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Malware Campaign\nTLP: CLEAR\nCVE: N/A\n\nOverview: Elastic Security Labs reported active SUOMIRAT infections and newly observed propagation capabilities. The campaign uses deceptive prompts on compromised websites. In two weeks of sinkhole telemetry, the researchers observed connections from 170 distinct IP addresses across ten countries; that is not a verified victim count. The researchers describe opportunistic delivery, not deliberate targeting of a specific sector.\n\nAffected Technologies: Windows endpoints\n\nMitigation and Immediate Actions:\n1. Warn users not to run unexpected instructions from websites. Investigate unusual execution after browser activity using endpoint telemetry.\n2. Use Elastic's published detection guidance to review endpoints and network logs. Isolate suspected compromised devices, preserve evidence and review potentially affected authentication sessions.\n\nReferences:\nhttps://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+          },
+          "translations": {
+            "ar": {
+              "title": "Elastic ترصد حملة SUOMIRAT المتطورة للبرمجيات الخبيثة",
+              "type": "خبر سيبراني: حملة برمجيات خبيثة",
+              "product": "أجهزة Windows الطرفية",
+              "summary": "أفادت Elastic Security Labs برصد إصابات نشطة ببرمجية SUOMIRAT وقدرات انتشار جديدة. وتستخدم الحملة رسائل خادعة عبر مواقع مخترقة. وخلال أسبوعين من قياس حركة الاتصال عبر البنية البحثية للرصد، لاحظ الباحثون اتصالات من 170 عنوان IP مختلفاً في عشر دول؛ وهذا ليس عدداً مثبتاً للضحايا. ووصف الباحثون الحملة بأنها انتهازية، دون استهداف متعمد مثبت لقطاع محدد.",
+              "recommended_action": "1. نبّه المستخدمين إلى عدم تنفيذ التعليمات غير المتوقعة من المواقع. وافحص أنشطة التنفيذ غير المعتادة عقب استخدام المتصفح عبر بيانات رصد الأجهزة الطرفية.\n2. استخدم إرشادات الكشف المنشورة من Elastic لمراجعة الأجهزة الطرفية وسجلات الشبكة. اعزل الأجهزة المشتبه في اختراقها واحفظ الأدلة وراجع جلسات المصادقة المحتمل تأثرها.",
+              "relevant_audience": "الجهات التي تستخدم أجهزة Windows الطرفية والأفراد المستخدمون لنظام Windows",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشر التطور في 2026-12-18؛ لم يُوثّق التحقق منه في سجل الرصد إلا في 20 ديسمبر، ويظل التحذير مهماً للوقاية والاستجابة.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حملة برمجيات خبيثة\n\n*المنتج:* أجهزة Windows الطرفية\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- نشر التطور: 2026-12-18\n- تسجيل التحقق: 2026-12-20T14:58:32.462Z\n\n🎯 *الجمهور المعني:* الجهات التي تستخدم أجهزة Windows الطرفية والأفراد المستخدمون لنظام Windows\n\n📝 *الملخص*\nأفادت Elastic Security Labs برصد إصابات نشطة ببرمجية SUOMIRAT وقدرات انتشار جديدة. وتستخدم الحملة رسائل خادعة عبر مواقع مخترقة. وخلال أسبوعين من قياس حركة الاتصال عبر البنية البحثية للرصد، لاحظ الباحثون اتصالات من 170 عنوان IP مختلفاً في عشر دول؛ وهذا ليس عدداً مثبتاً للضحايا. ووصف الباحثون الحملة بأنها انتهازية، دون استهداف متعمد مثبت لقطاع محدد.\n\n✅ *الإجراء المطلوب*\n1. نبّه المستخدمين إلى عدم تنفيذ التعليمات غير المتوقعة من المواقع. وافحص أنشطة التنفيذ غير المعتادة عقب استخدام المتصفح عبر بيانات رصد الأجهزة الطرفية.\n2. استخدم إرشادات الكشف المنشورة من Elastic لمراجعة الأجهزة الطرفية وسجلات الشبكة. اعزل الأجهزة المشتبه في اختراقها واحفظ الأدلة وراجع جلسات المصادقة المحتمل تأثرها.\n\n🔗 *المصادر*\nhttps://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+                "website": "العنوان: Elastic ترصد حملة SUOMIRAT المتطورة للبرمجيات الخبيثة\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: حملة برمجيات خبيثة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت Elastic Security Labs برصد إصابات نشطة ببرمجية SUOMIRAT وقدرات انتشار جديدة. وتستخدم الحملة رسائل خادعة عبر مواقع مخترقة. وخلال أسبوعين من قياس حركة الاتصال عبر البنية البحثية للرصد، لاحظ الباحثون اتصالات من 170 عنوان IP مختلفاً في عشر دول؛ وهذا ليس عدداً مثبتاً للضحايا. ووصف الباحثون الحملة بأنها انتهازية، دون استهداف متعمد مثبت لقطاع محدد.\n\nالتقنيات المتأثرة: أجهزة Windows الطرفية\n\nالتخفيف والإجراءات الفورية:\n1. نبّه المستخدمين إلى عدم تنفيذ التعليمات غير المتوقعة من المواقع. وافحص أنشطة التنفيذ غير المعتادة عقب استخدام المتصفح عبر بيانات رصد الأجهزة الطرفية.\n2. استخدم إرشادات الكشف المنشورة من Elastic لمراجعة الأجهزة الطرفية وسجلات الشبكة. اعزل الأجهزة المشتبه في اختراقها واحفظ الأدلة وراجع جلسات المصادقة المحتمل تأثرها.\n\nالمراجع:\nhttps://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "vuln-live-apache-traffic-server-2026-12-security-release",
       "type": "vulnerability",
@@ -31827,12 +31905,12 @@
     {
       "id": "news-107q43q",
       "type": "news",
-      "title": "Fake Meta Ads Manager apps for iPhone — Account Takeover Campaign",
-      "product": "Fake Meta Ads Manager apps for iPhone",
+      "title": "New wave of fake Meta-branded iPhone apps threatens Facebook accounts",
+      "product": "Fake Meta-branded iPhone apps",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-04T05:46:45.908Z",
-      "updated_at": "2026-12-04T05:46:45.908Z",
+      "updated_at": "2026-12-20T14:57:58.868Z",
       "events": [
         {
           "id": "evt-2026-12-04-rovey",
@@ -31846,8 +31924,75 @@
           "summary": "Researcher Hussein Saleh identified 19 iPhone apps impersonating Meta Ads Manager. Two appeared as paid App Store search results. In three apps he examined, he found evidence consistent with session theft. After signing in through one app, his test Facebook account was taken over within hours. This required installing a fake app and signing in; it was not a breach of Meta itself. Apple’s removal does not revoke sessions already stolen. The number of affected users is not verified.",
           "recommended_action": "1. If you installed a lookalike, remove it. Get Meta Ads Manager only through Meta’s official listing. 2. If you signed in through a fake app, use Meta’s account recovery page from a trusted device, change your password, sign out unfamiliar sessions, and check ad-account activity.",
           "product": "Fake Meta Ads Manager apps for iPhone"
+        },
+        {
+          "id": "evt-live-meta-muse-fake-ios-apps-2026-12-17",
+          "type": "Cyber News – Account Takeover Campaign",
+          "title": "New wave of fake Meta-branded iPhone apps threatens Facebook accounts",
+          "product": "Fake Meta-branded iPhone apps",
+          "severity": "Not rated",
+          "reported_at": "2026-12-20T14:57:58.868Z",
+          "source_date": "2026-12-17",
+          "cves": [],
+          "sources": [
+            "https://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/"
+          ],
+          "summary": "Researcher Hussein Saleh reported a new wave of impersonator apps on Apple's App Store, now using the Meta Muse brand. The investigation links the wave to the earlier counterfeit Meta Ads Manager campaign and reports some removals on December 17. Users who signed in through these apps may have had their Facebook sessions stolen. Current availability, actual victim numbers and any compromise of Meta itself remain unestablished.",
+          "recommended_action": "1. Install apps only after verifying their publisher against Meta's official listings; remove impersonators.\n2. If you signed in through a suspicious app, review and revoke unfamiliar Facebook sessions and business account access from a trusted device. Change your password and use Meta's official recovery guidance if compromise is suspected.",
+          "relevant_audience": "Individuals and organizations using Facebook or Meta business tools on iPhone",
+          "display_identity": {
+            "product": {
+              "name": "Facebook",
+              "domain": "facebook.com"
+            },
+            "company": null,
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Fake Meta-branded iPhone apps"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/"
+            ],
+            "checked_at": "2026-12-20T14:57:58.868Z",
+            "reason": "The research does not establish intentional targeting of a particular sector."
+          },
+          "timeline": [
+            "Original disclosure: 2026-12-01",
+            "Development publication: 2026-12-17",
+            "Verified detection: 2026-12-20T14:57:58.868Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Development published 2026-12-17; verification was recorded on December 20. The warning remains relevant for prevention and response.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Account Takeover Campaign\n\n*Product:* Fake Meta-branded iPhone apps\n*Severity:* Not rated\n\n📅 *Timeline*\n- Original disclosure: 2026-12-01\n- Development published: 2026-12-17\n- Verification recorded: 2026-12-20T14:57:58.868Z\n\n🎯 *Relevant audience:* Individuals and organizations using Facebook or Meta business tools on iPhone\n\n📝 *Summary*\nResearcher Hussein Saleh reported a new wave of impersonator apps on Apple's App Store, now using the Meta Muse brand. The investigation links the wave to the earlier counterfeit Meta Ads Manager campaign and reports some removals on December 17. Users who signed in through these apps may have had their Facebook sessions stolen. Current availability, actual victim numbers and any compromise of Meta itself remain unestablished.\n\n✅ *Required action*\n1. Install apps only after verifying their publisher against Meta's official listings; remove impersonators.\n2. If you signed in through a suspicious app, review and revoke unfamiliar Facebook sessions and business account access from a trusted device. Change your password and use Meta's official recovery guidance if compromise is suspected.\n\n🔗 *Sources*\nhttps://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/",
+            "website": "Title: New wave of fake Meta-branded iPhone apps threatens Facebook accounts\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Account Takeover Campaign\nTLP: CLEAR\nCVE: N/A\n\nOverview: Researcher Hussein Saleh reported a new wave of impersonator apps on Apple's App Store, now using the Meta Muse brand. The investigation links the wave to the earlier counterfeit Meta Ads Manager campaign and reports some removals on December 17. Users who signed in through these apps may have had their Facebook sessions stolen. Current availability, actual victim numbers and any compromise of Meta itself remain unestablished.\n\nAffected Technologies: Fake Meta-branded iPhone apps\n\nMitigation and Immediate Actions:\n1. Install apps only after verifying their publisher against Meta's official listings; remove impersonators.\n2. If you signed in through a suspicious app, review and revoke unfamiliar Facebook sessions and business account access from a trusted device. Change your password and use Meta's official recovery guidance if compromise is suspected.\n\nReferences:\nhttps://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/"
+          },
+          "translations": {
+            "ar": {
+              "title": "موجة جديدة من تطبيقات آيفون المنتحلة لعلامة Meta تهدد حسابات فيسبوك",
+              "type": "خبر سيبراني: حملة للاستيلاء على الحسابات",
+              "product": "تطبيقات آيفون المنتحلة لعلامة Meta",
+              "summary": "أفاد الباحث حسين صالح بظهور موجة جديدة من التطبيقات المنتحلة على متجر Apple App Store تحمل علامة Meta Muse. وربط التحقيق الموجة بحملة تقليد Meta Ads Manager السابقة، وأشار إلى إزالة بعض التطبيقات في 17 ديسمبر. وقد يتعرض مستخدمو هذه التطبيقات ممن سجّلوا الدخول من خلالها لسرقة جلسات حسابات فيسبوك. ولم يثبت بعد مدى توافر التطبيقات حالياً أو عدد الضحايا أو وقوع اختراق لشركة Meta نفسها.",
+              "recommended_action": "1. ثبّت التطبيقات بعد التحقق من ناشرها باستخدام قوائم Meta الرسمية، وأزل التطبيقات المنتحلة.\n2. إذا سجّلت الدخول عبر تطبيق مشبوه، فراجع جلسات فيسبوك وصلاحيات حسابات الأعمال وألغِ غير المعروفة منها باستخدام جهاز موثوق. غيّر كلمة المرور واتبع إرشادات الاستعادة الرسمية لدى Meta عند الاشتباه في اختراق.",
+              "relevant_audience": "الأفراد والجهات التي تستخدم فيسبوك أو أدوات Meta للأعمال على آيفون",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشر التطور في 2026-12-17؛ لم يُوثّق التحقق منه في سجل الرصد إلا في 20 ديسمبر، ويظل التحذير مهماً للوقاية والاستجابة.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حملة للاستيلاء على الحسابات\n\n*المنتج:* تطبيقات آيفون المنتحلة لعلامة Meta\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- الإفصاح الأول: 2026-12-01\n- نشر التطور: 2026-12-17\n- تسجيل التحقق: 2026-12-20T14:57:58.868Z\n\n🎯 *الجمهور المعني:* الأفراد والجهات التي تستخدم فيسبوك أو أدوات Meta للأعمال على آيفون\n\n📝 *الملخص*\nأفاد الباحث حسين صالح بظهور موجة جديدة من التطبيقات المنتحلة على متجر Apple App Store تحمل علامة Meta Muse. وربط التحقيق الموجة بحملة تقليد Meta Ads Manager السابقة، وأشار إلى إزالة بعض التطبيقات في 17 ديسمبر. وقد يتعرض مستخدمو هذه التطبيقات ممن سجّلوا الدخول من خلالها لسرقة جلسات حسابات فيسبوك. ولم يثبت بعد مدى توافر التطبيقات حالياً أو عدد الضحايا أو وقوع اختراق لشركة Meta نفسها.\n\n✅ *الإجراء المطلوب*\n1. ثبّت التطبيقات بعد التحقق من ناشرها باستخدام قوائم Meta الرسمية، وأزل التطبيقات المنتحلة.\n2. إذا سجّلت الدخول عبر تطبيق مشبوه، فراجع جلسات فيسبوك وصلاحيات حسابات الأعمال وألغِ غير المعروفة منها باستخدام جهاز موثوق. غيّر كلمة المرور واتبع إرشادات الاستعادة الرسمية لدى Meta عند الاشتباه في اختراق.\n\n🔗 *المصادر*\nhttps://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/",
+                "website": "العنوان: موجة جديدة من تطبيقات آيفون المنتحلة لعلامة Meta تهدد حسابات فيسبوك\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: حملة للاستيلاء على الحسابات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفاد الباحث حسين صالح بظهور موجة جديدة من التطبيقات المنتحلة على متجر Apple App Store تحمل علامة Meta Muse. وربط التحقيق الموجة بحملة تقليد Meta Ads Manager السابقة، وأشار إلى إزالة بعض التطبيقات في 17 ديسمبر. وقد يتعرض مستخدمو هذه التطبيقات ممن سجّلوا الدخول من خلالها لسرقة جلسات حسابات فيسبوك. ولم يثبت بعد مدى توافر التطبيقات حالياً أو عدد الضحايا أو وقوع اختراق لشركة Meta نفسها.\n\nالتقنيات المتأثرة: تطبيقات آيفون المنتحلة لعلامة Meta\n\nالتخفيف والإجراءات الفورية:\n1. ثبّت التطبيقات بعد التحقق من ناشرها باستخدام قوائم Meta الرسمية، وأزل التطبيقات المنتحلة.\n2. إذا سجّلت الدخول عبر تطبيق مشبوه، فراجع جلسات فيسبوك وصلاحيات حسابات الأعمال وألغِ غير المعروفة منها باستخدام جهاز موثوق. غيّر كلمة المرور واتبع إرشادات الاستعادة الرسمية لدى Meta عند الاشتباه في اختراق.\n\nالمراجع:\nhttps://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/"
+              }
+            }
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": {
+          "name": "Facebook",
+          "domain": "facebook.com"
+        },
+        "company": null,
+        "affected_organizations": []
+      }
     },
     {
       "id": "news-1d71e56",
