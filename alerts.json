@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-21T17:59:19.723Z",
+    "last_included_at": "2026-12-21T18:57:51.734Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,242 @@
     }
   },
   "counts": {
-    "records": 1909,
+    "records": 1912,
     "vulnerability": 508,
-    "news": 1401,
+    "news": 1404,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-georgia-dol-unemployment-insurance-2026",
+      "type": "news",
+      "title": "Georgia Department of Labor confirms unauthorized access to claimant data; benefit payments paused",
+      "product": "Georgia Department of Labor unemployment insurance system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-21T18:57:51.734Z",
+      "updated_at": "2026-12-21T18:57:51.734Z",
+      "display_identity": {
+        "affected_organizations": [
+          "Georgia Department of Labor"
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-georgia-dol-unemployment-insurance-breach-2026-12-18",
+          "type": "Cyber News – Data Breach",
+          "title": "Georgia Department of Labor confirms unauthorized access to claimant data; benefit payments paused",
+          "product": "Georgia Department of Labor unemployment insurance system",
+          "severity": "Not rated",
+          "reported_at": "2026-12-21T18:57:51.734Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://dol.georgia.gov/blog-post/2026-12-18/unemployment-insurance-system-temporarily-offline",
+            "https://dol.georgia.gov/blog-post/2026-12-10/update-reports-cyber-attack",
+            "https://dol.georgia.gov/contact-us/unemployment-fraud-information"
+          ],
+          "summary": "The Georgia Department of Labor confirmed unauthorized access to some claimant personal information on December 18 after taking its unemployment insurance system offline for review. Online claims, weekly payment requests and several employment portals were suspended, and unemployment payments were paused. Affected individuals will receive notices by mail. The department described attacks targeting unemployment insurance systems nationwide; the connection of Georgia's incident to any particular attacker or campaign remains unconfirmed. The number affected, data types and method of access are not disclosed.",
+          "recommended_action": "1. Follow the department's official updates; eligible new claims can be filed on paper at GDOL career centers during the suspension.\n2. Verify mailed breach notices through the official department site and report suspected unemployment identity fraud using its official fraud reporting service.\n3. Keep records of pending benefits and follow official instructions for weekly requests when services resume.",
+          "relevant_audience": "Georgia unemployment claimants and employers; government cybersecurity and continuity teams",
+          "display_identity": {
+            "affected_organizations": [
+              "Georgia Department of Labor"
+            ]
+          },
+          "affected_technologies": [
+            "Georgia unemployment insurance and related online services"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://dol.georgia.gov/blog-post/2026-12-18/unemployment-insurance-system-temporarily-offline",
+              "https://dol.georgia.gov/blog-post/2026-12-10/update-reports-cyber-attack",
+              "https://dol.georgia.gov/contact-us/unemployment-fraud-information"
+            ],
+            "checked_at": "2026-12-21T18:57:51.734Z",
+            "reason": "GDOL reports nationwide targeting of unemployment insurance systems, but no specific attribution or linkage of the Georgia incident is established."
+          },
+          "timeline": [
+            "December 10: GDOL reported no known local impact from attacks in other states.",
+            "December 18: GDOL confirmed unauthorized access and suspension of payments.",
+            "Verified by monitor: 2026-12-21T18:57:51.734Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — Public disclosure 2026-12-18; the incident remains relevant to affected organizations and individuals. Earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach\n\n*Product:* Georgia Department of Labor unemployment insurance system\n*Severity:* Not rated\n\n📅 *Timeline*\n- December 10: GDOL reported no known local impact from attacks in other states.\n- December 18: GDOL confirmed unauthorized access and suspension of payments.\n- Verified by monitor: 2026-12-21T18:57:51.734Z\n\n🎯 *Relevant audience:* Georgia unemployment claimants and employers; government cybersecurity and continuity teams\n\n📝 *Summary*\nThe Georgia Department of Labor confirmed unauthorized access to some claimant personal information on December 18 after taking its unemployment insurance system offline for review. Online claims, weekly payment requests and several employment portals were suspended, and unemployment payments were paused. Affected individuals will receive notices by mail. The department described attacks targeting unemployment insurance systems nationwide; the connection of Georgia's incident to any particular attacker or campaign remains unconfirmed. The number affected, data types and method of access are not disclosed.\n\n✅ *Required action*\n1. Follow the department's official updates; eligible new claims can be filed on paper at GDOL career centers during the suspension.\n2. Verify mailed breach notices through the official department site and report suspected unemployment identity fraud using its official fraud reporting service.\n3. Keep records of pending benefits and follow official instructions for weekly requests when services resume.\n\n🔗 *Sources*\nGeorgia Department of Labor incident notice:\nhttps://dol.georgia.gov/blog-post/2026-12-18/unemployment-insurance-system-temporarily-offline\n\nGeorgia Department of Labor December 10 update:\nhttps://dol.georgia.gov/blog-post/2026-12-10/update-reports-cyber-attack\n\nGeorgia Department of Labor fraud guidance:\nhttps://dol.georgia.gov/contact-us/unemployment-fraud-information",
+            "website": "Title: Georgia Department of Labor confirms unauthorized access to claimant data; benefit payments paused\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\nCVE: N/A\n\nOverview: The Georgia Department of Labor confirmed unauthorized access to some claimant personal information on December 18 after taking its unemployment insurance system offline for review. Online claims, weekly payment requests and several employment portals were suspended, and unemployment payments were paused. Affected individuals will receive notices by mail. The department described attacks targeting unemployment insurance systems nationwide; the connection of Georgia's incident to any particular attacker or campaign remains unconfirmed. The number affected, data types and method of access are not disclosed.\n\nAffected Technologies: Georgia unemployment insurance and related online services\n\nImpacted Sectors: Government Sector\n\nMitigation and Immediate Actions:\n1. Follow the department's official updates; eligible new claims can be filed on paper at GDOL career centers during the suspension.\n2. Verify mailed breach notices through the official department site and report suspected unemployment identity fraud using its official fraud reporting service.\n3. Keep records of pending benefits and follow official instructions for weekly requests when services resume.\n\nReferences:\nGeorgia Department of Labor incident notice:\nhttps://dol.georgia.gov/blog-post/2026-12-18/unemployment-insurance-system-temporarily-offline\n\nGeorgia Department of Labor December 10 update:\nhttps://dol.georgia.gov/blog-post/2026-12-10/update-reports-cyber-attack\n\nGeorgia Department of Labor fraud guidance:\nhttps://dol.georgia.gov/contact-us/unemployment-fraud-information"
+          },
+          "translations": {
+            "ar": {
+              "title": "وزارة العمل في جورجيا تؤكد وصولاً غير مصرح به إلى بيانات طالبي إعانة البطالة وتوقف المدفوعات",
+              "type": "خبر سيبراني: اختراق بيانات",
+              "product": "نظام تأمين البطالة بوزارة العمل في ولاية جورجيا",
+              "summary": "أكدت وزارة العمل في ولاية جورجيا في 18 ديسمبر الوصول غير المصرح به إلى معلومات شخصية لبعض طالبي إعانة البطالة، بعد إيقاف نظام تأمين البطالة للمراجعة. وتوقفت المطالبات الإلكترونية وطلبات الدفع الأسبوعية وعدة بوابات للتوظيف، كما عُلقت مدفوعات إعانة البطالة. وستُبلغ الوزارة الأشخاص المتأثرين بالبريد. وأشارت إلى هجمات تستهدف أنظمة تأمين البطالة على مستوى الولايات المتحدة، لكن ارتباط حادث جورجيا بمهاجم أو حملة بعينها غير مؤكد. ولم تعلن عدد المتأثرين أو أنواع البيانات أو طريقة الوصول.",
+              "recommended_action": "1. تابع تحديثات الوزارة الرسمية؛ يمكن تقديم مطالبات جديدة مستوفية للشروط ورقياً لدى مراكز الوزارة خلال التوقف.\n2. تحقق من إشعارات الاختراق البريدية عبر الموقع الرسمي، وأبلغ عبر قناة الاحتيال الرسمية عند الاشتباه في انتحال الهوية في مطالبات البطالة.\n3. احتفظ بسجلات الإعانات المعلقة واتبع تعليمات الوزارة بشأن الطلبات الأسبوعية عند استئناف الخدمة.",
+              "relevant_audience": "طالبو إعانة البطالة وأصحاب العمل في جورجيا وفرق الأمن السيبراني واستمرارية الأعمال الحكومية",
+              "formats": {
+                "chat": "*تنبيه متأخر* — الإفصاح العلني بتاريخ 2026-12-18؛ لا يزال الحادث ذا صلة بالجهات والأفراد المتأثرين. سبب عدم الرصد سابقاً غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق بيانات\n\n*المنتج:* نظام تأمين البطالة بوزارة العمل في ولاية جورجيا\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 10 ديسمبر: لم تكن الوزارة على علم بتأثير محلي للهجمات في ولايات أخرى.\n- 18 ديسمبر: أكدت الوزارة الوصول غير المصرح به وتعليق المدفوعات.\n- تحقق الرصد: 2026-12-21T18:57:51.734Z\n\n🎯 *الجمهور المعني:* طالبو إعانة البطالة وأصحاب العمل في جورجيا وفرق الأمن السيبراني واستمرارية الأعمال الحكومية\n\n📝 *الملخص*\nأكدت وزارة العمل في ولاية جورجيا في 18 ديسمبر الوصول غير المصرح به إلى معلومات شخصية لبعض طالبي إعانة البطالة، بعد إيقاف نظام تأمين البطالة للمراجعة. وتوقفت المطالبات الإلكترونية وطلبات الدفع الأسبوعية وعدة بوابات للتوظيف، كما عُلقت مدفوعات إعانة البطالة. وستُبلغ الوزارة الأشخاص المتأثرين بالبريد. وأشارت إلى هجمات تستهدف أنظمة تأمين البطالة على مستوى الولايات المتحدة، لكن ارتباط حادث جورجيا بمهاجم أو حملة بعينها غير مؤكد. ولم تعلن عدد المتأثرين أو أنواع البيانات أو طريقة الوصول.\n\n✅ *الإجراء المطلوب*\n1. تابع تحديثات الوزارة الرسمية؛ يمكن تقديم مطالبات جديدة مستوفية للشروط ورقياً لدى مراكز الوزارة خلال التوقف.\n2. تحقق من إشعارات الاختراق البريدية عبر الموقع الرسمي، وأبلغ عبر قناة الاحتيال الرسمية عند الاشتباه في انتحال الهوية في مطالبات البطالة.\n3. احتفظ بسجلات الإعانات المعلقة واتبع تعليمات الوزارة بشأن الطلبات الأسبوعية عند استئناف الخدمة.\n\n🔗 *المصادر*\nhttps://dol.georgia.gov/blog-post/2026-12-18/unemployment-insurance-system-temporarily-offline\nhttps://dol.georgia.gov/blog-post/2026-12-10/update-reports-cyber-attack\nhttps://dol.georgia.gov/contact-us/unemployment-fraud-information",
+                "website": "العنوان: وزارة العمل في جورجيا تؤكد وصولاً غير مصرح به إلى بيانات طالبي إعانة البطالة وتوقف المدفوعات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: اختراق بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت وزارة العمل في ولاية جورجيا في 18 ديسمبر الوصول غير المصرح به إلى معلومات شخصية لبعض طالبي إعانة البطالة، بعد إيقاف نظام تأمين البطالة للمراجعة. وتوقفت المطالبات الإلكترونية وطلبات الدفع الأسبوعية وعدة بوابات للتوظيف، كما عُلقت مدفوعات إعانة البطالة. وستُبلغ الوزارة الأشخاص المتأثرين بالبريد. وأشارت إلى هجمات تستهدف أنظمة تأمين البطالة على مستوى الولايات المتحدة، لكن ارتباط حادث جورجيا بمهاجم أو حملة بعينها غير مؤكد. ولم تعلن عدد المتأثرين أو أنواع البيانات أو طريقة الوصول.\n\nالتقنيات المتأثرة: تأمين البطالة والخدمات الإلكترونية المرتبطة به في جورجيا\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تابع تحديثات الوزارة الرسمية؛ يمكن تقديم مطالبات جديدة مستوفية للشروط ورقياً لدى مراكز الوزارة خلال التوقف.\n2. تحقق من إشعارات الاختراق البريدية عبر الموقع الرسمي، وأبلغ عبر قناة الاحتيال الرسمية عند الاشتباه في انتحال الهوية في مطالبات البطالة.\n3. احتفظ بسجلات الإعانات المعلقة واتبع تعليمات الوزارة بشأن الطلبات الأسبوعية عند استئناف الخدمة.\n\nالمراجع:\nhttps://dol.georgia.gov/blog-post/2026-12-18/unemployment-insurance-system-temporarily-offline\nhttps://dol.georgia.gov/blog-post/2026-12-10/update-reports-cyber-attack\nhttps://dol.georgia.gov/contact-us/unemployment-fraud-information"
+              }
+            }
+          },
+          "delayed_alert": true
+        }
+      ]
+    },
+    {
+      "id": "news-live-japan-long-term-care-claims-2026",
+      "type": "news",
+      "title": "Japan confirms cyberattack on long-term care claims systems; unauthorized account changes invalidated",
+      "product": "Japan long-term care information and electronic claims systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-21T18:57:51.734Z",
+      "updated_at": "2026-12-21T18:57:51.734Z",
+      "display_identity": {
+        "affected_organizations": [
+          "Japan Ministry of Health, Labour and Welfare"
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-japan-long-term-care-claims-unauthorized-access-2026-12-18",
+          "type": "Cyber News – Service Disruption",
+          "title": "Japan confirms cyberattack on long-term care claims systems; unauthorized account changes invalidated",
+          "product": "Japan long-term care information and electronic claims systems",
+          "severity": "Not rated",
+          "reported_at": "2026-12-21T18:57:51.734Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://www.mhlw.go.jp/stf/newpage_78152.html",
+            "https://www.kokuho.or.jp/supporter/index.html"
+          ],
+          "summary": "Japan's health ministry stated on December 18 that a vulnerability in its care-services information system had been exploited, enabling unauthorized access to the electronic claims system using 384 IDs and to a related applications subsystem using two IDs. Several related services were suspended on December 12. Unauthorized requests to change reimbursement banking or email details were identified and invalidated after checking with affected providers; no damage to claims data had been confirmed in the ministry's notice. The ministry plans server reconstruction, credential resets and staged resumption; actual resumption, misuse of funds, data theft and attribution are not established by that notice.",
+          "recommended_action": "1. Care providers and municipalities should follow official replacement channels for reporting and applications; use the portal for restart instructions.\n2. Follow the operator's instructions for resetting affected accounts, and verify reimbursement account and email details through a trusted channel.\n3. Reconcile claims and payment instructions before resubmission; report suspicious changes to the operator.",
+          "relevant_audience": "Japanese care providers, municipalities, health-insurance claims operators and incident response teams",
+          "display_identity": {
+            "affected_organizations": [
+              "Japan Ministry of Health, Labour and Welfare"
+            ]
+          },
+          "affected_technologies": [
+            "Care-services information, electronic reimbursement claims and related systems"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.mhlw.go.jp/stf/newpage_78152.html",
+              "https://www.kokuho.or.jp/supporter/index.html"
+            ],
+            "checked_at": "2026-12-21T18:57:51.734Z",
+            "reason": "National care systems were affected; intent to target the wider healthcare sector and attribution remain unverified."
+          },
+          "timeline": [
+            "December 12: suspension of the affected and connected systems.",
+            "December 18: ministry published investigation findings and recovery plans.",
+            "Verified by monitor: 2026-12-21T18:57:51.734Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — Public disclosure 2026-12-18; the incident remains relevant to affected organizations and individuals. Earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Service Disruption\n\n*Product:* Japan long-term care information and electronic claims systems\n*Severity:* Not rated\n\n📅 *Timeline*\n- December 12: suspension of the affected and connected systems.\n- December 18: ministry published investigation findings and recovery plans.\n- Verified by monitor: 2026-12-21T18:57:51.734Z\n\n🎯 *Relevant audience:* Japanese care providers, municipalities, health-insurance claims operators and incident response teams\n\n📝 *Summary*\nJapan's health ministry stated on December 18 that a vulnerability in its care-services information system had been exploited, enabling unauthorized access to the electronic claims system using 384 IDs and to a related applications subsystem using two IDs. Several related services were suspended on December 12. Unauthorized requests to change reimbursement banking or email details were identified and invalidated after checking with affected providers; no damage to claims data had been confirmed in the ministry's notice. The ministry plans server reconstruction, credential resets and staged resumption; actual resumption, misuse of funds, data theft and attribution are not established by that notice.\n\n✅ *Required action*\n1. Care providers and municipalities should follow official replacement channels for reporting and applications; use the portal for restart instructions.\n2. Follow the operator's instructions for resetting affected accounts, and verify reimbursement account and email details through a trusted channel.\n3. Reconcile claims and payment instructions before resubmission; report suspicious changes to the operator.\n\n🔗 *Sources*\nJapan Ministry of Health, Labour and Welfare incident statement:\nhttps://www.mhlw.go.jp/stf/newpage_78152.html\n\nNational Health Insurance Central Association official notice index:\nhttps://www.kokuho.or.jp/supporter/index.html",
+            "website": "Title: Japan confirms cyberattack on long-term care claims systems; unauthorized account changes invalidated\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Service Disruption\nTLP: CLEAR\nCVE: N/A\n\nOverview: Japan's health ministry stated on December 18 that a vulnerability in its care-services information system had been exploited, enabling unauthorized access to the electronic claims system using 384 IDs and to a related applications subsystem using two IDs. Several related services were suspended on December 12. Unauthorized requests to change reimbursement banking or email details were identified and invalidated after checking with affected providers; no damage to claims data had been confirmed in the ministry's notice. The ministry plans server reconstruction, credential resets and staged resumption; actual resumption, misuse of funds, data theft and attribution are not established by that notice.\n\nAffected Technologies: Care-services information, electronic reimbursement claims and related systems\n\nImpacted Sectors: Healthcare Sector, Government Sector\n\nMitigation and Immediate Actions:\n1. Care providers and municipalities should follow official replacement channels for reporting and applications; use the portal for restart instructions.\n2. Follow the operator's instructions for resetting affected accounts, and verify reimbursement account and email details through a trusted channel.\n3. Reconcile claims and payment instructions before resubmission; report suspicious changes to the operator.\n\nReferences:\nJapan Ministry of Health, Labour and Welfare incident statement:\nhttps://www.mhlw.go.jp/stf/newpage_78152.html\n\nNational Health Insurance Central Association official notice index:\nhttps://www.kokuho.or.jp/supporter/index.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "اليابان تؤكد هجوماً سيبرانياً على أنظمة مطالبات الرعاية طويلة الأجل وإبطال تغييرات غير مصرح بها",
+              "type": "خبر سيبراني: تعطل خدمات",
+              "product": "أنظمة معلومات ومطالبات الرعاية طويلة الأجل في اليابان",
+              "summary": "أعلنت وزارة الصحة اليابانية في 18 ديسمبر استغلال ثغرة في نظام معلومات خدمات الرعاية، مما أتاح وصولاً غير مصرح به إلى نظام المطالبات الإلكترونية باستخدام 384 معرّفاً وإلى نظام الطلبات الفرعي باستخدام معرّفين. وأُوقفت عدة خدمات مرتبطة في 12 ديسمبر. ورُصدت طلبات تغيير غير مصرح بها لبيانات حسابات صرف المستحقات أو البريد الإلكتروني وأُبطلت بعد التحقق مع مقدمي الخدمات المتأثرين؛ ولم يؤكد البيان ضرراً لبيانات المطالبات. وتخطط الوزارة لإعادة بناء الخادم وإعادة تعيين بيانات الاعتماد واستئناف الخدمات تدريجياً. ولم يثبت البيان الاستئناف الفعلي أو إساءة استخدام الأموال أو تسريب البيانات أو هوية المهاجم.",
+              "recommended_action": "1. على مقدمي الرعاية والبلديات اتباع القنوات البديلة الرسمية للتقارير والطلبات ومتابعة البوابة لمعرفة إجراءات الاستئناف.\n2. اتبع تعليمات المشغل لإعادة تعيين حسابات الدخول المتأثرة وتحقق من حسابات صرف المستحقات وعناوين البريد عبر قناة موثوقة.\n3. طابق المطالبات وتعليمات الدفع قبل إعادة تقديمها، وأبلغ المشغل بالتغييرات المشبوهة.",
+              "relevant_audience": "مقدمو خدمات الرعاية والبلديات ومشغلو مطالبات التأمين الصحي وفرق الاستجابة للحوادث في اليابان",
+              "formats": {
+                "chat": "*تنبيه متأخر* — الإفصاح العلني بتاريخ 2026-12-18؛ لا يزال الحادث ذا صلة بالجهات والأفراد المتأثرين. سبب عدم الرصد سابقاً غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تعطل خدمات\n\n*المنتج:* أنظمة معلومات ومطالبات الرعاية طويلة الأجل في اليابان\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 12 ديسمبر: إيقاف الأنظمة المتأثرة والمرتبطة.\n- 18 ديسمبر: نشرت الوزارة نتائج التحقيق وخطط الاستعادة.\n- تحقق الرصد: 2026-12-21T18:57:51.734Z\n\n🎯 *الجمهور المعني:* مقدمو خدمات الرعاية والبلديات ومشغلو مطالبات التأمين الصحي وفرق الاستجابة للحوادث في اليابان\n\n📝 *الملخص*\nأعلنت وزارة الصحة اليابانية في 18 ديسمبر استغلال ثغرة في نظام معلومات خدمات الرعاية، مما أتاح وصولاً غير مصرح به إلى نظام المطالبات الإلكترونية باستخدام 384 معرّفاً وإلى نظام الطلبات الفرعي باستخدام معرّفين. وأُوقفت عدة خدمات مرتبطة في 12 ديسمبر. ورُصدت طلبات تغيير غير مصرح بها لبيانات حسابات صرف المستحقات أو البريد الإلكتروني وأُبطلت بعد التحقق مع مقدمي الخدمات المتأثرين؛ ولم يؤكد البيان ضرراً لبيانات المطالبات. وتخطط الوزارة لإعادة بناء الخادم وإعادة تعيين بيانات الاعتماد واستئناف الخدمات تدريجياً. ولم يثبت البيان الاستئناف الفعلي أو إساءة استخدام الأموال أو تسريب البيانات أو هوية المهاجم.\n\n✅ *الإجراء المطلوب*\n1. على مقدمي الرعاية والبلديات اتباع القنوات البديلة الرسمية للتقارير والطلبات ومتابعة البوابة لمعرفة إجراءات الاستئناف.\n2. اتبع تعليمات المشغل لإعادة تعيين حسابات الدخول المتأثرة وتحقق من حسابات صرف المستحقات وعناوين البريد عبر قناة موثوقة.\n3. طابق المطالبات وتعليمات الدفع قبل إعادة تقديمها، وأبلغ المشغل بالتغييرات المشبوهة.\n\n🔗 *المصادر*\nhttps://www.mhlw.go.jp/stf/newpage_78152.html\nhttps://www.kokuho.or.jp/supporter/index.html",
+                "website": "العنوان: اليابان تؤكد هجوماً سيبرانياً على أنظمة مطالبات الرعاية طويلة الأجل وإبطال تغييرات غير مصرح بها\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تعطل خدمات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت وزارة الصحة اليابانية في 18 ديسمبر استغلال ثغرة في نظام معلومات خدمات الرعاية، مما أتاح وصولاً غير مصرح به إلى نظام المطالبات الإلكترونية باستخدام 384 معرّفاً وإلى نظام الطلبات الفرعي باستخدام معرّفين. وأُوقفت عدة خدمات مرتبطة في 12 ديسمبر. ورُصدت طلبات تغيير غير مصرح بها لبيانات حسابات صرف المستحقات أو البريد الإلكتروني وأُبطلت بعد التحقق مع مقدمي الخدمات المتأثرين؛ ولم يؤكد البيان ضرراً لبيانات المطالبات. وتخطط الوزارة لإعادة بناء الخادم وإعادة تعيين بيانات الاعتماد واستئناف الخدمات تدريجياً. ولم يثبت البيان الاستئناف الفعلي أو إساءة استخدام الأموال أو تسريب البيانات أو هوية المهاجم.\n\nالتقنيات المتأثرة: أنظمة معلومات خدمات الرعاية والمطالبات الإلكترونية للمستحقات والأنظمة المرتبطة\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على مقدمي الرعاية والبلديات اتباع القنوات البديلة الرسمية للتقارير والطلبات ومتابعة البوابة لمعرفة إجراءات الاستئناف.\n2. اتبع تعليمات المشغل لإعادة تعيين حسابات الدخول المتأثرة وتحقق من حسابات صرف المستحقات وعناوين البريد عبر قناة موثوقة.\n3. طابق المطالبات وتعليمات الدفع قبل إعادة تقديمها، وأبلغ المشغل بالتغييرات المشبوهة.\n\nالمراجع:\nhttps://www.mhlw.go.jp/stf/newpage_78152.html\nhttps://www.kokuho.or.jp/supporter/index.html"
+              }
+            }
+          },
+          "delayed_alert": true
+        }
+      ]
+    },
+    {
+      "id": "news-live-ppih-majica-data-breach-2026",
+      "type": "news",
+      "title": "majica confirms data breach affecting inquiry records for 748,515 customers",
+      "product": "majica electronic money service",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-21T18:57:51.734Z",
+      "updated_at": "2026-12-21T18:57:51.734Z",
+      "display_identity": {
+        "affected_organizations": [
+          "Pan Pacific International Holdings"
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-ppih-majica-data-breach-2026-12-18",
+          "type": "Cyber News – Data Leak",
+          "title": "majica confirms data breach affecting inquiry records for 748,515 customers",
+          "product": "majica electronic money service",
+          "severity": "Not rated",
+          "reported_at": "2026-12-21T18:57:51.734Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://ppih.co.jp/pdf/20261218_release.pdf",
+            "https://ppih.co.jp/index.html"
+          ],
+          "summary": "Pan Pacific International Holdings and its financial services subsidiary disclosed on December 18 that unauthorized access to the majica electronic money service exposed customer inquiry records, membership information and some business-partner information. The inquiry-record cohort comprises 748,515 customers; data varied and included contact information and, in smaller subsets, payment card numbers without expiry dates or security codes, bank account numbers and passport numbers. The company detected the incident and stopped the server on December 16, blocked unauthorized communications, and said no specific secondary harm had been reported as of its December 18 notice. Attribution and broader targeting remain unknown.",
+          "recommended_action": "1. Follow verified individual notices from majica and avoid unexpected calls, messages and links, as the issuer advises.\n2. Monitor payment and bank-account activity where the issuer confirms relevant data was exposed; contact the card issuer or bank through its official channel if suspicious activity appears.\n3. Use the official majica contact route for concerns about the affected data.",
+          "relevant_audience": "majica customers and affected business partners; payment fraud and privacy teams",
+          "display_identity": {
+            "affected_organizations": [
+              "Pan Pacific International Holdings"
+            ]
+          },
+          "affected_technologies": [
+            "majica customer inquiry, campaign and business-partner databases"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://ppih.co.jp/pdf/20261218_release.pdf",
+              "https://ppih.co.jp/index.html"
+            ],
+            "checked_at": "2026-12-21T18:57:51.734Z",
+            "reason": "The affected payment service and inquiry records are confirmed; broader sector targeting and attribution are unknown."
+          },
+          "timeline": [
+            "December 16: unauthorized access detected and server halted.",
+            "December 18: issuer disclosed the breach and provisional details.",
+            "Verified by monitor: 2026-12-21T18:57:51.734Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — Public disclosure 2026-12-18; the incident remains relevant to affected organizations and individuals. Earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* majica electronic money service\n*Severity:* Not rated\n\n📅 *Timeline*\n- December 16: unauthorized access detected and server halted.\n- December 18: issuer disclosed the breach and provisional details.\n- Verified by monitor: 2026-12-21T18:57:51.734Z\n\n🎯 *Relevant audience:* majica customers and affected business partners; payment fraud and privacy teams\n\n📝 *Summary*\nPan Pacific International Holdings and its financial services subsidiary disclosed on December 18 that unauthorized access to the majica electronic money service exposed customer inquiry records, membership information and some business-partner information. The inquiry-record cohort comprises 748,515 customers; data varied and included contact information and, in smaller subsets, payment card numbers without expiry dates or security codes, bank account numbers and passport numbers. The company detected the incident and stopped the server on December 16, blocked unauthorized communications, and said no specific secondary harm had been reported as of its December 18 notice. Attribution and broader targeting remain unknown.\n\n✅ *Required action*\n1. Follow verified individual notices from majica and avoid unexpected calls, messages and links, as the issuer advises.\n2. Monitor payment and bank-account activity where the issuer confirms relevant data was exposed; contact the card issuer or bank through its official channel if suspicious activity appears.\n3. Use the official majica contact route for concerns about the affected data.\n\n🔗 *Sources*\nPPIH and PPIFS customer breach notice (Japanese):\nhttps://ppih.co.jp/pdf/20261218_release.pdf\n\nPPIH official site:\nhttps://ppih.co.jp/index.html",
+            "website": "Title: majica confirms data breach affecting inquiry records for 748,515 customers\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: Pan Pacific International Holdings and its financial services subsidiary disclosed on December 18 that unauthorized access to the majica electronic money service exposed customer inquiry records, membership information and some business-partner information. The inquiry-record cohort comprises 748,515 customers; data varied and included contact information and, in smaller subsets, payment card numbers without expiry dates or security codes, bank account numbers and passport numbers. The company detected the incident and stopped the server on December 16, blocked unauthorized communications, and said no specific secondary harm had been reported as of its December 18 notice. Attribution and broader targeting remain unknown.\n\nAffected Technologies: majica customer inquiry, campaign and business-partner databases\n\nImpacted Sectors: Commercial and Tourism Sector, Financial Sector\n\nMitigation and Immediate Actions:\n1. Follow verified individual notices from majica and avoid unexpected calls, messages and links, as the issuer advises.\n2. Monitor payment and bank-account activity where the issuer confirms relevant data was exposed; contact the card issuer or bank through its official channel if suspicious activity appears.\n3. Use the official majica contact route for concerns about the affected data.\n\nReferences:\nPPIH and PPIFS customer breach notice (Japanese):\nhttps://ppih.co.jp/pdf/20261218_release.pdf\n\nPPIH official site:\nhttps://ppih.co.jp/index.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "خدمة majica تؤكد تسريب معلومات واردة في سجلات استفسارات 748,515 عميلاً",
+              "type": "خبر سيبراني: تسريب بيانات",
+              "product": "خدمة الأموال الإلكترونية majica",
+              "summary": "أعلنت شركة Pan Pacific International Holdings وشركتها التابعة للخدمات المالية في 18 ديسمبر أن وصولاً غير مصرح به إلى خدمة الأموال الإلكترونية majica أدى إلى تسريب سجلات استفسارات العملاء ومعلومات العضوية وبعض بيانات شركاء الأعمال. وتشمل سجلات الاستفسارات 748,515 عميلاً، وتفاوتت أنواع البيانات وشملت معلومات الاتصال، وفي مجموعات أصغر أرقام بطاقات دفع دون تواريخ انتهاء أو رموز أمان، وأرقام حسابات مصرفية وجوازات سفر. ورصدت الشركة الحادث وأوقفت الخادم في 16 ديسمبر وحجبت الاتصالات غير المصرح بها، ولم تتلق بلاغاً محدداً عن ضرر لاحق حتى بيانها في 18 ديسمبر. ولا تزال هوية المهاجم ونطاق الاستهداف الأوسع غير معروفة.",
+              "recommended_action": "1. تابع الإشعارات الفردية الموثوقة من majica وتجنب المكالمات والرسائل والروابط غير المتوقعة وفق توصيات الشركة.\n2. راقب نشاط بطاقات الدفع والحسابات المصرفية إذا أكدت الشركة تسريب البيانات المرتبطة بها، واتصل بمصدر البطاقة أو المصرف عبر قناته الرسمية عند رصد نشاط مشبوه.\n3. استخدم قناة التواصل الرسمية لخدمة majica للاستفسار عن البيانات المتأثرة.",
+              "relevant_audience": "عملاء majica وشركاء الأعمال المتأثرون وفرق مكافحة الاحتيال والخصوصية",
+              "formats": {
+                "chat": "*تنبيه متأخر* — الإفصاح العلني بتاريخ 2026-12-18؛ لا يزال الحادث ذا صلة بالجهات والأفراد المتأثرين. سبب عدم الرصد سابقاً غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسريب بيانات\n\n*المنتج:* خدمة الأموال الإلكترونية majica\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 16 ديسمبر: رصد الوصول غير المصرح به وإيقاف الخادم.\n- 18 ديسمبر: أعلنت الشركة التسريب وتفاصيله الأولية.\n- تحقق الرصد: 2026-12-21T18:57:51.734Z\n\n🎯 *الجمهور المعني:* عملاء majica وشركاء الأعمال المتأثرون وفرق مكافحة الاحتيال والخصوصية\n\n📝 *الملخص*\nأعلنت شركة Pan Pacific International Holdings وشركتها التابعة للخدمات المالية في 18 ديسمبر أن وصولاً غير مصرح به إلى خدمة الأموال الإلكترونية majica أدى إلى تسريب سجلات استفسارات العملاء ومعلومات العضوية وبعض بيانات شركاء الأعمال. وتشمل سجلات الاستفسارات 748,515 عميلاً، وتفاوتت أنواع البيانات وشملت معلومات الاتصال، وفي مجموعات أصغر أرقام بطاقات دفع دون تواريخ انتهاء أو رموز أمان، وأرقام حسابات مصرفية وجوازات سفر. ورصدت الشركة الحادث وأوقفت الخادم في 16 ديسمبر وحجبت الاتصالات غير المصرح بها، ولم تتلق بلاغاً محدداً عن ضرر لاحق حتى بيانها في 18 ديسمبر. ولا تزال هوية المهاجم ونطاق الاستهداف الأوسع غير معروفة.\n\n✅ *الإجراء المطلوب*\n1. تابع الإشعارات الفردية الموثوقة من majica وتجنب المكالمات والرسائل والروابط غير المتوقعة وفق توصيات الشركة.\n2. راقب نشاط بطاقات الدفع والحسابات المصرفية إذا أكدت الشركة تسريب البيانات المرتبطة بها، واتصل بمصدر البطاقة أو المصرف عبر قناته الرسمية عند رصد نشاط مشبوه.\n3. استخدم قناة التواصل الرسمية لخدمة majica للاستفسار عن البيانات المتأثرة.\n\n🔗 *المصادر*\nhttps://ppih.co.jp/pdf/20261218_release.pdf\nhttps://ppih.co.jp/index.html",
+                "website": "العنوان: خدمة majica تؤكد تسريب معلومات واردة في سجلات استفسارات 748,515 عميلاً\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تسريب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت شركة Pan Pacific International Holdings وشركتها التابعة للخدمات المالية في 18 ديسمبر أن وصولاً غير مصرح به إلى خدمة الأموال الإلكترونية majica أدى إلى تسريب سجلات استفسارات العملاء ومعلومات العضوية وبعض بيانات شركاء الأعمال. وتشمل سجلات الاستفسارات 748,515 عميلاً، وتفاوتت أنواع البيانات وشملت معلومات الاتصال، وفي مجموعات أصغر أرقام بطاقات دفع دون تواريخ انتهاء أو رموز أمان، وأرقام حسابات مصرفية وجوازات سفر. ورصدت الشركة الحادث وأوقفت الخادم في 16 ديسمبر وحجبت الاتصالات غير المصرح بها، ولم تتلق بلاغاً محدداً عن ضرر لاحق حتى بيانها في 18 ديسمبر. ولا تزال هوية المهاجم ونطاق الاستهداف الأوسع غير معروفة.\n\nالتقنيات المتأثرة: قواعد بيانات استفسارات عملاء majica والحملات وشركاء الأعمال\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تابع الإشعارات الفردية الموثوقة من majica وتجنب المكالمات والرسائل والروابط غير المتوقعة وفق توصيات الشركة.\n2. راقب نشاط بطاقات الدفع والحسابات المصرفية إذا أكدت الشركة تسريب البيانات المرتبطة بها، واتصل بمصدر البطاقة أو المصرف عبر قناته الرسمية عند رصد نشاط مشبوه.\n3. استخدم قناة التواصل الرسمية لخدمة majica للاستفسار عن البيانات المتأثرة.\n\nالمراجع:\nhttps://ppih.co.jp/pdf/20261218_release.pdf\nhttps://ppih.co.jp/index.html"
+              }
+            }
+          },
+          "delayed_alert": true
+        }
+      ]
+    },
     {
       "id": "news-live-alberta-government-data-breach-2026-12",
       "type": "news",
