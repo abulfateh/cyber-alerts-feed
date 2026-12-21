@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-21T11:57:08.038Z",
+    "last_included_at": "2026-12-21T14:59:40.975Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,157 @@
     }
   },
   "counts": {
-    "records": 1904,
+    "records": 1906,
     "vulnerability": 508,
-    "news": 1396,
+    "news": 1398,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-jfrog-leaderboardcoup-2026-12-21",
+      "type": "news",
+      "title": "JFrog reports mass distribution of malicious AI-agent skills",
+      "product": "skills.sh directory and Windows AI coding-agent environments",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-21T14:59:40.975Z",
+      "updated_at": "2026-12-21T14:59:40.975Z",
+      "display_identity": {
+        "product": "skills.sh",
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-jfrog-leaderboardcoup-2026-12-21",
+          "type": "Cyber News – Malware Campaign",
+          "title": "JFrog reports mass distribution of malicious AI-agent skills",
+          "product": "skills.sh directory and Windows AI coding-agent environments",
+          "severity": "Not rated",
+          "reported_at": "2026-12-21T14:59:40.975Z",
+          "source_date": "2026-12-21",
+          "cves": [],
+          "sources": [
+            "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          ],
+          "summary": "JFrog identified an ongoing campaign distributing more than 4,000 malicious AI-agent skills through the skills.sh directory, using misleading popularity rankings to attract developers. The analyzed skills deliver malware capable of stealing browser credentials, active sessions and cryptocurrency-wallet information on Windows. Install counts may be artificial; the research does not establish the number of actual victims or a deliberately targeted industry. This is malicious skill distribution, not a confirmed vulnerability in the coding agents themselves.",
+          "recommended_action": "1. Verify the provenance and content of agent skills before installing them; do not execute untrusted installation scripts. Remove skills associated with the campaign.\n2. If a suspicious skill ran on Windows, isolate the device, preserve evidence, investigate with the indicators in JFrog's report, and rebuild affected systems as needed. From a clean device, revoke sessions and rotate exposed passwords, tokens and keys; assess any affected wallets.",
+          "relevant_audience": "Developers, security teams and organizations using AI coding agents on Windows",
+          "display_identity": {
+            "product": "skills.sh",
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "skills.sh directory and Windows AI coding-agent environments"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+            ],
+            "checked_at": "2026-12-21T14:59:40.975Z",
+            "reason": "Original research does not establish deliberate industry targeting."
+          },
+          "timeline": [
+            "Research published: 2026-12-21 (exact time unverified)",
+            "Verified by monitor: 2026-12-21T14:59:40.975Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Malware Campaign\n\n*Product:* skills.sh directory and Windows AI coding-agent environments\n*Severity:* Not rated\n\n📅 *Timeline*\n- Research published: 2026-12-21 (exact time unverified)\n- Verified by monitor: 2026-12-21T14:59:40.975Z\n\n🎯 *Relevant audience:* Developers, security teams and organizations using AI coding agents on Windows\n\n📝 *Summary*\nJFrog identified an ongoing campaign distributing more than 4,000 malicious AI-agent skills through the skills.sh directory, using misleading popularity rankings to attract developers. The analyzed skills deliver malware capable of stealing browser credentials, active sessions and cryptocurrency-wallet information on Windows. Install counts may be artificial; the research does not establish the number of actual victims or a deliberately targeted industry. This is malicious skill distribution, not a confirmed vulnerability in the coding agents themselves.\n\n✅ *Required action*\n1. Verify the provenance and content of agent skills before installing them; do not execute untrusted installation scripts. Remove skills associated with the campaign.\n2. If a suspicious skill ran on Windows, isolate the device, preserve evidence, investigate with the indicators in JFrog's report, and rebuild affected systems as needed. From a clean device, revoke sessions and rotate exposed passwords, tokens and keys; assess any affected wallets.\n\n🔗 *Sources*\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+            "website": "Title: JFrog reports mass distribution of malicious AI-agent skills\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Malware Campaign\nTLP: CLEAR\nCVE: N/A\n\nOverview: JFrog identified an ongoing campaign distributing more than 4,000 malicious AI-agent skills through the skills.sh directory, using misleading popularity rankings to attract developers. The analyzed skills deliver malware capable of stealing browser credentials, active sessions and cryptocurrency-wallet information on Windows. Install counts may be artificial; the research does not establish the number of actual victims or a deliberately targeted industry. This is malicious skill distribution, not a confirmed vulnerability in the coding agents themselves.\n\nAffected Technologies: skills.sh directory and Windows AI coding-agent environments\n\nMitigation and Immediate Actions:\n1. Verify the provenance and content of agent skills before installing them; do not execute untrusted installation scripts. Remove skills associated with the campaign.\n2. If a suspicious skill ran on Windows, isolate the device, preserve evidence, investigate with the indicators in JFrog's report, and rebuild affected systems as needed. From a clean device, revoke sessions and rotate exposed passwords, tokens and keys; assess any affected wallets.\n\nReferences:\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          },
+          "translations": {
+            "ar": {
+              "title": "JFrog ترصد حملة لنشر آلاف المهارات الخبيثة لوكلاء البرمجة بالذكاء الاصطناعي",
+              "type": "خبر سيبراني: حملة برمجيات خبيثة",
+              "product": "دليل skills.sh وبيئات وكلاء البرمجة بالذكاء الاصطناعي على ويندوز",
+              "summary": "رصدت JFrog حملة مستمرة لنشر أكثر من 4,000 مهارة خبيثة لوكلاء البرمجة عبر دليل skills.sh، باستخدام تصنيفات شعبية مضللة لجذب المطورين. توصل المهارات التي حللها الباحثون برمجيات خبيثة قادرة على سرقة بيانات اعتماد المتصفح والجلسات النشطة ومعلومات محافظ العملات المشفرة على ويندوز. قد تكون أعداد التثبيت مصطنعة؛ ولم يثبت البحث عدد الضحايا الفعليين أو تعمّد استهداف قطاع محدد. يتعلق الحادث بنشر مهارات خبيثة، وليس بثغرة مؤكدة في وكلاء البرمجة أنفسهم.",
+              "recommended_action": "1. تحقق من مصدر مهارات الوكلاء ومحتواها قبل تثبيتها، ولا تشغّل نصوص تثبيت غير موثوقة. أزل المهارات المرتبطة بالحملة.\n2. إذا شُغّلت مهارة مشبوهة على ويندوز، اعزل الجهاز واحفظ الأدلة وحقق باستخدام المؤشرات الواردة في تقرير JFrog، وأعد بناء الأنظمة المتأثرة عند الحاجة. من جهاز سليم، ألغِ الجلسات وغيّر كلمات المرور والرموز والمفاتيح المعرضة للخطر وقيّم المحافظ المتأثرة.",
+              "relevant_audience": "المطورون وفرق الأمن والجهات التي تستخدم وكلاء البرمجة بالذكاء الاصطناعي على ويندوز",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حملة برمجيات خبيثة\n\n*المنتج:* دليل skills.sh وبيئات وكلاء البرمجة بالذكاء الاصطناعي على ويندوز\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- نشر البحث: 2026-12-21 (لم يثبت الوقت الدقيق)\n- تم التحقق: 2026-12-21T14:59:40.975Z\n\n🎯 *الجمهور المعني:* المطورون وفرق الأمن والجهات التي تستخدم وكلاء البرمجة بالذكاء الاصطناعي على ويندوز\n\n📝 *الملخص*\nرصدت JFrog حملة مستمرة لنشر أكثر من 4,000 مهارة خبيثة لوكلاء البرمجة عبر دليل skills.sh، باستخدام تصنيفات شعبية مضللة لجذب المطورين. توصل المهارات التي حللها الباحثون برمجيات خبيثة قادرة على سرقة بيانات اعتماد المتصفح والجلسات النشطة ومعلومات محافظ العملات المشفرة على ويندوز. قد تكون أعداد التثبيت مصطنعة؛ ولم يثبت البحث عدد الضحايا الفعليين أو تعمّد استهداف قطاع محدد. يتعلق الحادث بنشر مهارات خبيثة، وليس بثغرة مؤكدة في وكلاء البرمجة أنفسهم.\n\n✅ *الإجراء المطلوب*\n1. تحقق من مصدر مهارات الوكلاء ومحتواها قبل تثبيتها، ولا تشغّل نصوص تثبيت غير موثوقة. أزل المهارات المرتبطة بالحملة.\n2. إذا شُغّلت مهارة مشبوهة على ويندوز، اعزل الجهاز واحفظ الأدلة وحقق باستخدام المؤشرات الواردة في تقرير JFrog، وأعد بناء الأنظمة المتأثرة عند الحاجة. من جهاز سليم، ألغِ الجلسات وغيّر كلمات المرور والرموز والمفاتيح المعرضة للخطر وقيّم المحافظ المتأثرة.\n\n🔗 *المصادر*\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+                "website": "العنوان: JFrog ترصد حملة لنشر آلاف المهارات الخبيثة لوكلاء البرمجة بالذكاء الاصطناعي\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: حملة برمجيات خبيثة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: رصدت JFrog حملة مستمرة لنشر أكثر من 4,000 مهارة خبيثة لوكلاء البرمجة عبر دليل skills.sh، باستخدام تصنيفات شعبية مضللة لجذب المطورين. توصل المهارات التي حللها الباحثون برمجيات خبيثة قادرة على سرقة بيانات اعتماد المتصفح والجلسات النشطة ومعلومات محافظ العملات المشفرة على ويندوز. قد تكون أعداد التثبيت مصطنعة؛ ولم يثبت البحث عدد الضحايا الفعليين أو تعمّد استهداف قطاع محدد. يتعلق الحادث بنشر مهارات خبيثة، وليس بثغرة مؤكدة في وكلاء البرمجة أنفسهم.\n\nالتقنيات المتأثرة: دليل skills.sh وبيئات وكلاء البرمجة بالذكاء الاصطناعي على ويندوز\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من مصدر مهارات الوكلاء ومحتواها قبل تثبيتها، ولا تشغّل نصوص تثبيت غير موثوقة. أزل المهارات المرتبطة بالحملة.\n2. إذا شُغّلت مهارة مشبوهة على ويندوز، اعزل الجهاز واحفظ الأدلة وحقق باستخدام المؤشرات الواردة في تقرير JFrog، وأعد بناء الأنظمة المتأثرة عند الحاجة. من جهاز سليم، ألغِ الجلسات وغيّر كلمات المرور والرموز والمفاتيح المعرضة للخطر وقيّم المحافظ المتأثرة.\n\nالمراجع:\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+              }
+            }
+          },
+          "delayed_alert": false
+        }
+      ]
+    },
+    {
+      "id": "news-live-gemini-cli-genesis-ci-execution-2026-12-19",
+      "type": "news",
+      "title": "Researchers confirm malicious code execution in Gemini CLI and Genesis CI workflows",
+      "product": "Gemini CLI and Genesis continuous-integration workflows",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-21T14:05:22.731Z",
+      "updated_at": "2026-12-21T14:05:22.731Z",
+      "display_identity": {
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-gemini-cli-genesis-ci-execution-2026-12-19",
+          "type": "Cyber News – Software Supply Chain Attack",
+          "title": "Researchers confirm malicious code execution in Gemini CLI and Genesis CI workflows",
+          "product": "Gemini CLI and Genesis continuous-integration workflows",
+          "severity": "Not rated",
+          "reported_at": "2026-12-21T14:05:22.731Z",
+          "source_date": "2026-12-19",
+          "cves": [],
+          "sources": [
+            "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+            "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack"
+          ],
+          "summary": "SafeDep and StepSecurity reported malicious activity against several public software projects on 18–19 December. StepSecurity corroborated unauthorized code execution in CI jobs for Gemini CLI and Genesis that had access to sensitive build credentials, and the publication of encrypted workflow outputs. The actual contents of those outputs and downstream customer or release compromise have not been independently established. Other preview builds were investigated, but their successful compromise is not established here. Deliberate targeting of an industry sector has not been established.",
+          "recommended_action": "1. Maintainers of the affected CI workflows should revoke and rotate credentials accessible to affected jobs, review their usage and preserve build and repository audit evidence.\n2. Teams using comparable CI or preview-build workflows should isolate untrusted builds from secrets, require appropriate approval before running untrusted contributions, and review recent executions. Verify build and release integrity before trusting artifacts.",
+          "relevant_audience": "Software project maintainers and organizations responsible for CI/CD and software supply-chain security",
+          "display_identity": {
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Gemini CLI and Genesis continuous-integration workflows"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+              "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack"
+            ],
+            "checked_at": "2026-12-21T14:05:22.731Z",
+            "reason": "Original research does not establish deliberate industry targeting."
+          },
+          "timeline": [
+            "Research published: 2026-12-19 (exact time unverified)",
+            "Verified by monitor: 2026-12-21T14:05:22.731Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Research published 19 December 2026 (exact time unverified). CI credential review remains relevant. The reason for late identification is not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Software Supply Chain Attack\n\n*Product:* Gemini CLI and Genesis continuous-integration workflows\n*Severity:* Not rated\n\n📅 *Timeline*\n- Research published: 2026-12-19 (exact time unverified)\n- Verified by monitor: 2026-12-21T14:05:22.731Z\n\n🎯 *Relevant audience:* Software project maintainers and organizations responsible for CI/CD and software supply-chain security\n\n📝 *Summary*\nSafeDep and StepSecurity reported malicious activity against several public software projects on 18–19 December. StepSecurity corroborated unauthorized code execution in CI jobs for Gemini CLI and Genesis that had access to sensitive build credentials, and the publication of encrypted workflow outputs. The actual contents of those outputs and downstream customer or release compromise have not been independently established. Other preview builds were investigated, but their successful compromise is not established here. Deliberate targeting of an industry sector has not been established.\n\n✅ *Required action*\n1. Maintainers of the affected CI workflows should revoke and rotate credentials accessible to affected jobs, review their usage and preserve build and repository audit evidence.\n2. Teams using comparable CI or preview-build workflows should isolate untrusted builds from secrets, require appropriate approval before running untrusted contributions, and review recent executions. Verify build and release integrity before trusting artifacts.\n\n🔗 *Sources*\nSafeDep research:\nhttps://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase\n\nStepSecurity independent investigation:\nhttps://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+            "website": "Title: Researchers confirm malicious code execution in Gemini CLI and Genesis CI workflows\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Software Supply Chain Attack\nTLP: CLEAR\nCVE: N/A\n\nOverview: SafeDep and StepSecurity reported malicious activity against several public software projects on 18–19 December. StepSecurity corroborated unauthorized code execution in CI jobs for Gemini CLI and Genesis that had access to sensitive build credentials, and the publication of encrypted workflow outputs. The actual contents of those outputs and downstream customer or release compromise have not been independently established. Other preview builds were investigated, but their successful compromise is not established here. Deliberate targeting of an industry sector has not been established.\n\nAffected Technologies: Gemini CLI and Genesis continuous-integration workflows\n\nImpacted Sectors: ICT Sector\n\nMitigation and Immediate Actions:\n1. Maintainers of the affected CI workflows should revoke and rotate credentials accessible to affected jobs, review their usage and preserve build and repository audit evidence.\n2. Teams using comparable CI or preview-build workflows should isolate untrusted builds from secrets, require appropriate approval before running untrusted contributions, and review recent executions. Verify build and release integrity before trusting artifacts.\n\nReferences:\nSafeDep research:\nhttps://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase\n\nStepSecurity independent investigation:\nhttps://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack"
+          },
+          "translations": {
+            "ar": {
+              "title": "باحثون يؤكدون تشغيل شيفرة خبيثة ضمن مسارات التكامل المستمر لمشروعي Gemini CLI وGenesis",
+              "type": "خبر سيبراني: هجوم على سلسلة توريد البرمجيات",
+              "product": "مسارات التكامل المستمر لمشروعي Gemini CLI وGenesis",
+              "summary": "أفادت SafeDep وStepSecurity بوجود نشاط خبيث استهدف عدة مشاريع برمجية عامة في 18 و19 ديسمبر. وأكدت StepSecurity تشغيل شيفرة دون تصريح في مهام التكامل المستمر لمشروعي Gemini CLI وGenesis، كان بإمكانها الوصول إلى بيانات اعتماد حساسة خاصة بالبناء، ونشر مخرجات مشفرة من تلك المهام. ولم يُتحقق بشكل مستقل من المحتويات الفعلية للمخرجات أو اختراق عملاء لاحقين أو الإصدارات المنشورة. دُرست عمليات بناء أخرى للمعاينة، لكن لم يثبت نجاح اختراقها هنا. ولم يثبت تعمّد استهداف قطاع معين.",
+              "recommended_action": "1. على القائمين على مسارات التكامل المستمر المتأثرة إلغاء بيانات الاعتماد التي أمكن الوصول إليها من المهام المتأثرة وتدويرها ومراجعة استخدامها وحفظ أدلة تدقيق البناء والمستودعات.\n2. على الفرق التي تستخدم مسارات مشابهة للتكامل المستمر أو بناء المعاينة عزل عمليات البناء غير الموثوقة عن الأسرار، واشتراط الموافقة المناسبة قبل تشغيل مساهمات غير موثوقة، ومراجعة عمليات التشغيل الأخيرة والتحقق من سلامة البناء والإصدارات قبل الوثوق بالمخرجات.",
+              "relevant_audience": "القائمون على المشاريع البرمجية والجهات المسؤولة عن التكامل والتسليم المستمر وأمن سلسلة توريد البرمجيات",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشر البحث في 19 ديسمبر 2026 (لم يثبت الوقت الدقيق). لا تزال مراجعة بيانات اعتماد التكامل المستمر مهمة. لم يثبت سبب تأخر الرصد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: هجوم على سلسلة توريد البرمجيات\n\n*المنتج:* مسارات التكامل المستمر لمشروعي Gemini CLI وGenesis\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- نشر البحث: 2026-12-19 (لم يثبت الوقت الدقيق)\n- تم التحقق: 2026-12-21T14:05:22.731Z\n\n🎯 *الجمهور المعني:* القائمون على المشاريع البرمجية والجهات المسؤولة عن التكامل والتسليم المستمر وأمن سلسلة توريد البرمجيات\n\n📝 *الملخص*\nأفادت SafeDep وStepSecurity بوجود نشاط خبيث استهدف عدة مشاريع برمجية عامة في 18 و19 ديسمبر. وأكدت StepSecurity تشغيل شيفرة دون تصريح في مهام التكامل المستمر لمشروعي Gemini CLI وGenesis، كان بإمكانها الوصول إلى بيانات اعتماد حساسة خاصة بالبناء، ونشر مخرجات مشفرة من تلك المهام. ولم يُتحقق بشكل مستقل من المحتويات الفعلية للمخرجات أو اختراق عملاء لاحقين أو الإصدارات المنشورة. دُرست عمليات بناء أخرى للمعاينة، لكن لم يثبت نجاح اختراقها هنا. ولم يثبت تعمّد استهداف قطاع معين.\n\n✅ *الإجراء المطلوب*\n1. على القائمين على مسارات التكامل المستمر المتأثرة إلغاء بيانات الاعتماد التي أمكن الوصول إليها من المهام المتأثرة وتدويرها ومراجعة استخدامها وحفظ أدلة تدقيق البناء والمستودعات.\n2. على الفرق التي تستخدم مسارات مشابهة للتكامل المستمر أو بناء المعاينة عزل عمليات البناء غير الموثوقة عن الأسرار، واشتراط الموافقة المناسبة قبل تشغيل مساهمات غير موثوقة، ومراجعة عمليات التشغيل الأخيرة والتحقق من سلامة البناء والإصدارات قبل الوثوق بالمخرجات.\n\n🔗 *المصادر*\nSafeDep research:\nhttps://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase\n\nStepSecurity independent investigation:\nhttps://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+                "website": "العنوان: باحثون يؤكدون تشغيل شيفرة خبيثة ضمن مسارات التكامل المستمر لمشروعي Gemini CLI وGenesis\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: هجوم على سلسلة توريد البرمجيات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت SafeDep وStepSecurity بوجود نشاط خبيث استهدف عدة مشاريع برمجية عامة في 18 و19 ديسمبر. وأكدت StepSecurity تشغيل شيفرة دون تصريح في مهام التكامل المستمر لمشروعي Gemini CLI وGenesis، كان بإمكانها الوصول إلى بيانات اعتماد حساسة خاصة بالبناء، ونشر مخرجات مشفرة من تلك المهام. ولم يُتحقق بشكل مستقل من المحتويات الفعلية للمخرجات أو اختراق عملاء لاحقين أو الإصدارات المنشورة. دُرست عمليات بناء أخرى للمعاينة، لكن لم يثبت نجاح اختراقها هنا. ولم يثبت تعمّد استهداف قطاع معين.\n\nالتقنيات المتأثرة: مسارات التكامل المستمر لمشروعي Gemini CLI وGenesis\n\nالقطاعات المتأثرة: قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على القائمين على مسارات التكامل المستمر المتأثرة إلغاء بيانات الاعتماد التي أمكن الوصول إليها من المهام المتأثرة وتدويرها ومراجعة استخدامها وحفظ أدلة تدقيق البناء والمستودعات.\n2. على الفرق التي تستخدم مسارات مشابهة للتكامل المستمر أو بناء المعاينة عزل عمليات البناء غير الموثوقة عن الأسرار، واشتراط الموافقة المناسبة قبل تشغيل مساهمات غير موثوقة، ومراجعة عمليات التشغيل الأخيرة والتحقق من سلامة البناء والإصدارات قبل الوثوق بالمخرجات.\n\nالمراجع:\nSafeDep research:\nhttps://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase\n\nStepSecurity independent investigation:\nhttps://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "impacted_sectors": [
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-hmrc-2023-data-breach",
       "type": "news",
