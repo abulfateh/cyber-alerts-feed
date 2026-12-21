@@ -213,7 +213,7 @@ self.addEventListener('notificationclick', e=>{
  const id=eventId(e.notification.data?.eventId)||eventId(e.notification.tag);
  const test=e.notification.tag==='cyber-alerts-test'||pairTag(e.notification.tag);
  const url=new URL('index.html',self.registration.scope);
- url.searchParams.set('release','2026.12.19.025');
+ url.searchParams.set('release','2026.12.22.026');
  if(id)url.hash='event='+id;
  else if(test)url.hash='notifications';
  e.notification.close();
