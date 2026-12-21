@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-21T09:59:29.452Z",
+    "last_included_at": "2026-12-21T11:57:08.038Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,100 @@
     }
   },
   "counts": {
-    "records": 1903,
+    "records": 1904,
     "vulnerability": 508,
-    "news": 1395,
+    "news": 1396,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-hmrc-2023-data-breach",
+      "type": "news",
+      "title": "UK tax authority: regulator confirms 8.5 million people affected by 2023 data breach",
+      "product": "HM Revenue & Customs legacy customer contact records",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-21T11:57:08.038Z",
+      "updated_at": "2026-12-21T11:57:08.038Z",
+      "display_identity": {
+        "product": null,
+        "company": null,
+        "affected_organizations": [
+          {
+            "name": "HM Revenue & Customs",
+            "domain": "gov.uk"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-hmrc-2023-data-breach-regulatory-finding-2026-12-18",
+          "type": "Cyber News – Data Leak",
+          "title": "UK tax authority: regulator confirms 8.5 million people affected by 2023 data breach",
+          "product": "HM Revenue & Customs legacy customer contact records",
+          "severity": "Not rated",
+          "reported_at": "2026-12-21T11:57:08.038Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident",
+            "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/",
+            "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasnt-kept-my-information-safe-what-should-i-do/what-steps-can-i-take-if-ive-been-affected-by-a-personal-data-breach/"
+          ],
+          "summary": "On 18 December 2026, the UK Information Commission published a reprimand confirming that a 2023 cyberattack resulted in unauthorized extraction of data concerning approximately 8.5 million people. HMRC says the affected legacy records contained contact details and information about when customers contacted it; tax accounts were not accessed, and HMRC found no linked fraud or financial loss. The regulator identified shortcomings in vulnerability management and monitoring. This is a newly published regulatory finding about a 2023 incident, not a new attack. Deliberate sector targeting has not been established.",
+          "recommended_action": "1. Treat unexpected HMRC messages and requests for personal information with caution; confirm them independently through GOV.UK rather than following unsolicited links.\n2. Public-sector security teams should review vulnerability management and monitoring for legacy systems, addressing exposed assets and verifying that security telemetry is functioning.",
+          "relevant_audience": "Individuals whose HMRC contact records were affected; UK public-sector security teams",
+          "display_identity": {
+            "product": null,
+            "company": null,
+            "affected_organizations": [
+              {
+                "name": "HM Revenue & Customs",
+                "domain": "gov.uk"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "HM Revenue & Customs legacy customer contact records"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident",
+              "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/"
+            ],
+            "checked_at": "2026-12-21T11:57:08.038Z",
+            "reason": "Both named official sources confirm the affected government body but do not establish deliberate sector targeting."
+          },
+          "timeline": [
+            "Incident: late 2023",
+            "NCSC notified HMRC: January 2024",
+            "Regulator notified: February 2024",
+            "ICO finding and HMRC response: 2026-12-18 (date only)",
+            "Verified by monitor: 2026-12-21T11:57:08.038Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Regulatory finding published 18 December 2026 (exact time unverified). Phishing precautions and legacy-system controls remain relevant. The reason for late identification is not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* HM Revenue & Customs legacy customer contact records\n*Severity:* Not rated\n\n📅 *Timeline*\n- Incident: late 2023\n- NCSC notified HMRC: January 2024\n- Reported to regulator: February 2024\n- Regulatory finding and HMRC response: 18 December 2026\n\n🎯 *Relevant audience:* Individuals whose HMRC contact records were affected; UK public-sector security teams\n\n📝 *Summary*\nOn 18 December 2026, the UK Information Commission published a reprimand confirming that a 2023 cyberattack resulted in unauthorized extraction of data concerning approximately 8.5 million people. HMRC says the affected legacy records contained contact details and information about when customers contacted it; tax accounts were not accessed, and HMRC found no linked fraud or financial loss. The regulator identified shortcomings in vulnerability management and monitoring. This is a newly published regulatory finding about a 2023 incident, not a new attack. Deliberate sector targeting has not been established.\n\n✅ *Required action*\n1. Treat unexpected HMRC messages and requests for personal information with caution; confirm them independently through GOV.UK rather than following unsolicited links.\n2. Public-sector security teams should review vulnerability management and monitoring for legacy systems, addressing exposed assets and verifying that security telemetry is functioning.\n\n🔗 *Sources*\nhttps://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident\n\nhttps://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/\n\nhttps://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasnt-kept-my-information-safe-what-should-i-do/what-steps-can-i-take-if-ive-been-affected-by-a-personal-data-breach/",
+            "website": "Title: UK tax authority: regulator confirms 8.5 million people affected by 2023 data breach\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: On 18 December 2026, the UK Information Commission published a reprimand confirming that a 2023 cyberattack resulted in unauthorized extraction of data concerning approximately 8.5 million people. HMRC says the affected legacy records contained contact details and information about when customers contacted it; tax accounts were not accessed, and HMRC found no linked fraud or financial loss. The regulator identified shortcomings in vulnerability management and monitoring. This is a newly published regulatory finding about a 2023 incident, not a new attack. Deliberate sector targeting has not been established.\n\nAffected Technologies: HM Revenue & Customs legacy customer contact records\n\nImpacted Sectors: Government Sector\n\nMitigation and Immediate Actions:\n1. Treat unexpected HMRC messages and requests for personal information with caution; confirm them independently through GOV.UK rather than following unsolicited links.\n2. Public-sector security teams should review vulnerability management and monitoring for legacy systems, addressing exposed assets and verifying that security telemetry is functioning.\n\nReferences:\nhttps://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident\nhttps://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/\nhttps://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasnt-kept-my-information-safe-what-should-i-do/what-steps-can-i-take-if-ive-been-affected-by-a-personal-data-breach/"
+          },
+          "translations": {
+            "ar": {
+              "title": "هيئة الضرائب البريطانية: الجهة الرقابية تؤكد تأثر نحو 8.5 مليون شخص بتسرب بيانات عام 2023",
+              "type": "خبر سيبراني: تسرّب بيانات",
+              "product": "سجلات اتصال عملاء هيئة الضرائب البريطانية في مركز بيانات قديم",
+              "summary": "في 18 ديسمبر 2026 نشرت الجهة الرقابية البريطانية لحماية البيانات توبيخاً رسمياً يؤكد أن هجوماً سيبرانياً وقع عام 2023 أدى إلى استخراج بيانات تخص نحو 8.5 مليون شخص دون تصريح. وأفادت هيئة الضرائب بأن السجلات القديمة المتأثرة شملت بيانات الاتصال ومعلومات عن مواعيد تواصل العملاء معها، ولم يجر الوصول إلى الحسابات الضريبية، ولم تجد الهيئة دليلاً على احتيال أو خسائر مالية مرتبطة بالحادث. وحددت الجهة الرقابية أوجه قصور في إدارة الثغرات والرصد. هذا تطور رقابي نُشر حديثاً بشأن حادث عام 2023، وليس هجوماً جديداً. لم يثبت تعمّد استهداف قطاع معين.",
+              "recommended_action": "1. تعامل بحذر مع الرسائل غير المتوقعة المنسوبة لهيئة الضرائب وطلبات البيانات الشخصية، وتحقق منها بشكل مستقل عبر GOV.UK بدلاً من اتباع الروابط غير المطلوبة.\n2. على فرق أمن القطاع الحكومي مراجعة إدارة الثغرات والرصد للأنظمة القديمة ومعالجة الأصول المعرضة والتحقق من عمل بيانات الرصد الأمني.",
+              "relevant_audience": "الأفراد الذين تأثرت سجلات اتصالهم لدى هيئة الضرائب البريطانية وفرق أمن القطاع الحكومي في المملكة المتحدة",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت النتيجة الرقابية في 18 ديسمبر 2026 (لم يثبت الوقت الدقيق). لا تزال احتياطات التصيد وضوابط الأنظمة القديمة مهمة. لم يثبت سبب تأخر الرصد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسرّب بيانات\n\n*المنتج:* سجلات اتصال عملاء هيئة الضرائب البريطانية في مركز بيانات قديم\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- الحادث: أواخر 2023\n- إخطار الهيئة من المركز الوطني للأمن السيبراني البريطاني: يناير 2024\n- إبلاغ الجهة الرقابية: فبراير 2024\n- النتيجة الرقابية ورد الهيئة: 18 ديسمبر 2026\n\n🎯 *الجمهور المعني:* الأفراد الذين تأثرت سجلات اتصالهم لدى هيئة الضرائب البريطانية وفرق أمن القطاع الحكومي في المملكة المتحدة\n\n📝 *الملخص*\nفي 18 ديسمبر 2026 نشرت الجهة الرقابية البريطانية لحماية البيانات توبيخاً رسمياً يؤكد أن هجوماً سيبرانياً وقع عام 2023 أدى إلى استخراج بيانات تخص نحو 8.5 مليون شخص دون تصريح. وأفادت هيئة الضرائب بأن السجلات القديمة المتأثرة شملت بيانات الاتصال ومعلومات عن مواعيد تواصل العملاء معها، ولم يجر الوصول إلى الحسابات الضريبية، ولم تجد الهيئة دليلاً على احتيال أو خسائر مالية مرتبطة بالحادث. وحددت الجهة الرقابية أوجه قصور في إدارة الثغرات والرصد. هذا تطور رقابي نُشر حديثاً بشأن حادث عام 2023، وليس هجوماً جديداً. لم يثبت تعمّد استهداف قطاع معين.\n\n✅ *الإجراء المطلوب*\n1. تعامل بحذر مع الرسائل غير المتوقعة المنسوبة لهيئة الضرائب وطلبات البيانات الشخصية، وتحقق منها بشكل مستقل عبر GOV.UK بدلاً من اتباع الروابط غير المطلوبة.\n2. على فرق أمن القطاع الحكومي مراجعة إدارة الثغرات والرصد للأنظمة القديمة ومعالجة الأصول المعرضة والتحقق من عمل بيانات الرصد الأمني.\n\n🔗 *المصادر*\nhttps://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident\n\nhttps://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/\n\nhttps://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasnt-kept-my-information-safe-what-should-i-do/what-steps-can-i-take-if-ive-been-affected-by-a-personal-data-breach/",
+                "website": "العنوان: هيئة الضرائب البريطانية: الجهة الرقابية تؤكد تأثر نحو 8.5 مليون شخص بتسرب بيانات عام 2023\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تسرّب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: في 18 ديسمبر 2026 نشرت الجهة الرقابية البريطانية لحماية البيانات توبيخاً رسمياً يؤكد أن هجوماً سيبرانياً وقع عام 2023 أدى إلى استخراج بيانات تخص نحو 8.5 مليون شخص دون تصريح. وأفادت هيئة الضرائب بأن السجلات القديمة المتأثرة شملت بيانات الاتصال ومعلومات عن مواعيد تواصل العملاء معها، ولم يجر الوصول إلى الحسابات الضريبية، ولم تجد الهيئة دليلاً على احتيال أو خسائر مالية مرتبطة بالحادث. وحددت الجهة الرقابية أوجه قصور في إدارة الثغرات والرصد. هذا تطور رقابي نُشر حديثاً بشأن حادث عام 2023، وليس هجوماً جديداً. لم يثبت تعمّد استهداف قطاع معين.\n\nالتقنيات المتأثرة: سجلات اتصال عملاء هيئة الضرائب البريطانية في مركز بيانات قديم\n\nالقطاعات المتأثرة: القطاع الحكومي\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تعامل بحذر مع الرسائل غير المتوقعة المنسوبة لهيئة الضرائب وطلبات البيانات الشخصية، وتحقق منها بشكل مستقل عبر GOV.UK بدلاً من اتباع الروابط غير المطلوبة.\n2. على فرق أمن القطاع الحكومي مراجعة إدارة الثغرات والرصد للأنظمة القديمة ومعالجة الأصول المعرضة والتحقق من عمل بيانات الرصد الأمني.\n\nالمراجع:\nhttps://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident\nhttps://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/\nhttps://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasnt-kept-my-information-safe-what-should-i-do/what-steps-can-i-take-if-ive-been-affected-by-a-personal-data-breach/"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-renfe-viajeros-december-2026-data-breach",
       "type": "news",
@@ -86297,7 +86385,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-21T09:59:29.452Z"
+    "last_verified_event_at": "2026-12-21T11:57:08.038Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
