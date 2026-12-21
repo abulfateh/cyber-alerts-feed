@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-21T02:57:14.835Z",
+    "last_included_at": "2026-12-21T09:59:29.452Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -2284,14 +2284,14 @@
     {
       "id": "cve-2026-127227",
       "type": "vulnerability",
-      "title": "Keycloak fixes critical authentication bypass in external identity brokering",
+      "title": "Public proof of concept reported for critical Keycloak authentication bypass",
       "product": "Keycloak and Red Hat identity products",
       "cves": [
         "CVE-2026-127227"
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-17T13:34:03.618Z",
-      "updated_at": "2026-12-17T13:34:03.618Z",
+      "updated_at": "2026-12-21T09:59:29.452Z",
       "vendor": "Red Hat",
       "exploitability_status": "unknown",
       "exploitability_evidence": "The reviewed advisories do not establish real-world exploitation.",
@@ -2299,7 +2299,7 @@
       "configuration_required_evidence": "CERT-EU identifies deployment with external identity brokering as the affected scope.",
       "typical_exposure": "unknown",
       "typical_exposure_evidence": "The reviewed sources do not establish typical placement for this affected identity endpoint across deployment models.",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
       "social_trend_checked_at": null,
       "display_identity": {
@@ -2396,8 +2396,110 @@
               }
             }
           }
+        },
+        {
+          "id": "evt-live-cve-2026-127227-keycloak-public-poc-2026-12-18",
+          "title": "Public proof of concept reported for critical Keycloak authentication bypass",
+          "type": "Material Update",
+          "summary": "The Netherlands NCSC reports a publicly available proof of concept for CVE-2026-127227 (CVSS 9.6). The issue affects Keycloak deployments using external identity brokering and can permit unauthorized account access. No confirmed exploitation in the wild is established by the cited advisories. Prioritize the available fixes.",
+          "recommended_action": "1. Update affected upstream Keycloak deployments to 26.8.3 or a later supported version containing the fix.\n2. Apply the appropriate Red Hat security errata for the deployed branch.\n3. Review identity security logs for suspicious account-access activity and investigate anomalies; verify the installed fixed version.",
+          "relevant_audience": "Organizations using Keycloak or Red Hat identity products with external identity brokering; identity and security administrators",
+          "source_date": "2026-12-18",
+          "reported_at": "2026-12-21T09:59:29.452Z",
+          "cves": [
+            "CVE-2026-127227"
+          ],
+          "severity": "Critical",
+          "cvss_score": 9.6,
+          "product": "Keycloak and Red Hat identity products",
+          "sources": [
+            "https://advisories.ncsc.nl/2026/ncsc-2026-0593.html",
+            "https://access.redhat.com/security/cve/cve-2026-127227",
+            "https://www.keycloak.org/2026/12/keycloak-2683-released"
+          ],
+          "affected_technologies": [
+            "Keycloak 26.8.2",
+            "Red Hat build of Keycloak 26.4 and 26.6",
+            "Red Hat Single Sign-On 7.6"
+          ],
+          "display_identity": {
+            "product": "Keycloak and Red Hat identity products",
+            "company": {
+              "name": "Red Hat",
+              "domain": "redhat.com"
+            },
+            "affected_organizations": []
+          },
+          "timeline": [
+            "Original disclosure: 2026-12-15",
+            "NCSC-NL advisory: 2026-12-18 13:11 UTC",
+            "Report recorded: 2026-12-21 09:59 UTC"
+          ],
+          "delay_reason": "NCSC-NL published this update on 18 December 2026. Verified later during ongoing review; affected deployments still require the fix.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "The advisories do not establish targeted sectors.",
+            "sources": [
+              "https://advisories.ncsc.nl/2026/ncsc-2026-0593.html",
+              "https://access.redhat.com/security/cve/cve-2026-127227",
+              "https://www.keycloak.org/2026/12/keycloak-2683-released"
+            ],
+            "checked_at": "2026-12-21T09:59:29.452Z"
+          },
+          "assessment": {
+            "vendor": "Red Hat",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "The reviewed advisories do not establish real-world exploitation.",
+            "configuration_required": "non_default_required",
+            "configuration_required_evidence": "CERT-EU identifies deployment with external identity brokering as the affected scope.",
+            "typical_exposure": "unknown",
+            "typical_exposure_evidence": "The reviewed sources do not establish typical placement for this affected identity endpoint across deployment models.",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "product": "Keycloak and Red Hat identity products",
+            "public_exploit_evidence": {
+              "sources": [
+                "https://advisories.ncsc.nl/2026/ncsc-2026-0593.html"
+              ],
+              "notes": "NCSC-NL advisory dated 18 December 2026 confirms a public proof of concept. Availability is distinct from in-the-wild exploitation.",
+              "reviewed_at": "2026-12-21T09:59:29.452Z"
+            }
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nNCSC-NL published this update on 18 December 2026. Verified later during ongoing review; affected deployments still require the fix.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Material Update\n\n*Product:* Keycloak and Red Hat identity products\n*Severity:* Critical\n*CVSS:* 9.6\n*CVE:* CVE-2026-127227\n*Affected versions:* Keycloak 26.8.2; Red Hat build of Keycloak 26.4 and 26.6; Red Hat Single Sign-On 7.6\n\n📅 *Timeline*\n- Original disclosure: 2026-12-15\n- NCSC-NL advisory: 2026-12-18 13:11 UTC\n- Report recorded: 2026-12-21 09:59 UTC\n\n🎯 *Relevant audience:* Organizations using Keycloak or Red Hat identity products with external identity brokering; identity and security administrators\n\n📝 *Summary*\nThe Netherlands NCSC reports a publicly available proof of concept for CVE-2026-127227 (CVSS 9.6). The issue affects Keycloak deployments using external identity brokering and can permit unauthorized account access. No confirmed exploitation in the wild is established by the cited advisories. Prioritize the available fixes.\n\n✅ *Required action*\n1. Update affected upstream Keycloak deployments to 26.8.3 or a later supported version containing the fix.\n2. Apply the appropriate Red Hat security errata for the deployed branch.\n3. Review identity security logs for suspicious account-access activity and investigate anomalies; verify the installed fixed version.\n\n🔗 *Sources*\nNCSC-NL security advisory:\nhttps://advisories.ncsc.nl/2026/ncsc-2026-0593.html\n\nRed Hat Product Security:\nhttps://access.redhat.com/security/cve/cve-2026-127227\n\nKeycloak release announcement:\nhttps://www.keycloak.org/2026/12/keycloak-2683-released",
+            "website": "Title: Public proof of concept reported for critical Keycloak authentication bypass\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.6\nThreat Type: Material Update\nTLP: CLEAR\nCVE: CVE-2026-127227\n\nOverview: The Netherlands NCSC reports a publicly available proof of concept for CVE-2026-127227 (CVSS 9.6). The issue affects Keycloak deployments using external identity brokering and can permit unauthorized account access. No confirmed exploitation in the wild is established by the cited advisories. Prioritize the available fixes.\nAffected Technologies: Keycloak 26.8.2; Red Hat build of Keycloak 26.4 and 26.6; Red Hat Single Sign-On 7.6\n\nTimeline:\n- Original disclosure: 2026-12-15\n- NCSC-NL advisory: 2026-12-18 13:11 UTC\n- Report recorded: 2026-12-21 09:59 UTC\n\nMitigation and Immediate Actions:\n1. Update affected upstream Keycloak deployments to 26.8.3 or a later supported version containing the fix.\n2. Apply the appropriate Red Hat security errata for the deployed branch.\n3. Review identity security logs for suspicious account-access activity and investigate anomalies; verify the installed fixed version.\n\nReferences:\nNCSC-NL security advisory:\nhttps://advisories.ncsc.nl/2026/ncsc-2026-0593.html\n\nRed Hat Product Security:\nhttps://access.redhat.com/security/cve/cve-2026-127227\n\nKeycloak release announcement:\nhttps://www.keycloak.org/2026/12/keycloak-2683-released"
+          },
+          "translations": {
+            "ar": {
+              "title": "الإبلاغ عن توفر إثبات مفهوم علني لثغرة حرجة في مصادقة Keycloak",
+              "type": "تحديث جوهري",
+              "summary": "أعلن المركز الوطني للأمن السيبراني في هولندا توفر إثبات مفهوم علني للثغرة CVE-2026-127227 (درجة CVSS ‏9.6). تؤثر الثغرة في بيئات Keycloak التي تستخدم وساطة الهوية الخارجية وقد تتيح وصولاً غير مصرح به إلى الحسابات. لا تثبت التنبيهات المشار إليها وقوع استغلال فعلي. أعطِ الأولوية لتطبيق الإصلاحات المتاحة.",
+              "recommended_action": "1. حدّث بيئات Keycloak الأصلية المتأثرة إلى الإصدار 26.8.3 أو إصدار مدعوم أحدث يتضمن الإصلاح.\n2. طبّق التصحيحات الأمنية المناسبة لفرع Red Hat المستخدم.\n3. راجع سجلات أمن الهوية بحثاً عن أنشطة وصول مشبوهة وحقق في الحالات غير الاعتيادية، وتحقق من تثبيت الإصدار المصحح.",
+              "relevant_audience": "المؤسسات التي تستخدم Keycloak أو منتجات إدارة الهوية من Red Hat مع وسيط هوية خارجي، ومسؤولو الهوية والأمن",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nنشر المركز الهولندي هذا التحديث في 18 ديسمبر 2026. تم التحقق منه لاحقاً أثناء المراجعة المستمرة؛ ما زالت البيئات المتأثرة بحاجة إلى الإصلاح.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث جوهري\n\n*المنتج:* Keycloak ومنتجات Red Hat لإدارة الهوية\n*الخطورة:* حرجة\n*CVSS:* 9.6\n*CVE:* CVE-2026-127227\n*الإصدارات المتأثرة:* Keycloak 26.8.2; Red Hat build of Keycloak 26.4 and 26.6; Red Hat Single Sign-On 7.6\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-15\n- تنبيه المركز الهولندي: 2026-12-18 13:11 UTC\n- سُجّل التقرير: 2026-12-21 09:59 UTC\n\n🎯 *الفئة المعنية:* المؤسسات التي تستخدم Keycloak أو منتجات إدارة الهوية من Red Hat مع وسيط هوية خارجي، ومسؤولو الهوية والأمن\n\n📝 *الملخص*\nأعلن المركز الوطني للأمن السيبراني في هولندا توفر إثبات مفهوم علني للثغرة CVE-2026-127227 (درجة CVSS ‏9.6). تؤثر الثغرة في بيئات Keycloak التي تستخدم وساطة الهوية الخارجية وقد تتيح وصولاً غير مصرح به إلى الحسابات. لا تثبت التنبيهات المشار إليها وقوع استغلال فعلي. أعطِ الأولوية لتطبيق الإصلاحات المتاحة.\n\n✅ *الإجراء المطلوب*\n1. حدّث بيئات Keycloak الأصلية المتأثرة إلى الإصدار 26.8.3 أو إصدار مدعوم أحدث يتضمن الإصلاح.\n2. طبّق التصحيحات الأمنية المناسبة لفرع Red Hat المستخدم.\n3. راجع سجلات أمن الهوية بحثاً عن أنشطة وصول مشبوهة وحقق في الحالات غير الاعتيادية، وتحقق من تثبيت الإصدار المصحح.\n\n🔗 *المصادر*\nتنبيه المركز الهولندي:\nhttps://advisories.ncsc.nl/2026/ncsc-2026-0593.html\n\nأمن المنتجات لدى Red Hat:\nhttps://access.redhat.com/security/cve/cve-2026-127227\n\nإعلان إصدار Keycloak:\nhttps://www.keycloak.org/2026/12/keycloak-2683-released",
+                "website": "العنوان: الإبلاغ عن توفر إثبات مفهوم علني لثغرة حرجة في مصادقة Keycloak\nمستوى الخطورة: حرجة\nالرقم المرجعي: بانتظار الإسناد\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.6\nنوع التهديد: تحديث جوهري\nTLP: CLEAR\nCVE: CVE-2026-127227\n\nنظرة عامة: أعلن المركز الوطني للأمن السيبراني في هولندا توفر إثبات مفهوم علني للثغرة CVE-2026-127227 (درجة CVSS ‏9.6). تؤثر الثغرة في بيئات Keycloak التي تستخدم وساطة الهوية الخارجية وقد تتيح وصولاً غير مصرح به إلى الحسابات. لا تثبت التنبيهات المشار إليها وقوع استغلال فعلي. أعطِ الأولوية لتطبيق الإصلاحات المتاحة.\nالتقنيات المتأثرة: Keycloak 26.8.2; Red Hat build of Keycloak 26.4 and 26.6; Red Hat Single Sign-On 7.6\n\nالتسلسل الزمني:\n- الإفصاح الأصلي: 2026-12-15\n- تنبيه المركز الهولندي: 2026-12-18 13:11 UTC\n- سُجّل التقرير: 2026-12-21 09:59 UTC\n\nالتخفيف والإجراءات الفورية:\n1. حدّث بيئات Keycloak الأصلية المتأثرة إلى الإصدار 26.8.3 أو إصدار مدعوم أحدث يتضمن الإصلاح.\n2. طبّق التصحيحات الأمنية المناسبة لفرع Red Hat المستخدم.\n3. راجع سجلات أمن الهوية بحثاً عن أنشطة وصول مشبوهة وحقق في الحالات غير الاعتيادية، وتحقق من تثبيت الإصدار المصحح.\n\nالمراجع:\nتنبيه المركز الهولندي:\nhttps://advisories.ncsc.nl/2026/ncsc-2026-0593.html\n\nأمن المنتجات لدى Red Hat:\nhttps://access.redhat.com/security/cve/cve-2026-127227\n\nإعلان إصدار Keycloak:\nhttps://www.keycloak.org/2026/12/keycloak-2683-released"
+              },
+              "evidence": {
+                "exploitability_evidence": "لا تثبت التنبيهات التي روجعت وقوع استغلال فعلي.",
+                "configuration_required_evidence": "يحدد CERT-EU البيئات التي تستخدم وسيط هوية خارجياً باعتبارها النطاق المتأثر.",
+                "typical_exposure_evidence": "لا تثبت المصادر التي روجعت موضع النشر المعتاد لنقطة الهوية المتأثرة عبر نماذج النشر المختلفة.",
+                "public_exploit_evidence": "يؤكد تنبيه المركز الوطني للأمن السيبراني في هولندا بتاريخ 18 ديسمبر 2026 توفر إثبات مفهوم علني؛ لا يثبت ذلك وقوع استغلال فعلي."
+              }
+            }
+          },
+          "source_published_at": "2026-12-18T13:11:00Z"
         }
-      ]
+      ],
+      "public_exploit_evidence": {
+        "sources": [
+          "https://advisories.ncsc.nl/2026/ncsc-2026-0593.html"
+        ],
+        "notes": "NCSC-NL advisory dated 18 December 2026 confirms a public proof of concept. Availability is distinct from in-the-wild exploitation.",
+        "reviewed_at": "2026-12-21T09:59:29.452Z"
+      }
     },
     {
       "id": "vuln-live-cisco-asaftd-ssl-vpn-2026-12-16",
@@ -86195,7 +86297,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-19T02:32:57.494Z"
+    "last_verified_event_at": "2026-12-21T09:59:29.452Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
