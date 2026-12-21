@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-21T19:58:52.331Z",
+    "last_included_at": "2026-12-21T20:57:38.929Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,167 @@
     }
   },
   "counts": {
-    "records": 1917,
+    "records": 1919,
     "vulnerability": 510,
-    "news": 1407,
+    "news": 1409,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-alwaysdata-hosted-secrets-theft-2026-12-18",
+      "type": "news",
+      "title": "alwaysdata confirms theft of hosted credentials and urges rotation",
+      "product": "alwaysdata managed hosting",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-21T20:57:38.929Z",
+      "updated_at": "2026-12-21T20:57:38.929Z",
+      "display_identity": {
+        "affected_organizations": [
+          "alwaysdata"
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-alwaysdata-hosted-secrets-theft-2026-12-18",
+          "type": "Cyber News – Data Breach",
+          "title": "alwaysdata confirms theft of hosted credentials and urges rotation",
+          "product": "alwaysdata managed hosting",
+          "severity": "Not rated",
+          "reported_at": "2026-12-21T20:57:38.929Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-december-15-intrusion/",
+            "https://status.alwaysdata.com/operation/496/detail/"
+          ],
+          "summary": "The hosting provider confirmed an intrusion on December 15 and targeted extraction of credentials and other secrets from hosted data. It could not establish which customer secrets were taken and says it did not observe retrieval of customer files or databases as a whole. On December 19 it clarified that provider-managed passwords were stored as hashes, while secrets in customer application files and SSH keys should be rotated first. Suspended services were restored December 17.",
+          "recommended_action": "1. Rotate exposed or potentially exposed secrets immediately, starting with those stored in application files, SSH keys and external service credentials. Revoke old values.\n2. Change the hosting account password, enable MFA, and review service, database and application access.\n3. Verify file and database integrity for the provider’s incident window and review downstream services for unauthorized use.",
+          "relevant_audience": "alwaysdata customers, application owners and incident responders",
+          "display_identity": {
+            "affected_organizations": [
+              "alwaysdata"
+            ]
+          },
+          "affected_technologies": [
+            "alwaysdata managed hosting"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-december-15-intrusion/",
+              "https://status.alwaysdata.com/operation/496/detail/"
+            ],
+            "checked_at": "2026-12-21T20:57:38.929Z",
+            "reason": "The incident does not establish a sector-targeting campaign."
+          },
+          "timeline": [
+            "15 December: intrusion detected.",
+            "17 December: suspended services restored.",
+            "18–19 December: provider confirmed targeted extraction and clarified rotation priorities.",
+            "Verified by monitor: 2026-12-21T20:57:38.929Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — Public disclosure 2026-12-18; the incident remains relevant. Earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach\n\n*Product:* alwaysdata managed hosting\n*Severity:* Not rated\n\n📅 *Timeline*\n- 15 December: intrusion detected.\n- 17 December: suspended services restored.\n- 18–19 December: provider confirmed targeted extraction and clarified rotation priorities.\n\n🎯 *Relevant audience:* alwaysdata customers, application owners and incident responders\n\n📝 *Summary*\nThe hosting provider confirmed an intrusion on December 15 and targeted extraction of credentials and other secrets from hosted data. It could not establish which customer secrets were taken and says it did not observe retrieval of customer files or databases as a whole. On December 19 it clarified that provider-managed passwords were stored as hashes, while secrets in customer application files and SSH keys should be rotated first. Suspended services were restored December 17.\n\n✅ *Required action*\n1. Rotate exposed or potentially exposed secrets immediately, starting with those stored in application files, SSH keys and external service credentials. Revoke old values.\n2. Change the hosting account password, enable MFA, and review service, database and application access.\n3. Verify file and database integrity for the provider’s incident window and review downstream services for unauthorized use.\n\n🔗 *Sources*\nhttps://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-december-15-intrusion/\nhttps://status.alwaysdata.com/operation/496/detail/",
+            "website": "Title: alwaysdata confirms theft of hosted credentials and urges rotation\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\nCVE: N/A\n\nOverview: The hosting provider confirmed an intrusion on December 15 and targeted extraction of credentials and other secrets from hosted data. It could not establish which customer secrets were taken and says it did not observe retrieval of customer files or databases as a whole. On December 19 it clarified that provider-managed passwords were stored as hashes, while secrets in customer application files and SSH keys should be rotated first. Suspended services were restored December 17.\n\nAffected Technologies: alwaysdata managed hosting\n\nImpacted Sectors: Hosting and customer-hosted applications\n\nMitigation and Immediate Actions:\n1. Rotate exposed or potentially exposed secrets immediately, starting with those stored in application files, SSH keys and external service credentials. Revoke old values.\n2. Change the hosting account password, enable MFA, and review service, database and application access.\n3. Verify file and database integrity for the provider’s incident window and review downstream services for unauthorized use.\n\nReferences:\nhttps://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-december-15-intrusion/\nhttps://status.alwaysdata.com/operation/496/detail/"
+          },
+          "translations": {
+            "ar": {
+              "title": "alwaysdata تؤكد سرقة بيانات اعتماد مستضافة وتدعو إلى استبدالها",
+              "type": "خبر سيبراني: اختراق بيانات",
+              "product": "خدمة الاستضافة المُدارة من alwaysdata",
+              "summary": "أكد مزود الاستضافة وقوع اختراق في 15 ديسمبر واستخراج بيانات اعتماد وأسرار أخرى من البيانات المستضافة. ولم يحدد أسرار العملاء التي أُخذت، وقال إنه لم يرصد تنزيل ملفات العملاء أو قواعد بياناتهم كاملة. وفي 19 ديسمبر أوضح أن كلمات المرور التي يديرها المزود كانت مخزنة بصيغة تجزئة، وأن الأولوية لاستبدال الأسرار المخزنة في ملفات التطبيقات ومفاتيح SSH. واستعيدت الخدمات المعلّقة في 17 ديسمبر.",
+              "recommended_action": "1. استبدل فوراً الأسرار المكشوفة أو المحتمل كشفها، بدءاً بالأسرار المخزنة في ملفات التطبيقات ومفاتيح SSH وبيانات اعتماد الخدمات الخارجية. ألغِ القيم القديمة.\n2. غيّر كلمة مرور حساب الاستضافة وفعّل المصادقة متعددة العوامل وراجع الوصول إلى الخدمات وقواعد البيانات والتطبيقات.\n3. تحقق من سلامة الملفات وقواعد البيانات خلال الفترة التي حددها المزود وراجع الخدمات المرتبطة بحثاً عن استخدام غير مصرح به.",
+              "relevant_audience": "عملاء alwaysdata ومالكو التطبيقات وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "*تنبيه متأخر* — الإفصاح 2026-12-18؛ لا يزال ذا صلة.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق بيانات\n\n*المنتج:* خدمة الاستضافة المُدارة من alwaysdata\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 15 ديسمبر: رُصد الاختراق.\n- 17 ديسمبر: استعادت الشركة الخدمات المعلّقة.\n- 18–19 ديسمبر: أكدت الشركة استخراج الأسرار وحددت أولويات الاستبدال.\n\n🎯 *الجمهور المعني:* عملاء alwaysdata ومالكو التطبيقات وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأكد مزود الاستضافة وقوع اختراق في 15 ديسمبر واستخراج بيانات اعتماد وأسرار أخرى من البيانات المستضافة. ولم يحدد أسرار العملاء التي أُخذت، وقال إنه لم يرصد تنزيل ملفات العملاء أو قواعد بياناتهم كاملة. وفي 19 ديسمبر أوضح أن كلمات المرور التي يديرها المزود كانت مخزنة بصيغة تجزئة، وأن الأولوية لاستبدال الأسرار المخزنة في ملفات التطبيقات ومفاتيح SSH. واستعيدت الخدمات المعلّقة في 17 ديسمبر.\n\n✅ *الإجراء المطلوب*\n1. استبدل فوراً الأسرار المكشوفة أو المحتمل كشفها، بدءاً بالأسرار المخزنة في ملفات التطبيقات ومفاتيح SSH وبيانات اعتماد الخدمات الخارجية. ألغِ القيم القديمة.\n2. غيّر كلمة مرور حساب الاستضافة وفعّل المصادقة متعددة العوامل وراجع الوصول إلى الخدمات وقواعد البيانات والتطبيقات.\n3. تحقق من سلامة الملفات وقواعد البيانات خلال الفترة التي حددها المزود وراجع الخدمات المرتبطة بحثاً عن استخدام غير مصرح به.\n\n🔗 *المصادر*\nhttps://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-december-15-intrusion/\nhttps://status.alwaysdata.com/operation/496/detail/",
+                "website": "العنوان: alwaysdata تؤكد سرقة بيانات اعتماد مستضافة وتدعو إلى استبدالها\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: اختراق بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد مزود الاستضافة وقوع اختراق في 15 ديسمبر واستخراج بيانات اعتماد وأسرار أخرى من البيانات المستضافة. ولم يحدد أسرار العملاء التي أُخذت، وقال إنه لم يرصد تنزيل ملفات العملاء أو قواعد بياناتهم كاملة. وفي 19 ديسمبر أوضح أن كلمات المرور التي يديرها المزود كانت مخزنة بصيغة تجزئة، وأن الأولوية لاستبدال الأسرار المخزنة في ملفات التطبيقات ومفاتيح SSH. واستعيدت الخدمات المعلّقة في 17 ديسمبر.\n\nالتقنيات المتأثرة: خدمة الاستضافة المُدارة من alwaysdata\n\nالقطاعات المتأثرة: الاستضافة وتطبيقات العملاء المستضافة\n\nإجراءات التخفيف والإجراءات الفورية:\n1. استبدل فوراً الأسرار المكشوفة أو المحتمل كشفها، بدءاً بالأسرار المخزنة في ملفات التطبيقات ومفاتيح SSH وبيانات اعتماد الخدمات الخارجية. ألغِ القيم القديمة.\n2. غيّر كلمة مرور حساب الاستضافة وفعّل المصادقة متعددة العوامل وراجع الوصول إلى الخدمات وقواعد البيانات والتطبيقات.\n3. تحقق من سلامة الملفات وقواعد البيانات خلال الفترة التي حددها المزود وراجع الخدمات المرتبطة بحثاً عن استخدام غير مصرح به.\n\nالمراجع:\nhttps://help.alwaysdata.com/en/blog/2026-12-18-security-bulletin-december-15-intrusion/\nhttps://status.alwaysdata.com/operation/496/detail/"
+              }
+            }
+          },
+          "delayed_alert": true
+        }
+      ]
+    },
+    {
+      "id": "news-live-bpost-cyber-shipping-disruption-2026-12-19",
+      "type": "news",
+      "title": "Bpost cyber incident interrupts shipping labels and some Belgian parcel services",
+      "product": "bpost Shipping Manager and Belgian parcel shipping",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-21T20:57:38.929Z",
+      "updated_at": "2026-12-21T20:57:38.929Z",
+      "display_identity": {
+        "affected_organizations": [
+          "bpost"
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-bpost-cyber-shipping-disruption-2026-12-19",
+          "type": "Cyber News – Service Disruption",
+          "title": "Bpost cyber incident interrupts shipping labels and some Belgian parcel services",
+          "product": "bpost Shipping Manager and Belgian parcel shipping",
+          "severity": "Not rated",
+          "reported_at": "2026-12-21T20:57:38.929Z",
+          "source_date": "2026-12-19",
+          "cves": [],
+          "sources": [
+            "https://partnerplatform.bol.com/nl/nadp/cyber-incident-bpost",
+            "https://partnerplatform.bol.com/nl/mdp/storingbpost",
+            "https://nl.broekmans.be/en/blog/detail/174/bpost-cyber-incident-latest-updates-26-december-20-19-44"
+          ],
+          "summary": "The Belgian retailer bol confirmed it temporarily disconnected its digital links to delivery partner bpost following a cyber incident, affecting some deliveries, orders and returns. A separate affected retailer reported it could not generate new bpost shipping labels. Bol said some delivery volume was routed to PostNL Belgium and many orders were still proceeding. The reviewed notices do not establish the cause, customer data exposure or full restoration.",
+          "recommended_action": "1. Check the merchant or carrier’s official status before creating labels or dispatching returns.\n2. Set realistic delivery estimates and use approved alternative carriers where available.\n3. Verify unexpected parcel or payment messages through the retailer’s official channels.",
+          "relevant_audience": "Belgian merchants, logistics teams and customers using bpost delivery or returns",
+          "display_identity": {
+            "affected_organizations": [
+              "bpost"
+            ]
+          },
+          "affected_technologies": [
+            "bpost Shipping Manager and Belgian parcel shipping"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://partnerplatform.bol.com/nl/nadp/cyber-incident-bpost",
+              "https://partnerplatform.bol.com/nl/mdp/storingbpost",
+              "https://nl.broekmans.be/en/blog/detail/174/bpost-cyber-incident-latest-updates-26-december-20-19-44"
+            ],
+            "checked_at": "2026-12-21T20:57:38.929Z",
+            "reason": "The incident does not establish a sector-targeting campaign."
+          },
+          "timeline": [
+            "19 December: bol announced a precautionary disconnection.",
+            "20 December: affected retailer reported shipping label disruption.",
+            "Verified by monitor: 2026-12-21T20:57:38.929Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — Public disclosure 2026-12-19; the incident remains relevant. Earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Service Disruption\n\n*Product:* bpost Shipping Manager and Belgian parcel shipping\n*Severity:* Not rated\n\n📅 *Timeline*\n- 19 December: bol announced a precautionary disconnection.\n- 20 December: affected retailer reported shipping label disruption.\n\n🎯 *Relevant audience:* Belgian merchants, logistics teams and customers using bpost delivery or returns\n\n📝 *Summary*\nThe Belgian retailer bol confirmed it temporarily disconnected its digital links to delivery partner bpost following a cyber incident, affecting some deliveries, orders and returns. A separate affected retailer reported it could not generate new bpost shipping labels. Bol said some delivery volume was routed to PostNL Belgium and many orders were still proceeding. The reviewed notices do not establish the cause, customer data exposure or full restoration.\n\n✅ *Required action*\n1. Check the merchant or carrier’s official status before creating labels or dispatching returns.\n2. Set realistic delivery estimates and use approved alternative carriers where available.\n3. Verify unexpected parcel or payment messages through the retailer’s official channels.\n\n🔗 *Sources*\nhttps://partnerplatform.bol.com/nl/nadp/cyber-incident-bpost\nhttps://partnerplatform.bol.com/nl/mdp/storingbpost\nhttps://nl.broekmans.be/en/blog/detail/174/bpost-cyber-incident-latest-updates-26-december-20-19-44",
+            "website": "Title: Bpost cyber incident interrupts shipping labels and some Belgian parcel services\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Service Disruption\nTLP: CLEAR\nCVE: N/A\n\nOverview: The Belgian retailer bol confirmed it temporarily disconnected its digital links to delivery partner bpost following a cyber incident, affecting some deliveries, orders and returns. A separate affected retailer reported it could not generate new bpost shipping labels. Bol said some delivery volume was routed to PostNL Belgium and many orders were still proceeding. The reviewed notices do not establish the cause, customer data exposure or full restoration.\n\nAffected Technologies: bpost Shipping Manager and Belgian parcel shipping\n\nImpacted Sectors: Postal logistics and e-commerce\n\nMitigation and Immediate Actions:\n1. Check the merchant or carrier’s official status before creating labels or dispatching returns.\n2. Set realistic delivery estimates and use approved alternative carriers where available.\n3. Verify unexpected parcel or payment messages through the retailer’s official channels.\n\nReferences:\nhttps://partnerplatform.bol.com/nl/nadp/cyber-incident-bpost\nhttps://partnerplatform.bol.com/nl/mdp/storingbpost\nhttps://nl.broekmans.be/en/blog/detail/174/bpost-cyber-incident-latest-updates-26-december-20-19-44"
+          },
+          "translations": {
+            "ar": {
+              "title": "حادث سيبراني لدى bpost يعطل إصدار ملصقات الشحن وبعض خدمات الطرود في بلجيكا",
+              "type": "خبر سيبراني: تعطل خدمة",
+              "product": "منصة bpost Shipping Manager وخدمات شحن الطرود البلجيكية",
+              "summary": "أكدت منصة التجزئة bol أنها فصلت مؤقتاً روابطها الرقمية مع شريك التوصيل bpost عقب حادث سيبراني، مما أثّر على بعض عمليات التسليم والطلبات والمرتجعات. كما أفاد متجر متأثر آخر بتعذر إصدار ملصقات شحن bpost الجديدة. وذكرت bol أن جزءاً من الشحنات حُوّل إلى PostNL Belgium وأن كثيراً من الطلبات استمر. ولا تثبت الإشعارات التي تمت مراجعتها سبب الحادث أو انكشاف بيانات العملاء أو استعادة الخدمة بالكامل.",
+              "recommended_action": "1. تحقق من الحالة الرسمية لدى المتجر أو شركة الشحن قبل إصدار ملصقات أو إرسال مرتجعات.\n2. حدّث تقديرات مواعيد التسليم واستخدم شركات الشحن البديلة المعتمدة عند توفرها.\n3. تحقق من الرسائل غير المتوقعة بشأن الطرود أو الدفع عبر القنوات الرسمية للمتجر.",
+              "relevant_audience": "التجار في بلجيكا وفرق الخدمات اللوجستية والعملاء المستخدمون لخدمة bpost للتوصيل أو المرتجعات",
+              "formats": {
+                "chat": "*تنبيه متأخر* — الإفصاح 2026-12-19؛ لا يزال ذا صلة.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تعطل خدمة\n\n*المنتج:* منصة bpost Shipping Manager وخدمات شحن الطرود البلجيكية\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 19 ديسمبر: أعلنت bol الفصل الاحترازي للروابط الرقمية.\n- 20 ديسمبر: أفاد متجر متأثر بتعطل إصدار ملصقات الشحن.\n\n🎯 *الجمهور المعني:* التجار في بلجيكا وفرق الخدمات اللوجستية والعملاء المستخدمون لخدمة bpost للتوصيل أو المرتجعات\n\n📝 *الملخص*\nأكدت منصة التجزئة bol أنها فصلت مؤقتاً روابطها الرقمية مع شريك التوصيل bpost عقب حادث سيبراني، مما أثّر على بعض عمليات التسليم والطلبات والمرتجعات. كما أفاد متجر متأثر آخر بتعذر إصدار ملصقات شحن bpost الجديدة. وذكرت bol أن جزءاً من الشحنات حُوّل إلى PostNL Belgium وأن كثيراً من الطلبات استمر. ولا تثبت الإشعارات التي تمت مراجعتها سبب الحادث أو انكشاف بيانات العملاء أو استعادة الخدمة بالكامل.\n\n✅ *الإجراء المطلوب*\n1. تحقق من الحالة الرسمية لدى المتجر أو شركة الشحن قبل إصدار ملصقات أو إرسال مرتجعات.\n2. حدّث تقديرات مواعيد التسليم واستخدم شركات الشحن البديلة المعتمدة عند توفرها.\n3. تحقق من الرسائل غير المتوقعة بشأن الطرود أو الدفع عبر القنوات الرسمية للمتجر.\n\n🔗 *المصادر*\nhttps://partnerplatform.bol.com/nl/nadp/cyber-incident-bpost\nhttps://partnerplatform.bol.com/nl/mdp/storingbpost\nhttps://nl.broekmans.be/en/blog/detail/174/bpost-cyber-incident-latest-updates-26-december-20-19-44",
+                "website": "العنوان: حادث سيبراني لدى bpost يعطل إصدار ملصقات الشحن وبعض خدمات الطرود في بلجيكا\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تعطل خدمة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت منصة التجزئة bol أنها فصلت مؤقتاً روابطها الرقمية مع شريك التوصيل bpost عقب حادث سيبراني، مما أثّر على بعض عمليات التسليم والطلبات والمرتجعات. كما أفاد متجر متأثر آخر بتعذر إصدار ملصقات شحن bpost الجديدة. وذكرت bol أن جزءاً من الشحنات حُوّل إلى PostNL Belgium وأن كثيراً من الطلبات استمر. ولا تثبت الإشعارات التي تمت مراجعتها سبب الحادث أو انكشاف بيانات العملاء أو استعادة الخدمة بالكامل.\n\nالتقنيات المتأثرة: منصة bpost Shipping Manager وخدمات شحن الطرود البلجيكية\n\nالقطاعات المتأثرة: الخدمات البريدية والتجارة الإلكترونية\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من الحالة الرسمية لدى المتجر أو شركة الشحن قبل إصدار ملصقات أو إرسال مرتجعات.\n2. حدّث تقديرات مواعيد التسليم واستخدم شركات الشحن البديلة المعتمدة عند توفرها.\n3. تحقق من الرسائل غير المتوقعة بشأن الطرود أو الدفع عبر القنوات الرسمية للمتجر.\n\nالمراجع:\nhttps://partnerplatform.bol.com/nl/nadp/cyber-incident-bpost\nhttps://partnerplatform.bol.com/nl/mdp/storingbpost\nhttps://nl.broekmans.be/en/blog/detail/174/bpost-cyber-incident-latest-updates-26-december-20-19-44"
+              }
+            }
+          },
+          "delayed_alert": true
+        }
+      ]
+    },
     {
       "id": "news-live-ivanti-cloud-itsm-suspension-2026-12-21",
       "type": "news",
