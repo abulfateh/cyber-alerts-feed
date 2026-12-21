@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-20T20:55:14.301Z",
+    "last_included_at": "2026-12-21T02:57:14.835Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -749,7 +749,7 @@
     {
       "id": "cve-2026-138442",
       "type": "vulnerability",
-      "title": "ServiceNow patches a critical sandbox issue in AI Platform",
+      "title": "ServiceNow confirms limited exploitation of critical AI Platform vulnerability",
       "product": "ServiceNow AI Platform",
       "vendor": "ServiceNow",
       "severity": "Critical",
@@ -757,7 +757,7 @@
         "CVE-2026-138442"
       ],
       "first_reported_at": "2026-12-18T14:33:15.970Z",
-      "updated_at": "2026-12-18T14:33:15.970Z",
+      "updated_at": "2026-12-21T02:57:14.835Z",
       "display_identity": {
         "product": "ServiceNow AI Platform",
         "company": {
@@ -769,8 +769,15 @@
       "assessment": {
         "vendor": "ServiceNow",
         "product": "ServiceNow AI Platform",
-        "exploitability_status": "unknown",
-        "exploitability_evidence": "ServiceNow’s advisory says it did not identify malicious exploitation; this does not rule out exploitation elsewhere.",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json",
+            "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+          ],
+          "notes": "ServiceNow CNA explicitly confirms limited exploitation before remediation, identified affected customers notified; no evidence establishing widespread exploitation."
+        },
         "configuration_required": "unknown",
         "typical_exposure": "unknown",
         "public_exploit_status": "unknown",
@@ -835,6 +842,93 @@
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* ServiceNow AI Platform\n*الخطورة:* حرجة\n*CVE:* CVE-2026-138442\n\n📅 *التسلسل الزمني*\nيؤرخ المورّد النشر الأول للنشرة في 2026-12-16 وإصدار معرّف الثغرة في 2026-12-17. ونشر المركز الكندي للأمن السيبراني نشرته في 2026-12-18.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو منصة ServiceNow وفرق إدارة الثغرات\n\n📝 *الملخص*\nأعلنت ServiceNow عن الثغرة CVE-2026-138442 في 17 ديسمبر وصنّفتها حرجة. تمس الثغرة عزل تنفيذ البرامج في منصة AI Platform ولا تتطلب مصادقة. وأفادت ServiceNow بأنها لم تجد دليلاً على استغلال خبيث.\n\n✅ *الإجراء المطلوب*\n1. للبيئات ذاتية الاستضافة، طابق معرّف الإصدار والتصحيح الفعليين مع نشرة KB3241765. إذا كانت البيئة متأثرة، فطبّق سريعاً التصحيح المحدد لذلك الإصدار أو حدّث إلى إصدار مصحح.\n2. تحقّق من أن البيئة تُظهر رقم بناء مصححاً مدرجاً في النشرة. وإذا كانت ServiceNow تدير البيئة، فأكّد حالة التصحيح معها.\n\n🔗 *المصادر*\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765\nhttps://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
                 "website": "العنوان: ServiceNow تعالج ثغرة حرجة في عزل تنفيذ البرامج بمنصة AI Platform\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-138442\nالتاريخ: 2026-12-18\nCVSS: غير مؤكد\nنوع التهديد: تجاوز عزل التنفيذ\nTLP: CLEAR\nCVE: CVE-2026-138442\n\nنظرة عامة: أعلنت ServiceNow عن الثغرة CVE-2026-138442 في 17 ديسمبر وصنّفتها حرجة. تمس الثغرة عزل تنفيذ البرامج في منصة AI Platform ولا تتطلب مصادقة. وأفادت ServiceNow بأنها لم تجد دليلاً على استغلال خبيث.\n\nالتقنيات المتأثرة: ServiceNow AI Platform؛ راجع KB3241765 لتحديد النطاق حسب الإصدار.\n\nالتسلسل الزمني: يؤرخ المورّد النشر الأول للنشرة في 2026-12-16 وإصدار معرّف الثغرة في 2026-12-17. ونشر المركز الكندي للأمن السيبراني نشرته في 2026-12-18.\n\nالتخفيف والإجراءات الفورية:\n1. للبيئات ذاتية الاستضافة، طابق معرّف الإصدار والتصحيح الفعليين مع نشرة KB3241765. إذا كانت البيئة متأثرة، فطبّق سريعاً التصحيح المحدد لذلك الإصدار أو حدّث إلى إصدار مصحح.\n2. تحقّق من أن البيئة تُظهر رقم بناء مصححاً مدرجاً في النشرة. وإذا كانت ServiceNow تدير البيئة، فأكّد حالة التصحيح معها.\n\nالمراجع:\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765\nhttps://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
+              }
+            }
+          }
+        },
+        {
+          "id": "evt-live-cve-2026-138442-servicenow-confirmed-limited-exploitation-2026-12-17",
+          "type": "Exploitation Update",
+          "title": "ServiceNow confirms limited exploitation of critical AI Platform vulnerability",
+          "reported_at": "2026-12-21T02:57:14.835Z",
+          "source_date": "2026-12-17",
+          "source_published_at": "2026-12-17T19:46:43.482Z",
+          "product": "ServiceNow AI Platform",
+          "severity": "Critical",
+          "cvss": 9.3,
+          "cves": [
+            "CVE-2026-138442"
+          ],
+          "summary": "ServiceNow’s CNA record confirms limited exploitation of CVE-2026-138442 before remediation and says identified affected customers were notified. This corrects the earlier feed assessment. The flaw allows unauthenticated bypass of script isolation on affected instances. ServiceNow updated hosted instances and provided updates to partners and self-hosted customers. Widespread exploitation and targeted sectors are not established.",
+          "recommended_action": "1. For self-hosted instances, promptly apply the patch or upgrade listed for the installed release in KB3241765; verify the running release against the published fixed versions. For hosted instances, confirm provider patch status.\n2. Review prior exposure and available instance audit/security logs for unusual activity; preserve evidence and coordinate containment if compromise is suspected. Patching does not rule out prior compromise.",
+          "relevant_audience": "Organizations: ServiceNow platform administrators, vulnerability management and incident response teams.",
+          "affected_technologies": [
+            "ServiceNow AI Platform"
+          ],
+          "timeline": [
+            "Original CNA disclosure: 17 December 2026.",
+            "Confirmed exploitation predates remediation; exact exploitation time not published.",
+            "Evidence verified: 21 December 2026, 02:57 UTC."
+          ],
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json",
+            "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+          ],
+          "assessment": {
+            "vendor": "ServiceNow",
+            "product": "ServiceNow AI Platform",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json",
+                "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+              ],
+              "notes": "ServiceNow CNA explicitly confirms limited exploitation before remediation, identified affected customers notified; no evidence establishing widespread exploitation."
+            },
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json",
+              "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+            ],
+            "checked_at": "2026-12-21T02:57:14.835Z",
+            "reason": "Limited exploitation confirmed; targeting not established."
+          },
+          "display_identity": {
+            "product": "ServiceNow AI Platform",
+            "company": {
+              "name": "ServiceNow",
+              "domain": "servicenow.com"
+            },
+            "affected_organizations": []
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 17 December 2026; still relevant for affected deployments. Confirmed exploitation was identified during the scheduled vulnerability re-check.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Exploitation Update\n\n*Product:* ServiceNow AI Platform\n*Severity:* Critical (ServiceNow)\n*CVSS:* 9.3 (4.0)\n*CVE:* CVE-2026-138442\n\n📅 *Timeline*\n- Original CNA disclosure: 17 December 2026.\n- Confirmed exploitation predates remediation; exact exploitation time not published.\n- Evidence verified: 21 December 2026, 02:57 UTC.\n\n🎯 *Relevant audience:* Organizations: ServiceNow platform administrators, vulnerability management and incident response teams.\n\n📝 *Summary*\nServiceNow’s CNA record confirms limited exploitation of CVE-2026-138442 before remediation and says identified affected customers were notified. This corrects the earlier feed assessment. The flaw allows unauthenticated bypass of script isolation on affected instances. ServiceNow updated hosted instances and provided updates to partners and self-hosted customers. Widespread exploitation and targeted sectors are not established.\n\n✅ *Required action*\n1. For self-hosted instances, promptly apply the patch or upgrade listed for the installed release in KB3241765; verify the running release against the published fixed versions. For hosted instances, confirm provider patch status.\n2. Review prior exposure and available instance audit/security logs for unusual activity; preserve evidence and coordinate containment if compromise is suspected. Patching does not rule out prior compromise.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-138442\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+            "website": "Title: ServiceNow confirms limited exploitation of critical AI Platform vulnerability\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3\nThreat Type: Exploitation Update\nTLP: CLEAR\nCVE: CVE-2026-138442\n\nOverview: ServiceNow’s CNA record confirms limited exploitation of CVE-2026-138442 before remediation and says identified affected customers were notified. This corrects the earlier feed assessment. The flaw allows unauthenticated bypass of script isolation on affected instances. ServiceNow updated hosted instances and provided updates to partners and self-hosted customers. Widespread exploitation and targeted sectors are not established.\nOriginal disclosure: 17 December 2026; still relevant for affected deployments. Confirmed exploitation was identified during the scheduled vulnerability re-check.\n\nAffected Technologies: ServiceNow AI Platform; see KB3241765 for fixed releases.\n\nTimeline:\n- Original CNA disclosure: 17 December 2026.\n- Confirmed exploitation predates remediation; exact exploitation time not published.\n- Evidence verified: 21 December 2026, 02:57 UTC.\n\nMitigation and Immediate Actions:\n1. For self-hosted instances, promptly apply the patch or upgrade listed for the installed release in KB3241765; verify the running release against the published fixed versions. For hosted instances, confirm provider patch status.\n2. Review prior exposure and available instance audit/security logs for unusual activity; preserve evidence and coordinate containment if compromise is suspected. Patching does not rule out prior compromise.\n\nReferences:\nServiceNow CNA and advisory:\nhttps://www.cve.org/CVERecord?id=CVE-2026-138442\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+            "translations": {
+              "ar": {
+                "title": "ServiceNow تؤكد استغلالاً محدوداً لثغرة حرجة في منصة AI",
+                "type": "تحديث استغلال ثغرة",
+                "summary": "يؤكد سجل CVE الصادر عن ServiceNow استغلالاً محدوداً للثغرة CVE-2026-138442 قبل المعالجة، وإخطار العملاء الذين حددتهم كمتأثرين. يصحح ذلك التقييم السابق. تتيح الثغرة تجاوز عزل البرامج دون مصادقة في البيئات المتأثرة. حدّثت ServiceNow البيئات المستضافة وأتاحت التحديث للشركاء والعملاء ذوي الاستضافة الذاتية. لم يثبت استغلال واسع أو استهداف قطاعات محددة.",
+                "recommended_action": "1. للبيئات ذاتية الاستضافة، طبّق سريعاً التصحيح أو الإصدار المحدّث المبين في KB3241765 لإصدارك، وتحقق من الإصدار الفعلي مقابل الإصدارات المصححة. للبيئات المستضافة، أكّد حالة التصحيح مع المورّد.\n2. راجع التعرض السابق وسجلات التدقيق والأمن المتاحة للبيئة لرصد النشاط غير المعتاد، واحفظ الأدلة ونسّق الاحتواء عند الاشتباه باختراق. لا يستبعد التصحيح وقوع اختراق سابق.",
+                "relevant_audience": "المؤسسات: مسؤولو منصة ServiceNow وفرق إدارة الثغرات والاستجابة للحوادث.",
+                "formats": {
+                  "chat": "*تنبيه متأخر*\nالإفصاح الأصلي: 17 ديسمبر 2026؛ لا يزال ذا صلة بالبيئات المتأثرة. تم التحقق من الاستغلال أثناء إعادة الفحص الدورية للثغرات.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث استغلال ثغرة\n\n*المنتج:* ServiceNow AI Platform\n*الخطورة:* حرجة (ServiceNow)\n*CVSS:* 9.3 (4.0)\n*CVE:* CVE-2026-138442\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي في سجل CVE: 17 ديسمبر 2026.\n- وقع الاستغلال المؤكد قبل المعالجة؛ لم يُنشر توقيته الدقيق.\n- التحقق من الدليل: 21 ديسمبر 2026، 02:57 بالتوقيت العالمي.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو منصة ServiceNow وفرق إدارة الثغرات والاستجابة للحوادث.\n\n📝 *الملخص*\nيؤكد سجل CVE الصادر عن ServiceNow استغلالاً محدوداً للثغرة CVE-2026-138442 قبل المعالجة، وإخطار العملاء الذين حددتهم كمتأثرين. يصحح ذلك التقييم السابق. تتيح الثغرة تجاوز عزل البرامج دون مصادقة في البيئات المتأثرة. حدّثت ServiceNow البيئات المستضافة وأتاحت التحديث للشركاء والعملاء ذوي الاستضافة الذاتية. لم يثبت استغلال واسع أو استهداف قطاعات محددة.\n\n✅ *الإجراء المطلوب*\n1. للبيئات ذاتية الاستضافة، طبّق سريعاً التصحيح أو الإصدار المحدّث المبين في KB3241765 لإصدارك، وتحقق من الإصدار الفعلي مقابل الإصدارات المصححة. للبيئات المستضافة، أكّد حالة التصحيح مع المورّد.\n2. راجع التعرض السابق وسجلات التدقيق والأمن المتاحة للبيئة لرصد النشاط غير المعتاد، واحفظ الأدلة ونسّق الاحتواء عند الاشتباه باختراق. لا يستبعد التصحيح وقوع اختراق سابق.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-138442\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+                  "website": "العنوان: ServiceNow تؤكد استغلالاً محدوداً لثغرة حرجة في منصة AI\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التعيين\nالتاريخ: بانتظار الموافقة على النشر\nCVSS: 9.3\nنوع التهديد: تحديث استغلال ثغرة\nTLP: CLEAR\nCVE: CVE-2026-138442\n\nنظرة عامة: يؤكد سجل CVE الصادر عن ServiceNow استغلالاً محدوداً للثغرة CVE-2026-138442 قبل المعالجة، وإخطار العملاء الذين حددتهم كمتأثرين. يصحح ذلك التقييم السابق. تتيح الثغرة تجاوز عزل البرامج دون مصادقة في البيئات المتأثرة. حدّثت ServiceNow البيئات المستضافة وأتاحت التحديث للشركاء والعملاء ذوي الاستضافة الذاتية. لم يثبت استغلال واسع أو استهداف قطاعات محددة.\nالإفصاح الأصلي: 17 ديسمبر 2026؛ لا يزال ذا صلة بالبيئات المتأثرة. تم التحقق من الاستغلال أثناء إعادة الفحص الدورية للثغرات.\n\nالتقنيات المتأثرة: ServiceNow AI Platform؛ راجع KB3241765 للإصدارات المصححة.\n\nالتسلسل الزمني:\n- الإفصاح الأصلي في سجل CVE: 17 ديسمبر 2026.\n- وقع الاستغلال المؤكد قبل المعالجة؛ لم يُنشر توقيته الدقيق.\n- التحقق من الدليل: 21 ديسمبر 2026، 02:57 بالتوقيت العالمي.\n\nالتخفيف والإجراءات الفورية:\n1. للبيئات ذاتية الاستضافة، طبّق سريعاً التصحيح أو الإصدار المحدّث المبين في KB3241765 لإصدارك، وتحقق من الإصدار الفعلي مقابل الإصدارات المصححة. للبيئات المستضافة، أكّد حالة التصحيح مع المورّد.\n2. راجع التعرض السابق وسجلات التدقيق والأمن المتاحة للبيئة لرصد النشاط غير المعتاد، واحفظ الأدلة ونسّق الاحتواء عند الاشتباه باختراق. لا يستبعد التصحيح وقوع اختراق سابق.\n\nالمراجع:\nسجل CVE ونشرة ServiceNow:\nhttps://www.cve.org/CVERecord?id=CVE-2026-138442\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+                },
+                "evidence": {
+                  "exploitability_evidence": "أكد المورّد استغلالاً محدوداً قبل المعالجة؛ لم يثبت استغلال واسع."
+                }
               }
             }
           }
