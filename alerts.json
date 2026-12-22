@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-22T05:58:35.907Z",
+    "last_included_at": "2026-12-22T07:00:40.597Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,8 +16,8 @@
     }
   },
   "counts": {
-    "records": 1928,
-    "vulnerability": 510,
+    "records": 1929,
+    "vulnerability": 511,
     "news": 1418,
     "updates": 2116
   },
@@ -44540,7 +44540,7 @@
       ],
       "severity": "Critical (Siemens Energy, CVSS 4.0: 9.2 for both)",
       "first_reported_at": "2026-10-21T13:56:35.694Z",
-      "updated_at": "2026-11-30T13:10:57.552Z",
+      "updated_at": "2026-12-22T07:00:40.597Z",
       "vendor": null,
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
@@ -44845,6 +44845,81 @@
             "vendor_candidates": [
               "Siemens"
             ]
+          }
+        },
+        {
+          "id": "evt-live-xerox-php2shell-xrx26-022-2026-12-10",
+          "title": "Xerox publishes critical PHP2Shell firmware remediation for AltaLink and VersaLink",
+          "type": "Remediation Update",
+          "product": "Xerox AltaLink and VersaLink multifunction printers using 122.xxx.xxx.xxx firmware",
+          "reported_at": "2026-12-22T07:00:40.597Z",
+          "source_date": "2026-12-10",
+          "cves": [
+            "CVE-2026-109618",
+            "CVE-2026-109619"
+          ],
+          "sources": [
+            "https://security.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-022-SPAR-Release-122.xxx_.056.31800-R26-08-Fixes-PHP2Shell-.pdf",
+            "https://security.business.xerox.com/en-na/documents/bulletins/"
+          ],
+          "summary": "Xerox’s 10 December bulletin confirms two previously disclosed PHP2Shell flaws affect the embedded web server of listed printer families using 122-series firmware. Xerox published a critical firmware update for customers staying on the 122 branch; the new general release also contains the fix. Xerox reports no known exploitation against its printers. Exploitation of separate PHP web servers has been publicly reported; that does not establish printer compromise.",
+          "recommended_action": "1. Verify the printer model and install supported firmware 122.xxx.056.31800 (SPAR) or later, or 123.xxx.006.29800 or later (general release), using Xerox’s instructions.\n2. Restrict access to the printer web interface pending update. Do not disable HTTP/HTTPS on remotely managed devices or devices relying on AAA; consult the bulletin before applying workarounds.\n3. Verify the installed firmware after updating.",
+          "relevant_audience": "Organizations managing affected Xerox printers",
+          "timeline": [
+            "PHP upstream disclosure: 21 October 2026",
+            "Xerox bulletin XRX26-022: 10 December 2026"
+          ],
+          "affected_technologies": [
+            "Xerox AltaLink and VersaLink multifunction printers using 122.xxx.xxx.xxx firmware"
+          ],
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "Xerox",
+                "domain": "xerox.com"
+              }
+            ],
+            "product": "Xerox AltaLink and VersaLink"
+          },
+          "severity": "Critical (Xerox)",
+          "assessment": {
+            "vendor": "Xerox",
+            "product": "Xerox AltaLink and VersaLink multifunction printers using 122.xxx.xxx.xxx firmware",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://security.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-022-SPAR-Release-122.xxx_.056.31800-R26-08-Fixes-PHP2Shell-.pdf",
+              "https://security.business.xerox.com/en-na/documents/bulletins/"
+            ],
+            "checked_at": "2026-12-22T07:00:40.597Z",
+            "reason": "No device-specific exploitation or deliberate sector targeting established."
+          },
+          "delayed_alert": true,
+          "delay_reason": "First verified during later public-source reconciliation.",
+          "formats": {
+            "chat": "*Delayed alert* (2026-12-10): Verified during later reconciliation; follow the current action.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* Xerox AltaLink and VersaLink multifunction printers using 122.xxx.xxx.xxx firmware\n*Severity:* Critical (Xerox)\n*CVE:* CVE-2026-109618, CVE-2026-109619\n*CVSS:* 9.2 (v4.0, each CVE)\n\n📅 *Timeline*\n- PHP upstream disclosure: 21 October 2026\n- Xerox bulletin XRX26-022: 10 December 2026\n\n🎯 *Relevant audience:* Organizations managing affected Xerox printers\n\n📝 *Summary*\nXerox’s 10 December bulletin confirms two previously disclosed PHP2Shell flaws affect the embedded web server of listed printer families using 122-series firmware. Xerox published a critical firmware update for customers staying on the 122 branch; the new general release also contains the fix. Xerox reports no known exploitation against its printers. Exploitation of separate PHP web servers has been publicly reported; that does not establish printer compromise.\n\n✅ *Required action*\n1. Verify the printer model and install supported firmware 122.xxx.056.31800 (SPAR) or later, or 123.xxx.006.29800 or later (general release), using Xerox’s instructions.\n2. Restrict access to the printer web interface pending update. Do not disable HTTP/HTTPS on remotely managed devices or devices relying on AAA; consult the bulletin before applying workarounds.\n3. Verify the installed firmware after updating.\n\n🔗 *Sources*\nhttps://security.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-022-SPAR-Release-122.xxx_.056.31800-R26-08-Fixes-PHP2Shell-.pdf\n\nhttps://security.business.xerox.com/en-na/documents/bulletins/",
+            "website": "Title: Xerox publishes critical PHP2Shell firmware remediation for AltaLink and VersaLink\nSeverity Level: Critical (Xerox)\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.2 (v4.0, each CVE)\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-109618, CVE-2026-109619\n\nOverview: Xerox’s 10 December bulletin confirms two previously disclosed PHP2Shell flaws affect the embedded web server of listed printer families using 122-series firmware. Xerox published a critical firmware update for customers staying on the 122 branch; the new general release also contains the fix. Xerox reports no known exploitation against its printers. Exploitation of separate PHP web servers has been publicly reported; that does not establish printer compromise.\n\nAffected Technologies: Xerox AltaLink and VersaLink multifunction printers using 122.xxx.xxx.xxx firmware\n\nMitigation and Immediate Actions:\n1. Verify the printer model and install supported firmware 122.xxx.056.31800 (SPAR) or later, or 123.xxx.006.29800 or later (general release), using Xerox’s instructions.\n2. Restrict access to the printer web interface pending update. Do not disable HTTP/HTTPS on remotely managed devices or devices relying on AAA; consult the bulletin before applying workarounds.\n3. Verify the installed firmware after updating.\n\nReferences:\nhttps://security.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-022-SPAR-Release-122.xxx_.056.31800-R26-08-Fixes-PHP2Shell-.pdf\n\nhttps://security.business.xerox.com/en-na/documents/bulletins/"
+          },
+          "translations": {
+            "ar": {
+              "title": "زيروكس تنشر تحديثًا لمعالجة ثغرات PHP2Shell الحرجة في AltaLink وVersaLink",
+              "type": "تحديث المعالجة",
+              "summary": "أكدت نشرة Xerox الصادرة في 10 ديسمبر أن ثغرتين معلنتين سابقًا ضمن PHP2Shell تؤثران في خادم الويب المدمج في طابعات السلسلتين المذكورتين التي تستخدم البرامج الثابتة من سلسلة 122. وأصدرت Xerox تحديثًا حرجًا للعملاء الراغبين في البقاء على هذه السلسلة، كما يتضمن الإصدار العام الجديد المعالجة. لم ترصد Xerox استغلالًا ضد طابعاتها، ورصد استغلال خوادم PHP الأخرى لا يثبت اختراق الطابعات.",
+              "recommended_action": "1. تحقق من طراز الطابعة وثبّت البرنامج الثابت المدعوم 122.xxx.056.31800 (SPAR) أو أحدث، أو 123.xxx.006.29800 أو أحدث (الإصدار العام)، وفق تعليمات Xerox.\n2. قيّد الوصول إلى واجهة الويب إلى حين التحديث. لا تعطل HTTP/HTTPS للأجهزة التي تدار عن بعد أو تعتمد على AAA، وراجع النشرة قبل تطبيق الإجراءات المؤقتة.\n3. تحقق من إصدار البرنامج الثابت المثبت بعد التحديث.",
+              "relevant_audience": "الجهات التي تدير طابعات Xerox المتأثرة",
+              "formats": {
+                "chat": "*تنبيه متأخر* (2026-12-10): تم التحقق خلال مراجعة لاحقة؛ راجع الإجراء الحالي.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث المعالجة\n\n*المنتج:* طابعات Xerox AltaLink وVersaLink متعددة الوظائف ببرامج ثابتة من سلسلة 122.xxx.xxx.xxx\n*الخطورة:* حرجة (وفق Xerox)\n*CVE:* CVE-2026-109618, CVE-2026-109619\n*CVSS:* 9.2 (v4.0, each CVE)\n\n📅 *التسلسل الزمني*\n- إفصاح PHP الأصلي: 21 أكتوبر 2026\n- نشرة Xerox رقم XRX26-022: 10 ديسمبر 2026\n\n🎯 *الجمهور المعني:* الجهات التي تدير طابعات Xerox المتأثرة\n\n📝 *الملخص*\nأكدت نشرة Xerox الصادرة في 10 ديسمبر أن ثغرتين معلنتين سابقًا ضمن PHP2Shell تؤثران في خادم الويب المدمج في طابعات السلسلتين المذكورتين التي تستخدم البرامج الثابتة من سلسلة 122. وأصدرت Xerox تحديثًا حرجًا للعملاء الراغبين في البقاء على هذه السلسلة، كما يتضمن الإصدار العام الجديد المعالجة. لم ترصد Xerox استغلالًا ضد طابعاتها، ورصد استغلال خوادم PHP الأخرى لا يثبت اختراق الطابعات.\n\n✅ *الإجراء المطلوب*\n1. تحقق من طراز الطابعة وثبّت البرنامج الثابت المدعوم 122.xxx.056.31800 (SPAR) أو أحدث، أو 123.xxx.006.29800 أو أحدث (الإصدار العام)، وفق تعليمات Xerox.\n2. قيّد الوصول إلى واجهة الويب إلى حين التحديث. لا تعطل HTTP/HTTPS للأجهزة التي تدار عن بعد أو تعتمد على AAA، وراجع النشرة قبل تطبيق الإجراءات المؤقتة.\n3. تحقق من إصدار البرنامج الثابت المثبت بعد التحديث.\n\n🔗 *المصادر*\nhttps://security.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-022-SPAR-Release-122.xxx_.056.31800-R26-08-Fixes-PHP2Shell-.pdf\n\nhttps://security.business.xerox.com/en-na/documents/bulletins/",
+                "website": "العنوان: زيروكس تنشر تحديثًا لمعالجة ثغرات PHP2Shell الحرجة في AltaLink وVersaLink\nمستوى الخطورة: حرجة (وفق Xerox)\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.2 (v4.0, each CVE)\nنوع التهديد: تحديث المعالجة\nTLP: CLEAR\nCVE: CVE-2026-109618, CVE-2026-109619\n\nنظرة عامة: أكدت نشرة Xerox الصادرة في 10 ديسمبر أن ثغرتين معلنتين سابقًا ضمن PHP2Shell تؤثران في خادم الويب المدمج في طابعات السلسلتين المذكورتين التي تستخدم البرامج الثابتة من سلسلة 122. وأصدرت Xerox تحديثًا حرجًا للعملاء الراغبين في البقاء على هذه السلسلة، كما يتضمن الإصدار العام الجديد المعالجة. لم ترصد Xerox استغلالًا ضد طابعاتها، ورصد استغلال خوادم PHP الأخرى لا يثبت اختراق الطابعات.\n\nالتقنيات المتأثرة: طابعات Xerox AltaLink وVersaLink متعددة الوظائف ببرامج ثابتة من سلسلة 122.xxx.xxx.xxx\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من طراز الطابعة وثبّت البرنامج الثابت المدعوم 122.xxx.056.31800 (SPAR) أو أحدث، أو 123.xxx.006.29800 أو أحدث (الإصدار العام)، وفق تعليمات Xerox.\n2. قيّد الوصول إلى واجهة الويب إلى حين التحديث. لا تعطل HTTP/HTTPS للأجهزة التي تدار عن بعد أو تعتمد على AAA، وراجع النشرة قبل تطبيق الإجراءات المؤقتة.\n3. تحقق من إصدار البرنامج الثابت المثبت بعد التحديث.\n\nالمراجع:\nhttps://security.business.xerox.com/wp-content/uploads/2026/12/Xerox-Security-Bulletin-XRX26-022-SPAR-Release-122.xxx_.056.31800-R26-08-Fixes-PHP2Shell-.pdf\n\nhttps://security.business.xerox.com/en-na/documents/bulletins/"
+              }
+            }
           }
         }
       ],
@@ -88457,6 +88532,114 @@
               "formats": {
                 "chat": "*تنبيه متأخر* (2026-12-17): تم التحقق من البيان في مراجعة لاحقة. راجع آخر تعليمات المستشفى قبل التوجه لموعد مجدول.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تعطل خدمات صحية\n\n*المنتج:* الخدمات السريرية والإدارية في مستشفى دوشر ميموريال\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- رصد الحادث: 14 ديسمبر 2026\n- بيان الرئيس التنفيذي: 17 ديسمبر 2026\n- تحديث خدمات المستشفى: 19 ديسمبر 2026\n\n🎯 *الجمهور المعني:* مرضى مستشفى دوشر ميموريال وشركاؤه في الرعاية بمدينة ساوثبورت في كارولاينا الشمالية\n\n📝 *الملخص*\nقال مستشفى دوشر ميموريال إن حادثًا سيبرانيًا اكتشفه في 14 ديسمبر عطّل الوصول إلى أنظمة تقنية المعلومات وأثر في تقديم الرعاية ببعض الأقسام. وفي تحديث 19 ديسمبر، أكد المستشفى استمرار عمل قسم الطوارئ وفق إجراءات العمل عند تعطل الأنظمة، وأنه سيرتب نقل المرضى إلى منشأة أخرى متى استدعت حالتهم الطبية ذلك. وظل احتمال الوصول إلى معلومات المرضى قيد التحقيق، ولم يؤكد التحديث استعادة الخدمات بالكامل.\n\n✅ *الإجراء المطلوب*\n1. راجع تحديثات المستشفى الرسمية قبل التوجه إلى موعد أو إجراء مجدول، واتبع أي تعليمات تصلك مباشرة من فريق الرعاية. لا تؤخر طلب الرعاية الطارئة بسبب هذا التنبيه.\n\n🔗 *المصادر*\nتحديث خدمات المستشفى:\nhttps://www.dosher.org/getpage.php?name=Systems_Impacted_at_Dosher_Memorial_Hospital\n\nبيان الرئيس التنفيذي:\nhttps://www.dosher.org/getpage.php?name=A_message_from_Lynda_Stanley__President_and_CEO_of_Dosher_Memorial_Hospital",
                 "website": "العنوان: حادث سيبراني يعطّل بعض خدمات مستشفى دوشر ميموريال\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تعطل خدمات صحية\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: قال مستشفى دوشر ميموريال إن حادثًا سيبرانيًا اكتشفه في 14 ديسمبر عطّل الوصول إلى أنظمة تقنية المعلومات وأثر في تقديم الرعاية ببعض الأقسام. وفي تحديث 19 ديسمبر، أكد المستشفى استمرار عمل قسم الطوارئ وفق إجراءات العمل عند تعطل الأنظمة، وأنه سيرتب نقل المرضى إلى منشأة أخرى متى استدعت حالتهم الطبية ذلك. وظل احتمال الوصول إلى معلومات المرضى قيد التحقيق، ولم يؤكد التحديث استعادة الخدمات بالكامل.\n\nالتقنيات المتأثرة: أنظمة تقنية المعلومات التي تدعم خدمات المستشفى\n\nالقطاعات المتأثرة: قطاع الرعاية الصحية\n\nإجراءات التخفيف والإجراءات الفورية:\n1. راجع تحديثات المستشفى الرسمية قبل التوجه إلى موعد أو إجراء مجدول، واتبع أي تعليمات تصلك مباشرة من فريق الرعاية. لا تؤخر طلب الرعاية الطارئة بسبب هذا التنبيه.\n\nالمراجع:\nتحديث خدمات المستشفى:\nhttps://www.dosher.org/getpage.php?name=Systems_Impacted_at_Dosher_Memorial_Hospital\n\nبيان الرئيس التنفيذي:\nhttps://www.dosher.org/getpage.php?name=A_message_from_Lynda_Stanley__President_and_CEO_of_Dosher_Memorial_Hospital"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vulnerability-live-govee-cloud-account-2026-12-16",
+      "type": "vulnerability",
+      "title": "Govee reports critical cloud account and device security fixes",
+      "product": "Govee Home app, cloud authentication and device services",
+      "cves": [
+        "CVE-2026-127225",
+        "CVE-2026-127226"
+      ],
+      "severity": "Critical (Govee)",
+      "first_reported_at": "2026-12-22T07:00:40.597Z",
+      "updated_at": "2026-12-22T07:00:40.597Z",
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "Govee",
+            "domain": "govee.com"
+          }
+        ],
+        "product": "Govee Home and cloud services"
+      },
+      "assessment": {
+        "vendor": "Govee",
+        "product": "Govee Home app, cloud authentication and device services",
+        "exploitability_status": "unknown",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-govee-critical-cloud-remediation-2026-12-16",
+          "title": "Govee reports critical cloud account and device security fixes",
+          "type": "Vulnerability Alert",
+          "product": "Govee Home app, cloud authentication and device services",
+          "reported_at": "2026-12-22T07:00:40.597Z",
+          "source_date": "2026-12-16",
+          "cves": [
+            "CVE-2026-127225",
+            "CVE-2026-127226"
+          ],
+          "sources": [
+            "https://security.govee.com/security-advisories",
+            "https://security.govee.com/security-advisories/GOVEE-SA-2026-003"
+          ],
+          "summary": "Govee’s official security index lists two critical account-security issues affecting its authentication and password-reset services. The first, CVE-2026-127225, is fixed server-side; the index lists CVE-2026-127226 separately, and its precise fix verification was not available in the retrieved individual notice. A separate advisory GOVEE-SA-2026-003 confirms completed server-side remediation of additional account and device authorization and data-access issues. Govee reported no evidence of exploitation or unauthorized customer data access for the additional issues covered by that advisory.",
+          "recommended_action": "1. Check the official Govee security advisory index for current status, particularly the separately listed password-reset issue.\n2. For GOVEE-SA-2026-003, the vendor says its server-side deployments are complete and no separate app update is required for those fixes. Keep the Govee Home app and device firmware on supported releases.\n3. Review account and device settings for unexpected changes and contact official support if suspicious activity is observed.",
+          "relevant_audience": "Individuals and organizations using Govee smart devices and accounts",
+          "timeline": [
+            "Govee security advisories: 16 December 2026"
+          ],
+          "affected_technologies": [
+            "Govee Home app, cloud authentication and device services"
+          ],
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "Govee",
+                "domain": "govee.com"
+              }
+            ],
+            "product": "Govee Home and cloud services"
+          },
+          "severity": "Critical (Govee)",
+          "assessment": {
+            "vendor": "Govee",
+            "product": "Govee Home app, cloud authentication and device services",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://security.govee.com/security-advisories",
+              "https://security.govee.com/security-advisories/GOVEE-SA-2026-003"
+            ],
+            "checked_at": "2026-12-22T07:00:40.597Z",
+            "reason": "Vendor has not established a targeted sector."
+          },
+          "delayed_alert": true,
+          "delay_reason": "First verified during later public-source reconciliation.",
+          "formats": {
+            "chat": "*Delayed alert* (2026-12-16): Verified during later reconciliation; follow the current action.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Govee Home app, cloud authentication and device services\n*Severity:* Critical (Govee)\n*CVE:* CVE-2026-127225, CVE-2026-127226\n\n📅 *Timeline*\n- Govee security advisories: 16 December 2026\n\n🎯 *Relevant audience:* Individuals and organizations using Govee smart devices and accounts\n\n📝 *Summary*\nGovee’s official security index lists two critical account-security issues affecting its authentication and password-reset services. The first, CVE-2026-127225, is fixed server-side; the index lists CVE-2026-127226 separately, and its precise fix verification was not available in the retrieved individual notice. A separate advisory GOVEE-SA-2026-003 confirms completed server-side remediation of additional account and device authorization and data-access issues. Govee reported no evidence of exploitation or unauthorized customer data access for the additional issues covered by that advisory.\n\n✅ *Required action*\n1. Check the official Govee security advisory index for current status, particularly the separately listed password-reset issue.\n2. For GOVEE-SA-2026-003, the vendor says its server-side deployments are complete and no separate app update is required for those fixes. Keep the Govee Home app and device firmware on supported releases.\n3. Review account and device settings for unexpected changes and contact official support if suspicious activity is observed.\n\n🔗 *Sources*\nhttps://security.govee.com/security-advisories\n\nhttps://security.govee.com/security-advisories/GOVEE-SA-2026-003",
+            "website": "Title: Govee reports critical cloud account and device security fixes\nSeverity Level: Critical (Govee)\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-127225, CVE-2026-127226\n\nOverview: Govee’s official security index lists two critical account-security issues affecting its authentication and password-reset services. The first, CVE-2026-127225, is fixed server-side; the index lists CVE-2026-127226 separately, and its precise fix verification was not available in the retrieved individual notice. A separate advisory GOVEE-SA-2026-003 confirms completed server-side remediation of additional account and device authorization and data-access issues. Govee reported no evidence of exploitation or unauthorized customer data access for the additional issues covered by that advisory.\n\nAffected Technologies: Govee Home app, cloud authentication and device services\n\nMitigation and Immediate Actions:\n1. Check the official Govee security advisory index for current status, particularly the separately listed password-reset issue.\n2. For GOVEE-SA-2026-003, the vendor says its server-side deployments are complete and no separate app update is required for those fixes. Keep the Govee Home app and device firmware on supported releases.\n3. Review account and device settings for unexpected changes and contact official support if suspicious activity is observed.\n\nReferences:\nhttps://security.govee.com/security-advisories\n\nhttps://security.govee.com/security-advisories/GOVEE-SA-2026-003"
+          },
+          "translations": {
+            "ar": {
+              "title": "Govee تعلن معالجة ثغرات حرجة في خدمات الحسابات والأجهزة",
+              "type": "تنبيه ثغرات أمنية",
+              "summary": "تسرد صفحة Govee الرسمية ثغرتين حرجتين في خدمات المصادقة وإعادة تعيين كلمة المرور. عولجت الثغرة الأولى CVE-2026-127225 على جانب الخادم؛ وتعرض الصفحة CVE-2026-127226 بشكل منفصل، ولم يتوفر التحقق من تفاصيل معالجتها الفردية. كما تؤكد النشرة GOVEE-SA-2026-003 اكتمال معالجة مشكلات إضافية تتعلق بصلاحيات الحسابات والأجهزة والوصول إلى البيانات على جانب الخادم. ولم ترصد Govee استغلالًا أو وصولًا غير مصرح به إلى بيانات العملاء لهذه المشكلات الإضافية المشمولة بالنشرة.",
+              "recommended_action": "1. راجع صفحة نشرات Govee الرسمية للتحقق من الوضع الحالي، خصوصًا الثغرة المنفصلة في إعادة تعيين كلمة المرور.\n2. وفق Govee، اكتملت المعالجة على جانب الخادم للنشرة GOVEE-SA-2026-003 ولا يلزم تحديث منفصل للتطبيق لهذه الإصلاحات. حافظ على إصدارات التطبيق والبرامج الثابتة المدعومة.\n3. راجع إعدادات الحساب والأجهزة بحثًا عن تغييرات غير متوقعة وتواصل مع الدعم الرسمي إذا رصدت نشاطًا مشبوهًا.",
+              "relevant_audience": "الأفراد والجهات التي تستخدم أجهزة وحسابات Govee الذكية",
+              "formats": {
+                "chat": "*تنبيه متأخر* (2026-12-16): تم التحقق خلال مراجعة لاحقة؛ راجع الإجراء الحالي.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرات أمنية\n\n*المنتج:* تطبيق Govee Home وخدمات المصادقة والأجهزة السحابية\n*الخطورة:* حرجة (وفق Govee)\n*CVE:* CVE-2026-127225, CVE-2026-127226\n\n📅 *التسلسل الزمني*\n- نشرات Govee الأمنية: 16 ديسمبر 2026\n\n🎯 *الجمهور المعني:* الأفراد والجهات التي تستخدم أجهزة وحسابات Govee الذكية\n\n📝 *الملخص*\nتسرد صفحة Govee الرسمية ثغرتين حرجتين في خدمات المصادقة وإعادة تعيين كلمة المرور. عولجت الثغرة الأولى CVE-2026-127225 على جانب الخادم؛ وتعرض الصفحة CVE-2026-127226 بشكل منفصل، ولم يتوفر التحقق من تفاصيل معالجتها الفردية. كما تؤكد النشرة GOVEE-SA-2026-003 اكتمال معالجة مشكلات إضافية تتعلق بصلاحيات الحسابات والأجهزة والوصول إلى البيانات على جانب الخادم. ولم ترصد Govee استغلالًا أو وصولًا غير مصرح به إلى بيانات العملاء لهذه المشكلات الإضافية المشمولة بالنشرة.\n\n✅ *الإجراء المطلوب*\n1. راجع صفحة نشرات Govee الرسمية للتحقق من الوضع الحالي، خصوصًا الثغرة المنفصلة في إعادة تعيين كلمة المرور.\n2. وفق Govee، اكتملت المعالجة على جانب الخادم للنشرة GOVEE-SA-2026-003 ولا يلزم تحديث منفصل للتطبيق لهذه الإصلاحات. حافظ على إصدارات التطبيق والبرامج الثابتة المدعومة.\n3. راجع إعدادات الحساب والأجهزة بحثًا عن تغييرات غير متوقعة وتواصل مع الدعم الرسمي إذا رصدت نشاطًا مشبوهًا.\n\n🔗 *المصادر*\nhttps://security.govee.com/security-advisories\n\nhttps://security.govee.com/security-advisories/GOVEE-SA-2026-003",
+                "website": "العنوان: Govee تعلن معالجة ثغرات حرجة في خدمات الحسابات والأجهزة\nمستوى الخطورة: حرجة (وفق Govee)\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: تنبيه ثغرات أمنية\nTLP: CLEAR\nCVE: CVE-2026-127225, CVE-2026-127226\n\nنظرة عامة: تسرد صفحة Govee الرسمية ثغرتين حرجتين في خدمات المصادقة وإعادة تعيين كلمة المرور. عولجت الثغرة الأولى CVE-2026-127225 على جانب الخادم؛ وتعرض الصفحة CVE-2026-127226 بشكل منفصل، ولم يتوفر التحقق من تفاصيل معالجتها الفردية. كما تؤكد النشرة GOVEE-SA-2026-003 اكتمال معالجة مشكلات إضافية تتعلق بصلاحيات الحسابات والأجهزة والوصول إلى البيانات على جانب الخادم. ولم ترصد Govee استغلالًا أو وصولًا غير مصرح به إلى بيانات العملاء لهذه المشكلات الإضافية المشمولة بالنشرة.\n\nالتقنيات المتأثرة: تطبيق Govee Home وخدمات المصادقة والأجهزة السحابية\n\nإجراءات التخفيف والإجراءات الفورية:\n1. راجع صفحة نشرات Govee الرسمية للتحقق من الوضع الحالي، خصوصًا الثغرة المنفصلة في إعادة تعيين كلمة المرور.\n2. وفق Govee، اكتملت المعالجة على جانب الخادم للنشرة GOVEE-SA-2026-003 ولا يلزم تحديث منفصل للتطبيق لهذه الإصلاحات. حافظ على إصدارات التطبيق والبرامج الثابتة المدعومة.\n3. راجع إعدادات الحساب والأجهزة بحثًا عن تغييرات غير متوقعة وتواصل مع الدعم الرسمي إذا رصدت نشاطًا مشبوهًا.\n\nالمراجع:\nhttps://security.govee.com/security-advisories\n\nhttps://security.govee.com/security-advisories/GOVEE-SA-2026-003"
               }
             }
           }
