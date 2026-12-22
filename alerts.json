@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-22T10:57:47.457Z",
+    "last_included_at": "2026-12-22T11:57:30.448Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 1934,
+    "records": 1935,
     "vulnerability": 512,
-    "news": 1422,
+    "news": 1423,
     "updates": 2116
   },
   "items": [
@@ -60226,7 +60226,7 @@
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-19T23:26:06.542Z",
-      "updated_at": "2026-11-19T23:26:06.542Z",
+      "updated_at": "2026-12-22T11:57:30.448Z",
       "events": [
         {
           "id": "evt-2026-11-19-bj6l3o",
@@ -60239,8 +60239,78 @@
           "summary": "Suntory confirmed that an unauthorized party downloaded files containing personal information. The files included names and work emails for about 90,000 staff and partner employees, plus participant emails and applicant contact details in separate groups. Suntory says payment information was not involved. The notice remains actionable because attackers can use these details to impersonate the company or its partners.",
           "recommended_action": "1. Follow any direct Suntory notice. Verify unexpected requests for information using known Suntory or employer contact channels.",
           "product": "Suntory Group cloud file storage"
+        },
+        {
+          "id": "evt-live-suntory-cloud-breach-final-investigation-2026-12-18",
+          "type": "Cyber News – Material Update",
+          "title": "Suntory completes cloud data breach investigation and confirms expanded exposure",
+          "product": "Suntory Group external cloud storage",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T11:57:30.448Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://www.suntory.com/softdrink/note/detail/pdf/20261218_e.pdf"
+          ],
+          "summary": "Suntory’s final investigation report confirms names and email addresses for 99,213 group and partner employees were exposed, up from the earlier approximate 90,000. Other confirmed categories include program participants, recruitment applicants, business contacts and a small delivery-order group. The categories may overlap and have not been combined into a unique-person total. Payment information was not involved. Suntory reports that it completed its investigation and individual notifications where contact information was available, with no confirmed misuse at publication.",
+          "recommended_action": "Affected employees, applicants and customers should verify unexpected communications using established contact routes and follow the company's individual notice. Organizations should review access governance and credential hygiene for the affected cloud integrations.",
+          "relevant_audience": "Affected Suntory customers, employees, applicants and partner organizations",
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "Suntory Group",
+                "domain": "suntory.com"
+              }
+            ],
+            "product": "Suntory Group external cloud storage"
+          },
+          "affected_technologies": [
+            "Suntory Group external cloud storage"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.suntory.com/softdrink/note/detail/pdf/20261218_e.pdf"
+            ],
+            "checked_at": "2026-12-22T11:57:30.448Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "2 November: original incident announcement",
+            "18 December: final investigation and regulator report"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* (2026-12-18): Verified during later reconciliation.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Material Update\n\n*Product:* Suntory Group external cloud storage\n*Severity:* Not rated\n\n📅 *Timeline*\n- 2 November: original incident announcement\n- 18 December: final investigation and regulator report\n\n🎯 *Relevant audience:* Affected Suntory customers, employees, applicants and partner organizations\n\n📝 *Summary*\nSuntory’s final investigation report confirms names and email addresses for 99,213 group and partner employees were exposed, up from the earlier approximate 90,000. Other confirmed categories include program participants, recruitment applicants, business contacts and a small delivery-order group. The categories may overlap and have not been combined into a unique-person total. Payment information was not involved. Suntory reports that it completed its investigation and individual notifications where contact information was available, with no confirmed misuse at publication.\n\n✅ *Required action*\nAffected employees, applicants and customers should verify unexpected communications using established contact routes and follow the company's individual notice. Organizations should review access governance and credential hygiene for the affected cloud integrations.\n\n🔗 *Sources*\nhttps://www.suntory.com/softdrink/note/detail/pdf/20261218_e.pdf",
+            "website": "Title: Suntory completes cloud data breach investigation and confirms expanded exposure\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Material Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Suntory’s final investigation report confirms names and email addresses for 99,213 group and partner employees were exposed, up from the earlier approximate 90,000. Other confirmed categories include program participants, recruitment applicants, business contacts and a small delivery-order group. The categories may overlap and have not been combined into a unique-person total. Payment information was not involved. Suntory reports that it completed its investigation and individual notifications where contact information was available, with no confirmed misuse at publication.\n\nAffected Technologies: Suntory Group external cloud storage\n\nMitigation and Immediate Actions:\nAffected employees, applicants and customers should verify unexpected communications using established contact routes and follow the company's individual notice. Organizations should review access governance and credential hygiene for the affected cloud integrations.\n\nReferences:\nhttps://www.suntory.com/softdrink/note/detail/pdf/20261218_e.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "Suntory تستكمل التحقيق في تسرب البيانات السحابية وتؤكد توسع النطاق",
+              "type": "خبر سيبراني: تحديث جوهري",
+              "product": "خدمة التخزين السحابي الخارجي لمجموعة Suntory",
+              "summary": "أكد التقرير النهائي لشركة Suntory تسرب أسماء وعناوين بريد إلكتروني تخص 99,213 من موظفي المجموعة وشركائها، مقارنةً بالتقدير السابق البالغ نحو 90 ألفًا. وشملت فئات أخرى مشاركين في برامج الشركة ومتقدمي وظائف وجهات اتصال تجارية ومجموعة صغيرة من طلبات التوصيل. قد تتداخل الفئات ولم تُجمع لإنتاج عدد فريد للأفراد. لم تتأثر معلومات الدفع. وأفادت الشركة باستكمال التحقيق وإبلاغ الأشخاص الذين أمكن التواصل معهم، دون رصد إساءة استخدام مؤكدة عند النشر.",
+              "recommended_action": "على الموظفين والمتقدمين للوظائف والعملاء المتأثرين التحقق من الاتصالات غير المتوقعة عبر القنوات الرسمية واتباع الإشعارات الفردية. وعلى الجهات المعنية مراجعة حوكمة الوصول وإدارة بيانات الاعتماد للتكاملات السحابية المتأثرة.",
+              "relevant_audience": "عملاء وموظفو ومتقدمو وظائف Suntory والجهات الشريكة المتأثرون",
+              "formats": {
+                "chat": "*تنبيه متأخر* (2026-12-18): تم التحقق خلال مراجعة لاحقة.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث جوهري\n\n*المنتج:* خدمة التخزين السحابي الخارجي لمجموعة Suntory\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 2 نوفمبر: الإعلان الأولي عن الحادث\n- 18 ديسمبر: التقرير النهائي وإبلاغ الجهة الرقابية\n\n🎯 *الجمهور المعني:* عملاء وموظفو ومتقدمو وظائف Suntory والجهات الشريكة المتأثرون\n\n📝 *الملخص*\nأكد التقرير النهائي لشركة Suntory تسرب أسماء وعناوين بريد إلكتروني تخص 99,213 من موظفي المجموعة وشركائها، مقارنةً بالتقدير السابق البالغ نحو 90 ألفًا. وشملت فئات أخرى مشاركين في برامج الشركة ومتقدمي وظائف وجهات اتصال تجارية ومجموعة صغيرة من طلبات التوصيل. قد تتداخل الفئات ولم تُجمع لإنتاج عدد فريد للأفراد. لم تتأثر معلومات الدفع. وأفادت الشركة باستكمال التحقيق وإبلاغ الأشخاص الذين أمكن التواصل معهم، دون رصد إساءة استخدام مؤكدة عند النشر.\n\n✅ *الإجراء المطلوب*\nعلى الموظفين والمتقدمين للوظائف والعملاء المتأثرين التحقق من الاتصالات غير المتوقعة عبر القنوات الرسمية واتباع الإشعارات الفردية. وعلى الجهات المعنية مراجعة حوكمة الوصول وإدارة بيانات الاعتماد للتكاملات السحابية المتأثرة.\n\n🔗 *المصادر*\nhttps://www.suntory.com/softdrink/note/detail/pdf/20261218_e.pdf",
+                "website": "العنوان: Suntory تستكمل التحقيق في تسرب البيانات السحابية وتؤكد توسع النطاق\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تحديث جوهري\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد التقرير النهائي لشركة Suntory تسرب أسماء وعناوين بريد إلكتروني تخص 99,213 من موظفي المجموعة وشركائها، مقارنةً بالتقدير السابق البالغ نحو 90 ألفًا. وشملت فئات أخرى مشاركين في برامج الشركة ومتقدمي وظائف وجهات اتصال تجارية ومجموعة صغيرة من طلبات التوصيل. قد تتداخل الفئات ولم تُجمع لإنتاج عدد فريد للأفراد. لم تتأثر معلومات الدفع. وأفادت الشركة باستكمال التحقيق وإبلاغ الأشخاص الذين أمكن التواصل معهم، دون رصد إساءة استخدام مؤكدة عند النشر.\n\nالتقنيات المتأثرة: خدمة التخزين السحابي الخارجي لمجموعة Suntory\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الموظفين والمتقدمين للوظائف والعملاء المتأثرين التحقق من الاتصالات غير المتوقعة عبر القنوات الرسمية واتباع الإشعارات الفردية. وعلى الجهات المعنية مراجعة حوكمة الوصول وإدارة بيانات الاعتماد للتكاملات السحابية المتأثرة.\n\nالمراجع:\nhttps://www.suntory.com/softdrink/note/detail/pdf/20261218_e.pdf"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "First verified during later reconciliation."
         }
-      ]
+      ],
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "Suntory Group",
+            "domain": "suntory.com"
+          }
+        ],
+        "product": "Suntory Group external cloud storage"
+      }
     },
     {
       "id": "news-jy0rz8",
@@ -89377,6 +89447,111 @@
           },
           "delayed_alert": true,
           "delay_reason": "First verified during later reconciliation."
+        }
+      ]
+    },
+    {
+      "id": "news-live-yotpo-three-retailer-notices-2026-12-22",
+      "type": "news",
+      "title": "Yotpo breach: Speedo, Tommee Tippee and marlies|dekkers notify customers",
+      "product": "Customer data held by Yotpo for three affected retailers",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-22T11:57:30.448Z",
+      "updated_at": "2026-12-22T11:57:30.448Z",
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "Speedo",
+            "domain": "speedo.com"
+          },
+          {
+            "name": "Tommee Tippee",
+            "domain": "tommeetippee.com"
+          },
+          {
+            "name": "marlies|dekkers",
+            "domain": "marliesdekkers.com"
+          }
+        ],
+        "product": "Customer data held by Yotpo for three affected retailers"
+      },
+      "events": [
+        {
+          "id": "evt-live-yotpo-speedo-tommee-marlies-notices-2026-12-22",
+          "type": "Cyber News – Data Leak",
+          "title": "Yotpo breach: Speedo, Tommee Tippee and marlies|dekkers notify customers",
+          "product": "Customer data held by Yotpo for three affected retailers",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T11:57:30.448Z",
+          "source_date": "2026-12-22",
+          "cves": [],
+          "sources": [
+            "https://www.yotpo.com/blog/notice-of-security-incident/",
+            "https://www.tommeetippee.com/en-us/pages/customer-data-security-notice",
+            "https://www.marliesdekkers.com/en-ee/pages/data-security-notice",
+            "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
+          ],
+          "summary": "Yotpo confirmed unauthorized access to merchant customer data following its 10 December incident notification. Tommee Tippee's notice confirms contact details were affected and says the planned integration launch was paused. marlies|dekkers confirms its customer data was downloaded, potentially including contact details and some order or product information. The Guardian reports Speedo notified customers of possible contact-information exposure. The retailers report no password or payment-card exposure in these notices. The breach occurred at Yotpo; the three retailers' own systems are not established as compromised. Their affected-customer totals are not disclosed.",
+          "recommended_action": "1. Yotpo merchant customers should review their store-specific incident report, rotate Yotpo API keys as the provider recommends and review access to exported data.\n2. Shoppers should verify unexpected order-related messages through the retailer's official website, and avoid sharing credentials or payment information in unsolicited communications.",
+          "relevant_audience": "Customers of the three retailers and organizations using Yotpo",
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "Speedo",
+                "domain": "speedo.com"
+              },
+              {
+                "name": "Tommee Tippee",
+                "domain": "tommeetippee.com"
+              },
+              {
+                "name": "marlies|dekkers",
+                "domain": "marliesdekkers.com"
+              }
+            ],
+            "product": "Customer data held by Yotpo for three affected retailers"
+          },
+          "affected_technologies": [
+            "Customer data held by Yotpo for three affected retailers"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.yotpo.com/blog/notice-of-security-incident/",
+              "https://www.tommeetippee.com/en-us/pages/customer-data-security-notice",
+              "https://www.marliesdekkers.com/en-ee/pages/data-security-notice",
+              "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
+            ],
+            "checked_at": "2026-12-22T11:57:30.448Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "10 December: Yotpo incident identified",
+            "14 December: Yotpo confirmed containment",
+            "17 December: marlies|dekkers update",
+            "22 December: Speedo customer notice reported"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Customer data held by Yotpo for three affected retailers\n*Severity:* Not rated\n\n📅 *Timeline*\n- 10 December: Yotpo incident identified\n- 14 December: Yotpo confirmed containment\n- 17 December: marlies|dekkers update\n- 22 December: Speedo customer notice reported\n\n🎯 *Relevant audience:* Customers of the three retailers and organizations using Yotpo\n\n📝 *Summary*\nYotpo confirmed unauthorized access to merchant customer data following its 10 December incident notification. Tommee Tippee's notice confirms contact details were affected and says the planned integration launch was paused. marlies|dekkers confirms its customer data was downloaded, potentially including contact details and some order or product information. The Guardian reports Speedo notified customers of possible contact-information exposure. The retailers report no password or payment-card exposure in these notices. The breach occurred at Yotpo; the three retailers' own systems are not established as compromised. Their affected-customer totals are not disclosed.\n\n✅ *Required action*\n1. Yotpo merchant customers should review their store-specific incident report, rotate Yotpo API keys as the provider recommends and review access to exported data.\n2. Shoppers should verify unexpected order-related messages through the retailer's official website, and avoid sharing credentials or payment information in unsolicited communications.\n\n🔗 *Sources*\nhttps://www.yotpo.com/blog/notice-of-security-incident/\n\nhttps://www.tommeetippee.com/en-us/pages/customer-data-security-notice\n\nhttps://www.marliesdekkers.com/en-ee/pages/data-security-notice\n\nhttps://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+            "website": "Title: Yotpo breach: Speedo, Tommee Tippee and marlies|dekkers notify customers\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: Yotpo confirmed unauthorized access to merchant customer data following its 10 December incident notification. Tommee Tippee's notice confirms contact details were affected and says the planned integration launch was paused. marlies|dekkers confirms its customer data was downloaded, potentially including contact details and some order or product information. The Guardian reports Speedo notified customers of possible contact-information exposure. The retailers report no password or payment-card exposure in these notices. The breach occurred at Yotpo; the three retailers' own systems are not established as compromised. Their affected-customer totals are not disclosed.\n\nAffected Technologies: Customer data held by Yotpo for three affected retailers\n\nMitigation and Immediate Actions:\n1. Yotpo merchant customers should review their store-specific incident report, rotate Yotpo API keys as the provider recommends and review access to exported data.\n2. Shoppers should verify unexpected order-related messages through the retailer's official website, and avoid sharing credentials or payment information in unsolicited communications.\n\nReferences:\nhttps://www.yotpo.com/blog/notice-of-security-incident/\n\nhttps://www.tommeetippee.com/en-us/pages/customer-data-security-notice\n\nhttps://www.marliesdekkers.com/en-ee/pages/data-security-notice\n\nhttps://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
+          },
+          "translations": {
+            "ar": {
+              "title": "تسرب بيانات Yotpo: إشعارات للعملاء لدى Speedo وTommee Tippee وmarlies|dekkers",
+              "type": "خبر سيبراني: تسرب بيانات",
+              "product": "بيانات عملاء ثلاثة متاجر لدى مزود الخدمة Yotpo",
+              "summary": "أكدت Yotpo وصولًا غير مصرح به إلى بيانات عملاء المتاجر بعد إشعارها بالحادث في 10 ديسمبر. وأكد إشعار Tommee Tippee تأثر بيانات الاتصال وتعليق الإطلاق المخطط للتكامل. وأكدت marlies|dekkers تنزيل بيانات عملائها، التي قد تشمل بيانات الاتصال وبعض معلومات الطلبات أو المنتجات. ونقلت الغارديان إشعار Speedo للعملاء باحتمال تعرض بيانات الاتصال. ولم تشر هذه الإشعارات إلى تسرب كلمات المرور أو بيانات بطاقات الدفع. وقع الاختراق لدى Yotpo ولم يثبت اختراق أنظمة المتاجر الثلاثة نفسها، ولم يُكشف عدد العملاء المتأثرين لدى كل منها.",
+              "recommended_action": "1. على المتاجر المستخدمة لخدمات Yotpo مراجعة تقرير الحادث الخاص بمتجرها وتدوير مفاتيح API وفق توصية المزود ومراجعة الوصول إلى البيانات المصدرة.\n2. على المتسوقين التحقق من الرسائل غير المتوقعة المتعلقة بالطلبات عبر موقع المتجر الرسمي وتجنب مشاركة بيانات الاعتماد أو الدفع استجابةً لاتصالات غير مطلوبة.",
+              "relevant_audience": "عملاء المتاجر الثلاثة والجهات المستخدمة لخدمات Yotpo",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسرب بيانات\n\n*المنتج:* بيانات عملاء ثلاثة متاجر لدى مزود الخدمة Yotpo\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 10 ديسمبر: تحديد حادث Yotpo\n- 14 ديسمبر: تأكيد الاحتواء\n- 17 ديسمبر: تحديث marlies|dekkers\n- 22 ديسمبر: نشر خبر إشعار Speedo للعملاء\n\n🎯 *الجمهور المعني:* عملاء المتاجر الثلاثة والجهات المستخدمة لخدمات Yotpo\n\n📝 *الملخص*\nأكدت Yotpo وصولًا غير مصرح به إلى بيانات عملاء المتاجر بعد إشعارها بالحادث في 10 ديسمبر. وأكد إشعار Tommee Tippee تأثر بيانات الاتصال وتعليق الإطلاق المخطط للتكامل. وأكدت marlies|dekkers تنزيل بيانات عملائها، التي قد تشمل بيانات الاتصال وبعض معلومات الطلبات أو المنتجات. ونقلت الغارديان إشعار Speedo للعملاء باحتمال تعرض بيانات الاتصال. ولم تشر هذه الإشعارات إلى تسرب كلمات المرور أو بيانات بطاقات الدفع. وقع الاختراق لدى Yotpo ولم يثبت اختراق أنظمة المتاجر الثلاثة نفسها، ولم يُكشف عدد العملاء المتأثرين لدى كل منها.\n\n✅ *الإجراء المطلوب*\n1. على المتاجر المستخدمة لخدمات Yotpo مراجعة تقرير الحادث الخاص بمتجرها وتدوير مفاتيح API وفق توصية المزود ومراجعة الوصول إلى البيانات المصدرة.\n2. على المتسوقين التحقق من الرسائل غير المتوقعة المتعلقة بالطلبات عبر موقع المتجر الرسمي وتجنب مشاركة بيانات الاعتماد أو الدفع استجابةً لاتصالات غير مطلوبة.\n\n🔗 *المصادر*\nhttps://www.yotpo.com/blog/notice-of-security-incident/\n\nhttps://www.tommeetippee.com/en-us/pages/customer-data-security-notice\n\nhttps://www.marliesdekkers.com/en-ee/pages/data-security-notice\n\nhttps://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+                "website": "العنوان: تسرب بيانات Yotpo: إشعارات للعملاء لدى Speedo وTommee Tippee وmarlies|dekkers\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تسرب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت Yotpo وصولًا غير مصرح به إلى بيانات عملاء المتاجر بعد إشعارها بالحادث في 10 ديسمبر. وأكد إشعار Tommee Tippee تأثر بيانات الاتصال وتعليق الإطلاق المخطط للتكامل. وأكدت marlies|dekkers تنزيل بيانات عملائها، التي قد تشمل بيانات الاتصال وبعض معلومات الطلبات أو المنتجات. ونقلت الغارديان إشعار Speedo للعملاء باحتمال تعرض بيانات الاتصال. ولم تشر هذه الإشعارات إلى تسرب كلمات المرور أو بيانات بطاقات الدفع. وقع الاختراق لدى Yotpo ولم يثبت اختراق أنظمة المتاجر الثلاثة نفسها، ولم يُكشف عدد العملاء المتأثرين لدى كل منها.\n\nالتقنيات المتأثرة: بيانات عملاء ثلاثة متاجر لدى مزود الخدمة Yotpo\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على المتاجر المستخدمة لخدمات Yotpo مراجعة تقرير الحادث الخاص بمتجرها وتدوير مفاتيح API وفق توصية المزود ومراجعة الوصول إلى البيانات المصدرة.\n2. على المتسوقين التحقق من الرسائل غير المتوقعة المتعلقة بالطلبات عبر موقع المتجر الرسمي وتجنب مشاركة بيانات الاعتماد أو الدفع استجابةً لاتصالات غير مطلوبة.\n\nالمراجع:\nhttps://www.yotpo.com/blog/notice-of-security-incident/\n\nhttps://www.tommeetippee.com/en-us/pages/customer-data-security-notice\n\nhttps://www.marliesdekkers.com/en-ee/pages/data-security-notice\n\nhttps://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
+              }
+            }
+          },
+          "delayed_alert": false
         }
       ]
     }
