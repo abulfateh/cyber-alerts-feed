@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-22T13:57:44.354Z",
+    "last_included_at": "2026-12-22T15:58:27.961Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 1937,
+    "records": 1938,
     "vulnerability": 512,
-    "news": 1425,
+    "news": 1426,
     "updates": 2116
   },
   "items": [
@@ -9555,7 +9555,7 @@
       ],
       "severity": "Critical (CVSS 9.8)",
       "first_reported_at": "2026-12-09T18:32:08.065Z",
-      "updated_at": "2026-12-16T07:33:43.377Z",
+      "updated_at": "2026-12-22T15:58:27.961Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "usually_internet_facing",
@@ -10545,6 +10545,75 @@
             "en": "On affected IIS servers you manage, reboot Windows after applying the fixes. Restarting IIS alone is insufficient. Confirm the updates are installed and the server has rebooted since installation.",
             "ar": "على خوادم IIS المتأثرة التي تديرها، أعد تشغيل Windows بعد تثبيت الإصلاحات. إعادة تشغيل خدمة IIS وحدها لا تكفي. تحقّق من تثبيت التحديثات وأن آخر إقلاع للخادم كان بعد التثبيت.",
             "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+          }
+        },
+        {
+          "id": "evt-live-nemesiis-crestron-affected-products-2026-12-21",
+          "title": "Crestron identifies affected products and Fusion Cloud outage linked to NemesIIS remediation",
+          "type": "Vulnerability Alert",
+          "summary": "Crestron’s 21 December advisory identifies Fusion On-Premises, UC-Engine/Flex and Automate VX Series 2 as affected by the previously confirmed exploited Microsoft .NET Framework vulnerability CVE-2026-142748. Fusion Cloud is offline while security remediation and patching take place; the vendor has not identified a restoration timeframe. Confirmation of affected products does not establish exploitation of those Crestron products.",
+          "recommended_action": "For customer-managed affected Crestron devices, verify that the Microsoft update applicable to their Windows and .NET Framework versions is installed. If Windows Update was disabled, enable it or install the applicable security update manually. Follow Microsoft’s restart and verification instructions. For Fusion Cloud, follow Crestron’s service updates.",
+          "relevant_audience": "Administrators and operators of affected Crestron products",
+          "reported_at": "2026-12-22T15:58:27.961Z",
+          "source_date": "2026-12-21",
+          "sources": [
+            "https://ja.crestron.com/Security?advisory=WANNACRY",
+            "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+          ],
+          "display_identity": {
+            "product": {
+              "name": "Crestron Fusion / UC-Engine / Automate VX"
+            },
+            "company": {
+              "name": "Crestron Electronics",
+              "domain": "crestron.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Crestron Fusion Cloud, Fusion On-Premises, UC-Engine/Flex and Automate VX Series 2"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://ja.crestron.com/Security?advisory=WANNACRY",
+              "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+            ],
+            "checked_at": "2026-12-22T15:58:27.961Z",
+            "reason": "Public evidence does not establish deliberate targeting of a sector."
+          },
+          "timeline": [
+            "Microsoft patch: 8 December 2026",
+            "Crestron advisory: 21 December 2026"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Crestron Fusion Cloud, Fusion On-Premises, UC-Engine/Flex and Automate VX Series 2\n*Severity:* Critical (CVSS 9.8)\n*CVE:* CVE-2026-142748\n\n📅 *Timeline*\n- Microsoft patch: 8 December 2026\n- Crestron advisory: 21 December 2026\n\n🎯 *Relevant audience:* Administrators and operators of affected Crestron products\n\n📝 *Summary*\nCrestron’s 21 December advisory identifies Fusion On-Premises, UC-Engine/Flex and Automate VX Series 2 as affected by the previously confirmed exploited Microsoft .NET Framework vulnerability CVE-2026-142748. Fusion Cloud is offline while security remediation and patching take place; the vendor has not identified a restoration timeframe. Confirmation of affected products does not establish exploitation of those Crestron products.\n\n✅ *Required action*\nFor customer-managed affected Crestron devices, verify that the Microsoft update applicable to their Windows and .NET Framework versions is installed. If Windows Update was disabled, enable it or install the applicable security update manually. Follow Microsoft’s restart and verification instructions. For Fusion Cloud, follow Crestron’s service updates.\n\n🔗 *Sources*\nhttps://ja.crestron.com/Security?advisory=WANNACRY\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+            "website": "Title: Crestron identifies affected products and Fusion Cloud outage linked to NemesIIS remediation\nSeverity Level: Critical (CVSS 9.8)\nReference No.: Pending assignment\nDate: 2026-12-21\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nOverview: Crestron’s 21 December advisory identifies Fusion On-Premises, UC-Engine/Flex and Automate VX Series 2 as affected by the previously confirmed exploited Microsoft .NET Framework vulnerability CVE-2026-142748. Fusion Cloud is offline while security remediation and patching take place; the vendor has not identified a restoration timeframe. Confirmation of affected products does not establish exploitation of those Crestron products.\n\nAffected Technologies: Crestron Fusion Cloud, Fusion On-Premises, UC-Engine/Flex and Automate VX Series 2\n\nMitigation and Immediate Actions:\nFor customer-managed affected Crestron devices, verify that the Microsoft update applicable to their Windows and .NET Framework versions is installed. If Windows Update was disabled, enable it or install the applicable security update manually. Follow Microsoft’s restart and verification instructions. For Fusion Cloud, follow Crestron’s service updates.\n\nReferences:\nhttps://ja.crestron.com/Security?advisory=WANNACRY\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+          },
+          "translations": {
+            "ar": {
+              "title": "Crestron تحدد منتجات متأثرة وتوقف Fusion Cloud لأعمال المعالجة المرتبطة بثغرة NemesIIS",
+              "type": "تنبيه ثغرة",
+              "summary": "حدد إرشاد Crestron الصادر في 21 ديسمبر تأثر Fusion On-Premises وUC-Engine/Flex وAutomate VX Series 2 بثغرة Microsoft .NET Framework المعروفة CVE-2026-142748 التي سبق تأكيد استغلالها. تتوقف خدمة Fusion Cloud أثناء أعمال المعالجة والتحديث، ولم تحدد الشركة موعداً لاستعادتها. تأكيد تأثر المنتجات لا يثبت استغلال منتجات Crestron نفسها.",
+              "recommended_action": "تحقق على أجهزة Crestron المتأثرة التي تديرها الجهة من تثبيت تحديث Microsoft الملائم لإصدارات Windows و.NET Framework. إذا كان Windows Update معطلاً، فعّله أو ثبّت التحديث الملائم يدوياً. اتبع تعليمات Microsoft لإعادة التشغيل والتحقق. تابع تحديثات خدمة Fusion Cloud من Crestron.",
+              "relevant_audience": "مسؤولو تشغيل وإدارة منتجات Crestron المتأثرة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Crestron Fusion Cloud, Fusion On-Premises, UC-Engine/Flex and Automate VX Series 2\n*الخطورة:* حرجة (CVSS 9.8)\n*CVE:* CVE-2026-142748\n\n📅 *التسلسل الزمني*\n- تحديث Microsoft: 8 ديسمبر 2026\n- إرشاد Crestron: 21 ديسمبر 2026\n\n🎯 *الجمهور المعني:* مسؤولو تشغيل وإدارة منتجات Crestron المتأثرة\n\n📝 *الملخص*\nحدد إرشاد Crestron الصادر في 21 ديسمبر تأثر Fusion On-Premises وUC-Engine/Flex وAutomate VX Series 2 بثغرة Microsoft .NET Framework المعروفة CVE-2026-142748 التي سبق تأكيد استغلالها. تتوقف خدمة Fusion Cloud أثناء أعمال المعالجة والتحديث، ولم تحدد الشركة موعداً لاستعادتها. تأكيد تأثر المنتجات لا يثبت استغلال منتجات Crestron نفسها.\n\n✅ *الإجراء المطلوب*\nتحقق على أجهزة Crestron المتأثرة التي تديرها الجهة من تثبيت تحديث Microsoft الملائم لإصدارات Windows و.NET Framework. إذا كان Windows Update معطلاً، فعّله أو ثبّت التحديث الملائم يدوياً. اتبع تعليمات Microsoft لإعادة التشغيل والتحقق. تابع تحديثات خدمة Fusion Cloud من Crestron.\n\n🔗 *المصادر*\nhttps://ja.crestron.com/Security?advisory=WANNACRY\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+                "website": "العنوان: Crestron تحدد منتجات متأثرة وتوقف Fusion Cloud لأعمال المعالجة المرتبطة بثغرة NemesIIS\nمستوى الخطورة: حرجة (CVSS 9.8)\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: 2026-12-21\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nنظرة عامة: حدد إرشاد Crestron الصادر في 21 ديسمبر تأثر Fusion On-Premises وUC-Engine/Flex وAutomate VX Series 2 بثغرة Microsoft .NET Framework المعروفة CVE-2026-142748 التي سبق تأكيد استغلالها. تتوقف خدمة Fusion Cloud أثناء أعمال المعالجة والتحديث، ولم تحدد الشركة موعداً لاستعادتها. تأكيد تأثر المنتجات لا يثبت استغلال منتجات Crestron نفسها.\n\nالتقنيات المتأثرة: Crestron Fusion Cloud, Fusion On-Premises, UC-Engine/Flex and Automate VX Series 2\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق على أجهزة Crestron المتأثرة التي تديرها الجهة من تثبيت تحديث Microsoft الملائم لإصدارات Windows و.NET Framework. إذا كان Windows Update معطلاً، فعّله أو ثبّت التحديث الملائم يدوياً. اتبع تعليمات Microsoft لإعادة التشغيل والتحقق. تابع تحديثات خدمة Fusion Cloud من Crestron.\n\nالمراجع:\nhttps://ja.crestron.com/Security?advisory=WANNACRY\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+              }
+            }
+          },
+          "product": "Crestron Fusion Cloud, Fusion On-Premises, UC-Engine/Flex and Automate VX Series 2",
+          "severity": "Critical (CVSS 9.8)",
+          "cves": [
+            "CVE-2026-142748"
+          ],
+          "post_patch": {
+            "status": "required",
+            "en": "Follow Microsoft's restart instructions after applying the applicable security update; verify installation and restart.",
+            "ar": "اتبع تعليمات Microsoft لإعادة التشغيل بعد تثبيت التحديث الأمني الملائم وتحقق من التثبيت وإعادة التشغيل.",
+            "source": "https://ja.crestron.com/Security?advisory=WANNACRY"
           }
         }
       ],
@@ -89785,6 +89854,89 @@
           },
           "delayed_alert": true,
           "delay_reason": "The restoration notice was verified by this monitor after the prior snapshot; the original development remains relevant because some functionality is incomplete and MFA is required."
+        }
+      ]
+    },
+    {
+      "id": "news-live-nojima-mobile-analytics-data-breach-2026-12-18",
+      "title": "Nojima confirms separate internal analytics system data breach affecting mobile members",
+      "type": "news",
+      "product": "Nojima Mobile / internal data analytics system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-22T15:58:27.961Z",
+      "updated_at": "2026-12-22T15:58:27.961Z",
+      "display_identity": {
+        "product": {
+          "name": "Nojima Mobile"
+        },
+        "company": null,
+        "affected_organizations": [
+          {
+            "name": "Nojima Corporation",
+            "domain": "nojima.co.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-nojima-mobile-analytics-data-breach-2026-12-18",
+          "title": "Nojima confirms separate internal analytics system data breach affecting mobile members",
+          "type": "Cyber News – Data Leak",
+          "summary": "Nojima confirmed a separate unauthorized access incident on 16 December and discovered data leakage on 17 December. Its 18 December notice identifies up to approximately 18.48 million Nojima Mobile member records and information concerning 398 employees. Customer names, telephone numbers, precise street addresses, payment card information and login passwords are excluded from the affected customer data. The mobile service and app are not affected; no subsequent harm had been identified at disclosure. The incident is distinct from the earlier Nojima Online breach.",
+          "recommended_action": "Avoid unexpected links or attachments in messages claiming to be from Nojima. Check notices directly on the official website and remain alert to impersonation or phishing. Employees should follow internal security guidance.",
+          "relevant_audience": "Nojima Mobile members and Nojima employees",
+          "reported_at": "2026-12-22T15:58:27.961Z",
+          "source_date": "2026-12-18",
+          "sources": [
+            "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+          ],
+          "display_identity": {
+            "product": {
+              "name": "Nojima Mobile"
+            },
+            "company": null,
+            "affected_organizations": [
+              {
+                "name": "Nojima Corporation",
+                "domain": "nojima.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Nojima Mobile / internal data analytics system"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+            ],
+            "checked_at": "2026-12-22T15:58:27.961Z",
+            "reason": "Public evidence does not establish deliberate targeting of a sector."
+          },
+          "timeline": [
+            "Unauthorized access: 16 December 2026",
+            "Leak confirmed: 17 December 2026",
+            "Issuer disclosure: 18 December 2026"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Nojima Mobile / internal data analytics system\n*Severity:* Not rated\n\n📅 *Timeline*\n- Unauthorized access: 16 December 2026\n- Leak confirmed: 17 December 2026\n- Issuer disclosure: 18 December 2026\n\n🎯 *Relevant audience:* Nojima Mobile members and Nojima employees\n\n📝 *Summary*\nNojima confirmed a separate unauthorized access incident on 16 December and discovered data leakage on 17 December. Its 18 December notice identifies up to approximately 18.48 million Nojima Mobile member records and information concerning 398 employees. Customer names, telephone numbers, precise street addresses, payment card information and login passwords are excluded from the affected customer data. The mobile service and app are not affected; no subsequent harm had been identified at disclosure. The incident is distinct from the earlier Nojima Online breach.\nThe reason for delayed inclusion is not established.\n\n✅ *Required action*\nAvoid unexpected links or attachments in messages claiming to be from Nojima. Check notices directly on the official website and remain alert to impersonation or phishing. Employees should follow internal security guidance.\n\n🔗 *Sources*\nhttps://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+            "website": "Title: Nojima confirms separate internal analytics system data breach affecting mobile members\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: 2026-12-18\nCVSS: Not available\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: Nojima confirmed a separate unauthorized access incident on 16 December and discovered data leakage on 17 December. Its 18 December notice identifies up to approximately 18.48 million Nojima Mobile member records and information concerning 398 employees. Customer names, telephone numbers, precise street addresses, payment card information and login passwords are excluded from the affected customer data. The mobile service and app are not affected; no subsequent harm had been identified at disclosure. The incident is distinct from the earlier Nojima Online breach.\n\nAffected Technologies: Nojima Mobile / internal data analytics system\n\nMitigation and Immediate Actions:\nAvoid unexpected links or attachments in messages claiming to be from Nojima. Check notices directly on the official website and remain alert to impersonation or phishing. Employees should follow internal security guidance.\n\nReferences:\nhttps://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "Nojima تؤكد تسرب بيانات منفصل من نظام التحليل الداخلي يشمل أعضاء خدمة الهاتف المحمول",
+              "type": "خبر سيبراني: تسرب بيانات",
+              "summary": "أكدت Nojima وقوع وصول غير مصرح به منفصل في 16 ديسمبر، واكتشاف تسرّب بيانات في 17 ديسمبر. وأفاد بيان 18 ديسمبر بأن الأثر يشمل ما يصل إلى نحو 18.48 مليون سجل لأعضاء Nojima Mobile وبيانات 398 موظفاً. ولا تشمل بيانات العملاء المتأثرة الأسماء أو أرقام الهواتف أو العناوين التفصيلية أو بيانات بطاقات الدفع أو كلمات مرور تسجيل الدخول. لم تتأثر خدمة الهاتف المحمول أو تطبيقها، ولم يثبت وقوع أضرار لاحقة عند الإفصاح. الحادث منفصل عن اختراق Nojima Online السابق.",
+              "recommended_action": "تجنب الروابط والمرفقات غير المتوقعة في الرسائل التي تدّعي أنها من Nojima. تحقق من الإخطارات مباشرة عبر الموقع الرسمي وانتبه لمحاولات انتحال الهوية والتصيد. على الموظفين اتباع التوجيهات الأمنية الداخلية.",
+              "relevant_audience": "أعضاء Nojima Mobile وموظفو Nojima",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسرب بيانات\n\n*المنتج:* Nojima Mobile / internal data analytics system\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- الوصول غير المصرح به: 16 ديسمبر 2026\n- تأكيد التسرب: 17 ديسمبر 2026\n- إفصاح الشركة: 18 ديسمبر 2026\n\n🎯 *الجمهور المعني:* أعضاء Nojima Mobile وموظفو Nojima\n\n📝 *الملخص*\nأكدت Nojima وقوع وصول غير مصرح به منفصل في 16 ديسمبر، واكتشاف تسرّب بيانات في 17 ديسمبر. وأفاد بيان 18 ديسمبر بأن الأثر يشمل ما يصل إلى نحو 18.48 مليون سجل لأعضاء Nojima Mobile وبيانات 398 موظفاً. ولا تشمل بيانات العملاء المتأثرة الأسماء أو أرقام الهواتف أو العناوين التفصيلية أو بيانات بطاقات الدفع أو كلمات مرور تسجيل الدخول. لم تتأثر خدمة الهاتف المحمول أو تطبيقها، ولم يثبت وقوع أضرار لاحقة عند الإفصاح. الحادث منفصل عن اختراق Nojima Online السابق.\nلم يثبت سبب تأخر إدراج التنبيه.\n\n✅ *الإجراء المطلوب*\nتجنب الروابط والمرفقات غير المتوقعة في الرسائل التي تدّعي أنها من Nojima. تحقق من الإخطارات مباشرة عبر الموقع الرسمي وانتبه لمحاولات انتحال الهوية والتصيد. على الموظفين اتباع التوجيهات الأمنية الداخلية.\n\n🔗 *المصادر*\nhttps://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+                "website": "العنوان: Nojima تؤكد تسرب بيانات منفصل من نظام التحليل الداخلي يشمل أعضاء خدمة الهاتف المحمول\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: 2026-12-18\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تسرب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت Nojima وقوع وصول غير مصرح به منفصل في 16 ديسمبر، واكتشاف تسرّب بيانات في 17 ديسمبر. وأفاد بيان 18 ديسمبر بأن الأثر يشمل ما يصل إلى نحو 18.48 مليون سجل لأعضاء Nojima Mobile وبيانات 398 موظفاً. ولا تشمل بيانات العملاء المتأثرة الأسماء أو أرقام الهواتف أو العناوين التفصيلية أو بيانات بطاقات الدفع أو كلمات مرور تسجيل الدخول. لم تتأثر خدمة الهاتف المحمول أو تطبيقها، ولم يثبت وقوع أضرار لاحقة عند الإفصاح. الحادث منفصل عن اختراق Nojima Online السابق.\n\nالتقنيات المتأثرة: Nojima Mobile / internal data analytics system\n\nإجراءات التخفيف والإجراءات الفورية:\nتجنب الروابط والمرفقات غير المتوقعة في الرسائل التي تدّعي أنها من Nojima. تحقق من الإخطارات مباشرة عبر الموقع الرسمي وانتبه لمحاولات انتحال الهوية والتصيد. على الموظفين اتباع التوجيهات الأمنية الداخلية.\n\nالمراجع:\nhttps://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+              }
+            }
+          }
         }
       ]
     }
