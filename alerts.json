@@ -703,23 +703,24 @@
     {
       "id": "cve-2026-145459",
       "type": "vulnerability",
-      "title": "Apple fixes MobileBackup code execution flaw, warns of possible highly targeted exploitation",
+      "title": "CISA adds Apple iOS and iPadOS CVE-2026-145459 to KEV",
       "product": "Apple iOS and iPadOS",
       "cves": [
         "CVE-2026-145459"
       ],
       "severity": "Not rated",
       "first_reported_at": "2026-12-21T19:58:52.331Z",
-      "updated_at": "2026-12-21T19:58:52.331Z",
+      "updated_at": "2026-12-22T18:55:51.535Z",
       "display_identity": {
         "product": "Apple iOS and iPadOS",
         "company": {
           "name": "Apple",
           "domain": "apple.com"
-        }
+        },
+        "affected_organizations": []
       },
       "vendor": "Apple",
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_exploitation",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
@@ -728,13 +729,20 @@
       "assessment": {
         "vendor": "Apple",
         "product": "Apple iOS and iPadOS",
-        "exploitability_status": "unknown",
+        "exploitability_status": "confirmed_exploitation",
         "typical_exposure": "unknown",
         "configuration_required": "unknown",
         "public_exploit_status": "unknown",
         "social_trend": "unknown",
         "social_trend_checked_at": "2026-12-21T19:58:52.331Z",
-        "exploitability_evidence": "Apple is aware of a report of possible exploitation against specific individuals on iOS versions before 27.3. Neither confirmed nor widespread exploitation is established.",
+        "exploitability_evidence": {
+          "notes": "Official CISA KEV catalog 2026.12.22, 2026-12-22T17:44:22.387Z, lists CVE-2026-145459; prior vendor advisory retained.",
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
+            "https://support.apple.com/en-us/150281",
+            "https://support.apple.com/en-us/100100"
+          ]
+        },
         "typical_exposure_evidence": {
           "notes": "No verified direct public listener; insufficient evidence for the public-facing classification.",
           "sources": [
@@ -824,6 +832,129 @@
               ]
             }
           }
+        },
+        {
+          "id": "evt-live-cve-2026-145459-kev-added-2026-12-22",
+          "type": "CISA KEV Addition",
+          "title": "CISA adds Apple iOS and iPadOS CVE-2026-145459 to KEV",
+          "product": "Apple iOS and iPadOS",
+          "severity": "Not rated",
+          "cvss": null,
+          "cves": [
+            "CVE-2026-145459"
+          ],
+          "reported_at": "2026-12-22T18:55:51.535Z",
+          "source_date": "2026-12-22",
+          "source_published_at": "2026-12-22T17:44:22.387Z",
+          "summary": "CISA added this MobileBackup vulnerability to the Known Exploited Vulnerabilities catalog, independently establishing that exploitation is known. Apple previously reported possible highly targeted exploitation; this listing does not establish widespread exploitation, ransomware use or a targeted sector.",
+          "recommended_action": "Install iOS or iPadOS 27.3.1 or a later supported security release on eligible devices; verify the installed version and consult Apple’s security releases for older models. Prioritize at-risk users. Conduct forensic triage for prior exposure, preserve suspicious evidence and coordinate mobile incident response. Updating alone does not remove an existing compromise.",
+          "relevant_audience": "iPhone and iPad users, mobile-device administrators and incident responders.",
+          "affected_technologies": [
+            "MobileBackup in iOS and iPadOS; iOS versions before 27.3 mentioned in targeted attack report"
+          ],
+          "display_identity": {
+            "product": "Apple iOS and iPadOS",
+            "company": {
+              "name": "Apple",
+              "domain": "apple.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Apple",
+            "product": "Apple iOS and iPadOS",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-21T19:58:52.331Z",
+            "exploitability_evidence": {
+              "notes": "Official CISA KEV catalog 2026.12.22, 2026-12-22T17:44:22.387Z, lists CVE-2026-145459; prior vendor advisory retained.",
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
+                "https://support.apple.com/en-us/150281",
+                "https://support.apple.com/en-us/100100"
+              ]
+            },
+            "typical_exposure_evidence": {
+              "notes": "No verified direct public listener; insufficient evidence for the public-facing classification.",
+              "sources": [
+                "https://support.apple.com/en-us/150281",
+                "https://support.apple.com/en-us/100100"
+              ]
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-145459",
+              "status": "listed",
+              "date_added": "2026-12-22",
+              "original_due_date": "2026-12-25",
+              "current_due_date": "2026-12-25",
+              "due_date": "2026-12-25",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-22T18:55:51.535Z"
+            }
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json"
+            ],
+            "checked_at": "2026-12-22T18:55:51.535Z",
+            "reason": "Catalog does not specify targeted sectors."
+          },
+          "timeline": [
+            "2026-12-22: CISA KEV addition; U.S. federal due date: 2026-12-25 (3 days). CISA marks forensic triage Yes; ransomware use Unknown."
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
+            "https://support.apple.com/en-us/150281",
+            "https://support.apple.com/en-us/100100"
+          ],
+          "delayed_alert": false,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Apple iOS and iPadOS\n*Severity:* Not rated\n*CVSS:* Not published\n*CVE:* CVE-2026-145459\n\n📅 *Timeline*\n- 2026-12-22: CISA KEV addition; U.S. federal due date: 2026-12-25 (3 days). CISA marks forensic triage Yes; ransomware use Unknown.\n\n🎯 *Relevant audience:* iPhone and iPad users, mobile-device administrators and incident responders.\n\n📝 *Summary*\nCISA added this MobileBackup vulnerability to the Known Exploited Vulnerabilities catalog, independently establishing that exploitation is known. Apple previously reported possible highly targeted exploitation; this listing does not establish widespread exploitation, ransomware use or a targeted sector.\n\n✅ *Required action*\nInstall iOS or iPadOS 27.3.1 or a later supported security release on eligible devices; verify the installed version and consult Apple’s security releases for older models. Prioritize at-risk users. Conduct forensic triage for prior exposure, preserve suspicious evidence and coordinate mobile incident response. Updating alone does not remove an existing compromise.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json\nhttps://support.apple.com/en-us/150281\nhttps://support.apple.com/en-us/100100",
+            "website": "Title: CISA adds Apple iOS and iPadOS CVE-2026-145459 to KEV\nSeverity Level: Not rated\nReference No.: CVE-2026-145459\nDate: 2026-12-22\nCVSS: Not available\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-145459\n\nOverview: CISA added this MobileBackup vulnerability to the Known Exploited Vulnerabilities catalog, independently establishing that exploitation is known. Apple previously reported possible highly targeted exploitation; this listing does not establish widespread exploitation, ransomware use or a targeted sector.\n\nAffected Technologies: Apple iOS and iPadOS\n\nTimeline:\n- 2026-12-22: CISA KEV addition; U.S. federal due date: 2026-12-25 (3 days). CISA marks forensic triage Yes; ransomware use Unknown.\n\nMitigation and Immediate Actions:\nInstall iOS or iPadOS 27.3.1 or a later supported security release on eligible devices; verify the installed version and consult Apple’s security releases for older models. Prioritize at-risk users. Conduct forensic triage for prior exposure, preserve suspicious evidence and coordinate mobile incident response. Updating alone does not remove an existing compromise.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json\nhttps://support.apple.com/en-us/150281\nhttps://support.apple.com/en-us/100100"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تدرج ثغرة CVE-2026-145459 في Apple iOS وiPadOS ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "product": "Apple iOS وiPadOS",
+              "summary": "أدرجت CISA ثغرة MobileBackup ضمن قائمة الثغرات المستغلة المعروفة، ما يؤكد بصورة مستقلة وجود استغلال معروف. وكانت Apple قد أشارت سابقاً إلى استغلال محتمل شديد الاستهداف. ولا يثبت الإدراج انتشار الاستغلال أو استخدام الثغرة في هجمات فدية أو استهداف قطاع محدد.",
+              "recommended_action": "ثبّت iOS أو iPadOS 27.3.1 أو تحديثاً أمنياً مدعوماً أحدث على الأجهزة المؤهلة وتحقق من الإصدار المثبت، وراجع إصدارات الأمان الرسمية من Apple للأجهزة الأقدم. أعط الأولوية للمستخدمين الأكثر عرضة للخطر. أجرِ الفحص الجنائي الرقمي للتعرّض السابق واحفظ الأدلة عند الاشتباه ونسّق الاستجابة للحوادث. التحديث وحده لا يزيل اختراقاً قائماً.",
+              "relevant_audience": "مستخدمو iPhone وiPad ومسؤولو الأجهزة المحمولة وفرق الاستجابة للحوادث.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Apple iOS وiPadOS\n*الخطورة:* غير مصنفة\n*CVSS:* غير منشور\n*CVE:* CVE-2026-145459\n\n📅 *التسلسل الزمني*\n- 2026-12-22: الإدراج في CISA KEV؛ الموعد الفدرالي الأمريكي 2026-12-25 (3 أيام). الفحص الجنائي الرقمي: نعم؛ الاستخدام في هجمات الفدية: غير معروف.\n\n🎯 *الجمهور المعني:* مستخدمو iPhone وiPad ومسؤولو الأجهزة المحمولة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nأدرجت CISA ثغرة MobileBackup ضمن قائمة الثغرات المستغلة المعروفة، ما يؤكد بصورة مستقلة وجود استغلال معروف. وكانت Apple قد أشارت سابقاً إلى استغلال محتمل شديد الاستهداف. ولا يثبت الإدراج انتشار الاستغلال أو استخدام الثغرة في هجمات فدية أو استهداف قطاع محدد.\n\n✅ *الإجراء المطلوب*\nثبّت iOS أو iPadOS 27.3.1 أو تحديثاً أمنياً مدعوماً أحدث على الأجهزة المؤهلة وتحقق من الإصدار المثبت، وراجع إصدارات الأمان الرسمية من Apple للأجهزة الأقدم. أعط الأولوية للمستخدمين الأكثر عرضة للخطر. أجرِ الفحص الجنائي الرقمي للتعرّض السابق واحفظ الأدلة عند الاشتباه ونسّق الاستجابة للحوادث. التحديث وحده لا يزيل اختراقاً قائماً.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json\nhttps://support.apple.com/en-us/150281\nhttps://support.apple.com/en-us/100100",
+                "website": "العنوان: CISA تدرج ثغرة CVE-2026-145459 في Apple iOS وiPadOS ضمن KEV\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: CVE-2026-145459\nالتاريخ: 2026-12-22\nCVSS: غير متاح\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-145459\n\nنظرة عامة: أدرجت CISA ثغرة MobileBackup ضمن قائمة الثغرات المستغلة المعروفة، ما يؤكد بصورة مستقلة وجود استغلال معروف. وكانت Apple قد أشارت سابقاً إلى استغلال محتمل شديد الاستهداف. ولا يثبت الإدراج انتشار الاستغلال أو استخدام الثغرة في هجمات فدية أو استهداف قطاع محدد.\n\nالتقنيات المتأثرة: Apple iOS وiPadOS\n\nالتسلسل الزمني:\n- 2026-12-22: الإدراج في CISA KEV؛ الموعد الفدرالي الأمريكي 2026-12-25 (3 أيام). الفحص الجنائي الرقمي: نعم؛ الاستخدام في هجمات الفدية: غير معروف.\n\nإجراءات التخفيف والإجراءات الفورية:\nثبّت iOS أو iPadOS 27.3.1 أو تحديثاً أمنياً مدعوماً أحدث على الأجهزة المؤهلة وتحقق من الإصدار المثبت، وراجع إصدارات الأمان الرسمية من Apple للأجهزة الأقدم. أعط الأولوية للمستخدمين الأكثر عرضة للخطر. أجرِ الفحص الجنائي الرقمي للتعرّض السابق واحفظ الأدلة عند الاشتباه ونسّق الاستجابة للحوادث. التحديث وحده لا يزيل اختراقاً قائماً.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json\nhttps://support.apple.com/en-us/150281\nhttps://support.apple.com/en-us/100100"
+              }
+            }
+          }
+        }
+      ],
+      "kev": [
+        {
+          "cve": "CVE-2026-145459",
+          "status": "listed",
+          "date_added": "2026-12-22",
+          "original_due_date": "2026-12-25",
+          "current_due_date": "2026-12-25",
+          "due_date": "2026-12-25",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-22T18:55:51.535Z"
         }
       ]
     },
@@ -2440,7 +2571,7 @@
     {
       "id": "cve-2026-138442",
       "type": "vulnerability",
-      "title": "ServiceNow confirms limited exploitation of critical AI Platform vulnerability",
+      "title": "CISA adds ServiceNow AI Platform CVE-2026-138442 to KEV",
       "product": "ServiceNow AI Platform",
       "vendor": "ServiceNow",
       "severity": "Critical",
@@ -2448,7 +2579,7 @@
         "CVE-2026-138442"
       ],
       "first_reported_at": "2026-12-18T14:33:15.970Z",
-      "updated_at": "2026-12-21T02:57:14.835Z",
+      "updated_at": "2026-12-22T18:55:51.535Z",
       "display_identity": {
         "product": "ServiceNow AI Platform",
         "company": {
@@ -2460,14 +2591,15 @@
       "assessment": {
         "vendor": "ServiceNow",
         "product": "ServiceNow AI Platform",
-        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_status": "confirmed_exploitation",
         "exploitability_evidence": {
+          "notes": "Official CISA KEV catalog 2026.12.22, 2026-12-22T17:44:22.387Z, lists CVE-2026-138442; prior vendor advisory retained.",
           "sources": [
+            "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
             "https://www.cve.org/CVERecord?id=CVE-2026-138442",
             "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json",
             "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
-          ],
-          "notes": "ServiceNow CNA explicitly confirms limited exploitation before remediation, identified affected customers notified; no evidence establishing widespread exploitation."
+          ]
         },
         "configuration_required": "unknown",
         "typical_exposure": "unknown",
@@ -2623,6 +2755,124 @@
               }
             }
           }
+        },
+        {
+          "id": "evt-live-cve-2026-138442-kev-added-2026-12-22",
+          "type": "CISA KEV Addition",
+          "title": "CISA adds ServiceNow AI Platform CVE-2026-138442 to KEV",
+          "product": "ServiceNow AI Platform",
+          "severity": "Critical",
+          "cvss": 9.3,
+          "cves": [
+            "CVE-2026-138442"
+          ],
+          "reported_at": "2026-12-22T18:55:51.535Z",
+          "source_date": "2026-12-22",
+          "source_published_at": "2026-12-22T17:44:22.387Z",
+          "summary": "CISA added this critical AI Platform vulnerability to the Known Exploited Vulnerabilities catalog, following ServiceNow’s confirmation of limited exploitation. The listing does not establish widespread exploitation, ransomware use or a targeted sector.",
+          "recommended_action": "For self-hosted instances, promptly apply the patch or upgrade listed for the installed release in KB3241765; verify the running release against the fixed builds. For hosted instances, confirm provider patch status. Review prior exposure and instance audit/security logs; preserve suspicious evidence and coordinate containment if compromise is suspected. Patching alone does not remove an existing compromise.",
+          "relevant_audience": "Organizations: ServiceNow platform administrators, vulnerability management and incident response teams.",
+          "affected_technologies": [
+            "ServiceNow AI Platform"
+          ],
+          "display_identity": {
+            "product": "ServiceNow AI Platform",
+            "company": {
+              "name": "ServiceNow",
+              "domain": "servicenow.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "ServiceNow",
+            "product": "ServiceNow AI Platform",
+            "exploitability_status": "confirmed_exploitation",
+            "exploitability_evidence": {
+              "notes": "Official CISA KEV catalog 2026.12.22, 2026-12-22T17:44:22.387Z, lists CVE-2026-138442; prior vendor advisory retained.",
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
+                "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json",
+                "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+              ]
+            },
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-138442",
+              "status": "listed",
+              "date_added": "2026-12-22",
+              "original_due_date": "2026-12-25",
+              "current_due_date": "2026-12-25",
+              "due_date": "2026-12-25",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-22T18:55:51.535Z"
+            }
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json"
+            ],
+            "checked_at": "2026-12-22T18:55:51.535Z",
+            "reason": "Catalog does not specify targeted sectors."
+          },
+          "timeline": [
+            "2026-12-22: CISA KEV addition; U.S. federal due date: 2026-12-25 (3 days). CISA marks forensic triage Yes; ransomware use Unknown."
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json",
+            "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+          ],
+          "delayed_alert": false,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* ServiceNow AI Platform\n*Severity:* Critical\n*CVSS:* 9.3\n*CVE:* CVE-2026-138442\n\n📅 *Timeline*\n- 2026-12-22: CISA KEV addition; U.S. federal due date: 2026-12-25 (3 days). CISA marks forensic triage Yes; ransomware use Unknown.\n\n🎯 *Relevant audience:* Organizations: ServiceNow platform administrators, vulnerability management and incident response teams.\n\n📝 *Summary*\nCISA added this critical AI Platform vulnerability to the Known Exploited Vulnerabilities catalog, following ServiceNow’s confirmation of limited exploitation. The listing does not establish widespread exploitation, ransomware use or a targeted sector.\n\n✅ *Required action*\nFor self-hosted instances, promptly apply the patch or upgrade listed for the installed release in KB3241765; verify the running release against the fixed builds. For hosted instances, confirm provider patch status. Review prior exposure and instance audit/security logs; preserve suspicious evidence and coordinate containment if compromise is suspected. Patching alone does not remove an existing compromise.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-138442\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+            "website": "Title: CISA adds ServiceNow AI Platform CVE-2026-138442 to KEV\nSeverity Level: Critical\nReference No.: CVE-2026-138442\nDate: 2026-12-22\nCVSS: 9.3\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-138442\n\nOverview: CISA added this critical AI Platform vulnerability to the Known Exploited Vulnerabilities catalog, following ServiceNow’s confirmation of limited exploitation. The listing does not establish widespread exploitation, ransomware use or a targeted sector.\n\nAffected Technologies: ServiceNow AI Platform\n\nTimeline:\n- 2026-12-22: CISA KEV addition; U.S. federal due date: 2026-12-25 (3 days). CISA marks forensic triage Yes; ransomware use Unknown.\n\nMitigation and Immediate Actions:\nFor self-hosted instances, promptly apply the patch or upgrade listed for the installed release in KB3241765; verify the running release against the fixed builds. For hosted instances, confirm provider patch status. Review prior exposure and instance audit/security logs; preserve suspicious evidence and coordinate containment if compromise is suspected. Patching alone does not remove an existing compromise.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-138442\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تدرج ثغرة CVE-2026-138442 في ServiceNow AI Platform ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "product": "ServiceNow AI Platform",
+              "summary": "أدرجت CISA هذه الثغرة الحرجة في AI Platform ضمن قائمة الثغرات المستغلة المعروفة عقب تأكيد ServiceNow وجود استغلال محدود. ولا يثبت الإدراج انتشار الاستغلال أو استخدامها في هجمات فدية أو استهداف قطاع محدد.",
+              "recommended_action": "للبيئات ذاتية الاستضافة، طبّق سريعاً التصحيح أو الترقية المحددين لإصدارك في KB3241765 وتحقق من رقم الإصدار مقارنة بالإصدارات المصححة. للبيئات المستضافة، تحقق من حالة التصحيح لدى المزوّد. راجع التعرّض السابق وسجلات التدقيق والأمان للبيئة، واحفظ الأدلة ونسّق الاحتواء عند الاشتباه باختراق. التصحيح وحده لا يزيل اختراقاً قائماً.",
+              "relevant_audience": "المؤسسات: مسؤولو ServiceNow وفرق إدارة الثغرات والاستجابة للحوادث.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* ServiceNow AI Platform\n*الخطورة:* حرجة\n*CVSS:* 9.3\n*CVE:* CVE-2026-138442\n\n📅 *التسلسل الزمني*\n- 2026-12-22: الإدراج في CISA KEV؛ الموعد الفدرالي الأمريكي 2026-12-25 (3 أيام). الفحص الجنائي الرقمي: نعم؛ الاستخدام في هجمات الفدية: غير معروف.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو ServiceNow وفرق إدارة الثغرات والاستجابة للحوادث.\n\n📝 *الملخص*\nأدرجت CISA هذه الثغرة الحرجة في AI Platform ضمن قائمة الثغرات المستغلة المعروفة عقب تأكيد ServiceNow وجود استغلال محدود. ولا يثبت الإدراج انتشار الاستغلال أو استخدامها في هجمات فدية أو استهداف قطاع محدد.\n\n✅ *الإجراء المطلوب*\nللبيئات ذاتية الاستضافة، طبّق سريعاً التصحيح أو الترقية المحددين لإصدارك في KB3241765 وتحقق من رقم الإصدار مقارنة بالإصدارات المصححة. للبيئات المستضافة، تحقق من حالة التصحيح لدى المزوّد. راجع التعرّض السابق وسجلات التدقيق والأمان للبيئة، واحفظ الأدلة ونسّق الاحتواء عند الاشتباه باختراق. التصحيح وحده لا يزيل اختراقاً قائماً.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-138442\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+                "website": "العنوان: CISA تدرج ثغرة CVE-2026-138442 في ServiceNow AI Platform ضمن KEV\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-138442\nالتاريخ: 2026-12-22\nCVSS: 9.3\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-138442\n\nنظرة عامة: أدرجت CISA هذه الثغرة الحرجة في AI Platform ضمن قائمة الثغرات المستغلة المعروفة عقب تأكيد ServiceNow وجود استغلال محدود. ولا يثبت الإدراج انتشار الاستغلال أو استخدامها في هجمات فدية أو استهداف قطاع محدد.\n\nالتقنيات المتأثرة: ServiceNow AI Platform\n\nالتسلسل الزمني:\n- 2026-12-22: الإدراج في CISA KEV؛ الموعد الفدرالي الأمريكي 2026-12-25 (3 أيام). الفحص الجنائي الرقمي: نعم؛ الاستخدام في هجمات الفدية: غير معروف.\n\nإجراءات التخفيف والإجراءات الفورية:\nللبيئات ذاتية الاستضافة، طبّق سريعاً التصحيح أو الترقية المحددين لإصدارك في KB3241765 وتحقق من رقم الإصدار مقارنة بالإصدارات المصححة. للبيئات المستضافة، تحقق من حالة التصحيح لدى المزوّد. راجع التعرّض السابق وسجلات التدقيق والأمان للبيئة، واحفظ الأدلة ونسّق الاحتواء عند الاشتباه باختراق. التصحيح وحده لا يزيل اختراقاً قائماً.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-138442\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138442.json\nhttps://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+              }
+            }
+          }
+        }
+      ],
+      "kev": [
+        {
+          "cve": "CVE-2026-138442",
+          "status": "listed",
+          "date_added": "2026-12-22",
+          "original_due_date": "2026-12-25",
+          "current_due_date": "2026-12-25",
+          "due_date": "2026-12-25",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/cbb262cd85b256a90e9f7a5069b80e313d6bdeb5/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-22T18:55:51.535Z"
         }
       ]
     },
