@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 1938,
+    "records": 1939,
     "vulnerability": 512,
-    "news": 1426,
+    "news": 1427,
     "updates": 2116
   },
   "items": [
@@ -1327,15 +1327,19 @@
     {
       "id": "news-live-jfrog-leaderboardcoup-2026-12-21",
       "type": "news",
-      "title": "JFrog reports mass distribution of malicious AI-agent skills",
+      "title": "Vercel blocks malicious skills.sh sources and adds scan warnings",
       "product": "skills.sh directory and Windows AI coding-agent environments",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-21T14:59:40.975Z",
-      "updated_at": "2026-12-21T14:59:40.975Z",
+      "updated_at": "2026-12-22T16:59:54.032Z",
       "display_identity": {
+        "affected_organizations": [],
         "product": "skills.sh",
-        "affected_organizations": []
+        "company": {
+          "name": "Vercel",
+          "domain": "vercel.com"
+        }
       },
       "events": [
         {
@@ -1388,6 +1392,68 @@
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حملة برمجيات خبيثة\n\n*المنتج:* دليل skills.sh وبيئات وكلاء البرمجة بالذكاء الاصطناعي على ويندوز\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\n- نشر البحث: 2026-12-21 (لم يثبت الوقت الدقيق)\n- تم التحقق: 2026-12-21T14:59:40.975Z\n\n🎯 *الجمهور المعني:* المطورون وفرق الأمن والجهات التي تستخدم وكلاء البرمجة بالذكاء الاصطناعي على ويندوز\n\n📝 *الملخص*\nرصدت JFrog حملة مستمرة لنشر أكثر من 4,000 مهارة خبيثة لوكلاء البرمجة عبر دليل skills.sh، باستخدام تصنيفات شعبية مضللة لجذب المطورين. توصل المهارات التي حللها الباحثون برمجيات خبيثة قادرة على سرقة بيانات اعتماد المتصفح والجلسات النشطة ومعلومات محافظ العملات المشفرة على ويندوز. قد تكون أعداد التثبيت مصطنعة؛ ولم يثبت البحث عدد الضحايا الفعليين أو تعمّد استهداف قطاع محدد. يتعلق الحادث بنشر مهارات خبيثة، وليس بثغرة مؤكدة في وكلاء البرمجة أنفسهم.\n\n✅ *الإجراء المطلوب*\n1. تحقق من مصدر مهارات الوكلاء ومحتواها قبل تثبيتها، ولا تشغّل نصوص تثبيت غير موثوقة. أزل المهارات المرتبطة بالحملة.\n2. إذا شُغّلت مهارة مشبوهة على ويندوز، اعزل الجهاز واحفظ الأدلة وحقق باستخدام المؤشرات الواردة في تقرير JFrog، وأعد بناء الأنظمة المتأثرة عند الحاجة. من جهاز سليم، ألغِ الجلسات وغيّر كلمات المرور والرموز والمفاتيح المعرضة للخطر وقيّم المحافظ المتأثرة.\n\n🔗 *المصادر*\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
                 "website": "العنوان: JFrog ترصد حملة لنشر آلاف المهارات الخبيثة لوكلاء البرمجة بالذكاء الاصطناعي\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: حملة برمجيات خبيثة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: رصدت JFrog حملة مستمرة لنشر أكثر من 4,000 مهارة خبيثة لوكلاء البرمجة عبر دليل skills.sh، باستخدام تصنيفات شعبية مضللة لجذب المطورين. توصل المهارات التي حللها الباحثون برمجيات خبيثة قادرة على سرقة بيانات اعتماد المتصفح والجلسات النشطة ومعلومات محافظ العملات المشفرة على ويندوز. قد تكون أعداد التثبيت مصطنعة؛ ولم يثبت البحث عدد الضحايا الفعليين أو تعمّد استهداف قطاع محدد. يتعلق الحادث بنشر مهارات خبيثة، وليس بثغرة مؤكدة في وكلاء البرمجة أنفسهم.\n\nالتقنيات المتأثرة: دليل skills.sh وبيئات وكلاء البرمجة بالذكاء الاصطناعي على ويندوز\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من مصدر مهارات الوكلاء ومحتواها قبل تثبيتها، ولا تشغّل نصوص تثبيت غير موثوقة. أزل المهارات المرتبطة بالحملة.\n2. إذا شُغّلت مهارة مشبوهة على ويندوز، اعزل الجهاز واحفظ الأدلة وحقق باستخدام المؤشرات الواردة في تقرير JFrog، وأعد بناء الأنظمة المتأثرة عند الحاجة. من جهاز سليم، ألغِ الجلسات وغيّر كلمات المرور والرموز والمفاتيح المعرضة للخطر وقيّم المحافظ المتأثرة.\n\nالمراجع:\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+              }
+            }
+          },
+          "delayed_alert": false
+        },
+        {
+          "id": "evt-live-skills-sh-vercel-remediation-2026-12-21",
+          "type": "Cyber News – Remediation Update",
+          "title": "Vercel blocks malicious skills.sh sources and adds scan warnings",
+          "product": "skills.sh directory and AI coding-agent environments",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T16:59:54.032Z",
+          "source_date": "2026-12-21",
+          "cves": [],
+          "sources": [
+            "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+            "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          ],
+          "summary": "Following JFrog's disclosure of malicious third-party skills, Vercel confirmed that it removed surge.sh sources from the skills.sh leaderboards and search results, blocked them from future indexing and added a warning for unscanned skills. It is still investigating additional GitHub-hosted skills. Removing a listing does not uninstall a skill already present on a user's device; installation alone does not confirm execution or compromise. Vercel says the analyzed Windows payload can also affect Linux environments with a mounted Windows drive, including WSL.",
+          "recommended_action": "1. Check installed skills' full source URLs against JFrog's affected-source list; do not rely on the skill name or ranking. Remove matching skills from local agent directories.\n2. If a matching skill may have run on Windows or a system with a mounted Windows drive, isolate it, preserve evidence, investigate and revoke sessions and rotate potentially exposed passwords, API tokens and keys from a clean device. Review any affected wallets.",
+          "relevant_audience": "Developers and organizations using AI coding agents and skills.sh",
+          "display_identity": {
+            "affected_organizations": [],
+            "product": "skills.sh",
+            "company": {
+              "name": "Vercel",
+              "domain": "vercel.com"
+            }
+          },
+          "affected_technologies": [
+            "Malicious third-party skills listed in skills.sh"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+              "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+            ],
+            "checked_at": "2026-12-22T16:59:54.032Z",
+            "reason": "No deliberate industry targeting established. Vercel is the directory operator, not evidence of a breach of Vercel's systems."
+          },
+          "timeline": [
+            "Original campaign disclosure: 2026-12-21",
+            "Vercel remediation bulletin: 2026-12-21 (exact time unverified)",
+            "Verified by monitor: 2026-12-22T16:59:54.032Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Remediation Update\n\n*Product:* skills.sh directory and AI coding-agent environments\n*Severity:* Not rated\n*Affected component / scope:* Malicious third-party skills listed in skills.sh\n\n📅 *Timeline*\n- Original campaign disclosure: 2026-12-21\n- Vercel remediation bulletin: 2026-12-21 (exact time unverified)\n- Verified by monitor: 2026-12-22T16:59:54.032Z\n\n🎯 *Relevant audience:* Developers and organizations using AI coding agents and skills.sh\n\n📝 *Summary*\nFollowing JFrog's disclosure of malicious third-party skills, Vercel confirmed that it removed surge.sh sources from the skills.sh leaderboards and search results, blocked them from future indexing and added a warning for unscanned skills. It is still investigating additional GitHub-hosted skills. Removing a listing does not uninstall a skill already present on a user's device; installation alone does not confirm execution or compromise. Vercel says the analyzed Windows payload can also affect Linux environments with a mounted Windows drive, including WSL.\n\n✅ *Required action*\n1. Check installed skills' full source URLs against JFrog's affected-source list; do not rely on the skill name or ranking. Remove matching skills from local agent directories.\n2. If a matching skill may have run on Windows or a system with a mounted Windows drive, isolate it, preserve evidence, investigate and revoke sessions and rotate potentially exposed passwords, API tokens and keys from a clean device. Review any affected wallets.\n\n🔗 *Sources*\nVercel security bulletin:\nhttps://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh\n\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+            "website": "Title: Vercel blocks malicious skills.sh sources and adds scan warnings\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Remediation Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Following JFrog's disclosure of malicious third-party skills, Vercel confirmed that it removed surge.sh sources from the skills.sh leaderboards and search results, blocked them from future indexing and added a warning for unscanned skills. It is still investigating additional GitHub-hosted skills. Removing a listing does not uninstall a skill already present on a user's device; installation alone does not confirm execution or compromise. Vercel says the analyzed Windows payload can also affect Linux environments with a mounted Windows drive, including WSL.\n\nAffected Technologies: Malicious third-party skills listed in skills.sh\n\nMitigation and Immediate Actions:\n1. Check installed skills' full source URLs against JFrog's affected-source list; do not rely on the skill name or ranking. Remove matching skills from local agent directories.\n2. If a matching skill may have run on Windows or a system with a mounted Windows drive, isolate it, preserve evidence, investigate and revoke sessions and rotate potentially exposed passwords, API tokens and keys from a clean device. Review any affected wallets.\n\nReferences:\nVercel security bulletin:\nhttps://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh\n\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Vercel تحجب مصادر مهارات خبيثة في skills.sh وتضيف تحذيرات الفحص",
+              "type": "خبر سيبراني: تحديث إجراءات المعالجة",
+              "product": "دليل skills.sh وبيئات وكلاء البرمجة بالذكاء الاصطناعي",
+              "summary": "عقب إفصاح JFrog عن مهارات خارجية خبيثة، أكدت Vercel إزالة مصادر surge.sh من قوائم ترتيب skills.sh ونتائج البحث، ومنع فهرستها مستقبلاً، وإضافة تحذير للمهارات التي لم تُفحص أمنياً. ولا تزال تحقق في مهارات إضافية مستضافة على GitHub. لا تؤدي إزالة المهارة من الدليل إلى إلغاء تثبيتها من جهاز المستخدم؛ كما أن التثبيت وحده لا يثبت التشغيل أو الاختراق. وأوضحت Vercel أن البرمجية الخبيثة التي تستهدف ويندوز قد تؤثر أيضاً في بيئات لينكس المتصلة بمحرك ويندوز، ومنها WSL.",
+              "recommended_action": "1. تحقق من العناوين الكاملة لمصادر المهارات المثبتة بمقارنتها بقائمة المصادر المتأثرة لدى JFrog؛ ولا تعتمد على اسم المهارة أو ترتيبها. أزل المهارات المطابقة من مجلدات الوكلاء المحلية.\n2. إذا يُحتمل تشغيل مهارة مطابقة على ويندوز أو نظام متصل بمحرك ويندوز، اعزل النظام واحفظ الأدلة وحقق في الحادث وألغِ الجلسات ودوّر كلمات المرور ورموز واجهات البرمجة والمفاتيح المحتمل تعرضها من جهاز سليم. راجع المحافظ المتأثرة إن وجدت.",
+              "relevant_audience": "المطورون والجهات التي تستخدم وكلاء البرمجة بالذكاء الاصطناعي ودليل skills.sh",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث إجراءات المعالجة\n\n*المنتج:* دليل skills.sh وبيئات وكلاء البرمجة بالذكاء الاصطناعي\n*الخطورة:* غير مصنّفة\n*النطاق المتأثر:* مهارات خارجية خبيثة مدرجة في skills.sh\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي عن الحملة: 21 ديسمبر 2026\n- نشرة المعالجة من Vercel: 21 ديسمبر 2026 (لم يثبت الوقت الدقيق)\n- تحقق الرصد: 2026-12-22T16:59:54.032Z\n\n🎯 *الجمهور المعني:* المطورون والجهات التي تستخدم وكلاء البرمجة بالذكاء الاصطناعي ودليل skills.sh\n\n📝 *الملخص*\nعقب إفصاح JFrog عن مهارات خارجية خبيثة، أكدت Vercel إزالة مصادر surge.sh من قوائم ترتيب skills.sh ونتائج البحث، ومنع فهرستها مستقبلاً، وإضافة تحذير للمهارات التي لم تُفحص أمنياً. ولا تزال تحقق في مهارات إضافية مستضافة على GitHub. لا تؤدي إزالة المهارة من الدليل إلى إلغاء تثبيتها من جهاز المستخدم؛ كما أن التثبيت وحده لا يثبت التشغيل أو الاختراق. وأوضحت Vercel أن البرمجية الخبيثة التي تستهدف ويندوز قد تؤثر أيضاً في بيئات لينكس المتصلة بمحرك ويندوز، ومنها WSL.\n\n✅ *الإجراء المطلوب*\n1. تحقق من العناوين الكاملة لمصادر المهارات المثبتة بمقارنتها بقائمة المصادر المتأثرة لدى JFrog؛ ولا تعتمد على اسم المهارة أو ترتيبها. أزل المهارات المطابقة من مجلدات الوكلاء المحلية.\n2. إذا يُحتمل تشغيل مهارة مطابقة على ويندوز أو نظام متصل بمحرك ويندوز، اعزل النظام واحفظ الأدلة وحقق في الحادث وألغِ الجلسات ودوّر كلمات المرور ورموز واجهات البرمجة والمفاتيح المحتمل تعرضها من جهاز سليم. راجع المحافظ المتأثرة إن وجدت.\n\n🔗 *المصادر*\nVercel security bulletin:\nhttps://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh\n\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+                "website": "العنوان: Vercel تحجب مصادر مهارات خبيثة في skills.sh وتضيف تحذيرات الفحص\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تحديث إجراءات المعالجة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: عقب إفصاح JFrog عن مهارات خارجية خبيثة، أكدت Vercel إزالة مصادر surge.sh من قوائم ترتيب skills.sh ونتائج البحث، ومنع فهرستها مستقبلاً، وإضافة تحذير للمهارات التي لم تُفحص أمنياً. ولا تزال تحقق في مهارات إضافية مستضافة على GitHub. لا تؤدي إزالة المهارة من الدليل إلى إلغاء تثبيتها من جهاز المستخدم؛ كما أن التثبيت وحده لا يثبت التشغيل أو الاختراق. وأوضحت Vercel أن البرمجية الخبيثة التي تستهدف ويندوز قد تؤثر أيضاً في بيئات لينكس المتصلة بمحرك ويندوز، ومنها WSL.\n\nالتقنيات المتأثرة: مهارات خارجية خبيثة مدرجة في skills.sh\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من العناوين الكاملة لمصادر المهارات المثبتة بمقارنتها بقائمة المصادر المتأثرة لدى JFrog؛ ولا تعتمد على اسم المهارة أو ترتيبها. أزل المهارات المطابقة من مجلدات الوكلاء المحلية.\n2. إذا يُحتمل تشغيل مهارة مطابقة على ويندوز أو نظام متصل بمحرك ويندوز، اعزل النظام واحفظ الأدلة وحقق في الحادث وألغِ الجلسات ودوّر كلمات المرور ورموز واجهات البرمجة والمفاتيح المحتمل تعرضها من جهاز سليم. راجع المحافظ المتأثرة إن وجدت.\n\nالمراجع:\nVercel security bulletin:\nhttps://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh\n\nJFrog Security Research:\nhttps://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
               }
             }
           },
@@ -88339,13 +88405,13 @@
     },
     {
       "id": "news-live-yazio-user-data-breach-2026-12-17",
-      "title": "Yazio confirms unauthorized access to user data",
+      "title": "Yazio breach: regulator reportedly estimates 26.5 million affected users",
       "type": "news",
       "product": "Yazio nutrition and fitness app",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-21T23:57:10.521Z",
-      "updated_at": "2026-12-21T23:57:10.521Z",
+      "updated_at": "2026-12-22T16:59:54.032Z",
       "display_identity": {
         "affected_organizations": [
           {
@@ -88423,6 +88489,76 @@
               }
             }
           }
+        },
+        {
+          "id": "evt-live-yazio-regulator-scope-2026-12-09",
+          "type": "Cyber News – Data Breach Update",
+          "title": "Yazio breach: regulator reportedly estimates 26.5 million affected users",
+          "product": "Yazio nutrition and fitness app",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T16:59:54.032Z",
+          "source_date": "2026-12-09",
+          "cves": [],
+          "sources": [
+            "https://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio",
+            "https://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/",
+            "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656"
+          ],
+          "summary": "Business Insider reported on 9 December that the Thuringian data protection authority told the publication that about 26.5 million users were affected worldwide; Yazio separately told it that about 23% of its worldwide user base was affected. The Texas filing is reported by later outlets to contain the same global total, but that number could not be independently read in the official public register during this check. The company's published notice confirms unauthorized access to user data, not confirmed exfiltration of all affected records. Yazio says passwords, full card numbers and bank account numbers were not exposed. This is a scope update to the November incident, not a new attack.",
+          "recommended_action": "1. Open Yazio directly and verify unexpected messages via official support, especially those referencing invoices or nutrition profile information. Do not follow unsolicited links or share payment details. Reconnect Polar only through the app if desired.",
+          "relevant_audience": "Yazio users",
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "YAZIO GmbH",
+                "domain": "yazio.com"
+              }
+            ],
+            "product": "Yazio nutrition and fitness app",
+            "company": {
+              "name": "YAZIO GmbH",
+              "domain": "yazio.com"
+            }
+          },
+          "affected_technologies": [
+            "User profile, nutrition and subscription data in internal systems"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio",
+              "https://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/"
+            ],
+            "checked_at": "2026-12-22T16:59:54.032Z",
+            "reason": "Incident affects app users; no deliberate industry targeting established."
+          },
+          "timeline": [
+            "Unauthorized access: 2026-11-15 to 2026-11-16",
+            "Regulator estimate reported: 2026-12-09",
+            "California notification: 2026-12-17",
+            "Verified by monitor: 2026-12-22T16:59:54.032Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — Original publication: 2026-12-09. The regulator's reported estimate was identified during follow-up reporting; the user-data exposure remains relevant to impersonation risk.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach Update\n\n*Product:* Yazio nutrition and fitness app\n*Severity:* Not rated\n*Affected component / scope:* User profile, nutrition and subscription data in internal systems\n\n📅 *Timeline*\n- Unauthorized access: 2026-11-15 to 2026-11-16\n- Regulator estimate reported: 2026-12-09\n- California notification: 2026-12-17\n- Verified by monitor: 2026-12-22T16:59:54.032Z\n\n🎯 *Relevant audience:* Yazio users\n\n📝 *Summary*\nBusiness Insider reported on 9 December that the Thuringian data protection authority told the publication that about 26.5 million users were affected worldwide; Yazio separately told it that about 23% of its worldwide user base was affected. The Texas filing is reported by later outlets to contain the same global total, but that number could not be independently read in the official public register during this check. The company's published notice confirms unauthorized access to user data, not confirmed exfiltration of all affected records. Yazio says passwords, full card numbers and bank account numbers were not exposed. This is a scope update to the November incident, not a new attack.\n\n✅ *Required action*\n1. Open Yazio directly and verify unexpected messages via official support, especially those referencing invoices or nutrition profile information. Do not follow unsolicited links or share payment details. Reconnect Polar only through the app if desired.\n\n🔗 *Sources*\nYazio official security update:\nhttps://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio\n\nBusiness Insider reporting direct responses from the regulator and company:\nhttps://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/\n\nCalifornia Department of Justice notice:\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634656",
+            "website": "Title: Yazio breach: regulator reportedly estimates 26.5 million affected users\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Breach Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Business Insider reported on 9 December that the Thuringian data protection authority told the publication that about 26.5 million users were affected worldwide; Yazio separately told it that about 23% of its worldwide user base was affected. The Texas filing is reported by later outlets to contain the same global total, but that number could not be independently read in the official public register during this check. The company's published notice confirms unauthorized access to user data, not confirmed exfiltration of all affected records. Yazio says passwords, full card numbers and bank account numbers were not exposed. This is a scope update to the November incident, not a new attack. The regulator's reported estimate was identified during follow-up reporting; the user-data exposure remains relevant to impersonation risk.\n\nAffected Technologies: User profile, nutrition and subscription data in internal systems\n\nMitigation and Immediate Actions:\n1. Open Yazio directly and verify unexpected messages via official support, especially those referencing invoices or nutrition profile information. Do not follow unsolicited links or share payment details. Reconnect Polar only through the app if desired.\n\nReferences:\nYazio official security update:\nhttps://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio\n\nBusiness Insider reporting direct responses from the regulator and company:\nhttps://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/\n\nCalifornia Department of Justice notice:\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634656"
+          },
+          "translations": {
+            "ar": {
+              "title": "خرق بيانات Yazio: تقدير منسوب للجهة الرقابية بنحو 26.5 مليون مستخدم متأثر",
+              "type": "خبر سيبراني: تحديث خرق بيانات",
+              "product": "تطبيق Yazio للتغذية واللياقة",
+              "summary": "أفاد Business Insider في 9 ديسمبر بأن جهة حماية البيانات في تورينغن أبلغت الصحيفة بتأثر نحو 26.5 مليون مستخدم حول العالم؛ كما أفادت Yazio الصحيفة بصورة منفصلة بتأثر نحو 23% من قاعدة مستخدميها العالمية. ونسبت تقارير لاحقة العدد العالمي نفسه إلى إشعار ولاية تكساس، لكن تعذرت قراءة هذا العدد بصورة مستقلة من السجل الرسمي العام خلال هذا الفحص. ويؤكد إشعار الشركة المنشور وصولاً غير مصرح به إلى بيانات المستخدمين، وليس تسريب جميع السجلات المتأثرة بصورة مؤكدة. وتقول Yazio إن كلمات المرور وأرقام البطاقات الكاملة وأرقام الحسابات البنكية لم تتعرض للخطر. وهذا تحديث لنطاق حادث نوفمبر وليس هجوماً جديداً.",
+              "recommended_action": "1. افتح Yazio مباشرة وتحقق من الرسائل غير المتوقعة عبر الدعم الرسمي، ولا سيما التي تشير إلى الفواتير أو بيانات التغذية. لا تفتح الروابط غير المطلوبة ولا تشارك بيانات الدفع. أعد ربط Polar من التطبيق فقط إذا رغبت.",
+              "relevant_audience": "مستخدمو Yazio",
+              "formats": {
+                "chat": "*تنبيه متأخر* — 2026-12-09. رُصد التقدير المنسوب للجهة الرقابية أثناء متابعة التقارير؛ وما زال تعرض بيانات المستخدمين ذا صلة بمخاطر انتحال الهوية.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث خرق بيانات\n\n*المنتج:* تطبيق Yazio للتغذية واللياقة\n*الخطورة:* غير مصنّفة\n*النطاق المتأثر:* بيانات الملفات الشخصية والتغذية والاشتراكات في الأنظمة الداخلية\n\n📅 *التسلسل الزمني*\n- الوصول غير المصرح به: 15 و16 نوفمبر 2026\n- نشر التقدير المنسوب للجهة الرقابية: 9 ديسمبر 2026\n- إشعار كاليفورنيا: 17 ديسمبر 2026\n- تحقق الرصد: 2026-12-22T16:59:54.032Z\n\n🎯 *الجمهور المعني:* مستخدمو Yazio\n\n📝 *الملخص*\nأفاد Business Insider في 9 ديسمبر بأن جهة حماية البيانات في تورينغن أبلغت الصحيفة بتأثر نحو 26.5 مليون مستخدم حول العالم؛ كما أفادت Yazio الصحيفة بصورة منفصلة بتأثر نحو 23% من قاعدة مستخدميها العالمية. ونسبت تقارير لاحقة العدد العالمي نفسه إلى إشعار ولاية تكساس، لكن تعذرت قراءة هذا العدد بصورة مستقلة من السجل الرسمي العام خلال هذا الفحص. ويؤكد إشعار الشركة المنشور وصولاً غير مصرح به إلى بيانات المستخدمين، وليس تسريب جميع السجلات المتأثرة بصورة مؤكدة. وتقول Yazio إن كلمات المرور وأرقام البطاقات الكاملة وأرقام الحسابات البنكية لم تتعرض للخطر. وهذا تحديث لنطاق حادث نوفمبر وليس هجوماً جديداً.\n\n✅ *الإجراء المطلوب*\n1. افتح Yazio مباشرة وتحقق من الرسائل غير المتوقعة عبر الدعم الرسمي، ولا سيما التي تشير إلى الفواتير أو بيانات التغذية. لا تفتح الروابط غير المطلوبة ولا تشارك بيانات الدفع. أعد ربط Polar من التطبيق فقط إذا رغبت.\n\n🔗 *المصادر*\nYazio official security update:\nhttps://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio\n\nBusiness Insider reporting direct responses from the regulator and company:\nhttps://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/\n\nCalifornia Department of Justice notice:\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634656",
+                "website": "العنوان: خرق بيانات Yazio: تقدير منسوب للجهة الرقابية بنحو 26.5 مليون مستخدم متأثر\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تحديث خرق بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفاد Business Insider في 9 ديسمبر بأن جهة حماية البيانات في تورينغن أبلغت الصحيفة بتأثر نحو 26.5 مليون مستخدم حول العالم؛ كما أفادت Yazio الصحيفة بصورة منفصلة بتأثر نحو 23% من قاعدة مستخدميها العالمية. ونسبت تقارير لاحقة العدد العالمي نفسه إلى إشعار ولاية تكساس، لكن تعذرت قراءة هذا العدد بصورة مستقلة من السجل الرسمي العام خلال هذا الفحص. ويؤكد إشعار الشركة المنشور وصولاً غير مصرح به إلى بيانات المستخدمين، وليس تسريب جميع السجلات المتأثرة بصورة مؤكدة. وتقول Yazio إن كلمات المرور وأرقام البطاقات الكاملة وأرقام الحسابات البنكية لم تتعرض للخطر. وهذا تحديث لنطاق حادث نوفمبر وليس هجوماً جديداً. رُصد التقدير المنسوب للجهة الرقابية أثناء متابعة التقارير؛ وما زال تعرض بيانات المستخدمين ذا صلة بمخاطر انتحال الهوية.\n\nالتقنيات المتأثرة: بيانات الملفات الشخصية والتغذية والاشتراكات في الأنظمة الداخلية\n\nإجراءات التخفيف والإجراءات الفورية:\n1. افتح Yazio مباشرة وتحقق من الرسائل غير المتوقعة عبر الدعم الرسمي، ولا سيما التي تشير إلى الفواتير أو بيانات التغذية. لا تفتح الروابط غير المطلوبة ولا تشارك بيانات الدفع. أعد ربط Polar من التطبيق فقط إذا رغبت.\n\nالمراجع:\nYazio official security update:\nhttps://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio\n\nBusiness Insider reporting direct responses from the regulator and company:\nhttps://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/\n\nCalifornia Department of Justice notice:\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634656"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "The regulator's reported estimate was identified during follow-up reporting; the user-data exposure remains relevant to impersonation risk."
         }
       ]
     },
@@ -89937,6 +90073,99 @@
               }
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "news-live-pymilvus-release-compromise-2026-12-22",
+      "type": "news",
+      "title": "Malicious PyMilvus 3.0.6 release targets developer credentials",
+      "product": "PyMilvus Python SDK 3.0.6",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-22T16:59:54.032Z",
+      "updated_at": "2026-12-22T16:59:54.032Z",
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "Milvus project",
+            "domain": "milvus.io"
+          }
+        ],
+        "product": "PyMilvus",
+        "company": {
+          "name": "Zilliz",
+          "domain": "zilliz.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-pymilvus-release-compromise-2026-12-22",
+          "type": "Cyber News – Supply Chain Incident",
+          "title": "Malicious PyMilvus 3.0.6 release targets developer credentials",
+          "product": "PyMilvus Python SDK 3.0.6",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T16:59:54.032Z",
+          "source_date": "2026-12-22",
+          "cves": [],
+          "sources": [
+            "https://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/",
+            "https://snyk.io/fr/blog/pymilvus-pypi-compromise-credential-stealer/",
+            "https://pypi.org/project/pymilvus/"
+          ],
+          "summary": "OX Security researchers confirmed that version 3.0.6 of PyMilvus, the official Python SDK for the Milvus vector database, was published to PyPI at about 07:24 UTC on 22 December with malicious credential-stealing code in both distribution formats. Researchers identified the release through the project's publishing pipeline; the affected version is 3.0.6, not every Milvus deployment. A coding error may have impeded the payload, but the number of installations and successful credential theft are not established. Developers using the affected package may have exposed cloud, source-control or AI service credentials.",
+          "recommended_action": "1. Check dependency lockfiles, build logs, deployed environments and package caches for PyMilvus 3.0.6. Remove it, pin a vetted unaffected release such as 3.0.5, rebuild affected environments and verify the installed version.\n2. If the affected package executed, isolate affected systems, preserve evidence and review process, network and authentication logs. Revoke and rotate potentially exposed cloud, source-control and AI service credentials from a clean system; removal alone does not rule out compromise.",
+          "relevant_audience": "Developers, platform teams and organizations using the PyMilvus Python SDK",
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "Milvus project",
+                "domain": "milvus.io"
+              }
+            ],
+            "product": "PyMilvus",
+            "company": {
+              "name": "Zilliz",
+              "domain": "zilliz.com"
+            }
+          },
+          "affected_technologies": [
+            "PyMilvus 3.0.6 (Python package distribution)"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/",
+              "https://snyk.io/fr/blog/pymilvus-pypi-compromise-credential-stealer/"
+            ],
+            "checked_at": "2026-12-22T16:59:54.032Z",
+            "reason": "Threat research describes developer credential targeting, not deliberate targeting of a specific industry."
+          },
+          "timeline": [
+            "Malicious version published: 2026-12-22 approximately 07:24 UTC",
+            "Research disclosed: 2026-12-22 (exact time not established)",
+            "Verified by monitor: 2026-12-22T16:59:54.032Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Supply Chain Incident\n\n*Product:* PyMilvus Python SDK 3.0.6\n*Severity:* Not rated\n*Affected component / scope:* PyMilvus 3.0.6 (Python package distribution)\n\n📅 *Timeline*\n- Malicious version published: 2026-12-22 approximately 07:24 UTC\n- Research disclosed: 2026-12-22 (exact time not established)\n- Verified by monitor: 2026-12-22T16:59:54.032Z\n\n🎯 *Relevant audience:* Developers, platform teams and organizations using the PyMilvus Python SDK\n\n📝 *Summary*\nOX Security researchers confirmed that version 3.0.6 of PyMilvus, the official Python SDK for the Milvus vector database, was published to PyPI at about 07:24 UTC on 22 December with malicious credential-stealing code in both distribution formats. Researchers identified the release through the project's publishing pipeline; the affected version is 3.0.6, not every Milvus deployment. A coding error may have impeded the payload, but the number of installations and successful credential theft are not established. Developers using the affected package may have exposed cloud, source-control or AI service credentials.\n\n✅ *Required action*\n1. Check dependency lockfiles, build logs, deployed environments and package caches for PyMilvus 3.0.6. Remove it, pin a vetted unaffected release such as 3.0.5, rebuild affected environments and verify the installed version.\n2. If the affected package executed, isolate affected systems, preserve evidence and review process, network and authentication logs. Revoke and rotate potentially exposed cloud, source-control and AI service credentials from a clean system; removal alone does not rule out compromise.\n\n🔗 *Sources*\nOX Security research:\nhttps://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/\n\nSnyk Security Research:\nhttps://snyk.io/fr/blog/pymilvus-pypi-compromise-credential-stealer/\n\nOfficial package index:\nhttps://pypi.org/project/pymilvus/",
+            "website": "Title: Malicious PyMilvus 3.0.6 release targets developer credentials\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Supply Chain Incident\nTLP: CLEAR\nCVE: N/A\n\nOverview: OX Security researchers confirmed that version 3.0.6 of PyMilvus, the official Python SDK for the Milvus vector database, was published to PyPI at about 07:24 UTC on 22 December with malicious credential-stealing code in both distribution formats. Researchers identified the release through the project's publishing pipeline; the affected version is 3.0.6, not every Milvus deployment. A coding error may have impeded the payload, but the number of installations and successful credential theft are not established. Developers using the affected package may have exposed cloud, source-control or AI service credentials.\n\nAffected Technologies: PyMilvus 3.0.6 (Python package distribution)\n\nMitigation and Immediate Actions:\n1. Check dependency lockfiles, build logs, deployed environments and package caches for PyMilvus 3.0.6. Remove it, pin a vetted unaffected release such as 3.0.5, rebuild affected environments and verify the installed version.\n2. If the affected package executed, isolate affected systems, preserve evidence and review process, network and authentication logs. Revoke and rotate potentially exposed cloud, source-control and AI service credentials from a clean system; removal alone does not rule out compromise.\n\nReferences:\nOX Security research:\nhttps://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/\n\nSnyk Security Research:\nhttps://snyk.io/fr/blog/pymilvus-pypi-compromise-credential-stealer/\n\nOfficial package index:\nhttps://pypi.org/project/pymilvus/"
+          },
+          "translations": {
+            "ar": {
+              "title": "إصدار PyMilvus 3.0.6 خبيث يستهدف بيانات اعتماد المطورين",
+              "type": "خبر سيبراني: اختراق سلسلة التوريد",
+              "product": "حزمة PyMilvus Python SDK 3.0.6",
+              "summary": "أكد باحثو OX Security نشر الإصدار 3.0.6 من PyMilvus، حزمة بايثون الرسمية لقاعدة بيانات Milvus المتجهية، على PyPI نحو 07:24 بالتوقيت العالمي في 22 ديسمبر، متضمناً شيفرة خبيثة لسرقة بيانات الاعتماد في صيغتي التوزيع. رصد الباحثون الإصدار عبر آلية نشر المشروع؛ والإصدار المتأثر هو 3.0.6 وليس جميع أنظمة Milvus. قد يكون خلل برمجي أعاق عمل البرمجية الخبيثة، لكن لم يثبت عدد التثبيتات أو نجاح سرقة بيانات اعتماد. قد تتعرض بيانات اعتماد الخدمات السحابية ومستودعات الشيفرة وخدمات الذكاء الاصطناعي للخطر لدى مستخدمي الحزمة المتأثرة.",
+              "recommended_action": "1. راجع ملفات تثبيت الاعتماديات وسجلات البناء والبيئات المنشورة وذاكرة الحزم المؤقتة بحثاً عن PyMilvus 3.0.6. أزله وثبّت إصداراً غير متأثر تم التحقق منه مثل 3.0.5، وأعد بناء البيئات المتأثرة وتحقق من الإصدار المثبت.\n2. إذا شُغّلت الحزمة المتأثرة، اعزل الأنظمة المتأثرة واحفظ الأدلة وراجع سجلات العمليات والشبكة والمصادقة. ألغِ ودوّر بيانات اعتماد الخدمات السحابية ومستودعات الشيفرة وخدمات الذكاء الاصطناعي المحتمل تعرضها للخطر من نظام سليم؛ الإزالة وحدها لا تستبعد الاختراق.",
+              "relevant_audience": "المطورون وفرق المنصات والجهات التي تستخدم حزمة PyMilvus لبايثون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق سلسلة التوريد\n\n*المنتج:* حزمة PyMilvus Python SDK 3.0.6\n*الخطورة:* غير مصنّفة\n*النطاق المتأثر:* إصدار PyMilvus 3.0.6 من حزمة بايثون\n\n📅 *التسلسل الزمني*\n- نشر الإصدار الخبيث: 22 ديسمبر 2026 نحو 07:24 بالتوقيت العالمي\n- نشر البحث: 22 ديسمبر 2026 (لم يثبت الوقت الدقيق)\n- تحقق الرصد: 2026-12-22T16:59:54.032Z\n\n🎯 *الجمهور المعني:* المطورون وفرق المنصات والجهات التي تستخدم حزمة PyMilvus لبايثون\n\n📝 *الملخص*\nأكد باحثو OX Security نشر الإصدار 3.0.6 من PyMilvus، حزمة بايثون الرسمية لقاعدة بيانات Milvus المتجهية، على PyPI نحو 07:24 بالتوقيت العالمي في 22 ديسمبر، متضمناً شيفرة خبيثة لسرقة بيانات الاعتماد في صيغتي التوزيع. رصد الباحثون الإصدار عبر آلية نشر المشروع؛ والإصدار المتأثر هو 3.0.6 وليس جميع أنظمة Milvus. قد يكون خلل برمجي أعاق عمل البرمجية الخبيثة، لكن لم يثبت عدد التثبيتات أو نجاح سرقة بيانات اعتماد. قد تتعرض بيانات اعتماد الخدمات السحابية ومستودعات الشيفرة وخدمات الذكاء الاصطناعي للخطر لدى مستخدمي الحزمة المتأثرة.\n\n✅ *الإجراء المطلوب*\n1. راجع ملفات تثبيت الاعتماديات وسجلات البناء والبيئات المنشورة وذاكرة الحزم المؤقتة بحثاً عن PyMilvus 3.0.6. أزله وثبّت إصداراً غير متأثر تم التحقق منه مثل 3.0.5، وأعد بناء البيئات المتأثرة وتحقق من الإصدار المثبت.\n2. إذا شُغّلت الحزمة المتأثرة، اعزل الأنظمة المتأثرة واحفظ الأدلة وراجع سجلات العمليات والشبكة والمصادقة. ألغِ ودوّر بيانات اعتماد الخدمات السحابية ومستودعات الشيفرة وخدمات الذكاء الاصطناعي المحتمل تعرضها للخطر من نظام سليم؛ الإزالة وحدها لا تستبعد الاختراق.\n\n🔗 *المصادر*\nOX Security research:\nhttps://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/\n\nSnyk Security Research:\nhttps://snyk.io/fr/blog/pymilvus-pypi-compromise-credential-stealer/\n\nOfficial package index:\nhttps://pypi.org/project/pymilvus/",
+                "website": "العنوان: إصدار PyMilvus 3.0.6 خبيث يستهدف بيانات اعتماد المطورين\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: اختراق سلسلة التوريد\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد باحثو OX Security نشر الإصدار 3.0.6 من PyMilvus، حزمة بايثون الرسمية لقاعدة بيانات Milvus المتجهية، على PyPI نحو 07:24 بالتوقيت العالمي في 22 ديسمبر، متضمناً شيفرة خبيثة لسرقة بيانات الاعتماد في صيغتي التوزيع. رصد الباحثون الإصدار عبر آلية نشر المشروع؛ والإصدار المتأثر هو 3.0.6 وليس جميع أنظمة Milvus. قد يكون خلل برمجي أعاق عمل البرمجية الخبيثة، لكن لم يثبت عدد التثبيتات أو نجاح سرقة بيانات اعتماد. قد تتعرض بيانات اعتماد الخدمات السحابية ومستودعات الشيفرة وخدمات الذكاء الاصطناعي للخطر لدى مستخدمي الحزمة المتأثرة.\n\nالتقنيات المتأثرة: إصدار PyMilvus 3.0.6 من حزمة بايثون\n\nإجراءات التخفيف والإجراءات الفورية:\n1. راجع ملفات تثبيت الاعتماديات وسجلات البناء والبيئات المنشورة وذاكرة الحزم المؤقتة بحثاً عن PyMilvus 3.0.6. أزله وثبّت إصداراً غير متأثر تم التحقق منه مثل 3.0.5، وأعد بناء البيئات المتأثرة وتحقق من الإصدار المثبت.\n2. إذا شُغّلت الحزمة المتأثرة، اعزل الأنظمة المتأثرة واحفظ الأدلة وراجع سجلات العمليات والشبكة والمصادقة. ألغِ ودوّر بيانات اعتماد الخدمات السحابية ومستودعات الشيفرة وخدمات الذكاء الاصطناعي المحتمل تعرضها للخطر من نظام سليم؛ الإزالة وحدها لا تستبعد الاختراق.\n\nالمراجع:\nOX Security research:\nhttps://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/\n\nSnyk Security Research:\nhttps://snyk.io/fr/blog/pymilvus-pypi-compromise-credential-stealer/\n\nOfficial package index:\nhttps://pypi.org/project/pymilvus/"
+              }
+            }
+          },
+          "delayed_alert": false
         }
       ]
     }
