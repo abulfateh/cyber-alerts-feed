@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 1939,
+    "records": 1941,
     "vulnerability": 512,
-    "news": 1427,
+    "news": 1429,
     "updates": 2116
   },
   "items": [
@@ -12059,12 +12059,12 @@
     {
       "id": "news-mtpydb",
       "type": "news",
-      "title": "Deloitte US internal payroll records — Employee Data Incident",
+      "title": "Deloitte notice identifies sensitive payroll data affected in September incident",
       "product": "Deloitte US internal payroll records",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-12T18:35:11.434Z",
-      "updated_at": "2026-12-12T18:35:11.434Z",
+      "updated_at": "2026-12-22T19:57:36.766Z",
       "events": [
         {
           "id": "evt-2026-12-12-t4zg7n",
@@ -12077,8 +12077,87 @@
           "summary": "Deloitte confirmed a cyber incident involving personal information linked to its US employee payroll records. The firm said no clients or client systems were affected. It did not disclose the specific data fields or the number of people affected. Deloitte reported the incident to law enforcement and says it’s supporting affected personnel.",
           "recommended_action": "Follow Deloitte’s internal guidance and verify unexpected payroll or benefits messages through established HR channels.",
           "product": "Deloitte US internal payroll records"
+        },
+        {
+          "id": "evt-live-deloitte-payroll-notice-data-scope-2026-12-11",
+          "type": "Cyber News – Data Breach Scope Update",
+          "title": "Deloitte notice identifies sensitive payroll data affected in September incident",
+          "product": "Deloitte US internal payroll records",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T19:57:36.766Z",
+          "source_date": "2026-12-11",
+          "cves": [],
+          "summary": "Deloitte's 11 December sample notification filed with the California Attorney General adds specific scope to the previously reported payroll incident: affected files may contain names, Social Security numbers, birth dates, bank account and routing information, corporate card numbers (excluding expiration dates and security codes) and compensation details. Deloitte identified unauthorized access on 21 September, determined potential personal-data impact on 12 November, and says it contained the incident and notified law enforcement. It has found no evidence of publication or misuse; the total affected population is not independently verified from the notice.",
+          "recommended_action": "Affected personnel should review the official notice and monitor financial accounts and credit reports. Use the offered identity-protection service if eligible, verify suspicious payment requests independently and report suspected fraud to the relevant financial institution.",
+          "relevant_audience": "Affected Deloitte US personnel and payroll security teams.",
+          "display_identity": {
+            "product": "Deloitte US internal payroll records",
+            "company": {
+              "name": "Deloitte",
+              "domain": "deloitte.com"
+            },
+            "affected_organizations": [
+              {
+                "name": "Deloitte",
+                "domain": "deloitte.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Deloitte US internal payroll records"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No verified campaign targeting of a specific sector; impacted organization or service is identified.",
+            "sources": [
+              "https://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf#page=1"
+            ],
+            "checked_at": "2026-12-22T19:57:36.766Z"
+          },
+          "timeline": [
+            "21 September: unauthorized access identified.",
+            "12 November: potential individual data impact determined.",
+            "11 December: sample consumer notice.",
+            "Delayed discovery: earlier issuer disclosure; first verified by monitor 2026-12-22T19:57:36.766Z"
+          ],
+          "sources": [
+            "https://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf#page=1"
+          ],
+          "delayed_alert": true,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach Scope Update\n\n*Product:* Deloitte US internal payroll records\n*Severity:* Not rated\n\n📅 *Timeline*\n- 21 September: unauthorized access identified.\n- 12 November: potential individual data impact determined.\n- 11 December: sample consumer notice.\n- Delayed discovery: earlier issuer disclosure; first verified by monitor 2026-12-22T19:57:36.766Z\n\n🎯 *Relevant audience:* Affected Deloitte US personnel and payroll security teams.\n\n📝 *Summary*\nDeloitte's 11 December sample notification filed with the California Attorney General adds specific scope to the previously reported payroll incident: affected files may contain names, Social Security numbers, birth dates, bank account and routing information, corporate card numbers (excluding expiration dates and security codes) and compensation details. Deloitte identified unauthorized access on 21 September, determined potential personal-data impact on 12 November, and says it contained the incident and notified law enforcement. It has found no evidence of publication or misuse; the total affected population is not independently verified from the notice.\n\n✅ *Required action*\nAffected personnel should review the official notice and monitor financial accounts and credit reports. Use the offered identity-protection service if eligible, verify suspicious payment requests independently and report suspected fraud to the relevant financial institution.\n\n🔗 *Sources*\nhttps://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf#page=1",
+            "website": "Title: Deloitte notice identifies sensitive payroll data affected in September incident\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach Scope Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Deloitte's 11 December sample notification filed with the California Attorney General adds specific scope to the previously reported payroll incident: affected files may contain names, Social Security numbers, birth dates, bank account and routing information, corporate card numbers (excluding expiration dates and security codes) and compensation details. Deloitte identified unauthorized access on 21 September, determined potential personal-data impact on 12 November, and says it contained the incident and notified law enforcement. It has found no evidence of publication or misuse; the total affected population is not independently verified from the notice.\n\nAffected Technologies: Deloitte US internal payroll records\n\nImpacted Sectors: Professional services\n\nTimeline:\n- 21 September: unauthorized access identified.\n- 12 November: potential individual data impact determined.\n- 11 December: sample consumer notice.\n- Delayed discovery: earlier issuer disclosure; first verified by monitor 2026-12-22T19:57:36.766Z\n\nMitigation and Immediate Actions:\nAffected personnel should review the official notice and monitor financial accounts and credit reports. Use the offered identity-protection service if eligible, verify suspicious payment requests independently and report suspected fraud to the relevant financial institution.\n\nReferences:\nhttps://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf#page=1"
+          },
+          "translations": {
+            "ar": {
+              "title": "إشعار Deloitte يحدد فئات بيانات الرواتب الحساسة المتأثرة بحادث سبتمبر",
+              "type": "خبر سيبراني: تحديث نطاق تسريب بيانات",
+              "product": "سجلات الرواتب الداخلية لدى Deloitte في الولايات المتحدة",
+              "summary": "أضاف نموذج إشعار Deloitte المؤرخ 11 ديسمبر والمودع لدى المدعي العام في كاليفورنيا تفاصيل عن نطاق حادث الرواتب السابق. قد تشمل الملفات المتأثرة الأسماء وأرقام الضمان الاجتماعي وتواريخ الميلاد ومعلومات الحسابات المصرفية وأرقام التوجيه المصرفي وأرقام بطاقات الشركات دون تاريخ الانتهاء أو رمز الأمان ومعلومات التعويضات. رصدت Deloitte الوصول غير المصرح به في 21 سبتمبر وحددت احتمال تأثر البيانات الشخصية في 12 نوفمبر، وتقول إنها احتوت الحادث وأبلغت الجهات المختصة. لم تجد دليلاً على نشر المعلومات أو إساءة استخدامها، ولم يثبت العدد الإجمالي من الإشعار.",
+              "recommended_action": "على الموظفين المتأثرين مراجعة الإشعار الرسمي ومراقبة الحسابات المالية والتقارير الائتمانية. استفد من خدمة حماية الهوية المقدمة عند الأهلية، وتحقق من طلبات الدفع المشبوهة بصورة مستقلة، وأبلغ المؤسسة المالية المعنية عند الاشتباه في الاحتيال.",
+              "relevant_audience": "موظفو Deloitte المتأثرون في الولايات المتحدة وفرق أمن نظم الرواتب.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث نطاق تسريب بيانات\n\n*المنتج:* سجلات الرواتب الداخلية لدى Deloitte في الولايات المتحدة\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 21 سبتمبر: رصد الوصول غير المصرح به.\n- 12 نوفمبر: تحديد احتمال تأثر بيانات الأفراد.\n- 11 ديسمبر: نموذج إشعار المتضررين.\n- رصد متأخر: الإفصاح السابق؛ أول تحقق للرصد 2026-12-22T19:57:36.766Z\n\n🎯 *الجمهور المعني:* موظفو Deloitte المتأثرون في الولايات المتحدة وفرق أمن نظم الرواتب.\n\n📝 *الملخص*\nأضاف نموذج إشعار Deloitte المؤرخ 11 ديسمبر والمودع لدى المدعي العام في كاليفورنيا تفاصيل عن نطاق حادث الرواتب السابق. قد تشمل الملفات المتأثرة الأسماء وأرقام الضمان الاجتماعي وتواريخ الميلاد ومعلومات الحسابات المصرفية وأرقام التوجيه المصرفي وأرقام بطاقات الشركات دون تاريخ الانتهاء أو رمز الأمان ومعلومات التعويضات. رصدت Deloitte الوصول غير المصرح به في 21 سبتمبر وحددت احتمال تأثر البيانات الشخصية في 12 نوفمبر، وتقول إنها احتوت الحادث وأبلغت الجهات المختصة. لم تجد دليلاً على نشر المعلومات أو إساءة استخدامها، ولم يثبت العدد الإجمالي من الإشعار.\n\n✅ *الإجراء المطلوب*\nعلى الموظفين المتأثرين مراجعة الإشعار الرسمي ومراقبة الحسابات المالية والتقارير الائتمانية. استفد من خدمة حماية الهوية المقدمة عند الأهلية، وتحقق من طلبات الدفع المشبوهة بصورة مستقلة، وأبلغ المؤسسة المالية المعنية عند الاشتباه في الاحتيال.\n\n🔗 *المصادر*\nhttps://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf#page=1",
+                "website": "العنوان: إشعار Deloitte يحدد فئات بيانات الرواتب الحساسة المتأثرة بحادث سبتمبر\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: تحديث نطاق تسريب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أضاف نموذج إشعار Deloitte المؤرخ 11 ديسمبر والمودع لدى المدعي العام في كاليفورنيا تفاصيل عن نطاق حادث الرواتب السابق. قد تشمل الملفات المتأثرة الأسماء وأرقام الضمان الاجتماعي وتواريخ الميلاد ومعلومات الحسابات المصرفية وأرقام التوجيه المصرفي وأرقام بطاقات الشركات دون تاريخ الانتهاء أو رمز الأمان ومعلومات التعويضات. رصدت Deloitte الوصول غير المصرح به في 21 سبتمبر وحددت احتمال تأثر البيانات الشخصية في 12 نوفمبر، وتقول إنها احتوت الحادث وأبلغت الجهات المختصة. لم تجد دليلاً على نشر المعلومات أو إساءة استخدامها، ولم يثبت العدد الإجمالي من الإشعار.\n\nالتقنيات المتأثرة: سجلات الرواتب الداخلية لدى Deloitte في الولايات المتحدة\n\nالتسلسل الزمني:\n- 21 سبتمبر: رصد الوصول غير المصرح به.\n- 12 نوفمبر: تحديد احتمال تأثر بيانات الأفراد.\n- 11 ديسمبر: نموذج إشعار المتضررين.\n- رصد متأخر: الإفصاح السابق؛ أول تحقق للرصد 2026-12-22T19:57:36.766Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الموظفين المتأثرين مراجعة الإشعار الرسمي ومراقبة الحسابات المالية والتقارير الائتمانية. استفد من خدمة حماية الهوية المقدمة عند الأهلية، وتحقق من طلبات الدفع المشبوهة بصورة مستقلة، وأبلغ المؤسسة المالية المعنية عند الاشتباه في الاحتيال.\n\nالمراجع:\nhttps://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf#page=1"
+              }
+            }
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Deloitte US internal payroll records",
+        "company": {
+          "name": "Deloitte",
+          "domain": "deloitte.com"
+        },
+        "affected_organizations": [
+          {
+            "name": "Deloitte",
+            "domain": "deloitte.com"
+          }
+        ]
+      }
     },
     {
       "id": "news-6s3j23",
@@ -63661,12 +63740,12 @@
     {
       "id": "news-1l89w1y",
       "type": "news",
-      "title": "Osaki Electric confirms information leak after ransomware attack",
+      "title": "Osaki Electric identifies 86,565 Chubu Grid accounts in transferred data",
       "product": "Osaki Electric production systems",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-18T19:29:47.980Z",
-      "updated_at": "2026-12-20T05:55:17.951Z",
+      "updated_at": "2026-12-22T19:57:36.766Z",
       "events": [
         {
           "id": "evt-2026-11-18-12e8ic4",
@@ -63742,15 +63821,94 @@
               }
             }
           }
+        },
+        {
+          "id": "evt-live-osaki-chubu-customer-scope-2026-12-18",
+          "type": "Cyber News – Data Breach Scope Update",
+          "title": "Osaki Electric identifies 86,565 Chubu Grid accounts in transferred data",
+          "product": "Osaki Electric / Chubu Electric Power Grid customer information",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T19:57:36.766Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "summary": "Osaki's 18 December issuer report quantifies the potentially exposed dataset associated with its previously reported ransomware attack. It contained records for 86,565 Chubu Electric Power Grid accounts, including 70,259 individual and 16,306 corporate accounts, with customer names and identifiers. Some data could identify addresses. Data was transmitted to external cloud storage; the company suspended the misused account but has not confirmed attacker acquisition of this particular dataset or completed deletion. This is potential exposure, not a confirmed leak of all 86,565 accounts. Osaki says production and shipments returned to normal on 10 December.",
+          "recommended_action": "Customers and partners should follow direct notices from Osaki or the relevant utility and independently verify unexpected requests for account information. Organizations with shared data should reconcile their exposure with the provider, retain relevant evidence, verify containment and monitor for fraudulent activity.",
+          "relevant_audience": "Affected utility customers, Osaki partners and security teams responsible for supplier-held records.",
+          "display_identity": {
+            "product": "Osaki Electric / Chubu Electric Power Grid customer information",
+            "company": {
+              "name": "Osaki Electric",
+              "domain": "osaki.co.jp"
+            },
+            "affected_organizations": [
+              {
+                "name": "Osaki Electric",
+                "domain": "osaki.co.jp"
+              },
+              {
+                "name": "Chubu Electric Power Grid",
+                "domain": "powergrid.chuden.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Osaki Electric / Chubu Electric Power Grid customer information"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No verified campaign targeting of a specific sector; impacted organization or service is identified.",
+            "sources": [
+              "https://www.osaki.co.jp/en/ir/news/auto_20261218599636/pdfFile.pdf",
+              "https://powergrid.chuden.co.jp/news/press/1218871_3281.html"
+            ],
+            "checked_at": "2026-12-22T19:57:36.766Z"
+          },
+          "timeline": [
+            "November: ransomware and external data transfer confirmed.",
+            "11 December: customer information identified in transferred data.",
+            "18 December: quantified scope disclosed.",
+            "Delayed discovery: earlier issuer disclosure; first verified by monitor 2026-12-22T19:57:36.766Z"
+          ],
+          "sources": [
+            "https://www.osaki.co.jp/en/ir/news/auto_20261218599636/pdfFile.pdf",
+            "https://powergrid.chuden.co.jp/news/press/1218871_3281.html"
+          ],
+          "delayed_alert": true,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach Scope Update\n\n*Product:* Osaki Electric / Chubu Electric Power Grid customer information\n*Severity:* Not rated\n\n📅 *Timeline*\n- November: ransomware and external data transfer confirmed.\n- 11 December: customer information identified in transferred data.\n- 18 December: quantified scope disclosed.\n- Delayed discovery: earlier issuer disclosure; first verified by monitor 2026-12-22T19:57:36.766Z\n\n🎯 *Relevant audience:* Affected utility customers, Osaki partners and security teams responsible for supplier-held records.\n\n📝 *Summary*\nOsaki's 18 December issuer report quantifies the potentially exposed dataset associated with its previously reported ransomware attack. It contained records for 86,565 Chubu Electric Power Grid accounts, including 70,259 individual and 16,306 corporate accounts, with customer names and identifiers. Some data could identify addresses. Data was transmitted to external cloud storage; the company suspended the misused account but has not confirmed attacker acquisition of this particular dataset or completed deletion. This is potential exposure, not a confirmed leak of all 86,565 accounts. Osaki says production and shipments returned to normal on 10 December.\n\n✅ *Required action*\nCustomers and partners should follow direct notices from Osaki or the relevant utility and independently verify unexpected requests for account information. Organizations with shared data should reconcile their exposure with the provider, retain relevant evidence, verify containment and monitor for fraudulent activity.\n\n🔗 *Sources*\nhttps://www.osaki.co.jp/en/ir/news/auto_20261218599636/pdfFile.pdf\nhttps://powergrid.chuden.co.jp/news/press/1218871_3281.html",
+            "website": "Title: Osaki Electric identifies 86,565 Chubu Grid accounts in transferred data\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach Scope Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Osaki's 18 December issuer report quantifies the potentially exposed dataset associated with its previously reported ransomware attack. It contained records for 86,565 Chubu Electric Power Grid accounts, including 70,259 individual and 16,306 corporate accounts, with customer names and identifiers. Some data could identify addresses. Data was transmitted to external cloud storage; the company suspended the misused account but has not confirmed attacker acquisition of this particular dataset or completed deletion. This is potential exposure, not a confirmed leak of all 86,565 accounts. Osaki says production and shipments returned to normal on 10 December.\n\nAffected Technologies: Osaki Electric / Chubu Electric Power Grid customer information\n\nImpacted Sectors: Energy supply chain\n\nTimeline:\n- November: ransomware and external data transfer confirmed.\n- 11 December: customer information identified in transferred data.\n- 18 December: quantified scope disclosed.\n- Delayed discovery: earlier issuer disclosure; first verified by monitor 2026-12-22T19:57:36.766Z\n\nMitigation and Immediate Actions:\nCustomers and partners should follow direct notices from Osaki or the relevant utility and independently verify unexpected requests for account information. Organizations with shared data should reconcile their exposure with the provider, retain relevant evidence, verify containment and monitor for fraudulent activity.\n\nReferences:\nhttps://www.osaki.co.jp/en/ir/news/auto_20261218599636/pdfFile.pdf\nhttps://powergrid.chuden.co.jp/news/press/1218871_3281.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "Osaki Electric تحدد بيانات 86,565 حساباً لـChubu Grid ضمن معلومات نُقلت خارجياً",
+              "type": "خبر سيبراني: تحديث نطاق حادث بيانات",
+              "product": "بيانات عملاء Osaki Electric وChubu Electric Power Grid",
+              "summary": "حدد إفصاح Osaki في 18 ديسمبر نطاق مجموعة البيانات المحتمل تعرضها في حادث الفدية المعلن سابقاً. شملت سجلات 86,565 حساباً لدى Chubu Electric Power Grid، منها 70,259 حساباً فردياً و16,306 حساباً لشركات، وتتضمن أسماء العملاء ومعرّفاتهم. ويمكن استنتاج عناوين من بعض المعلومات. نُقلت البيانات إلى مخزن سحابي خارجي وأوقفت الشركة الحساب الذي أسيء استخدامه، لكنها لم تؤكد حصول المهاجم على هذه المجموعة تحديداً أو اكتمال حذفها. هذا تعرض محتمل وليس تسريباً مؤكداً لجميع الحسابات. وأفادت الشركة بعودة الإنتاج والشحن إلى طبيعتهما في 10 ديسمبر.",
+              "recommended_action": "على العملاء والشركاء اتباع الإشعارات المباشرة من Osaki أو شركة المرافق المعنية والتحقق من الطلبات غير المتوقعة لمعلومات الحساب. على الجهات التي شاركت بيانات تحديد نطاق تعرضها مع المزوّد وحفظ الأدلة ذات الصلة والتحقق من الاحتواء ومراقبة النشاط الاحتيالي.",
+              "relevant_audience": "عملاء المرافق المتأثرون وشركاء Osaki والفرق المسؤولة عن أمن البيانات لدى المزوّدين.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث نطاق حادث بيانات\n\n*المنتج:* بيانات عملاء Osaki Electric وChubu Electric Power Grid\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- نوفمبر: تأكيد هجوم الفدية ونقل البيانات خارجياً.\n- 11 ديسمبر: تحديد معلومات العملاء ضمن البيانات المنقولة.\n- 18 ديسمبر: الإفصاح عن النطاق العددي.\n- رصد متأخر: الإفصاح السابق؛ أول تحقق للرصد 2026-12-22T19:57:36.766Z\n\n🎯 *الجمهور المعني:* عملاء المرافق المتأثرون وشركاء Osaki والفرق المسؤولة عن أمن البيانات لدى المزوّدين.\n\n📝 *الملخص*\nحدد إفصاح Osaki في 18 ديسمبر نطاق مجموعة البيانات المحتمل تعرضها في حادث الفدية المعلن سابقاً. شملت سجلات 86,565 حساباً لدى Chubu Electric Power Grid، منها 70,259 حساباً فردياً و16,306 حساباً لشركات، وتتضمن أسماء العملاء ومعرّفاتهم. ويمكن استنتاج عناوين من بعض المعلومات. نُقلت البيانات إلى مخزن سحابي خارجي وأوقفت الشركة الحساب الذي أسيء استخدامه، لكنها لم تؤكد حصول المهاجم على هذه المجموعة تحديداً أو اكتمال حذفها. هذا تعرض محتمل وليس تسريباً مؤكداً لجميع الحسابات. وأفادت الشركة بعودة الإنتاج والشحن إلى طبيعتهما في 10 ديسمبر.\n\n✅ *الإجراء المطلوب*\nعلى العملاء والشركاء اتباع الإشعارات المباشرة من Osaki أو شركة المرافق المعنية والتحقق من الطلبات غير المتوقعة لمعلومات الحساب. على الجهات التي شاركت بيانات تحديد نطاق تعرضها مع المزوّد وحفظ الأدلة ذات الصلة والتحقق من الاحتواء ومراقبة النشاط الاحتيالي.\n\n🔗 *المصادر*\nhttps://www.osaki.co.jp/en/ir/news/auto_20261218599636/pdfFile.pdf\nhttps://powergrid.chuden.co.jp/news/press/1218871_3281.html",
+                "website": "العنوان: Osaki Electric تحدد بيانات 86,565 حساباً لـChubu Grid ضمن معلومات نُقلت خارجياً\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: تحديث نطاق حادث بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: حدد إفصاح Osaki في 18 ديسمبر نطاق مجموعة البيانات المحتمل تعرضها في حادث الفدية المعلن سابقاً. شملت سجلات 86,565 حساباً لدى Chubu Electric Power Grid، منها 70,259 حساباً فردياً و16,306 حساباً لشركات، وتتضمن أسماء العملاء ومعرّفاتهم. ويمكن استنتاج عناوين من بعض المعلومات. نُقلت البيانات إلى مخزن سحابي خارجي وأوقفت الشركة الحساب الذي أسيء استخدامه، لكنها لم تؤكد حصول المهاجم على هذه المجموعة تحديداً أو اكتمال حذفها. هذا تعرض محتمل وليس تسريباً مؤكداً لجميع الحسابات. وأفادت الشركة بعودة الإنتاج والشحن إلى طبيعتهما في 10 ديسمبر.\n\nالتقنيات المتأثرة: بيانات عملاء Osaki Electric وChubu Electric Power Grid\n\nالتسلسل الزمني:\n- نوفمبر: تأكيد هجوم الفدية ونقل البيانات خارجياً.\n- 11 ديسمبر: تحديد معلومات العملاء ضمن البيانات المنقولة.\n- 18 ديسمبر: الإفصاح عن النطاق العددي.\n- رصد متأخر: الإفصاح السابق؛ أول تحقق للرصد 2026-12-22T19:57:36.766Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء والشركاء اتباع الإشعارات المباشرة من Osaki أو شركة المرافق المعنية والتحقق من الطلبات غير المتوقعة لمعلومات الحساب. على الجهات التي شاركت بيانات تحديد نطاق تعرضها مع المزوّد وحفظ الأدلة ذات الصلة والتحقق من الاحتواء ومراقبة النشاط الاحتيالي.\n\nالمراجع:\nhttps://www.osaki.co.jp/en/ir/news/auto_20261218599636/pdfFile.pdf\nhttps://powergrid.chuden.co.jp/news/press/1218871_3281.html"
+              }
+            }
+          }
         }
       ],
       "display_identity": {
-        "product": null,
-        "company": null,
+        "product": "Osaki Electric / Chubu Electric Power Grid customer information",
+        "company": {
+          "name": "Osaki Electric",
+          "domain": "osaki.co.jp"
+        },
         "affected_organizations": [
           {
             "name": "Osaki Electric",
             "domain": "osaki.co.jp"
+          },
+          {
+            "name": "Chubu Electric Power Grid",
+            "domain": "powergrid.chuden.co.jp"
           }
         ]
       }
@@ -90416,6 +90574,197 @@
             }
           },
           "delayed_alert": false
+        }
+      ]
+    },
+    {
+      "id": "news-live-japan-mynaportal-unauthorized-access-2026-12-22",
+      "type": "news",
+      "title": "Japan suspends Mynaportal application services after unauthorized access",
+      "product": "Mynaportal electronic application services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-22T18:58:01.214Z",
+      "updated_at": "2026-12-22T18:58:01.214Z",
+      "display_identity": {
+        "product": "Mynaportal electronic application services",
+        "company": {
+          "name": "Japan Digital Agency",
+          "domain": "digital.go.jp"
+        },
+        "affected_organizations": [
+          {
+            "name": "Japan Digital Agency",
+            "domain": "digital.go.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-japan-mynaportal-unauthorized-access-2026-12-22",
+          "type": "Cyber News – Cyber Incident",
+          "title": "Japan suspends Mynaportal application services after unauthorized access",
+          "product": "Mynaportal electronic application services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T18:58:01.214Z",
+          "source_date": "2026-12-22",
+          "cves": [],
+          "summary": "Japanese municipalities confirmed unauthorized access detected on 19 December to systems used for local-government electronic applications and one-stop corporate formation through Mynaportal. The affected systems were suspended. The Digital Agency identifies five unavailable API groups; the Foreign Ministry confirms online passport applications were still unavailable on 22 December. No restoration estimate or confirmed personal-data theft was established. This is a partial service outage, not evidence that all Mynaportal functions are down.",
+          "recommended_action": "Use the official service status before submitting applications. For urgent passport applications, use paper submission at passport counters as advised by the Foreign Ministry. Confirm the status of already-submitted cases with the responsible office before resubmitting.",
+          "relevant_audience": "Mynaportal users, local-government service owners and organizations using affected APIs.",
+          "display_identity": {
+            "product": "Mynaportal electronic application services",
+            "company": {
+              "name": "Japan Digital Agency",
+              "domain": "digital.go.jp"
+            },
+            "affected_organizations": [
+              {
+                "name": "Japan Digital Agency",
+                "domain": "digital.go.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Mynaportal electronic application services"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No verified campaign targeting of a specific sector; impacted organization or service is identified.",
+            "sources": [
+              "https://www.city.atami.lg.jp/kurashi/juminhyo/1019432.html",
+              "https://developers.digital.go.jp/documents/mynaportal-api/maintenance/",
+              "https://www.mofa.go.jp/mofaj/toko/passport/index.html"
+            ],
+            "checked_at": "2026-12-22T19:57:36.766Z"
+          },
+          "timeline": [
+            "19 December: unauthorized access detected; affected systems suspended.",
+            "22 December: municipal and national authorities report continued disruption."
+          ],
+          "sources": [
+            "https://www.city.atami.lg.jp/kurashi/juminhyo/1019432.html",
+            "https://developers.digital.go.jp/documents/mynaportal-api/maintenance/",
+            "https://www.mofa.go.jp/mofaj/toko/passport/index.html"
+          ],
+          "delayed_alert": false,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident\n\n*Product:* Mynaportal electronic application services\n*Severity:* Not rated\n\n📅 *Timeline*\n- 19 December: unauthorized access detected; affected systems suspended.\n- 22 December: municipal and national authorities report continued disruption.\n\n🎯 *Relevant audience:* Mynaportal users, local-government service owners and organizations using affected APIs.\n\n📝 *Summary*\nJapanese municipalities confirmed unauthorized access detected on 19 December to systems used for local-government electronic applications and one-stop corporate formation through Mynaportal. The affected systems were suspended. The Digital Agency identifies five unavailable API groups; the Foreign Ministry confirms online passport applications were still unavailable on 22 December. No restoration estimate or confirmed personal-data theft was established. This is a partial service outage, not evidence that all Mynaportal functions are down.\n\n✅ *Required action*\nUse the official service status before submitting applications. For urgent passport applications, use paper submission at passport counters as advised by the Foreign Ministry. Confirm the status of already-submitted cases with the responsible office before resubmitting.\n\n🔗 *Sources*\nhttps://www.city.atami.lg.jp/kurashi/juminhyo/1019432.html\nhttps://developers.digital.go.jp/documents/mynaportal-api/maintenance/\nhttps://www.mofa.go.jp/mofaj/toko/passport/index.html",
+            "website": "Title: Japan suspends Mynaportal application services after unauthorized access\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\nCVE: N/A\n\nOverview: Japanese municipalities confirmed unauthorized access detected on 19 December to systems used for local-government electronic applications and one-stop corporate formation through Mynaportal. The affected systems were suspended. The Digital Agency identifies five unavailable API groups; the Foreign Ministry confirms online passport applications were still unavailable on 22 December. No restoration estimate or confirmed personal-data theft was established. This is a partial service outage, not evidence that all Mynaportal functions are down.\n\nAffected Technologies: Mynaportal electronic application services\n\nImpacted Sectors: Government services\n\nTimeline:\n- 19 December: unauthorized access detected; affected systems suspended.\n- 22 December: municipal and national authorities report continued disruption.\n\nMitigation and Immediate Actions:\nUse the official service status before submitting applications. For urgent passport applications, use paper submission at passport counters as advised by the Foreign Ministry. Confirm the status of already-submitted cases with the responsible office before resubmitting.\n\nReferences:\nhttps://www.city.atami.lg.jp/kurashi/juminhyo/1019432.html\nhttps://developers.digital.go.jp/documents/mynaportal-api/maintenance/\nhttps://www.mofa.go.jp/mofaj/toko/passport/index.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "اليابان توقف بعض خدمات التقديم عبر Mynaportal بعد رصد وصول غير مصرح به",
+              "type": "خبر سيبراني: حادث سيبراني",
+              "product": "خدمات التقديم الإلكتروني في Mynaportal",
+              "summary": "أكدت بلديات يابانية رصد وصول غير مصرح به في 19 ديسمبر إلى أنظمة التقديم الإلكتروني للبلديات وخدمة تأسيس الشركات عبر Mynaportal، فأوقفت الأنظمة المتأثرة. وحددت الوكالة الرقمية خمس مجموعات من واجهات API غير المتاحة، وأكدت وزارة الخارجية استمرار تعطل طلبات جوازات السفر الإلكترونية في 22 ديسمبر. لم يتحدد موعد الاستعادة ولم يثبت تسريب بيانات شخصية. التعطل جزئي ولا يعني توقف جميع خدمات المنصة.",
+              "recommended_action": "راجع حالة الخدمات الرسمية قبل تقديم الطلبات. للطلبات العاجلة لجوازات السفر، استخدم التقديم الورقي في مكاتب الجوازات وفق توجيه وزارة الخارجية. تحقق من حالة الطلبات السابقة لدى الجهة المختصة قبل إعادة تقديمها.",
+              "relevant_audience": "مستخدمو Mynaportal ومسؤولو الخدمات البلدية والجهات التي تستخدم واجهات API المتأثرة.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حادث سيبراني\n\n*المنتج:* خدمات التقديم الإلكتروني في Mynaportal\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 19 ديسمبر: رصد الوصول غير المصرح به وإيقاف الأنظمة المتأثرة.\n- 22 ديسمبر: أكدت جهات بلدية ووطنية استمرار التعطل.\n\n🎯 *الجمهور المعني:* مستخدمو Mynaportal ومسؤولو الخدمات البلدية والجهات التي تستخدم واجهات API المتأثرة.\n\n📝 *الملخص*\nأكدت بلديات يابانية رصد وصول غير مصرح به في 19 ديسمبر إلى أنظمة التقديم الإلكتروني للبلديات وخدمة تأسيس الشركات عبر Mynaportal، فأوقفت الأنظمة المتأثرة. وحددت الوكالة الرقمية خمس مجموعات من واجهات API غير المتاحة، وأكدت وزارة الخارجية استمرار تعطل طلبات جوازات السفر الإلكترونية في 22 ديسمبر. لم يتحدد موعد الاستعادة ولم يثبت تسريب بيانات شخصية. التعطل جزئي ولا يعني توقف جميع خدمات المنصة.\n\n✅ *الإجراء المطلوب*\nراجع حالة الخدمات الرسمية قبل تقديم الطلبات. للطلبات العاجلة لجوازات السفر، استخدم التقديم الورقي في مكاتب الجوازات وفق توجيه وزارة الخارجية. تحقق من حالة الطلبات السابقة لدى الجهة المختصة قبل إعادة تقديمها.\n\n🔗 *المصادر*\nhttps://www.city.atami.lg.jp/kurashi/juminhyo/1019432.html\nhttps://developers.digital.go.jp/documents/mynaportal-api/maintenance/\nhttps://www.mofa.go.jp/mofaj/toko/passport/index.html",
+                "website": "العنوان: اليابان توقف بعض خدمات التقديم عبر Mynaportal بعد رصد وصول غير مصرح به\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حادث سيبراني\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت بلديات يابانية رصد وصول غير مصرح به في 19 ديسمبر إلى أنظمة التقديم الإلكتروني للبلديات وخدمة تأسيس الشركات عبر Mynaportal، فأوقفت الأنظمة المتأثرة. وحددت الوكالة الرقمية خمس مجموعات من واجهات API غير المتاحة، وأكدت وزارة الخارجية استمرار تعطل طلبات جوازات السفر الإلكترونية في 22 ديسمبر. لم يتحدد موعد الاستعادة ولم يثبت تسريب بيانات شخصية. التعطل جزئي ولا يعني توقف جميع خدمات المنصة.\n\nالتقنيات المتأثرة: خدمات التقديم الإلكتروني في Mynaportal\n\nالتسلسل الزمني:\n- 19 ديسمبر: رصد الوصول غير المصرح به وإيقاف الأنظمة المتأثرة.\n- 22 ديسمبر: أكدت جهات بلدية ووطنية استمرار التعطل.\n\nإجراءات التخفيف والإجراءات الفورية:\nراجع حالة الخدمات الرسمية قبل تقديم الطلبات. للطلبات العاجلة لجوازات السفر، استخدم التقديم الورقي في مكاتب الجوازات وفق توجيه وزارة الخارجية. تحقق من حالة الطلبات السابقة لدى الجهة المختصة قبل إعادة تقديمها.\n\nالمراجع:\nhttps://www.city.atami.lg.jp/kurashi/juminhyo/1019432.html\nhttps://developers.digital.go.jp/documents/mynaportal-api/maintenance/\nhttps://www.mofa.go.jp/mofaj/toko/passport/index.html"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-daiwa-fund-wrap-online-disclosure-2026-12-21",
+      "type": "news",
+      "title": "Daiwa Securities confirms leak affecting 243 Fund Wrap Online accounts",
+      "product": "Daiwa Fund Wrap Online",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-22T18:58:01.214Z",
+      "updated_at": "2026-12-22T18:58:01.214Z",
+      "display_identity": {
+        "product": "Daiwa Fund Wrap Online",
+        "company": {
+          "name": "Daiwa Securities",
+          "domain": "daiwa.jp"
+        },
+        "affected_organizations": [
+          {
+            "name": "Daiwa Securities",
+            "domain": "daiwa.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-daiwa-fund-wrap-online-disclosure-2026-12-21",
+          "type": "Cyber News – Data Leak",
+          "title": "Daiwa Securities confirms leak affecting 243 Fund Wrap Online accounts",
+          "product": "Daiwa Fund Wrap Online",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T18:58:01.214Z",
+          "source_date": "2026-12-21",
+          "source_published_at": "2026-12-21T02:30:00Z",
+          "cves": [],
+          "summary": "Daiwa's issuer disclosure confirms unauthorized access and leakage involving 243 head-office accounts, not necessarily 243 individuals. The records included customer and account identifiers and contract history; some also included investment application details. Passwords, transaction PINs, addresses and telephone numbers were excluded. No fraudulent transactions or public dissemination had been confirmed at disclosure. The company restored the service after remediation and security checks. The scope remains under investigation.",
+          "recommended_action": "Affected customers should follow Daiwa's direct notification and monitor account activity. Independently verify unexpected messages or calls purportedly from Daiwa, do not disclose credentials or verification codes, and report suspicious activity through official channels.",
+          "relevant_audience": "Daiwa Fund Wrap Online customers and financial-sector security teams.",
+          "display_identity": {
+            "product": "Daiwa Fund Wrap Online",
+            "company": {
+              "name": "Daiwa Securities",
+              "domain": "daiwa.jp"
+            },
+            "affected_organizations": [
+              {
+                "name": "Daiwa Securities",
+                "domain": "daiwa.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Daiwa Fund Wrap Online"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No verified campaign targeting of a specific sector; impacted organization or service is identified.",
+            "sources": [
+              "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=1",
+              "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=2",
+              "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=3",
+              "https://www.daiwa.jp/"
+            ],
+            "checked_at": "2026-12-22T19:57:36.766Z"
+          },
+          "timeline": [
+            "18 December 05:41 UTC: service suspended.",
+            "20 December 21:21 UTC: service restored (21 December JST).",
+            "21 December: issuer disclosure.",
+            "Delayed discovery: earlier issuer disclosure; first verified by monitor 2026-12-22T18:58:01.214Z"
+          ],
+          "sources": [
+            "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=1",
+            "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=2",
+            "https://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=3",
+            "https://www.daiwa.jp/"
+          ],
+          "delayed_alert": true,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Daiwa Fund Wrap Online\n*Severity:* Not rated\n\n📅 *Timeline*\n- 18 December 05:41 UTC: service suspended.\n- 20 December 21:21 UTC: service restored (21 December JST).\n- 21 December: issuer disclosure.\n- Delayed discovery: earlier issuer disclosure; first verified by monitor 2026-12-22T18:58:01.214Z\n\n🎯 *Relevant audience:* Daiwa Fund Wrap Online customers and financial-sector security teams.\n\n📝 *Summary*\nDaiwa's issuer disclosure confirms unauthorized access and leakage involving 243 head-office accounts, not necessarily 243 individuals. The records included customer and account identifiers and contract history; some also included investment application details. Passwords, transaction PINs, addresses and telephone numbers were excluded. No fraudulent transactions or public dissemination had been confirmed at disclosure. The company restored the service after remediation and security checks. The scope remains under investigation.\n\n✅ *Required action*\nAffected customers should follow Daiwa's direct notification and monitor account activity. Independently verify unexpected messages or calls purportedly from Daiwa, do not disclose credentials or verification codes, and report suspicious activity through official channels.\n\n🔗 *Sources*\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=1\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=2\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=3\nhttps://www.daiwa.jp/",
+            "website": "Title: Daiwa Securities confirms leak affecting 243 Fund Wrap Online accounts\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: Daiwa's issuer disclosure confirms unauthorized access and leakage involving 243 head-office accounts, not necessarily 243 individuals. The records included customer and account identifiers and contract history; some also included investment application details. Passwords, transaction PINs, addresses and telephone numbers were excluded. No fraudulent transactions or public dissemination had been confirmed at disclosure. The company restored the service after remediation and security checks. The scope remains under investigation.\n\nAffected Technologies: Daiwa Fund Wrap Online\n\nImpacted Sectors: Financial services\n\nTimeline:\n- 18 December 05:41 UTC: service suspended.\n- 20 December 21:21 UTC: service restored (21 December JST).\n- 21 December: issuer disclosure.\n- Delayed discovery: earlier issuer disclosure; first verified by monitor 2026-12-22T18:58:01.214Z\n\nMitigation and Immediate Actions:\nAffected customers should follow Daiwa's direct notification and monitor account activity. Independently verify unexpected messages or calls purportedly from Daiwa, do not disclose credentials or verification codes, and report suspicious activity through official channels.\n\nReferences:\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=1\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=2\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=3\nhttps://www.daiwa.jp/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Daiwa Securities تؤكد تسريب معلومات تتعلق بـ243 حساباً في Fund Wrap Online",
+              "type": "خبر سيبراني: تسريب بيانات",
+              "product": "Daiwa Fund Wrap Online",
+              "summary": "أكد إفصاح Daiwa وصولاً غير مصرح به وتسريب معلومات تتعلق بـ243 حساباً في الفرع الرئيسي، وليس بالضرورة 243 شخصاً. تشمل المعلومات معرّفات العملاء والحسابات وتاريخ العقود، وبعضها تفاصيل طلبات الاستثمار. ولم تشمل كلمات المرور أو الأرقام السرية للمعاملات أو العناوين أو أرقام الهواتف. لم يثبت عند الإفصاح تنفيذ معاملات احتيالية أو نشر المعلومات علناً. استعادت الشركة الخدمة بعد الإصلاح والتحقق الأمني، ولا يزال النطاق قيد التحقيق.",
+              "recommended_action": "على العملاء المتأثرين اتباع الإشعار المباشر من Daiwa ومراجعة نشاط الحسابات. تحقق بصورة مستقلة من المكالمات والرسائل غير المتوقعة التي تدّعي أنها من الشركة، ولا تفصح عن بيانات الاعتماد أو رموز التحقق، وأبلغ عن النشاط المشبوه عبر القنوات الرسمية.",
+              "relevant_audience": "عملاء Daiwa Fund Wrap Online وفرق الأمن في القطاع المالي.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسريب بيانات\n\n*المنتج:* Daiwa Fund Wrap Online\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 18 ديسمبر 05:41 UTC: إيقاف الخدمة.\n- 20 ديسمبر 21:21 UTC: استعادة الخدمة (21 ديسمبر بتوقيت اليابان).\n- 21 ديسمبر: الإفصاح الرسمي.\n- رصد متأخر: الإفصاح السابق؛ أول تحقق للرصد 2026-12-22T18:58:01.214Z\n\n🎯 *الجمهور المعني:* عملاء Daiwa Fund Wrap Online وفرق الأمن في القطاع المالي.\n\n📝 *الملخص*\nأكد إفصاح Daiwa وصولاً غير مصرح به وتسريب معلومات تتعلق بـ243 حساباً في الفرع الرئيسي، وليس بالضرورة 243 شخصاً. تشمل المعلومات معرّفات العملاء والحسابات وتاريخ العقود، وبعضها تفاصيل طلبات الاستثمار. ولم تشمل كلمات المرور أو الأرقام السرية للمعاملات أو العناوين أو أرقام الهواتف. لم يثبت عند الإفصاح تنفيذ معاملات احتيالية أو نشر المعلومات علناً. استعادت الشركة الخدمة بعد الإصلاح والتحقق الأمني، ولا يزال النطاق قيد التحقيق.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين اتباع الإشعار المباشر من Daiwa ومراجعة نشاط الحسابات. تحقق بصورة مستقلة من المكالمات والرسائل غير المتوقعة التي تدّعي أنها من الشركة، ولا تفصح عن بيانات الاعتماد أو رموز التحقق، وأبلغ عن النشاط المشبوه عبر القنوات الرسمية.\n\n🔗 *المصادر*\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=1\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=2\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=3\nhttps://www.daiwa.jp/",
+                "website": "العنوان: Daiwa Securities تؤكد تسريب معلومات تتعلق بـ243 حساباً في Fund Wrap Online\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: تسريب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد إفصاح Daiwa وصولاً غير مصرح به وتسريب معلومات تتعلق بـ243 حساباً في الفرع الرئيسي، وليس بالضرورة 243 شخصاً. تشمل المعلومات معرّفات العملاء والحسابات وتاريخ العقود، وبعضها تفاصيل طلبات الاستثمار. ولم تشمل كلمات المرور أو الأرقام السرية للمعاملات أو العناوين أو أرقام الهواتف. لم يثبت عند الإفصاح تنفيذ معاملات احتيالية أو نشر المعلومات علناً. استعادت الشركة الخدمة بعد الإصلاح والتحقق الأمني، ولا يزال النطاق قيد التحقيق.\n\nالتقنيات المتأثرة: Daiwa Fund Wrap Online\n\nالتسلسل الزمني:\n- 18 ديسمبر 05:41 UTC: إيقاف الخدمة.\n- 20 ديسمبر 21:21 UTC: استعادة الخدمة (21 ديسمبر بتوقيت اليابان).\n- 21 ديسمبر: الإفصاح الرسمي.\n- رصد متأخر: الإفصاح السابق؛ أول تحقق للرصد 2026-12-22T18:58:01.214Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء المتأثرين اتباع الإشعار المباشر من Daiwa ومراجعة نشاط الحسابات. تحقق بصورة مستقلة من المكالمات والرسائل غير المتوقعة التي تدّعي أنها من الشركة، ولا تفصح عن بيانات الاعتماد أو رموز التحقق، وأبلغ عن النشاط المشبوه عبر القنوات الرسمية.\n\nالمراجع:\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=1\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=2\nhttps://finance.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261221599907#page=3\nhttps://www.daiwa.jp/"
+              }
+            }
+          }
         }
       ]
     }
