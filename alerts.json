@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-22T15:58:27.961Z",
+    "last_included_at": "2026-12-22T22:57:15.654Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -24301,12 +24301,12 @@
     {
       "id": "news-sl1tn7",
       "type": "news",
-      "title": "Scala Communications i-entry and Sompo Japan — Supplier Data Exposure Update",
+      "title": "Sompo Japan discloses potential exposure of up to 27.57 million record instances in supplier breach",
       "product": "Scala Communications i-entry and Sompo Japan",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-07T18:42:47.521Z",
-      "updated_at": "2026-12-07T18:42:47.521Z",
+      "updated_at": "2026-12-22T22:57:15.654Z",
       "events": [
         {
           "id": "evt-2026-12-07-1ad7lmc",
@@ -24319,8 +24319,98 @@
           "summary": "Sompo Japan confirmed it is another customer affected by the previously reported i-entry compromise. Its contract and claims surveys, and some older forms for online account ID inquiries, account cancellation and employee surveys, are potentially in scope. The insurer reported no confirmed access to its own systems, no verified misuse or exposure of bank or card details, and no affected count yet. This is separate from Sompo Japan’s October supplier incident.",
           "recommended_action": "1. Verify unexpected messages through Sompo Japan’s official channels instead of opening links or attachments. The insurer will contact potentially affected customers after its review.",
           "product": "Scala Communications i-entry and Sompo Japan"
+        },
+        {
+          "id": "evt-live-sompo-i-entry-scope-2026-12-21",
+          "type": "Cyber News – Data Breach Scope Update",
+          "title": "Sompo Japan discloses potential exposure of up to 27.57 million record instances in supplier breach",
+          "product": "Scala Communications i-entry and Sompo Japan",
+          "severity": "Not rated",
+          "reported_at": "2026-12-22T22:57:15.654Z",
+          "source_date": "2026-12-21",
+          "cves": [],
+          "summary": "Sompo Japan’s second notice confirms a data leak at its survey-system supplier Scala Communications following unauthorized access on 4 December. The stated category maxima sum to about 27.57 million potentially exposed record instances, not a confirmed count of stolen records or unique individuals. The largest category is up to 11.62 million policyholder records containing names, contact details, birth dates and policy numbers. Some survey comments may include health information. Reconciliation is ongoing. Sompo Japan has not confirmed intrusion into its own systems, data publication, misuse, or exposure of bank, card or national ID information.",
+          "recommended_action": "1. Verify any unexpected calls or emails through Sompo Japan’s official channels; avoid suspicious links and attachments.\n2. Review individual notices as the insurer completes identification of affected customers.",
+          "relevant_audience": "Individuals and organizations: Sompo Japan customers, agents and supplier-risk teams.",
+          "display_identity": {
+            "product": "Scala Communications i-entry and Sompo Japan",
+            "company": {
+              "name": "Scala Communications",
+              "domain": "scala-com.jp"
+            },
+            "affected_organizations": [
+              {
+                "name": "Sompo Japan",
+                "domain": "sompo-japan.co.jp"
+              },
+              {
+                "name": "Scala Communications",
+                "domain": "scala-com.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "i-entry survey system; insurance customer and employee survey records"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No deliberate sector targeting independently established.",
+            "sources": [
+              "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+            ],
+            "checked_at": "2026-12-22T22:57:15.654Z"
+          },
+          "timeline": [
+            "4 December: unauthorized access to supplier systems.",
+            "7 December: first Sompo Japan disclosure.",
+            "21 December: second notice, category maxima and data types clarified.",
+            "Delayed discovery: earlier issuer disclosure; verified by monitor 2026-12-22T22:57:15.654Z"
+          ],
+          "sources": [
+            "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach Scope Update\n\n*Product:* Scala Communications i-entry and Sompo Japan\n*Severity:* Not rated\n*CVE:* N/A\n*Affected component / scope:* i-entry survey system; insurance customer and employee survey records\n\n📅 *Timeline*\n- 4 December: unauthorized access to supplier systems.\n- 7 December: first Sompo Japan disclosure.\n- 21 December: second notice, category maxima and data types clarified.\n- Delayed discovery: earlier issuer disclosure; verified by monitor 2026-12-22T22:57:15.654Z\n\n🎯 *Relevant audience:* Individuals and organizations: Sompo Japan customers, agents and supplier-risk teams.\n\n📝 *Summary*\nSompo Japan’s second notice confirms a data leak at its survey-system supplier Scala Communications following unauthorized access on 4 December. The stated category maxima sum to about 27.57 million potentially exposed record instances, not a confirmed count of stolen records or unique individuals. The largest category is up to 11.62 million policyholder records containing names, contact details, birth dates and policy numbers. Some survey comments may include health information. Reconciliation is ongoing. Sompo Japan has not confirmed intrusion into its own systems, data publication, misuse, or exposure of bank, card or national ID information.\n\n✅ *Required action*\n1. Verify any unexpected calls or emails through Sompo Japan’s official channels; avoid suspicious links and attachments.\n2. Review individual notices as the insurer completes identification of affected customers.\n\n🔗 *Sources*\nhttps://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf",
+            "website": "Title: Sompo Japan discloses potential exposure of up to 27.57 million record instances in supplier breach\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach Scope Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Sompo Japan’s second notice confirms a data leak at its survey-system supplier Scala Communications following unauthorized access on 4 December. The stated category maxima sum to about 27.57 million potentially exposed record instances, not a confirmed count of stolen records or unique individuals. The largest category is up to 11.62 million policyholder records containing names, contact details, birth dates and policy numbers. Some survey comments may include health information. Reconciliation is ongoing. Sompo Japan has not confirmed intrusion into its own systems, data publication, misuse, or exposure of bank, card or national ID information.\n\nAffected Technologies: i-entry survey system; insurance customer and employee survey records\nImpacted Sectors: Financial Sector\n\nTimeline:\n- 4 December: unauthorized access to supplier systems.\n- 7 December: first Sompo Japan disclosure.\n- 21 December: second notice, category maxima and data types clarified.\n- Delayed discovery: earlier issuer disclosure; verified by monitor 2026-12-22T22:57:15.654Z\n\nMitigation and Immediate Actions:\n1. Verify any unexpected calls or emails through Sompo Japan’s official channels; avoid suspicious links and attachments.\n2. Review individual notices as the insurer completes identification of affected customers.\n\nReferences:\nhttps://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "Sompo Japan تكشف احتمال تعرض ما يصل إلى 27.57 مليون سجل في حادث اختراق مورّد",
+              "type": "خبر سيبراني: تحديث نطاق تسريب بيانات",
+              "product": "Scala Communications i-entry and Sompo Japan",
+              "summary": "يؤكد الإشعار الثاني لشركة Sompo Japan وقوع تسريب بيانات لدى مورّد نظام الاستبيانات Scala Communications إثر وصول غير مصرح به في 4 ديسمبر. ويبلغ مجموع الحدود القصوى للفئات نحو 27.57 مليون سجل محتمل التعرض، وليس عدداً مؤكداً للسجلات المسروقة أو للأفراد الفريدين. وتشمل أكبر فئة ما يصل إلى 11.62 مليون سجل لحاملي وثائق التأمين يحتوي على الأسماء وبيانات الاتصال وتواريخ الميلاد وأرقام الوثائق. وقد تتضمن بعض تعليقات الاستبيانات معلومات صحية. ولا تزال مطابقة البيانات جارية. ولم تؤكد الشركة اختراق أنظمتها الداخلية أو نشر البيانات أو إساءة استخدامها أو تعرض معلومات الحسابات المصرفية أو البطاقات أو أرقام الهوية الوطنية.",
+              "recommended_action": "1. تحقق من المكالمات أو الرسائل غير المتوقعة عبر قنوات Sompo Japan الرسمية، وتجنب الروابط والمرفقات المشبوهة.\n2. راجع الإشعارات الفردية عند استكمال الشركة تحديد العملاء المتأثرين.",
+              "relevant_audience": "الأفراد والمؤسسات: عملاء Sompo Japan ووكلاؤها وفرق مخاطر الموردين.",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث نطاق تسريب بيانات\n\n*المنتج:* Scala Communications i-entry and Sompo Japan\n*الخطورة:* غير مصنفة\n*CVE:* لا ينطبق\n*النطاق:* نظام الاستبيانات i-entry؛ سجلات استبيانات عملاء التأمين والموظفين\n\n📅 *التسلسل الزمني*\n- 4 ديسمبر: وصول غير مصرح به إلى أنظمة المورد.\n- 7 ديسمبر: الإفصاح الأول لشركة Sompo Japan.\n- 21 ديسمبر: الإشعار الثاني يحدد الحدود القصوى للفئات وأنواع البيانات.\n- رصد متأخر: إفصاح سابق؛ تحقق الرصد 2026-12-22T22:57:15.654Z\n\n🎯 *الفئة المعنية:* الأفراد والمؤسسات: عملاء Sompo Japan ووكلاؤها وفرق مخاطر الموردين.\n\n📝 *الملخص*\nيؤكد الإشعار الثاني لشركة Sompo Japan وقوع تسريب بيانات لدى مورّد نظام الاستبيانات Scala Communications إثر وصول غير مصرح به في 4 ديسمبر. ويبلغ مجموع الحدود القصوى للفئات نحو 27.57 مليون سجل محتمل التعرض، وليس عدداً مؤكداً للسجلات المسروقة أو للأفراد الفريدين. وتشمل أكبر فئة ما يصل إلى 11.62 مليون سجل لحاملي وثائق التأمين يحتوي على الأسماء وبيانات الاتصال وتواريخ الميلاد وأرقام الوثائق. وقد تتضمن بعض تعليقات الاستبيانات معلومات صحية. ولا تزال مطابقة البيانات جارية. ولم تؤكد الشركة اختراق أنظمتها الداخلية أو نشر البيانات أو إساءة استخدامها أو تعرض معلومات الحسابات المصرفية أو البطاقات أو أرقام الهوية الوطنية.\n\n✅ *الإجراء المطلوب*\n1. تحقق من المكالمات أو الرسائل غير المتوقعة عبر قنوات Sompo Japan الرسمية، وتجنب الروابط والمرفقات المشبوهة.\n2. راجع الإشعارات الفردية عند استكمال الشركة تحديد العملاء المتأثرين.\n\n🔗 *المصادر*\nhttps://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf",
+                "website": "العنوان: Sompo Japan تكشف احتمال تعرض ما يصل إلى 27.57 مليون سجل في حادث اختراق مورّد\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: تحديث نطاق تسريب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: يؤكد الإشعار الثاني لشركة Sompo Japan وقوع تسريب بيانات لدى مورّد نظام الاستبيانات Scala Communications إثر وصول غير مصرح به في 4 ديسمبر. ويبلغ مجموع الحدود القصوى للفئات نحو 27.57 مليون سجل محتمل التعرض، وليس عدداً مؤكداً للسجلات المسروقة أو للأفراد الفريدين. وتشمل أكبر فئة ما يصل إلى 11.62 مليون سجل لحاملي وثائق التأمين يحتوي على الأسماء وبيانات الاتصال وتواريخ الميلاد وأرقام الوثائق. وقد تتضمن بعض تعليقات الاستبيانات معلومات صحية. ولا تزال مطابقة البيانات جارية. ولم تؤكد الشركة اختراق أنظمتها الداخلية أو نشر البيانات أو إساءة استخدامها أو تعرض معلومات الحسابات المصرفية أو البطاقات أو أرقام الهوية الوطنية.\n\nالتقنيات المتأثرة: نظام الاستبيانات i-entry؛ سجلات استبيانات عملاء التأمين والموظفين\nالقطاعات المتأثرة: القطاع المالي\n\nالتسلسل الزمني:\n- 4 ديسمبر: وصول غير مصرح به إلى أنظمة المورد.\n- 7 ديسمبر: الإفصاح الأول لشركة Sompo Japan.\n- 21 ديسمبر: الإشعار الثاني يحدد الحدود القصوى للفئات وأنواع البيانات.\n- رصد متأخر: إفصاح سابق؛ تحقق الرصد 2026-12-22T22:57:15.654Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من المكالمات أو الرسائل غير المتوقعة عبر قنوات Sompo Japan الرسمية، وتجنب الروابط والمرفقات المشبوهة.\n2. راجع الإشعارات الفردية عند استكمال الشركة تحديد العملاء المتأثرين.\n\nالمراجع:\nhttps://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "impacted_sectors": [
+            "Financial Sector"
+          ]
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Scala Communications i-entry and Sompo Japan",
+        "company": {
+          "name": "Scala Communications",
+          "domain": "scala-com.jp"
+        },
+        "affected_organizations": [
+          {
+            "name": "Sompo Japan",
+            "domain": "sompo-japan.co.jp"
+          },
+          {
+            "name": "Scala Communications",
+            "domain": "scala-com.jp"
+          }
+        ]
+      }
     },
     {
       "id": "news-lao64n",
@@ -86995,28 +87085,28 @@
     {
       "id": "cve-2026-145930",
       "type": "vulnerability",
-      "title": "Ubuntu publishes CVE-2026-145930 guidance for a Linux kernel privilege escalation",
+      "title": "Linux Dirty Wrap CVE-2026-145930: High rating and vendor fixes now available for several distributions",
       "product": "Linux kernel",
       "cves": [
         "CVE-2026-145930"
       ],
-      "severity": "Medium",
+      "severity": "High",
       "first_reported_at": "2026-12-16T20:33:39.551Z",
-      "updated_at": "2026-12-16T20:33:39.551Z",
+      "updated_at": "2026-12-22T22:57:15.654Z",
       "display_identity": {
         "product": "Linux kernel",
         "company": {
-          "name": "Linux",
-          "domain": null
+          "name": "Linux kernel project",
+          "domain": "kernel.org"
         },
         "affected_organizations": []
       },
       "vendor": "Linux",
       "exploitability_status": "demonstrated_exploitability",
-      "exploitability_evidence": "The researcher reported local escalation in testing; no real-world exploitation was confirmed by the sources reviewed.",
-      "typical_exposure": "unknown",
+      "exploitability_evidence": "TuxCare confirms local privilege escalation testing and reports exploit files found on hosting servers; successful exploitation in production is unconfirmed.",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
-      "public_exploit_status": "unknown",
+      "public_exploit_status": "public_poc",
       "social_trend": "unknown",
       "social_trend_checked_at": null,
       "events": [
@@ -87093,8 +87183,101 @@
             "social_trend": "unknown",
             "social_trend_checked_at": null
           }
+        },
+        {
+          "id": "evt-live-cve-2026-145930-linux-remediation-2026-12-22",
+          "type": "Remediation Update",
+          "title": "Linux Dirty Wrap CVE-2026-145930: High rating and vendor fixes now available for several distributions",
+          "product": "Linux kernel",
+          "severity": "High",
+          "reported_at": "2026-12-22T22:57:15.654Z",
+          "source_date": "2026-12-22",
+          "cves": [
+            "CVE-2026-145930"
+          ],
+          "summary": "Ubuntu’s revised tracker now rates this local privilege escalation High (7.8), up from the earlier Medium priority. Red Hat’s 21 December security advisories confirm fixed kernel packages for RHEL 8 and 10; Debian’s tracker lists fixed packages for Debian 12 and 13. TuxCare’s 22 December update reports production live patches for selected supported kernels, while Ubuntu native fixes remain pending. TuxCare reports exploit-file activity on shared hosting and an unconfirmed compromise; successful real-world exploitation has not been established. The issue requires local code execution; shared hosting and untrusted workloads warrant particular attention.",
+          "recommended_action": "1. Check the distribution’s official tracker and install the fixed package for the exact kernel branch. Debian 12 security: 6.1.195-1; Debian 13 security: 6.12.122-1. Follow vendor activation guidance and verify the running kernel is fixed.\n2. For Ubuntu, follow its tracker and assess the documented temporary mitigation only if kernel TLS is not required. Check compatible live patch availability with the provider.\n3. Prioritize systems with untrusted local workloads; investigate suspicious privileged activity and preserve evidence if compromise is suspected.",
+          "relevant_audience": "Organizations: Linux administrators, hosting operators and security teams.",
+          "display_identity": {
+            "product": "Linux kernel",
+            "company": {
+              "name": "Linux kernel project",
+              "domain": "kernel.org"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Affected Linux kernel packages; RHEL, Debian and Ubuntu"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No deliberate sector targeting independently established.",
+            "sources": [
+              "https://ubuntu.com/security/CVE-2026-145930",
+              "https://tuxcare.com/blog/dirty-wrap-cve/",
+              "https://security-tracker.debian.org/tracker/CVE-2026-145930",
+              "https://access.redhat.com/errata/RHSA-2026:120187",
+              "https://access.redhat.com/errata/RHSA-2026:120680"
+            ],
+            "checked_at": "2026-12-22T22:57:15.654Z"
+          },
+          "timeline": [
+            "16 December: CVE disclosure.",
+            "20 December: Ubuntu tracker revised.",
+            "21 December: Red Hat advisories.",
+            "22 December: TuxCare remediation status update."
+          ],
+          "sources": [
+            "https://ubuntu.com/security/CVE-2026-145930",
+            "https://tuxcare.com/blog/dirty-wrap-cve/",
+            "https://security-tracker.debian.org/tracker/CVE-2026-145930",
+            "https://access.redhat.com/errata/RHSA-2026:120187",
+            "https://access.redhat.com/errata/RHSA-2026:120680"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* Linux kernel\n*Severity:* High\n*CVSS:* 7.8\n*CVE:* CVE-2026-145930\n*Affected component / scope:* Affected Linux kernel packages; RHEL, Debian and Ubuntu\n\n📅 *Timeline*\n- 16 December: CVE disclosure.\n- 20 December: Ubuntu tracker revised.\n- 21 December: Red Hat advisories.\n- 22 December: TuxCare remediation status update.\n\n🎯 *Relevant audience:* Organizations: Linux administrators, hosting operators and security teams.\n\n📝 *Summary*\nUbuntu’s revised tracker now rates this local privilege escalation High (7.8), up from the earlier Medium priority. Red Hat’s 21 December security advisories confirm fixed kernel packages for RHEL 8 and 10; Debian’s tracker lists fixed packages for Debian 12 and 13. TuxCare’s 22 December update reports production live patches for selected supported kernels, while Ubuntu native fixes remain pending. TuxCare reports exploit-file activity on shared hosting and an unconfirmed compromise; successful real-world exploitation has not been established. The issue requires local code execution; shared hosting and untrusted workloads warrant particular attention.\n\n✅ *Required action*\n1. Check the distribution’s official tracker and install the fixed package for the exact kernel branch. Debian 12 security: 6.1.195-1; Debian 13 security: 6.12.122-1. Follow vendor activation guidance and verify the running kernel is fixed.\n2. For Ubuntu, follow its tracker and assess the documented temporary mitigation only if kernel TLS is not required. Check compatible live patch availability with the provider.\n3. Prioritize systems with untrusted local workloads; investigate suspicious privileged activity and preserve evidence if compromise is suspected.\n\n🔗 *Sources*\nhttps://ubuntu.com/security/CVE-2026-145930\nhttps://tuxcare.com/blog/dirty-wrap-cve/\nhttps://security-tracker.debian.org/tracker/CVE-2026-145930\nhttps://access.redhat.com/errata/RHSA-2026:120187\nhttps://access.redhat.com/errata/RHSA-2026:120680",
+            "website": "Title: Linux Dirty Wrap CVE-2026-145930: High rating and vendor fixes now available for several distributions\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.8\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-145930\n\nOverview: Ubuntu’s revised tracker now rates this local privilege escalation High, up from the earlier Medium priority. Red Hat’s 21 December security advisories confirm fixed kernel packages for RHEL 8 and 10; Debian’s tracker lists fixed packages for Debian 12 and 13. TuxCare’s 22 December update reports production live patches for selected supported kernels, while Ubuntu native fixes remain pending. TuxCare reports exploit-file activity on shared hosting and an unconfirmed compromise; successful real-world exploitation has not been established. The issue requires local code execution; shared hosting and untrusted workloads warrant particular attention.\n\nAffected Technologies: Affected Linux kernel packages; RHEL, Debian and Ubuntu\n\nTimeline:\n- 16 December: CVE disclosure.\n- 20 December: Ubuntu tracker revised.\n- 21 December: Red Hat advisories.\n- 22 December: TuxCare remediation status update.\n\nMitigation and Immediate Actions:\n1. Check the distribution’s official tracker and install the fixed package for the exact kernel branch. Debian 12 security: 6.1.195-1; Debian 13 security: 6.12.122-1. Follow vendor activation guidance and verify the running kernel is fixed.\n2. For Ubuntu, follow its tracker and assess the documented temporary mitigation only if kernel TLS is not required. Check compatible live patch availability with the provider.\n3. Prioritize systems with untrusted local workloads; investigate suspicious privileged activity and preserve evidence if compromise is suspected.\n\nReferences:\nhttps://ubuntu.com/security/CVE-2026-145930\nhttps://tuxcare.com/blog/dirty-wrap-cve/\nhttps://security-tracker.debian.org/tracker/CVE-2026-145930\nhttps://access.redhat.com/errata/RHSA-2026:120187\nhttps://access.redhat.com/errata/RHSA-2026:120680"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة Linux Dirty Wrap CVE-2026-145930: تصنيف عالٍ وتوفر تصحيحات لعدة توزيعات",
+              "type": "تحديث المعالجة",
+              "product": "Linux kernel",
+              "summary": "رفع سجل Ubuntu المحدّث أولوية ثغرة تصعيد الصلاحيات المحلية من متوسطة إلى عالية (7.8). وتؤكد نشرات Red Hat في 21 ديسمبر توفر حزم نواة مصححة لنظامي RHEL 8 و10، كما يحدد سجل Debian حزماً مصححة للتوزيعتين Debian 12 و13. ويذكر تحديث TuxCare في 22 ديسمبر توفر تصحيحات مباشرة في بيئة الإنتاج لبعض إصدارات النواة المدعومة، بينما لا تزال تصحيحات Ubuntu الأصلية قيد الانتظار. وأفادت TuxCare برصد ملفات استغلال على خوادم استضافة مشتركة وحالة اختراق غير مؤكدة؛ ولم يثبت استغلال فعلي ناجح. وتتطلب الثغرة تنفيذ تعليمات برمجية محلياً؛ وتستحق الاستضافة المشتركة وأحمال العمل غير الموثوقة أولوية خاصة.",
+              "recommended_action": "1. راجع سجل الأمان الرسمي للتوزيعة وثبّت الحزمة المصححة لفرع النواة المحدد. تحديث Debian 12 الأمني: 6.1.195-1؛ تحديث Debian 13 الأمني: 6.12.122-1. اتبع إرشادات المورّد لتفعيل التصحيح وتحقق من أن النواة العاملة مصححة.\n2. بالنسبة إلى Ubuntu، تابع السجل الرسمي وقيّم التخفيف المؤقت الموثق فقط إذا لم تكن ميزة TLS في النواة مطلوبة. تحقق من توفر التصحيح المباشر المتوافق لدى مزوده.\n3. أعط الأولوية للأنظمة ذات أحمال العمل المحلية غير الموثوقة؛ وحقق في الأنشطة المريبة ذات الصلاحيات المرتفعة واحفظ الأدلة عند الاشتباه باختراق.",
+              "relevant_audience": "المؤسسات: مسؤولو Linux ومشغلو الاستضافة وفرق الأمن.",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث المعالجة\n\n*المنتج:* Linux kernel\n*الخطورة:* عالية\n*CVSS:* 7.8\n*CVE:* CVE-2026-145930\n*النطاق:* حزم نواة Linux المتأثرة؛ RHEL وDebian وUbuntu\n\n📅 *التسلسل الزمني*\n- 16 ديسمبر: الإفصاح عن الثغرة.\n- 20 ديسمبر: تحديث سجل Ubuntu.\n- 21 ديسمبر: نشرات Red Hat.\n- 22 ديسمبر: تحديث TuxCare لحالة المعالجة.\n\n🎯 *الفئة المعنية:* المؤسسات: مسؤولو Linux ومشغلو الاستضافة وفرق الأمن.\n\n📝 *الملخص*\nرفع سجل Ubuntu المحدّث أولوية ثغرة تصعيد الصلاحيات المحلية من متوسطة إلى عالية (7.8). وتؤكد نشرات Red Hat في 21 ديسمبر توفر حزم نواة مصححة لنظامي RHEL 8 و10، كما يحدد سجل Debian حزماً مصححة للتوزيعتين Debian 12 و13. ويذكر تحديث TuxCare في 22 ديسمبر توفر تصحيحات مباشرة في بيئة الإنتاج لبعض إصدارات النواة المدعومة، بينما لا تزال تصحيحات Ubuntu الأصلية قيد الانتظار. وأفادت TuxCare برصد ملفات استغلال على خوادم استضافة مشتركة وحالة اختراق غير مؤكدة؛ ولم يثبت استغلال فعلي ناجح. وتتطلب الثغرة تنفيذ تعليمات برمجية محلياً؛ وتستحق الاستضافة المشتركة وأحمال العمل غير الموثوقة أولوية خاصة.\n\n✅ *الإجراء المطلوب*\n1. راجع سجل الأمان الرسمي للتوزيعة وثبّت الحزمة المصححة لفرع النواة المحدد. تحديث Debian 12 الأمني: 6.1.195-1؛ تحديث Debian 13 الأمني: 6.12.122-1. اتبع إرشادات المورّد لتفعيل التصحيح وتحقق من أن النواة العاملة مصححة.\n2. بالنسبة إلى Ubuntu، تابع السجل الرسمي وقيّم التخفيف المؤقت الموثق فقط إذا لم تكن ميزة TLS في النواة مطلوبة. تحقق من توفر التصحيح المباشر المتوافق لدى مزوده.\n3. أعط الأولوية للأنظمة ذات أحمال العمل المحلية غير الموثوقة؛ وحقق في الأنشطة المريبة ذات الصلاحيات المرتفعة واحفظ الأدلة عند الاشتباه باختراق.\n\n🔗 *المصادر*\nhttps://ubuntu.com/security/CVE-2026-145930\nhttps://tuxcare.com/blog/dirty-wrap-cve/\nhttps://security-tracker.debian.org/tracker/CVE-2026-145930\nhttps://access.redhat.com/errata/RHSA-2026:120187\nhttps://access.redhat.com/errata/RHSA-2026:120680",
+                "website": "العنوان: ثغرة Linux Dirty Wrap CVE-2026-145930: تصنيف عالٍ وتوفر تصحيحات لعدة توزيعات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 7.8\nنوع التهديد: تحديث المعالجة\nTLP: CLEAR\nCVE: CVE-2026-145930\n\nنظرة عامة: رفع سجل Ubuntu المحدّث أولوية ثغرة تصعيد الصلاحيات المحلية من متوسطة إلى عالية. وتؤكد نشرات Red Hat في 21 ديسمبر توفر حزم نواة مصححة لنظامي RHEL 8 و10، كما يحدد سجل Debian حزماً مصححة للتوزيعتين Debian 12 و13. ويذكر تحديث TuxCare في 22 ديسمبر توفر تصحيحات مباشرة في بيئة الإنتاج لبعض إصدارات النواة المدعومة، بينما لا تزال تصحيحات Ubuntu الأصلية قيد الانتظار. وأفادت TuxCare برصد ملفات استغلال على خوادم استضافة مشتركة وحالة اختراق غير مؤكدة؛ ولم يثبت استغلال فعلي ناجح. وتتطلب الثغرة تنفيذ تعليمات برمجية محلياً؛ وتستحق الاستضافة المشتركة وأحمال العمل غير الموثوقة أولوية خاصة.\n\nالتقنيات المتأثرة: حزم نواة Linux المتأثرة؛ RHEL وDebian وUbuntu\n\nالتسلسل الزمني:\n- 16 ديسمبر: الإفصاح عن الثغرة.\n- 20 ديسمبر: تحديث سجل Ubuntu.\n- 21 ديسمبر: نشرات Red Hat.\n- 22 ديسمبر: تحديث TuxCare لحالة المعالجة.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. راجع سجل الأمان الرسمي للتوزيعة وثبّت الحزمة المصححة لفرع النواة المحدد. تحديث Debian 12 الأمني: 6.1.195-1؛ تحديث Debian 13 الأمني: 6.12.122-1. اتبع إرشادات المورّد لتفعيل التصحيح وتحقق من أن النواة العاملة مصححة.\n2. بالنسبة إلى Ubuntu، تابع السجل الرسمي وقيّم التخفيف المؤقت الموثق فقط إذا لم تكن ميزة TLS في النواة مطلوبة. تحقق من توفر التصحيح المباشر المتوافق لدى مزوده.\n3. أعط الأولوية للأنظمة ذات أحمال العمل المحلية غير الموثوقة؛ وحقق في الأنشطة المريبة ذات الصلاحيات المرتفعة واحفظ الأدلة عند الاشتباه باختراق.\n\nالمراجع:\nhttps://ubuntu.com/security/CVE-2026-145930\nhttps://tuxcare.com/blog/dirty-wrap-cve/\nhttps://security-tracker.debian.org/tracker/CVE-2026-145930\nhttps://access.redhat.com/errata/RHSA-2026:120187\nhttps://access.redhat.com/errata/RHSA-2026:120680"
+              },
+              "evidence": {
+                "exploitability_evidence": "أكدت TuxCare نجاح اختبارات تصعيد الصلاحيات محلياً وأفادت برصد ملفات استغلال على خوادم استضافة؛ ولم يثبت استغلال ناجح في بيئة الإنتاج.",
+                "typical_exposure_evidence": "توثق Ubuntu وTuxCare ثغرة تصعيد صلاحيات محلية تتطلب تنفيذ تعليمات برمجية محلياً؛ وليست واجهة مكشوفة مباشرة للإنترنت.",
+                "public_exploit_evidence": "أفادت TuxCare بوجود إثبات مفهوم علني يعمل في تقييمها؛ ولم يُدرج رابط أو كود الاستغلال."
+              }
+            }
+          },
+          "cvss": 7.8,
+          "assessment": {
+            "vendor": "Linux",
+            "product": "Linux kernel",
+            "exploitability_status": "demonstrated_exploitability",
+            "exploitability_evidence": "TuxCare confirms local privilege escalation testing and reports exploit files found on hosting servers; successful exploitation in production is unconfirmed.",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "typical_exposure_evidence": "Ubuntu and TuxCare document a local privilege escalation requiring existing local execution; not a direct Internet-facing interface.",
+            "configuration_required": "unknown",
+            "public_exploit_status": "public_poc",
+            "public_exploit_evidence": "TuxCare reports a working public proof of concept in its assessment; no exploit link or code included.",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          }
         }
-      ]
+      ],
+      "exposure_detail": "usually_internal",
+      "typical_exposure_evidence": "Ubuntu and TuxCare document a local privilege escalation requiring existing local execution; not a direct Internet-facing interface.",
+      "public_exploit_evidence": "TuxCare reports a working public proof of concept in its assessment; no exploit link or code included."
     },
     {
       "id": "news-live-julia-ci-credential-compromise-2026-12-16",
