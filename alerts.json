@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-22T09:01:13.232Z",
+    "last_included_at": "2026-12-22T09:58:47.421Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -37441,7 +37441,7 @@
       ],
       "severity": "High (Cisco)",
       "first_reported_at": "2026-11-22T22:20:50.545Z",
-      "updated_at": "2026-12-03T14:40:15.173Z",
+      "updated_at": "2026-12-22T09:58:47.421Z",
       "vendor": "Cisco",
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
@@ -37559,6 +37559,81 @@
             "CVE-2026-121810",
             "CVE-2026-113425"
           ]
+        },
+        {
+          "id": "evt-live-cisco-nginx-nxos-live-protect-2026-12-21",
+          "title": "Cisco adds NX-OS Live Protect mitigation for previously disclosed NGINX vulnerabilities",
+          "type": "Remediation Update",
+          "product": "Cisco Nexus 3000/9000 Series Switches in standalone NX-OS mode",
+          "reported_at": "2026-12-22T09:58:47.421Z",
+          "source_published_at": "2026-12-21T21:31:00Z",
+          "source_time_precision": "minute",
+          "cves": [
+            "CVE-2026-123007",
+            "CVE-2026-123634",
+            "CVE-2026-123633",
+            "CVE-2026-121810",
+            "CVE-2026-113425"
+          ],
+          "sources": [
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s"
+          ],
+          "summary": "Cisco revised its November NGINX advisory (v1.13) on 21 December to confirm availability of a Live Protect shield for Cisco NX-OS. Fixed software remains branch dependent; planned release dates are estimates, not confirmation of availability. Cisco PSIRT reports no known malicious use of the vulnerabilities.",
+          "recommended_action": "1. Review the Cisco advisory and confirm shield applicability for the affected standalone NX-OS release with Cisco’s product-specific guidance.\n2. Apply a supported fixed release when available; use the vendor-provided temporary protection where applicable and verify its status.",
+          "relevant_audience": "Organizations managing Cisco Nexus switches",
+          "timeline": [
+            "Upstream disclosure: 18 November 2026",
+            "Cisco advisory v1.13: 21 December 2026 21:31 UTC"
+          ],
+          "affected_technologies": [
+            "Cisco Nexus 3000/9000 Series Switches in standalone NX-OS mode"
+          ],
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "Cisco",
+                "domain": "cisco.com"
+              }
+            ],
+            "product": "Cisco Nexus 3000/9000 Series Switches in standalone NX-OS mode"
+          },
+          "severity": "High",
+          "assessment": {
+            "vendor": "Cisco",
+            "product": "Cisco Nexus 3000/9000 Series Switches in standalone NX-OS mode",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s"
+            ],
+            "checked_at": "2026-12-22T09:58:47.421Z",
+            "reason": "Vendor remediation update, no verified deliberate sector targeting."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* Cisco Nexus 3000/9000 Series Switches in standalone NX-OS mode\n*Severity:* High\n*CVE:* CVE-2026-123007, CVE-2026-123634, CVE-2026-123633, CVE-2026-121810, CVE-2026-113425\n*CVSS:* 8.1 (CVSS 3.1, Cisco)\n\n📅 *Timeline*\n- Upstream disclosure: 18 November 2026\n- Cisco advisory v1.13: 21 December 2026 21:31 UTC\n\n🎯 *Relevant audience:* Organizations managing Cisco Nexus switches\n\n📝 *Summary*\nCisco revised its November NGINX advisory (v1.13) on 21 December to confirm availability of a Live Protect shield for Cisco NX-OS. Fixed software remains branch dependent; planned release dates are estimates, not confirmation of availability. Cisco PSIRT reports no known malicious use of the vulnerabilities.\n\n✅ *Required action*\n1. Review the Cisco advisory and confirm shield applicability for the affected standalone NX-OS release with Cisco’s product-specific guidance.\n2. Apply a supported fixed release when available; use the vendor-provided temporary protection where applicable and verify its status.\n\n🔗 *Sources*\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+            "website": "Title: Cisco adds NX-OS Live Protect mitigation for previously disclosed NGINX vulnerabilities\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 8.1 (CVSS 3.1, Cisco)\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-123007, CVE-2026-123634, CVE-2026-123633, CVE-2026-121810, CVE-2026-113425\n\nOverview: Cisco revised its November NGINX advisory (v1.13) on 21 December to confirm availability of a Live Protect shield for Cisco NX-OS. Fixed software remains branch dependent; planned release dates are estimates, not confirmation of availability. Cisco PSIRT reports no known malicious use of the vulnerabilities.\n\nAffected Technologies: Cisco Nexus 3000/9000 Series Switches in standalone NX-OS mode\n\nMitigation and Immediate Actions:\n1. Review the Cisco advisory and confirm shield applicability for the affected standalone NX-OS release with Cisco’s product-specific guidance.\n2. Apply a supported fixed release when available; use the vendor-provided temporary protection where applicable and verify its status.\n\nReferences:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s"
+          },
+          "translations": {
+            "ar": {
+              "title": "سيسكو تضيف حماية مؤقتة لـ NX-OS لمعالجة ثغرات NGINX المعلنة سابقًا",
+              "type": "تحديث المعالجة",
+              "summary": "حدّثت Cisco نشرتها الخاصة بثغرات NGINX (الإصدار 1.13) في 21 ديسمبر لتأكيد توفر حماية Live Protect لنظام NX-OS. تختلف الإصدارات المعالجة بحسب الفرع، ومواعيد الإصدار المخططة تقديرية وليست تأكيدًا للتوفر. لم ترصد Cisco استغلالًا ضارًا لهذه الثغرات.",
+              "recommended_action": "1. راجع نشرة Cisco وتحقق من انطباق الحماية المؤقتة على الإصدار المتأثر وفق إرشادات الشركة.\n2. ثبّت الإصدار المدعوم المعالج عند توفره، واستخدم الحماية المؤقتة التي توفرها الشركة عند انطباقها وتحقق من حالتها.",
+              "relevant_audience": "الجهات التي تدير محولات Cisco Nexus",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث المعالجة\n\n*المنتج:* محولات Cisco Nexus 3000/9000 بنظام NX-OS المستقل\n*الخطورة:* عالية\n*CVE:* CVE-2026-123007, CVE-2026-123634, CVE-2026-123633, CVE-2026-121810, CVE-2026-113425\n*CVSS:* 8.1 (CVSS 3.1, Cisco)\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 18 نوفمبر 2026\n- تحديث نشرة Cisco 1.13: 21 ديسمبر 2026، 21:31 UTC\n\n🎯 *الجمهور المعني:* الجهات التي تدير محولات Cisco Nexus\n\n📝 *الملخص*\nحدّثت Cisco نشرتها الخاصة بثغرات NGINX (الإصدار 1.13) في 21 ديسمبر لتأكيد توفر حماية Live Protect لنظام NX-OS. تختلف الإصدارات المعالجة بحسب الفرع، ومواعيد الإصدار المخططة تقديرية وليست تأكيدًا للتوفر. لم ترصد Cisco استغلالًا ضارًا لهذه الثغرات.\n\n✅ *الإجراء المطلوب*\n1. راجع نشرة Cisco وتحقق من انطباق الحماية المؤقتة على الإصدار المتأثر وفق إرشادات الشركة.\n2. ثبّت الإصدار المدعوم المعالج عند توفره، واستخدم الحماية المؤقتة التي توفرها الشركة عند انطباقها وتحقق من حالتها.\n\n🔗 *المصادر*\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+                "website": "العنوان: سيسكو تضيف حماية مؤقتة لـ NX-OS لمعالجة ثغرات NGINX المعلنة سابقًا\nمستوى الخطورة: عالية\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 8.1 (CVSS 3.1, Cisco)\nنوع التهديد: تحديث المعالجة\nTLP: CLEAR\nCVE: CVE-2026-123007, CVE-2026-123634, CVE-2026-123633, CVE-2026-121810, CVE-2026-113425\n\nنظرة عامة: حدّثت Cisco نشرتها الخاصة بثغرات NGINX (الإصدار 1.13) في 21 ديسمبر لتأكيد توفر حماية Live Protect لنظام NX-OS. تختلف الإصدارات المعالجة بحسب الفرع، ومواعيد الإصدار المخططة تقديرية وليست تأكيدًا للتوفر. لم ترصد Cisco استغلالًا ضارًا لهذه الثغرات.\n\nالتقنيات المتأثرة: محولات Cisco Nexus 3000/9000 بنظام NX-OS المستقل\n\nإجراءات التخفيف والإجراءات الفورية:\n1. راجع نشرة Cisco وتحقق من انطباق الحماية المؤقتة على الإصدار المتأثر وفق إرشادات الشركة.\n2. ثبّت الإصدار المدعوم المعالج عند توفره، واستخدم الحماية المؤقتة التي توفرها الشركة عند انطباقها وتحقق من حالتها.\n\nالمراجع:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s"
+              }
+            }
+          }
         }
       ],
       "vendors": [
