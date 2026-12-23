@@ -16,12 +16,317 @@
     }
   },
   "counts": {
-    "records": 1978,
-    "vulnerability": 523,
-    "news": 1455,
+    "records": 1981,
+    "vulnerability": 524,
+    "news": 1457,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "cve-2026-155101",
+      "type": "vulnerability",
+      "title": "MongoDB Ops Manager critical account takeover flaw has no verified fixed release",
+      "product": "MongoDB Ops Manager",
+      "cves": [
+        "CVE-2026-155101"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-23T17:57:52.784Z",
+      "updated_at": "2026-12-23T17:57:52.784Z",
+      "display_identity": {
+        "product": "MongoDB Ops Manager",
+        "company": {
+          "name": "MongoDB",
+          "domain": "mongodb.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-155101-mongodb-ops-manager-2026-12-22",
+          "type": "Vulnerability Alert",
+          "title": "MongoDB Ops Manager critical account takeover flaw has no verified fixed release",
+          "product": "MongoDB Ops Manager",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-155101"
+          ],
+          "reported_at": "2026-12-23T17:57:52.784Z",
+          "source_date": "2026-12-22",
+          "source_published_at": "2026-12-22T17:50:29.757Z",
+          "sources": [
+            "https://www.mongodb.com/resources/products/alerts",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155101",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json"
+          ],
+          "summary": "MongoDB disclosed a Critical password-reset vulnerability allowing account takeover without authentication where self-registration is enabled (the default). The impact can include administrative control of Ops Manager, unauthorized access or alteration of managed data, and loss of account access. The CNA rates it 9.3 (CVSS 4.0) and 9.8 (CVSS 3.1). Both 8.0.29 and 9.0.3 are explicitly listed as affected; a fixed release is not verified. CISA enrichment on 22 December lists exploitation as none; no working public exploit or real-world exploitation was verified.",
+          "recommended_action": "Restrict Ops Manager administration to trusted networks; disable self-registration if operationally feasible, as a risk-reduction step based on the documented precondition. Confirm a specifically repaired build with MongoDB before upgrading; do not assume 8.0.29 or 9.0.3 is fixed. Review unexpected account creation, password resets and privileged account changes; investigate suspected compromise, revoke affected sessions and rotate credentials from a clean system. Verify the effective running configuration and monitor the vendor advisory.",
+          "relevant_audience": "Self-managed MongoDB Ops Manager operators and database/security administrators",
+          "display_identity": {
+            "product": "MongoDB Ops Manager",
+            "company": {
+              "name": "MongoDB",
+              "domain": "mongodb.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Ops Manager 8.0.0 through 8.0.29 and 9.0.0 through 9.0.3 inclusive; self-registration enabled."
+          ],
+          "timeline": [
+            "Vendor/CNA disclosure: 2026-12-22T17:50:29.757Z",
+            "First verified: 2026-12-23T17:57:52.784Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* MongoDB Ops Manager\n*Severity:* Critical\n*CVSS:* 9.3 (v4.0)\n*CVE:* CVE-2026-155101\n*Affected technologies:* Ops Manager 8.0.0 through 8.0.29 and 9.0.0 through 9.0.3 inclusive; self-registration enabled.\n\n📅 *Timeline*\nVendor/CNA disclosure: 2026-12-22T17:50:29.757Z\nFirst verified: 2026-12-23T17:57:52.784Z\n\n🎯 *Relevant audience:* Self-managed MongoDB Ops Manager operators and database/security administrators\n\n📝 *Summary*\nMongoDB disclosed a Critical password-reset vulnerability allowing account takeover without authentication where self-registration is enabled (the default). The impact can include administrative control of Ops Manager, unauthorized access or alteration of managed data, and loss of account access. The CNA rates it 9.3 (CVSS 4.0) and 9.8 (CVSS 3.1). Both 8.0.29 and 9.0.3 are explicitly listed as affected; a fixed release is not verified. CISA enrichment on 22 December lists exploitation as none; no working public exploit or real-world exploitation was verified.\n\n✅ *Required action*\nRestrict Ops Manager administration to trusted networks; disable self-registration if operationally feasible, as a risk-reduction step based on the documented precondition. Confirm a specifically repaired build with MongoDB before upgrading; do not assume 8.0.29 or 9.0.3 is fixed. Review unexpected account creation, password resets and privileged account changes; investigate suspected compromise, revoke affected sessions and rotate credentials from a clean system. Verify the effective running configuration and monitor the vendor advisory.\n\n🔗 *Sources*\nhttps://www.mongodb.com/resources/products/alerts\nhttps://www.cve.org/CVERecord?id=CVE-2026-155101\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json",
+            "website": "Title: MongoDB Ops Manager critical account takeover flaw has no verified fixed release\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3 (v4.0)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-155101\n\nOverview: MongoDB disclosed a Critical password-reset vulnerability allowing account takeover without authentication where self-registration is enabled (the default). The impact can include administrative control of Ops Manager, unauthorized access or alteration of managed data, and loss of account access. The CNA rates it 9.3 (CVSS 4.0) and 9.8 (CVSS 3.1). Both 8.0.29 and 9.0.3 are explicitly listed as affected; a fixed release is not verified. CISA enrichment on 22 December lists exploitation as none; no working public exploit or real-world exploitation was verified.\n\nAffected Technologies: Ops Manager 8.0.0 through 8.0.29 and 9.0.0 through 9.0.3 inclusive; self-registration enabled.\n\nTimeline:\nVendor/CNA disclosure: 2026-12-22T17:50:29.757Z\nFirst verified: 2026-12-23T17:57:52.784Z\n\nMitigation and Immediate Actions:\nRestrict Ops Manager administration to trusted networks; disable self-registration if operationally feasible, as a risk-reduction step based on the documented precondition. Confirm a specifically repaired build with MongoDB before upgrading; do not assume 8.0.29 or 9.0.3 is fixed. Review unexpected account creation, password resets and privileged account changes; investigate suspected compromise, revoke affected sessions and rotate credentials from a clean system. Verify the effective running configuration and monitor the vendor advisory.\n\nReferences:\nhttps://www.mongodb.com/resources/products/alerts\nhttps://www.cve.org/CVERecord?id=CVE-2026-155101\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة حرجة للاستيلاء على الحسابات في MongoDB Ops Manager دون إصدار مصحح مؤكد",
+              "type": "تنبيه ثغرة",
+              "product": "MongoDB Ops Manager",
+              "summary": "كشفت MongoDB عن ثغرة حرجة في إعادة تعيين كلمة المرور تسمح بالاستيلاء على الحساب دون مصادقة عند تمكين التسجيل الذاتي (الوضع الافتراضي). قد يشمل الأثر السيطرة الإدارية على Ops Manager والوصول غير المصرح به إلى البيانات المُدارة أو تعديلها وفقدان الوصول للحساب. التقييم 9.3 وفق CVSS 4.0 و9.8 وفق CVSS 3.1. الإصداران 8.0.29 و9.0.3 مدرجان ضمن المتأثرة ولم يتم التحقق من إصدار مصحح. تشير بيانات CISA في 22 ديسمبر إلى عدم وجود استغلال معروف، ولم يتم التحقق من استغلال علني عامل أو استغلال فعلي.",
+              "recommended_action": "قيّد إدارة Ops Manager بالشبكات الموثوقة، وعطّل التسجيل الذاتي إن أمكن تشغيلياً كتدبير لتقليل المخاطر استناداً إلى شرط الاستغلال الموثق. تحقق من MongoDB من الإصدار المصحح قبل التحديث، ولا تفترض أن 8.0.29 أو 9.0.3 مصحح. راجع إنشاء الحسابات وإعادة تعيين كلمات المرور والتغييرات غير المعتادة للحسابات ذات الصلاحيات العالية. حقق في أي اختراق مشتبه به وألغ الجلسات المتأثرة وغيّر بيانات الاعتماد من نظام سليم. تحقق من الإعدادات الفعلية وتابع إرشادات الشركة.",
+              "relevant_audience": "مشغلو MongoDB Ops Manager ذاتياً ومسؤولو قواعد البيانات والأمن",
+              "formats": {
+                "chat": "*تنبيه متأخر* — سبب عدم الرصد سابقاً غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* MongoDB Ops Manager\n*الخطورة:* حرجة\n*CVSS:* 9.3 (v4.0)\n*CVE:* CVE-2026-155101\n*التقنيات المتأثرة:* Ops Manager من 8.0.0 إلى 8.0.29 ومن 9.0.0 إلى 9.0.3 شاملاً، مع تمكين التسجيل الذاتي.\n\n📅 *التسلسل الزمني*\nإفصاح الشركة: 2026-12-22T17:50:29.757Z\nأول تحقق: 2026-12-23T17:57:52.784Z\n\n🎯 *الجمهور المعني:* مشغلو MongoDB Ops Manager ذاتياً ومسؤولو قواعد البيانات والأمن\n\n📝 *الملخص*\nكشفت MongoDB عن ثغرة حرجة في إعادة تعيين كلمة المرور تسمح بالاستيلاء على الحساب دون مصادقة عند تمكين التسجيل الذاتي (الوضع الافتراضي). قد يشمل الأثر السيطرة الإدارية على Ops Manager والوصول غير المصرح به إلى البيانات المُدارة أو تعديلها وفقدان الوصول للحساب. التقييم 9.3 وفق CVSS 4.0 و9.8 وفق CVSS 3.1. الإصداران 8.0.29 و9.0.3 مدرجان ضمن المتأثرة ولم يتم التحقق من إصدار مصحح. تشير بيانات CISA في 22 ديسمبر إلى عدم وجود استغلال معروف، ولم يتم التحقق من استغلال علني عامل أو استغلال فعلي.\n\n✅ *الإجراء المطلوب*\nقيّد إدارة Ops Manager بالشبكات الموثوقة، وعطّل التسجيل الذاتي إن أمكن تشغيلياً كتدبير لتقليل المخاطر استناداً إلى شرط الاستغلال الموثق. تحقق من MongoDB من الإصدار المصحح قبل التحديث، ولا تفترض أن 8.0.29 أو 9.0.3 مصحح. راجع إنشاء الحسابات وإعادة تعيين كلمات المرور والتغييرات غير المعتادة للحسابات ذات الصلاحيات العالية. حقق في أي اختراق مشتبه به وألغ الجلسات المتأثرة وغيّر بيانات الاعتماد من نظام سليم. تحقق من الإعدادات الفعلية وتابع إرشادات الشركة.\n\n🔗 *المصادر*\nhttps://www.mongodb.com/resources/products/alerts\nhttps://www.cve.org/CVERecord?id=CVE-2026-155101\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json",
+                "website": "العنوان: ثغرة حرجة للاستيلاء على الحسابات في MongoDB Ops Manager دون إصدار مصحح مؤكد\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3 (v4.0)\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-155101\n\nنظرة عامة: كشفت MongoDB عن ثغرة حرجة في إعادة تعيين كلمة المرور تسمح بالاستيلاء على الحساب دون مصادقة عند تمكين التسجيل الذاتي (الوضع الافتراضي). قد يشمل الأثر السيطرة الإدارية على Ops Manager والوصول غير المصرح به إلى البيانات المُدارة أو تعديلها وفقدان الوصول للحساب. التقييم 9.3 وفق CVSS 4.0 و9.8 وفق CVSS 3.1. الإصداران 8.0.29 و9.0.3 مدرجان ضمن المتأثرة ولم يتم التحقق من إصدار مصحح. تشير بيانات CISA في 22 ديسمبر إلى عدم وجود استغلال معروف، ولم يتم التحقق من استغلال علني عامل أو استغلال فعلي.\n\nالتقنيات المتأثرة: Ops Manager من 8.0.0 إلى 8.0.29 ومن 9.0.0 إلى 9.0.3 شاملاً، مع تمكين التسجيل الذاتي.\n\nالتسلسل الزمني:\nإفصاح الشركة: 2026-12-22T17:50:29.757Z\nأول تحقق: 2026-12-23T17:57:52.784Z\n\nإجراءات التخفيف والإجراءات الفورية:\nقيّد إدارة Ops Manager بالشبكات الموثوقة، وعطّل التسجيل الذاتي إن أمكن تشغيلياً كتدبير لتقليل المخاطر استناداً إلى شرط الاستغلال الموثق. تحقق من MongoDB من الإصدار المصحح قبل التحديث، ولا تفترض أن 8.0.29 أو 9.0.3 مصحح. راجع إنشاء الحسابات وإعادة تعيين كلمات المرور والتغييرات غير المعتادة للحسابات ذات الصلاحيات العالية. حقق في أي اختراق مشتبه به وألغ الجلسات المتأثرة وغيّر بيانات الاعتماد من نظام سليم. تحقق من الإعدادات الفعلية وتابع إرشادات الشركة.\n\nالمراجع:\nhttps://www.mongodb.com/resources/products/alerts\nhttps://www.cve.org/CVERecord?id=CVE-2026-155101\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json"
+              },
+              "evidence": {
+                "typical_exposure_evidence": "تصف الشركة الوصول الشبكي إلى تطبيق الإدارة والتسجيل الذاتي الافتراضي؛ لم يثبت النشر المعتاد على الإنترنت، ويجب التحقق من التعرض الفعلي.",
+                "configuration_required_evidence": "التسجيل الذاتي شرط للاستغلال وهو ممكّن افتراضياً."
+              }
+            }
+          },
+          "delayed_alert": true,
+          "cvss": 9.3,
+          "cvss_version": "4.0",
+          "assessment": {
+            "vendor": "MongoDB",
+            "product": "MongoDB Ops Manager",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "CISA ADP lists exploitation none on 22 December; no confirmed exploitation in reviewed sources.",
+            "configuration_required": "no",
+            "configuration_required_evidence": "Self-registration must be enabled, which is the default according to the CNA.",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.mongodb.com/resources/products/alerts",
+                "https://www.cve.org/CVERecord?id=CVE-2026-155101"
+              ],
+              "notes": "The vendor describes network access to the management application and default self-registration; typical internet placement is not established by the reviewed official documentation. Actual exposure must be checked.",
+              "reviewed_at": "2026-12-23T17:57:52.784Z"
+            },
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "No verified working public PoC from reviewed primary sources.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No independently quantified trend.",
+            "social_trend_checked_at": null
+          },
+          "affected_versions": [
+            "8.0.0–8.0.29",
+            "9.0.0–9.0.3"
+          ],
+          "fixed_versions": []
+        }
+      ],
+      "vendor": "MongoDB",
+      "assessment": {
+        "vendor": "MongoDB",
+        "product": "MongoDB Ops Manager",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "CISA ADP lists exploitation none on 22 December; no confirmed exploitation in reviewed sources.",
+        "configuration_required": "no",
+        "configuration_required_evidence": "Self-registration must be enabled, which is the default according to the CNA.",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.mongodb.com/resources/products/alerts",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155101"
+          ],
+          "notes": "The vendor describes network access to the management application and default self-registration; typical internet placement is not established by the reviewed official documentation. Actual exposure must be checked.",
+          "reviewed_at": "2026-12-23T17:57:52.784Z"
+        },
+        "public_exploit_status": "unknown",
+        "public_exploit_evidence": "No verified working public PoC from reviewed primary sources.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No independently quantified trend.",
+        "social_trend_checked_at": null
+      },
+      "typical_exposure": "unknown",
+      "exposure_detail": "unknown",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://www.mongodb.com/resources/products/alerts",
+          "https://www.cve.org/CVERecord?id=CVE-2026-155101"
+        ],
+        "notes": "The vendor describes network access to the management application and default self-registration; typical internet placement is not established by the reviewed official documentation. Actual exposure must be checked.",
+        "reviewed_at": "2026-12-23T17:57:52.784Z"
+      }
+    },
+    {
+      "id": "news-live-wa-extractor-wa-sync-apac-2026-12-17",
+      "type": "news",
+      "title": "Acronis identifies active WhatsApp business account-theft campaign",
+      "product": "WhatsApp Business accounts and Windows endpoints",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T17:57:52.784Z",
+      "updated_at": "2026-12-23T17:57:52.784Z",
+      "display_identity": {
+        "product": "WhatsApp Business accounts and Windows endpoints",
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-wa-extractor-wa-sync-apac-2026-12-17",
+          "type": "Cyber News – Malware Campaign",
+          "title": "Acronis identifies active WhatsApp business account-theft campaign",
+          "product": "WhatsApp Business accounts and Windows endpoints",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-23T17:57:52.784Z",
+          "source_date": "2026-12-17",
+          "sources": [
+            "https://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/"
+          ],
+          "summary": "Acronis TRU documented an ongoing campaign targeting small and medium businesses in Asia-Pacific, particularly Southeast Asia. The operation uses malicious attachments masquerading as business documents and misuse of legitimate remote-management software to deploy WA Extractor and WA Sync. Operators steal WhatsApp Web sessions, browser cookies and stored passwords, enabling account takeover and fraud against contacts. No software vulnerability is reported in this infection path. No named group attribution or confirmed total of affected organizations was published.",
+          "recommended_action": "Inventory authorized remote-management agents and their legitimate server connections. Restrict unapproved management traffic and block executable attachments masquerading as documents. Isolate affected endpoints and remove unauthorized agents and persistence before revoking linked WhatsApp devices, invalidating web sessions and rotating exposed passwords from clean devices. Notify affected customers and suppliers of suspicious messages or invoices; investigate associated account activity.",
+          "relevant_audience": "Businesses using WhatsApp for customer communications; endpoint security and incident response teams",
+          "display_identity": {
+            "product": "WhatsApp Business accounts and Windows endpoints",
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Windows endpoints, WhatsApp Web, browser-stored secrets and legitimate remote-management tools misused by the attackers."
+          ],
+          "timeline": [
+            "Activity reported since early 2026",
+            "Acronis original report: 2026-12-17",
+            "First verified: 2026-12-23T17:57:52.784Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Malware Campaign\n\n*Product:* WhatsApp Business accounts and Windows endpoints\n*Severity:* Not rated\n\n📅 *Timeline*\nActivity reported since early 2026\nAcronis original report: 2026-12-17\nFirst verified: 2026-12-23T17:57:52.784Z\n\n🎯 *Relevant audience:* Businesses using WhatsApp for customer communications; endpoint security and incident response teams\n\n📝 *Summary*\nAcronis TRU documented an ongoing campaign targeting small and medium businesses in Asia-Pacific, particularly Southeast Asia. The operation uses malicious attachments masquerading as business documents and misuse of legitimate remote-management software to deploy WA Extractor and WA Sync. Operators steal WhatsApp Web sessions, browser cookies and stored passwords, enabling account takeover and fraud against contacts. No software vulnerability is reported in this infection path. No named group attribution or confirmed total of affected organizations was published.\n\n✅ *Required action*\nInventory authorized remote-management agents and their legitimate server connections. Restrict unapproved management traffic and block executable attachments masquerading as documents. Isolate affected endpoints and remove unauthorized agents and persistence before revoking linked WhatsApp devices, invalidating web sessions and rotating exposed passwords from clean devices. Notify affected customers and suppliers of suspicious messages or invoices; investigate associated account activity.\n\n🔗 *Sources*\nhttps://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/",
+            "website": "Title: Acronis identifies active WhatsApp business account-theft campaign\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Malware Campaign\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Acronis TRU documented an ongoing campaign targeting small and medium businesses in Asia-Pacific, particularly Southeast Asia. The operation uses malicious attachments masquerading as business documents and misuse of legitimate remote-management software to deploy WA Extractor and WA Sync. Operators steal WhatsApp Web sessions, browser cookies and stored passwords, enabling account takeover and fraud against contacts. No software vulnerability is reported in this infection path. No named group attribution or confirmed total of affected organizations was published.\n\nAffected Technologies: Windows endpoints, WhatsApp Web, browser-stored secrets and legitimate remote-management tools misused by the attackers.\n\nTimeline:\nActivity reported since early 2026\nAcronis original report: 2026-12-17\nFirst verified: 2026-12-23T17:57:52.784Z\n\nMitigation and Immediate Actions:\nInventory authorized remote-management agents and their legitimate server connections. Restrict unapproved management traffic and block executable attachments masquerading as documents. Isolate affected endpoints and remove unauthorized agents and persistence before revoking linked WhatsApp devices, invalidating web sessions and rotating exposed passwords from clean devices. Notify affected customers and suppliers of suspicious messages or invoices; investigate associated account activity.\n\nReferences:\nhttps://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Acronis ترصد حملة مستمرة لسرقة حسابات واتساب للأعمال",
+              "type": "خبر سيبراني: حملة برمجيات خبيثة",
+              "product": "حسابات واتساب للأعمال وأجهزة Windows",
+              "summary": "وثقت وحدة أبحاث التهديدات في Acronis حملة مستمرة تستهدف المؤسسات الصغيرة والمتوسطة في آسيا والمحيط الهادئ، خصوصاً جنوب شرق آسيا. تستخدم الحملة مرفقات خبيثة متنكرة في صورة مستندات تجارية وإساءة استخدام برامج الإدارة عن بعد المشروعة لنشر WA Extractor وWA Sync. تُسرق جلسات واتساب ويب وملفات تعريف الارتباط وكلمات المرور المخزنة بما يتيح الاستيلاء على الحسابات والاحتيال على جهات الاتصال. لم يُبلّغ عن استغلال ثغرة برمجية في مسار العدوى هذا، ولم تُحدد مجموعة مسؤولة بالاسم أو حصيلة مؤكدة للمؤسسات المتأثرة.",
+              "recommended_action": "احصر برامج الإدارة عن بعد المصرح بها واتصالاتها بالخوادم المشروعة. قيّد حركة الإدارة غير المصرح بها واحظر المرفقات التنفيذية المتنكرة كمستندات. اعزل الأجهزة المصابة وأزل برامج الإدارة غير المصرح بها وآليات البقاء قبل إلغاء الأجهزة المرتبطة بواتساب وإنهاء جلسات الويب وتغيير كلمات المرور المعرضة من أجهزة سليمة. أخطر العملاء والموردين المتأثرين بالرسائل أو الفواتير المشبوهة وحقق في نشاط الحسابات.",
+              "relevant_audience": "المؤسسات التي تستخدم واتساب للتواصل مع العملاء وفرق أمن الأجهزة والاستجابة للحوادث",
+              "formats": {
+                "chat": "*تنبيه متأخر* — سبب عدم الرصد سابقاً غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حملة برمجيات خبيثة\n\n*المنتج:* حسابات واتساب للأعمال وأجهزة Windows\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\nنشاط منذ بداية 2026 وفق الباحثين\nتقرير Acronis الأصلي: 2026-12-17\nأول تحقق: 2026-12-23T17:57:52.784Z\n\n🎯 *الجمهور المعني:* المؤسسات التي تستخدم واتساب للتواصل مع العملاء وفرق أمن الأجهزة والاستجابة للحوادث\n\n📝 *الملخص*\nوثقت وحدة أبحاث التهديدات في Acronis حملة مستمرة تستهدف المؤسسات الصغيرة والمتوسطة في آسيا والمحيط الهادئ، خصوصاً جنوب شرق آسيا. تستخدم الحملة مرفقات خبيثة متنكرة في صورة مستندات تجارية وإساءة استخدام برامج الإدارة عن بعد المشروعة لنشر WA Extractor وWA Sync. تُسرق جلسات واتساب ويب وملفات تعريف الارتباط وكلمات المرور المخزنة بما يتيح الاستيلاء على الحسابات والاحتيال على جهات الاتصال. لم يُبلّغ عن استغلال ثغرة برمجية في مسار العدوى هذا، ولم تُحدد مجموعة مسؤولة بالاسم أو حصيلة مؤكدة للمؤسسات المتأثرة.\n\n✅ *الإجراء المطلوب*\nاحصر برامج الإدارة عن بعد المصرح بها واتصالاتها بالخوادم المشروعة. قيّد حركة الإدارة غير المصرح بها واحظر المرفقات التنفيذية المتنكرة كمستندات. اعزل الأجهزة المصابة وأزل برامج الإدارة غير المصرح بها وآليات البقاء قبل إلغاء الأجهزة المرتبطة بواتساب وإنهاء جلسات الويب وتغيير كلمات المرور المعرضة من أجهزة سليمة. أخطر العملاء والموردين المتأثرين بالرسائل أو الفواتير المشبوهة وحقق في نشاط الحسابات.\n\n🔗 *المصادر*\nhttps://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/",
+                "website": "العنوان: Acronis ترصد حملة مستمرة لسرقة حسابات واتساب للأعمال\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حملة برمجيات خبيثة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: وثقت وحدة أبحاث التهديدات في Acronis حملة مستمرة تستهدف المؤسسات الصغيرة والمتوسطة في آسيا والمحيط الهادئ، خصوصاً جنوب شرق آسيا. تستخدم الحملة مرفقات خبيثة متنكرة في صورة مستندات تجارية وإساءة استخدام برامج الإدارة عن بعد المشروعة لنشر WA Extractor وWA Sync. تُسرق جلسات واتساب ويب وملفات تعريف الارتباط وكلمات المرور المخزنة بما يتيح الاستيلاء على الحسابات والاحتيال على جهات الاتصال. لم يُبلّغ عن استغلال ثغرة برمجية في مسار العدوى هذا، ولم تُحدد مجموعة مسؤولة بالاسم أو حصيلة مؤكدة للمؤسسات المتأثرة.\n\nالتقنيات المتأثرة: أجهزة Windows وواتساب ويب والأسرار المخزنة في المتصفح وأدوات الإدارة عن بعد المشروعة التي أُسيء استخدامها.\n\nالتسلسل الزمني:\nنشاط منذ بداية 2026 وفق الباحثين\nتقرير Acronis الأصلي: 2026-12-17\nأول تحقق: 2026-12-23T17:57:52.784Z\n\nإجراءات التخفيف والإجراءات الفورية:\nاحصر برامج الإدارة عن بعد المصرح بها واتصالاتها بالخوادم المشروعة. قيّد حركة الإدارة غير المصرح بها واحظر المرفقات التنفيذية المتنكرة كمستندات. اعزل الأجهزة المصابة وأزل برامج الإدارة غير المصرح بها وآليات البقاء قبل إلغاء الأجهزة المرتبطة بواتساب وإنهاء جلسات الويب وتغيير كلمات المرور المعرضة من أجهزة سليمة. أخطر العملاء والموردين المتأثرين بالرسائل أو الفواتير المشبوهة وحقق في نشاط الحسابات.\n\nالمراجع:\nhttps://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "impacted_sectors": [],
+          "targeting": {
+            "status": "reported",
+            "sectors": [],
+            "sources": [
+              "https://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/"
+            ],
+            "checked_at": "2026-12-23T17:58:17.798Z",
+            "reason": "Acronis expressly reports small and medium businesses in APAC, especially Southeast Asia; no specific industry sector established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-bank-of-maharashtra-cyber-incident-2026-12-19",
+      "type": "news",
+      "title": "Bank of Maharashtra reports cyber incident amid investigation into suspected fraudulent transfers",
+      "product": "Bank of Maharashtra banking systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T17:57:52.784Z",
+      "updated_at": "2026-12-23T17:57:52.784Z",
+      "display_identity": {
+        "product": "Bank of Maharashtra banking systems",
+        "affected_organizations": [
+          {
+            "name": "Bank of Maharashtra",
+            "domain": "bankofmaharashtra.bank.in"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-bank-of-maharashtra-cyber-incident-2026-12-19",
+          "type": "Cyber News – Cyber Incident",
+          "title": "Bank of Maharashtra reports cyber incident amid investigation into suspected fraudulent transfers",
+          "product": "Bank of Maharashtra banking systems",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-23T17:57:52.784Z",
+          "source_date": "2026-12-19",
+          "sources": [
+            "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/f3d0dcea-3afc-47e8-ba0f-4c74c6c3cb78.pdf#page=1",
+            "https://www.financialexpress.com/india-news/1113-transactions-57-accounts-how-rs-92-5-cr-was-siphoned-off-from-bank-of-maharashtra/4415359/",
+            "https://www.moneycontrol.com/news/business/banks/bank-of-maharashtra-reports-cybersecurity-incident-says-no-major-impact-on-operations-expected-14107597.html"
+          ],
+          "summary": "The Indian public-sector bank confirmed a cybersecurity incident in a 19 December stock-exchange disclosure. Its initial assessment did not anticipate material disruption to operations or continuity. Indian reporting citing Pune police describes suspected fraudulent transfers involving corporate customer accounts and a police investigation. The bank has not publicly confirmed the reported loss amount, specific affected system, customer-data exposure or attack mechanism. The independently reported financial impact is not a confirmed bank loss figure.",
+          "recommended_action": "Financial institutions should review anomalous corporate payment activity, privileged access and authentication events; investigate unauthorized transfers immediately and preserve transaction and security logs. Affected customers should use verified bank channels to report suspicious activity. Monitor official bank and regulatory updates rather than assuming the reported attack vector.",
+          "relevant_audience": "Financial institutions, payment security teams and affected corporate account holders",
+          "display_identity": {
+            "product": "Bank of Maharashtra banking systems",
+            "affected_organizations": [
+              {
+                "name": "Bank of Maharashtra",
+                "domain": "bankofmaharashtra.bank.in"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Banking systems and corporate payment accounts; exact compromised component is unconfirmed."
+          ],
+          "timeline": [
+            "Bank disclosure: 2026-12-19",
+            "Police investigation reported: 2026-12-20",
+            "First verified: 2026-12-23T17:57:52.784Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident\n\n*Product:* Bank of Maharashtra banking systems\n*Severity:* Not rated\n\n📅 *Timeline*\nBank disclosure: 2026-12-19\nPolice investigation reported: 2026-12-20\nFirst verified: 2026-12-23T17:57:52.784Z\n\n🎯 *Relevant audience:* Financial institutions, payment security teams and affected corporate account holders\n\n📝 *Summary*\nThe Indian public-sector bank confirmed a cybersecurity incident in a 19 December stock-exchange disclosure. Its initial assessment did not anticipate material disruption to operations or continuity. Indian reporting citing Pune police describes suspected fraudulent transfers involving corporate customer accounts and a police investigation. The bank has not publicly confirmed the reported loss amount, specific affected system, customer-data exposure or attack mechanism. The independently reported financial impact is not a confirmed bank loss figure.\n\n✅ *Required action*\nFinancial institutions should review anomalous corporate payment activity, privileged access and authentication events; investigate unauthorized transfers immediately and preserve transaction and security logs. Affected customers should use verified bank channels to report suspicious activity. Monitor official bank and regulatory updates rather than assuming the reported attack vector.\n\n🔗 *Sources*\nhttps://bankofmaharashtra.bank.in/writereaddata/documentlibrary/f3d0dcea-3afc-47e8-ba0f-4c74c6c3cb78.pdf#page=1\nhttps://www.financialexpress.com/india-news/1113-transactions-57-accounts-how-rs-92-5-cr-was-siphoned-off-from-bank-of-maharashtra/4415359/\nhttps://www.moneycontrol.com/news/business/banks/bank-of-maharashtra-reports-cybersecurity-incident-says-no-major-impact-on-operations-expected-14107597.html",
+            "website": "Title: Bank of Maharashtra reports cyber incident amid investigation into suspected fraudulent transfers\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: The Indian public-sector bank confirmed a cybersecurity incident in a 19 December stock-exchange disclosure. Its initial assessment did not anticipate material disruption to operations or continuity. Indian reporting citing Pune police describes suspected fraudulent transfers involving corporate customer accounts and a police investigation. The bank has not publicly confirmed the reported loss amount, specific affected system, customer-data exposure or attack mechanism. The independently reported financial impact is not a confirmed bank loss figure.\n\nAffected Technologies: Banking systems and corporate payment accounts; exact compromised component is unconfirmed.\n\nTimeline:\nBank disclosure: 2026-12-19\nPolice investigation reported: 2026-12-20\nFirst verified: 2026-12-23T17:57:52.784Z\n\nImpacted Sectors: Financial Services\n\nMitigation and Immediate Actions:\nFinancial institutions should review anomalous corporate payment activity, privileged access and authentication events; investigate unauthorized transfers immediately and preserve transaction and security logs. Affected customers should use verified bank channels to report suspicious activity. Monitor official bank and regulatory updates rather than assuming the reported attack vector.\n\nReferences:\nhttps://bankofmaharashtra.bank.in/writereaddata/documentlibrary/f3d0dcea-3afc-47e8-ba0f-4c74c6c3cb78.pdf#page=1\nhttps://www.financialexpress.com/india-news/1113-transactions-57-accounts-how-rs-92-5-cr-was-siphoned-off-from-bank-of-maharashtra/4415359/\nhttps://www.moneycontrol.com/news/business/banks/bank-of-maharashtra-reports-cybersecurity-incident-says-no-major-impact-on-operations-expected-14107597.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "بنك ماهاراشترا يفصح عن حادث سيبراني وسط تحقيق في تحويلات مالية مشتبه بها",
+              "type": "خبر سيبراني: حادث سيبراني",
+              "product": "أنظمة بنك ماهاراشترا المصرفية",
+              "summary": "أكد البنك الهندي الحكومي وقوع حادث سيبراني في إفصاح للبورصة بتاريخ 19 ديسمبر. لم تتوقع تقييماته الأولية تأثيراً جوهرياً في العمليات أو استمرارية الأعمال. وتشير تقارير هندية نقلاً عن شرطة بونه إلى تحويلات مالية احتيالية مشتبه بها تشمل حسابات عملاء من المؤسسات وتحقيق للشرطة. لم يؤكد البنك علناً مبلغ الخسائر المبلغ عنه أو النظام المتأثر تحديداً أو تعرض بيانات العملاء أو آلية الهجوم. لا يمثل الأثر المالي الوارد في التقارير مبلغ خسارة مؤكداً من البنك.",
+              "recommended_action": "على المؤسسات المالية مراجعة نشاط المدفوعات التجارية غير المعتاد وأحداث المصادقة والوصول ذي الصلاحيات العالية، والتحقيق فوراً في التحويلات غير المصرح بها وحفظ سجلات المعاملات والأمن. على العملاء المتأثرين الإبلاغ عن الأنشطة المشبوهة عبر القنوات الرسمية للبنك. تابع تحديثات البنك والجهات الرقابية ولا تفترض صحة آلية الهجوم المتداولة.",
+              "relevant_audience": "المؤسسات المالية وفرق أمن المدفوعات وأصحاب الحسابات التجارية المتأثرة",
+              "formats": {
+                "chat": "*تنبيه متأخر* — سبب عدم الرصد سابقاً غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حادث سيبراني\n\n*المنتج:* أنظمة بنك ماهاراشترا المصرفية\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\nإفصاح البنك: 2026-12-19\nنشر تقارير عن تحقيق الشرطة: 2026-12-20\nأول تحقق: 2026-12-23T17:57:52.784Z\n\n🎯 *الجمهور المعني:* المؤسسات المالية وفرق أمن المدفوعات وأصحاب الحسابات التجارية المتأثرة\n\n📝 *الملخص*\nأكد البنك الهندي الحكومي وقوع حادث سيبراني في إفصاح للبورصة بتاريخ 19 ديسمبر. لم تتوقع تقييماته الأولية تأثيراً جوهرياً في العمليات أو استمرارية الأعمال. وتشير تقارير هندية نقلاً عن شرطة بونه إلى تحويلات مالية احتيالية مشتبه بها تشمل حسابات عملاء من المؤسسات وتحقيق للشرطة. لم يؤكد البنك علناً مبلغ الخسائر المبلغ عنه أو النظام المتأثر تحديداً أو تعرض بيانات العملاء أو آلية الهجوم. لا يمثل الأثر المالي الوارد في التقارير مبلغ خسارة مؤكداً من البنك.\n\n✅ *الإجراء المطلوب*\nعلى المؤسسات المالية مراجعة نشاط المدفوعات التجارية غير المعتاد وأحداث المصادقة والوصول ذي الصلاحيات العالية، والتحقيق فوراً في التحويلات غير المصرح بها وحفظ سجلات المعاملات والأمن. على العملاء المتأثرين الإبلاغ عن الأنشطة المشبوهة عبر القنوات الرسمية للبنك. تابع تحديثات البنك والجهات الرقابية ولا تفترض صحة آلية الهجوم المتداولة.\n\n🔗 *المصادر*\nhttps://bankofmaharashtra.bank.in/writereaddata/documentlibrary/f3d0dcea-3afc-47e8-ba0f-4c74c6c3cb78.pdf#page=1\nhttps://www.financialexpress.com/india-news/1113-transactions-57-accounts-how-rs-92-5-cr-was-siphoned-off-from-bank-of-maharashtra/4415359/\nhttps://www.moneycontrol.com/news/business/banks/bank-of-maharashtra-reports-cybersecurity-incident-says-no-major-impact-on-operations-expected-14107597.html",
+                "website": "العنوان: بنك ماهاراشترا يفصح عن حادث سيبراني وسط تحقيق في تحويلات مالية مشتبه بها\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حادث سيبراني\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد البنك الهندي الحكومي وقوع حادث سيبراني في إفصاح للبورصة بتاريخ 19 ديسمبر. لم تتوقع تقييماته الأولية تأثيراً جوهرياً في العمليات أو استمرارية الأعمال. وتشير تقارير هندية نقلاً عن شرطة بونه إلى تحويلات مالية احتيالية مشتبه بها تشمل حسابات عملاء من المؤسسات وتحقيق للشرطة. لم يؤكد البنك علناً مبلغ الخسائر المبلغ عنه أو النظام المتأثر تحديداً أو تعرض بيانات العملاء أو آلية الهجوم. لا يمثل الأثر المالي الوارد في التقارير مبلغ خسارة مؤكداً من البنك.\n\nالتقنيات المتأثرة: الأنظمة المصرفية وحسابات المدفوعات التجارية؛ المكون المخترق تحديداً غير مؤكد.\n\nالتسلسل الزمني:\nإفصاح البنك: 2026-12-19\nنشر تقارير عن تحقيق الشرطة: 2026-12-20\nأول تحقق: 2026-12-23T17:57:52.784Z\n\nالقطاعات المتأثرة: القطاع المالي\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المؤسسات المالية مراجعة نشاط المدفوعات التجارية غير المعتاد وأحداث المصادقة والوصول ذي الصلاحيات العالية، والتحقيق فوراً في التحويلات غير المصرح بها وحفظ سجلات المعاملات والأمن. على العملاء المتأثرين الإبلاغ عن الأنشطة المشبوهة عبر القنوات الرسمية للبنك. تابع تحديثات البنك والجهات الرقابية ولا تفترض صحة آلية الهجوم المتداولة.\n\nالمراجع:\nhttps://bankofmaharashtra.bank.in/writereaddata/documentlibrary/f3d0dcea-3afc-47e8-ba0f-4c74c6c3cb78.pdf#page=1\nhttps://www.financialexpress.com/india-news/1113-transactions-57-accounts-how-rs-92-5-cr-was-siphoned-off-from-bank-of-maharashtra/4415359/\nhttps://www.moneycontrol.com/news/business/banks/bank-of-maharashtra-reports-cybersecurity-incident-says-no-major-impact-on-operations-expected-14107597.html"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "impacted_sectors": [
+            "Financial Services"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/f3d0dcea-3afc-47e8-ba0f-4c74c6c3cb78.pdf#page=1"
+            ],
+            "checked_at": "2026-12-23T17:58:17.798Z",
+            "reason": "No evidence of deliberate broader sector targeting."
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-luxembourg-igss-nemesiis-2026-12-15",
       "type": "news",
