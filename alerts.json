@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-23T00:57:01.638Z",
+    "last_included_at": "2026-12-23T01:56:08.437Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,8 +16,8 @@
     }
   },
   "counts": {
-    "records": 1942,
-    "vulnerability": 513,
+    "records": 1943,
+    "vulnerability": 514,
     "news": 1429,
     "updates": 2116
   },
@@ -1676,14 +1676,13 @@
       "first_reported_at": "2026-12-21T11:57:08.038Z",
       "updated_at": "2026-12-21T11:57:08.038Z",
       "display_identity": {
-        "product": null,
-        "company": null,
         "affected_organizations": [
           {
             "name": "HM Revenue & Customs",
             "domain": "gov.uk"
           }
-        ]
+        ],
+        "product": "HM Revenue & Customs legacy customer contact records"
       },
       "events": [
         {
@@ -1764,14 +1763,13 @@
       "first_reported_at": "2026-12-20T17:57:09.136Z",
       "updated_at": "2026-12-20T17:57:09.136Z",
       "display_identity": {
-        "product": null,
-        "company": null,
         "affected_organizations": [
           {
             "name": "Renfe Viajeros",
             "domain": "renfe.com"
           }
-        ]
+        ],
+        "product": "Renfe Viajeros registered website accounts"
       },
       "events": [
         {
@@ -4024,9 +4022,8 @@
       "first_reported_at": "2026-12-17T16:34:02.635Z",
       "updated_at": "2026-12-17T16:34:02.635Z",
       "display_identity": {
-        "product": null,
-        "company": null,
-        "affected_organizations": []
+        "affected_organizations": [],
+        "product": "Android and iOS"
       },
       "events": [
         {
@@ -55746,14 +55743,13 @@
         }
       ],
       "display_identity": {
-        "product": null,
-        "company": null,
         "affected_organizations": [
           {
             "name": "LaLiga",
             "domain": "laliga.com"
           }
-        ]
+        ],
+        "product": "LaLiga fan-services platform"
       }
     },
     {
@@ -87543,14 +87539,13 @@
       "first_reported_at": "2026-12-16T21:34:18.490Z",
       "updated_at": "2026-12-18T08:34:34.371Z",
       "display_identity": {
-        "product": null,
-        "company": null,
         "affected_organizations": [
           {
             "name": "Redis",
             "domain": "redis.io"
           }
-        ]
+        ],
+        "product": "Redis"
       },
       "events": [
         {
@@ -87856,14 +87851,13 @@
       "first_reported_at": "2026-12-16T22:34:02.722Z",
       "updated_at": "2026-12-16T22:34:02.722Z",
       "display_identity": {
-        "product": null,
-        "company": null,
         "affected_organizations": [
           {
             "name": "Hostelworld",
             "domain": "hostelworld.com"
           }
-        ]
+        ],
+        "product": "Hostelworld"
       },
       "events": [
         {
@@ -87938,14 +87932,13 @@
       "first_reported_at": "2026-12-16T22:34:02.722Z",
       "updated_at": "2026-12-16T22:34:02.722Z",
       "display_identity": {
-        "product": null,
-        "company": null,
         "affected_organizations": [
           {
             "name": "Resy",
             "domain": "resy.com"
           }
-        ]
+        ],
+        "product": "Resy"
       },
       "events": [
         {
@@ -88022,9 +88015,8 @@
       "first_reported_at": "2026-12-16T22:34:02.722Z",
       "updated_at": "2026-12-16T22:34:02.722Z",
       "display_identity": {
-        "product": "RandReaper",
-        "company": null,
-        "affected_organizations": []
+        "affected_organizations": [],
+        "product": "RandReaper"
       },
       "events": [
         {
@@ -88262,14 +88254,13 @@
       "first_reported_at": "2026-12-16T23:34:03.597Z",
       "updated_at": "2026-12-16T23:34:03.597Z",
       "display_identity": {
-        "product": "OMEGA online store",
-        "company": null,
         "affected_organizations": [
           {
             "name": "OMEGA",
             "domain": "omegawatches.com"
           }
-        ]
+        ],
+        "product": "OMEGA online store"
       },
       "events": [
         {
@@ -88345,14 +88336,13 @@
       "first_reported_at": "2026-12-16T23:34:03.597Z",
       "updated_at": "2026-12-16T23:34:03.597Z",
       "display_identity": {
-        "product": "Just Connect",
-        "company": null,
         "affected_organizations": [
           {
             "name": "Corrective Services NSW",
             "domain": "nsw.gov.au"
           }
-        ]
+        ],
+        "product": "Just Connect"
       },
       "events": [
         {
@@ -91257,6 +91247,136 @@
           "assessment": {
             "vendor": "Apple",
             "product": "Apple macOS Golden Gate (OpenSSH)",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-114015",
+      "type": "vulnerability",
+      "title": "Apple fixes high-severity certificate validation flaw across its platforms",
+      "product": "Apple platforms (BoringSSL)",
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "severity": "High (CISA ADP; Apple does not assign a severity)",
+      "first_reported_at": "2026-12-23T01:56:08.437Z",
+      "updated_at": "2026-12-23T01:56:08.437Z",
+      "display_identity": {
+        "product": "Apple platforms (BoringSSL)",
+        "company": {
+          "name": "Apple",
+          "domain": "apple.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Apple",
+      "assessment": {
+        "vendor": "Apple",
+        "product": "Apple platforms (BoringSSL)",
+        "exploitability_status": "unknown",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null
+      },
+      "typical_exposure": "unknown",
+      "exploitability_status": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "events": [
+        {
+          "id": "evt-live-cve-2026-114015-apple-boringssl-2026-12-21",
+          "title": "Apple fixes high-severity certificate validation flaw across its platforms",
+          "type": "Vulnerability Alert",
+          "product": "Apple platforms (BoringSSL)",
+          "severity": "High (CISA ADP; Apple does not assign a severity)",
+          "reported_at": "2026-12-23T01:56:08.437Z",
+          "source_date": "2026-12-21",
+          "source_published_at": "2026-12-21T20:46:03.173Z",
+          "cves": [
+            "CVE-2026-114015"
+          ],
+          "sources": [
+            "https://support.apple.com/en-us/150281",
+            "https://support.apple.com/en-us/150285",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114015",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/114xxx/CVE-2026-114015.json",
+            "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/"
+          ],
+          "summary": "Apple fixed a certificate validation flaw in BoringSSL that may allow an attacker in a privileged network position to intercept traffic. The CISA ADP assessment rates the issue High (8.1) and recorded no exploitation on 21 December. The separately reported MobileBackup exploitation does not apply to this CVE.",
+          "recommended_action": "1. Install the latest supported Apple updates for affected products, including iOS/iPadOS 27.3.1 or 18.7.13, iPadOS 17.7.12 or 26.7.5, macOS Golden Gate 27.3.1, Tahoe 26.7.5, Sequoia 15.8.5 or Sonoma 14.8.10, Safari 27.3.1, watchOS 27.3.1 or 26.6.2, tvOS, visionOS, HomePod and HomeView 27.3.1 as applicable.\n2. Until patched, use trusted networks where possible, particularly for sensitive traffic.\n3. Verify the installed versions across affected devices. Investigate any independently identified suspicious network interception activity.",
+          "relevant_audience": "Apple device administrators and users",
+          "display_identity": {
+            "product": "Apple platforms (BoringSSL)",
+            "company": {
+              "name": "Apple",
+              "domain": "apple.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "iOS/iPadOS 27.3.1 and 18.7.13 fixed branches",
+            "iPadOS 17.7.12 and 26.7.5 fixed branches",
+            "macOS Golden Gate 27.3.1, Tahoe 26.7.5, Sequoia 15.8.5, Sonoma 14.8.10 fixed branches",
+            "Safari 27.3.1",
+            "watchOS 27.3.1 and 26.6.2",
+            "tvOS, visionOS, HomePod and HomeView 27.3.1"
+          ],
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://support.apple.com/en-us/150281",
+              "https://support.apple.com/en-us/150285",
+              "https://www.cve.org/CVERecord?id=CVE-2026-114015",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/114xxx/CVE-2026-114015.json",
+              "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/"
+            ],
+            "checked_at": "2026-12-23T01:56:08.437Z",
+            "reason": "Vendor remediation, no deliberate targeting reported for this CVE."
+          },
+          "timeline": [
+            "21 December: Apple publishes the security fixes and CVE",
+            "22 December: CISA ADP CVSS assessment added"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* (2026-12-21): First qualification confirmed during subsequent reconciliation after verifying the CVE Program's CISA ADP assessment.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Apple platforms (BoringSSL)\n*Severity:* High (CISA ADP; Apple does not assign a severity)\n*CVE:* CVE-2026-114015\n*CVSS:* 8.1 (CVSS 3.1, CISA ADP)\n\n📅 *Timeline*\n- 21 December: Apple publishes the security fixes and CVE\n- 22 December: CISA ADP CVSS assessment added\n\n🎯 *Relevant audience:* Apple device administrators and users\n\n📝 *Summary*\nApple fixed a certificate validation flaw in BoringSSL that may allow an attacker in a privileged network position to intercept traffic. The CISA ADP assessment rates the issue High (8.1) and recorded no exploitation on 21 December. The separately reported MobileBackup exploitation does not apply to this CVE.\n\n✅ *Required action*\n1. Install the latest supported Apple updates for affected products, including iOS/iPadOS 27.3.1 or 18.7.13, iPadOS 17.7.12 or 26.7.5, macOS Golden Gate 27.3.1, Tahoe 26.7.5, Sequoia 15.8.5 or Sonoma 14.8.10, Safari 27.3.1, watchOS 27.3.1 or 26.6.2, tvOS, visionOS, HomePod and HomeView 27.3.1 as applicable.\n2. Until patched, use trusted networks where possible, particularly for sensitive traffic.\n3. Verify the installed versions across affected devices. Investigate any independently identified suspicious network interception activity.\n\n🔗 *Sources*\nhttps://support.apple.com/en-us/150281\n\nhttps://support.apple.com/en-us/150285\n\nhttps://www.cve.org/CVERecord?id=CVE-2026-114015\n\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/114xxx/CVE-2026-114015.json\n\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+            "website": "Title: Apple fixes high-severity certificate validation flaw across its platforms\nSeverity Level: High (CISA ADP; Apple does not assign a severity)\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 8.1 (CVSS 3.1, CISA ADP)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-114015\n\nOverview: Apple fixed a certificate validation flaw in BoringSSL that may allow interception of network traffic by an attacker in a privileged network position. CISA's 21 December assessment recorded no exploitation. The separately reported MobileBackup exploitation does not apply to this CVE.\n\nAffected Technologies: iOS/iPadOS 27.3.1 and 18.7.13 fixed branches; iPadOS 17.7.12 and 26.7.5 fixed branches; macOS Golden Gate 27.3.1, Tahoe 26.7.5, Sequoia 15.8.5, Sonoma 14.8.10 fixed branches; Safari 27.3.1; watchOS 27.3.1 and 26.6.2; tvOS, visionOS, HomePod and HomeView 27.3.1 (fixed versions listed)\n\nMitigation and Immediate Actions:\n1. Install the latest supported Apple updates for affected products, including iOS/iPadOS 27.3.1 or 18.7.13, iPadOS 17.7.12 or 26.7.5, macOS Golden Gate 27.3.1, Tahoe 26.7.5, Sequoia 15.8.5 or Sonoma 14.8.10, Safari 27.3.1, watchOS 27.3.1 or 26.6.2, tvOS, visionOS, HomePod and HomeView 27.3.1 as applicable.\n2. Until patched, use trusted networks where possible, particularly for sensitive traffic.\n3. Verify the installed versions across affected devices. Investigate any independently identified suspicious network interception activity.\n\nReferences:\nhttps://support.apple.com/en-us/150281\n\nhttps://support.apple.com/en-us/150285\n\nhttps://www.cve.org/CVERecord?id=CVE-2026-114015\n\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/114xxx/CVE-2026-114015.json\n\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Apple تعالج ثغرة عالية الخطورة في التحقق من الشهادات عبر أنظمتها",
+              "type": "تنبيه ثغرة",
+              "product": "أنظمة Apple (BoringSSL)",
+              "summary": "عالجت Apple خللاً في التحقق من الشهادات ضمن BoringSSL قد يتيح اعتراض حركة الشبكة لمهاجم يتمتع بموقع متميز على مسار الاتصال. صنفت CISA ADP الثغرة عالية الخطورة (8.1)، ولم يسجل تقييمها بتاريخ 21 ديسمبر استغلالاً. الاستغلال المبلغ عنه بشكل منفصل في MobileBackup لا ينطبق على هذه الثغرة.",
+              "recommended_action": "1. ثبّت أحدث تحديثات Apple المدعومة للمنتجات المتأثرة، حسب الجهاز والإصدار: iOS/iPadOS 27.3.1 أو 18.7.13، وiPadOS 17.7.12 أو 26.7.5، وmacOS Golden Gate 27.3.1 وTahoe 26.7.5 وSequoia 15.8.5 وSonoma 14.8.10، وSafari 27.3.1، وwatchOS 27.3.1 أو 26.6.2، وtvOS وvisionOS وHomePod وHomeView 27.3.1.\n2. استخدم شبكات موثوقة قدر الإمكان حتى التحديث، خصوصاً للاتصالات الحساسة.\n3. تحقق من الإصدارات المثبتة على الأجهزة المتأثرة، وحقق في مؤشرات اعتراض الاتصالات المريبة التي يتم رصدها بشكل مستقل.",
+              "relevant_audience": "مسؤولو أجهزة Apple ومستخدموها",
+              "formats": {
+                "chat": "*تنبيه متأخر* (2026-12-21): تم تأكيد أهلية التنبيه خلال مراجعة لاحقة لسجل CVE وتقييم CISA ADP.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* أنظمة Apple (BoringSSL)\n*الخطورة:* عالية (تصنيف CISA ADP؛ لم تحدد Apple درجة)\n*CVE:* CVE-2026-114015\n*CVSS:* 8.1 (CVSS 3.1, CISA ADP)\n\n📅 *التسلسل الزمني*\n- 21 ديسمبر: نشر Apple التحديثات الأمنية وسجل الثغرة\n- 22 ديسمبر: إضافة تقييم CISA ADP\n\n🎯 *الجمهور المعني:* مسؤولو أجهزة Apple ومستخدموها\n\n📝 *الملخص*\nعالجت Apple خللاً في التحقق من الشهادات ضمن BoringSSL قد يتيح اعتراض حركة الشبكة لمهاجم يتمتع بموقع متميز على مسار الاتصال. صنفت CISA ADP الثغرة عالية الخطورة (8.1)، ولم يسجل تقييمها بتاريخ 21 ديسمبر استغلالاً. الاستغلال المبلغ عنه بشكل منفصل في MobileBackup لا ينطبق على هذه الثغرة.\n\n✅ *الإجراء المطلوب*\n1. ثبّت أحدث تحديثات Apple المدعومة للمنتجات المتأثرة، حسب الجهاز والإصدار: iOS/iPadOS 27.3.1 أو 18.7.13، وiPadOS 17.7.12 أو 26.7.5، وmacOS Golden Gate 27.3.1 وTahoe 26.7.5 وSequoia 15.8.5 وSonoma 14.8.10، وSafari 27.3.1، وwatchOS 27.3.1 أو 26.6.2، وtvOS وvisionOS وHomePod وHomeView 27.3.1.\n2. استخدم شبكات موثوقة قدر الإمكان حتى التحديث، خصوصاً للاتصالات الحساسة.\n3. تحقق من الإصدارات المثبتة على الأجهزة المتأثرة، وحقق في مؤشرات اعتراض الاتصالات المريبة التي يتم رصدها بشكل مستقل.\n\n🔗 *المصادر*\nhttps://support.apple.com/en-us/150281\n\nhttps://support.apple.com/en-us/150285\n\nhttps://www.cve.org/CVERecord?id=CVE-2026-114015\n\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/114xxx/CVE-2026-114015.json\n\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+                "website": "العنوان: Apple تعالج ثغرة عالية الخطورة في التحقق من الشهادات عبر أنظمتها\nمستوى الخطورة: عالية (تصنيف CISA ADP؛ لم تحدد Apple درجة)\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 8.1 (CVSS 3.1, CISA ADP)\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-114015\n\nنظرة عامة: عالجت Apple خللاً في التحقق من الشهادات ضمن BoringSSL قد يسمح باعتراض حركة الشبكة لمهاجم يتمتع بموقع متميز على مسار الاتصال. لم يسجل تقييم CISA بتاريخ 21 ديسمبر استغلالاً لهذه الثغرة. الاستغلال المبلغ عنه في MobileBackup لا ينطبق على هذه الثغرة.\n\nالتقنيات المتأثرة: iOS/iPadOS 27.3.1 and 18.7.13 fixed branches؛ iPadOS 17.7.12 and 26.7.5 fixed branches؛ macOS Golden Gate 27.3.1, Tahoe 26.7.5, Sequoia 15.8.5, Sonoma 14.8.10 fixed branches؛ Safari 27.3.1؛ watchOS 27.3.1 and 26.6.2؛ tvOS, visionOS, HomePod and HomeView 27.3.1 (الإصدارات المعالجة المذكورة).\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت أحدث تحديثات Apple المدعومة للمنتجات المتأثرة، حسب الجهاز والإصدار: iOS/iPadOS 27.3.1 أو 18.7.13، وiPadOS 17.7.12 أو 26.7.5، وmacOS Golden Gate 27.3.1 وTahoe 26.7.5 وSequoia 15.8.5 وSonoma 14.8.10، وSafari 27.3.1، وwatchOS 27.3.1 أو 26.6.2، وtvOS وvisionOS وHomePod وHomeView 27.3.1.\n2. استخدم شبكات موثوقة قدر الإمكان حتى التحديث، خصوصاً للاتصالات الحساسة.\n3. تحقق من الإصدارات المثبتة على الأجهزة المتأثرة، وحقق في مؤشرات اعتراض الاتصالات المريبة التي يتم رصدها بشكل مستقل.\n\nالمراجع:\nhttps://support.apple.com/en-us/150281\n\nhttps://support.apple.com/en-us/150285\n\nhttps://www.cve.org/CVERecord?id=CVE-2026-114015\n\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/114xxx/CVE-2026-114015.json\n\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "First qualification confirmed during subsequent reconciliation after verifying the CVE Program's CISA ADP assessment.",
+          "cvss": {
+            "score": 8.1,
+            "version": "3.1",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/114xxx/CVE-2026-114015.json"
+          },
+          "assessment": {
+            "vendor": "Apple",
+            "product": "Apple platforms (BoringSSL)",
             "exploitability_status": "unknown",
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
