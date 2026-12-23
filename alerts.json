@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 1953,
+    "records": 1954,
     "vulnerability": 518,
-    "news": 1435,
+    "news": 1436,
     "updates": 2116
   },
   "items": [
@@ -273,20 +273,21 @@
     {
       "id": "news-live-ivanti-cloud-itsm-suspension-2026-12-21",
       "type": "news",
-      "title": "Ivanti suspends cloud ITSM service to contain a security incident",
+      "title": "Microsoft confirms Storm-3429 abuses Ivanti integration credentials and accesses cloud resources",
       "product": "Ivanti cloud IT Service Management",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-21T19:58:52.331Z",
-      "updated_at": "2026-12-22T10:57:47.457Z",
+      "updated_at": "2026-12-23T07:58:10.856Z",
       "display_identity": {
+        "product": "Ivanti cloud IT Service Management",
+        "company": null,
         "affected_organizations": [
           {
             "name": "Ivanti",
             "domain": "ivanti.com"
           }
-        ],
-        "product": "Ivanti cloud IT Service Management"
+        ]
       },
       "events": [
         {
@@ -406,6 +407,70 @@
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث جوهري\n\n*المنتج:* خدمة Ivanti ITSM السحابية\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 17 ديسمبر: بدء النشاط المشبوه\n- 21 ديسمبر: نشرة الحادث الأمني من الشركة\n\n🎯 *الجمهور المعني:* الجهات المستخدمة لخدمة Ivanti ITSM السحابية\n\n📝 *الملخص*\nأفادت Ivanti في نشرتها العامة بأنها علّقت جميع بيئات ITSM السحابية بعد اتساع النشاط المشبوه. وأشارت إلى استخدام بيانات اعتماد مسروقة ضد عدد محدود من بيئات العملاء واحتمال تأثر بيانات عدد قليل منهم، والتحقيق مستمر. وتصف الشركة النشاط بأنه إساءة استخدام آلية لوظائف مشروعة بمساعدة الذكاء الاصطناعي، ولا تعتقد حاليًا أنه استغلال لثغرة يوم صفري. ولم تحدد النشرة موعد استعادة الخدمة.\n\n✅ *الإجراء المطلوب*\n1. دوّر فورًا بيانات الاعتماد والأسرار ذات الصلة ببيئة Ivanti ITSM، مع إعطاء الأولوية للبريد والتعاون وإدارة الهوية والوصول وفق توصية الشركة.\n2. راجع سجلات المصادقة والتكامل لرصد إساءة الاستخدام، وألغِ الجلسات أو المفاتيح المشبوهة واتبع إرشادات الشركة للاحتواء والاستعادة.\n3. استمر في استخدام بدائل إدارة البلاغات والاستجابة حتى تأكيد الاستعادة.\n\n🔗 *المصادر*\nhttps://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US\n\nhttps://status.ivanticloud.com/incidents/7s1snlgcr914",
                 "website": "العنوان: إيفانتي تؤكد مخاطر تعرض بيانات الاعتماد ونشاطًا في بيئات عدد محدود من العملاء\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: Not available\nنوع التهديد: خبر سيبراني: تحديث جوهري\nTLP: CLEAR\nCVE: N/A\n\nنظرة عامة: أفادت Ivanti في نشرتها العامة بأنها علّقت جميع بيئات ITSM السحابية بعد اتساع النشاط المشبوه. وأشارت إلى استخدام بيانات اعتماد مسروقة ضد عدد محدود من بيئات العملاء واحتمال تأثر بيانات عدد قليل منهم، والتحقيق مستمر. وتصف الشركة النشاط بأنه إساءة استخدام آلية لوظائف مشروعة بمساعدة الذكاء الاصطناعي، ولا تعتقد حاليًا أنه استغلال لثغرة يوم صفري. ولم تحدد النشرة موعد استعادة الخدمة.\n\nالتقنيات المتأثرة: خدمة Ivanti ITSM السحابية\n\nإجراءات التخفيف والإجراءات الفورية:\n1. دوّر فورًا بيانات الاعتماد والأسرار ذات الصلة ببيئة Ivanti ITSM، مع إعطاء الأولوية للبريد والتعاون وإدارة الهوية والوصول وفق توصية الشركة.\n2. راجع سجلات المصادقة والتكامل لرصد إساءة الاستخدام، وألغِ الجلسات أو المفاتيح المشبوهة واتبع إرشادات الشركة للاحتواء والاستعادة.\n3. استمر في استخدام بدائل إدارة البلاغات والاستجابة حتى تأكيد الاستعادة.\n\nالمراجع:\nhttps://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US\n\nhttps://status.ivanticloud.com/incidents/7s1snlgcr914"
+              }
+            }
+          },
+          "delayed_alert": false
+        },
+        {
+          "id": "evt-live-ivanti-storm-3429-observed-cloud-compromise-2026-12-22",
+          "type": "Cyber News – Material Update",
+          "title": "Microsoft confirms Storm-3429 abuses Ivanti integration credentials and accesses cloud resources",
+          "product": "Ivanti cloud IT Service Management",
+          "severity": "Not rated",
+          "reported_at": "2026-12-23T07:58:10.856Z",
+          "source_date": "2026-12-22",
+          "cves": [],
+          "sources": [
+            "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+            "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+          ],
+          "summary": "Microsoft Security Research reported on 22 December that Storm-3429 abused customer integration credentials associated with Ivanti ITSM. In affected tenants, Microsoft observed unauthorized application sign-ins, addition of new application credentials in multiple tenants and, in some environments, retrieval of cloud credentials and mailbox messages. Access depended on each integration's permissions. Microsoft assesses use of an automated offensive framework; Ivanti reports credential theft and does not currently believe a zero-day was involved. The total number of affected organizations and sector targeting are not established. Revoking the original credential alone may leave unauthorized access in place.",
+          "recommended_action": "1. Inventory Ivanti integrations and immediately rotate relevant credentials and secrets as directed by Ivanti; prioritize email, collaboration and identity integrations. Disable affected application identities where needed for containment.\n2. Review Entra service-principal sign-in, directory audit and Microsoft Graph activity logs from 17 December onward for unauthorized added credentials, owners, permissions and consent. Preserve evidence and remove unauthorized access; if compromise is suspected, activate incident response and rotate other credentials potentially obtained from affected resources.\n3. Restrict integration permissions, verify effective containment, and monitor for renewed activity. Follow the Microsoft hunting and response guidance; absence of an alert does not rule out compromise.",
+          "relevant_audience": "Organizations: Ivanti ITSM customers using Microsoft Entra ID, Microsoft 365 or Azure integrations; identity administrators and incident responders",
+          "display_identity": {
+            "product": "Ivanti cloud IT Service Management",
+            "company": null,
+            "affected_organizations": [
+              {
+                "name": "Ivanti",
+                "domain": "ivanti.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Ivanti cloud IT Service Management"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+              "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+            ],
+            "checked_at": "2026-12-23T07:58:10.856Z",
+            "reason": "No specific intended sector targeting established."
+          },
+          "timeline": [
+            "18 December 08:13 UTC: earliest successful integration sign-in observed by Microsoft.",
+            "21 December: Ivanti confirmed the incident and suspended cloud ITSM.",
+            "22 December: Microsoft published confirmed customer-tenant activity and response guidance."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Material Update\n\n*Product:* Ivanti cloud IT Service Management\n*Severity:* Not rated\n\n📅 *Timeline*\n- 18 December 08:13 UTC: earliest successful integration sign-in observed by Microsoft.\n- 21 December: Ivanti confirmed the incident and suspended cloud ITSM.\n- 22 December: Microsoft published confirmed customer-tenant activity and response guidance.\n\n🎯 *Relevant audience:* Organizations: Ivanti ITSM customers using Microsoft Entra ID, Microsoft 365 or Azure integrations; identity administrators and incident responders\n\n📝 *Summary*\nMicrosoft Security Research reported on 22 December that Storm-3429 abused customer integration credentials associated with Ivanti ITSM. In affected tenants, Microsoft observed unauthorized application sign-ins, addition of new application credentials in multiple tenants and, in some environments, retrieval of cloud credentials and mailbox messages. Access depended on each integration's permissions. Microsoft assesses use of an automated offensive framework; Ivanti reports credential theft and does not currently believe a zero-day was involved. The total number of affected organizations and sector targeting are not established. Revoking the original credential alone may leave unauthorized access in place.\n\n✅ *Required action*\n1. Inventory Ivanti integrations and immediately rotate relevant credentials and secrets as directed by Ivanti; prioritize email, collaboration and identity integrations. Disable affected application identities where needed for containment.\n2. Review Entra service-principal sign-in, directory audit and Microsoft Graph activity logs from 17 December onward for unauthorized added credentials, owners, permissions and consent. Preserve evidence and remove unauthorized access; if compromise is suspected, activate incident response and rotate other credentials potentially obtained from affected resources.\n3. Restrict integration permissions, verify effective containment, and monitor for renewed activity. Follow the Microsoft hunting and response guidance; absence of an alert does not rule out compromise.\n\n🔗 *Sources*\nMicrosoft Security Research incident analysis:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/\n\nIvanti ITSM security advisory:\nhttps://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US",
+            "website": "Title: Microsoft confirms Storm-3429 abuses Ivanti integration credentials and accesses cloud resources\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Material Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Microsoft Security Research reported on 22 December that Storm-3429 abused customer integration credentials associated with Ivanti ITSM. In affected tenants, Microsoft observed unauthorized application sign-ins, addition of new application credentials in multiple tenants and, in some environments, retrieval of cloud credentials and mailbox messages. Access depended on each integration's permissions. Microsoft assesses use of an automated offensive framework; Ivanti reports credential theft and does not currently believe a zero-day was involved. The total number of affected organizations and sector targeting are not established. Revoking the original credential alone may leave unauthorized access in place.\n\nAffected Technologies: Ivanti cloud IT Service Management\n\nMitigation and Immediate Actions:\n1. Inventory Ivanti integrations and immediately rotate relevant credentials and secrets as directed by Ivanti; prioritize email, collaboration and identity integrations. Disable affected application identities where needed for containment.\n2. Review Entra service-principal sign-in, directory audit and Microsoft Graph activity logs from 17 December onward for unauthorized added credentials, owners, permissions and consent. Preserve evidence and remove unauthorized access; if compromise is suspected, activate incident response and rotate other credentials potentially obtained from affected resources.\n3. Restrict integration permissions, verify effective containment, and monitor for renewed activity. Follow the Microsoft hunting and response guidance; absence of an alert does not rule out compromise.\n\nReferences:\nMicrosoft Security Research incident analysis:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/\n\nIvanti ITSM security advisory:\nhttps://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+          },
+          "translations": {
+            "ar": {
+              "title": "Microsoft تؤكد إساءة Storm-3429 استخدام بيانات اعتماد تكاملات Ivanti والوصول إلى موارد سحابية",
+              "type": "خبر سيبراني: تحديث جوهري",
+              "product": "خدمة Ivanti السحابية لإدارة خدمات تقنية المعلومات",
+              "summary": "أفادت Microsoft Security Research في 22 ديسمبر بأن Storm-3429 أساءت استخدام بيانات اعتماد تكاملات عملاء Ivanti ITSM. ورصدت Microsoft في البيئات المتأثرة تسجيل دخول غير مصرح به للتطبيقات وإضافة بيانات اعتماد جديدة في عدة بيئات، وفي بعضها الحصول على بيانات اعتماد سحابية ورسائل بريد إلكتروني. واعتمد نطاق الوصول على صلاحيات كل تكامل. وتقدر Microsoft استخدام إطار هجومي آلي؛ وأكدت Ivanti سرقة بيانات اعتماد ولا تعتقد حاليًا أن الحادث استغل ثغرة يوم صفر. ولم يثبت إجمالي الجهات المتأثرة أو استهداف قطاع معين. وقد لا يؤدي إلغاء بيانات الاعتماد الأصلية وحده إلى إزالة الوصول غير المصرح به.",
+              "recommended_action": "1. احصر تكاملات Ivanti ودوّر بيانات الاعتماد والأسرار ذات الصلة فورًا وفق إرشاداتها، مع أولوية تكاملات البريد والتعاون والهوية. عطّل هويات التطبيقات المتأثرة عند الحاجة للاحتواء.\n2. راجع سجلات دخول هويات التطبيقات وتدقيق الدليل ونشاط Microsoft Graph اعتبارًا من 17 ديسمبر بحثًا عن بيانات اعتماد أو مالكين أو صلاحيات أو موافقات غير مصرح بها. احفظ الأدلة وأزل الوصول غير المصرح به؛ وإذا اشتُبه باختراق ففعّل الاستجابة ودوّر بيانات الاعتماد الأخرى التي ربما تم الحصول عليها من الموارد المتأثرة.\n3. قيّد صلاحيات التكاملات وتحقق من فعالية الاحتواء وراقب عودة النشاط. اتبع إرشادات Microsoft للتحري والاستجابة؛ عدم صدور تنبيه لا ينفي الاختراق.",
+              "relevant_audience": "الجهات: عملاء Ivanti ITSM المستخدمون لتكاملات Microsoft Entra ID وMicrosoft 365 أو Azure، ومسؤولو الهوية وفرق الاستجابة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث جوهري\n\n*المنتج:* خدمة Ivanti السحابية لإدارة خدمات تقنية المعلومات\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 18 ديسمبر 08:13 UTC: أول تسجيل دخول ناجح لتكامل رصدته Microsoft.\n- 21 ديسمبر: أكدت Ivanti الحادث وعلقت خدمة ITSM السحابية.\n- 22 ديسمبر: نشرت Microsoft النشاط المثبت في بيئات العملاء وإرشادات الاستجابة.\n\n🎯 *الجمهور المعني:* الجهات: عملاء Ivanti ITSM المستخدمون لتكاملات Microsoft Entra ID وMicrosoft 365 أو Azure، ومسؤولو الهوية وفرق الاستجابة\n\n📝 *الملخص*\nأفادت Microsoft Security Research في 22 ديسمبر بأن Storm-3429 أساءت استخدام بيانات اعتماد تكاملات عملاء Ivanti ITSM. ورصدت Microsoft في البيئات المتأثرة تسجيل دخول غير مصرح به للتطبيقات وإضافة بيانات اعتماد جديدة في عدة بيئات، وفي بعضها الحصول على بيانات اعتماد سحابية ورسائل بريد إلكتروني. واعتمد نطاق الوصول على صلاحيات كل تكامل. وتقدر Microsoft استخدام إطار هجومي آلي؛ وأكدت Ivanti سرقة بيانات اعتماد ولا تعتقد حاليًا أن الحادث استغل ثغرة يوم صفر. ولم يثبت إجمالي الجهات المتأثرة أو استهداف قطاع معين. وقد لا يؤدي إلغاء بيانات الاعتماد الأصلية وحده إلى إزالة الوصول غير المصرح به.\n\n✅ *الإجراء المطلوب*\n1. احصر تكاملات Ivanti ودوّر بيانات الاعتماد والأسرار ذات الصلة فورًا وفق إرشاداتها، مع أولوية تكاملات البريد والتعاون والهوية. عطّل هويات التطبيقات المتأثرة عند الحاجة للاحتواء.\n2. راجع سجلات دخول هويات التطبيقات وتدقيق الدليل ونشاط Microsoft Graph اعتبارًا من 17 ديسمبر بحثًا عن بيانات اعتماد أو مالكين أو صلاحيات أو موافقات غير مصرح بها. احفظ الأدلة وأزل الوصول غير المصرح به؛ وإذا اشتُبه باختراق ففعّل الاستجابة ودوّر بيانات الاعتماد الأخرى التي ربما تم الحصول عليها من الموارد المتأثرة.\n3. قيّد صلاحيات التكاملات وتحقق من فعالية الاحتواء وراقب عودة النشاط. اتبع إرشادات Microsoft للتحري والاستجابة؛ عدم صدور تنبيه لا ينفي الاختراق.\n\n🔗 *المصادر*\nMicrosoft Security Research incident analysis:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/\n\nIvanti ITSM security advisory:\nhttps://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US",
+                "website": "العنوان: Microsoft تؤكد إساءة Storm-3429 استخدام بيانات اعتماد تكاملات Ivanti والوصول إلى موارد سحابية\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تحديث جوهري\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت Microsoft Security Research في 22 ديسمبر بأن Storm-3429 أساءت استخدام بيانات اعتماد تكاملات عملاء Ivanti ITSM. ورصدت Microsoft في البيئات المتأثرة تسجيل دخول غير مصرح به للتطبيقات وإضافة بيانات اعتماد جديدة في عدة بيئات، وفي بعضها الحصول على بيانات اعتماد سحابية ورسائل بريد إلكتروني. واعتمد نطاق الوصول على صلاحيات كل تكامل. وتقدر Microsoft استخدام إطار هجومي آلي؛ وأكدت Ivanti سرقة بيانات اعتماد ولا تعتقد حاليًا أن الحادث استغل ثغرة يوم صفر. ولم يثبت إجمالي الجهات المتأثرة أو استهداف قطاع معين. وقد لا يؤدي إلغاء بيانات الاعتماد الأصلية وحده إلى إزالة الوصول غير المصرح به.\n\nالتقنيات المتأثرة: خدمة Ivanti السحابية لإدارة خدمات تقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. احصر تكاملات Ivanti ودوّر بيانات الاعتماد والأسرار ذات الصلة فورًا وفق إرشاداتها، مع أولوية تكاملات البريد والتعاون والهوية. عطّل هويات التطبيقات المتأثرة عند الحاجة للاحتواء.\n2. راجع سجلات دخول هويات التطبيقات وتدقيق الدليل ونشاط Microsoft Graph اعتبارًا من 17 ديسمبر بحثًا عن بيانات اعتماد أو مالكين أو صلاحيات أو موافقات غير مصرح بها. احفظ الأدلة وأزل الوصول غير المصرح به؛ وإذا اشتُبه باختراق ففعّل الاستجابة ودوّر بيانات الاعتماد الأخرى التي ربما تم الحصول عليها من الموارد المتأثرة.\n3. قيّد صلاحيات التكاملات وتحقق من فعالية الاحتواء وراقب عودة النشاط. اتبع إرشادات Microsoft للتحري والاستجابة؛ عدم صدور تنبيه لا ينفي الاختراق.\n\nالمراجع:\nMicrosoft Security Research incident analysis:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/\n\nIvanti ITSM security advisory:\nhttps://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
               }
             }
           },
@@ -92417,6 +92482,94 @@
             }
           },
           "delayed_alert": false
+        }
+      ]
+    },
+    {
+      "id": "news-live-clickdimensions-app-secret-abuse-2026-12-21",
+      "type": "news",
+      "title": "ClickDimensions suspends service after customer application credentials are abused",
+      "product": "ClickDimensions (Click) marketing automation and Microsoft Dynamics 365 integrations",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T07:58:10.856Z",
+      "updated_at": "2026-12-23T07:58:10.856Z",
+      "display_identity": {
+        "product": "ClickDimensions (Click) marketing automation and Microsoft Dynamics 365 integrations",
+        "company": null,
+        "affected_organizations": [
+          {
+            "name": "ClickDimensions",
+            "domain": "clickdimensions.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-clickdimensions-app-secret-abuse-2026-12-21",
+          "type": "Cyber News – Credential Exposure",
+          "title": "ClickDimensions suspends service after customer application credentials are abused",
+          "product": "ClickDimensions (Click) marketing automation and Microsoft Dynamics 365 integrations",
+          "severity": "Not rated",
+          "reported_at": "2026-12-23T07:58:10.856Z",
+          "source_date": "2026-12-21",
+          "source_published_at": "2026-12-21T15:53:00Z",
+          "cves": [],
+          "sources": [
+            "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4",
+            "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments"
+          ],
+          "summary": "ClickDimensions took its marketing automation service offline across multiple regions on 21 December. eSentire independently observed unauthorized use of valid customer application secrets in multiple Microsoft cloud environments, including access to files in some Dynamics 365 environments. On 22 December, the provider said it was also working to remove CRM service-user permissions. The source of the credential exposure, total number of affected organizations and deliberate sector targeting remain unverified; the provider has not publicly confirmed a compromise of its own systems.",
+          "recommended_action": "1. Online customers: delete the affected Click application client secret in Microsoft Entra ID; do not create or enter a replacement until the provider confirms it is safe. On-premises customers: change the associated service-account password.\n2. Review service-principal sign-in and directory audit logs for unauthorized access, added credentials and permission changes; preserve evidence and contain any suspected compromise. Secure application-owner accounts with MFA and monitor the provider's status updates.\n3. Restore CRM service-user permissions only when the provider confirms safe service restoration, and verify the intended permissions.",
+          "relevant_audience": "Organizations: ClickDimensions customers, Microsoft Entra ID and Dynamics 365 administrators, incident response teams",
+          "display_identity": {
+            "product": "ClickDimensions (Click) marketing automation and Microsoft Dynamics 365 integrations",
+            "company": null,
+            "affected_organizations": [
+              {
+                "name": "ClickDimensions",
+                "domain": "clickdimensions.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "ClickDimensions (Click) marketing automation and Microsoft Dynamics 365 integrations"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4",
+              "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments"
+            ],
+            "checked_at": "2026-12-23T07:58:10.856Z",
+            "reason": "No specific intended sector targeting established."
+          },
+          "timeline": [
+            "18 December: eSentire observed unauthorized use of customer application credentials.",
+            "21 December 15:53 UTC: ClickDimensions confirmed suspension and advised credential removal.",
+            "22 December 11:41 UTC: provider reported attempts to remove CRM service-user access."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Disclosure on 2026-12-21; first identified during daily reconciliation. Protective guidance remains relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Credential Exposure\n\n*Product:* ClickDimensions (Click) marketing automation and Microsoft Dynamics 365 integrations\n*Severity:* Not rated\n\n📅 *Timeline*\n- 18 December: eSentire observed unauthorized use of customer application credentials.\n- 21 December 15:53 UTC: ClickDimensions confirmed suspension and advised credential removal.\n- 22 December 11:41 UTC: provider reported attempts to remove CRM service-user access.\n\n🎯 *Relevant audience:* Organizations: ClickDimensions customers, Microsoft Entra ID and Dynamics 365 administrators, incident response teams\n\n📝 *Summary*\nClickDimensions took its marketing automation service offline across multiple regions on 21 December. eSentire independently observed unauthorized use of valid customer application secrets in multiple Microsoft cloud environments, including access to files in some Dynamics 365 environments. On 22 December, the provider said it was also working to remove CRM service-user permissions. The source of the credential exposure, total number of affected organizations and deliberate sector targeting remain unverified; the provider has not publicly confirmed a compromise of its own systems.\n\n✅ *Required action*\n1. Online customers: delete the affected Click application client secret in Microsoft Entra ID; do not create or enter a replacement until the provider confirms it is safe. On-premises customers: change the associated service-account password.\n2. Review service-principal sign-in and directory audit logs for unauthorized access, added credentials and permission changes; preserve evidence and contain any suspected compromise. Secure application-owner accounts with MFA and monitor the provider's status updates.\n3. Restore CRM service-user permissions only when the provider confirms safe service restoration, and verify the intended permissions.\n\n🔗 *Sources*\nClickDimensions incident status:\nhttps://status.clickdimensions.com/incidents/ssjkfrq1f1h4\n\neSentire observed activity and response guidance:\nhttps://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments",
+            "website": "Title: ClickDimensions suspends service after customer application credentials are abused\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Credential Exposure\nTLP: CLEAR\nCVE: N/A\n\nOverview: ClickDimensions took its marketing automation service offline across multiple regions on 21 December. eSentire independently observed unauthorized use of valid customer application secrets in multiple Microsoft cloud environments, including access to files in some Dynamics 365 environments. On 22 December, the provider said it was also working to remove CRM service-user permissions. The source of the credential exposure, total number of affected organizations and deliberate sector targeting remain unverified; the provider has not publicly confirmed a compromise of its own systems.\n\nAffected Technologies: ClickDimensions (Click) marketing automation and Microsoft Dynamics 365 integrations\n\nMitigation and Immediate Actions:\n1. Online customers: delete the affected Click application client secret in Microsoft Entra ID; do not create or enter a replacement until the provider confirms it is safe. On-premises customers: change the associated service-account password.\n2. Review service-principal sign-in and directory audit logs for unauthorized access, added credentials and permission changes; preserve evidence and contain any suspected compromise. Secure application-owner accounts with MFA and monitor the provider's status updates.\n3. Restore CRM service-user permissions only when the provider confirms safe service restoration, and verify the intended permissions.\n\nReferences:\nClickDimensions incident status:\nhttps://status.clickdimensions.com/incidents/ssjkfrq1f1h4\n\neSentire observed activity and response guidance:\nhttps://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments"
+          },
+          "translations": {
+            "ar": {
+              "title": "ClickDimensions تعلق الخدمة عقب إساءة استخدام بيانات اعتماد تطبيقات العملاء",
+              "type": "خبر سيبراني: كشف بيانات اعتماد",
+              "product": "خدمة التسويق الآلي ClickDimensions وتكاملاتها مع Microsoft Dynamics 365",
+              "summary": "علّقت ClickDimensions خدمة التسويق الآلي في عدة مناطق في 21 ديسمبر. ورصدت eSentire بصورة مستقلة استخدامًا غير مصرح به لأسرار تطبيقات العملاء في عدة بيئات سحابية من Microsoft، بما في ذلك الوصول إلى ملفات في بعض بيئات Dynamics 365. وفي 22 ديسمبر أفاد المزود بأنه يعمل أيضًا على إلغاء صلاحيات مستخدم خدمة CRM. ولم يثبت مصدر كشف بيانات الاعتماد أو إجمالي الجهات المتأثرة أو استهداف قطاع معين، ولم يؤكد المزود علنًا اختراق أنظمته.",
+              "recommended_action": "1. للعملاء السحابيين: احذف سر تطبيق Click المتأثر في Microsoft Entra ID، ولا تنشئ أو تدخل سرًا بديلًا حتى يؤكد المزود أن ذلك آمن. للعملاء المحليين: غيّر كلمة مرور حساب الخدمة المرتبط بالتطبيق.\n2. راجع سجلات دخول هويات التطبيقات وسجلات التدقيق بحثًا عن وصول غير مصرح به أو بيانات اعتماد أو صلاحيات مضافة؛ احفظ الأدلة واحتوِ أي اختراق مشتبه به. أمّن حسابات مالكي التطبيقات بالمصادقة متعددة العوامل وتابع تحديثات المزود.\n3. أعد صلاحيات مستخدم خدمة CRM فقط بعد تأكيد المزود استعادة الخدمة بأمان، وتحقق من الصلاحيات المطلوبة.",
+              "relevant_audience": "الجهات: عملاء ClickDimensions ومسؤولو Microsoft Entra ID وDynamics 365 وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "*تنبيه متأخر* · الإفصاح بتاريخ 2026-12-21؛ رُصد أول مرة أثناء المراجعة اليومية. لا تزال إرشادات الحماية مهمة.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: كشف بيانات اعتماد\n\n*المنتج:* خدمة التسويق الآلي ClickDimensions وتكاملاتها مع Microsoft Dynamics 365\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 18 ديسمبر: رصدت eSentire استخدامًا غير مصرح به لبيانات اعتماد تطبيقات العملاء.\n- 21 ديسمبر 15:53 UTC: أكدت ClickDimensions تعليق الخدمة وأوصت بإزالة بيانات الاعتماد.\n- 22 ديسمبر 11:41 UTC: أفاد المزود بمحاولة إلغاء صلاحيات مستخدم خدمة CRM.\n\n🎯 *الجمهور المعني:* الجهات: عملاء ClickDimensions ومسؤولو Microsoft Entra ID وDynamics 365 وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nعلّقت ClickDimensions خدمة التسويق الآلي في عدة مناطق في 21 ديسمبر. ورصدت eSentire بصورة مستقلة استخدامًا غير مصرح به لأسرار تطبيقات العملاء في عدة بيئات سحابية من Microsoft، بما في ذلك الوصول إلى ملفات في بعض بيئات Dynamics 365. وفي 22 ديسمبر أفاد المزود بأنه يعمل أيضًا على إلغاء صلاحيات مستخدم خدمة CRM. ولم يثبت مصدر كشف بيانات الاعتماد أو إجمالي الجهات المتأثرة أو استهداف قطاع معين، ولم يؤكد المزود علنًا اختراق أنظمته.\n\n✅ *الإجراء المطلوب*\n1. للعملاء السحابيين: احذف سر تطبيق Click المتأثر في Microsoft Entra ID، ولا تنشئ أو تدخل سرًا بديلًا حتى يؤكد المزود أن ذلك آمن. للعملاء المحليين: غيّر كلمة مرور حساب الخدمة المرتبط بالتطبيق.\n2. راجع سجلات دخول هويات التطبيقات وسجلات التدقيق بحثًا عن وصول غير مصرح به أو بيانات اعتماد أو صلاحيات مضافة؛ احفظ الأدلة واحتوِ أي اختراق مشتبه به. أمّن حسابات مالكي التطبيقات بالمصادقة متعددة العوامل وتابع تحديثات المزود.\n3. أعد صلاحيات مستخدم خدمة CRM فقط بعد تأكيد المزود استعادة الخدمة بأمان، وتحقق من الصلاحيات المطلوبة.\n\n🔗 *المصادر*\nClickDimensions incident status:\nhttps://status.clickdimensions.com/incidents/ssjkfrq1f1h4\n\neSentire observed activity and response guidance:\nhttps://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments",
+                "website": "العنوان: ClickDimensions تعلق الخدمة عقب إساءة استخدام بيانات اعتماد تطبيقات العملاء\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: كشف بيانات اعتماد\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: علّقت ClickDimensions خدمة التسويق الآلي في عدة مناطق في 21 ديسمبر. ورصدت eSentire بصورة مستقلة استخدامًا غير مصرح به لأسرار تطبيقات العملاء في عدة بيئات سحابية من Microsoft، بما في ذلك الوصول إلى ملفات في بعض بيئات Dynamics 365. وفي 22 ديسمبر أفاد المزود بأنه يعمل أيضًا على إلغاء صلاحيات مستخدم خدمة CRM. ولم يثبت مصدر كشف بيانات الاعتماد أو إجمالي الجهات المتأثرة أو استهداف قطاع معين، ولم يؤكد المزود علنًا اختراق أنظمته.\n\nالتقنيات المتأثرة: خدمة التسويق الآلي ClickDimensions وتكاملاتها مع Microsoft Dynamics 365\n\nإجراءات التخفيف والإجراءات الفورية:\n1. للعملاء السحابيين: احذف سر تطبيق Click المتأثر في Microsoft Entra ID، ولا تنشئ أو تدخل سرًا بديلًا حتى يؤكد المزود أن ذلك آمن. للعملاء المحليين: غيّر كلمة مرور حساب الخدمة المرتبط بالتطبيق.\n2. راجع سجلات دخول هويات التطبيقات وسجلات التدقيق بحثًا عن وصول غير مصرح به أو بيانات اعتماد أو صلاحيات مضافة؛ احفظ الأدلة واحتوِ أي اختراق مشتبه به. أمّن حسابات مالكي التطبيقات بالمصادقة متعددة العوامل وتابع تحديثات المزود.\n3. أعد صلاحيات مستخدم خدمة CRM فقط بعد تأكيد المزود استعادة الخدمة بأمان، وتحقق من الصلاحيات المطلوبة.\n\nالمراجع:\nClickDimensions incident status:\nhttps://status.clickdimensions.com/incidents/ssjkfrq1f1h4\n\neSentire observed activity and response guidance:\nhttps://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "First identified during daily reconciliation; protective guidance remains relevant."
         }
       ]
     }
