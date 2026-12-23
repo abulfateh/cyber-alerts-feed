@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 1954,
+    "records": 1956,
     "vulnerability": 518,
-    "news": 1436,
+    "news": 1438,
     "updates": 2116
   },
   "items": [
@@ -20251,7 +20251,8 @@
           "title": "OpenShift operator permissions can extend access beyond a namespace",
           "sources": [
             "https://access.redhat.com/security/cve/CVE-2026-133354",
-            "https://www.cve.org/CVERecord?id=CVE-2026-133354"
+            "https://www.cve.org/CVERecord?id=CVE-2026-133354",
+            "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
           ],
           "summary": "Some OLMv0 operators could let a namespace editor obtain broader permissions, potentially including cluster administrator access. Red Hat reported no active exploitation and did not specify fixed builds for the affected branches.",
           "recommended_action": "1. Review OLM role aggregation and namespace edit privileges on shared clusters. Follow Red Hat’s OLMConfig guidance to restrict role aggregation to APIs that need it.\n2. Verify the fixed release for your branch with Red Hat before closing the finding.",
@@ -20302,11 +20303,12 @@
       ],
       "research_review": {
         "status": "reviewed_with_gaps",
-        "reviewed_at": "2026-12-13T18:47:00Z",
+        "reviewed_at": "2026-12-23T08:58:58.470Z",
         "sources": [
-          "https://access.redhat.com/security/cve/CVE-2026-133354"
+          "https://access.redhat.com/security/cve/CVE-2026-133354",
+          "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
         ],
-        "notes": "Red Hat identifies OLMv0 permission aggregation and a prerequisite affected role granted via a namespace RoleBinding; the flaw is in cluster authorization, not anonymous internet access. OLMv1 lacks the affected mechanism.",
+        "notes": "Red Hat identifies OLMv0 permission aggregation and a prerequisite affected role granted via a namespace RoleBinding; the flaw is in cluster authorization, not anonymous internet access. OLMv1 lacks the affected mechanism. Red Hat bulletin updated 22 December says to use the fixed release for the applicable channel and explicitly disable OLMv0 role aggregation on upgraded existing clusters. New installations of OpenShift 5.1 and later disable it by default. Review role bindings first; necessary access must be granted directly. Permission removal takes effect on subsequent operator reconciliation; separately granted access and past exploitation are not reversed. No confirmed new exploitation established.",
         "field_gaps": [
           "exploitability_status",
           "public_exploit_status",
@@ -92570,6 +92572,183 @@
           },
           "delayed_alert": true,
           "delay_reason": "First identified during daily reconciliation; protective guidance remains relevant."
+        }
+      ]
+    },
+    {
+      "id": "news-live-queensland-health-learning-online-breach-2026-12-23",
+      "type": "news",
+      "title": "Queensland Health confirms Learning On-Line breach affecting 29,267 staff records",
+      "product": "Queensland Health Learning On-Line staff training platform",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T08:58:58.470Z",
+      "updated_at": "2026-12-23T08:58:58.470Z",
+      "display_identity": {
+        "product": "Queensland Health Learning On-Line staff training platform",
+        "company": null,
+        "affected_organizations": [
+          {
+            "name": "Queensland Health",
+            "domain": "health.qld.gov.au"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-queensland-health-learning-online-breach-2026-12-23",
+          "type": "Cyber News – Data Breach",
+          "title": "Queensland Health confirms Learning On-Line breach affecting 29,267 staff records",
+          "product": "Queensland Health Learning On-Line staff training platform",
+          "severity": "Not rated",
+          "reported_at": "2026-12-23T08:58:58.470Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T07:45:00Z",
+          "cves": [],
+          "sources": [
+            "https://www.cdsb.qld.gov.au/news/cyber-response"
+          ],
+          "summary": "The Queensland Government reported a separate breach involving the Learning On-Line training platform in its 23 December update. Preliminary findings identify 29,267 affected staff records, including names, payroll numbers and work email addresses. It says the platform is separate from patient systems and does not hold patient records. The incident was detected and reported on 21 December. The complete impact and perpetrator are not established. This is separate from the MAPLE licensing-platform breach; deliberate sector targeting is not established.",
+          "recommended_action": "1. Staff should independently verify any unexpected payroll, password-reset or training-related messages through their known employer channels, particularly any request for banking or login information.\n2. Security and payroll teams should follow the department's incident instructions, monitor for impersonation or unauthorized payroll changes, and preserve relevant logs. Verify any affected-user notices through official channels.",
+          "relevant_audience": "Both: Queensland Health Hospital and Health Service staff, administrators and incident responders",
+          "display_identity": {
+            "product": "Queensland Health Learning On-Line staff training platform",
+            "company": null,
+            "affected_organizations": [
+              {
+                "name": "Queensland Health",
+                "domain": "health.qld.gov.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Queensland Health Learning On-Line staff training platform"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cdsb.qld.gov.au/news/cyber-response"
+            ],
+            "checked_at": "2026-12-23T08:58:58.470Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "21 December: incident detected and reported to Queensland Health.",
+            "23 December: government confirms preliminary scope of 29,267 affected staff records."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach\n\n*Product:* Queensland Health Learning On-Line staff training platform\n*Severity:* Not rated\n\n📅 *Timeline*\n- 21 December: incident detected and reported to Queensland Health.\n- 23 December: government confirms preliminary scope of 29,267 affected staff records.\n\n🎯 *Relevant audience:* Both: Queensland Health Hospital and Health Service staff, administrators and incident responders\n\n📝 *Summary*\nThe Queensland Government reported a separate breach involving the Learning On-Line training platform in its 23 December update. Preliminary findings identify 29,267 affected staff records, including names, payroll numbers and work email addresses. It says the platform is separate from patient systems and does not hold patient records. The incident was detected and reported on 21 December. The complete impact and perpetrator are not established. This is separate from the MAPLE licensing-platform breach; deliberate sector targeting is not established.\n\n✅ *Required action*\n1. Staff should independently verify any unexpected payroll, password-reset or training-related messages through their known employer channels, particularly any request for banking or login information.\n2. Security and payroll teams should follow the department's incident instructions, monitor for impersonation or unauthorized payroll changes, and preserve relevant logs. Verify any affected-user notices through official channels.\n\n🔗 *Sources*\nQueensland Government cyber response:\nhttps://www.cdsb.qld.gov.au/news/cyber-response",
+            "website": "Title: Queensland Health confirms Learning On-Line breach affecting 29,267 staff records\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\nCVE: N/A\n\nOverview: The Queensland Government reported a separate breach involving the Learning On-Line training platform in its 23 December update. Preliminary findings identify 29,267 affected staff records, including names, payroll numbers and work email addresses. It says the platform is separate from patient systems and does not hold patient records. The incident was detected and reported on 21 December. The complete impact and perpetrator are not established. This is separate from the MAPLE licensing-platform breach; deliberate sector targeting is not established.\n\nAffected Technologies: Queensland Health Learning On-Line staff training platform\n\nImpacted Sectors: Healthcare Sector\n\nMitigation and Immediate Actions:\n1. Staff should independently verify any unexpected payroll, password-reset or training-related messages through their known employer channels, particularly any request for banking or login information.\n2. Security and payroll teams should follow the department's incident instructions, monitor for impersonation or unauthorized payroll changes, and preserve relevant logs. Verify any affected-user notices through official channels.\n\nReferences:\nQueensland Government cyber response:\nhttps://www.cdsb.qld.gov.au/news/cyber-response"
+          },
+          "translations": {
+            "ar": {
+              "title": "Queensland Health تؤكد اختراق منصة Learning On-Line وتأثر 29,267 سجلًا للموظفين",
+              "type": "خبر سيبراني: اختراق بيانات",
+              "product": "منصة تدريب الموظفين Learning On-Line التابعة لـ Queensland Health",
+              "summary": "أفادت حكومة كوينزلاند في تحديثها بتاريخ 23 ديسمبر بوقوع اختراق منفصل لمنصة التدريب Learning On-Line. وتشير النتائج الأولية إلى تأثر 29,267 سجلًا للموظفين، بما يشمل الأسماء والأرقام الوظيفية للرواتب والبريد الإلكتروني للعمل. وأوضحت الحكومة أن المنصة منفصلة عن أنظمة المرضى ولا تحتوي على سجلاتهم. ورُصد الحادث وأُبلغ عنه في 21 ديسمبر. لم يثبت النطاق النهائي أو هوية المهاجم. وهذا الحادث منفصل عن اختراق منصة التراخيص MAPLE، ولم يثبت تعمد استهداف قطاع معين.",
+              "recommended_action": "1. على الموظفين التحقق بشكل مستقل من الرسائل غير المتوقعة المتعلقة بالرواتب أو إعادة تعيين كلمات المرور أو التدريب عبر قنوات جهة العمل المعروفة، خصوصًا الطلبات المتعلقة بالبيانات المصرفية أو بيانات الدخول.\n2. على فرق الأمن والرواتب اتباع إرشادات الجهة للحادث ومراقبة محاولات انتحال الهوية أو تعديل الرواتب دون تصريح وحفظ السجلات ذات الصلة. تحققوا من إخطار المتأثرين عبر القنوات الرسمية.",
+              "relevant_audience": "الأفراد والجهات: موظفو خدمات المستشفيات والصحة في كوينزلاند ومسؤولو الأنظمة وفرق الاستجابة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق بيانات\n\n*المنتج:* منصة تدريب الموظفين Learning On-Line التابعة لـ Queensland Health\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 21 ديسمبر: رُصد الحادث وأُبلغت به Queensland Health.\n- 23 ديسمبر: أكدت الحكومة النطاق الأولي البالغ 29,267 سجلًا للموظفين.\n\n🎯 *الجمهور المعني:* الأفراد والجهات: موظفو خدمات المستشفيات والصحة في كوينزلاند ومسؤولو الأنظمة وفرق الاستجابة\n\n📝 *الملخص*\nأفادت حكومة كوينزلاند في تحديثها بتاريخ 23 ديسمبر بوقوع اختراق منفصل لمنصة التدريب Learning On-Line. وتشير النتائج الأولية إلى تأثر 29,267 سجلًا للموظفين، بما يشمل الأسماء والأرقام الوظيفية للرواتب والبريد الإلكتروني للعمل. وأوضحت الحكومة أن المنصة منفصلة عن أنظمة المرضى ولا تحتوي على سجلاتهم. ورُصد الحادث وأُبلغ عنه في 21 ديسمبر. لم يثبت النطاق النهائي أو هوية المهاجم. وهذا الحادث منفصل عن اختراق منصة التراخيص MAPLE، ولم يثبت تعمد استهداف قطاع معين.\n\n✅ *الإجراء المطلوب*\n1. على الموظفين التحقق بشكل مستقل من الرسائل غير المتوقعة المتعلقة بالرواتب أو إعادة تعيين كلمات المرور أو التدريب عبر قنوات جهة العمل المعروفة، خصوصًا الطلبات المتعلقة بالبيانات المصرفية أو بيانات الدخول.\n2. على فرق الأمن والرواتب اتباع إرشادات الجهة للحادث ومراقبة محاولات انتحال الهوية أو تعديل الرواتب دون تصريح وحفظ السجلات ذات الصلة. تحققوا من إخطار المتأثرين عبر القنوات الرسمية.\n\n🔗 *المصادر*\nQueensland Government cyber response:\nhttps://www.cdsb.qld.gov.au/news/cyber-response",
+                "website": "العنوان: Queensland Health تؤكد اختراق منصة Learning On-Line وتأثر 29,267 سجلًا للموظفين\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: اختراق بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت حكومة كوينزلاند في تحديثها بتاريخ 23 ديسمبر بوقوع اختراق منفصل لمنصة التدريب Learning On-Line. وتشير النتائج الأولية إلى تأثر 29,267 سجلًا للموظفين، بما يشمل الأسماء والأرقام الوظيفية للرواتب والبريد الإلكتروني للعمل. وأوضحت الحكومة أن المنصة منفصلة عن أنظمة المرضى ولا تحتوي على سجلاتهم. ورُصد الحادث وأُبلغ عنه في 21 ديسمبر. لم يثبت النطاق النهائي أو هوية المهاجم. وهذا الحادث منفصل عن اختراق منصة التراخيص MAPLE، ولم يثبت تعمد استهداف قطاع معين.\n\nالتقنيات المتأثرة: منصة تدريب الموظفين Learning On-Line التابعة لـ Queensland Health\n\nالقطاعات المتأثرة: القطاع الصحي\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على الموظفين التحقق بشكل مستقل من الرسائل غير المتوقعة المتعلقة بالرواتب أو إعادة تعيين كلمات المرور أو التدريب عبر قنوات جهة العمل المعروفة، خصوصًا الطلبات المتعلقة بالبيانات المصرفية أو بيانات الدخول.\n2. على فرق الأمن والرواتب اتباع إرشادات الجهة للحادث ومراقبة محاولات انتحال الهوية أو تعديل الرواتب دون تصريح وحفظ السجلات ذات الصلة. تحققوا من إخطار المتأثرين عبر القنوات الرسمية.\n\nالمراجع:\nQueensland Government cyber response:\nhttps://www.cdsb.qld.gov.au/news/cyber-response"
+              }
+            }
+          },
+          "delayed_alert": false
+        }
+      ]
+    },
+    {
+      "id": "news-live-everlight-radiology-queensland-patient-data-breach-2026-12-23",
+      "type": "news",
+      "title": "Everlight Radiology supplier breach affects Queensland hospital patients",
+      "product": "Everlight Radiology third-party radiology services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T08:58:58.470Z",
+      "updated_at": "2026-12-23T08:58:58.470Z",
+      "display_identity": {
+        "product": "Everlight Radiology third-party radiology services",
+        "company": null,
+        "affected_organizations": [
+          {
+            "name": "Everlight Radiology",
+            "domain": "everlightradiology.com"
+          },
+          {
+            "name": "Queensland Health",
+            "domain": "health.qld.gov.au"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-everlight-radiology-queensland-patient-data-breach-2026-12-23",
+          "type": "Cyber News – Data Breach",
+          "title": "Everlight Radiology supplier breach affects Queensland hospital patients",
+          "product": "Everlight Radiology third-party radiology services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-23T08:58:58.470Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T07:45:00Z",
+          "cves": [],
+          "sources": [
+            "https://www.cdsb.qld.gov.au/news/cyber-response",
+            "https://www.everlightradiology.com/en-au/about"
+          ],
+          "summary": "Queensland's government said on 23 December that third-party provider Everlight Radiology notified Sunshine Coast and Gold Coast Hospital and Health Services of a breach of its system. It said 15 patients have currently been identified, with exposed information including names, addresses, dates of birth and Medicare details. Investigations continue. The exact timing, broader patient impact and attacker attribution are not established. The exposure reported so far concerns identity information, and the announcement does not establish access to diagnostic images or clinical records or deliberate sector targeting.",
+          "recommended_action": "1. Affected patients should verify any notification through their known hospital or provider contact channels and be cautious of requests for Medicare or banking details.\n2. Healthcare organizations using Everlight should confirm whether their own patient data is affected, coordinate notification and incident response with the provider, and review the supplier's containment and scope assessment. Do not assume wider compromise without evidence.",
+          "relevant_audience": "Both: affected Queensland hospital patients and healthcare organizations using Everlight Radiology",
+          "display_identity": {
+            "product": "Everlight Radiology third-party radiology services",
+            "company": null,
+            "affected_organizations": [
+              {
+                "name": "Everlight Radiology",
+                "domain": "everlightradiology.com"
+              },
+              {
+                "name": "Queensland Health",
+                "domain": "health.qld.gov.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Everlight Radiology third-party radiology services"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cdsb.qld.gov.au/news/cyber-response",
+              "https://www.everlightradiology.com/en-au/about"
+            ],
+            "checked_at": "2026-12-23T08:58:58.470Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "23 December: Queensland Government confirms Everlight reported a breach to two hospital services; 15 patients currently identified."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach\n\n*Product:* Everlight Radiology third-party radiology services\n*Severity:* Not rated\n\n📅 *Timeline*\n- 23 December: Queensland Government confirms Everlight reported a breach to two hospital services; 15 patients currently identified.\n\n🎯 *Relevant audience:* Both: affected Queensland hospital patients and healthcare organizations using Everlight Radiology\n\n📝 *Summary*\nQueensland's government said on 23 December that third-party provider Everlight Radiology notified Sunshine Coast and Gold Coast Hospital and Health Services of a breach of its system. It said 15 patients have currently been identified, with exposed information including names, addresses, dates of birth and Medicare details. Investigations continue. The exact timing, broader patient impact and attacker attribution are not established. The exposure reported so far concerns identity information, and the announcement does not establish access to diagnostic images or clinical records or deliberate sector targeting.\n\n✅ *Required action*\n1. Affected patients should verify any notification through their known hospital or provider contact channels and be cautious of requests for Medicare or banking details.\n2. Healthcare organizations using Everlight should confirm whether their own patient data is affected, coordinate notification and incident response with the provider, and review the supplier's containment and scope assessment. Do not assume wider compromise without evidence.\n\n🔗 *Sources*\nQueensland Government cyber response:\nhttps://www.cdsb.qld.gov.au/news/cyber-response\n\nEverlight Radiology official organization profile:\nhttps://www.everlightradiology.com/en-au/about",
+            "website": "Title: Everlight Radiology supplier breach affects Queensland hospital patients\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\nCVE: N/A\n\nOverview: Queensland's government said on 23 December that third-party provider Everlight Radiology notified Sunshine Coast and Gold Coast Hospital and Health Services of a breach of its system. It said 15 patients have currently been identified, with exposed information including names, addresses, dates of birth and Medicare details. Investigations continue. The exact timing, broader patient impact and attacker attribution are not established. The exposure reported so far concerns identity information, and the announcement does not establish access to diagnostic images or clinical records or deliberate sector targeting.\n\nAffected Technologies: Everlight Radiology third-party radiology services\n\nImpacted Sectors: Healthcare Sector\n\nMitigation and Immediate Actions:\n1. Affected patients should verify any notification through their known hospital or provider contact channels and be cautious of requests for Medicare or banking details.\n2. Healthcare organizations using Everlight should confirm whether their own patient data is affected, coordinate notification and incident response with the provider, and review the supplier's containment and scope assessment. Do not assume wider compromise without evidence.\n\nReferences:\nQueensland Government cyber response:\nhttps://www.cdsb.qld.gov.au/news/cyber-response\n\nEverlight Radiology official organization profile:\nhttps://www.everlightradiology.com/en-au/about"
+          },
+          "translations": {
+            "ar": {
+              "title": "اختراق مزود خدمات الأشعة Everlight Radiology يؤثر على مرضى مستشفيات كوينزلاند",
+              "type": "خبر سيبراني: اختراق بيانات",
+              "product": "خدمات الأشعة المقدمة من الطرف الثالث Everlight Radiology",
+              "summary": "أفادت حكومة كوينزلاند في 23 ديسمبر بأن مزود الخدمات Everlight Radiology أبلغ خدمات المستشفيات والصحة في Sunshine Coast وGold Coast باختراق نظامه. وأوضحت أنه حُدد حتى الآن 15 مريضًا متأثرًا، وتشمل المعلومات المكشوفة الأسماء والعناوين وتواريخ الميلاد وبيانات Medicare. ولا يزال التحقيق جاريًا. لم يثبت التوقيت الدقيق أو النطاق الأوسع للمرضى المتأثرين أو هوية المهاجم. ويتعلق الكشف المعلن حتى الآن ببيانات الهوية، ولم يثبت الوصول إلى صور الأشعة أو السجلات السريرية أو تعمد استهداف قطاع معين.",
+              "recommended_action": "1. على المرضى المتأثرين التحقق من أي إخطار عبر قنوات التواصل المعروفة لدى المستشفى أو المزود والحذر من طلبات بيانات Medicare أو البيانات المصرفية.\n2. على الجهات الصحية المستخدمة لخدمات Everlight التأكد مما إذا تأثرت بيانات مرضاها، وتنسيق الإخطارات والاستجابة للحادث مع المزود ومراجعة إجراءات الاحتواء وتقييم النطاق. لا تفترضوا اختراقًا أوسع دون دليل.",
+              "relevant_audience": "الأفراد والجهات: مرضى مستشفيات كوينزلاند المتأثرون والجهات الصحية المستخدمة لخدمات Everlight Radiology",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق بيانات\n\n*المنتج:* خدمات الأشعة المقدمة من الطرف الثالث Everlight Radiology\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 23 ديسمبر: أكدت حكومة كوينزلاند إبلاغ Everlight خدمتين للمستشفيات بوقوع اختراق؛ حُدد حتى الآن 15 مريضًا متأثرًا.\n\n🎯 *الجمهور المعني:* الأفراد والجهات: مرضى مستشفيات كوينزلاند المتأثرون والجهات الصحية المستخدمة لخدمات Everlight Radiology\n\n📝 *الملخص*\nأفادت حكومة كوينزلاند في 23 ديسمبر بأن مزود الخدمات Everlight Radiology أبلغ خدمات المستشفيات والصحة في Sunshine Coast وGold Coast باختراق نظامه. وأوضحت أنه حُدد حتى الآن 15 مريضًا متأثرًا، وتشمل المعلومات المكشوفة الأسماء والعناوين وتواريخ الميلاد وبيانات Medicare. ولا يزال التحقيق جاريًا. لم يثبت التوقيت الدقيق أو النطاق الأوسع للمرضى المتأثرين أو هوية المهاجم. ويتعلق الكشف المعلن حتى الآن ببيانات الهوية، ولم يثبت الوصول إلى صور الأشعة أو السجلات السريرية أو تعمد استهداف قطاع معين.\n\n✅ *الإجراء المطلوب*\n1. على المرضى المتأثرين التحقق من أي إخطار عبر قنوات التواصل المعروفة لدى المستشفى أو المزود والحذر من طلبات بيانات Medicare أو البيانات المصرفية.\n2. على الجهات الصحية المستخدمة لخدمات Everlight التأكد مما إذا تأثرت بيانات مرضاها، وتنسيق الإخطارات والاستجابة للحادث مع المزود ومراجعة إجراءات الاحتواء وتقييم النطاق. لا تفترضوا اختراقًا أوسع دون دليل.\n\n🔗 *المصادر*\nQueensland Government cyber response:\nhttps://www.cdsb.qld.gov.au/news/cyber-response\n\nEverlight Radiology official organization profile:\nhttps://www.everlightradiology.com/en-au/about",
+                "website": "العنوان: اختراق مزود خدمات الأشعة Everlight Radiology يؤثر على مرضى مستشفيات كوينزلاند\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: اختراق بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت حكومة كوينزلاند في 23 ديسمبر بأن مزود الخدمات Everlight Radiology أبلغ خدمات المستشفيات والصحة في Sunshine Coast وGold Coast باختراق نظامه. وأوضحت أنه حُدد حتى الآن 15 مريضًا متأثرًا، وتشمل المعلومات المكشوفة الأسماء والعناوين وتواريخ الميلاد وبيانات Medicare. ولا يزال التحقيق جاريًا. لم يثبت التوقيت الدقيق أو النطاق الأوسع للمرضى المتأثرين أو هوية المهاجم. ويتعلق الكشف المعلن حتى الآن ببيانات الهوية، ولم يثبت الوصول إلى صور الأشعة أو السجلات السريرية أو تعمد استهداف قطاع معين.\n\nالتقنيات المتأثرة: خدمات الأشعة المقدمة من الطرف الثالث Everlight Radiology\n\nالقطاعات المتأثرة: القطاع الصحي\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على المرضى المتأثرين التحقق من أي إخطار عبر قنوات التواصل المعروفة لدى المستشفى أو المزود والحذر من طلبات بيانات Medicare أو البيانات المصرفية.\n2. على الجهات الصحية المستخدمة لخدمات Everlight التأكد مما إذا تأثرت بيانات مرضاها، وتنسيق الإخطارات والاستجابة للحادث مع المزود ومراجعة إجراءات الاحتواء وتقييم النطاق. لا تفترضوا اختراقًا أوسع دون دليل.\n\nالمراجع:\nQueensland Government cyber response:\nhttps://www.cdsb.qld.gov.au/news/cyber-response\n\nEverlight Radiology official organization profile:\nhttps://www.everlightradiology.com/en-au/about"
+              }
+            }
+          },
+          "delayed_alert": false
         }
       ]
     }
