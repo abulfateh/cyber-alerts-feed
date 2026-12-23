@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-22T22:57:15.654Z",
+    "last_included_at": "2026-12-23T00:57:01.638Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -5021,7 +5021,8 @@
         "product": "Origin Energy customer portal",
         "affected_organizations": [
           {
-            "name": "Origin Energy"
+            "name": "Origin Energy",
+            "domain": "originenergy.com.au"
           }
         ]
       },
@@ -15010,7 +15011,20 @@
             }
           }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Latitude.sh compute platform",
+        "company": {
+          "name": "Latitude.sh",
+          "domain": "latitude.sh"
+        },
+        "affected_organizations": [
+          {
+            "name": "Latitude.sh",
+            "domain": "latitude.sh"
+          }
+        ]
+      }
     },
     {
       "id": "cve-2026-0342",
@@ -15393,17 +15407,17 @@
     {
       "id": "cve-2026-127148",
       "type": "vulnerability",
-      "title": "Schneider Electric expands PLC2Shell warning to additional Modicon controllers",
-      "product": "Schneider Electric industrial controllers, battery storage and microgrid systems",
+      "title": "Schneider Electric expands PLC2Shell advisory to additional HMI products",
+      "product": "Schneider Electric industrial controllers, battery storage, microgrid systems and HMI products",
       "cves": [
         "CVE-2026-127148"
       ],
       "severity": "Critical (9.8)",
       "first_reported_at": "2026-12-10T17:33:54.682Z",
-      "updated_at": "2026-12-10T17:33:54.682Z",
+      "updated_at": "2026-12-23T00:57:01.638Z",
       "vendor": "Schneider Electric",
       "exploitability_status": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internal",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
@@ -15459,6 +15473,81 @@
           "cves": [
             "CVE-2026-127148"
           ]
+        },
+        {
+          "id": "evt-live-cve-2026-127148-schneider-scope-v4-2026-12-18",
+          "type": "Vulnerability Scope Update",
+          "title": "Schneider Electric expands PLC2Shell advisory to additional HMI products",
+          "product": "Schneider Electric industrial controllers, battery storage, microgrid systems and HMI products",
+          "severity": "Critical",
+          "reported_at": "2026-12-23T00:57:01.638Z",
+          "source_date": "2026-12-18",
+          "cves": [
+            "CVE-2026-127148"
+          ],
+          "summary": "Schneider Electric's 18 December version 4.0.0 advisory adds HMISCU, GP-Pro EX, Vijeo Designer, EcoStruxure Operator Terminal Expert and Pro-face BLUE, including the specified associated HMI models and CODESYS-driver conditions. The affected runtime can permit unauthenticated remote code execution. The vendor lists mitigations and future remediation for newly added products; confirmed real-world exploitation has not been verified.",
+          "recommended_action": "1. Inventory affected controller and HMI models and applicable driver configurations using the vendor's product table. Remove unused CODESYS drivers where directed by the vendor; restrict communications to trusted controllers, segment control networks, and prevent external access to affected systems.\n2. Coordinate mitigation changes with operational technology owners. Monitor the notice for product-specific fixes and verify the installed firmware or software against the vendor's updated guidance.",
+          "relevant_audience": "Organizations: OT and control-system administrators.",
+          "display_identity": {
+            "affected_organizations": [],
+            "company": {
+              "name": "Schneider Electric",
+              "domain": "se.com"
+            },
+            "product": "Schneider Electric industrial controllers, battery storage, microgrid systems and HMI products"
+          },
+          "affected_technologies": [
+            "HMISCU, GP-Pro EX, Vijeo Designer, EcoStruxure Operator Terminal Expert and Pro-face BLUE; listed HMI and driver conditions apply."
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No deliberate sector targeting established.",
+            "sources": [
+              "https://www.se.com/us/en/download/document/SEVD-2026-341-01/",
+              "https://download.se.com/files?p_Doc_Ref=SEVD-2026-341-01&p_File_Name=SEVD-2026-341-01.pdf&p_enDocType=Security+and+Safety+Notice"
+            ],
+            "checked_at": "2026-12-23T00:57:01.638Z"
+          },
+          "timeline": [
+            "7 December 2026: original Schneider notice.",
+            "18 December 2026: version 4.0.0 scope update.",
+            "22 December 2026: update independently verified."
+          ],
+          "sources": [
+            "https://www.se.com/us/en/download/document/SEVD-2026-341-01/",
+            "https://download.se.com/files?p_Doc_Ref=SEVD-2026-341-01&p_File_Name=SEVD-2026-341-01.pdf&p_enDocType=Security+and+Safety+Notice"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — Published 2026-12-18; still relevant to affected deployments. The vendor update was discovered after publication; earlier cause not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Scope Update\n\n*Product:* Schneider Electric industrial controllers, battery storage, microgrid systems and HMI products\n*Severity:* Critical\n*CVSS:* 9.8 (CVSS 3.1); 9.3 (CVSS 4.0)\n*CVE:* CVE-2026-127148\n*Affected component / scope:* HMISCU, GP-Pro EX, Vijeo Designer, EcoStruxure Operator Terminal Expert and Pro-face BLUE; listed HMI and driver conditions apply.\n\n📅 *Timeline*\n- 7 December 2026: original Schneider notice.\n- 18 December 2026: version 4.0.0 scope update.\n- 22 December 2026: update independently verified.\n\n🎯 *Relevant audience:* Organizations: OT and control-system administrators.\n\n📝 *Summary*\nSchneider Electric's 18 December version 4.0.0 advisory adds HMISCU, GP-Pro EX, Vijeo Designer, EcoStruxure Operator Terminal Expert and Pro-face BLUE, including the specified associated HMI models and CODESYS-driver conditions. The affected runtime can permit unauthenticated remote code execution. The vendor lists mitigations and future remediation for newly added products; confirmed real-world exploitation has not been verified.\n\n✅ *Required action*\n1. Inventory affected controller and HMI models and applicable driver configurations using the vendor's product table. Remove unused CODESYS drivers where directed by the vendor; restrict communications to trusted controllers, segment control networks, and prevent external access to affected systems.\n2. Coordinate mitigation changes with operational technology owners. Monitor the notice for product-specific fixes and verify the installed firmware or software against the vendor's updated guidance.\n\n🔗 *Sources*\nhttps://www.se.com/us/en/download/document/SEVD-2026-341-01/\nhttps://download.se.com/files?p_Doc_Ref=SEVD-2026-341-01&p_File_Name=SEVD-2026-341-01.pdf&p_enDocType=Security+and+Safety+Notice",
+            "website": "Title: Schneider Electric expands PLC2Shell advisory to additional HMI products\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8 (CVSS 3.1); 9.3 (CVSS 4.0)\nThreat Type: Vulnerability Scope Update\nTLP: CLEAR\nCVE: CVE-2026-127148\n\nOverview: Schneider Electric's 18 December version 4.0.0 advisory adds HMISCU, GP-Pro EX, Vijeo Designer, EcoStruxure Operator Terminal Expert and Pro-face BLUE, including the specified associated HMI models and CODESYS-driver conditions. The affected runtime can permit unauthenticated remote code execution. The vendor lists mitigations and future remediation for newly added products; confirmed real-world exploitation has not been verified.\n\nAffected Technologies: HMISCU, GP-Pro EX, Vijeo Designer, EcoStruxure Operator Terminal Expert and Pro-face BLUE; listed HMI and driver conditions apply.\n\nTimeline:\n- 7 December 2026: original Schneider notice.\n- 18 December 2026: version 4.0.0 scope update.\n- 22 December 2026: update independently verified.\n\nMitigation and Immediate Actions:\n1. Inventory affected controller and HMI models and applicable driver configurations using the vendor's product table. Remove unused CODESYS drivers where directed by the vendor; restrict communications to trusted controllers, segment control networks, and prevent external access to affected systems.\n2. Coordinate mitigation changes with operational technology owners. Monitor the notice for product-specific fixes and verify the installed firmware or software against the vendor's updated guidance.\n\nReferences:\nhttps://www.se.com/us/en/download/document/SEVD-2026-341-01/\nhttps://download.se.com/files?p_Doc_Ref=SEVD-2026-341-01&p_File_Name=SEVD-2026-341-01.pdf&p_enDocType=Security+and+Safety+Notice"
+          },
+          "translations": {
+            "ar": {
+              "title": "Schneider Electric توسع نطاق تحذير PLC2Shell ليشمل منتجات واجهات تشغيل إضافية",
+              "type": "تحديث نطاق الثغرة",
+              "product": "Schneider Electric industrial controllers, battery storage, microgrid systems and HMI products",
+              "summary": "أضافت النشرة 4.0.0 الصادرة عن Schneider Electric في 18 ديسمبر منتجات HMISCU وGP-Pro EX وVijeo Designer وEcoStruxure Operator Terminal Expert وPro-face BLUE، بما في ذلك طرازات واجهات التشغيل ذات الصلة وشروط استخدام برنامج تشغيل CODESYS المحددة. قد تتيح الثغرة في بيئة التشغيل تنفيذ تعليمات برمجية عن بُعد دون مصادقة. حدد المورّد تدابير تخفيف وإصلاحات مستقبلية للمنتجات المضافة، ولم يُتحقق من استغلال فعلي.",
+              "recommended_action": "1. احصر طرازات وحدات التحكم وواجهات التشغيل وإعدادات برامج التشغيل المتأثرة وفق جدول المورّد. أزل برامج تشغيل CODESYS غير المستخدمة حيث يوصي المورّد بذلك، واقصر الاتصال على وحدات التحكم الموثوقة، واعزل شبكات التحكم، وامنع الوصول الخارجي إلى الأنظمة المتأثرة.\n2. نسّق تدابير التخفيف مع مسؤولي التقنية التشغيلية، وتابع النشرة لتوفر إصلاحات خاصة بكل منتج، وتحقق من البرامج الثابتة أو البرمجيات المثبتة وفق الإرشادات المحدّثة.",
+              "relevant_audience": "المؤسسات: مسؤولو التقنية التشغيلية وأنظمة التحكم.",
+              "formats": {
+                "chat": "*تنبيه متأخر* — تاريخ النشر 2026-12-18؛ لا يزال مهماً للأنظمة المتأثرة. تم اكتشاف تحديث المورّد بعد النشر، ولم يُحدد سبب التأخر السابق.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث نطاق الثغرة\n\n*المنتج:* Schneider Electric industrial controllers, battery storage, microgrid systems and HMI products\n*الخطورة:* حرجة\n*CVSS:* 9.8 (CVSS 3.1); 9.3 (CVSS 4.0)\n*CVE:* CVE-2026-127148\n*النطاق:* المنتجات المشار إليها؛ تنطبق شروط طرازات واجهات التشغيل وبرامج التشغيل المحددة في النشرة.\n\n📅 *التسلسل الزمني*\n- 7 ديسمبر 2026: النشرة الأصلية.\n- 18 ديسمبر 2026: تحديث النطاق، الإصدار 4.0.0.\n- 22 ديسمبر 2026: التحقق من التحديث.\n\n🎯 *الفئة المعنية:* المؤسسات: مسؤولو التقنية التشغيلية وأنظمة التحكم.\n\n📝 *الملخص*\nأضافت النشرة 4.0.0 الصادرة عن Schneider Electric في 18 ديسمبر منتجات HMISCU وGP-Pro EX وVijeo Designer وEcoStruxure Operator Terminal Expert وPro-face BLUE، بما في ذلك طرازات واجهات التشغيل ذات الصلة وشروط استخدام برنامج تشغيل CODESYS المحددة. قد تتيح الثغرة في بيئة التشغيل تنفيذ تعليمات برمجية عن بُعد دون مصادقة. حدد المورّد تدابير تخفيف وإصلاحات مستقبلية للمنتجات المضافة، ولم يُتحقق من استغلال فعلي.\n\n✅ *الإجراء المطلوب*\n1. احصر طرازات وحدات التحكم وواجهات التشغيل وإعدادات برامج التشغيل المتأثرة وفق جدول المورّد. أزل برامج تشغيل CODESYS غير المستخدمة حيث يوصي المورّد بذلك، واقصر الاتصال على وحدات التحكم الموثوقة، واعزل شبكات التحكم، وامنع الوصول الخارجي إلى الأنظمة المتأثرة.\n2. نسّق تدابير التخفيف مع مسؤولي التقنية التشغيلية، وتابع النشرة لتوفر إصلاحات خاصة بكل منتج، وتحقق من البرامج الثابتة أو البرمجيات المثبتة وفق الإرشادات المحدّثة.\n\n🔗 *المصادر*\nhttps://www.se.com/us/en/download/document/SEVD-2026-341-01/\nhttps://download.se.com/files?p_Doc_Ref=SEVD-2026-341-01&p_File_Name=SEVD-2026-341-01.pdf&p_enDocType=Security+and+Safety+Notice",
+                "website": "العنوان: Schneider Electric توسع نطاق تحذير PLC2Shell ليشمل منتجات واجهات تشغيل إضافية\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8 (CVSS 3.1); 9.3 (CVSS 4.0)\nنوع التهديد: تحديث نطاق الثغرة\nTLP: CLEAR\nCVE: CVE-2026-127148\n\nنظرة عامة: أضافت النشرة 4.0.0 الصادرة عن Schneider Electric في 18 ديسمبر منتجات HMISCU وGP-Pro EX وVijeo Designer وEcoStruxure Operator Terminal Expert وPro-face BLUE، بما في ذلك طرازات واجهات التشغيل ذات الصلة وشروط استخدام برنامج تشغيل CODESYS المحددة. قد تتيح الثغرة في بيئة التشغيل تنفيذ تعليمات برمجية عن بُعد دون مصادقة. حدد المورّد تدابير تخفيف وإصلاحات مستقبلية للمنتجات المضافة، ولم يُتحقق من استغلال فعلي.\n\nالتقنيات المتأثرة: المنتجات المشار إليها؛ تنطبق شروط طرازات واجهات التشغيل وبرامج التشغيل المحددة في النشرة.\n\nالتسلسل الزمني:\n- 7 ديسمبر 2026: النشرة الأصلية.\n- 18 ديسمبر 2026: تحديث النطاق، الإصدار 4.0.0.\n- 22 ديسمبر 2026: التحقق من التحديث.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. احصر طرازات وحدات التحكم وواجهات التشغيل وإعدادات برامج التشغيل المتأثرة وفق جدول المورّد. أزل برامج تشغيل CODESYS غير المستخدمة حيث يوصي المورّد بذلك، واقصر الاتصال على وحدات التحكم الموثوقة، واعزل شبكات التحكم، وامنع الوصول الخارجي إلى الأنظمة المتأثرة.\n2. نسّق تدابير التخفيف مع مسؤولي التقنية التشغيلية، وتابع النشرة لتوفر إصلاحات خاصة بكل منتج، وتحقق من البرامج الثابتة أو البرمجيات المثبتة وفق الإرشادات المحدّثة.\n\nالمراجع:\nhttps://www.se.com/us/en/download/document/SEVD-2026-341-01/\nhttps://download.se.com/files?p_Doc_Ref=SEVD-2026-341-01&p_File_Name=SEVD-2026-341-01.pdf&p_enDocType=Security+and+Safety+Notice"
+              }
+            }
+          },
+          "assessment": {
+            "vendor": "Schneider Electric",
+            "product": "Schneider Electric industrial controllers, battery storage, microgrid systems and HMI products",
+            "exploitability_status": "unknown",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "typical_exposure_evidence": "Vendor recommends isolated control networks and no external access.",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          }
         }
       ],
       "vendors": [
@@ -15479,7 +15568,7 @@
           "name": "Schneider Electric",
           "domain": "se.com"
         },
-        "product": "Schneider Electric industrial controllers, battery storage and microgrid systems"
+        "product": "Schneider Electric industrial controllers, battery storage, microgrid systems and HMI products"
       }
     },
     {
@@ -44010,14 +44099,14 @@
     {
       "id": "cve-2026-140094",
       "type": "vulnerability",
-      "title": "OpenShift template permissions could lead to cluster administrator access",
+      "title": "Red Hat OpenShift: fixes available for CVE-2026-140094 in three release streams",
       "product": "Red Hat OpenShift Container Platform 4 and 5",
       "cves": [
         "CVE-2026-140094"
       ],
       "severity": "Important (Red Hat); Critical CVSS 3.1 score of 9.9",
       "first_reported_at": "2026-12-01T07:20:34.451Z",
-      "updated_at": "2026-12-01T07:20:34.451Z",
+      "updated_at": "2026-12-23T00:57:01.638Z",
       "vendor": "Red Hat",
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
@@ -44077,6 +44166,85 @@
           "cves": [
             "CVE-2026-140094"
           ]
+        },
+        {
+          "id": "evt-live-cve-2026-140094-red-hat-remediation-2026-12-14",
+          "type": "Remediation Update",
+          "title": "Red Hat OpenShift: fixes available for CVE-2026-140094 in three release streams",
+          "product": "Red Hat OpenShift Container Platform 4 and 5",
+          "severity": "Important (Red Hat)",
+          "reported_at": "2026-12-23T00:57:01.638Z",
+          "source_date": "2026-12-14",
+          "cves": [
+            "CVE-2026-140094"
+          ],
+          "summary": "Red Hat's CVE tracker now identifies fixes for the OpenShift API server in releases 5.0.5, 4.22.26 and 4.21.46, respectively. A separate OpenShift 5 API server operator component remains listed as affected, without fixed errata. The flaw can allow an authenticated user with template-creation rights to bypass intended authorization. Active exploitation has not been verified.",
+          "recommended_action": "1. Check the vendor CVE tracker for the exact component and release stream. Upgrade affected API server components through the supported cluster update channel to the listed fixed release or later vendor-approved release, verifying completion and running version.\n2. Review template creation privileges and restrict them to trusted users where operationally feasible. Track the separate affected OpenShift 5 operator for its own fix.",
+          "relevant_audience": "Organizations: OpenShift administrators and security teams.",
+          "display_identity": {
+            "affected_organizations": [],
+            "company": {
+              "name": "Red Hat",
+              "domain": "redhat.com"
+            },
+            "product": "Red Hat OpenShift Container Platform 4 and 5"
+          },
+          "affected_technologies": [
+            "OpenShift API server; separate OpenShift 5 API server operator"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No deliberate sector targeting established.",
+            "sources": [
+              "https://access.redhat.com/security/cve/cve-2026-140094",
+              "https://access.redhat.com/errata/RHSA-2026:113676",
+              "https://access.redhat.com/errata/RHSA-2026:113671",
+              "https://access.redhat.com/errata/RHSA-2026:113696"
+            ],
+            "checked_at": "2026-12-23T00:57:01.638Z"
+          },
+          "timeline": [
+            "30 November 2026: original disclosure.",
+            "14 December 2026: vendor errata.",
+            "22 December 2026: remediation evidence verified."
+          ],
+          "sources": [
+            "https://access.redhat.com/security/cve/cve-2026-140094",
+            "https://access.redhat.com/errata/RHSA-2026:113676",
+            "https://access.redhat.com/errata/RHSA-2026:113671",
+            "https://access.redhat.com/errata/RHSA-2026:113696"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — Published 2026-12-14; still relevant to affected deployments. The vendor update was discovered after publication; earlier cause not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* Red Hat OpenShift Container Platform 4 and 5\n*Severity:* Important (Red Hat)\n*CVSS:* 9.9 (CVSS 3.1 in existing CVE record)\n*CVE:* CVE-2026-140094\n*Affected component / scope:* OpenShift API server; separate OpenShift 5 API server operator\n\n📅 *Timeline*\n- 30 November 2026: original disclosure.\n- 14 December 2026: vendor errata.\n- 22 December 2026: remediation evidence verified.\n\n🎯 *Relevant audience:* Organizations: OpenShift administrators and security teams.\n\n📝 *Summary*\nRed Hat's CVE tracker now identifies fixes for the OpenShift API server in releases 5.0.5, 4.22.26 and 4.21.46, respectively. A separate OpenShift 5 API server operator component remains listed as affected, without fixed errata. The flaw can allow an authenticated user with template-creation rights to bypass intended authorization. Active exploitation has not been verified.\n\n✅ *Required action*\n1. Check the vendor CVE tracker for the exact component and release stream. Upgrade affected API server components through the supported cluster update channel to the listed fixed release or later vendor-approved release, verifying completion and running version.\n2. Review template creation privileges and restrict them to trusted users where operationally feasible. Track the separate affected OpenShift 5 operator for its own fix.\n\n🔗 *Sources*\nhttps://access.redhat.com/security/cve/cve-2026-140094\nhttps://access.redhat.com/errata/RHSA-2026:113676\nhttps://access.redhat.com/errata/RHSA-2026:113671\nhttps://access.redhat.com/errata/RHSA-2026:113696",
+            "website": "Title: Red Hat OpenShift: fixes available for CVE-2026-140094 in three release streams\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.9 (CVSS 3.1 in existing CVE record)\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-140094\n\nOverview: Red Hat's CVE tracker now identifies fixes for the OpenShift API server in releases 5.0.5, 4.22.26 and 4.21.46, respectively. A separate OpenShift 5 API server operator component remains listed as affected, without fixed errata. The flaw can allow an authenticated user with template-creation rights to bypass intended authorization. Active exploitation has not been verified.\n\nAffected Technologies: OpenShift API server; separate OpenShift 5 API server operator\n\nTimeline:\n- 30 November 2026: original disclosure.\n- 14 December 2026: vendor errata.\n- 22 December 2026: remediation evidence verified.\n\nMitigation and Immediate Actions:\n1. Check the vendor CVE tracker for the exact component and release stream. Upgrade affected API server components through the supported cluster update channel to the listed fixed release or later vendor-approved release, verifying completion and running version.\n2. Review template creation privileges and restrict them to trusted users where operationally feasible. Track the separate affected OpenShift 5 operator for its own fix.\n\nReferences:\nhttps://access.redhat.com/security/cve/cve-2026-140094\nhttps://access.redhat.com/errata/RHSA-2026:113676\nhttps://access.redhat.com/errata/RHSA-2026:113671\nhttps://access.redhat.com/errata/RHSA-2026:113696"
+          },
+          "translations": {
+            "ar": {
+              "title": "توفر تصحيحات لثغرة CVE-2026-140094 في ثلاثة فروع من Red Hat OpenShift",
+              "type": "تحديث المعالجة",
+              "product": "Red Hat OpenShift Container Platform 4 and 5",
+              "summary": "يحدد سجل Red Hat تصحيحات لخادم API في إصدارات OpenShift ‏5.0.5 و4.22.26 و4.21.46. ولا يزال مكوّن مستقل لمشغّل خادم API في OpenShift 5 مدرجاً ضمن المكونات المتأثرة دون نشرة إصلاح محددة. قد تسمح الثغرة لمستخدم مصادق عليه لديه صلاحية إنشاء القوالب بتجاوز ضوابط التفويض. لم يُتحقق من استغلال فعلي.",
+              "recommended_action": "1. راجع سجل الثغرة لدى المورّد للمكوّن والإصدار المحددين. حدّث مكونات خادم API المتأثرة عبر قناة تحديث العنقود المدعومة إلى الإصدار المصحح المحدد أو إصدار أحدث معتمد من المورّد، وتحقق من اكتمال التحديث والإصدار العامل.\n2. راجع صلاحيات إنشاء القوالب واقصرها على المستخدمين الموثوقين حيثما أمكن تشغيلياً. تابع الإصلاح الخاص بمكوّن المشغّل المتأثر في OpenShift 5.",
+              "relevant_audience": "المؤسسات: مسؤولو OpenShift وفرق الأمن.",
+              "formats": {
+                "chat": "*تنبيه متأخر* — تاريخ النشر 2026-12-14؛ لا يزال مهماً للأنظمة المتأثرة. تم اكتشاف تحديث المورّد بعد النشر، ولم يُحدد سبب التأخر السابق.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث المعالجة\n\n*المنتج:* Red Hat OpenShift Container Platform 4 and 5\n*الخطورة:* مهمة (تصنيف Red Hat)\n*CVSS:* 9.9 (CVSS 3.1 in existing CVE record)\n*CVE:* CVE-2026-140094\n*النطاق:* خادم API في OpenShift؛ ومكوّن مشغّل خادم API المستقل في OpenShift 5\n\n📅 *التسلسل الزمني*\n- 30 نوفمبر 2026: الإفصاح الأصلي.\n- 14 ديسمبر 2026: نشرات الإصلاح.\n- 22 ديسمبر 2026: التحقق من أدلة المعالجة.\n\n🎯 *الفئة المعنية:* المؤسسات: مسؤولو OpenShift وفرق الأمن.\n\n📝 *الملخص*\nيحدد سجل Red Hat تصحيحات لخادم API في إصدارات OpenShift ‏5.0.5 و4.22.26 و4.21.46. ولا يزال مكوّن مستقل لمشغّل خادم API في OpenShift 5 مدرجاً ضمن المكونات المتأثرة دون نشرة إصلاح محددة. قد تسمح الثغرة لمستخدم مصادق عليه لديه صلاحية إنشاء القوالب بتجاوز ضوابط التفويض. لم يُتحقق من استغلال فعلي.\n\n✅ *الإجراء المطلوب*\n1. راجع سجل الثغرة لدى المورّد للمكوّن والإصدار المحددين. حدّث مكونات خادم API المتأثرة عبر قناة تحديث العنقود المدعومة إلى الإصدار المصحح المحدد أو إصدار أحدث معتمد من المورّد، وتحقق من اكتمال التحديث والإصدار العامل.\n2. راجع صلاحيات إنشاء القوالب واقصرها على المستخدمين الموثوقين حيثما أمكن تشغيلياً. تابع الإصلاح الخاص بمكوّن المشغّل المتأثر في OpenShift 5.\n\n🔗 *المصادر*\nhttps://access.redhat.com/security/cve/cve-2026-140094\nhttps://access.redhat.com/errata/RHSA-2026:113676\nhttps://access.redhat.com/errata/RHSA-2026:113671\nhttps://access.redhat.com/errata/RHSA-2026:113696",
+                "website": "العنوان: توفر تصحيحات لثغرة CVE-2026-140094 في ثلاثة فروع من Red Hat OpenShift\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.9 (CVSS 3.1 in existing CVE record)\nنوع التهديد: تحديث المعالجة\nTLP: CLEAR\nCVE: CVE-2026-140094\n\nنظرة عامة: يحدد سجل Red Hat تصحيحات لخادم API في إصدارات OpenShift ‏5.0.5 و4.22.26 و4.21.46. ولا يزال مكوّن مستقل لمشغّل خادم API في OpenShift 5 مدرجاً ضمن المكونات المتأثرة دون نشرة إصلاح محددة. قد تسمح الثغرة لمستخدم مصادق عليه لديه صلاحية إنشاء القوالب بتجاوز ضوابط التفويض. لم يُتحقق من استغلال فعلي.\n\nالتقنيات المتأثرة: خادم API في OpenShift؛ ومكوّن مشغّل خادم API المستقل في OpenShift 5\n\nالتسلسل الزمني:\n- 30 نوفمبر 2026: الإفصاح الأصلي.\n- 14 ديسمبر 2026: نشرات الإصلاح.\n- 22 ديسمبر 2026: التحقق من أدلة المعالجة.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. راجع سجل الثغرة لدى المورّد للمكوّن والإصدار المحددين. حدّث مكونات خادم API المتأثرة عبر قناة تحديث العنقود المدعومة إلى الإصدار المصحح المحدد أو إصدار أحدث معتمد من المورّد، وتحقق من اكتمال التحديث والإصدار العامل.\n2. راجع صلاحيات إنشاء القوالب واقصرها على المستخدمين الموثوقين حيثما أمكن تشغيلياً. تابع الإصلاح الخاص بمكوّن المشغّل المتأثر في OpenShift 5.\n\nالمراجع:\nhttps://access.redhat.com/security/cve/cve-2026-140094\nhttps://access.redhat.com/errata/RHSA-2026:113676\nhttps://access.redhat.com/errata/RHSA-2026:113671\nhttps://access.redhat.com/errata/RHSA-2026:113696"
+              }
+            }
+          },
+          "assessment": {
+            "vendor": "Red Hat",
+            "product": "Red Hat OpenShift Container Platform 4 and 5",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": "Vendor describes on-premise or private-cloud cluster and authenticated template creation rights; typical public exposure not established.",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null
+          }
         }
       ],
       "vendors": [
@@ -60132,7 +60300,15 @@
       ],
       "vendors": [
         "Apache"
-      ]
+      ],
+      "display_identity": {
+        "product": "Apache Tomcat",
+        "company": {
+          "name": "Apache",
+          "domain": "apache.org"
+        },
+        "affected_organizations": []
+      }
     },
     {
       "id": "cve-group-1djap22",
@@ -60523,16 +60699,17 @@
         }
       ],
       "display_identity": {
+        "product": "YMIRLINK Cuenote FC and Cuenote BASE",
+        "company": {
+          "name": "YMIRLINK",
+          "domain": "ymir.co.jp"
+        },
         "affected_organizations": [
           {
             "name": "YMIRLINK",
             "domain": "ymir.co.jp"
           }
-        ],
-        "company": {
-          "name": "YMIRLINK",
-          "domain": "ymir.co.jp"
-        }
+        ]
       }
     },
     {
@@ -84935,11 +85112,7 @@
       "first_reported_at": "2026-12-16T18:34:50.736Z",
       "updated_at": "2026-12-16T18:34:50.736Z",
       "display_identity": {
-        "product": {
-          "name": "Android tablets",
-          "domain": null
-        },
-        "company": null,
+        "product": "Android tablets",
         "affected_organizations": []
       },
       "events": [
