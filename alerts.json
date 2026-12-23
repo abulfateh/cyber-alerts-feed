@@ -16,12 +16,425 @@
     }
   },
   "counts": {
-    "records": 1974,
-    "vulnerability": 522,
-    "news": 1452,
+    "records": 1978,
+    "vulnerability": 523,
+    "news": 1455,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-luxembourg-igss-nemesiis-2026-12-15",
+      "type": "news",
+      "title": "Luxembourg confirms NemesIIS intrusion into social-security administration servers",
+      "product": "Luxembourg General Inspectorate of Social Security (IGSS) IT systems",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T16:58:15.305Z",
+      "updated_at": "2026-12-23T16:58:15.305Z",
+      "display_identity": {
+        "product": "Luxembourg General Inspectorate of Social Security (IGSS) IT systems",
+        "affected_organizations": [
+          {
+            "name": "Inspection générale de la sécurité sociale (IGSS)",
+            "domain": "igss.gouvernement.lu"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-luxembourg-igss-nemesiis-2026-12-15",
+          "type": "Cyber News – Cyber Incident",
+          "title": "Luxembourg confirms NemesIIS intrusion into social-security administration servers",
+          "product": "Luxembourg General Inspectorate of Social Security (IGSS) IT systems",
+          "severity": "Not rated",
+          "cves": [
+            "CVE-2026-142748"
+          ],
+          "reported_at": "2026-12-23T16:58:15.305Z",
+          "source_date": "2026-12-15",
+          "sources": [
+            "https://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html",
+            "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+          ],
+          "summary": "On 15 December, Luxembourg's Cyber Risk Evaluation Cell (CERC) confirmed a 9 December intrusion into an internet-facing IGSS server through the Critical Microsoft NemesIIS vulnerability. The government reported additional compromised administration servers and access to a technical government-network server. GOVCERT, CTIE and IGSS isolated affected systems and undertook forensic analysis and server reinstalls. The investigation continued; no confirmed data theft or impact on additional agencies was announced. This is a separate incident from the ACT server compromise reported on 21 December.",
+          "recommended_action": "Prioritize applying applicable Microsoft security updates for NemesIIS to exposed and internal affected services. For systems that were reachable before patching, review logs, investigate possible prior compromise and preserve evidence. Contain affected assets, rotate secrets that may have been exposed where warranted, and verify systems before restoration. Monitor official government updates.",
+          "relevant_audience": "Government IT, system administrators and incident response teams",
+          "display_identity": {
+            "product": "Luxembourg General Inspectorate of Social Security (IGSS) IT systems",
+            "affected_organizations": [
+              {
+                "name": "Inspection générale de la sécurité sociale (IGSS)",
+                "domain": "igss.gouvernement.lu"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "IGSS internet-facing and other administration servers, plus one technical server on the government IT network."
+          ],
+          "timeline": [
+            "Intrusion detected: 2026-12-09",
+            "CERC update: 2026-12-15",
+            "First verified: 2026-12-23T16:58:15.305Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident\n\n*Product:* Luxembourg General Inspectorate of Social Security (IGSS) IT systems\n*Severity:* Not rated\n\n📅 *Timeline*\nIntrusion detected: 2026-12-09\nCERC update: 2026-12-15\nFirst verified: 2026-12-23T16:58:15.305Z\n\n🎯 *Relevant audience:* Government IT, system administrators and incident response teams\n\n📝 *Summary*\nOn 15 December, Luxembourg's Cyber Risk Evaluation Cell (CERC) confirmed a 9 December intrusion into an internet-facing IGSS server through the Critical Microsoft NemesIIS vulnerability. The government reported additional compromised administration servers and access to a technical government-network server. GOVCERT, CTIE and IGSS isolated affected systems and undertook forensic analysis and server reinstalls. The investigation continued; no confirmed data theft or impact on additional agencies was announced. This is a separate incident from the ACT server compromise reported on 21 December.\n\n✅ *Required action*\nPrioritize applying applicable Microsoft security updates for NemesIIS to exposed and internal affected services. For systems that were reachable before patching, review logs, investigate possible prior compromise and preserve evidence. Contain affected assets, rotate secrets that may have been exposed where warranted, and verify systems before restoration. Monitor official government updates.\n\n🔗 *Sources*\nhttps://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+            "website": "Title: Luxembourg confirms NemesIIS intrusion into social-security administration servers\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nOverview: On 15 December, Luxembourg's Cyber Risk Evaluation Cell (CERC) confirmed a 9 December intrusion into an internet-facing IGSS server through the Critical Microsoft NemesIIS vulnerability. The government reported additional compromised administration servers and access to a technical government-network server. GOVCERT, CTIE and IGSS isolated affected systems and undertook forensic analysis and server reinstalls. The investigation continued; no confirmed data theft or impact on additional agencies was announced. This is a separate incident from the ACT server compromise reported on 21 December.\n\nAffected Technologies: IGSS internet-facing and other administration servers, plus one technical server on the government IT network.\n\nTimeline:\nIntrusion detected: 2026-12-09\nCERC update: 2026-12-15\nFirst verified: 2026-12-23T16:58:15.305Z\n\nImpacted Sectors: Government\n\nMitigation and Immediate Actions:\nPrioritize applying applicable Microsoft security updates for NemesIIS to exposed and internal affected services. For systems that were reachable before patching, review logs, investigate possible prior compromise and preserve evidence. Contain affected assets, rotate secrets that may have been exposed where warranted, and verify systems before restoration. Monitor official government updates.\n\nReferences:\nhttps://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+          },
+          "translations": {
+            "ar": {
+              "title": "لوكسمبورغ تؤكد اختراق خوادم مفتشية الضمان الاجتماعي عبر NemesIIS",
+              "type": "خبر سيبراني: حادث سيبراني",
+              "product": "أنظمة المفتشية العامة للضمان الاجتماعي في لوكسمبورغ (IGSS)",
+              "summary": "في 15 ديسمبر، أكدت خلية تقييم المخاطر السيبرانية (CERC) في لوكسمبورغ اختراق خادم IGSS متاح للإنترنت بتاريخ 9 ديسمبر عبر ثغرة Microsoft الحرجة NemesIIS. وأفادت الحكومة بتأثر خوادم أخرى للإدارة والوصول إلى خادم تقني على الشبكة الحكومية. عزلت فرق GOVCERT وCTIE وIGSS الأنظمة المتأثرة وأجرت تحليلات جنائية وأعادت تثبيت الخوادم. واستمر التحقيق دون إعلان سرقة بيانات مؤكدة أو تأثير على جهات إضافية. هذا حادث منفصل عن اختراق خوادم ACT المعلن في 21 ديسمبر.",
+              "recommended_action": "أعط الأولوية لتطبيق تحديثات Microsoft الأمنية المنطبقة لمعالجة NemesIIS على الخدمات المتأثرة العامة والداخلية. راجع السجلات وتحقق من احتمالات الاختراق السابق للأنظمة التي كانت قابلة للوصول قبل التصحيح واحفظ الأدلة. احتوِ الأصول المتأثرة وغيّر الأسرار المحتمل تعرضها عند الحاجة، وتحقق من سلامة الأنظمة قبل استعادتها. تابع المستجدات الرسمية الحكومية.",
+              "relevant_audience": "فرق تقنية المعلومات الحكومية ومسؤولو الأنظمة وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "*تنبيه متأخر* — سبب عدم الرصد سابقاً غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حادث سيبراني\n\n*المنتج:* أنظمة المفتشية العامة للضمان الاجتماعي في لوكسمبورغ (IGSS)\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\nرصد الاختراق: 2026-12-09\nتحديث CERC: 2026-12-15\nأول تحقق: 2026-12-23T16:58:15.305Z\n\n🎯 *الجمهور المعني:* فرق تقنية المعلومات الحكومية ومسؤولو الأنظمة وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nفي 15 ديسمبر، أكدت خلية تقييم المخاطر السيبرانية (CERC) في لوكسمبورغ اختراق خادم IGSS متاح للإنترنت بتاريخ 9 ديسمبر عبر ثغرة Microsoft الحرجة NemesIIS. وأفادت الحكومة بتأثر خوادم أخرى للإدارة والوصول إلى خادم تقني على الشبكة الحكومية. عزلت فرق GOVCERT وCTIE وIGSS الأنظمة المتأثرة وأجرت تحليلات جنائية وأعادت تثبيت الخوادم. واستمر التحقيق دون إعلان سرقة بيانات مؤكدة أو تأثير على جهات إضافية. هذا حادث منفصل عن اختراق خوادم ACT المعلن في 21 ديسمبر.\n\n✅ *الإجراء المطلوب*\nأعط الأولوية لتطبيق تحديثات Microsoft الأمنية المنطبقة لمعالجة NemesIIS على الخدمات المتأثرة العامة والداخلية. راجع السجلات وتحقق من احتمالات الاختراق السابق للأنظمة التي كانت قابلة للوصول قبل التصحيح واحفظ الأدلة. احتوِ الأصول المتأثرة وغيّر الأسرار المحتمل تعرضها عند الحاجة، وتحقق من سلامة الأنظمة قبل استعادتها. تابع المستجدات الرسمية الحكومية.\n\n🔗 *المصادر*\nhttps://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+                "website": "العنوان: لوكسمبورغ تؤكد اختراق خوادم مفتشية الضمان الاجتماعي عبر NemesIIS\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حادث سيبراني\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nنظرة عامة: في 15 ديسمبر، أكدت خلية تقييم المخاطر السيبرانية (CERC) في لوكسمبورغ اختراق خادم IGSS متاح للإنترنت بتاريخ 9 ديسمبر عبر ثغرة Microsoft الحرجة NemesIIS. وأفادت الحكومة بتأثر خوادم أخرى للإدارة والوصول إلى خادم تقني على الشبكة الحكومية. عزلت فرق GOVCERT وCTIE وIGSS الأنظمة المتأثرة وأجرت تحليلات جنائية وأعادت تثبيت الخوادم. واستمر التحقيق دون إعلان سرقة بيانات مؤكدة أو تأثير على جهات إضافية. هذا حادث منفصل عن اختراق خوادم ACT المعلن في 21 ديسمبر.\n\nالتقنيات المتأثرة: خوادم IGSS المكشوفة للإنترنت وخوادم أخرى تابعة للإدارة، إضافة إلى خادم تقني على الشبكة الحكومية.\n\nالتسلسل الزمني:\nرصد الاختراق: 2026-12-09\nتحديث CERC: 2026-12-15\nأول تحقق: 2026-12-23T16:58:15.305Z\n\nالقطاعات المتأثرة: القطاع الحكومي\n\nإجراءات التخفيف والإجراءات الفورية:\nأعط الأولوية لتطبيق تحديثات Microsoft الأمنية المنطبقة لمعالجة NemesIIS على الخدمات المتأثرة العامة والداخلية. راجع السجلات وتحقق من احتمالات الاختراق السابق للأنظمة التي كانت قابلة للوصول قبل التصحيح واحفظ الأدلة. احتوِ الأصول المتأثرة وغيّر الأسرار المحتمل تعرضها عند الحاجة، وتحقق من سلامة الأنظمة قبل استعادتها. تابع المستجدات الرسمية الحكومية.\n\nالمراجع:\nhttps://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "impacted_sectors": [
+            "Government"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html"
+            ],
+            "checked_at": "2026-12-23T16:58:35.473Z",
+            "reason": "Evidence confirms affected organizations or services; broader deliberate sector targeting is not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-luxembourg-act-cyber-incident-2026-12-21",
+      "type": "news",
+      "title": "Luxembourg suspends land registry IT services after confirmed server compromise",
+      "product": "Luxembourg Land Registry and Topography Administration (ACT)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T16:58:15.305Z",
+      "updated_at": "2026-12-23T16:58:15.305Z",
+      "display_identity": {
+        "product": "Luxembourg Land Registry and Topography Administration (ACT)",
+        "affected_organizations": [
+          {
+            "name": "Administration du cadastre et de la topographie (ACT)",
+            "domain": "act.public.lu"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-luxembourg-act-cyber-incident-2026-12-21",
+          "type": "Cyber News – Cyber Incident",
+          "title": "Luxembourg suspends land registry IT services after confirmed server compromise",
+          "product": "Luxembourg Land Registry and Topography Administration (ACT)",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-23T16:58:15.305Z",
+          "source_date": "2026-12-21",
+          "sources": [
+            "https://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php11.html"
+          ],
+          "summary": "Luxembourg's Cyber Risk Evaluation Cell (CERC) confirmed on 21 December that malicious activity overnight on 20–21 December compromised ACT servers. GOVCERT, CTIE and the administration took containment measures; all ACT IT applications and services, including the National Geoportal, were suspended temporarily. The technical investigation is assessing the nature and extent of the incident and any data or service impact. No theft, ransomware, attacker attribution or connection to the earlier social-security intrusion has been established.",
+          "recommended_action": "Use official ACT and government channels for availability and restoration updates. Government IT teams should follow established incident response and service continuity procedures, preserve evidence and verify containment and integrity before restoring affected systems.",
+          "relevant_audience": "Luxembourg government service users and public-sector incident response teams",
+          "display_identity": {
+            "product": "Luxembourg Land Registry and Topography Administration (ACT)",
+            "affected_organizations": [
+              {
+                "name": "Administration du cadastre et de la topographie (ACT)",
+                "domain": "act.public.lu"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "ACT IT services and applications, including the National Geoportal"
+          ],
+          "timeline": [
+            "Server compromise: 2026-12-20 to 2026-12-21",
+            "CERC statement: 2026-12-21",
+            "First verified: 2026-12-23T16:58:15.305Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident\n\n*Product:* Luxembourg Land Registry and Topography Administration (ACT)\n*Severity:* Not rated\n\n📅 *Timeline*\nServer compromise: 2026-12-20 to 2026-12-21\nCERC statement: 2026-12-21\nFirst verified: 2026-12-23T16:58:15.305Z\n\n🎯 *Relevant audience:* Luxembourg government service users and public-sector incident response teams\n\n📝 *Summary*\nLuxembourg's Cyber Risk Evaluation Cell (CERC) confirmed on 21 December that malicious activity overnight on 20–21 December compromised ACT servers. GOVCERT, CTIE and the administration took containment measures; all ACT IT applications and services, including the National Geoportal, were suspended temporarily. The technical investigation is assessing the nature and extent of the incident and any data or service impact. No theft, ransomware, attacker attribution or connection to the earlier social-security intrusion has been established.\n\n✅ *Required action*\nUse official ACT and government channels for availability and restoration updates. Government IT teams should follow established incident response and service continuity procedures, preserve evidence and verify containment and integrity before restoring affected systems.\n\n🔗 *Sources*\nhttps://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php11.html",
+            "website": "Title: Luxembourg suspends land registry IT services after confirmed server compromise\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\nCVE: N/A\n\nOverview: Luxembourg's Cyber Risk Evaluation Cell (CERC) confirmed on 21 December that malicious activity overnight on 20–21 December compromised ACT servers. GOVCERT, CTIE and the administration took containment measures; all ACT IT applications and services, including the National Geoportal, were suspended temporarily. The technical investigation is assessing the nature and extent of the incident and any data or service impact. No theft, ransomware, attacker attribution or connection to the earlier social-security intrusion has been established.\n\nAffected Technologies: ACT IT services and applications, including the National Geoportal\n\nTimeline:\nServer compromise: 2026-12-20 to 2026-12-21\nCERC statement: 2026-12-21\nFirst verified: 2026-12-23T16:58:15.305Z\n\nImpacted Sectors: Government\n\nMitigation and Immediate Actions:\nUse official ACT and government channels for availability and restoration updates. Government IT teams should follow established incident response and service continuity procedures, preserve evidence and verify containment and integrity before restoring affected systems.\n\nReferences:\nhttps://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php11.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "لوكسمبورغ توقف خدمات السجل العقاري الإلكترونية عقب اختراق مؤكد للخوادم",
+              "type": "خبر سيبراني: حادث سيبراني",
+              "product": "إدارة السجل العقاري والطبوغرافيا في لوكسمبورغ (ACT)",
+              "summary": "أكدت خلية تقييم المخاطر السيبرانية (CERC) في لوكسمبورغ بتاريخ 21 ديسمبر أن نشاطاً ضاراً خلال ليلة 20 إلى 21 ديسمبر أدى إلى اختراق خوادم ACT. واتخذت فرق GOVCERT وCTIE والإدارة إجراءات احتواء، وأوقفت جميع خدمات وتطبيقات ACT الإلكترونية مؤقتاً بما فيها البوابة الجغرافية الوطنية. لا تزال التحقيقات الفنية تقيّم طبيعة الحادث ونطاقه وأثره المحتمل على البيانات والخدمات. لم تثبت سرقة بيانات أو برمجيات فدية أو هوية المهاجم أو علاقة بالاختراق السابق لجهة الضمان الاجتماعي.",
+              "recommended_action": "تابع قنوات ACT والحكومة الرسمية لمعرفة توفر الخدمات وتحديثات الاستعادة. وعلى فرق تقنية المعلومات الحكومية اتباع إجراءات الاستجابة واستمرارية الخدمات المعتمدة وحفظ الأدلة والتحقق من الاحتواء وسلامة الأنظمة قبل استعادتها.",
+              "relevant_audience": "مستخدمو الخدمات الحكومية في لوكسمبورغ وفرق الاستجابة الحكومية",
+              "formats": {
+                "chat": "*تنبيه متأخر* — سبب عدم الرصد سابقاً غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حادث سيبراني\n\n*المنتج:* إدارة السجل العقاري والطبوغرافيا في لوكسمبورغ (ACT)\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\nاختراق الخوادم: 2026-12-20 إلى 2026-12-21\nبيان CERC: 2026-12-21\nأول تحقق: 2026-12-23T16:58:15.305Z\n\n🎯 *الجمهور المعني:* مستخدمو الخدمات الحكومية في لوكسمبورغ وفرق الاستجابة الحكومية\n\n📝 *الملخص*\nأكدت خلية تقييم المخاطر السيبرانية (CERC) في لوكسمبورغ بتاريخ 21 ديسمبر أن نشاطاً ضاراً خلال ليلة 20 إلى 21 ديسمبر أدى إلى اختراق خوادم ACT. واتخذت فرق GOVCERT وCTIE والإدارة إجراءات احتواء، وأوقفت جميع خدمات وتطبيقات ACT الإلكترونية مؤقتاً بما فيها البوابة الجغرافية الوطنية. لا تزال التحقيقات الفنية تقيّم طبيعة الحادث ونطاقه وأثره المحتمل على البيانات والخدمات. لم تثبت سرقة بيانات أو برمجيات فدية أو هوية المهاجم أو علاقة بالاختراق السابق لجهة الضمان الاجتماعي.\n\n✅ *الإجراء المطلوب*\nتابع قنوات ACT والحكومة الرسمية لمعرفة توفر الخدمات وتحديثات الاستعادة. وعلى فرق تقنية المعلومات الحكومية اتباع إجراءات الاستجابة واستمرارية الخدمات المعتمدة وحفظ الأدلة والتحقق من الاحتواء وسلامة الأنظمة قبل استعادتها.\n\n🔗 *المصادر*\nhttps://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php11.html",
+                "website": "العنوان: لوكسمبورغ توقف خدمات السجل العقاري الإلكترونية عقب اختراق مؤكد للخوادم\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حادث سيبراني\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت خلية تقييم المخاطر السيبرانية (CERC) في لوكسمبورغ بتاريخ 21 ديسمبر أن نشاطاً ضاراً خلال ليلة 20 إلى 21 ديسمبر أدى إلى اختراق خوادم ACT. واتخذت فرق GOVCERT وCTIE والإدارة إجراءات احتواء، وأوقفت جميع خدمات وتطبيقات ACT الإلكترونية مؤقتاً بما فيها البوابة الجغرافية الوطنية. لا تزال التحقيقات الفنية تقيّم طبيعة الحادث ونطاقه وأثره المحتمل على البيانات والخدمات. لم تثبت سرقة بيانات أو برمجيات فدية أو هوية المهاجم أو علاقة بالاختراق السابق لجهة الضمان الاجتماعي.\n\nالتقنيات المتأثرة: خدمات وتطبيقات ACT الإلكترونية بما فيها البوابة الجغرافية الوطنية\n\nالتسلسل الزمني:\nاختراق الخوادم: 2026-12-20 إلى 2026-12-21\nبيان CERC: 2026-12-21\nأول تحقق: 2026-12-23T16:58:15.305Z\n\nالقطاعات المتأثرة: القطاع الحكومي\n\nإجراءات التخفيف والإجراءات الفورية:\nتابع قنوات ACT والحكومة الرسمية لمعرفة توفر الخدمات وتحديثات الاستعادة. وعلى فرق تقنية المعلومات الحكومية اتباع إجراءات الاستجابة واستمرارية الخدمات المعتمدة وحفظ الأدلة والتحقق من الاحتواء وسلامة الأنظمة قبل استعادتها.\n\nالمراجع:\nhttps://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php11.html"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "impacted_sectors": [
+            "Government"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php11.html"
+            ],
+            "checked_at": "2026-12-23T16:58:35.473Z",
+            "reason": "Evidence confirms affected organizations or services; broader deliberate sector targeting is not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-censys-ai-assisted-download-substitution-2026-12-22",
+      "type": "news",
+      "title": "Censys links AI-assisted intrusions into five download sites to Windows malware",
+      "product": "Windows software, game and ROM download sites",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T16:58:15.305Z",
+      "updated_at": "2026-12-23T16:58:15.305Z",
+      "display_identity": {
+        "product": "Windows software, game and ROM download sites",
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-censys-ai-assisted-download-substitution-2026-12-22",
+          "type": "Cyber News – Malware Campaign",
+          "title": "Censys links AI-assisted intrusions into five download sites to Windows malware",
+          "product": "Windows software, game and ROM download sites",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-23T16:58:15.305Z",
+          "source_date": "2026-12-22",
+          "sources": [
+            "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+            "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+          ],
+          "summary": "Censys reported on 22 December that an operator used an AI-assisted workflow to modify download links on five software and game-related sites, distributing Windows malware. Its conclusions draw on exposed operator working records, covering activity from 20–22 December; records show tens of thousands of changed pages or listings, not tens of thousands of infected people. The researchers also identified separate records of account-data copying at MemuPlay and a SoftDeluxe employee application. The malware can enable remote control of a device. The number of users who executed it and whether all affected sites have fully recovered remain unknown.",
+          "recommended_action": "Do not run downloads obtained from the affected sites during or after 20 December until their integrity and the site's recovery are confirmed. If a suspect file was executed, isolate the device from the network, have the security team assess it and preserve evidence, check for unexpected endpoint protection changes, and reset potentially exposed credentials from a clean device if compromise is established. Site operators should verify download integrity, remove unauthorized access and persistence, rotate exposed credentials and restore from trusted copies.",
+          "relevant_audience": "Windows users who obtained files from affected download sites, website operators and security teams",
+          "display_identity": {
+            "product": "Windows software, game and ROM download sites",
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Vimm's Lair, MyRealGames, Ziperto, Windows10Download and ETS2World; separate account-data copying reported at MemuPlay and SoftDeluxe employee application."
+          ],
+          "timeline": [
+            "Observed activity in operator records: 2026-12-20 to 2026-12-22",
+            "Censys report: 2026-12-22",
+            "First verified: 2026-12-23T16:58:15.305Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Malware Campaign\n\n*Product:* Windows software, game and ROM download sites\n*Severity:* Not rated\n\n📅 *Timeline*\nObserved activity in operator records: 2026-12-20 to 2026-12-22\nCensys report: 2026-12-22\nFirst verified: 2026-12-23T16:58:15.305Z\n\n🎯 *Relevant audience:* Windows users who obtained files from affected download sites, website operators and security teams\n\n📝 *Summary*\nCensys reported on 22 December that an operator used an AI-assisted workflow to modify download links on five software and game-related sites, distributing Windows malware. Its conclusions draw on exposed operator working records, covering activity from 20–22 December; records show tens of thousands of changed pages or listings, not tens of thousands of infected people. The researchers also identified separate records of account-data copying at MemuPlay and a SoftDeluxe employee application. The malware can enable remote control of a device. The number of users who executed it and whether all affected sites have fully recovered remain unknown.\n\n✅ *Required action*\nDo not run downloads obtained from the affected sites during or after 20 December until their integrity and the site's recovery are confirmed. If a suspect file was executed, isolate the device from the network, have the security team assess it and preserve evidence, check for unexpected endpoint protection changes, and reset potentially exposed credentials from a clean device if compromise is established. Site operators should verify download integrity, remove unauthorized access and persistence, rotate exposed credentials and restore from trusted copies.\n\n🔗 *Sources*\nhttps://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/\nhttps://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+            "website": "Title: Censys links AI-assisted intrusions into five download sites to Windows malware\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Malware Campaign\nTLP: CLEAR\nCVE: N/A\n\nOverview: Censys reported on 22 December that an operator used an AI-assisted workflow to modify download links on five software and game-related sites, distributing Windows malware. Its conclusions draw on exposed operator working records, covering activity from 20–22 December; records show tens of thousands of changed pages or listings, not tens of thousands of infected people. The researchers also identified separate records of account-data copying at MemuPlay and a SoftDeluxe employee application. The malware can enable remote control of a device. The number of users who executed it and whether all affected sites have fully recovered remain unknown.\n\nAffected Technologies: Vimm's Lair, MyRealGames, Ziperto, Windows10Download and ETS2World; separate account-data copying reported at MemuPlay and SoftDeluxe employee application.\n\nTimeline:\nObserved activity in operator records: 2026-12-20 to 2026-12-22\nCensys report: 2026-12-22\nFirst verified: 2026-12-23T16:58:15.305Z\n\nImpacted Sectors: ICT\n\nMitigation and Immediate Actions:\nDo not run downloads obtained from the affected sites during or after 20 December until their integrity and the site's recovery are confirmed. If a suspect file was executed, isolate the device from the network, have the security team assess it and preserve evidence, check for unexpected endpoint protection changes, and reset potentially exposed credentials from a clean device if compromise is established. Site operators should verify download integrity, remove unauthorized access and persistence, rotate exposed credentials and restore from trusted copies.\n\nReferences:\nhttps://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/\nhttps://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "Censys ترصد اختراقات مدعومة بالذكاء الاصطناعي لخمسة مواقع تنزيل لنشر برمجيات خبيثة على Windows",
+              "type": "خبر سيبراني: حملة برمجيات خبيثة",
+              "product": "مواقع تنزيل برمجيات وألعاب Windows وROM",
+              "summary": "أفادت Censys في 22 ديسمبر بأن مشغلاً استخدم سير عمل مدعوماً بالذكاء الاصطناعي لتغيير روابط التنزيل في خمسة مواقع للبرمجيات والألعاب ونشر برمجيات خبيثة على Windows. تستند النتائج إلى سجلات عمل المشغّل التي كانت مكشوفة، وتشمل نشاطاً بين 20 و22 ديسمبر؛ وتشير السجلات إلى عشرات الآلاف من الصفحات أو القوائم المعدّلة، وليس عشرات الآلاف من المستخدمين المصابين. ورصد الباحثون سجلات منفصلة لنسخ بيانات حسابات من MemuPlay وتطبيق موظفي SoftDeluxe. ويمكن للبرمجية الخبيثة إتاحة التحكم عن بُعد بالجهاز. لا يزال عدد المستخدمين الذين شغّلوها ومدى تعافي المواقع كافة غير معلومين.",
+              "recommended_action": "لا تشغّل الملفات التي تم تنزيلها من المواقع المتأثرة اعتباراً من 20 ديسمبر حتى التحقق من سلامتها ومن تعافي الموقع. إذا تم تشغيل ملف مشبوه، اعزل الجهاز عن الشبكة واطلب من فريق الأمن تقييمه وحفظ الأدلة والتحقق من التغييرات غير المتوقعة في أدوات حماية الأجهزة، وغيّر بيانات الاعتماد المحتمل تعرضها من جهاز موثوق إذا ثبت الاختراق. على مشغلي المواقع التحقق من سلامة التنزيلات وإزالة الوصول غير المصرح به وآليات الاستمرارية وتدوير بيانات الاعتماد المكشوفة والاستعادة من نسخ موثوقة.",
+              "relevant_audience": "مستخدمو Windows الذين نزّلوا ملفات من المواقع المتأثرة ومشغلو المواقع وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حملة برمجيات خبيثة\n\n*المنتج:* مواقع تنزيل برمجيات وألعاب Windows وROM\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\nالنشاط المسجل: 2026-12-20 إلى 2026-12-22\nتقرير Censys: 2026-12-22\nأول تحقق: 2026-12-23T16:58:15.305Z\n\n🎯 *الجمهور المعني:* مستخدمو Windows الذين نزّلوا ملفات من المواقع المتأثرة ومشغلو المواقع وفرق الأمن\n\n📝 *الملخص*\nأفادت Censys في 22 ديسمبر بأن مشغلاً استخدم سير عمل مدعوماً بالذكاء الاصطناعي لتغيير روابط التنزيل في خمسة مواقع للبرمجيات والألعاب ونشر برمجيات خبيثة على Windows. تستند النتائج إلى سجلات عمل المشغّل التي كانت مكشوفة، وتشمل نشاطاً بين 20 و22 ديسمبر؛ وتشير السجلات إلى عشرات الآلاف من الصفحات أو القوائم المعدّلة، وليس عشرات الآلاف من المستخدمين المصابين. ورصد الباحثون سجلات منفصلة لنسخ بيانات حسابات من MemuPlay وتطبيق موظفي SoftDeluxe. ويمكن للبرمجية الخبيثة إتاحة التحكم عن بُعد بالجهاز. لا يزال عدد المستخدمين الذين شغّلوها ومدى تعافي المواقع كافة غير معلومين.\n\n✅ *الإجراء المطلوب*\nلا تشغّل الملفات التي تم تنزيلها من المواقع المتأثرة اعتباراً من 20 ديسمبر حتى التحقق من سلامتها ومن تعافي الموقع. إذا تم تشغيل ملف مشبوه، اعزل الجهاز عن الشبكة واطلب من فريق الأمن تقييمه وحفظ الأدلة والتحقق من التغييرات غير المتوقعة في أدوات حماية الأجهزة، وغيّر بيانات الاعتماد المحتمل تعرضها من جهاز موثوق إذا ثبت الاختراق. على مشغلي المواقع التحقق من سلامة التنزيلات وإزالة الوصول غير المصرح به وآليات الاستمرارية وتدوير بيانات الاعتماد المكشوفة والاستعادة من نسخ موثوقة.\n\n🔗 *المصادر*\nhttps://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/\nhttps://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+                "website": "العنوان: Censys ترصد اختراقات مدعومة بالذكاء الاصطناعي لخمسة مواقع تنزيل لنشر برمجيات خبيثة على Windows\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حملة برمجيات خبيثة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت Censys في 22 ديسمبر بأن مشغلاً استخدم سير عمل مدعوماً بالذكاء الاصطناعي لتغيير روابط التنزيل في خمسة مواقع للبرمجيات والألعاب ونشر برمجيات خبيثة على Windows. تستند النتائج إلى سجلات عمل المشغّل التي كانت مكشوفة، وتشمل نشاطاً بين 20 و22 ديسمبر؛ وتشير السجلات إلى عشرات الآلاف من الصفحات أو القوائم المعدّلة، وليس عشرات الآلاف من المستخدمين المصابين. ورصد الباحثون سجلات منفصلة لنسخ بيانات حسابات من MemuPlay وتطبيق موظفي SoftDeluxe. ويمكن للبرمجية الخبيثة إتاحة التحكم عن بُعد بالجهاز. لا يزال عدد المستخدمين الذين شغّلوها ومدى تعافي المواقع كافة غير معلومين.\n\nالتقنيات المتأثرة: Vimm's Lair وMyRealGames وZiperto وWindows10Download وETS2World؛ ورُصد نسخ بيانات حسابات منفصلة من MemuPlay وتطبيق موظفي SoftDeluxe.\n\nالتسلسل الزمني:\nالنشاط المسجل: 2026-12-20 إلى 2026-12-22\nتقرير Censys: 2026-12-22\nأول تحقق: 2026-12-23T16:58:15.305Z\n\nالقطاعات المتأثرة: قطاع تقنية المعلومات والاتصالات\n\nإجراءات التخفيف والإجراءات الفورية:\nلا تشغّل الملفات التي تم تنزيلها من المواقع المتأثرة اعتباراً من 20 ديسمبر حتى التحقق من سلامتها ومن تعافي الموقع. إذا تم تشغيل ملف مشبوه، اعزل الجهاز عن الشبكة واطلب من فريق الأمن تقييمه وحفظ الأدلة والتحقق من التغييرات غير المتوقعة في أدوات حماية الأجهزة، وغيّر بيانات الاعتماد المحتمل تعرضها من جهاز موثوق إذا ثبت الاختراق. على مشغلي المواقع التحقق من سلامة التنزيلات وإزالة الوصول غير المصرح به وآليات الاستمرارية وتدوير بيانات الاعتماد المكشوفة والاستعادة من نسخ موثوقة.\n\nالمراجع:\nhttps://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/\nhttps://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "impacted_sectors": [
+            "ICT"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+            ],
+            "checked_at": "2026-12-23T16:58:35.473Z",
+            "reason": "Evidence confirms affected organizations or services; broader deliberate sector targeting is not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-142621",
+      "type": "vulnerability",
+      "title": "Grafana fixes critical code-execution vulnerability in SQL expressions",
+      "product": "Grafana OSS and Enterprise",
+      "cves": [
+        "CVE-2026-142621"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-23T16:58:15.305Z",
+      "updated_at": "2026-12-23T16:58:15.305Z",
+      "display_identity": {
+        "product": "Grafana OSS and Enterprise",
+        "company": {
+          "name": "Grafana Labs",
+          "domain": "grafana.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Grafana Labs",
+      "assessment": {
+        "vendor": "Grafana Labs",
+        "product": "Grafana OSS and Enterprise",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "CISA ADP 23 December SSVC exploitation none; no real-world exploitation reported by official advisory.",
+        "configuration_required": "unknown",
+        "configuration_required_evidence": "SQL expressions enabled by default from 13.1.0; earlier affected releases require toggle. Anonymous exposure specifically requires anonymous Viewer configuration; authenticated Viewer access also affected.",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://grafana.com/security/security-advisories/cve-2026-142621/",
+            "https://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/"
+          ],
+          "notes": "Grafana explicitly documents unauthenticated public access when anonymous Viewer is enabled; that viewer can invoke affected queries. Actual deployment and public exposure are not established.",
+          "reviewed_at": "2026-12-23T16:58:15.305Z"
+        },
+        "public_exploit_status": "unknown",
+        "public_exploit_evidence": "No working public PoC verified; CISA ADP lists exploitation none.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No independently quantified trend comparison for this CVE.",
+        "social_trend_checked_at": null
+      },
+      "typical_exposure": "usually_internet_facing",
+      "exposure_detail": "potentially_internet_facing",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://grafana.com/security/security-advisories/cve-2026-142621/",
+          "https://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/"
+        ],
+        "notes": "Grafana explicitly documents unauthenticated public access when anonymous Viewer is enabled; that viewer can invoke affected queries. Actual deployment and public exposure are not established.",
+        "reviewed_at": "2026-12-23T16:58:15.305Z"
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-142621-grafana-sql-expressions-2026-12-22",
+          "type": "Vulnerability Alert",
+          "title": "Grafana fixes critical code-execution vulnerability in SQL expressions",
+          "product": "Grafana OSS and Enterprise",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-142621"
+          ],
+          "reported_at": "2026-12-23T16:58:15.305Z",
+          "source_date": "2026-12-22",
+          "sources": [
+            "https://grafana.com/security/security-advisories/cve-2026-142621/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-142621",
+            "https://github.com/grafana/grafana/releases/tag/v13.4.1",
+            "https://github.com/grafana/grafana/releases/tag/v13.3.4",
+            "https://github.com/grafana/grafana/releases/tag/v13.2.9",
+            "https://github.com/grafana/grafana/releases/tag/v13.1.13",
+            "https://github.com/grafana/grafana/releases/tag/v13.0.16",
+            "https://github.com/grafana/grafana/releases/tag/v12.4.18",
+            "https://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/"
+          ],
+          "summary": "Grafana Labs disclosed CVE-2026-142621, a concurrency-related memory corruption flaw rated 9.2 (CVSS 4.0). A user with Viewer access can cause the server to fail or potentially execute code with the Grafana process's privileges. Anonymous users can reach the affected functionality when anonymous Viewer access is configured. SQL expressions are enabled by default from Grafana 13.1.0. CISA's enrichment on 23 December records no known exploitation; neither the vendor nor the reviewed sources establishes a public working exploit. Grafana’s release notes identify six patched branches.",
+          "recommended_action": "Upgrade to the supported patched release for your branch: 13.4.1, 13.3.4, 13.2.9, 13.1.13, 13.0.16 or 12.4.18. For older branches without a confirmed fix, migrate to a supported patched version. If patching must wait, disable SQL expressions as the vendor advises; restrict public dashboard access and disable unnecessary anonymous Viewer access. Review unusual Grafana server activity and verify the actual running release.",
+          "relevant_audience": "Organizations running self-managed Grafana and platform/security administrators",
+          "display_identity": {
+            "product": "Grafana OSS and Enterprise",
+            "company": {
+              "name": "Grafana Labs",
+              "domain": "grafana.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Grafana OSS and Enterprise; CNA explicitly lists 12.1.10, 12.2.8, 12.3.6, 12.4.2 and 13.0.0 as affected. SQL expressions default-enabled from 13.1.0; earlier affected versions require the feature enabled. Vendor releases confirm fixes 13.4.1, 13.3.4, 13.2.9, 13.1.13, 13.0.16 and 12.4.18."
+          ],
+          "timeline": [
+            "Vendor disclosure and fixed releases: 2026-12-22",
+            "CVE record published: 2026-12-22T20:33:01Z",
+            "First verified: 2026-12-23T16:58:15.305Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Grafana OSS and Enterprise\n*Severity:* Critical\n*CVSS:* 9.2 (v4.0)\n*CVE:* CVE-2026-142621\n*Affected technologies:* Grafana OSS and Enterprise; CNA explicitly lists 12.1.10, 12.2.8, 12.3.6, 12.4.2 and 13.0.0 as affected. SQL expressions default-enabled from 13.1.0; earlier affected versions require the feature enabled. Vendor releases confirm fixes 13.4.1, 13.3.4, 13.2.9, 13.1.13, 13.0.16 and 12.4.18.\n\n📅 *Timeline*\nVendor disclosure and fixed releases: 2026-12-22\nCVE record published: 2026-12-22T20:33:01Z\nFirst verified: 2026-12-23T16:58:15.305Z\n\n🎯 *Relevant audience:* Organizations running self-managed Grafana and platform/security administrators\n\n📝 *Summary*\nGrafana Labs disclosed CVE-2026-142621, a concurrency-related memory corruption flaw rated 9.2 (CVSS 4.0). A user with Viewer access can cause the server to fail or potentially execute code with the Grafana process's privileges. Anonymous users can reach the affected functionality when anonymous Viewer access is configured. SQL expressions are enabled by default from Grafana 13.1.0. CISA's enrichment on 23 December records no known exploitation; neither the vendor nor the reviewed sources establishes a public working exploit. Grafana’s release notes identify six patched branches.\n\n✅ *Required action*\nUpgrade to the supported patched release for your branch: 13.4.1, 13.3.4, 13.2.9, 13.1.13, 13.0.16 or 12.4.18. For older branches without a confirmed fix, migrate to a supported patched version. If patching must wait, disable SQL expressions as the vendor advises; restrict public dashboard access and disable unnecessary anonymous Viewer access. Review unusual Grafana server activity and verify the actual running release.\n\n🔗 *Sources*\nhttps://grafana.com/security/security-advisories/cve-2026-142621/\nhttps://www.cve.org/CVERecord?id=CVE-2026-142621\nhttps://github.com/grafana/grafana/releases/tag/v13.4.1\nhttps://github.com/grafana/grafana/releases/tag/v13.3.4\nhttps://github.com/grafana/grafana/releases/tag/v13.2.9\nhttps://github.com/grafana/grafana/releases/tag/v13.1.13\nhttps://github.com/grafana/grafana/releases/tag/v13.0.16\nhttps://github.com/grafana/grafana/releases/tag/v12.4.18\nhttps://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/",
+            "website": "Title: Grafana fixes critical code-execution vulnerability in SQL expressions\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.2 (v4.0)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-142621\n\nOverview: Grafana Labs disclosed CVE-2026-142621, a concurrency-related memory corruption flaw rated 9.2 (CVSS 4.0). A user with Viewer access can cause the server to fail or potentially execute code with the Grafana process's privileges. Anonymous users can reach the affected functionality when anonymous Viewer access is configured. SQL expressions are enabled by default from Grafana 13.1.0. CISA's enrichment on 23 December records no known exploitation; neither the vendor nor the reviewed sources establishes a public working exploit. Grafana’s release notes identify six patched branches.\n\nAffected Technologies: Grafana OSS and Enterprise; CNA explicitly lists 12.1.10, 12.2.8, 12.3.6, 12.4.2 and 13.0.0 as affected. SQL expressions default-enabled from 13.1.0; earlier affected versions require the feature enabled. Vendor releases confirm fixes 13.4.1, 13.3.4, 13.2.9, 13.1.13, 13.0.16 and 12.4.18.\n\nTimeline:\nVendor disclosure and fixed releases: 2026-12-22\nCVE record published: 2026-12-22T20:33:01Z\nFirst verified: 2026-12-23T16:58:15.305Z\n\nMitigation and Immediate Actions:\nUpgrade to the supported patched release for your branch: 13.4.1, 13.3.4, 13.2.9, 13.1.13, 13.0.16 or 12.4.18. For older branches without a confirmed fix, migrate to a supported patched version. If patching must wait, disable SQL expressions as the vendor advises; restrict public dashboard access and disable unnecessary anonymous Viewer access. Review unusual Grafana server activity and verify the actual running release.\n\nReferences:\nhttps://grafana.com/security/security-advisories/cve-2026-142621/\nhttps://www.cve.org/CVERecord?id=CVE-2026-142621\nhttps://github.com/grafana/grafana/releases/tag/v13.4.1\nhttps://github.com/grafana/grafana/releases/tag/v13.3.4\nhttps://github.com/grafana/grafana/releases/tag/v13.2.9\nhttps://github.com/grafana/grafana/releases/tag/v13.1.13\nhttps://github.com/grafana/grafana/releases/tag/v13.0.16\nhttps://github.com/grafana/grafana/releases/tag/v12.4.18\nhttps://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Grafana تصلح ثغرة حرجة لتنفيذ التعليمات البرمجية في تعبيرات SQL",
+              "type": "تنبيه ثغرة",
+              "product": "Grafana OSS وEnterprise",
+              "summary": "كشفت Grafana Labs عن CVE-2026-142621، وهي ثغرة فساد ذاكرة مرتبطة بالتزامن بتقييم 9.2 وفق CVSS 4.0. يمكن لمستخدم بصلاحية Viewer التسبب في تعطل الخادم أو احتمال تنفيذ تعليمات برمجية بصلاحيات عملية Grafana. ويستطيع الزائر المجهول الوصول إلى الوظيفة المتأثرة عند تهيئة الوصول المجهول بصلاحية Viewer. تعمل تعبيرات SQL افتراضياً منذ Grafana 13.1.0. تشير بيانات CISA في 23 ديسمبر إلى عدم وجود استغلال معروف، ولم تثبت الشركة أو المصادر التي تمت مراجعتها توفر استغلال علني عامل. تحدد ملاحظات الإصدار ستة فروع مصححة.",
+              "recommended_action": "حدّث إلى الإصدار المدعوم المصحح المناسب للفرع: 13.4.1 أو 13.3.4 أو 13.2.9 أو 13.1.13 أو 13.0.16 أو 12.4.18. انتقل إلى إصدار مدعوم مصحح إذا كان الفرع القديم لا يتوفر له إصلاح مؤكد. عند تعذر التحديث فوراً، عطّل تعبيرات SQL وفق إرشادات الشركة وقيّد الوصول العام وعطّل وصول Viewer المجهول غير الضروري. راجع النشاط غير المعتاد للخادم وتحقق من الإصدار العامل فعلياً.",
+              "relevant_audience": "المؤسسات التي تدير Grafana ذاتياً ومسؤولو المنصات والأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Grafana OSS وEnterprise\n*الخطورة:* حرجة\n*CVSS:* 9.2 (v4.0)\n*CVE:* CVE-2026-142621\n*التقنيات المتأثرة:* Grafana OSS وEnterprise؛ يسرد سجل الجهة المخصصة للثغرة الإصدارات 12.1.10 و12.2.8 و12.3.6 و12.4.2 و13.0.0 كمتأثرة. الخاصية مفعلة افتراضياً منذ 13.1.0 وتتطلب التفعيل في الإصدارات المتأثرة الأقدم. تؤكد إصدارات الشركة الإصلاحات في 13.4.1 و13.3.4 و13.2.9 و13.1.13 و13.0.16 و12.4.18.\n\n📅 *التسلسل الزمني*\nإفصاح الشركة وإصدارات الإصلاح: 2026-12-22\nنشر سجل الثغرة: 2026-12-22T20:33:01Z\nأول تحقق: 2026-12-23T16:58:15.305Z\n\n🎯 *الجمهور المعني:* المؤسسات التي تدير Grafana ذاتياً ومسؤولو المنصات والأمن\n\n📝 *الملخص*\nكشفت Grafana Labs عن CVE-2026-142621، وهي ثغرة فساد ذاكرة مرتبطة بالتزامن بتقييم 9.2 وفق CVSS 4.0. يمكن لمستخدم بصلاحية Viewer التسبب في تعطل الخادم أو احتمال تنفيذ تعليمات برمجية بصلاحيات عملية Grafana. ويستطيع الزائر المجهول الوصول إلى الوظيفة المتأثرة عند تهيئة الوصول المجهول بصلاحية Viewer. تعمل تعبيرات SQL افتراضياً منذ Grafana 13.1.0. تشير بيانات CISA في 23 ديسمبر إلى عدم وجود استغلال معروف، ولم تثبت الشركة أو المصادر التي تمت مراجعتها توفر استغلال علني عامل. تحدد ملاحظات الإصدار ستة فروع مصححة.\n\n✅ *الإجراء المطلوب*\nحدّث إلى الإصدار المدعوم المصحح المناسب للفرع: 13.4.1 أو 13.3.4 أو 13.2.9 أو 13.1.13 أو 13.0.16 أو 12.4.18. انتقل إلى إصدار مدعوم مصحح إذا كان الفرع القديم لا يتوفر له إصلاح مؤكد. عند تعذر التحديث فوراً، عطّل تعبيرات SQL وفق إرشادات الشركة وقيّد الوصول العام وعطّل وصول Viewer المجهول غير الضروري. راجع النشاط غير المعتاد للخادم وتحقق من الإصدار العامل فعلياً.\n\n🔗 *المصادر*\nhttps://grafana.com/security/security-advisories/cve-2026-142621/\nhttps://www.cve.org/CVERecord?id=CVE-2026-142621\nhttps://github.com/grafana/grafana/releases/tag/v13.4.1\nhttps://github.com/grafana/grafana/releases/tag/v13.3.4\nhttps://github.com/grafana/grafana/releases/tag/v13.2.9\nhttps://github.com/grafana/grafana/releases/tag/v13.1.13\nhttps://github.com/grafana/grafana/releases/tag/v13.0.16\nhttps://github.com/grafana/grafana/releases/tag/v12.4.18\nhttps://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/",
+                "website": "العنوان: Grafana تصلح ثغرة حرجة لتنفيذ التعليمات البرمجية في تعبيرات SQL\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.2 (v4.0)\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-142621\n\nنظرة عامة: كشفت Grafana Labs عن CVE-2026-142621، وهي ثغرة فساد ذاكرة مرتبطة بالتزامن بتقييم 9.2 وفق CVSS 4.0. يمكن لمستخدم بصلاحية Viewer التسبب في تعطل الخادم أو احتمال تنفيذ تعليمات برمجية بصلاحيات عملية Grafana. ويستطيع الزائر المجهول الوصول إلى الوظيفة المتأثرة عند تهيئة الوصول المجهول بصلاحية Viewer. تعمل تعبيرات SQL افتراضياً منذ Grafana 13.1.0. تشير بيانات CISA في 23 ديسمبر إلى عدم وجود استغلال معروف، ولم تثبت الشركة أو المصادر التي تمت مراجعتها توفر استغلال علني عامل. تحدد ملاحظات الإصدار ستة فروع مصححة.\n\nالتقنيات المتأثرة: Grafana OSS وEnterprise؛ يسرد سجل الجهة المخصصة للثغرة الإصدارات 12.1.10 و12.2.8 و12.3.6 و12.4.2 و13.0.0 كمتأثرة. الخاصية مفعلة افتراضياً منذ 13.1.0 وتتطلب التفعيل في الإصدارات المتأثرة الأقدم. تؤكد إصدارات الشركة الإصلاحات في 13.4.1 و13.3.4 و13.2.9 و13.1.13 و13.0.16 و12.4.18.\n\nالتسلسل الزمني:\nإفصاح الشركة وإصدارات الإصلاح: 2026-12-22\nنشر سجل الثغرة: 2026-12-22T20:33:01Z\nأول تحقق: 2026-12-23T16:58:15.305Z\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث إلى الإصدار المدعوم المصحح المناسب للفرع: 13.4.1 أو 13.3.4 أو 13.2.9 أو 13.1.13 أو 13.0.16 أو 12.4.18. انتقل إلى إصدار مدعوم مصحح إذا كان الفرع القديم لا يتوفر له إصلاح مؤكد. عند تعذر التحديث فوراً، عطّل تعبيرات SQL وفق إرشادات الشركة وقيّد الوصول العام وعطّل وصول Viewer المجهول غير الضروري. راجع النشاط غير المعتاد للخادم وتحقق من الإصدار العامل فعلياً.\n\nالمراجع:\nhttps://grafana.com/security/security-advisories/cve-2026-142621/\nhttps://www.cve.org/CVERecord?id=CVE-2026-142621\nhttps://github.com/grafana/grafana/releases/tag/v13.4.1\nhttps://github.com/grafana/grafana/releases/tag/v13.3.4\nhttps://github.com/grafana/grafana/releases/tag/v13.2.9\nhttps://github.com/grafana/grafana/releases/tag/v13.1.13\nhttps://github.com/grafana/grafana/releases/tag/v13.0.16\nhttps://github.com/grafana/grafana/releases/tag/v12.4.18\nhttps://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/"
+              },
+              "evidence": {
+                "typical_exposure_evidence": "وثقت Grafana وصول الزائر دون مصادقة عند تفعيل Viewer المجهول؛ ويمكن لهذا الدور الوصول إلى الوظيفة المتأثرة. مدى التعرض الفعلي يعتمد على النشر.",
+                "configuration_required_evidence": "تُفعّل تعبيرات SQL افتراضياً منذ 13.1.0، وتتطلب التفعيل في الإصدارات المتأثرة الأقدم؛ ويتطلب وصول الزائر تفعيل Viewer المجهول."
+              }
+            }
+          },
+          "delayed_alert": false,
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "source_published_at": "2026-12-22T20:33:01.325Z",
+          "assessment": {
+            "vendor": "Grafana Labs",
+            "product": "Grafana OSS and Enterprise",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "CISA ADP 23 December SSVC exploitation none; no real-world exploitation reported by official advisory.",
+            "configuration_required": "unknown",
+            "configuration_required_evidence": "SQL expressions enabled by default from 13.1.0; earlier affected releases require toggle. Anonymous exposure specifically requires anonymous Viewer configuration; authenticated Viewer access also affected.",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://grafana.com/security/security-advisories/cve-2026-142621/",
+                "https://grafana.com/docs/grafana/latest/setup-grafana/configure-access/configure-authentication/anonymous-auth/"
+              ],
+              "notes": "Grafana explicitly documents unauthenticated public access when anonymous Viewer is enabled; that viewer can invoke affected queries. Actual deployment and public exposure are not established.",
+              "reviewed_at": "2026-12-23T16:58:15.305Z"
+            },
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "No working public PoC verified; CISA ADP lists exploitation none.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No independently quantified trend comparison for this CVE.",
+            "social_trend_checked_at": null
+          },
+          "affected_versions": [
+            "12.1.10",
+            "12.2.8",
+            "12.3.6",
+            "12.4.2",
+            "13.0.0"
+          ],
+          "fixed_versions": [
+            "13.4.1",
+            "13.3.4",
+            "13.2.9",
+            "13.1.13",
+            "13.0.16",
+            "12.4.18"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-orlando-health-cyber-event-2026-12-21",
       "type": "news",
