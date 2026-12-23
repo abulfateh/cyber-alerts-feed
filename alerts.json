@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-23T01:56:08.437Z",
+    "last_included_at": "2026-12-23T04:55:57.463Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 1943,
-    "vulnerability": 514,
-    "news": 1429,
+    "records": 1950,
+    "vulnerability": 518,
+    "news": 1432,
     "updates": 2116
   },
   "items": [
@@ -84211,7 +84211,8 @@
       "display_identity": {
         "affected_organizations": [
           {
-            "name": "Alliance Aviation Services"
+            "name": "Alliance Aviation Services",
+            "domain": "allianceairlines.com.au"
           }
         ]
       },
@@ -91375,6 +91376,749 @@
             "social_trend": "unknown",
             "social_trend_checked_at": null
           }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-151070",
+      "type": "vulnerability",
+      "title": "PHP fixes critical SQL injection risk in MySQL connections using gb18030",
+      "product": "PHP runtime",
+      "vendor": "PHP Group",
+      "cves": [
+        "CVE-2026-151070"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-23T03:58:06.112Z",
+      "updated_at": "2026-12-23T03:58:06.112Z",
+      "display_identity": {
+        "product": "PHP runtime",
+        "company": {
+          "name": "PHP Group",
+          "domain": "php.net"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "PHP Group",
+        "product": "PHP runtime",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "No actual exploitation confirmed in the reviewed authoritative sources.",
+        "configuration_required": "non_default_required",
+        "configuration_required_evidence": "The CNA limits the affected path to gb18030 connections and affected client escaping.",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "typical_exposure_evidence": "CSA describes remote SQL injection in affected PHP applications; public application inputs can reach the affected processing when deployed in such a web app. Source: https://www.cve.org/CVERecord?id=2026-151070",
+        "public_exploit_status": "unknown",
+        "public_exploit_evidence": "Not verified.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No verified baseline.",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-php-cve-2026-151070-2026-12-17",
+          "type": "Vulnerability Alert",
+          "title": "PHP fixes critical SQL injection risk in MySQL connections using gb18030",
+          "product": "PHP runtime",
+          "severity": "Critical",
+          "reported_at": "2026-12-23T03:58:06.112Z",
+          "source_date": "2026-12-17",
+          "source_published_at": "2026-12-17T14:16:58.016Z",
+          "cves": [
+            "CVE-2026-151070"
+          ],
+          "sources": [
+            "https://www.cve.org/CVERecord?id=2026-151070",
+            "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-185/",
+            "https://access.redhat.com/security/vulnerabilities/RHSB-2026-023"
+          ],
+          "summary": "PHP's CNA confirmed a critical database injection weakness limited to applications using the gb18030 MySQL connection character set and affected client-side escaping. Other character sets and server-side prepared statements are not affected by this issue. No real-world exploitation was verified.",
+          "recommended_action": "1. Update the applicable PHP branch to 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1 and verify the running version.\n2. Until patched, migrate affected connections away from gb18030 where compatible or use server-side prepared statements; verify the application configuration.",
+          "relevant_audience": "Organizations: PHP web application administrators and hosting providers",
+          "display_identity": {
+            "product": "PHP runtime",
+            "company": {
+              "name": "PHP Group",
+              "domain": "php.net"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "PHP runtime PHP <8.2.37; 8.3.0–8.3.37; 8.4.0–8.4.28; 8.5.0–8.5.13; 8.6.0"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=2026-151070",
+              "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-185/",
+              "https://access.redhat.com/security/vulnerabilities/RHSB-2026-023"
+            ],
+            "checked_at": "2026-12-23T04:56:05.604Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "Original public disclosure: 2026-12-17"
+          ],
+          "assessment": {
+            "vendor": "PHP Group",
+            "product": "PHP runtime",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "No actual exploitation confirmed in the reviewed authoritative sources.",
+            "configuration_required": "non_default_required",
+            "configuration_required_evidence": "The CNA limits the affected path to gb18030 connections and affected client escaping.",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": "CSA describes remote SQL injection in affected PHP applications; public application inputs can reach the affected processing when deployed in such a web app. Source: https://www.cve.org/CVERecord?id=2026-151070",
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "Not verified.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No verified baseline.",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal public disclosure: 2026-12-17. Late discovery during source reconciliation; the vendor fixes remain relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* PHP runtime\n*Severity:* Critical\n*CVSS:* 9.3 (4.0)\n*CVE:* CVE-2026-151070\n*Affected versions:* PHP <8.2.37; 8.3.0–8.3.37; 8.4.0–8.4.28; 8.5.0–8.5.13; 8.6.0\n*Affected component / scope:* MySQL native driver (mysqlnd), gb18030 connections\n*Attack type:* SQL injection\n\n📅 *Timeline*\n- Original public disclosure: 2026-12-17\n\n🎯 *Relevant audience:* Organizations: PHP web application administrators and hosting providers\n\n📝 *Summary*\nPHP's CNA confirmed a critical database injection weakness limited to applications using the gb18030 MySQL connection character set and affected client-side escaping. Other character sets and server-side prepared statements are not affected by this issue. No real-world exploitation was verified.\n\n✅ *Required action*\n1. Update the applicable PHP branch to 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1 and verify the running version.\n2. Until patched, migrate affected connections away from gb18030 where compatible or use server-side prepared statements; verify the application configuration.\n\n🔗 *Sources*\nPHP CNA record:\nhttps://www.cve.org/CVERecord?id=2026-151070\n\nSingapore CSA:\nhttps://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-185/\n\nRed Hat bulletin:\nhttps://access.redhat.com/security/vulnerabilities/RHSB-2026-023",
+            "website": "Title: PHP fixes critical SQL injection risk in MySQL connections using gb18030\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3\nThreat Type: SQL injection\nTLP: CLEAR\nCVE: CVE-2026-151070\n\nOverview: PHP's CNA confirmed a critical database injection weakness limited to applications using the gb18030 MySQL connection character set and affected client-side escaping. Other character sets and server-side prepared statements are not affected by this issue. No real-world exploitation was verified.\n\nAffected Technologies: PHP runtime (PHP <8.2.37; 8.3.0–8.3.37; 8.4.0–8.4.28; 8.5.0–8.5.13; 8.6.0)\n\nMitigation and Immediate Actions:\n1. Update the applicable PHP branch to 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1 and verify the running version.\n2. Until patched, migrate affected connections away from gb18030 where compatible or use server-side prepared statements; verify the application configuration.\n\nReferences:\nPHP CNA record:\nhttps://www.cve.org/CVERecord?id=2026-151070\n\nSingapore CSA:\nhttps://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-185/\n\nRed Hat bulletin:\nhttps://access.redhat.com/security/vulnerabilities/RHSB-2026-023"
+          },
+          "translations": {
+            "ar": {
+              "title": "PHP يصلح ثغرة حرجة لحقن SQL في اتصالات MySQL بترميز gb18030",
+              "type": "تنبيه ثغرة",
+              "product": "PHP runtime",
+              "summary": "أكد فريق PHP ثغرة حرجة لحقن استعلامات قاعدة البيانات في تطبيقات تستخدم ترميز gb18030 لاتصال MySQL وآلية معالجة النصوص المتأثرة على جهة العميل. لا تتأثر الترميزات الأخرى والاستعلامات المحضرة على الخادم بهذه الثغرة. لم يثبت استغلالها فعلياً.",
+              "recommended_action": "1. حدّث فرع PHP المناسب إلى 8.2.37 أو 8.3.38 أو 8.4.29 أو 8.5.14 أو 8.6.1 وتحقق من الإصدار الفعلي.\n2. لحين التحديث، استخدم ترميزاً غير gb18030 حيث يتوافق ذلك مع التطبيق أو الاستعلامات المحضرة على الخادم، وتحقق من الإعدادات.",
+              "relevant_audience": "المؤسسات: مسؤولو تطبيقات ويب PHP ومقدمو الاستضافة",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح الأصلي: 2026-12-17. تم اكتشافه متأخراً خلال مراجعة المصادر ولا يزال التحديث مهماً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* PHP runtime\n*الخطورة:* حرجة\n*CVSS:* 9.3 (4.0)\n*CVE:* CVE-2026-151070\n*الإصدارات المتأثرة:* PHP <8.2.37; 8.3.0–8.3.37; 8.4.0–8.4.28; 8.5.0–8.5.13; 8.6.0\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-17\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو تطبيقات ويب PHP ومقدمو الاستضافة\n\n📝 *الملخص*\nأكد فريق PHP ثغرة حرجة لحقن استعلامات قاعدة البيانات في تطبيقات تستخدم ترميز gb18030 لاتصال MySQL وآلية معالجة النصوص المتأثرة على جهة العميل. لا تتأثر الترميزات الأخرى والاستعلامات المحضرة على الخادم بهذه الثغرة. لم يثبت استغلالها فعلياً.\n\n✅ *الإجراء المطلوب*\n1. حدّث فرع PHP المناسب إلى 8.2.37 أو 8.3.38 أو 8.4.29 أو 8.5.14 أو 8.6.1 وتحقق من الإصدار الفعلي.\n2. لحين التحديث، استخدم ترميزاً غير gb18030 حيث يتوافق ذلك مع التطبيق أو الاستعلامات المحضرة على الخادم، وتحقق من الإعدادات.\n\n🔗 *المصادر*\nPHP CNA record:\nhttps://www.cve.org/CVERecord?id=2026-151070\n\nSingapore CSA:\nhttps://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-185/\n\nRed Hat bulletin:\nhttps://access.redhat.com/security/vulnerabilities/RHSB-2026-023",
+                "website": "العنوان: PHP يصلح ثغرة حرجة لحقن SQL في اتصالات MySQL بترميز gb18030\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-151070\n\nنظرة عامة: أكد فريق PHP ثغرة حرجة لحقن استعلامات قاعدة البيانات في تطبيقات تستخدم ترميز gb18030 لاتصال MySQL وآلية معالجة النصوص المتأثرة على جهة العميل. لا تتأثر الترميزات الأخرى والاستعلامات المحضرة على الخادم بهذه الثغرة. لم يثبت استغلالها فعلياً.\n\nالتقنيات المتأثرة: PHP runtime (PHP <8.2.37; 8.3.0–8.3.37; 8.4.0–8.4.28; 8.5.0–8.5.13; 8.6.0)\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث فرع PHP المناسب إلى 8.2.37 أو 8.3.38 أو 8.4.29 أو 8.5.14 أو 8.6.1 وتحقق من الإصدار الفعلي.\n2. لحين التحديث، استخدم ترميزاً غير gb18030 حيث يتوافق ذلك مع التطبيق أو الاستعلامات المحضرة على الخادم، وتحقق من الإعدادات.\n\nالمراجع:\nPHP CNA record:\nhttps://www.cve.org/CVERecord?id=2026-151070\n\nSingapore CSA:\nhttps://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-185/\n\nRed Hat bulletin:\nhttps://access.redhat.com/security/vulnerabilities/RHSB-2026-023"
+              },
+              "evidence": {
+                "exploitability_evidence": "لم يثبت استغلال فعلي في المصادر الرسمية التي تمت مراجعتها.",
+                "typical_exposure_evidence": "يستند تقييم التعرض إلى نطاق المكوّن الموثق في المصدر الرسمي؛ لا يعني ذلك تعرض كل بيئة."
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Late discovery during source reconciliation; the vendor fixes remain relevant."
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-synology-php-cve-2026-151070",
+      "type": "vulnerability",
+      "title": "Synology releases PHP package fixes for conditional database injection",
+      "product": "Synology DSM and DSM Enterprise PHP packages",
+      "vendor": "Synology",
+      "cves": [
+        "CVE-2026-151070"
+      ],
+      "severity": "Important",
+      "first_reported_at": "2026-12-23T03:58:06.112Z",
+      "updated_at": "2026-12-23T03:58:06.112Z",
+      "display_identity": {
+        "product": "Synology DSM and DSM Enterprise PHP packages",
+        "company": {
+          "name": "Synology",
+          "domain": "synology.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Synology",
+        "product": "Synology DSM and DSM Enterprise PHP packages",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "No actual exploitation confirmed in the reviewed authoritative sources.",
+        "configuration_required": "non_default_required",
+        "configuration_required_evidence": "Synology limits the risk to gb18030 MySQL connections.",
+        "typical_exposure": "unknown",
+        "typical_exposure_evidence": "The vendor identifies PHP packages, not whether affected application paths are publicly reachable. Source: https://www.synology.com/en-global/security/advisory/Synology_SA_26_25",
+        "public_exploit_status": "unknown",
+        "public_exploit_evidence": "Not verified.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No verified baseline.",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-synology-php-cve-2026-151070-2026-12-22",
+          "type": "Vulnerability Alert",
+          "title": "Synology releases PHP package fixes for conditional database injection",
+          "product": "Synology DSM and DSM Enterprise PHP packages",
+          "severity": "Important",
+          "reported_at": "2026-12-23T03:58:06.112Z",
+          "source_date": "2026-12-22",
+          "source_published_at": "2026-12-22T02:41:55Z",
+          "cves": [
+            "CVE-2026-151070"
+          ],
+          "sources": [
+            "https://www.synology.com/en-global/security/advisory/Synology_SA_26_25",
+            "https://nca.gov.sa/en/cert/8310/"
+          ],
+          "summary": "Synology-SA-26:25 confirms updated PHP packages addressing CVE-2026-151070. Risk is limited to affected gb18030 MySQL connections. Synology states the attack paths for the other four PHP CVEs in this advisory are not exploitable in its products. Glacier Backup, Hyper Backup and Mail Station are not affected. No actual exploitation was verified.",
+          "recommended_action": "1. Upgrade PHP 8.2 to 8.2.37-0173 or later (DSM 7.2+) or 8.2.37-0136 or later (DSM Enterprise 1.0+); PHP 8.3 to 8.3.38-0053 or later; PHP 8.4 to 8.4.29-0053 or later. Verify the package version.\n2. If patching is delayed, follow Synology's mitigation: avoid gb18030 for MySQL connections.",
+          "relevant_audience": "Organizations: Synology DSM administrators using PHP packages",
+          "display_identity": {
+            "product": "Synology DSM and DSM Enterprise PHP packages",
+            "company": {
+              "name": "Synology",
+              "domain": "synology.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Synology DSM and DSM Enterprise PHP packages PHP 8.2, 8.3 and 8.4 packages before applicable fixed release"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.synology.com/en-global/security/advisory/Synology_SA_26_25",
+              "https://nca.gov.sa/en/cert/8310/"
+            ],
+            "checked_at": "2026-12-23T04:56:05.604Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "Original public disclosure: 2026-12-22"
+          ],
+          "assessment": {
+            "vendor": "Synology",
+            "product": "Synology DSM and DSM Enterprise PHP packages",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "No actual exploitation confirmed in the reviewed authoritative sources.",
+            "configuration_required": "non_default_required",
+            "configuration_required_evidence": "Synology limits the risk to gb18030 MySQL connections.",
+            "typical_exposure": "unknown",
+            "typical_exposure_evidence": "The vendor identifies PHP packages, not whether affected application paths are publicly reachable. Source: https://www.synology.com/en-global/security/advisory/Synology_SA_26_25",
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "Not verified.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No verified baseline.",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal public disclosure: 2026-12-22. Late discovery during source reconciliation; the vendor fixes remain relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Synology DSM and DSM Enterprise PHP packages\n*Severity:* Important\n*CVSS:* 9.1 (3.1)\n*CVE:* CVE-2026-151070\n*Affected versions:* PHP 8.2, 8.3 and 8.4 packages before applicable fixed release\n*Affected component / scope:* PHP packages on DSM and DSM Enterprise\n*Attack type:* SQL injection\n\n📅 *Timeline*\n- Original public disclosure: 2026-12-22\n\n🎯 *Relevant audience:* Organizations: Synology DSM administrators using PHP packages\n\n📝 *Summary*\nSynology-SA-26:25 confirms updated PHP packages addressing CVE-2026-151070. Risk is limited to affected gb18030 MySQL connections. Synology states the attack paths for the other four PHP CVEs in this advisory are not exploitable in its products. Glacier Backup, Hyper Backup and Mail Station are not affected. No actual exploitation was verified.\n\n✅ *Required action*\n1. Upgrade PHP 8.2 to 8.2.37-0173 or later (DSM 7.2+) or 8.2.37-0136 or later (DSM Enterprise 1.0+); PHP 8.3 to 8.3.38-0053 or later; PHP 8.4 to 8.4.29-0053 or later. Verify the package version.\n2. If patching is delayed, follow Synology's mitigation: avoid gb18030 for MySQL connections.\n\n🔗 *Sources*\nSynology-SA-26:25:\nhttps://www.synology.com/en-global/security/advisory/Synology_SA_26_25\n\nSaudi CERT:\nhttps://nca.gov.sa/en/cert/8310/",
+            "website": "Title: Synology releases PHP package fixes for conditional database injection\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.1\nThreat Type: SQL injection\nTLP: CLEAR\nCVE: CVE-2026-151070\n\nOverview: Synology-SA-26:25 confirms updated PHP packages addressing CVE-2026-151070. Risk is limited to affected gb18030 MySQL connections. Synology states the attack paths for the other four PHP CVEs in this advisory are not exploitable in its products. Glacier Backup, Hyper Backup and Mail Station are not affected. No actual exploitation was verified.\n\nAffected Technologies: Synology DSM and DSM Enterprise PHP packages (PHP 8.2, 8.3 and 8.4 packages before applicable fixed release)\n\nMitigation and Immediate Actions:\n1. Upgrade PHP 8.2 to 8.2.37-0173 or later (DSM 7.2+) or 8.2.37-0136 or later (DSM Enterprise 1.0+); PHP 8.3 to 8.3.38-0053 or later; PHP 8.4 to 8.4.29-0053 or later. Verify the package version.\n2. If patching is delayed, follow Synology's mitigation: avoid gb18030 for MySQL connections.\n\nReferences:\nSynology-SA-26:25:\nhttps://www.synology.com/en-global/security/advisory/Synology_SA_26_25\n\nSaudi CERT:\nhttps://nca.gov.sa/en/cert/8310/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Synology تصدر تحديثات حزم PHP لمعالجة ثغرة حقن قاعدة البيانات المشروطة",
+              "type": "تنبيه ثغرة",
+              "product": "Synology DSM and DSM Enterprise PHP packages",
+              "summary": "أكد تنبيه Synology-SA-26:25 توفر تحديثات حزم PHP لمعالجة CVE-2026-151070. يقتصر الخطر على اتصالات MySQL المتأثرة بترميز gb18030. وتوضح Synology أن مسارات استغلال الثغرات الأربع الأخرى في التنبيه غير قابلة للاستغلال في منتجاتها، وأن Glacier Backup وHyper Backup وMail Station غير متأثرة. لم يثبت استغلال فعلي.",
+              "recommended_action": "1. حدّث PHP 8.2 إلى 8.2.37-0173 أو أحدث (DSM 7.2 فأحدث) أو 8.2.37-0136 أو أحدث (DSM Enterprise 1.0 فأحدث)، وPHP 8.3 إلى 8.3.38-0053 أو أحدث، وPHP 8.4 إلى 8.4.29-0053 أو أحدث. تحقق من إصدار الحزمة.\n2. عند تأخر التحديث اتبع إجراء Synology المؤقت: تجنب gb18030 لاتصالات MySQL.",
+              "relevant_audience": "المؤسسات: مسؤولو Synology DSM الذين يستخدمون حزم PHP",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح الأصلي: 2026-12-22. تم اكتشافه متأخراً خلال مراجعة المصادر ولا يزال التحديث مهماً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Synology DSM and DSM Enterprise PHP packages\n*الخطورة:* مهمة\n*CVSS:* 9.1 (3.1)\n*CVE:* CVE-2026-151070\n*الإصدارات المتأثرة:* PHP 8.2, 8.3 and 8.4 packages before applicable fixed release\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-22\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو Synology DSM الذين يستخدمون حزم PHP\n\n📝 *الملخص*\nأكد تنبيه Synology-SA-26:25 توفر تحديثات حزم PHP لمعالجة CVE-2026-151070. يقتصر الخطر على اتصالات MySQL المتأثرة بترميز gb18030. وتوضح Synology أن مسارات استغلال الثغرات الأربع الأخرى في التنبيه غير قابلة للاستغلال في منتجاتها، وأن Glacier Backup وHyper Backup وMail Station غير متأثرة. لم يثبت استغلال فعلي.\n\n✅ *الإجراء المطلوب*\n1. حدّث PHP 8.2 إلى 8.2.37-0173 أو أحدث (DSM 7.2 فأحدث) أو 8.2.37-0136 أو أحدث (DSM Enterprise 1.0 فأحدث)، وPHP 8.3 إلى 8.3.38-0053 أو أحدث، وPHP 8.4 إلى 8.4.29-0053 أو أحدث. تحقق من إصدار الحزمة.\n2. عند تأخر التحديث اتبع إجراء Synology المؤقت: تجنب gb18030 لاتصالات MySQL.\n\n🔗 *المصادر*\nSynology-SA-26:25:\nhttps://www.synology.com/en-global/security/advisory/Synology_SA_26_25\n\nSaudi CERT:\nhttps://nca.gov.sa/en/cert/8310/",
+                "website": "العنوان: Synology تصدر تحديثات حزم PHP لمعالجة ثغرة حقن قاعدة البيانات المشروطة\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.1\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-151070\n\nنظرة عامة: أكد تنبيه Synology-SA-26:25 توفر تحديثات حزم PHP لمعالجة CVE-2026-151070. يقتصر الخطر على اتصالات MySQL المتأثرة بترميز gb18030. وتوضح Synology أن مسارات استغلال الثغرات الأربع الأخرى في التنبيه غير قابلة للاستغلال في منتجاتها، وأن Glacier Backup وHyper Backup وMail Station غير متأثرة. لم يثبت استغلال فعلي.\n\nالتقنيات المتأثرة: Synology DSM and DSM Enterprise PHP packages (PHP 8.2, 8.3 and 8.4 packages before applicable fixed release)\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث PHP 8.2 إلى 8.2.37-0173 أو أحدث (DSM 7.2 فأحدث) أو 8.2.37-0136 أو أحدث (DSM Enterprise 1.0 فأحدث)، وPHP 8.3 إلى 8.3.38-0053 أو أحدث، وPHP 8.4 إلى 8.4.29-0053 أو أحدث. تحقق من إصدار الحزمة.\n2. عند تأخر التحديث اتبع إجراء Synology المؤقت: تجنب gb18030 لاتصالات MySQL.\n\nالمراجع:\nSynology-SA-26:25:\nhttps://www.synology.com/en-global/security/advisory/Synology_SA_26_25\n\nSaudi CERT:\nhttps://nca.gov.sa/en/cert/8310/"
+              },
+              "evidence": {
+                "exploitability_evidence": "لم يثبت استغلال فعلي في المصادر الرسمية التي تمت مراجعتها.",
+                "typical_exposure_evidence": "يستند تقييم التعرض إلى نطاق المكوّن الموثق في المصدر الرسمي؛ لا يعني ذلك تعرض كل بيئة."
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Late discovery during source reconciliation; the vendor fixes remain relevant."
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-151937",
+      "type": "vulnerability",
+      "title": "DrayTek patches critical DNS processing flaw in Vigor routers",
+      "product": "DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S",
+      "vendor": "DrayTek",
+      "cves": [
+        "CVE-2026-151937"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-23T04:55:57.463Z",
+      "updated_at": "2026-12-23T04:55:57.463Z",
+      "display_identity": {
+        "product": "DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S",
+        "company": {
+          "name": "DrayTek",
+          "domain": "draytek.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "DrayTek",
+        "product": "DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "No actual exploitation confirmed in the reviewed authoritative sources.",
+        "configuration_required": "unknown",
+        "configuration_required_evidence": "Vendor does not require a specific non-default setting to identify affected firmware.",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "typical_exposure_evidence": "DrayTek UK specifically describes DNS replies reaching the router WAN interface and upstream restrictions. Source: https://www.draytek.co.uk/support/security-advisories/kb-advisory-vigor-2962-3910-3912-dns-vulnerability-cve-2026-151937",
+        "public_exploit_status": "public_poc",
+        "public_exploit_evidence": "Vendor or CNA reports public proof-of-concept availability; no exploit content linked.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No verified baseline.",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-draytek-cve-2026-151937-2026-12-16",
+          "type": "Vulnerability Alert",
+          "title": "DrayTek patches critical DNS processing flaw in Vigor routers",
+          "product": "DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S",
+          "severity": "Critical",
+          "reported_at": "2026-12-23T04:55:57.463Z",
+          "source_date": "2026-12-16",
+          "cves": [
+            "CVE-2026-151937"
+          ],
+          "sources": [
+            "https://www.draytek.co.uk/support/security-advisories/kb-advisory-vigor-2962-3910-3912-dns-vulnerability-cve-2026-151937",
+            "https://www.cve.org/CVERecord?id=2026-151937",
+            "https://nca.gov.sa/en/cert/8312/"
+          ],
+          "summary": "DrayTek UK issued a critical advisory on 16 December for a DNS processing memory-safety flaw that could permit unauthenticated code execution. Corrected firmware 4.4.6.4 was released on 3 December. The vendor confirms public proof-of-concept availability but reported no known exploitation at disclosure. A new Saudi CERT warning does not identify specific CVEs, so the exact relationship to that warning is unverified.",
+          "recommended_action": "1. Back up the configuration and upgrade affected routers to firmware 4.4.6.4 or later; verify the running firmware.\n2. If immediate upgrade is not possible, restrict unsolicited DNS traffic upstream where practical without disrupting legitimate DNS, disable unused remote management, and review device configuration for unauthorized changes. These measures do not replace the patch.",
+          "relevant_audience": "Organizations: network and firewall administrators using affected Vigor routers",
+          "display_identity": {
+            "product": "DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S",
+            "company": {
+              "name": "DrayTek",
+              "domain": "draytek.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S 4.4.6.0–4.4.6.3 (CNA); vendor says up to 4.4.6.3"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.draytek.co.uk/support/security-advisories/kb-advisory-vigor-2962-3910-3912-dns-vulnerability-cve-2026-151937",
+              "https://www.cve.org/CVERecord?id=2026-151937",
+              "https://nca.gov.sa/en/cert/8312/"
+            ],
+            "checked_at": "2026-12-23T04:56:05.604Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "Original public disclosure: 2026-12-16"
+          ],
+          "assessment": {
+            "vendor": "DrayTek",
+            "product": "DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "No actual exploitation confirmed in the reviewed authoritative sources.",
+            "configuration_required": "unknown",
+            "configuration_required_evidence": "Vendor does not require a specific non-default setting to identify affected firmware.",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": "DrayTek UK specifically describes DNS replies reaching the router WAN interface and upstream restrictions. Source: https://www.draytek.co.uk/support/security-advisories/kb-advisory-vigor-2962-3910-3912-dns-vulnerability-cve-2026-151937",
+            "public_exploit_status": "public_poc",
+            "public_exploit_evidence": "Vendor or CNA reports public proof-of-concept availability; no exploit content linked.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No verified baseline.",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal public disclosure: 2026-12-16. Late discovery during source reconciliation; the vendor fixes remain relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S\n*Severity:* Critical\n*CVSS:* 10 (4.0 and 3.1)\n*CVE:* CVE-2026-151937\n*Affected versions:* 4.4.6.0–4.4.6.3 (CNA); vendor says up to 4.4.6.3\n*Affected component / scope:* DrayOS DNS response processing\n*Attack type:* Potential remote code execution\n\n📅 *Timeline*\n- Original public disclosure: 2026-12-16\n\n🎯 *Relevant audience:* Organizations: network and firewall administrators using affected Vigor routers\n\n📝 *Summary*\nDrayTek UK issued a critical advisory on 16 December for a DNS processing memory-safety flaw that could permit unauthenticated code execution. Corrected firmware 4.4.6.4 was released on 3 December. The vendor confirms public proof-of-concept availability but reported no known exploitation at disclosure. A new Saudi CERT warning does not identify specific CVEs, so the exact relationship to that warning is unverified.\n\n✅ *Required action*\n1. Back up the configuration and upgrade affected routers to firmware 4.4.6.4 or later; verify the running firmware.\n2. If immediate upgrade is not possible, restrict unsolicited DNS traffic upstream where practical without disrupting legitimate DNS, disable unused remote management, and review device configuration for unauthorized changes. These measures do not replace the patch.\n\n🔗 *Sources*\nDrayTek UK advisory:\nhttps://www.draytek.co.uk/support/security-advisories/kb-advisory-vigor-2962-3910-3912-dns-vulnerability-cve-2026-151937\n\nCVE CNA:\nhttps://www.cve.org/CVERecord?id=2026-151937\n\nSaudi CERT:\nhttps://nca.gov.sa/en/cert/8312/",
+            "website": "Title: DrayTek patches critical DNS processing flaw in Vigor routers\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 10\nThreat Type: Potential remote code execution\nTLP: CLEAR\nCVE: CVE-2026-151937\n\nOverview: DrayTek UK issued a critical advisory on 16 December for a DNS processing memory-safety flaw that could permit unauthenticated code execution. Corrected firmware 4.4.6.4 was released on 3 December. The vendor confirms public proof-of-concept availability but reported no known exploitation at disclosure. A new Saudi CERT warning does not identify specific CVEs, so the exact relationship to that warning is unverified.\n\nAffected Technologies: DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S (4.4.6.0–4.4.6.3 (CNA); vendor says up to 4.4.6.3)\n\nMitigation and Immediate Actions:\n1. Back up the configuration and upgrade affected routers to firmware 4.4.6.4 or later; verify the running firmware.\n2. If immediate upgrade is not possible, restrict unsolicited DNS traffic upstream where practical without disrupting legitimate DNS, disable unused remote management, and review device configuration for unauthorized changes. These measures do not replace the patch.\n\nReferences:\nDrayTek UK advisory:\nhttps://www.draytek.co.uk/support/security-advisories/kb-advisory-vigor-2962-3910-3912-dns-vulnerability-cve-2026-151937\n\nCVE CNA:\nhttps://www.cve.org/CVERecord?id=2026-151937\n\nSaudi CERT:\nhttps://nca.gov.sa/en/cert/8312/"
+          },
+          "translations": {
+            "ar": {
+              "title": "DrayTek تصلح ثغرة حرجة في معالجة DNS بموجهات Vigor",
+              "type": "تنبيه ثغرة",
+              "product": "DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S",
+              "summary": "أصدر فرع DrayTek في المملكة المتحدة تنبيهاً حرجاً في 16 ديسمبر بشأن خلل في معالجة DNS قد يسمح بتنفيذ تعليمات برمجية دون مصادقة. صدر الإصدار المصحح 4.4.6.4 في 3 ديسمبر. أكد المزود وجود إثبات مفهوم علني ولم يبلغ عن استغلال فعلي معروف عند الإفصاح. ولا يحدد تنبيه المركز السعودي الجديد أرقام CVE، لذلك لم تثبت علاقته الدقيقة بهذه الثغرة.",
+              "recommended_action": "1. خذ نسخة احتياطية من الإعدادات وحدّث الموجهات المتأثرة إلى 4.4.6.4 أو أحدث وتحقق من الإصدار الفعلي.\n2. إذا تعذر التحديث فوراً، قيّد ردود DNS غير المطلوبة عند الجدار الناري السابق للموجه حيثما أمكن، دون تعطيل DNS المشروع، وعطّل الإدارة عن بعد غير المستخدمة وراجع الإعدادات للتغييرات غير المصرح بها. لا تغني الإجراءات المؤقتة عن التحديث.",
+              "relevant_audience": "المؤسسات: مسؤولو الشبكات وموجهات Vigor المتأثرة",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح الأصلي: 2026-12-16. تم اكتشافه متأخراً خلال مراجعة المصادر ولا يزال التحديث مهماً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S\n*الخطورة:* حرجة\n*CVSS:* 10 (4.0 and 3.1)\n*CVE:* CVE-2026-151937\n*الإصدارات المتأثرة:* 4.4.6.0–4.4.6.3 (CNA); vendor says up to 4.4.6.3\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-16\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو الشبكات وموجهات Vigor المتأثرة\n\n📝 *الملخص*\nأصدر فرع DrayTek في المملكة المتحدة تنبيهاً حرجاً في 16 ديسمبر بشأن خلل في معالجة DNS قد يسمح بتنفيذ تعليمات برمجية دون مصادقة. صدر الإصدار المصحح 4.4.6.4 في 3 ديسمبر. أكد المزود وجود إثبات مفهوم علني ولم يبلغ عن استغلال فعلي معروف عند الإفصاح. ولا يحدد تنبيه المركز السعودي الجديد أرقام CVE، لذلك لم تثبت علاقته الدقيقة بهذه الثغرة.\n\n✅ *الإجراء المطلوب*\n1. خذ نسخة احتياطية من الإعدادات وحدّث الموجهات المتأثرة إلى 4.4.6.4 أو أحدث وتحقق من الإصدار الفعلي.\n2. إذا تعذر التحديث فوراً، قيّد ردود DNS غير المطلوبة عند الجدار الناري السابق للموجه حيثما أمكن، دون تعطيل DNS المشروع، وعطّل الإدارة عن بعد غير المستخدمة وراجع الإعدادات للتغييرات غير المصرح بها. لا تغني الإجراءات المؤقتة عن التحديث.\n\n🔗 *المصادر*\nDrayTek UK advisory:\nhttps://www.draytek.co.uk/support/security-advisories/kb-advisory-vigor-2962-3910-3912-dns-vulnerability-cve-2026-151937\n\nCVE CNA:\nhttps://www.cve.org/CVERecord?id=2026-151937\n\nSaudi CERT:\nhttps://nca.gov.sa/en/cert/8312/",
+                "website": "العنوان: DrayTek تصلح ثغرة حرجة في معالجة DNS بموجهات Vigor\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 10\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-151937\n\nنظرة عامة: أصدر فرع DrayTek في المملكة المتحدة تنبيهاً حرجاً في 16 ديسمبر بشأن خلل في معالجة DNS قد يسمح بتنفيذ تعليمات برمجية دون مصادقة. صدر الإصدار المصحح 4.4.6.4 في 3 ديسمبر. أكد المزود وجود إثبات مفهوم علني ولم يبلغ عن استغلال فعلي معروف عند الإفصاح. ولا يحدد تنبيه المركز السعودي الجديد أرقام CVE، لذلك لم تثبت علاقته الدقيقة بهذه الثغرة.\n\nالتقنيات المتأثرة: DrayTek Vigor2962/2962P, Vigor3910, Vigor3912/3912S (4.4.6.0–4.4.6.3 (CNA); vendor says up to 4.4.6.3)\n\nإجراءات التخفيف والإجراءات الفورية:\n1. خذ نسخة احتياطية من الإعدادات وحدّث الموجهات المتأثرة إلى 4.4.6.4 أو أحدث وتحقق من الإصدار الفعلي.\n2. إذا تعذر التحديث فوراً، قيّد ردود DNS غير المطلوبة عند الجدار الناري السابق للموجه حيثما أمكن، دون تعطيل DNS المشروع، وعطّل الإدارة عن بعد غير المستخدمة وراجع الإعدادات للتغييرات غير المصرح بها. لا تغني الإجراءات المؤقتة عن التحديث.\n\nالمراجع:\nDrayTek UK advisory:\nhttps://www.draytek.co.uk/support/security-advisories/kb-advisory-vigor-2962-3910-3912-dns-vulnerability-cve-2026-151937\n\nCVE CNA:\nhttps://www.cve.org/CVERecord?id=2026-151937\n\nSaudi CERT:\nhttps://nca.gov.sa/en/cert/8312/"
+              },
+              "evidence": {
+                "exploitability_evidence": "لم يثبت استغلال فعلي في المصادر الرسمية التي تمت مراجعتها.",
+                "typical_exposure_evidence": "يستند تقييم التعرض إلى نطاق المكوّن الموثق في المصدر الرسمي؛ لا يعني ذلك تعرض كل بيئة."
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Late discovery during source reconciliation; the vendor fixes remain relevant."
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-draytek-vigor2960-155966-155969",
+      "type": "vulnerability",
+      "title": "Four critical command injection vulnerabilities in DrayTek Vigor2960",
+      "product": "DrayTek Vigor2960",
+      "vendor": "DrayTek",
+      "cves": [
+        "CVE-2026-155966",
+        "CVE-2026-155967",
+        "CVE-2026-155968",
+        "CVE-2026-155969"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-23T04:55:57.463Z",
+      "updated_at": "2026-12-23T04:55:57.463Z",
+      "display_identity": {
+        "product": "DrayTek Vigor2960",
+        "company": {
+          "name": "DrayTek",
+          "domain": "draytek.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "DrayTek",
+        "product": "DrayTek Vigor2960",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "No actual exploitation confirmed in the reviewed authoritative sources.",
+        "configuration_required": "unknown",
+        "configuration_required_evidence": "Authentication requirements are verified; a non-default configuration requirement is not established.",
+        "typical_exposure": "unknown",
+        "typical_exposure_evidence": "CNA records identify management functions, not usual public reachability. Source: https://www.cve.org/CVERecord?id=2026-155966",
+        "public_exploit_status": "unknown",
+        "public_exploit_evidence": "CNA reports public proof of concept; working public proof not independently confirmed.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No verified baseline.",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-draytek-vigor2960-155966-155969-2026-12-20",
+          "type": "Vulnerability Alert",
+          "title": "Four critical command injection vulnerabilities in DrayTek Vigor2960",
+          "product": "DrayTek Vigor2960",
+          "severity": "Critical",
+          "reported_at": "2026-12-23T04:55:57.463Z",
+          "source_date": "2026-12-20",
+          "source_published_at": "2026-12-20T01:45:12.338Z",
+          "cves": [
+            "CVE-2026-155966",
+            "CVE-2026-155967",
+            "CVE-2026-155968",
+            "CVE-2026-155969"
+          ],
+          "sources": [
+            "https://www.cve.org/CVERecord?id=2026-155966",
+            "https://www.cve.org/CVERecord?id=2026-155967",
+            "https://www.cve.org/CVERecord?id=2026-155968",
+            "https://www.cve.org/CVERecord?id=2026-155969",
+            "https://www.draytek.co.uk/support/downloads"
+          ],
+          "summary": "Four separate CNA records describe critical command injection risks in authenticated Vigor2960 management functions. Three require high privileges and one requires low privileges. The CNA identifies 1.5.1.7 as corrected; the vendor UK downloads page lists a later 1.5.1.9 version. Public proof-of-concept availability is reported by the CNA; actual exploitation is not confirmed.",
+          "recommended_action": "1. Verify model and firmware and update to the latest supported release for the region (at least 1.5.1.7 per CNA); verify installed firmware after update.\n2. Limit management access to trusted administrative networks and review unexpected configuration changes.",
+          "relevant_audience": "Organizations: administrators of Vigor2960 routers",
+          "display_identity": {
+            "product": "DrayTek Vigor2960",
+            "company": {
+              "name": "DrayTek",
+              "domain": "draytek.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "DrayTek Vigor2960 1.5.1.6; CNA also lists 1.5.1.0–1.5.1.5 for CVE-2026-155966"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=2026-155966",
+              "https://www.cve.org/CVERecord?id=2026-155967",
+              "https://www.cve.org/CVERecord?id=2026-155968",
+              "https://www.cve.org/CVERecord?id=2026-155969",
+              "https://www.draytek.co.uk/support/downloads"
+            ],
+            "checked_at": "2026-12-23T04:56:05.604Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "Original public disclosure: 2026-12-20"
+          ],
+          "assessment": {
+            "vendor": "DrayTek",
+            "product": "DrayTek Vigor2960",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "No actual exploitation confirmed in the reviewed authoritative sources.",
+            "configuration_required": "unknown",
+            "configuration_required_evidence": "Authentication requirements are verified; a non-default configuration requirement is not established.",
+            "typical_exposure": "unknown",
+            "typical_exposure_evidence": "CNA records identify management functions, not usual public reachability. Source: https://www.cve.org/CVERecord?id=2026-155966",
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "CNA reports public proof of concept; working public proof not independently confirmed.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No verified baseline.",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal public disclosure: 2026-12-20. Late discovery during source reconciliation; the vendor fixes remain relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* DrayTek Vigor2960\n*Severity:* Critical\n*CVSS:* 9.4 (4.0, all four)\n*CVE:* CVE-2026-155966, CVE-2026-155967, CVE-2026-155968, CVE-2026-155969\n*Affected versions:* 1.5.1.6; CNA also lists 1.5.1.0–1.5.1.5 for CVE-2026-155966\n*Affected component / scope:* Authenticated management functions\n*Attack type:* Command injection\n\n📅 *Timeline*\n- Original public disclosure: 2026-12-20\n\n🎯 *Relevant audience:* Organizations: administrators of Vigor2960 routers\n\n📝 *Summary*\nFour separate CNA records describe critical command injection risks in authenticated Vigor2960 management functions. Three require high privileges and one requires low privileges. The CNA identifies 1.5.1.7 as corrected; the vendor UK downloads page lists a later 1.5.1.9 version. Public proof-of-concept availability is reported by the CNA; actual exploitation is not confirmed.\n\n✅ *Required action*\n1. Verify model and firmware and update to the latest supported release for the region (at least 1.5.1.7 per CNA); verify installed firmware after update.\n2. Limit management access to trusted administrative networks and review unexpected configuration changes.\n\n🔗 *Sources*\nCVE CNA 155966:\nhttps://www.cve.org/CVERecord?id=2026-155966\n\nCVE CNA 155967:\nhttps://www.cve.org/CVERecord?id=2026-155967\n\nCVE CNA 155968:\nhttps://www.cve.org/CVERecord?id=2026-155968\n\nCVE CNA 155969:\nhttps://www.cve.org/CVERecord?id=2026-155969\n\nDrayTek downloads:\nhttps://www.draytek.co.uk/support/downloads",
+            "website": "Title: Four critical command injection vulnerabilities in DrayTek Vigor2960\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.4\nThreat Type: Command injection\nTLP: CLEAR\nCVE: CVE-2026-155966, CVE-2026-155967, CVE-2026-155968, CVE-2026-155969\n\nOverview: Four separate CNA records describe critical command injection risks in authenticated Vigor2960 management functions. Three require high privileges and one requires low privileges. The CNA identifies 1.5.1.7 as corrected; the vendor UK downloads page lists a later 1.5.1.9 version. Public proof-of-concept availability is reported by the CNA; actual exploitation is not confirmed.\n\nAffected Technologies: DrayTek Vigor2960 (1.5.1.6; CNA also lists 1.5.1.0–1.5.1.5 for CVE-2026-155966)\n\nMitigation and Immediate Actions:\n1. Verify model and firmware and update to the latest supported release for the region (at least 1.5.1.7 per CNA); verify installed firmware after update.\n2. Limit management access to trusted administrative networks and review unexpected configuration changes.\n\nReferences:\nCVE CNA 155966:\nhttps://www.cve.org/CVERecord?id=2026-155966\n\nCVE CNA 155967:\nhttps://www.cve.org/CVERecord?id=2026-155967\n\nCVE CNA 155968:\nhttps://www.cve.org/CVERecord?id=2026-155968\n\nCVE CNA 155969:\nhttps://www.cve.org/CVERecord?id=2026-155969\n\nDrayTek downloads:\nhttps://www.draytek.co.uk/support/downloads"
+          },
+          "translations": {
+            "ar": {
+              "title": "أربع ثغرات حرجة لحقن الأوامر في DrayTek Vigor2960",
+              "type": "تنبيه ثغرة",
+              "product": "DrayTek Vigor2960",
+              "summary": "توضح أربعة سجلات رسمية مخاطر حرجة لحقن الأوامر في وظائف إدارة Vigor2960 التي تتطلب مصادقة. تتطلب ثلاث ثغرات صلاحيات مرتفعة وواحدة صلاحيات منخفضة. تحدد السجلات الإصدار 1.5.1.7 كمصحح، وتعرض صفحة تنزيلات المزود في المملكة المتحدة الإصدار 1.5.1.9 الأحدث. وتفيد السجلات بتوفر إثبات مفهوم علني، دون تأكيد استغلال فعلي.",
+              "recommended_action": "1. تحقق من الطراز وإصدار البرنامج الثابت وحدّث إلى آخر إصدار مدعوم في المنطقة (1.5.1.7 على الأقل وفق السجل الرسمي)، وتحقق من الإصدار بعد التحديث.\n2. احصر الإدارة بالشبكات الإدارية الموثوقة وراجع أي تغييرات غير متوقعة في الإعدادات.",
+              "relevant_audience": "المؤسسات: مسؤولو موجهات Vigor2960",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح الأصلي: 2026-12-20. تم اكتشافه متأخراً خلال مراجعة المصادر ولا يزال التحديث مهماً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* DrayTek Vigor2960\n*الخطورة:* حرجة\n*CVSS:* 9.4 (4.0, all four)\n*CVE:* CVE-2026-155966, CVE-2026-155967, CVE-2026-155968, CVE-2026-155969\n*الإصدارات المتأثرة:* 1.5.1.6; CNA also lists 1.5.1.0–1.5.1.5 for CVE-2026-155966\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-20\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو موجهات Vigor2960\n\n📝 *الملخص*\nتوضح أربعة سجلات رسمية مخاطر حرجة لحقن الأوامر في وظائف إدارة Vigor2960 التي تتطلب مصادقة. تتطلب ثلاث ثغرات صلاحيات مرتفعة وواحدة صلاحيات منخفضة. تحدد السجلات الإصدار 1.5.1.7 كمصحح، وتعرض صفحة تنزيلات المزود في المملكة المتحدة الإصدار 1.5.1.9 الأحدث. وتفيد السجلات بتوفر إثبات مفهوم علني، دون تأكيد استغلال فعلي.\n\n✅ *الإجراء المطلوب*\n1. تحقق من الطراز وإصدار البرنامج الثابت وحدّث إلى آخر إصدار مدعوم في المنطقة (1.5.1.7 على الأقل وفق السجل الرسمي)، وتحقق من الإصدار بعد التحديث.\n2. احصر الإدارة بالشبكات الإدارية الموثوقة وراجع أي تغييرات غير متوقعة في الإعدادات.\n\n🔗 *المصادر*\nCVE CNA 155966:\nhttps://www.cve.org/CVERecord?id=2026-155966\n\nCVE CNA 155967:\nhttps://www.cve.org/CVERecord?id=2026-155967\n\nCVE CNA 155968:\nhttps://www.cve.org/CVERecord?id=2026-155968\n\nCVE CNA 155969:\nhttps://www.cve.org/CVERecord?id=2026-155969\n\nDrayTek downloads:\nhttps://www.draytek.co.uk/support/downloads",
+                "website": "العنوان: أربع ثغرات حرجة لحقن الأوامر في DrayTek Vigor2960\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.4\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-155966, CVE-2026-155967, CVE-2026-155968, CVE-2026-155969\n\nنظرة عامة: توضح أربعة سجلات رسمية مخاطر حرجة لحقن الأوامر في وظائف إدارة Vigor2960 التي تتطلب مصادقة. تتطلب ثلاث ثغرات صلاحيات مرتفعة وواحدة صلاحيات منخفضة. تحدد السجلات الإصدار 1.5.1.7 كمصحح، وتعرض صفحة تنزيلات المزود في المملكة المتحدة الإصدار 1.5.1.9 الأحدث. وتفيد السجلات بتوفر إثبات مفهوم علني، دون تأكيد استغلال فعلي.\n\nالتقنيات المتأثرة: DrayTek Vigor2960 (1.5.1.6; CNA also lists 1.5.1.0–1.5.1.5 for CVE-2026-155966)\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من الطراز وإصدار البرنامج الثابت وحدّث إلى آخر إصدار مدعوم في المنطقة (1.5.1.7 على الأقل وفق السجل الرسمي)، وتحقق من الإصدار بعد التحديث.\n2. احصر الإدارة بالشبكات الإدارية الموثوقة وراجع أي تغييرات غير متوقعة في الإعدادات.\n\nالمراجع:\nCVE CNA 155966:\nhttps://www.cve.org/CVERecord?id=2026-155966\n\nCVE CNA 155967:\nhttps://www.cve.org/CVERecord?id=2026-155967\n\nCVE CNA 155968:\nhttps://www.cve.org/CVERecord?id=2026-155968\n\nCVE CNA 155969:\nhttps://www.cve.org/CVERecord?id=2026-155969\n\nDrayTek downloads:\nhttps://www.draytek.co.uk/support/downloads"
+              },
+              "evidence": {
+                "exploitability_evidence": "لم يثبت استغلال فعلي في المصادر الرسمية التي تمت مراجعتها.",
+                "typical_exposure_evidence": "يستند تقييم التعرض إلى نطاق المكوّن الموثق في المصدر الرسمي؛ لا يعني ذلك تعرض كل بيئة."
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Late discovery during source reconciliation; the vendor fixes remain relevant."
+        }
+      ]
+    },
+    {
+      "id": "news-live-petbarn-data-breach-2026-12-23",
+      "type": "news",
+      "title": "Petbarn discloses customer database compromise",
+      "product": "Petbarn customer database",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T04:55:57.463Z",
+      "updated_at": "2026-12-23T04:55:57.463Z",
+      "display_identity": {
+        "product": "Petbarn customer database",
+        "affected_organizations": [
+          {
+            "name": "Petbarn",
+            "domain": "petbarn.com.au"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-petbarn-data-breach-2026-12-23",
+          "type": "Cyber News – Data Leak",
+          "title": "Petbarn discloses customer database compromise",
+          "product": "Petbarn customer database",
+          "severity": "Not rated",
+          "reported_at": "2026-12-23T04:55:57.463Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+          ],
+          "summary": "A customer communication from the parent company's chief executive, reported by the Guardian, confirms unauthorized database access on 18 December. Potentially affected data includes contact and partial payment information; complete card numbers were not stored. Investigation continues. No affected-person total is established.",
+          "recommended_action": "1. Verify any notice through Petbarn's official channels, watch for impersonation and suspicious payment activity, and contact your payment provider if suspicious activity appears.",
+          "relevant_audience": "Individuals: affected Petbarn customers",
+          "display_identity": {
+            "product": "Petbarn customer database",
+            "affected_organizations": [
+              {
+                "name": "Petbarn",
+                "domain": "petbarn.com.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Petbarn customer database"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+            ],
+            "checked_at": "2026-12-23T04:56:05.604Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "Original public disclosure: 2026-12-23"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Petbarn customer database\n*Severity:* Not rated\n\n📅 *Timeline*\n- Original public disclosure: 2026-12-23\n\n🎯 *Relevant audience:* Individuals: affected Petbarn customers\n\n📝 *Summary*\nA customer communication from the parent company's chief executive, reported by the Guardian, confirms unauthorized database access on 18 December. Potentially affected data includes contact and partial payment information; complete card numbers were not stored. Investigation continues. No affected-person total is established.\n\n✅ *Required action*\n1. Verify any notice through Petbarn's official channels, watch for impersonation and suspicious payment activity, and contact your payment provider if suspicious activity appears.\n\n🔗 *Sources*\nGuardian reporting of customer communication:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+            "website": "Title: Petbarn discloses customer database compromise\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: A customer communication from the parent company's chief executive, reported by the Guardian, confirms unauthorized database access on 18 December. Potentially affected data includes contact and partial payment information; complete card numbers were not stored. Investigation continues. No affected-person total is established.\n\nAffected Technologies: Petbarn customer database\n\nMitigation and Immediate Actions:\n1. Verify any notice through Petbarn's official channels, watch for impersonation and suspicious payment activity, and contact your payment provider if suspicious activity appears.\n\nReferences:\nGuardian reporting of customer communication:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+          },
+          "translations": {
+            "ar": {
+              "title": "Petbarn تكشف عن اختراق قاعدة بيانات عملائها",
+              "type": "خبر سيبراني: تسرب بيانات",
+              "product": "Petbarn customer database",
+              "summary": "أكد إشعار للعملاء من الرئيس التنفيذي للشركة الأم، نقلته صحيفة الغارديان، وصولاً غير مصرح به إلى قاعدة البيانات في 18 ديسمبر. تشمل البيانات المحتمل تأثرها معلومات الاتصال وبعض معلومات الدفع الجزئية؛ لم تكن أرقام البطاقات الكاملة مخزنة. التحقيق مستمر ولا يوجد عدد مؤكد للمتأثرين.",
+              "recommended_action": "1. تحقق من أي إشعار عبر قنوات Petbarn الرسمية وانتبه لمحاولات الانتحال وحركات الدفع المشبوهة، وتواصل مع مزود الدفع عند رصد نشاط مشبوه.",
+              "relevant_audience": "الأفراد: عملاء Petbarn المتأثرون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسرب بيانات\n\n*المنتج:* Petbarn customer database\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-23\n\n🎯 *الجمهور المعني:* الأفراد: عملاء Petbarn المتأثرون\n\n📝 *الملخص*\nأكد إشعار للعملاء من الرئيس التنفيذي للشركة الأم، نقلته صحيفة الغارديان، وصولاً غير مصرح به إلى قاعدة البيانات في 18 ديسمبر. تشمل البيانات المحتمل تأثرها معلومات الاتصال وبعض معلومات الدفع الجزئية؛ لم تكن أرقام البطاقات الكاملة مخزنة. التحقيق مستمر ولا يوجد عدد مؤكد للمتأثرين.\n\n✅ *الإجراء المطلوب*\n1. تحقق من أي إشعار عبر قنوات Petbarn الرسمية وانتبه لمحاولات الانتحال وحركات الدفع المشبوهة، وتواصل مع مزود الدفع عند رصد نشاط مشبوه.\n\n🔗 *المصادر*\nGuardian reporting of customer communication:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+                "website": "العنوان: Petbarn تكشف عن اختراق قاعدة بيانات عملائها\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تسرب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد إشعار للعملاء من الرئيس التنفيذي للشركة الأم، نقلته صحيفة الغارديان، وصولاً غير مصرح به إلى قاعدة البيانات في 18 ديسمبر. تشمل البيانات المحتمل تأثرها معلومات الاتصال وبعض معلومات الدفع الجزئية؛ لم تكن أرقام البطاقات الكاملة مخزنة. التحقيق مستمر ولا يوجد عدد مؤكد للمتأثرين.\n\nالتقنيات المتأثرة: Petbarn customer database\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من أي إشعار عبر قنوات Petbarn الرسمية وانتبه لمحاولات الانتحال وحركات الدفع المشبوهة، وتواصل مع مزود الدفع عند رصد نشاط مشبوه.\n\nالمراجع:\nGuardian reporting of customer communication:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+              }
+            }
+          },
+          "delayed_alert": false
+        }
+      ]
+    },
+    {
+      "id": "news-live-state-trustees-victoria-2026-12-23",
+      "type": "news",
+      "title": "State Trustees Victoria confirms client data access",
+      "product": "State Trustees Victoria client information",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T04:55:57.463Z",
+      "updated_at": "2026-12-23T04:55:57.463Z",
+      "display_identity": {
+        "product": "State Trustees Victoria client information",
+        "affected_organizations": [
+          {
+            "name": "State Trustees Victoria",
+            "domain": "statetrustees.com.au"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-state-trustees-victoria-2026-12-23",
+          "type": "Cyber News – Data Leak",
+          "title": "State Trustees Victoria confirms client data access",
+          "product": "State Trustees Victoria client information",
+          "severity": "Not rated",
+          "reported_at": "2026-12-23T04:55:57.463Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+          ],
+          "summary": "The Guardian reports the agency's chief executive confirmed affected clients were notified. Limited banking information was involved in a small number of cases, and the agency offered credit monitoring to those clients. No total was disclosed.",
+          "recommended_action": "1. Follow the agency's direct instructions and verify unexpected financial requests using its official contact details. Affected clients should use the offered credit monitoring where applicable.",
+          "relevant_audience": "Individuals: affected State Trustees clients and their authorized representatives",
+          "display_identity": {
+            "product": "State Trustees Victoria client information",
+            "affected_organizations": [
+              {
+                "name": "State Trustees Victoria",
+                "domain": "statetrustees.com.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "State Trustees Victoria client information"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+            ],
+            "checked_at": "2026-12-23T04:56:05.604Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "Original public disclosure: 2026-12-23"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* State Trustees Victoria client information\n*Severity:* Not rated\n\n📅 *Timeline*\n- Original public disclosure: 2026-12-23\n\n🎯 *Relevant audience:* Individuals: affected State Trustees clients and their authorized representatives\n\n📝 *Summary*\nThe Guardian reports the agency's chief executive confirmed affected clients were notified. Limited banking information was involved in a small number of cases, and the agency offered credit monitoring to those clients. No total was disclosed.\n\n✅ *Required action*\n1. Follow the agency's direct instructions and verify unexpected financial requests using its official contact details. Affected clients should use the offered credit monitoring where applicable.\n\n🔗 *Sources*\nGuardian reporting of CEO statement:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+            "website": "Title: State Trustees Victoria confirms client data access\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: The Guardian reports the agency's chief executive confirmed affected clients were notified. Limited banking information was involved in a small number of cases, and the agency offered credit monitoring to those clients. No total was disclosed.\n\nAffected Technologies: State Trustees Victoria client information\n\nMitigation and Immediate Actions:\n1. Follow the agency's direct instructions and verify unexpected financial requests using its official contact details. Affected clients should use the offered credit monitoring where applicable.\n\nReferences:\nGuardian reporting of CEO statement:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+          },
+          "translations": {
+            "ar": {
+              "title": "State Trustees Victoria تؤكد الوصول إلى بيانات عملاء",
+              "type": "خبر سيبراني: تسرب بيانات",
+              "product": "State Trustees Victoria client information",
+              "summary": "نقلت الغارديان تأكيد الرئيسة التنفيذية للجهة إشعار العملاء المتأثرين. تأثرت معلومات مصرفية محدودة في عدد قليل من الحالات، وعرضت الجهة مراقبة ائتمانية على هؤلاء العملاء. لم يُعلن العدد الإجمالي.",
+              "recommended_action": "1. اتبع إرشادات الجهة المباشرة وتحقق من الطلبات المالية غير المتوقعة باستخدام قنوات الاتصال الرسمية. على العملاء المعنيين الاستفادة من خدمة المراقبة الائتمانية المقدمة عند انطباقها.",
+              "relevant_audience": "الأفراد: العملاء المتأثرون وممثلوهم المعتمدون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسرب بيانات\n\n*المنتج:* State Trustees Victoria client information\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-23\n\n🎯 *الجمهور المعني:* الأفراد: العملاء المتأثرون وممثلوهم المعتمدون\n\n📝 *الملخص*\nنقلت الغارديان تأكيد الرئيسة التنفيذية للجهة إشعار العملاء المتأثرين. تأثرت معلومات مصرفية محدودة في عدد قليل من الحالات، وعرضت الجهة مراقبة ائتمانية على هؤلاء العملاء. لم يُعلن العدد الإجمالي.\n\n✅ *الإجراء المطلوب*\n1. اتبع إرشادات الجهة المباشرة وتحقق من الطلبات المالية غير المتوقعة باستخدام قنوات الاتصال الرسمية. على العملاء المعنيين الاستفادة من خدمة المراقبة الائتمانية المقدمة عند انطباقها.\n\n🔗 *المصادر*\nGuardian reporting of CEO statement:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+                "website": "العنوان: State Trustees Victoria تؤكد الوصول إلى بيانات عملاء\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تسرب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: نقلت الغارديان تأكيد الرئيسة التنفيذية للجهة إشعار العملاء المتأثرين. تأثرت معلومات مصرفية محدودة في عدد قليل من الحالات، وعرضت الجهة مراقبة ائتمانية على هؤلاء العملاء. لم يُعلن العدد الإجمالي.\n\nالتقنيات المتأثرة: State Trustees Victoria client information\n\nإجراءات التخفيف والإجراءات الفورية:\n1. اتبع إرشادات الجهة المباشرة وتحقق من الطلبات المالية غير المتوقعة باستخدام قنوات الاتصال الرسمية. على العملاء المعنيين الاستفادة من خدمة المراقبة الائتمانية المقدمة عند انطباقها.\n\nالمراجع:\nGuardian reporting of CEO statement:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+              }
+            }
+          },
+          "delayed_alert": false
+        }
+      ]
+    },
+    {
+      "id": "news-live-wehi-blood-donor-incident-2026-12-23",
+      "type": "news",
+      "title": "WEHI notifies blood donors following unauthorized access",
+      "product": "Walter and Eliza Hall Institute donor records",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T04:55:57.463Z",
+      "updated_at": "2026-12-23T04:55:57.463Z",
+      "display_identity": {
+        "product": "Walter and Eliza Hall Institute donor records",
+        "affected_organizations": [
+          {
+            "name": "Walter and Eliza Hall Institute of Medical Research",
+            "domain": "wehi.edu.au"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-wehi-blood-donor-incident-2026-12-23",
+          "type": "Cyber News – Data Leak",
+          "title": "WEHI notifies blood donors following unauthorized access",
+          "product": "Walter and Eliza Hall Institute donor records",
+          "severity": "Not rated",
+          "reported_at": "2026-12-23T04:55:57.463Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+          ],
+          "summary": "The Guardian reports the institute notified donors that records were copied without authorization. Contact and health-related information may be affected. Affected person count and incident scope remain unconfirmed.",
+          "recommended_action": "1. Follow the institute's notice and verify communications via official channels; be alert to impersonation using personal information.",
+          "relevant_audience": "Individuals: affected blood donors",
+          "display_identity": {
+            "product": "Walter and Eliza Hall Institute donor records",
+            "affected_organizations": [
+              {
+                "name": "Walter and Eliza Hall Institute of Medical Research",
+                "domain": "wehi.edu.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Walter and Eliza Hall Institute donor records"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+            ],
+            "checked_at": "2026-12-23T04:56:05.604Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "timeline": [
+            "Original public disclosure: 2026-12-23"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Walter and Eliza Hall Institute donor records\n*Severity:* Not rated\n\n📅 *Timeline*\n- Original public disclosure: 2026-12-23\n\n🎯 *Relevant audience:* Individuals: affected blood donors\n\n📝 *Summary*\nThe Guardian reports the institute notified donors that records were copied without authorization. Contact and health-related information may be affected. Affected person count and incident scope remain unconfirmed.\n\n✅ *Required action*\n1. Follow the institute's notice and verify communications via official channels; be alert to impersonation using personal information.\n\n🔗 *Sources*\nGuardian reporting of donor communication:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+            "website": "Title: WEHI notifies blood donors following unauthorized access\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: The Guardian reports the institute notified donors that records were copied without authorization. Contact and health-related information may be affected. Affected person count and incident scope remain unconfirmed.\n\nAffected Technologies: Walter and Eliza Hall Institute donor records\n\nMitigation and Immediate Actions:\n1. Follow the institute's notice and verify communications via official channels; be alert to impersonation using personal information.\n\nReferences:\nGuardian reporting of donor communication:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+          },
+          "translations": {
+            "ar": {
+              "title": "معهد WEHI يخطر متبرعين بالدم بعد وصول غير مصرح به",
+              "type": "خبر سيبراني: تسرب بيانات",
+              "product": "Walter and Eliza Hall Institute donor records",
+              "summary": "نقلت الغارديان أن المعهد أخطر متبرعين بنسخ سجلات دون تصريح. قد تتأثر بيانات الاتصال ومعلومات صحية. لم يتأكد عدد المتأثرين أو النطاق الكامل للحادث.",
+              "recommended_action": "1. اتبع إشعار المعهد وتحقق من الرسائل عبر القنوات الرسمية، وانتبه لمحاولات الانتحال باستخدام المعلومات الشخصية.",
+              "relevant_audience": "الأفراد: المتبرعون بالدم المتأثرون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسرب بيانات\n\n*المنتج:* Walter and Eliza Hall Institute donor records\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- الإفصاح الأصلي: 2026-12-23\n\n🎯 *الجمهور المعني:* الأفراد: المتبرعون بالدم المتأثرون\n\n📝 *الملخص*\nنقلت الغارديان أن المعهد أخطر متبرعين بنسخ سجلات دون تصريح. قد تتأثر بيانات الاتصال ومعلومات صحية. لم يتأكد عدد المتأثرين أو النطاق الكامل للحادث.\n\n✅ *الإجراء المطلوب*\n1. اتبع إشعار المعهد وتحقق من الرسائل عبر القنوات الرسمية، وانتبه لمحاولات الانتحال باستخدام المعلومات الشخصية.\n\n🔗 *المصادر*\nGuardian reporting of donor communication:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+                "website": "العنوان: معهد WEHI يخطر متبرعين بالدم بعد وصول غير مصرح به\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: تسرب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: نقلت الغارديان أن المعهد أخطر متبرعين بنسخ سجلات دون تصريح. قد تتأثر بيانات الاتصال ومعلومات صحية. لم يتأكد عدد المتأثرين أو النطاق الكامل للحادث.\n\nالتقنيات المتأثرة: Walter and Eliza Hall Institute donor records\n\nإجراءات التخفيف والإجراءات الفورية:\n1. اتبع إشعار المعهد وتحقق من الرسائل عبر القنوات الرسمية، وانتبه لمحاولات الانتحال باستخدام المعلومات الشخصية.\n\nالمراجع:\nGuardian reporting of donor communication:\nhttps://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+              }
+            }
+          },
+          "delayed_alert": false
         }
       ]
     }
