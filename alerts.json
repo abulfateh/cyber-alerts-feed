@@ -16,12 +16,435 @@
     }
   },
   "counts": {
-    "records": 1981,
-    "vulnerability": 524,
-    "news": 1457,
+    "records": 1985,
+    "vulnerability": 525,
+    "news": 1460,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-quickfetch-website-supply-chain-2026-12-22",
+      "type": "news",
+      "title": "QuickFetch compromises third-party website scripts used by DigiCert and Barnes & Noble",
+      "product": "DigiCert shopping cart and Barnes & Noble website scripts",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T18:58:14.553Z",
+      "updated_at": "2026-12-23T18:58:14.553Z",
+      "display_identity": {
+        "product": "DigiCert shopping cart and Barnes & Noble website scripts",
+        "affected_organizations": [
+          {
+            "name": "DigiCert",
+            "domain": "digicert.com"
+          },
+          {
+            "name": "Barnes & Noble",
+            "domain": "barnesandnoble.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-quickfetch-website-supply-chain-2026-12-22",
+          "type": "Cyber News – Malware Campaign",
+          "title": "QuickFetch compromises third-party website scripts used by DigiCert and Barnes & Noble",
+          "product": "DigiCert shopping cart and Barnes & Noble website scripts",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-23T18:58:14.553Z",
+          "source_date": "2026-12-22",
+          "sources": [
+            "https://sansec.io/research/quickfetch-supply-chain-attacks",
+            "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+          ],
+          "summary": "Sansec reported that QuickFetch inserted malicious code into externally hosted scripts used by DigiCert's shopping cart on 22 December and Barnes & Noble websites on 21 December. The code was designed to capture payment and customer information. These are two routes in a wider web-skimming campaign active since June 2026. Sansec reported the Barnes & Noble-related scripts were cleaned that day; its examination of files for 77 other OneLink customers found no further infection. The number of shoppers whose data was actually stolen is unverified. There is no evidence in the report of compromise of DigiCert's certificate issuance systems.",
+          "recommended_action": "Audit third-party scripts on shopping carts and checkout pages against approved clean versions. Remove unauthorized changes and invalidate affected cached content. Review supplier and cloud-storage access controls, preserve browser-side and server evidence, and verify checkout behavior from a clean client. If payment compromise is suspected, follow incident-response and payment-provider reporting procedures; affected shoppers should monitor card activity and contact their issuer for unauthorized charges.",
+          "relevant_audience": "E-commerce operators, payment security teams and customers of affected checkout services",
+          "display_identity": {
+            "product": "DigiCert shopping cart and Barnes & Noble website scripts",
+            "affected_organizations": [
+              {
+                "name": "DigiCert",
+                "domain": "digicert.com"
+              },
+              {
+                "name": "Barnes & Noble",
+                "domain": "barnesandnoble.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Externally hosted website scripts used by the affected online stores; payment checkout pages."
+          ],
+          "timeline": [
+            "Campaign observed since June 2026",
+            "Barnes & Noble script finding: 2026-12-21",
+            "DigiCert shopping cart finding and research publication: 2026-12-22",
+            "First verified: 2026-12-23T18:58:14.553Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Malware Campaign\n\n*Product:* DigiCert shopping cart and Barnes & Noble website scripts\n*Severity:* Not rated\n\n📅 *Timeline*\nCampaign observed since June 2026\nBarnes & Noble script finding: 2026-12-21\nDigiCert shopping cart finding and research publication: 2026-12-22\nFirst verified: 2026-12-23T18:58:14.553Z\n\n🎯 *Relevant audience:* E-commerce operators, payment security teams and customers of affected checkout services\n\n📝 *Summary*\nSansec reported that QuickFetch inserted malicious code into externally hosted scripts used by DigiCert's shopping cart on 22 December and Barnes & Noble websites on 21 December. The code was designed to capture payment and customer information. These are two routes in a wider web-skimming campaign active since June 2026. Sansec reported the Barnes & Noble-related scripts were cleaned that day; its examination of files for 77 other OneLink customers found no further infection. The number of shoppers whose data was actually stolen is unverified. There is no evidence in the report of compromise of DigiCert's certificate issuance systems.\n\n✅ *Required action*\nAudit third-party scripts on shopping carts and checkout pages against approved clean versions. Remove unauthorized changes and invalidate affected cached content. Review supplier and cloud-storage access controls, preserve browser-side and server evidence, and verify checkout behavior from a clean client. If payment compromise is suspected, follow incident-response and payment-provider reporting procedures; affected shoppers should monitor card activity and contact their issuer for unauthorized charges.\n\n🔗 *Sources*\nhttps://sansec.io/research/quickfetch-supply-chain-attacks\nhttps://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+            "website": "Title: QuickFetch compromises third-party website scripts used by DigiCert and Barnes & Noble\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Malware Campaign\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Sansec reported that QuickFetch inserted malicious code into externally hosted scripts used by DigiCert's shopping cart on 22 December and Barnes & Noble websites on 21 December. The code was designed to capture payment and customer information. These are two routes in a wider web-skimming campaign active since June 2026. Sansec reported the Barnes & Noble-related scripts were cleaned that day; its examination of files for 77 other OneLink customers found no further infection. The number of shoppers whose data was actually stolen is unverified. There is no evidence in the report of compromise of DigiCert's certificate issuance systems.\n\nAffected Technologies: Externally hosted website scripts used by the affected online stores; payment checkout pages.\n\nTimeline:\nCampaign observed since June 2026\nBarnes & Noble script finding: 2026-12-21\nDigiCert shopping cart finding and research publication: 2026-12-22\nFirst verified: 2026-12-23T18:58:14.553Z\n\nImpacted Sectors: Retail, E-commerce\n\nMitigation and Immediate Actions:\nAudit third-party scripts on shopping carts and checkout pages against approved clean versions. Remove unauthorized changes and invalidate affected cached content. Review supplier and cloud-storage access controls, preserve browser-side and server evidence, and verify checkout behavior from a clean client. If payment compromise is suspected, follow incident-response and payment-provider reporting procedures; affected shoppers should monitor card activity and contact their issuer for unauthorized charges.\n\nReferences:\nhttps://sansec.io/research/quickfetch-supply-chain-attacks\nhttps://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+          },
+          "translations": {
+            "ar": {
+              "title": "QuickFetch تخترق نصوصاً برمجية تابعة لأطراف ثالثة تستخدمها DigiCert وBarnes & Noble",
+              "type": "خبر سيبراني: حملة برمجيات خبيثة",
+              "product": "عربة تسوق DigiCert ونصوص مواقع Barnes & Noble",
+              "summary": "أفادت Sansec بأن QuickFetch دسّت تعليمات خبيثة في نصوص مستضافة لدى أطراف ثالثة تستخدمها عربة تسوق DigiCert في 22 ديسمبر ومواقع Barnes & Noble في 21 ديسمبر. صُممت التعليمات لسرقة معلومات الدفع والعملاء. يمثل ذلك مسارين ضمن حملة سرقة بيانات الدفع عبر الويب مستمرة منذ يونيو 2026. ذكرت Sansec إزالة النصوص المتعلقة بـ Barnes & Noble في اليوم نفسه، وعدم العثور على إصابات إضافية في ملفات 77 عميلاً آخر لـ OneLink فحصتها. لم يُتحقق من عدد المتسوقين الذين سُرقت بياناتهم فعلياً، ولا يثبت التقرير اختراق أنظمة إصدار الشهادات لدى DigiCert.",
+              "recommended_action": "دقق النصوص التابعة للأطراف الثالثة في عربات التسوق وصفحات الدفع مقابل النسخ السليمة المعتمدة. أزل التغييرات غير المصرح بها وأبطل النسخ المخزنة مؤقتاً المتأثرة. راجع ضوابط وصول الموردين والتخزين السحابي واحفظ الأدلة من المتصفح والخادم وتحقق من سلوك الدفع عبر جهاز سليم. عند الاشتباه في اختراق الدفع اتبع إجراءات الاستجابة والإبلاغ لمزود الدفع، وعلى المتسوقين مراقبة معاملات البطاقة والتواصل مع مصدرها عند ظهور عمليات غير مصرح بها.",
+              "relevant_audience": "مشغلو التجارة الإلكترونية وفرق أمن المدفوعات وعملاء خدمات الدفع المتأثرة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حملة برمجيات خبيثة\n\n*المنتج:* عربة تسوق DigiCert ونصوص مواقع Barnes & Noble\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\nرصد الحملة منذ يونيو 2026\nرصد نصوص Barnes & Noble: 2026-12-21\nرصد عربة تسوق DigiCert ونشر البحث: 2026-12-22\nأول تحقق: 2026-12-23T18:58:14.553Z\n\n🎯 *الجمهور المعني:* مشغلو التجارة الإلكترونية وفرق أمن المدفوعات وعملاء خدمات الدفع المتأثرة\n\n📝 *الملخص*\nأفادت Sansec بأن QuickFetch دسّت تعليمات خبيثة في نصوص مستضافة لدى أطراف ثالثة تستخدمها عربة تسوق DigiCert في 22 ديسمبر ومواقع Barnes & Noble في 21 ديسمبر. صُممت التعليمات لسرقة معلومات الدفع والعملاء. يمثل ذلك مسارين ضمن حملة سرقة بيانات الدفع عبر الويب مستمرة منذ يونيو 2026. ذكرت Sansec إزالة النصوص المتعلقة بـ Barnes & Noble في اليوم نفسه، وعدم العثور على إصابات إضافية في ملفات 77 عميلاً آخر لـ OneLink فحصتها. لم يُتحقق من عدد المتسوقين الذين سُرقت بياناتهم فعلياً، ولا يثبت التقرير اختراق أنظمة إصدار الشهادات لدى DigiCert.\n\n✅ *الإجراء المطلوب*\nدقق النصوص التابعة للأطراف الثالثة في عربات التسوق وصفحات الدفع مقابل النسخ السليمة المعتمدة. أزل التغييرات غير المصرح بها وأبطل النسخ المخزنة مؤقتاً المتأثرة. راجع ضوابط وصول الموردين والتخزين السحابي واحفظ الأدلة من المتصفح والخادم وتحقق من سلوك الدفع عبر جهاز سليم. عند الاشتباه في اختراق الدفع اتبع إجراءات الاستجابة والإبلاغ لمزود الدفع، وعلى المتسوقين مراقبة معاملات البطاقة والتواصل مع مصدرها عند ظهور عمليات غير مصرح بها.\n\n🔗 *المصادر*\nhttps://sansec.io/research/quickfetch-supply-chain-attacks\nhttps://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+                "website": "العنوان: QuickFetch تخترق نصوصاً برمجية تابعة لأطراف ثالثة تستخدمها DigiCert وBarnes & Noble\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حملة برمجيات خبيثة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت Sansec بأن QuickFetch دسّت تعليمات خبيثة في نصوص مستضافة لدى أطراف ثالثة تستخدمها عربة تسوق DigiCert في 22 ديسمبر ومواقع Barnes & Noble في 21 ديسمبر. صُممت التعليمات لسرقة معلومات الدفع والعملاء. يمثل ذلك مسارين ضمن حملة سرقة بيانات الدفع عبر الويب مستمرة منذ يونيو 2026. ذكرت Sansec إزالة النصوص المتعلقة بـ Barnes & Noble في اليوم نفسه، وعدم العثور على إصابات إضافية في ملفات 77 عميلاً آخر لـ OneLink فحصتها. لم يُتحقق من عدد المتسوقين الذين سُرقت بياناتهم فعلياً، ولا يثبت التقرير اختراق أنظمة إصدار الشهادات لدى DigiCert.\n\nالتقنيات المتأثرة: نصوص الويب المستضافة لدى أطراف ثالثة والمستخدمة في المتاجر المتأثرة وصفحات الدفع.\n\nالتسلسل الزمني:\nرصد الحملة منذ يونيو 2026\nرصد نصوص Barnes & Noble: 2026-12-21\nرصد عربة تسوق DigiCert ونشر البحث: 2026-12-22\nأول تحقق: 2026-12-23T18:58:14.553Z\n\nالقطاعات المتأثرة: التجزئة والتجارة الإلكترونية\n\nإجراءات التخفيف والإجراءات الفورية:\nدقق النصوص التابعة للأطراف الثالثة في عربات التسوق وصفحات الدفع مقابل النسخ السليمة المعتمدة. أزل التغييرات غير المصرح بها وأبطل النسخ المخزنة مؤقتاً المتأثرة. راجع ضوابط وصول الموردين والتخزين السحابي واحفظ الأدلة من المتصفح والخادم وتحقق من سلوك الدفع عبر جهاز سليم. عند الاشتباه في اختراق الدفع اتبع إجراءات الاستجابة والإبلاغ لمزود الدفع، وعلى المتسوقين مراقبة معاملات البطاقة والتواصل مع مصدرها عند ظهور عمليات غير مصرح بها.\n\nالمراجع:\nhttps://sansec.io/research/quickfetch-supply-chain-attacks\nhttps://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "impacted_sectors": [
+            "Retail",
+            "E-commerce"
+          ],
+          "targeting": {
+            "status": "reported",
+            "sectors": [
+              "Retail",
+              "E-commerce"
+            ],
+            "reason": "Sansec reports campaigns targeting online storefront and payment pages; broader certificate-infrastructure targeting not established.",
+            "sources": [
+              "https://sansec.io/research/quickfetch-supply-chain-attacks"
+            ],
+            "checked_at": "2026-12-23T18:58:38.364Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-dnssec-cross-zone-resolver-2026-12-22",
+      "type": "vulnerability",
+      "title": "Unit 42 research confirms DNSSEC integrity flaws across four DNS resolvers",
+      "product": "BIND 9, Unbound, PowerDNS Recursor and Knot Resolver",
+      "cves": [
+        "CVE-2026-11721",
+        "CVE-2026-44690",
+        "CVE-2026-52688"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-23T18:58:14.553Z",
+      "updated_at": "2026-12-23T18:58:14.553Z",
+      "display_identity": {
+        "product": "BIND 9, Unbound, PowerDNS Recursor and Knot Resolver",
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-dnssec-cross-zone-resolver-2026-12-22",
+          "type": "Vulnerability Alert",
+          "title": "Unit 42 research confirms DNSSEC integrity flaws across four DNS resolvers",
+          "product": "BIND 9, Unbound, PowerDNS Recursor and Knot Resolver",
+          "severity": "High",
+          "cves": [
+            "CVE-2026-11721",
+            "CVE-2026-44690",
+            "CVE-2026-52688"
+          ],
+          "reported_at": "2026-12-23T18:58:14.553Z",
+          "source_date": "2026-12-22",
+          "source_published_at": "2026-12-22T23:00:48Z",
+          "sources": [
+            "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+            "https://kb.isc.org/docs/cve-2026-11721",
+            "https://www.nlnetlabs.nl/downloads/unbound/CVE-2026-44690.txt",
+            "https://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-powerdns-2026-10.html",
+            "https://www.knot-resolver.cz/documentation/latest/NEWS.html"
+          ],
+          "summary": "Unit 42's December research describes cross-zone DNSSEC cache integrity failures reproduced in four recursive resolver implementations under specified conditions. BIND, Knot Resolver and PowerDNS returned forged answers marked authenticated in laboratory testing; Unbound showed a different insecure-answer variant. The three assigned CVEs are rated High, 7.5 (CVSS 3.1), by their respective CNAs; Knot has no CVE for this issue. Vendors released fixes in July 2026, rather than a new December patch. The study's measurements concern potential exposure and do not establish real-world exploitation.",
+          "recommended_action": "Verify resolver software and deploy supported patched releases or vendor-confirmed backports. Minimum upstream fixes identified by Unit 42: BIND 9.20.26/9.21.24; Unbound 1.25.2; PowerDNS Recursor 5.2.12/5.3.9/5.4.4; Knot Resolver 6.4.1. Keep DNSSEC validation enabled. Review resolver logs and unexpected answers, restrict recursive access to intended clients, and flush affected-zone denial cache when an operational negative trust anchor ends, as the researchers advise. Verify the running versions and normal validation after updating.",
+          "relevant_audience": "DNS resolver operators, ISPs, enterprise network and security teams",
+          "display_identity": {
+            "product": "BIND 9, Unbound, PowerDNS Recursor and Knot Resolver",
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "BIND 9.11.0–9.18.50, 9.20.0–9.20.24, 9.21.0–9.21.23 and affected Supported Preview branches per ISC; Unbound 1.7.0 before 1.25.2; PowerDNS Recursor 5.2.0 before 5.2.12, 5.3.0 before 5.3.9, 5.4.0 before 5.4.4; Knot Resolver 6.2.0 tested, fix 6.4.1. Exploitation depends on DNSSEC aggressive cache synthesis and parent-zone conditions."
+          ],
+          "timeline": [
+            "Vendor fixes: July 2026",
+            "Research presentations: November 2026",
+            "Unit 42 publication: 2026-12-22T23:00:48Z; updated 2026-12-23T18:13:09Z",
+            "First verified: 2026-12-23T18:58:14.553Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* BIND 9, Unbound, PowerDNS Recursor and Knot Resolver\n*Severity:* High\n*CVSS:* 7.5 (v3.1)\n*CVE:* CVE-2026-11721, CVE-2026-44690, CVE-2026-52688\n*Affected technologies:* BIND 9.11.0–9.18.50, 9.20.0–9.20.24, 9.21.0–9.21.23 and affected Supported Preview branches per ISC; Unbound 1.7.0 before 1.25.2; PowerDNS Recursor 5.2.0 before 5.2.12, 5.3.0 before 5.3.9, 5.4.0 before 5.4.4; Knot Resolver 6.2.0 tested, fix 6.4.1. Exploitation depends on DNSSEC aggressive cache synthesis and parent-zone conditions.\n\n📅 *Timeline*\nVendor fixes: July 2026\nResearch presentations: November 2026\nUnit 42 publication: 2026-12-22T23:00:48Z; updated 2026-12-23T18:13:09Z\nFirst verified: 2026-12-23T18:58:14.553Z\n\n🎯 *Relevant audience:* DNS resolver operators, ISPs, enterprise network and security teams\n\n📝 *Summary*\nUnit 42's December research describes cross-zone DNSSEC cache integrity failures reproduced in four recursive resolver implementations under specified conditions. BIND, Knot Resolver and PowerDNS returned forged answers marked authenticated in laboratory testing; Unbound showed a different insecure-answer variant. The three assigned CVEs are rated High, 7.5 (CVSS 3.1), by their respective CNAs; Knot has no CVE for this issue. Vendors released fixes in July 2026, rather than a new December patch. The study's measurements concern potential exposure and do not establish real-world exploitation.\n\n✅ *Required action*\nVerify resolver software and deploy supported patched releases or vendor-confirmed backports. Minimum upstream fixes identified by Unit 42: BIND 9.20.26/9.21.24; Unbound 1.25.2; PowerDNS Recursor 5.2.12/5.3.9/5.4.4; Knot Resolver 6.4.1. Keep DNSSEC validation enabled. Review resolver logs and unexpected answers, restrict recursive access to intended clients, and flush affected-zone denial cache when an operational negative trust anchor ends, as the researchers advise. Verify the running versions and normal validation after updating.\n\n🔗 *Sources*\nhttps://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/\nhttps://kb.isc.org/docs/cve-2026-11721\nhttps://www.nlnetlabs.nl/downloads/unbound/CVE-2026-44690.txt\nhttps://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-powerdns-2026-10.html\nhttps://www.knot-resolver.cz/documentation/latest/NEWS.html",
+            "website": "Title: Unit 42 research confirms DNSSEC integrity flaws across four DNS resolvers\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.5 (v3.1)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-11721, CVE-2026-44690, CVE-2026-52688\n\nOverview: Unit 42's December research describes cross-zone DNSSEC cache integrity failures reproduced in four recursive resolver implementations under specified conditions. BIND, Knot Resolver and PowerDNS returned forged answers marked authenticated in laboratory testing; Unbound showed a different insecure-answer variant. The three assigned CVEs are rated High, 7.5 (CVSS 3.1), by their respective CNAs; Knot has no CVE for this issue. Vendors released fixes in July 2026, rather than a new December patch. The study's measurements concern potential exposure and do not establish real-world exploitation.\n\nAffected Technologies: BIND 9.11.0–9.18.50, 9.20.0–9.20.24, 9.21.0–9.21.23 and affected Supported Preview branches per ISC; Unbound 1.7.0 before 1.25.2; PowerDNS Recursor 5.2.0 before 5.2.12, 5.3.0 before 5.3.9, 5.4.0 before 5.4.4; Knot Resolver 6.2.0 tested, fix 6.4.1. Exploitation depends on DNSSEC aggressive cache synthesis and parent-zone conditions.\n\nTimeline:\nVendor fixes: July 2026\nResearch presentations: November 2026\nUnit 42 publication: 2026-12-22T23:00:48Z; updated 2026-12-23T18:13:09Z\nFirst verified: 2026-12-23T18:58:14.553Z\n\nMitigation and Immediate Actions:\nVerify resolver software and deploy supported patched releases or vendor-confirmed backports. Minimum upstream fixes identified by Unit 42: BIND 9.20.26/9.21.24; Unbound 1.25.2; PowerDNS Recursor 5.2.12/5.3.9/5.4.4; Knot Resolver 6.4.1. Keep DNSSEC validation enabled. Review resolver logs and unexpected answers, restrict recursive access to intended clients, and flush affected-zone denial cache when an operational negative trust anchor ends, as the researchers advise. Verify the running versions and normal validation after updating.\n\nReferences:\nhttps://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/\nhttps://kb.isc.org/docs/cve-2026-11721\nhttps://www.nlnetlabs.nl/downloads/unbound/CVE-2026-44690.txt\nhttps://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-powerdns-2026-10.html\nhttps://www.knot-resolver.cz/documentation/latest/NEWS.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "بحث Unit 42 يؤكد ثغرات في سلامة DNSSEC لدى أربعة محللات DNS",
+              "type": "تنبيه ثغرة",
+              "product": "BIND 9 وUnbound وPowerDNS Recursor وKnot Resolver",
+              "summary": "يشرح بحث Unit 42 المنشور في ديسمبر إخفاقات في سلامة ذاكرة DNSSEC المؤقتة عبر المناطق أعيد إنتاجها في أربعة تطبيقات لمحللات DNS التكرارية ضمن شروط محددة. أعادت BIND وKnot Resolver وPowerDNS إجابات مزورة موسومة بأنها موثقة في الاختبارات المختبرية، بينما أظهر Unbound حالة مختلفة بإجابة غير آمنة. صنفت الجهات المخصصة الثغرات الثلاث بأنها عالية بدرجة 7.5 وفق CVSS 3.1؛ ولا يوجد معرف CVE لهذه المشكلة في Knot. أصدرت الشركات الإصلاحات في يوليو 2026، وليست تحديثات جديدة في ديسمبر. تقيس الدراسة التعرض المحتمل ولا تثبت الاستغلال الفعلي.",
+              "recommended_action": "تحقق من برمجيات محللات DNS وثبّت الإصدارات المدعومة المصححة أو إصلاحات التوزيعات المؤكدة. حددت Unit 42 الإصلاحات الأساسية: BIND 9.20.26 و9.21.24؛ Unbound 1.25.2؛ PowerDNS Recursor 5.2.12 و5.3.9 و5.4.4؛ Knot Resolver 6.4.1. أبقِ التحقق من DNSSEC مفعلاً. راجع سجلات المحللات والإجابات غير المعتادة، وقيّد الوصول التكراري للعملاء المعنيين وامسح ذاكرة إجابات النفي للمنطقة عند انتهاء مرساة الثقة السلبية وفق توصية الباحثين. تحقق من الإصدارات العاملة ومن صحة التحقق بعد التحديث.",
+              "relevant_audience": "مشغلو محللات DNS ومزودو الإنترنت وفرق الشبكات والأمن المؤسسي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* BIND 9 وUnbound وPowerDNS Recursor وKnot Resolver\n*الخطورة:* عالية\n*CVSS:* 7.5 (v3.1)\n*CVE:* CVE-2026-11721, CVE-2026-44690, CVE-2026-52688\n*التقنيات المتأثرة:* BIND 9.11.0–9.18.50 و9.20.0–9.20.24 و9.21.0–9.21.23 والفروع المتأثرة المدعومة حسب ISC؛ Unbound من 1.7.0 إلى ما قبل 1.25.2؛ PowerDNS Recursor من 5.2.0 إلى ما قبل 5.2.12 ومن 5.3.0 إلى ما قبل 5.3.9 ومن 5.4.0 إلى ما قبل 5.4.4؛ اختُبر Knot Resolver 6.2.0 والإصلاح 6.4.1. يعتمد الاستغلال على خاصية التوليد من ذاكرة DNSSEC وشروط المنطقة الأم.\n\n📅 *التسلسل الزمني*\nإصلاحات الشركات: يوليو 2026\nعروض البحث: نوفمبر 2026\nنشر Unit 42: 2026-12-22T23:00:48Z؛ تحديث 2026-12-23T18:13:09Z\nأول تحقق: 2026-12-23T18:58:14.553Z\n\n🎯 *الجمهور المعني:* مشغلو محللات DNS ومزودو الإنترنت وفرق الشبكات والأمن المؤسسي\n\n📝 *الملخص*\nيشرح بحث Unit 42 المنشور في ديسمبر إخفاقات في سلامة ذاكرة DNSSEC المؤقتة عبر المناطق أعيد إنتاجها في أربعة تطبيقات لمحللات DNS التكرارية ضمن شروط محددة. أعادت BIND وKnot Resolver وPowerDNS إجابات مزورة موسومة بأنها موثقة في الاختبارات المختبرية، بينما أظهر Unbound حالة مختلفة بإجابة غير آمنة. صنفت الجهات المخصصة الثغرات الثلاث بأنها عالية بدرجة 7.5 وفق CVSS 3.1؛ ولا يوجد معرف CVE لهذه المشكلة في Knot. أصدرت الشركات الإصلاحات في يوليو 2026، وليست تحديثات جديدة في ديسمبر. تقيس الدراسة التعرض المحتمل ولا تثبت الاستغلال الفعلي.\n\n✅ *الإجراء المطلوب*\nتحقق من برمجيات محللات DNS وثبّت الإصدارات المدعومة المصححة أو إصلاحات التوزيعات المؤكدة. حددت Unit 42 الإصلاحات الأساسية: BIND 9.20.26 و9.21.24؛ Unbound 1.25.2؛ PowerDNS Recursor 5.2.12 و5.3.9 و5.4.4؛ Knot Resolver 6.4.1. أبقِ التحقق من DNSSEC مفعلاً. راجع سجلات المحللات والإجابات غير المعتادة، وقيّد الوصول التكراري للعملاء المعنيين وامسح ذاكرة إجابات النفي للمنطقة عند انتهاء مرساة الثقة السلبية وفق توصية الباحثين. تحقق من الإصدارات العاملة ومن صحة التحقق بعد التحديث.\n\n🔗 *المصادر*\nhttps://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/\nhttps://kb.isc.org/docs/cve-2026-11721\nhttps://www.nlnetlabs.nl/downloads/unbound/CVE-2026-44690.txt\nhttps://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-powerdns-2026-10.html\nhttps://www.knot-resolver.cz/documentation/latest/NEWS.html",
+                "website": "العنوان: بحث Unit 42 يؤكد ثغرات في سلامة DNSSEC لدى أربعة محللات DNS\nمستوى الخطورة: عالية\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 7.5 (v3.1)\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-11721, CVE-2026-44690, CVE-2026-52688\n\nنظرة عامة: يشرح بحث Unit 42 المنشور في ديسمبر إخفاقات في سلامة ذاكرة DNSSEC المؤقتة عبر المناطق أعيد إنتاجها في أربعة تطبيقات لمحللات DNS التكرارية ضمن شروط محددة. أعادت BIND وKnot Resolver وPowerDNS إجابات مزورة موسومة بأنها موثقة في الاختبارات المختبرية، بينما أظهر Unbound حالة مختلفة بإجابة غير آمنة. صنفت الجهات المخصصة الثغرات الثلاث بأنها عالية بدرجة 7.5 وفق CVSS 3.1؛ ولا يوجد معرف CVE لهذه المشكلة في Knot. أصدرت الشركات الإصلاحات في يوليو 2026، وليست تحديثات جديدة في ديسمبر. تقيس الدراسة التعرض المحتمل ولا تثبت الاستغلال الفعلي.\n\nالتقنيات المتأثرة: BIND 9.11.0–9.18.50 و9.20.0–9.20.24 و9.21.0–9.21.23 والفروع المتأثرة المدعومة حسب ISC؛ Unbound من 1.7.0 إلى ما قبل 1.25.2؛ PowerDNS Recursor من 5.2.0 إلى ما قبل 5.2.12 ومن 5.3.0 إلى ما قبل 5.3.9 ومن 5.4.0 إلى ما قبل 5.4.4؛ اختُبر Knot Resolver 6.2.0 والإصلاح 6.4.1. يعتمد الاستغلال على خاصية التوليد من ذاكرة DNSSEC وشروط المنطقة الأم.\n\nالتسلسل الزمني:\nإصلاحات الشركات: يوليو 2026\nعروض البحث: نوفمبر 2026\nنشر Unit 42: 2026-12-22T23:00:48Z؛ تحديث 2026-12-23T18:13:09Z\nأول تحقق: 2026-12-23T18:58:14.553Z\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من برمجيات محللات DNS وثبّت الإصدارات المدعومة المصححة أو إصلاحات التوزيعات المؤكدة. حددت Unit 42 الإصلاحات الأساسية: BIND 9.20.26 و9.21.24؛ Unbound 1.25.2؛ PowerDNS Recursor 5.2.12 و5.3.9 و5.4.4؛ Knot Resolver 6.4.1. أبقِ التحقق من DNSSEC مفعلاً. راجع سجلات المحللات والإجابات غير المعتادة، وقيّد الوصول التكراري للعملاء المعنيين وامسح ذاكرة إجابات النفي للمنطقة عند انتهاء مرساة الثقة السلبية وفق توصية الباحثين. تحقق من الإصدارات العاملة ومن صحة التحقق بعد التحديث.\n\nالمراجع:\nhttps://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/\nhttps://kb.isc.org/docs/cve-2026-11721\nhttps://www.nlnetlabs.nl/downloads/unbound/CVE-2026-44690.txt\nhttps://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-powerdns-2026-10.html\nhttps://www.knot-resolver.cz/documentation/latest/NEWS.html"
+              },
+              "evidence": {
+                "typical_exposure_evidence": "يمكن أن تصل إجابات DNS العامة إلى عملية التحقق التكراري المتأثرة؛ ويعتمد النشر العام على تهيئة الخدمة. أثبت البحث الخلل مختبرياً ولم يثبت استغلالاً فعلياً.",
+                "configuration_required_evidence": "تُفعّل خاصية التوليد من الذاكرة المؤقتة افتراضياً في المحللات التي اختبرها الباحثون، مع شروط أخرى للاستغلال."
+              }
+            }
+          },
+          "delayed_alert": false,
+          "cvss": 7.5,
+          "cvss_version": "3.1",
+          "assessment": {
+            "vendor": "ISC, NLnet Labs, PowerDNS and CZ.NIC",
+            "product": "BIND 9, Unbound, PowerDNS Recursor and Knot Resolver",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "CISA ADP in July listed none for three assigned CVEs; December research is laboratory confirmation, not observed attacks.",
+            "configuration_required": "no",
+            "configuration_required_evidence": "Researchers report aggressive synthesis enabled by default for the tested resolvers; other attack conditions remain necessary.",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+                "https://kb.isc.org/docs/cve-2026-11721",
+                "https://www.nlnetlabs.nl/downloads/unbound/CVE-2026-44690.txt",
+                "https://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-powerdns-2026-10.html"
+              ],
+              "notes": "Public DNS replies can reach vulnerable recursive validation even if recursive access is restricted to customers; public-facing resolver deployment and upstream connectivity are deployment-dependent. Unit 42 shows the issue in lab conditions; no local deployment or exploitation established.",
+              "reviewed_at": "2026-12-23T18:58:14.553Z"
+            },
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "Researchers demonstrated in controlled lab; executable public PoC not verified.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No independent quantified trend.",
+            "social_trend_checked_at": null
+          },
+          "fixed_versions": [
+            "BIND 9.20.26",
+            "BIND 9.21.24",
+            "Unbound 1.25.2",
+            "PowerDNS Recursor 5.2.12",
+            "PowerDNS Recursor 5.3.9",
+            "PowerDNS Recursor 5.4.4",
+            "Knot Resolver 6.4.1"
+          ]
+        }
+      ],
+      "vendor": "ISC, NLnet Labs, PowerDNS and CZ.NIC",
+      "assessment": {
+        "vendor": "ISC, NLnet Labs, PowerDNS and CZ.NIC",
+        "product": "BIND 9, Unbound, PowerDNS Recursor and Knot Resolver",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "CISA ADP in July listed none for three assigned CVEs; December research is laboratory confirmation, not observed attacks.",
+        "configuration_required": "no",
+        "configuration_required_evidence": "Researchers report aggressive synthesis enabled by default for the tested resolvers; other attack conditions remain necessary.",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+            "https://kb.isc.org/docs/cve-2026-11721",
+            "https://www.nlnetlabs.nl/downloads/unbound/CVE-2026-44690.txt",
+            "https://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-powerdns-2026-10.html"
+          ],
+          "notes": "Public DNS replies can reach vulnerable recursive validation even if recursive access is restricted to customers; public-facing resolver deployment and upstream connectivity are deployment-dependent. Unit 42 shows the issue in lab conditions; no local deployment or exploitation established.",
+          "reviewed_at": "2026-12-23T18:58:14.553Z"
+        },
+        "public_exploit_status": "unknown",
+        "public_exploit_evidence": "Researchers demonstrated in controlled lab; executable public PoC not verified.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No independent quantified trend.",
+        "social_trend_checked_at": null
+      },
+      "typical_exposure": "usually_internet_facing",
+      "exposure_detail": "potentially_internet_facing",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+          "https://kb.isc.org/docs/cve-2026-11721",
+          "https://www.nlnetlabs.nl/downloads/unbound/CVE-2026-44690.txt",
+          "https://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-powerdns-2026-10.html"
+        ],
+        "notes": "Public DNS replies can reach vulnerable recursive validation even if recursive access is restricted to customers; public-facing resolver deployment and upstream connectivity are deployment-dependent. Unit 42 shows the issue in lab conditions; no local deployment or exploitation established.",
+        "reviewed_at": "2026-12-23T18:58:14.553Z"
+      }
+    },
+    {
+      "id": "news-live-bangladesh-deskrat-campaign-2026-12-23",
+      "type": "news",
+      "title": "Bangladesh national CIRT warns of targeted DeskRAT-like espionage campaign",
+      "product": "Microsoft Windows endpoints",
+      "cves": [],
+      "severity": "High",
+      "first_reported_at": "2026-12-23T18:58:14.553Z",
+      "updated_at": "2026-12-23T18:58:14.553Z",
+      "display_identity": {
+        "product": "Microsoft Windows endpoints",
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-bangladesh-deskrat-campaign-2026-12-23",
+          "type": "Cyber News – Malware Campaign",
+          "title": "Bangladesh national CIRT warns of targeted DeskRAT-like espionage campaign",
+          "product": "Microsoft Windows endpoints",
+          "severity": "High",
+          "cves": [],
+          "reported_at": "2026-12-23T18:58:14.553Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://www.cirt.gov.bd/advisories/targeted-campaign-using-govt-lures-bd",
+            "https://cirt.gov.bd/media?id=.pdf%2FADV-2026-12-23_160802-0.pdf#page=2"
+          ],
+          "summary": "BGD e-GOV CIRT issued a High-severity advisory about a campaign observed from June through December 2026. It identified government- and defense-themed phishing material associated with a previously undocumented DeskRAT-like Windows backdoor. The report identifies government, defense, diplomatic and critical-infrastructure sectors as targets and highlights Bangladesh and South Asia. Some samples were uploaded from Dhaka, but this does not confirm successful infection of any Bangladeshi organization. No victim tally or named threat actor was verified.",
+          "recommended_action": "Review mail and endpoint controls for executable shortcuts disguised as office documents. Restrict unauthorized script execution and investigate unusual endpoint or network activity using the national CIRT's defensive indicators. Isolate suspected compromised devices, preserve evidence, review credential exposure and coordinate incident response through established channels.",
+          "relevant_audience": "Government, defense, diplomatic and critical infrastructure security teams, especially in South Asia",
+          "display_identity": {
+            "product": "Microsoft Windows endpoints",
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Windows endpoints targeted with malicious phishing attachments and unauthorized remote-access malware."
+          ],
+          "timeline": [
+            "Observed activity: June–December 2026",
+            "BGD e-GOV CIRT advisory: 2026-12-23",
+            "First verified: 2026-12-23T18:58:14.553Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Malware Campaign\n\n*Product:* Microsoft Windows endpoints\n*Severity:* High\n\n📅 *Timeline*\nObserved activity: June–December 2026\nBGD e-GOV CIRT advisory: 2026-12-23\nFirst verified: 2026-12-23T18:58:14.553Z\n\n🎯 *Relevant audience:* Government, defense, diplomatic and critical infrastructure security teams, especially in South Asia\n\n📝 *Summary*\nBGD e-GOV CIRT issued a High-severity advisory about a campaign observed from June through December 2026. It identified government- and defense-themed phishing material associated with a previously undocumented DeskRAT-like Windows backdoor. The report identifies government, defense, diplomatic and critical-infrastructure sectors as targets and highlights Bangladesh and South Asia. Some samples were uploaded from Dhaka, but this does not confirm successful infection of any Bangladeshi organization. No victim tally or named threat actor was verified.\n\n✅ *Required action*\nReview mail and endpoint controls for executable shortcuts disguised as office documents. Restrict unauthorized script execution and investigate unusual endpoint or network activity using the national CIRT's defensive indicators. Isolate suspected compromised devices, preserve evidence, review credential exposure and coordinate incident response through established channels.\n\n🔗 *Sources*\nhttps://www.cirt.gov.bd/advisories/targeted-campaign-using-govt-lures-bd\nhttps://cirt.gov.bd/media?id=.pdf%2FADV-2026-12-23_160802-0.pdf#page=2",
+            "website": "Title: Bangladesh national CIRT warns of targeted DeskRAT-like espionage campaign\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Malware Campaign\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: BGD e-GOV CIRT issued a High-severity advisory about a campaign observed from June through December 2026. It identified government- and defense-themed phishing material associated with a previously undocumented DeskRAT-like Windows backdoor. The report identifies government, defense, diplomatic and critical-infrastructure sectors as targets and highlights Bangladesh and South Asia. Some samples were uploaded from Dhaka, but this does not confirm successful infection of any Bangladeshi organization. No victim tally or named threat actor was verified.\n\nAffected Technologies: Windows endpoints targeted with malicious phishing attachments and unauthorized remote-access malware.\n\nTimeline:\nObserved activity: June–December 2026\nBGD e-GOV CIRT advisory: 2026-12-23\nFirst verified: 2026-12-23T18:58:14.553Z\n\nMitigation and Immediate Actions:\nReview mail and endpoint controls for executable shortcuts disguised as office documents. Restrict unauthorized script execution and investigate unusual endpoint or network activity using the national CIRT's defensive indicators. Isolate suspected compromised devices, preserve evidence, review credential exposure and coordinate incident response through established channels.\n\nReferences:\nhttps://www.cirt.gov.bd/advisories/targeted-campaign-using-govt-lures-bd\nhttps://cirt.gov.bd/media?id=.pdf%2FADV-2026-12-23_160802-0.pdf#page=2"
+          },
+          "translations": {
+            "ar": {
+              "title": "فريق الاستجابة الوطني في بنغلاديش يحذر من حملة تجسس مستهدفة ببرمجية شبيهة بـDeskRAT",
+              "type": "خبر سيبراني: حملة برمجيات خبيثة",
+              "product": "أجهزة Microsoft Windows",
+              "summary": "أصدر فريق BGD e-GOV CIRT تنبيهاً عالي الخطورة بشأن حملة رُصدت من يونيو إلى ديسمبر 2026. حدد مواد تصيد بمواضيع حكومية ودفاعية مرتبطة ببرمجية باب خلفي لنظام Windows شبيهة بـDeskRAT لم توثق سابقاً. يحدد التقرير القطاعات الحكومية والدفاعية والبعثات الدبلوماسية والبنية التحتية الحيوية كأهداف، ويركز على بنغلاديش وجنوب آسيا. رُفعت بعض العينات من دكا، لكن ذلك لا يؤكد إصابة أي جهة بنغلاديشية. لم يتم التحقق من عدد الضحايا أو اسم جهة مهاجمة.",
+              "recommended_action": "راجع ضوابط البريد والأجهزة لمنع الاختصارات التنفيذية المتنكرة كمستندات مكتبية. قيّد تشغيل النصوص غير المصرح بها وحقق في النشاط غير المعتاد على الأجهزة أو الشبكة باستخدام مؤشرات الرصد الدفاعية الصادرة عن الفريق الوطني. اعزل الأجهزة المشتبه باختراقها واحفظ الأدلة وراجع تعرض بيانات الاعتماد ونسق الاستجابة عبر القنوات المعتمدة.",
+              "relevant_audience": "فرق الأمن في الجهات الحكومية والدفاعية والدبلوماسية والبنية التحتية الحيوية، خصوصاً في جنوب آسيا",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: حملة برمجيات خبيثة\n\n*المنتج:* أجهزة Microsoft Windows\n*الخطورة:* عالية\n\n📅 *التسلسل الزمني*\nالنشاط المرصود: يونيو–ديسمبر 2026\nتنبيه فريق BGD e-GOV CIRT: 2026-12-23\nأول تحقق: 2026-12-23T18:58:14.553Z\n\n🎯 *الجمهور المعني:* فرق الأمن في الجهات الحكومية والدفاعية والدبلوماسية والبنية التحتية الحيوية، خصوصاً في جنوب آسيا\n\n📝 *الملخص*\nأصدر فريق BGD e-GOV CIRT تنبيهاً عالي الخطورة بشأن حملة رُصدت من يونيو إلى ديسمبر 2026. حدد مواد تصيد بمواضيع حكومية ودفاعية مرتبطة ببرمجية باب خلفي لنظام Windows شبيهة بـDeskRAT لم توثق سابقاً. يحدد التقرير القطاعات الحكومية والدفاعية والبعثات الدبلوماسية والبنية التحتية الحيوية كأهداف، ويركز على بنغلاديش وجنوب آسيا. رُفعت بعض العينات من دكا، لكن ذلك لا يؤكد إصابة أي جهة بنغلاديشية. لم يتم التحقق من عدد الضحايا أو اسم جهة مهاجمة.\n\n✅ *الإجراء المطلوب*\nراجع ضوابط البريد والأجهزة لمنع الاختصارات التنفيذية المتنكرة كمستندات مكتبية. قيّد تشغيل النصوص غير المصرح بها وحقق في النشاط غير المعتاد على الأجهزة أو الشبكة باستخدام مؤشرات الرصد الدفاعية الصادرة عن الفريق الوطني. اعزل الأجهزة المشتبه باختراقها واحفظ الأدلة وراجع تعرض بيانات الاعتماد ونسق الاستجابة عبر القنوات المعتمدة.\n\n🔗 *المصادر*\nhttps://www.cirt.gov.bd/advisories/targeted-campaign-using-govt-lures-bd\nhttps://cirt.gov.bd/media?id=.pdf%2FADV-2026-12-23_160802-0.pdf#page=2",
+                "website": "العنوان: فريق الاستجابة الوطني في بنغلاديش يحذر من حملة تجسس مستهدفة ببرمجية شبيهة بـDeskRAT\nمستوى الخطورة: عالية\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حملة برمجيات خبيثة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أصدر فريق BGD e-GOV CIRT تنبيهاً عالي الخطورة بشأن حملة رُصدت من يونيو إلى ديسمبر 2026. حدد مواد تصيد بمواضيع حكومية ودفاعية مرتبطة ببرمجية باب خلفي لنظام Windows شبيهة بـDeskRAT لم توثق سابقاً. يحدد التقرير القطاعات الحكومية والدفاعية والبعثات الدبلوماسية والبنية التحتية الحيوية كأهداف، ويركز على بنغلاديش وجنوب آسيا. رُفعت بعض العينات من دكا، لكن ذلك لا يؤكد إصابة أي جهة بنغلاديشية. لم يتم التحقق من عدد الضحايا أو اسم جهة مهاجمة.\n\nالتقنيات المتأثرة: أجهزة Windows المستهدفة بمرفقات تصيد خبيثة وبرمجيات وصول عن بعد غير مصرح بها.\n\nالتسلسل الزمني:\nالنشاط المرصود: يونيو–ديسمبر 2026\nتنبيه فريق BGD e-GOV CIRT: 2026-12-23\nأول تحقق: 2026-12-23T18:58:14.553Z\n\nإجراءات التخفيف والإجراءات الفورية:\nراجع ضوابط البريد والأجهزة لمنع الاختصارات التنفيذية المتنكرة كمستندات مكتبية. قيّد تشغيل النصوص غير المصرح بها وحقق في النشاط غير المعتاد على الأجهزة أو الشبكة باستخدام مؤشرات الرصد الدفاعية الصادرة عن الفريق الوطني. اعزل الأجهزة المشتبه باختراقها واحفظ الأدلة وراجع تعرض بيانات الاعتماد ونسق الاستجابة عبر القنوات المعتمدة.\n\nالمراجع:\nhttps://www.cirt.gov.bd/advisories/targeted-campaign-using-govt-lures-bd\nhttps://cirt.gov.bd/media?id=.pdf%2FADV-2026-12-23_160802-0.pdf#page=2"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "impacted_sectors": [],
+          "targeting": {
+            "status": "reported",
+            "sectors": [
+              "Government",
+              "Defense",
+              "Diplomatic Missions",
+              "Critical Infrastructure"
+            ],
+            "reason": "National CIRT explicitly identifies target sectors; successful infection remains unverified.",
+            "sources": [
+              "https://www.cirt.gov.bd/advisories/targeted-campaign-using-govt-lures-bd"
+            ],
+            "checked_at": "2026-12-23T18:58:38.364Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-abbott-cancer-diagnostics-notification-2026-12-11",
+      "type": "news",
+      "title": "Abbott starts notifying patients and individuals after Cancer Diagnostics data breach",
+      "product": "Abbott Cancer Diagnostics (formerly Exact Sciences)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T18:58:14.553Z",
+      "updated_at": "2026-12-23T18:58:14.553Z",
+      "display_identity": {
+        "product": "Abbott Cancer Diagnostics (formerly Exact Sciences)",
+        "affected_organizations": [
+          {
+            "name": "Abbott",
+            "domain": "abbott.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-abbott-cancer-diagnostics-notification-2026-12-11",
+          "type": "Cyber News – Data Leak",
+          "title": "Abbott starts notifying patients and individuals after Cancer Diagnostics data breach",
+          "product": "Abbott Cancer Diagnostics (formerly Exact Sciences)",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-23T18:58:14.553Z",
+          "source_date": "2026-12-11",
+          "sources": [
+            "https://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business",
+            "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188",
+            "https://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf#page=1"
+          ],
+          "summary": "Abbott's 11 December update confirmed that notifications had started after its review of unauthorized access to legacy Cancer Diagnostics systems (formerly Exact Sciences). The California regulator-filed notice dates initial access to around 19 June and discovery to 8 July; the individual-data review finished on 23 November. Data varies by person and includes names and Social Security numbers, potentially also contact, financial, insurance and medical information. Abbott identified voice phishing, not encryption ransomware, and reported no disruption to patient care, laboratory or other business operations. The total affected population has not been independently verified from the official notices.",
+          "recommended_action": "Affected individuals should follow the authentic individual notice, monitor account and insurance activity, and consider the identity-protection services offered in the notice. Treat unexpected calls or messages claiming to be the provider as suspicious and verify through known channels. Healthcare and security teams should review helpdesk identity verification and privileged authentication, and maintain monitoring for social engineering and misuse of exposed information.",
+          "relevant_audience": "Affected individuals, healthcare organizations and identity/security teams",
+          "display_identity": {
+            "product": "Abbott Cancer Diagnostics (formerly Exact Sciences)",
+            "affected_organizations": [
+              {
+                "name": "Abbott",
+                "domain": "abbott.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Legacy Exact Sciences Cancer Diagnostics systems; no other Abbott systems reported affected."
+          ],
+          "timeline": [
+            "Access began around: 2026-06-19",
+            "Discovered: 2026-07-08",
+            "Initial disclosure: 2026-07-16",
+            "Data review completed: 2026-11-23",
+            "Notification update: 2026-12-11",
+            "First verified: 2026-12-23T18:58:14.553Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Abbott Cancer Diagnostics (formerly Exact Sciences)\n*Severity:* Not rated\n\n📅 *Timeline*\nAccess began around: 2026-06-19\nDiscovered: 2026-07-08\nInitial disclosure: 2026-07-16\nData review completed: 2026-11-23\nNotification update: 2026-12-11\nFirst verified: 2026-12-23T18:58:14.553Z\n\n🎯 *Relevant audience:* Affected individuals, healthcare organizations and identity/security teams\n\n📝 *Summary*\nAbbott's 11 December update confirmed that notifications had started after its review of unauthorized access to legacy Cancer Diagnostics systems (formerly Exact Sciences). The California regulator-filed notice dates initial access to around 19 June and discovery to 8 July; the individual-data review finished on 23 November. Data varies by person and includes names and Social Security numbers, potentially also contact, financial, insurance and medical information. Abbott identified voice phishing, not encryption ransomware, and reported no disruption to patient care, laboratory or other business operations. The total affected population has not been independently verified from the official notices.\n\n✅ *Required action*\nAffected individuals should follow the authentic individual notice, monitor account and insurance activity, and consider the identity-protection services offered in the notice. Treat unexpected calls or messages claiming to be the provider as suspicious and verify through known channels. Healthcare and security teams should review helpdesk identity verification and privileged authentication, and maintain monitoring for social engineering and misuse of exposed information.\n\n🔗 *Sources*\nhttps://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634188\nhttps://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf#page=1",
+            "website": "Title: Abbott starts notifying patients and individuals after Cancer Diagnostics data breach\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Abbott's 11 December update confirmed that notifications had started after its review of unauthorized access to legacy Cancer Diagnostics systems (formerly Exact Sciences). The California regulator-filed notice dates initial access to around 19 June and discovery to 8 July; the individual-data review finished on 23 November. Data varies by person and includes names and Social Security numbers, potentially also contact, financial, insurance and medical information. Abbott identified voice phishing, not encryption ransomware, and reported no disruption to patient care, laboratory or other business operations. The total affected population has not been independently verified from the official notices.\n\nAffected Technologies: Legacy Exact Sciences Cancer Diagnostics systems; no other Abbott systems reported affected.\n\nTimeline:\nAccess began around: 2026-06-19\nDiscovered: 2026-07-08\nInitial disclosure: 2026-07-16\nData review completed: 2026-11-23\nNotification update: 2026-12-11\nFirst verified: 2026-12-23T18:58:14.553Z\n\nImpacted Sectors: Healthcare\n\nMitigation and Immediate Actions:\nAffected individuals should follow the authentic individual notice, monitor account and insurance activity, and consider the identity-protection services offered in the notice. Treat unexpected calls or messages claiming to be the provider as suspicious and verify through known channels. Healthcare and security teams should review helpdesk identity verification and privileged authentication, and maintain monitoring for social engineering and misuse of exposed information.\n\nReferences:\nhttps://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634188\nhttps://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf#page=1"
+          },
+          "translations": {
+            "ar": {
+              "title": "Abbott تبدأ إخطار الأفراد المتأثرين بتسرب بيانات قطاع تشخيص السرطان",
+              "type": "خبر سيبراني: تسرب بيانات",
+              "product": "قطاع تشخيص السرطان لدى Abbott (سابقاً Exact Sciences)",
+              "summary": "أكد تحديث Abbott بتاريخ 11 ديسمبر بدء إخطار الأفراد بعد مراجعة وصول غير مصرح به إلى أنظمة قطاع تشخيص السرطان القديمة (سابقاً Exact Sciences). يحدد الإخطار المقدم للجهة الرقابية في كاليفورنيا بداية الوصول بنحو 19 يونيو واكتشافه في 8 يوليو، وانتهاء مراجعة بيانات الأفراد في 23 نوفمبر. تختلف البيانات بحسب الشخص وتشمل الأسماء وأرقام الضمان الاجتماعي وربما معلومات الاتصال والبيانات المالية والتأمين والمعلومات الطبية. حددت Abbott التصيد الصوتي وليس فيروسات الفدية المشفرة، وأفادت بعدم تعطل رعاية المرضى أو المختبرات أو عمليات الأعمال الأخرى. لم يتم التحقق بشكل مستقل من العدد الإجمالي للمتأثرين عبر الإخطارات الرسمية.",
+              "recommended_action": "على الأفراد المتأثرين اتباع الإخطار الرسمي الفردي ومراقبة نشاط الحسابات والتأمين والنظر في خدمات حماية الهوية الواردة في الإخطار. تعامل بحذر مع الاتصالات غير المتوقعة التي تدعي تمثيل المزود وتحقق عبر القنوات المعروفة. على فرق الرعاية الصحية والأمن مراجعة آليات التحقق من الهوية لدى الدعم والمصادقة للحسابات ذات الصلاحيات العالية ومراقبة الهندسة الاجتماعية وإساءة استخدام المعلومات المعرضة.",
+              "relevant_audience": "الأفراد المتأثرون وجهات الرعاية الصحية وفرق الهوية والأمن",
+              "formats": {
+                "chat": "*تنبيه متأخر* — سبب عدم الرصد سابقاً غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تسرب بيانات\n\n*المنتج:* قطاع تشخيص السرطان لدى Abbott (سابقاً Exact Sciences)\n*الخطورة:* غير مصنّفة\n\n📅 *التسلسل الزمني*\nبداية الوصول تقريباً: 2026-06-19\nالاكتشاف: 2026-07-08\nالإفصاح الأول: 2026-07-16\nاكتمال مراجعة البيانات: 2026-11-23\nتحديث الإخطارات: 2026-12-11\nأول تحقق: 2026-12-23T18:58:14.553Z\n\n🎯 *الجمهور المعني:* الأفراد المتأثرون وجهات الرعاية الصحية وفرق الهوية والأمن\n\n📝 *الملخص*\nأكد تحديث Abbott بتاريخ 11 ديسمبر بدء إخطار الأفراد بعد مراجعة وصول غير مصرح به إلى أنظمة قطاع تشخيص السرطان القديمة (سابقاً Exact Sciences). يحدد الإخطار المقدم للجهة الرقابية في كاليفورنيا بداية الوصول بنحو 19 يونيو واكتشافه في 8 يوليو، وانتهاء مراجعة بيانات الأفراد في 23 نوفمبر. تختلف البيانات بحسب الشخص وتشمل الأسماء وأرقام الضمان الاجتماعي وربما معلومات الاتصال والبيانات المالية والتأمين والمعلومات الطبية. حددت Abbott التصيد الصوتي وليس فيروسات الفدية المشفرة، وأفادت بعدم تعطل رعاية المرضى أو المختبرات أو عمليات الأعمال الأخرى. لم يتم التحقق بشكل مستقل من العدد الإجمالي للمتأثرين عبر الإخطارات الرسمية.\n\n✅ *الإجراء المطلوب*\nعلى الأفراد المتأثرين اتباع الإخطار الرسمي الفردي ومراقبة نشاط الحسابات والتأمين والنظر في خدمات حماية الهوية الواردة في الإخطار. تعامل بحذر مع الاتصالات غير المتوقعة التي تدعي تمثيل المزود وتحقق عبر القنوات المعروفة. على فرق الرعاية الصحية والأمن مراجعة آليات التحقق من الهوية لدى الدعم والمصادقة للحسابات ذات الصلاحيات العالية ومراقبة الهندسة الاجتماعية وإساءة استخدام المعلومات المعرضة.\n\n🔗 *المصادر*\nhttps://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634188\nhttps://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf#page=1",
+                "website": "العنوان: Abbott تبدأ إخطار الأفراد المتأثرين بتسرب بيانات قطاع تشخيص السرطان\nمستوى الخطورة: غير مصنّفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: تسرب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد تحديث Abbott بتاريخ 11 ديسمبر بدء إخطار الأفراد بعد مراجعة وصول غير مصرح به إلى أنظمة قطاع تشخيص السرطان القديمة (سابقاً Exact Sciences). يحدد الإخطار المقدم للجهة الرقابية في كاليفورنيا بداية الوصول بنحو 19 يونيو واكتشافه في 8 يوليو، وانتهاء مراجعة بيانات الأفراد في 23 نوفمبر. تختلف البيانات بحسب الشخص وتشمل الأسماء وأرقام الضمان الاجتماعي وربما معلومات الاتصال والبيانات المالية والتأمين والمعلومات الطبية. حددت Abbott التصيد الصوتي وليس فيروسات الفدية المشفرة، وأفادت بعدم تعطل رعاية المرضى أو المختبرات أو عمليات الأعمال الأخرى. لم يتم التحقق بشكل مستقل من العدد الإجمالي للمتأثرين عبر الإخطارات الرسمية.\n\nالتقنيات المتأثرة: أنظمة Exact Sciences القديمة لقطاع تشخيص السرطان؛ لم يُبلغ عن تأثر أنظمة Abbott الأخرى.\n\nالتسلسل الزمني:\nبداية الوصول تقريباً: 2026-06-19\nالاكتشاف: 2026-07-08\nالإفصاح الأول: 2026-07-16\nاكتمال مراجعة البيانات: 2026-11-23\nتحديث الإخطارات: 2026-12-11\nأول تحقق: 2026-12-23T18:58:14.553Z\n\nالقطاعات المتأثرة: الرعاية الصحية\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الأفراد المتأثرين اتباع الإخطار الرسمي الفردي ومراقبة نشاط الحسابات والتأمين والنظر في خدمات حماية الهوية الواردة في الإخطار. تعامل بحذر مع الاتصالات غير المتوقعة التي تدعي تمثيل المزود وتحقق عبر القنوات المعروفة. على فرق الرعاية الصحية والأمن مراجعة آليات التحقق من الهوية لدى الدعم والمصادقة للحسابات ذات الصلاحيات العالية ومراقبة الهندسة الاجتماعية وإساءة استخدام المعلومات المعرضة.\n\nالمراجع:\nhttps://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634188\nhttps://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf#page=1"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "impacted_sectors": [
+            "Healthcare"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No verified broader deliberate sector targeting.",
+            "sources": [
+              "https://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business"
+            ],
+            "checked_at": "2026-12-23T18:58:38.364Z"
+          }
+        }
+      ]
+    },
     {
       "id": "cve-2026-155101",
       "type": "vulnerability",
