@@ -16,12 +16,710 @@
     }
   },
   "counts": {
-    "records": 1985,
-    "vulnerability": 525,
+    "records": 1989,
+    "vulnerability": 529,
     "news": 1460,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "cve-2026-157312",
+      "type": "vulnerability",
+      "title": "Critical Proxmox VE spiceterm flaw allows host compromise",
+      "product": "Proxmox VE spiceterm",
+      "cves": [
+        "CVE-2026-157312"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-23T19:56:42.019Z",
+      "updated_at": "2026-12-23T19:56:42.019Z",
+      "display_identity": {
+        "product": "Proxmox VE spiceterm",
+        "company": {
+          "name": "Proxmox Server Solutions GmbH",
+          "domain": "proxmox.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Proxmox Server Solutions GmbH",
+      "exploitability_status": "unknown",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "public_poc",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "Proxmox Server Solutions GmbH",
+        "product": "Proxmox VE spiceterm",
+        "exploitability_status": "unknown",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "public_poc",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-157312",
+            "https://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-overflow-via-vd-agent-monitors-config-resize"
+          ],
+          "notes": "CISA ADP records PoC; no verified real-world exploitation.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-157312"
+          ],
+          "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-157312-proxmox-2026-12-22",
+          "type": "Vulnerability Alert",
+          "title": "Critical Proxmox VE spiceterm flaw allows host compromise",
+          "product": "Proxmox VE spiceterm",
+          "severity": "Critical",
+          "cvss": 9.4,
+          "cves": [
+            "CVE-2026-157312"
+          ],
+          "reported_at": "2026-12-23T19:56:42.019Z",
+          "source_date": "2026-12-22",
+          "source_published_at": "2026-12-22T09:23:36.000Z",
+          "summary": "The CNA reported a critical integer overflow in Proxmox VE spiceterm on 22 December, allowing users with VM.Console permission to execute commands as root on the virtualization host. CNA CVSS 4.0 is 9.4 and CVSS 3.1 is 9.9. CISA ADP records proof-of-concept evidence; no confirmed real-world exploitation is established in the reviewed sources.",
+          "recommended_action": "Install the corrected spiceterm package 3.4.3 or later through a supported Proxmox update path and verify the installed package. Limit VM.Console privileges to trusted users and management-network access; review administrative access and host logs for suspicious activity. If prior compromise is suspected, preserve evidence and follow incident-response procedures.",
+          "relevant_audience": "Proxmox VE administrators, virtualization infrastructure operators and incident responders",
+          "affected_technologies": [
+            "spiceterm before 3.4.3; users with VM.Console permission"
+          ],
+          "display_identity": {
+            "product": "Proxmox VE spiceterm",
+            "company": {
+              "name": "Proxmox Server Solutions GmbH",
+              "domain": "proxmox.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Proxmox Server Solutions GmbH",
+            "product": "Proxmox VE spiceterm",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-157312",
+                "https://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-overflow-via-vd-agent-monitors-config-resize"
+              ],
+              "notes": "CISA ADP records PoC; no verified real-world exploitation.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-157312"
+              ],
+              "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No supported sector targeting in cited evidence.",
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-157312",
+              "https://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-overflow-via-vd-agent-monitors-config-resize"
+            ],
+            "checked_at": "2026-12-23T19:56:42.019Z"
+          },
+          "timeline": [
+            "2026-12-22: CNA public disclosure; fixed package 3.4.3."
+          ],
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-157312",
+            "https://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-overflow-via-vd-agent-monitors-config-resize"
+          ],
+          "delayed_alert": true,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Proxmox VE spiceterm\n*Severity:* Critical\n*CVSS:* 9.4\n*CVE:* CVE-2026-157312\n*Affected scope:* spiceterm before 3.4.3; users with VM.Console permission\n\n📅 *Timeline*\n2026-12-22: CNA public disclosure; fixed package 3.4.3.\n\n🎯 *Relevant audience:* Proxmox VE administrators, virtualization infrastructure operators and incident responders\n\n📝 *Summary*\nThe CNA reported a critical integer overflow in Proxmox VE spiceterm on 22 December, allowing users with VM.Console permission to execute commands as root on the virtualization host. CNA CVSS 4.0 is 9.4 and CVSS 3.1 is 9.9. CISA ADP records proof-of-concept evidence; no confirmed real-world exploitation is established in the reviewed sources.\n\n✅ *Required action*\nInstall the corrected spiceterm package 3.4.3 or later through a supported Proxmox update path and verify the installed package. Limit VM.Console privileges to trusted users and management-network access; review administrative access and host logs for suspicious activity. If prior compromise is suspected, preserve evidence and follow incident-response procedures.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-157312\nhttps://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-overflow-via-vd-agent-monitors-config-resize",
+            "website": "Title: Critical Proxmox VE spiceterm flaw allows host compromise\nSeverity Level: Critical\nReference No.: CVE-2026-157312\nDate: 2026-12-23\nCVSS: 9.4\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-157312\n\nOverview: The CNA reported a critical integer overflow in Proxmox VE spiceterm on 22 December, allowing users with VM.Console permission to execute commands as root on the virtualization host. CNA CVSS 4.0 is 9.4 and CVSS 3.1 is 9.9. CISA ADP records proof-of-concept evidence; no confirmed real-world exploitation is established in the reviewed sources.\n\nAffected Technologies: spiceterm before 3.4.3; users with VM.Console permission\n\nTimeline:\n2026-12-22: CNA public disclosure; fixed package 3.4.3.\n\nMitigation and Immediate Actions:\nInstall the corrected spiceterm package 3.4.3 or later through a supported Proxmox update path and verify the installed package. Limit VM.Console privileges to trusted users and management-network access; review administrative access and host logs for suspicious activity. If prior compromise is suspected, preserve evidence and follow incident-response procedures.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-157312\nhttps://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-overflow-via-vd-agent-monitors-config-resize"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة حرجة في Proxmox VE spiceterm تتيح اختراق المضيف",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Proxmox VE spiceterm",
+              "summary": "نشرت جهة ترقيم الثغرة في 22 ديسمبر ثغرة حرجة في Proxmox VE spiceterm تتيح لمستخدم يملك صلاحية VM.Console تنفيذ أوامر بصلاحية root على مضيف المحاكاة الافتراضية. درجتها 9.4 وفق CVSS 4.0 و9.9 وفق CVSS 3.1. يسجل CISA ADP وجود إثبات مفهوم؛ ولم يثبت الاستغلال الفعلي في المصادر التي روجعت.",
+              "recommended_action": "ثبّت حزمة spiceterm المصححة 3.4.3 أو أحدث عبر مسار تحديث Proxmox مدعوم وتحقق من إصدار الحزمة. اقصر صلاحية VM.Console على المستخدمين الموثوقين وقيّد الوصول لشبكة الإدارة. راجع الوصول الإداري وسجلات المضيف بحثاً عن نشاط مشبوه. عند الاشتباه باختراق سابق احفظ الأدلة واتبع إجراءات الاستجابة للحوادث.",
+              "relevant_audience": "مسؤولو Proxmox VE ومشغلو بنية المحاكاة الافتراضية وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Proxmox VE spiceterm\n*الخطورة:* حرجة\n*CVSS:* 9.4\n*CVE:* CVE-2026-157312\n*النطاق المتأثر:* spiceterm قبل 3.4.3؛ مستخدمون بصلاحية VM.Console\n\n📅 *التسلسل الزمني*\n2026-12-22: الإفصاح عن الثغرة؛ الحزمة المصححة 3.4.3.\n\n🎯 *الجمهور المعني:* مسؤولو Proxmox VE ومشغلو بنية المحاكاة الافتراضية وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nنشرت جهة ترقيم الثغرة في 22 ديسمبر ثغرة حرجة في Proxmox VE spiceterm تتيح لمستخدم يملك صلاحية VM.Console تنفيذ أوامر بصلاحية root على مضيف المحاكاة الافتراضية. درجتها 9.4 وفق CVSS 4.0 و9.9 وفق CVSS 3.1. يسجل CISA ADP وجود إثبات مفهوم؛ ولم يثبت الاستغلال الفعلي في المصادر التي روجعت.\n\n✅ *الإجراء المطلوب*\nثبّت حزمة spiceterm المصححة 3.4.3 أو أحدث عبر مسار تحديث Proxmox مدعوم وتحقق من إصدار الحزمة. اقصر صلاحية VM.Console على المستخدمين الموثوقين وقيّد الوصول لشبكة الإدارة. راجع الوصول الإداري وسجلات المضيف بحثاً عن نشاط مشبوه. عند الاشتباه باختراق سابق احفظ الأدلة واتبع إجراءات الاستجابة للحوادث.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-157312\nhttps://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-overflow-via-vd-agent-monitors-config-resize",
+                "website": "العنوان: ثغرة حرجة في Proxmox VE spiceterm تتيح اختراق المضيف\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-157312\nالتاريخ: 2026-12-23\nCVSS: 9.4\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-157312\n\nنظرة عامة: نشرت جهة ترقيم الثغرة في 22 ديسمبر ثغرة حرجة في Proxmox VE spiceterm تتيح لمستخدم يملك صلاحية VM.Console تنفيذ أوامر بصلاحية root على مضيف المحاكاة الافتراضية. درجتها 9.4 وفق CVSS 4.0 و9.9 وفق CVSS 3.1. يسجل CISA ADP وجود إثبات مفهوم؛ ولم يثبت الاستغلال الفعلي في المصادر التي روجعت.\n\nالتقنيات المتأثرة: spiceterm قبل 3.4.3؛ مستخدمون بصلاحية VM.Console\n\nالتسلسل الزمني:\n2026-12-22: الإفصاح عن الثغرة؛ الحزمة المصححة 3.4.3.\n\nإجراءات التخفيف والإجراءات الفورية:\nثبّت حزمة spiceterm المصححة 3.4.3 أو أحدث عبر مسار تحديث Proxmox مدعوم وتحقق من إصدار الحزمة. اقصر صلاحية VM.Console على المستخدمين الموثوقين وقيّد الوصول لشبكة الإدارة. راجع الوصول الإداري وسجلات المضيف بحثاً عن نشاط مشبوه. عند الاشتباه باختراق سابق احفظ الأدلة واتبع إجراءات الاستجابة للحوادث.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-157312\nhttps://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-overflow-via-vd-agent-monitors-config-resize"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-144980",
+      "type": "vulnerability",
+      "title": "CISA adds Six Apart Movable Type CVE-2026-144980 to KEV",
+      "product": "Six Apart Movable Type",
+      "cves": [
+        "CVE-2026-144980"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-23T19:56:42.019Z",
+      "updated_at": "2026-12-23T19:56:42.019Z",
+      "display_identity": {
+        "product": "Six Apart Movable Type",
+        "company": {
+          "name": "Six Apart",
+          "domain": "sixapart.jp"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Six Apart",
+      "exploitability_status": "confirmed_exploitation",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "Six Apart",
+        "product": "Six Apart Movable Type",
+        "exploitability_status": "confirmed_exploitation",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144980",
+            "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+            "https://www.jpcert.or.jp/english/at/2026/at260042.html"
+          ],
+          "notes": "Official KEV listing confirms known exploitation; no claim of widespread attacks.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-144980"
+          ],
+          "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-144980-kev-added-2026-12-23",
+          "type": "CISA KEV Addition",
+          "title": "CISA adds Six Apart Movable Type CVE-2026-144980 to KEV",
+          "product": "Six Apart Movable Type",
+          "severity": "High",
+          "cvss": 8.7,
+          "cves": [
+            "CVE-2026-144980"
+          ],
+          "reported_at": "2026-12-23T19:56:42.019Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T17:48:01.4745Z",
+          "summary": "CISA added CVE-2026-144980 to KEV on 23 December. Six Apart confirmed observed attacks on 22 December involving disclosure of sensitive information through the Data API without authentication. The vendor says its hosted Cloud Edition update is complete; self-managed and AMI deployments need their applicable fixes. No verified ransomware use or victim count is available.",
+          "recommended_action": "Update to Movable Type 9.3.3, 9.0.13, 8.8.9 or applicable Premium 2.21. Back up databases and follow the vendor upgrade instructions. If updating is delayed, disable Data API and restrict access to relevant management/API scripts; administrators can retain API access despite disabling it. Review logs for suspicious Data API requests and investigate prior exposure; patching does not undo disclosure.",
+          "relevant_audience": "Movable Type administrators, website operators and incident responders",
+          "affected_technologies": [
+            "Movable Type/Advanced 9.3.2, 9.0.12, 8.8.8 and earlier; Premium 2.20 and earlier; older unsupported versions affected"
+          ],
+          "display_identity": {
+            "product": "Six Apart Movable Type",
+            "company": {
+              "name": "Six Apart",
+              "domain": "sixapart.jp"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Six Apart",
+            "product": "Six Apart Movable Type",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+                "https://www.cve.org/CVERecord?id=CVE-2026-144980",
+                "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+                "https://www.jpcert.or.jp/english/at/2026/at260042.html"
+              ],
+              "notes": "Official KEV listing confirms known exploitation; no claim of widespread attacks.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-144980"
+              ],
+              "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No supported sector targeting in cited evidence.",
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "https://www.cve.org/CVERecord?id=CVE-2026-144980",
+              "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+              "https://www.jpcert.or.jp/english/at/2026/at260042.html"
+            ],
+            "checked_at": "2026-12-23T19:56:42.019Z"
+          },
+          "timeline": [
+            "2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage No; ransomware use Unknown."
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-144980",
+            "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+            "https://www.jpcert.or.jp/english/at/2026/at260042.html"
+          ],
+          "delayed_alert": false,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Six Apart Movable Type\n*Severity:* High\n*CVSS:* 8.7\n*CVE:* CVE-2026-144980\n*Affected scope:* Movable Type/Advanced 9.3.2, 9.0.12, 8.8.8 and earlier; Premium 2.20 and earlier; older unsupported versions affected\n\n📅 *Timeline*\n2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage No; ransomware use Unknown.\n\n🎯 *Relevant audience:* Movable Type administrators, website operators and incident responders\n\n📝 *Summary*\nCISA added CVE-2026-144980 to KEV on 23 December. Six Apart confirmed observed attacks on 22 December involving disclosure of sensitive information through the Data API without authentication. The vendor says its hosted Cloud Edition update is complete; self-managed and AMI deployments need their applicable fixes. No verified ransomware use or victim count is available.\n\n✅ *Required action*\nUpdate to Movable Type 9.3.3, 9.0.13, 8.8.9 or applicable Premium 2.21. Back up databases and follow the vendor upgrade instructions. If updating is delayed, disable Data API and restrict access to relevant management/API scripts; administrators can retain API access despite disabling it. Review logs for suspicious Data API requests and investigate prior exposure; patching does not undo disclosure.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-144980\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://www.jpcert.or.jp/english/at/2026/at260042.html",
+            "website": "Title: CISA adds Six Apart Movable Type CVE-2026-144980 to KEV\nSeverity Level: High\nReference No.: CVE-2026-144980\nDate: 2026-12-23\nCVSS: 8.7\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-144980\n\nOverview: CISA added CVE-2026-144980 to KEV on 23 December. Six Apart confirmed observed attacks on 22 December involving disclosure of sensitive information through the Data API without authentication. The vendor says its hosted Cloud Edition update is complete; self-managed and AMI deployments need their applicable fixes. No verified ransomware use or victim count is available.\n\nAffected Technologies: Movable Type/Advanced 9.3.2, 9.0.12, 8.8.8 and earlier; Premium 2.20 and earlier; older unsupported versions affected\n\nTimeline:\n2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage No; ransomware use Unknown.\n\nMitigation and Immediate Actions:\nUpdate to Movable Type 9.3.3, 9.0.13, 8.8.9 or applicable Premium 2.21. Back up databases and follow the vendor upgrade instructions. If updating is delayed, disable Data API and restrict access to relevant management/API scripts; administrators can retain API access despite disabling it. Review logs for suspicious Data API requests and investigate prior exposure; patching does not undo disclosure.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-144980\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://www.jpcert.or.jp/english/at/2026/at260042.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تدرج ثغرة CVE-2026-144980 في Six Apart Movable Type ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "product": "Six Apart Movable Type",
+              "summary": "أدرجت CISA الثغرة ضمن KEV في 23 ديسمبر. وأكدت Six Apart في 22 ديسمبر رصد هجمات تستغل كشف معلومات حساسة عبر Data API دون مصادقة. وذكرت الشركة اكتمال تحديث نسختها السحابية المستضافة؛ تحتاج النسخ ذاتية الإدارة وAMI إلى إصلاحاتها المناسبة. لا تتوفر أعداد ضحايا مؤكدة أو دليل على الاستخدام في هجمات فدية.",
+              "recommended_action": "حدّث إلى Movable Type 9.3.3 أو 9.0.13 أو 8.8.9 أو Premium 2.21 حسب الحالة. خذ نسخة احتياطية من قواعد البيانات واتبع إرشادات الترقية. عند تأخر التحديث عطّل Data API وقيّد وصول نصوص الإدارة وAPI؛ قد يظل المسؤولون قادرين على الوصول رغم تعطيلها. راجع السجلات بحثاً عن طلبات مشبوهة وحقق في التعرض السابق؛ التحديث لا يلغي تسريباً حدث بالفعل.",
+              "relevant_audience": "مسؤولو Movable Type ومشغلو المواقع وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Six Apart Movable Type\n*الخطورة:* عالية\n*CVSS:* 8.7\n*CVE:* CVE-2026-144980\n*النطاق المتأثر:* إصدارات Movable Type/Advanced حتى 9.3.2 و9.0.12 و8.8.8؛ Premium حتى 2.20 وإصدارات أقدم غير مدعومة\n\n📅 *التسلسل الزمني*\n2026-12-23: الإدراج ضمن KEV؛ الموعد الفدرالي الأمريكي 2026-12-26 (3 أيام)؛ الفحص الجنائي الرقمي لا؛ الاستخدام في الفدية غير معروف.\n\n🎯 *الجمهور المعني:* مسؤولو Movable Type ومشغلو المواقع وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأدرجت CISA الثغرة ضمن KEV في 23 ديسمبر. وأكدت Six Apart في 22 ديسمبر رصد هجمات تستغل كشف معلومات حساسة عبر Data API دون مصادقة. وذكرت الشركة اكتمال تحديث نسختها السحابية المستضافة؛ تحتاج النسخ ذاتية الإدارة وAMI إلى إصلاحاتها المناسبة. لا تتوفر أعداد ضحايا مؤكدة أو دليل على الاستخدام في هجمات فدية.\n\n✅ *الإجراء المطلوب*\nحدّث إلى Movable Type 9.3.3 أو 9.0.13 أو 8.8.9 أو Premium 2.21 حسب الحالة. خذ نسخة احتياطية من قواعد البيانات واتبع إرشادات الترقية. عند تأخر التحديث عطّل Data API وقيّد وصول نصوص الإدارة وAPI؛ قد يظل المسؤولون قادرين على الوصول رغم تعطيلها. راجع السجلات بحثاً عن طلبات مشبوهة وحقق في التعرض السابق؛ التحديث لا يلغي تسريباً حدث بالفعل.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-144980\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://www.jpcert.or.jp/english/at/2026/at260042.html",
+                "website": "العنوان: CISA تدرج ثغرة CVE-2026-144980 في Six Apart Movable Type ضمن KEV\nمستوى الخطورة: عالية\nالرقم المرجعي: CVE-2026-144980\nالتاريخ: 2026-12-23\nCVSS: 8.7\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-144980\n\nنظرة عامة: أدرجت CISA الثغرة ضمن KEV في 23 ديسمبر. وأكدت Six Apart في 22 ديسمبر رصد هجمات تستغل كشف معلومات حساسة عبر Data API دون مصادقة. وذكرت الشركة اكتمال تحديث نسختها السحابية المستضافة؛ تحتاج النسخ ذاتية الإدارة وAMI إلى إصلاحاتها المناسبة. لا تتوفر أعداد ضحايا مؤكدة أو دليل على الاستخدام في هجمات فدية.\n\nالتقنيات المتأثرة: إصدارات Movable Type/Advanced حتى 9.3.2 و9.0.12 و8.8.8؛ Premium حتى 2.20 وإصدارات أقدم غير مدعومة\n\nالتسلسل الزمني:\n2026-12-23: الإدراج ضمن KEV؛ الموعد الفدرالي الأمريكي 2026-12-26 (3 أيام)؛ الفحص الجنائي الرقمي لا؛ الاستخدام في الفدية غير معروف.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث إلى Movable Type 9.3.3 أو 9.0.13 أو 8.8.9 أو Premium 2.21 حسب الحالة. خذ نسخة احتياطية من قواعد البيانات واتبع إرشادات الترقية. عند تأخر التحديث عطّل Data API وقيّد وصول نصوص الإدارة وAPI؛ قد يظل المسؤولون قادرين على الوصول رغم تعطيلها. راجع السجلات بحثاً عن طلبات مشبوهة وحقق في التعرض السابق؛ التحديث لا يلغي تسريباً حدث بالفعل.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-144980\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://www.jpcert.or.jp/english/at/2026/at260042.html"
+              }
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-144980",
+              "status": "listed",
+              "date_added": "2026-12-23",
+              "original_due_date": "2026-12-26",
+              "current_due_date": "2026-12-26",
+              "due_date": "2026-12-26",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": false,
+              "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-23T19:56:42.019Z"
+            }
+          ]
+        }
+      ],
+      "kev": [
+        {
+          "cve": "CVE-2026-144980",
+          "status": "listed",
+          "date_added": "2026-12-23",
+          "original_due_date": "2026-12-26",
+          "current_due_date": "2026-12-26",
+          "due_date": "2026-12-26",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": false,
+          "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-23T19:56:42.019Z"
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-156441",
+      "type": "vulnerability",
+      "title": "CISA adds Quantum CatDV Server CVE-2026-156441 to KEV",
+      "product": "Quantum CatDV Server",
+      "cves": [
+        "CVE-2026-156441"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-23T19:56:42.019Z",
+      "updated_at": "2026-12-23T19:56:42.019Z",
+      "display_identity": {
+        "product": "Quantum CatDV Server",
+        "company": {
+          "name": "Quantum",
+          "domain": "quantum.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Quantum",
+      "exploitability_status": "confirmed_exploitation",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "Quantum",
+        "product": "Quantum CatDV Server",
+        "exploitability_status": "confirmed_exploitation",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+            "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+          ],
+          "notes": "Official KEV listing confirms known exploitation; no claim of widespread attacks.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-156441"
+          ],
+          "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-156441-kev-added-2026-12-23",
+          "type": "CISA KEV Addition",
+          "title": "CISA adds Quantum CatDV Server CVE-2026-156441 to KEV",
+          "product": "Quantum CatDV Server",
+          "severity": "Critical",
+          "cvss": 9.1,
+          "cves": [
+            "CVE-2026-156441"
+          ],
+          "reported_at": "2026-12-23T19:56:42.019Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T17:48:01.4745Z",
+          "summary": "CISA listed CVE-2026-156441 as known exploited on 23 December. The CNA confirms exploitation during December 2026. Missing authentication allows a remote attacker to create unauthorized accounts, including administrator accounts. No verified scope of additional victims or ransomware use is available.",
+          "recommended_action": "Upgrade CatDV Server to 10.8.1 or later and verify the installed release. Restrict access to trusted networks. Audit account creation and administrator membership; investigate and remove unauthorized accounts, preserve evidence and rotate exposed credentials as appropriate. Patching alone does not remove an existing intrusion.",
+          "relevant_audience": "CatDV Server systems administrators and incident responders",
+          "affected_technologies": [
+            "CatDV Server versions before 10.8.1"
+          ],
+          "display_identity": {
+            "product": "Quantum CatDV Server",
+            "company": {
+              "name": "Quantum",
+              "domain": "quantum.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Quantum",
+            "product": "Quantum CatDV Server",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+                "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+                "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+              ],
+              "notes": "Official KEV listing confirms known exploitation; no claim of widespread attacks.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-156441"
+              ],
+              "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No supported sector targeting in cited evidence.",
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+              "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+            ],
+            "checked_at": "2026-12-23T19:56:42.019Z"
+          },
+          "timeline": [
+            "2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage Yes; ransomware use Unknown."
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+            "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+          ],
+          "delayed_alert": false,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Quantum CatDV Server\n*Severity:* Critical\n*CVSS:* 9.1\n*CVE:* CVE-2026-156441\n*Affected scope:* CatDV Server versions before 10.8.1\n\n📅 *Timeline*\n2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage Yes; ransomware use Unknown.\n\n🎯 *Relevant audience:* CatDV Server systems administrators and incident responders\n\n📝 *Summary*\nCISA listed CVE-2026-156441 as known exploited on 23 December. The CNA confirms exploitation during December 2026. Missing authentication allows a remote attacker to create unauthorized accounts, including administrator accounts. No verified scope of additional victims or ransomware use is available.\n\n✅ *Required action*\nUpgrade CatDV Server to 10.8.1 or later and verify the installed release. Restrict access to trusted networks. Audit account creation and administrator membership; investigate and remove unauthorized accounts, preserve evidence and rotate exposed credentials as appropriate. Patching alone does not remove an existing intrusion.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-156441\nhttps://www.quantum.com/en/service-support/downloads-and-firmware/catdv/",
+            "website": "Title: CISA adds Quantum CatDV Server CVE-2026-156441 to KEV\nSeverity Level: Critical\nReference No.: CVE-2026-156441\nDate: 2026-12-23\nCVSS: 9.1\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-156441\n\nOverview: CISA listed CVE-2026-156441 as known exploited on 23 December. The CNA confirms exploitation during December 2026. Missing authentication allows a remote attacker to create unauthorized accounts, including administrator accounts. No verified scope of additional victims or ransomware use is available.\n\nAffected Technologies: CatDV Server versions before 10.8.1\n\nTimeline:\n2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage Yes; ransomware use Unknown.\n\nMitigation and Immediate Actions:\nUpgrade CatDV Server to 10.8.1 or later and verify the installed release. Restrict access to trusted networks. Audit account creation and administrator membership; investigate and remove unauthorized accounts, preserve evidence and rotate exposed credentials as appropriate. Patching alone does not remove an existing intrusion.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-156441\nhttps://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تدرج ثغرة CVE-2026-156441 في Quantum CatDV Server ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "product": "Quantum CatDV Server",
+              "summary": "أدرجت CISA الثغرة ضمن قائمة الثغرات المستغلة المعروفة في 23 ديسمبر. وتؤكد جهة ترقيم الثغرة استغلالها خلال ديسمبر 2026. يسمح غياب المصادقة لمهاجم عن بُعد بإنشاء حسابات غير مصرح بها، بما فيها حسابات إدارية. لم يُتحقق من نطاق ضحايا إضافيين أو استخدامها في هجمات الفدية.",
+              "recommended_action": "حدّث CatDV Server إلى 10.8.1 أو أحدث وتحقق من الإصدار المثبت. قيّد الوصول بالشبكات الموثوقة. دقق إنشاء الحسابات وعضوية المسؤولين، وحقق في الحسابات غير المصرح بها وأزلها واحفظ الأدلة وغيّر بيانات الاعتماد المعرضة حسب الحاجة. التحديث وحده لا يزيل اختراقاً قائماً.",
+              "relevant_audience": "مسؤولو أنظمة CatDV Server وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Quantum CatDV Server\n*الخطورة:* حرجة\n*CVSS:* 9.1\n*CVE:* CVE-2026-156441\n*النطاق المتأثر:* CatDV Server قبل 10.8.1\n\n📅 *التسلسل الزمني*\n2026-12-23: الإدراج ضمن KEV؛ الموعد الفدرالي الأمريكي 2026-12-26 (3 أيام)؛ الفحص الجنائي الرقمي نعم؛ الاستخدام في الفدية غير معروف.\n\n🎯 *الجمهور المعني:* مسؤولو أنظمة CatDV Server وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأدرجت CISA الثغرة ضمن قائمة الثغرات المستغلة المعروفة في 23 ديسمبر. وتؤكد جهة ترقيم الثغرة استغلالها خلال ديسمبر 2026. يسمح غياب المصادقة لمهاجم عن بُعد بإنشاء حسابات غير مصرح بها، بما فيها حسابات إدارية. لم يُتحقق من نطاق ضحايا إضافيين أو استخدامها في هجمات الفدية.\n\n✅ *الإجراء المطلوب*\nحدّث CatDV Server إلى 10.8.1 أو أحدث وتحقق من الإصدار المثبت. قيّد الوصول بالشبكات الموثوقة. دقق إنشاء الحسابات وعضوية المسؤولين، وحقق في الحسابات غير المصرح بها وأزلها واحفظ الأدلة وغيّر بيانات الاعتماد المعرضة حسب الحاجة. التحديث وحده لا يزيل اختراقاً قائماً.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-156441\nhttps://www.quantum.com/en/service-support/downloads-and-firmware/catdv/",
+                "website": "العنوان: CISA تدرج ثغرة CVE-2026-156441 في Quantum CatDV Server ضمن KEV\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-156441\nالتاريخ: 2026-12-23\nCVSS: 9.1\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-156441\n\nنظرة عامة: أدرجت CISA الثغرة ضمن قائمة الثغرات المستغلة المعروفة في 23 ديسمبر. وتؤكد جهة ترقيم الثغرة استغلالها خلال ديسمبر 2026. يسمح غياب المصادقة لمهاجم عن بُعد بإنشاء حسابات غير مصرح بها، بما فيها حسابات إدارية. لم يُتحقق من نطاق ضحايا إضافيين أو استخدامها في هجمات الفدية.\n\nالتقنيات المتأثرة: CatDV Server قبل 10.8.1\n\nالتسلسل الزمني:\n2026-12-23: الإدراج ضمن KEV؛ الموعد الفدرالي الأمريكي 2026-12-26 (3 أيام)؛ الفحص الجنائي الرقمي نعم؛ الاستخدام في الفدية غير معروف.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث CatDV Server إلى 10.8.1 أو أحدث وتحقق من الإصدار المثبت. قيّد الوصول بالشبكات الموثوقة. دقق إنشاء الحسابات وعضوية المسؤولين، وحقق في الحسابات غير المصرح بها وأزلها واحفظ الأدلة وغيّر بيانات الاعتماد المعرضة حسب الحاجة. التحديث وحده لا يزيل اختراقاً قائماً.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-156441\nhttps://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+              }
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-156441",
+              "status": "listed",
+              "date_added": "2026-12-23",
+              "original_due_date": "2026-12-26",
+              "current_due_date": "2026-12-26",
+              "due_date": "2026-12-26",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-23T19:56:42.019Z"
+            }
+          ]
+        }
+      ],
+      "kev": [
+        {
+          "cve": "CVE-2026-156441",
+          "status": "listed",
+          "date_added": "2026-12-23",
+          "original_due_date": "2026-12-26",
+          "current_due_date": "2026-12-26",
+          "due_date": "2026-12-26",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-23T19:56:42.019Z"
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-156442",
+      "type": "vulnerability",
+      "title": "CISA adds Quantum CatDV Server CVE-2026-156442 to KEV",
+      "product": "Quantum CatDV Server",
+      "cves": [
+        "CVE-2026-156442"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-23T19:56:42.019Z",
+      "updated_at": "2026-12-23T19:56:42.019Z",
+      "display_identity": {
+        "product": "Quantum CatDV Server",
+        "company": {
+          "name": "Quantum",
+          "domain": "quantum.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Quantum",
+      "exploitability_status": "confirmed_exploitation",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "Quantum",
+        "product": "Quantum CatDV Server",
+        "exploitability_status": "confirmed_exploitation",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156442",
+            "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+          ],
+          "notes": "Official KEV listing confirms known exploitation; no claim of widespread attacks.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-156442"
+          ],
+          "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-156442-kev-added-2026-12-23",
+          "type": "CISA KEV Addition",
+          "title": "CISA adds Quantum CatDV Server CVE-2026-156442 to KEV",
+          "product": "Quantum CatDV Server",
+          "severity": "High",
+          "cvss": 7.7,
+          "cves": [
+            "CVE-2026-156442"
+          ],
+          "reported_at": "2026-12-23T19:56:42.019Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T17:48:01.4745Z",
+          "summary": "CISA listed CVE-2026-156442 as known exploited on 23 December. The CNA confirms exploitation during December 2026. The SQL injection requires high privileges and may compromise confidentiality and integrity. No verified scope of additional victims or ransomware use is available.",
+          "recommended_action": "Upgrade CatDV Server to 10.8.1 or later and verify the installed release. Restrict access to the management service to trusted networks and authorized administrators. Review user accounts, administrative changes and logs for prior compromise; preserve evidence, revoke unauthorized access and rotate exposed credentials as appropriate. Patching alone does not remove an existing intrusion.",
+          "relevant_audience": "CatDV Server systems administrators and incident responders",
+          "affected_technologies": [
+            "CatDV Server versions before 10.8.1"
+          ],
+          "display_identity": {
+            "product": "Quantum CatDV Server",
+            "company": {
+              "name": "Quantum",
+              "domain": "quantum.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Quantum",
+            "product": "Quantum CatDV Server",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+                "https://www.cve.org/CVERecord?id=CVE-2026-156442",
+                "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+              ],
+              "notes": "Official KEV listing confirms known exploitation; no claim of widespread attacks.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-156442"
+              ],
+              "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No supported sector targeting in cited evidence.",
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "https://www.cve.org/CVERecord?id=CVE-2026-156442",
+              "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+            ],
+            "checked_at": "2026-12-23T19:56:42.019Z"
+          },
+          "timeline": [
+            "2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage Yes; ransomware use Unknown."
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156442",
+            "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+          ],
+          "delayed_alert": false,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Quantum CatDV Server\n*Severity:* High\n*CVSS:* 7.7\n*CVE:* CVE-2026-156442\n*Affected scope:* CatDV Server versions before 10.8.1\n\n📅 *Timeline*\n2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage Yes; ransomware use Unknown.\n\n🎯 *Relevant audience:* CatDV Server systems administrators and incident responders\n\n📝 *Summary*\nCISA listed CVE-2026-156442 as known exploited on 23 December. The CNA confirms exploitation during December 2026. The SQL injection requires high privileges and may compromise confidentiality and integrity. No verified scope of additional victims or ransomware use is available.\n\n✅ *Required action*\nUpgrade CatDV Server to 10.8.1 or later and verify the installed release. Restrict access to the management service to trusted networks and authorized administrators. Review user accounts, administrative changes and logs for prior compromise; preserve evidence, revoke unauthorized access and rotate exposed credentials as appropriate. Patching alone does not remove an existing intrusion.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-156442\nhttps://www.quantum.com/en/service-support/downloads-and-firmware/catdv/",
+            "website": "Title: CISA adds Quantum CatDV Server CVE-2026-156442 to KEV\nSeverity Level: High\nReference No.: CVE-2026-156442\nDate: 2026-12-23\nCVSS: 7.7\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-156442\n\nOverview: CISA listed CVE-2026-156442 as known exploited on 23 December. The CNA confirms exploitation during December 2026. The SQL injection requires high privileges and may compromise confidentiality and integrity. No verified scope of additional victims or ransomware use is available.\n\nAffected Technologies: CatDV Server versions before 10.8.1\n\nTimeline:\n2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage Yes; ransomware use Unknown.\n\nMitigation and Immediate Actions:\nUpgrade CatDV Server to 10.8.1 or later and verify the installed release. Restrict access to the management service to trusted networks and authorized administrators. Review user accounts, administrative changes and logs for prior compromise; preserve evidence, revoke unauthorized access and rotate exposed credentials as appropriate. Patching alone does not remove an existing intrusion.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-156442\nhttps://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تدرج ثغرة CVE-2026-156442 في Quantum CatDV Server ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "product": "Quantum CatDV Server",
+              "summary": "أدرجت CISA الثغرة ضمن قائمة الثغرات المستغلة المعروفة في 23 ديسمبر. وتؤكد جهة ترقيم الثغرة استغلالها خلال ديسمبر 2026. تتطلب ثغرة حقن SQL صلاحيات مرتفعة وقد تمس سرية البيانات وسلامتها. لم يُتحقق من نطاق ضحايا إضافيين أو استخدامها في هجمات الفدية.",
+              "recommended_action": "حدّث CatDV Server إلى 10.8.1 أو أحدث وتحقق من الإصدار المثبت. قيّد الوصول لخدمة الإدارة بالشبكات والمسؤولين المصرح لهم. راجع الحسابات والتغييرات الإدارية والسجلات بحثاً عن اختراق سابق، واحفظ الأدلة وألغِ الوصول غير المصرح به وغيّر بيانات الاعتماد المعرضة حسب الحاجة. التحديث وحده لا يزيل اختراقاً قائماً.",
+              "relevant_audience": "مسؤولو أنظمة CatDV Server وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Quantum CatDV Server\n*الخطورة:* عالية\n*CVSS:* 7.7\n*CVE:* CVE-2026-156442\n*النطاق المتأثر:* CatDV Server قبل 10.8.1\n\n📅 *التسلسل الزمني*\n2026-12-23: الإدراج ضمن KEV؛ الموعد الفدرالي الأمريكي 2026-12-26 (3 أيام)؛ الفحص الجنائي الرقمي نعم؛ الاستخدام في الفدية غير معروف.\n\n🎯 *الجمهور المعني:* مسؤولو أنظمة CatDV Server وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأدرجت CISA الثغرة ضمن قائمة الثغرات المستغلة المعروفة في 23 ديسمبر. وتؤكد جهة ترقيم الثغرة استغلالها خلال ديسمبر 2026. تتطلب ثغرة حقن SQL صلاحيات مرتفعة وقد تمس سرية البيانات وسلامتها. لم يُتحقق من نطاق ضحايا إضافيين أو استخدامها في هجمات الفدية.\n\n✅ *الإجراء المطلوب*\nحدّث CatDV Server إلى 10.8.1 أو أحدث وتحقق من الإصدار المثبت. قيّد الوصول لخدمة الإدارة بالشبكات والمسؤولين المصرح لهم. راجع الحسابات والتغييرات الإدارية والسجلات بحثاً عن اختراق سابق، واحفظ الأدلة وألغِ الوصول غير المصرح به وغيّر بيانات الاعتماد المعرضة حسب الحاجة. التحديث وحده لا يزيل اختراقاً قائماً.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-156442\nhttps://www.quantum.com/en/service-support/downloads-and-firmware/catdv/",
+                "website": "العنوان: CISA تدرج ثغرة CVE-2026-156442 في Quantum CatDV Server ضمن KEV\nمستوى الخطورة: عالية\nالرقم المرجعي: CVE-2026-156442\nالتاريخ: 2026-12-23\nCVSS: 7.7\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-156442\n\nنظرة عامة: أدرجت CISA الثغرة ضمن قائمة الثغرات المستغلة المعروفة في 23 ديسمبر. وتؤكد جهة ترقيم الثغرة استغلالها خلال ديسمبر 2026. تتطلب ثغرة حقن SQL صلاحيات مرتفعة وقد تمس سرية البيانات وسلامتها. لم يُتحقق من نطاق ضحايا إضافيين أو استخدامها في هجمات الفدية.\n\nالتقنيات المتأثرة: CatDV Server قبل 10.8.1\n\nالتسلسل الزمني:\n2026-12-23: الإدراج ضمن KEV؛ الموعد الفدرالي الأمريكي 2026-12-26 (3 أيام)؛ الفحص الجنائي الرقمي نعم؛ الاستخدام في الفدية غير معروف.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث CatDV Server إلى 10.8.1 أو أحدث وتحقق من الإصدار المثبت. قيّد الوصول لخدمة الإدارة بالشبكات والمسؤولين المصرح لهم. راجع الحسابات والتغييرات الإدارية والسجلات بحثاً عن اختراق سابق، واحفظ الأدلة وألغِ الوصول غير المصرح به وغيّر بيانات الاعتماد المعرضة حسب الحاجة. التحديث وحده لا يزيل اختراقاً قائماً.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-156442\nhttps://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+              }
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-156442",
+              "status": "listed",
+              "date_added": "2026-12-23",
+              "original_due_date": "2026-12-26",
+              "current_due_date": "2026-12-26",
+              "due_date": "2026-12-26",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-23T19:56:42.019Z"
+            }
+          ]
+        }
+      ],
+      "kev": [
+        {
+          "cve": "CVE-2026-156442",
+          "status": "listed",
+          "date_added": "2026-12-23",
+          "original_due_date": "2026-12-26",
+          "current_due_date": "2026-12-26",
+          "due_date": "2026-12-26",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-23T19:56:42.019Z"
+        }
+      ]
+    },
     {
       "id": "news-live-quickfetch-website-supply-chain-2026-12-22",
       "type": "news",
@@ -15220,16 +15918,16 @@
     {
       "id": "cve-2026-125615",
       "type": "vulnerability",
-      "title": "Movable Type installer vulnerability extends to PowerCMS",
+      "title": "CISA adds Six Apart Movable Type CVE-2026-125615 to KEV",
       "product": "Six Apart Movable Type, Advanced, Premium and AWS Marketplace AMI",
       "cves": [
         "CVE-2026-125615"
       ],
       "severity": "Critical (JVN CVSS 4.0: 9.3)",
       "first_reported_at": "2026-12-01T08:13:40.869Z",
-      "updated_at": "2026-12-11T09:31:25.269Z",
+      "updated_at": "2026-12-23T19:56:42.019Z",
       "vendor": "Six Apart",
-      "exploitability_status": "confirmed_in_the_wild",
+      "exploitability_status": "confirmed_exploitation",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
@@ -15363,6 +16061,119 @@
           "cves": [
             "CVE-2026-125615"
           ]
+        },
+        {
+          "id": "evt-live-cve-2026-125615-kev-added-2026-12-23",
+          "type": "CISA KEV Addition",
+          "title": "CISA adds Six Apart Movable Type CVE-2026-125615 to KEV",
+          "product": "Six Apart Movable Type",
+          "severity": "Critical",
+          "cvss": 9.8,
+          "cves": [
+            "CVE-2026-125615"
+          ],
+          "reported_at": "2026-12-23T19:56:42.019Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T17:48:01.4745Z",
+          "summary": "CISA added CVE-2026-125615 to KEV on 23 December, a distinct development following Six Apart's 1 December report of exploitation of the installation wizard. The vulnerability allows unauthenticated remote command execution. The catalog listing identifies Movable Type; it does not establish exploitation of the separately affected PowerCMS product.",
+          "recommended_action": "Update Movable Type and Premium to the current supported fixed releases (9.3.3, 9.0.13, 8.8.9; Premium 2.21 as applicable). If immediate updating is not feasible, follow Six Apart's instruction to remove the vulnerable installer file. Review access logs for suspicious installer requests, preserve evidence and investigate possible prior compromise. For PowerCMS, consult Alfasado's separate fixes.",
+          "relevant_audience": "Movable Type administrators, website operators and incident responders",
+          "affected_technologies": [
+            "Movable Type / Advanced 3.3 and later unpatched; Premium affected; PowerCMS separately affected"
+          ],
+          "display_identity": {
+            "product": "Six Apart Movable Type",
+            "company": {
+              "name": "Six Apart",
+              "domain": "sixapart.jp"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Six Apart",
+            "product": "Six Apart Movable Type",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+                "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+                "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html",
+                "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+              ],
+              "notes": "Official KEV listing confirms known exploitation; no claim of widespread attacks.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-125615"
+              ],
+              "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+              "reviewed_at": "2026-12-23T19:56:42.019Z"
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No supported sector targeting in cited evidence.",
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+              "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html",
+              "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+            ],
+            "checked_at": "2026-12-23T19:56:42.019Z"
+          },
+          "timeline": [
+            "2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage Yes; ransomware use Unknown."
+          ],
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+            "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html",
+            "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+          ],
+          "delayed_alert": false,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Six Apart Movable Type\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-125615\n*Affected scope:* Movable Type / Advanced 3.3 and later unpatched; Premium affected; PowerCMS separately affected\n\n📅 *Timeline*\n2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage Yes; ransomware use Unknown.\n\n🎯 *Relevant audience:* Movable Type administrators, website operators and incident responders\n\n📝 *Summary*\nCISA added CVE-2026-125615 to KEV on 23 December, a distinct development following Six Apart's 1 December report of exploitation of the installation wizard. The vulnerability allows unauthenticated remote command execution. The catalog listing identifies Movable Type; it does not establish exploitation of the separately affected PowerCMS product.\n\n✅ *Required action*\nUpdate Movable Type and Premium to the current supported fixed releases (9.3.3, 9.0.13, 8.8.9; Premium 2.21 as applicable). If immediate updating is not feasible, follow Six Apart's instruction to remove the vulnerable installer file. Review access logs for suspicious installer requests, preserve evidence and investigate possible prior compromise. For PowerCMS, consult Alfasado's separate fixes.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-125615\nhttps://www.sixapart.jp/movabletype/news/2026/12/01-1100.html\nhttps://www.jpcert.or.jp/english/at/2026/at260036.html",
+            "website": "Title: CISA adds Six Apart Movable Type CVE-2026-125615 to KEV\nSeverity Level: Critical\nReference No.: CVE-2026-125615\nDate: 2026-12-23\nCVSS: 9.8\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-125615\n\nOverview: CISA added CVE-2026-125615 to KEV on 23 December, a distinct development following Six Apart's 1 December report of exploitation of the installation wizard. The vulnerability allows unauthenticated remote command execution. The catalog listing identifies Movable Type; it does not establish exploitation of the separately affected PowerCMS product.\n\nAffected Technologies: Movable Type / Advanced 3.3 and later unpatched; Premium affected; PowerCMS separately affected\n\nTimeline:\n2026-12-23: KEV listing; U.S. federal due date 2026-12-26 (3 days); forensic triage Yes; ransomware use Unknown.\n\nMitigation and Immediate Actions:\nUpdate Movable Type and Premium to the current supported fixed releases (9.3.3, 9.0.13, 8.8.9; Premium 2.21 as applicable). If immediate updating is not feasible, follow Six Apart's instruction to remove the vulnerable installer file. Review access logs for suspicious installer requests, preserve evidence and investigate possible prior compromise. For PowerCMS, consult Alfasado's separate fixes.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-125615\nhttps://www.sixapart.jp/movabletype/news/2026/12/01-1100.html\nhttps://www.jpcert.or.jp/english/at/2026/at260036.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تدرج ثغرة CVE-2026-125615 في Six Apart Movable Type ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "product": "Six Apart Movable Type",
+              "summary": "أدرجت CISA الثغرة ضمن KEV في 23 ديسمبر، وهو تطور مستقل بعد إعلان Six Apart في 1 ديسمبر عن استغلال ثغرة معالج التثبيت التي تتيح تنفيذ أوامر عن بعد دون مصادقة. يحدد الإدراج Movable Type ولا يثبت استغلال PowerCMS المتأثر أيضاً.",
+              "recommended_action": "حدّث Movable Type وPremium إلى الإصدارات المدعومة المصححة الحالية (9.3.3 و9.0.13 و8.8.9؛ وPremium 2.21 حسب الحالة). عند تعذر التحديث الفوري اتبع إرشاد Six Apart بحذف ملف معالج التثبيت المتأثر. راجع سجلات الوصول بحثاً عن طلبات مشبوهة واحفظ الأدلة وحقق في احتمال اختراق سابق. بالنسبة إلى PowerCMS راجع إصلاحات Alfasado منفصلة.",
+              "relevant_audience": "مسؤولو Movable Type ومشغلو المواقع وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Six Apart Movable Type\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-125615\n*النطاق المتأثر:* إصدارات Movable Type غير المصححة بدءاً من 3.3؛ Premium وPowerCMS متأثران أيضاً\n\n📅 *التسلسل الزمني*\n2026-12-23: الإدراج ضمن KEV؛ الموعد الفدرالي الأمريكي 2026-12-26 (3 أيام)؛ الفحص الجنائي الرقمي نعم؛ الاستخدام في الفدية غير معروف.\n\n🎯 *الجمهور المعني:* مسؤولو Movable Type ومشغلو المواقع وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأدرجت CISA الثغرة ضمن KEV في 23 ديسمبر، وهو تطور مستقل بعد إعلان Six Apart في 1 ديسمبر عن استغلال ثغرة معالج التثبيت التي تتيح تنفيذ أوامر عن بعد دون مصادقة. يحدد الإدراج Movable Type ولا يثبت استغلال PowerCMS المتأثر أيضاً.\n\n✅ *الإجراء المطلوب*\nحدّث Movable Type وPremium إلى الإصدارات المدعومة المصححة الحالية (9.3.3 و9.0.13 و8.8.9؛ وPremium 2.21 حسب الحالة). عند تعذر التحديث الفوري اتبع إرشاد Six Apart بحذف ملف معالج التثبيت المتأثر. راجع سجلات الوصول بحثاً عن طلبات مشبوهة واحفظ الأدلة وحقق في احتمال اختراق سابق. بالنسبة إلى PowerCMS راجع إصلاحات Alfasado منفصلة.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-125615\nhttps://www.sixapart.jp/movabletype/news/2026/12/01-1100.html\nhttps://www.jpcert.or.jp/english/at/2026/at260036.html",
+                "website": "العنوان: CISA تدرج ثغرة CVE-2026-125615 في Six Apart Movable Type ضمن KEV\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-125615\nالتاريخ: 2026-12-23\nCVSS: 9.8\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-125615\n\nنظرة عامة: أدرجت CISA الثغرة ضمن KEV في 23 ديسمبر، وهو تطور مستقل بعد إعلان Six Apart في 1 ديسمبر عن استغلال ثغرة معالج التثبيت التي تتيح تنفيذ أوامر عن بعد دون مصادقة. يحدد الإدراج Movable Type ولا يثبت استغلال PowerCMS المتأثر أيضاً.\n\nالتقنيات المتأثرة: إصدارات Movable Type غير المصححة بدءاً من 3.3؛ Premium وPowerCMS متأثران أيضاً\n\nالتسلسل الزمني:\n2026-12-23: الإدراج ضمن KEV؛ الموعد الفدرالي الأمريكي 2026-12-26 (3 أيام)؛ الفحص الجنائي الرقمي نعم؛ الاستخدام في الفدية غير معروف.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث Movable Type وPremium إلى الإصدارات المدعومة المصححة الحالية (9.3.3 و9.0.13 و8.8.9؛ وPremium 2.21 حسب الحالة). عند تعذر التحديث الفوري اتبع إرشاد Six Apart بحذف ملف معالج التثبيت المتأثر. راجع سجلات الوصول بحثاً عن طلبات مشبوهة واحفظ الأدلة وحقق في احتمال اختراق سابق. بالنسبة إلى PowerCMS راجع إصلاحات Alfasado منفصلة.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json\nhttps://www.cve.org/CVERecord?id=CVE-2026-125615\nhttps://www.sixapart.jp/movabletype/news/2026/12/01-1100.html\nhttps://www.jpcert.or.jp/english/at/2026/at260036.html"
+              }
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-125615",
+              "status": "listed",
+              "date_added": "2026-12-23",
+              "original_due_date": "2026-12-26",
+              "current_due_date": "2026-12-26",
+              "due_date": "2026-12-26",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-23T19:56:42.019Z"
+            }
+          ]
         }
       ],
       "vendors": [
@@ -15399,12 +16210,58 @@
         "reviewed_at": "2026-12-14T02:46:55.125Z"
       },
       "display_identity": {
-        "affected_organizations": [],
+        "product": "Six Apart Movable Type",
         "company": {
-          "name": "Alfasado"
+          "name": "Six Apart",
+          "domain": "sixapart.jp"
         },
-        "product": "PowerCMS"
-      }
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Six Apart",
+        "product": "Six Apart Movable Type",
+        "exploitability_status": "confirmed_exploitation",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-125615",
+            "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html",
+            "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+          ],
+          "notes": "Official KEV listing confirms known exploitation; no claim of widespread attacks.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-125615"
+          ],
+          "notes": "Network reachability or console access described; usual internet-facing placement not established.",
+          "reviewed_at": "2026-12-23T19:56:42.019Z"
+        }
+      },
+      "kev": [
+        {
+          "cve": "CVE-2026-125615",
+          "status": "listed",
+          "date_added": "2026-12-23",
+          "original_due_date": "2026-12-26",
+          "current_due_date": "2026-12-26",
+          "due_date": "2026-12-26",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "forensic_triage": true,
+          "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-23T19:56:42.019Z"
+        }
+      ]
     },
     {
       "id": "news-1qtbvj3",
