@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 1961,
-    "vulnerability": 519,
-    "news": 1442,
+    "records": 1964,
+    "vulnerability": 521,
+    "news": 1443,
     "updates": 2116
   },
   "items": [
@@ -5909,12 +5909,12 @@
     {
       "id": "vulnerability-live-plesk-obsidian-windows-critical-security-update-2026-12-15",
       "type": "vulnerability",
-      "title": "Plesk urges prompt installation of critical Obsidian updates for Windows",
-      "product": "Plesk Obsidian for Windows",
+      "title": "Plesk urges installation of 17 December critical security updates for Obsidian",
+      "product": "Plesk Obsidian",
       "cves": [],
       "severity": "Critical",
       "first_reported_at": "2026-12-15T14:33:38.927Z",
-      "updated_at": "2026-12-15T14:33:38.927Z",
+      "updated_at": "2026-12-23T12:01:23.434Z",
       "vendor": "Plesk",
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
@@ -5923,11 +5923,12 @@
       "social_trend": "unknown",
       "social_trend_checked_at": "2026-12-15T14:33:38.927Z",
       "display_identity": {
-        "product": "Plesk Obsidian for Windows",
+        "product": "Plesk Obsidian",
         "company": {
           "name": "Plesk",
           "domain": "plesk.com"
-        }
+        },
+        "affected_organizations": []
       },
       "events": [
         {
@@ -5978,8 +5979,109 @@
             "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Plesk Obsidian for Windows\n*Severity:* Critical (Plesk)\n*CVSS:* Not published\n*CVE:* Not disclosed\n*Affected component / scope:* Plesk Obsidian on Windows; specific component not disclosed\n\n📅 *Timeline*\n- Plesk published the Windows updates: 15 December 2026\n- Report recorded: 2026-12-15 14:33 UTC\n\n🎯 *Relevant audience:* Organizations — Plesk Obsidian for Windows administrators and hosting providers\n\n📝 *Summary*\nPlesk says its December 15 releases fix a critical issue on Windows. The Windows fixes are in 18.0.83 Update 1 and 18.0.82 Update 7. The vendor did not disclose a CVE, a complete affected-version range, configuration prerequisites or exploitation evidence in these release notes. The same notes list other changes; the critical issue is explicitly under Windows.\n\n✅ *Required action*\n1. Install 18.0.83 Update 1 or 18.0.82 Update 7 for the branch you run, or a newer supported update containing the fix. Verify the installed version after applying the update.\n\n🔗 *Sources*\nPlesk Obsidian release notes:\nhttps://docs.plesk.com/en/release-notes/",
             "website": "Title: Plesk urges prompt installation of critical Obsidian updates for Windows\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: Not disclosed\n\nOverview: Plesk says its December 15 releases fix a critical issue on Windows. The Windows fixes are in 18.0.83 Update 1 and 18.0.82 Update 7. The vendor did not disclose a CVE, a complete affected-version range, configuration prerequisites or exploitation evidence in these release notes. The same notes list other changes; the critical issue is explicitly under Windows.\n\nAffected Technologies: Plesk Obsidian for Windows\nImpacted Sectors: Not specified by the vendor\n\nMitigation and Immediate Actions:\n1. Install 18.0.83 Update 1 or 18.0.82 Update 7 for the branch you run, or a newer supported update containing the fix. Verify the installed version after applying the update.\n\nReferences:\nPlesk Obsidian release notes:\nhttps://docs.plesk.com/en/release-notes/"
           }
+        },
+        {
+          "id": "evt-live-plesk-obsidian-critical-security-update-2026-12-17",
+          "type": "Vulnerability Alert",
+          "title": "Plesk urges installation of 17 December critical security updates for Obsidian",
+          "product": "Plesk Obsidian",
+          "severity": "Critical",
+          "reported_at": "2026-12-23T12:01:23.434Z",
+          "source_date": "2026-12-17",
+          "source_published_at": null,
+          "cves": [],
+          "sources": [
+            "https://docs.plesk.com/en/release-notes/"
+          ],
+          "summary": "Plesk's 17 December release notes identify critical security fixes in Obsidian 18.0.83 Update 2 and 18.0.82 Update 8 and recommend prompt installation. This follows the separately documented 15 December Windows updates. The vendor does not identify the affected component, platform, CVE, or whether the new release addresses the same underlying vulnerability; no exploitation is established. On 22 December, Update 3 and Update 9 were released with general security improvements. The 17 December critical release was discovered late during rechecking, and remains relevant to administrators on older builds.",
+          "recommended_action": "1. Apply the latest supported Plesk Obsidian update for your branch, at least 18.0.83 Update 2 or 18.0.82 Update 8; the vendor lists newer Update 3 and Update 9 on 22 December. Verify the active build.\n2. If updates cannot be applied promptly, restrict administrative access to trusted networks while obtaining vendor guidance. The affected component is unspecified; access restriction is not a substitute for patching.",
+          "relevant_audience": "Organizations administering Plesk Obsidian",
+          "display_identity": {
+            "product": "Plesk Obsidian",
+            "company": {
+              "name": "Plesk",
+              "domain": "plesk.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Plesk Obsidian",
+            "18.0.83 Update 2 and 18.0.82 Update 8; full affected ranges not disclosed"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://docs.plesk.com/en/release-notes/"
+            ],
+            "checked_at": "2026-12-23T12:58:35.881Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "timeline": [
+            "15 December 2026: earlier Windows critical updates published.",
+            "17 December 2026: additional critical release notice for Obsidian.",
+            "22 December 2026: newer releases list general security improvements."
+          ],
+          "assessment": {
+            "vendor": "Plesk",
+            "product": "Plesk Obsidian",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "The vendor confirms critical fixes but no CVE, component, configuration scope or exploitation details.",
+            "configuration_required": "unknown",
+            "configuration_required_evidence": "The vendor confirms critical fixes but no CVE, component, configuration scope or exploitation details.",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": "The vendor confirms critical fixes but no CVE, component, configuration scope or exploitation details.",
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "No verified working public PoC in reviewed sources.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No comparative independent discussion baseline verified.",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "*Delayed alert*\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Plesk Obsidian\n*Severity:* Critical\n*Affected versions:* 18.0.83 Update 2 and 18.0.82 Update 8; full affected ranges not disclosed\n\n📅 *Timeline*\n- 15 December 2026: earlier Windows critical updates published.\n- 17 December 2026: additional critical release notice for Obsidian.\n- 22 December 2026: newer releases list general security improvements.\n\n🎯 *Relevant audience:* Organizations administering Plesk Obsidian\n\n📝 *Summary*\nPlesk's 17 December release notes identify critical security fixes in Obsidian 18.0.83 Update 2 and 18.0.82 Update 8 and recommend prompt installation. This follows the separately documented 15 December Windows updates. The vendor does not identify the affected component, platform, CVE, or whether the new release addresses the same underlying vulnerability; no exploitation is established. On 22 December, Update 3 and Update 9 were released with general security improvements. The 17 December critical release was discovered late during rechecking, and remains relevant to administrators on older builds.\n\n✅ *Required action*\n1. Apply the latest supported Plesk Obsidian update for your branch, at least 18.0.83 Update 2 or 18.0.82 Update 8; the vendor lists newer Update 3 and Update 9 on 22 December. Verify the active build.\n2. If updates cannot be applied promptly, restrict administrative access to trusted networks while obtaining vendor guidance. The affected component is unspecified; access restriction is not a substitute for patching.\n\n🔗 *Sources*\nhttps://docs.plesk.com/en/release-notes/",
+            "website": "Title: Plesk urges installation of 17 December critical security updates for Obsidian\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: N/A\n\nOverview: Plesk's 17 December release notes identify critical security fixes in Obsidian 18.0.83 Update 2 and 18.0.82 Update 8 and recommend prompt installation. This follows the separately documented 15 December Windows updates. The vendor does not identify the affected component, platform, CVE, or whether the new release addresses the same underlying vulnerability; no exploitation is established. On 22 December, Update 3 and Update 9 were released with general security improvements. The 17 December critical release was discovered late during rechecking, and remains relevant to administrators on older builds.\n\nAffected Technologies: Plesk Obsidian; 18.0.83 Update 2 and 18.0.82 Update 8; full affected ranges not disclosed\n\nMitigation and Immediate Actions:\n1. Apply the latest supported Plesk Obsidian update for your branch, at least 18.0.83 Update 2 or 18.0.82 Update 8; the vendor lists newer Update 3 and Update 9 on 22 December. Verify the active build.\n2. If updates cannot be applied promptly, restrict administrative access to trusted networks while obtaining vendor guidance. The affected component is unspecified; access restriction is not a substitute for patching.\n\nReferences:\nhttps://docs.plesk.com/en/release-notes/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Plesk تحث على تثبيت التحديثات الأمنية الحرجة الصادرة في 17 ديسمبر لـ Obsidian",
+              "type": "تنبيه ثغرة",
+              "product": "Plesk Obsidian",
+              "summary": "تؤكد ملاحظات إصدار Plesk في 17 ديسمبر وجود إصلاحات أمنية حرجة في Obsidian 18.0.83 Update 2 و18.0.82 Update 8 وتوصي بالتثبيت السريع. يلي ذلك تحديث Windows الحرج المعلن في 15 ديسمبر. لم تحدد الشركة المكون أو المنصة أو رقم CVE أو ما إذا كان الإصلاح الجديد يعالج الثغرة ذاتها، ولم يثبت الاستغلال الفعلي. وفي 22 ديسمبر صدرت Update 3 وUpdate 9 مع تحسينات أمنية عامة. رُصد إعلان الإصدار الحرج متأخراً خلال إعادة الفحص ولا يزال مهماً لمسؤولي الإصدارات القديمة.",
+              "recommended_action": "1. ثبّت أحدث تحديث مدعوم من Plesk Obsidian للفرع المستخدم، على الأقل 18.0.83 Update 2 أو 18.0.82 Update 8؛ وتعرض الشركة Update 3 وUpdate 9 الأحدث في 22 ديسمبر. تحقق من الإصدار الفعلي.\n2. عند تعذر التحديث سريعاً، قيّد الوصول الإداري بالشبكات الموثوقة وراجع إرشادات الشركة. لم يحدد المكون المتأثر، ولا يغني تقييد الوصول عن التحديث.",
+              "relevant_audience": "المؤسسات المسؤولة عن إدارة Plesk Obsidian",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Plesk Obsidian\n*الخطورة:* حرجة\n*الإصدارات المتأثرة:* 18.0.83 Update 2 و18.0.82 Update 8؛ لم يعلن نطاق الإصدارات المتأثرة كاملاً\n\n📅 *التسلسل الزمني*\n- 15 ديسمبر 2026: نشر تحديثات Windows الحرجة السابقة.\n- 17 ديسمبر 2026: إعلان إصدار حرج إضافي لـ Obsidian.\n- 22 ديسمبر 2026: صدور إصدارات أحدث وتحسينات أمنية عامة.\n\n🎯 *الجمهور المعني:* المؤسسات المسؤولة عن إدارة Plesk Obsidian\n\n📝 *الملخص*\nتؤكد ملاحظات إصدار Plesk في 17 ديسمبر وجود إصلاحات أمنية حرجة في Obsidian 18.0.83 Update 2 و18.0.82 Update 8 وتوصي بالتثبيت السريع. يلي ذلك تحديث Windows الحرج المعلن في 15 ديسمبر. لم تحدد الشركة المكون أو المنصة أو رقم CVE أو ما إذا كان الإصلاح الجديد يعالج الثغرة ذاتها، ولم يثبت الاستغلال الفعلي. وفي 22 ديسمبر صدرت Update 3 وUpdate 9 مع تحسينات أمنية عامة. رُصد إعلان الإصدار الحرج متأخراً خلال إعادة الفحص ولا يزال مهماً لمسؤولي الإصدارات القديمة.\n\n✅ *الإجراء المطلوب*\n1. ثبّت أحدث تحديث مدعوم من Plesk Obsidian للفرع المستخدم، على الأقل 18.0.83 Update 2 أو 18.0.82 Update 8؛ وتعرض الشركة Update 3 وUpdate 9 الأحدث في 22 ديسمبر. تحقق من الإصدار الفعلي.\n2. عند تعذر التحديث سريعاً، قيّد الوصول الإداري بالشبكات الموثوقة وراجع إرشادات الشركة. لم يحدد المكون المتأثر، ولا يغني تقييد الوصول عن التحديث.\n\n🔗 *المصادر*\nhttps://docs.plesk.com/en/release-notes/",
+                "website": "العنوان: Plesk تحث على تثبيت التحديثات الأمنية الحرجة الصادرة في 17 ديسمبر لـ Obsidian\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: تؤكد ملاحظات إصدار Plesk في 17 ديسمبر وجود إصلاحات أمنية حرجة في Obsidian 18.0.83 Update 2 و18.0.82 Update 8 وتوصي بالتثبيت السريع. يلي ذلك تحديث Windows الحرج المعلن في 15 ديسمبر. لم تحدد الشركة المكون أو المنصة أو رقم CVE أو ما إذا كان الإصلاح الجديد يعالج الثغرة ذاتها، ولم يثبت الاستغلال الفعلي. وفي 22 ديسمبر صدرت Update 3 وUpdate 9 مع تحسينات أمنية عامة. رُصد إعلان الإصدار الحرج متأخراً خلال إعادة الفحص ولا يزال مهماً لمسؤولي الإصدارات القديمة.\n\nالتقنيات المتأثرة: Plesk Obsidian؛ 18.0.83 Update 2 و18.0.82 Update 8؛ لم يعلن نطاق الإصدارات المتأثرة كاملاً\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت أحدث تحديث مدعوم من Plesk Obsidian للفرع المستخدم، على الأقل 18.0.83 Update 2 أو 18.0.82 Update 8؛ وتعرض الشركة Update 3 وUpdate 9 الأحدث في 22 ديسمبر. تحقق من الإصدار الفعلي.\n2. عند تعذر التحديث سريعاً، قيّد الوصول الإداري بالشبكات الموثوقة وراجع إرشادات الشركة. لم يحدد المكون المتأثر، ولا يغني تقييد الوصول عن التحديث.\n\nالمراجع:\nhttps://docs.plesk.com/en/release-notes/"
+              },
+              "evidence": {
+                "exploitability_evidence": "أكدت الشركة إصلاحات حرجة دون تفاصيل عن الاستغلال.",
+                "configuration_required_evidence": "لم تحدد الشركة شرط إعداد أو مكوناً متأثراً.",
+                "typical_exposure_evidence": "لم يثبت التعرض المعتاد للإنترنت للمكون المتأثر.",
+                "public_exploit_evidence": "لم يثبت توفر إثبات مفهوم علني عامل في المصادر المراجعة.",
+                "social_trend_evidence": "لم يثبت خط أساس مقارن للمناقشات المستقلة."
+              }
+            }
+          },
+          "delayed_alert": true
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Plesk",
+        "product": "Plesk Obsidian",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "The vendor confirms critical fixes but no CVE, component, configuration scope or exploitation details.",
+        "configuration_required": "unknown",
+        "configuration_required_evidence": "The vendor confirms critical fixes but no CVE, component, configuration scope or exploitation details.",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "typical_exposure_evidence": "The vendor confirms critical fixes but no CVE, component, configuration scope or exploitation details.",
+        "public_exploit_status": "unknown",
+        "public_exploit_evidence": "No verified working public PoC in reviewed sources.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No comparative independent discussion baseline verified.",
+        "social_trend_checked_at": null
+      }
     },
     {
       "id": "news-live-yotpo-lumene-customer-data-breach-2026-12-14",
@@ -93227,6 +93329,359 @@
             }
           },
           "delayed_alert": null
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-70094",
+      "type": "vulnerability",
+      "title": "CVE-2026-70094: untrusted workspace code-execution risk extends to VS Code-based AI IDEs",
+      "product": "Visual Studio Code and affected VS Code-based AI IDEs",
+      "vendor": "Microsoft",
+      "cves": [
+        "CVE-2026-70094"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-23T12:01:23.434Z",
+      "updated_at": "2026-12-23T12:01:23.434Z",
+      "display_identity": {
+        "product": "Visual Studio Code and affected VS Code-based AI IDEs",
+        "company": {
+          "name": "Microsoft",
+          "domain": "microsoft.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Microsoft",
+        "product": "Visual Studio Code and affected VS Code-based AI IDEs",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "Researcher demonstrates code execution in vulnerable workspace handling; actual exploitation not confirmed. Attack requires opening a project; no public-facing service established.",
+        "configuration_required": "unknown",
+        "configuration_required_evidence": "Researcher demonstrates code execution in vulnerable workspace handling; actual exploitation not confirmed. Attack requires opening a project; no public-facing service established.",
+        "typical_exposure": "usually_internal",
+        "exposure_detail": "usually_internal",
+        "typical_exposure_evidence": "Researcher demonstrates code execution in vulnerable workspace handling; actual exploitation not confirmed. Attack requires opening a project; no public-facing service established.",
+        "public_exploit_status": "public_poc",
+        "public_exploit_evidence": "Researcher reports public PoC and demonstrates behavior; no exploit code or links included.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No comparative independent discussion baseline verified.",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-70094-ai-ide-downstream-2026-12-21",
+          "type": "Vulnerability Alert",
+          "title": "CVE-2026-70094: untrusted workspace code-execution risk extends to VS Code-based AI IDEs",
+          "product": "Visual Studio Code and affected VS Code-based AI IDEs",
+          "severity": "High",
+          "reported_at": "2026-12-23T12:01:23.434Z",
+          "source_date": "2026-12-21",
+          "source_published_at": null,
+          "cves": [
+            "CVE-2026-70094"
+          ],
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-70094",
+            "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70094",
+            "https://pluto.security/blog/ai-ides-zero-click-rce/",
+            "https://positron.posit.co/release-notes",
+            "https://docs.devin.ai/desktop/changelog",
+            "https://kiro.dev/changelog/extensions/1-7-25/"
+          ],
+          "summary": "Microsoft rates CVE-2026-70094 High (CVSS 8.8). Pluto Security's 21 December report demonstrated that opening an untrusted project in affected VS Code-based AI IDEs can execute code before the trust prompt. A user must open the project; no further interaction was required in the demonstration. The upstream VS Code fix was released 10 November (1.145.3). The researchers identified affected builds of Antigravity, Grok Build and Positron, and reported a Devin Desktop fix. Posit's current release notes confirm a fix in 2026.12.0-353. Kiro 1.7.25 reportedly includes the fixed component, but the researchers did not verify it by testing. Actual exploitation remains unconfirmed. The report was identified late during rechecking and remains relevant to organizations with outdated IDEs.",
+          "recommended_action": "1. Update VS Code to 1.145.3 or later, Devin Desktop to 3.17.16 or later, and Positron to 2026.12.0-353 or later. Check Kiro and other forks against their vendor's current guidance and verify the running version; do not assume upstream fixes are inherited.\n2. For affected forks without verified fixes, avoid opening untrusted folders directly; inspect unfamiliar repositories in a browser or disposable isolated environment. Review developer endpoint and credential access if compromise is suspected.",
+          "relevant_audience": "Organizations and individuals using VS Code-based developer tools",
+          "display_identity": {
+            "product": "Visual Studio Code and affected VS Code-based AI IDEs",
+            "company": {
+              "name": "Microsoft",
+              "domain": "microsoft.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Visual Studio Code and affected VS Code-based AI IDEs",
+            "VS Code before 1.145.3; tested Antigravity 2.8.0, Grok Build 3.34.14 and Positron 2026.11.1-4; see remediation"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-70094",
+              "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70094",
+              "https://pluto.security/blog/ai-ides-zero-click-rce/",
+              "https://positron.posit.co/release-notes",
+              "https://docs.devin.ai/desktop/changelog",
+              "https://kiro.dev/changelog/extensions/1-7-25/"
+            ],
+            "checked_at": "2026-12-23T12:58:35.881Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "timeline": [
+            "10 November 2026: upstream VS Code fix released.",
+            "21 December 2026: independent downstream research published.",
+            "23 December 2026: Posit current release notes reviewed."
+          ],
+          "assessment": {
+            "vendor": "Microsoft",
+            "product": "Visual Studio Code and affected VS Code-based AI IDEs",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "Researcher demonstrates code execution in vulnerable workspace handling; actual exploitation not confirmed. Attack requires opening a project; no public-facing service established.",
+            "configuration_required": "unknown",
+            "configuration_required_evidence": "Researcher demonstrates code execution in vulnerable workspace handling; actual exploitation not confirmed. Attack requires opening a project; no public-facing service established.",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "typical_exposure_evidence": "Researcher demonstrates code execution in vulnerable workspace handling; actual exploitation not confirmed. Attack requires opening a project; no public-facing service established.",
+            "public_exploit_status": "public_poc",
+            "public_exploit_evidence": "Researcher reports public PoC and demonstrates behavior; no exploit code or links included.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No comparative independent discussion baseline verified.",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "*Delayed alert*\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Visual Studio Code and affected VS Code-based AI IDEs\n*Severity:* High\n*CVSS:* 8.8 (3.1)\n*CVE:* CVE-2026-70094\n*Affected versions:* VS Code before 1.145.3; tested Antigravity 2.8.0, Grok Build 3.34.14 and Positron 2026.11.1-4; see remediation\n\n📅 *Timeline*\n- 10 November 2026: upstream VS Code fix released.\n- 21 December 2026: independent downstream research published.\n- 23 December 2026: Posit current release notes reviewed.\n\n🎯 *Relevant audience:* Organizations and individuals using VS Code-based developer tools\n\n📝 *Summary*\nMicrosoft rates CVE-2026-70094 High (CVSS 8.8). Pluto Security's 21 December report demonstrated that opening an untrusted project in affected VS Code-based AI IDEs can execute code before the trust prompt. A user must open the project; no further interaction was required in the demonstration. The upstream VS Code fix was released 10 November (1.145.3). The researchers identified affected builds of Antigravity, Grok Build and Positron, and reported a Devin Desktop fix. Posit's current release notes confirm a fix in 2026.12.0-353. Kiro 1.7.25 reportedly includes the fixed component, but the researchers did not verify it by testing. Actual exploitation remains unconfirmed. The report was identified late during rechecking and remains relevant to organizations with outdated IDEs.\n\n✅ *Required action*\n1. Update VS Code to 1.145.3 or later, Devin Desktop to 3.17.16 or later, and Positron to 2026.12.0-353 or later. Check Kiro and other forks against their vendor's current guidance and verify the running version; do not assume upstream fixes are inherited.\n2. For affected forks without verified fixes, avoid opening untrusted folders directly; inspect unfamiliar repositories in a browser or disposable isolated environment. Review developer endpoint and credential access if compromise is suspected.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-70094\n\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70094\n\nhttps://pluto.security/blog/ai-ides-zero-click-rce/\n\nhttps://positron.posit.co/release-notes\n\nhttps://docs.devin.ai/desktop/changelog\n\nhttps://kiro.dev/changelog/extensions/1-7-25/",
+            "website": "Title: CVE-2026-70094: untrusted workspace code-execution risk extends to VS Code-based AI IDEs\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 8.8 (3.1)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-70094\n\nOverview: Microsoft rates CVE-2026-70094 High (CVSS 8.8). Pluto Security's 21 December report demonstrated that opening an untrusted project in affected VS Code-based AI IDEs can execute code before the trust prompt. A user must open the project; no further interaction was required in the demonstration. The upstream VS Code fix was released 10 November (1.145.3). The researchers identified affected builds of Antigravity, Grok Build and Positron, and reported a Devin Desktop fix. Posit's current release notes confirm a fix in 2026.12.0-353. Kiro 1.7.25 reportedly includes the fixed component, but the researchers did not verify it by testing. Actual exploitation remains unconfirmed. The report was identified late during rechecking and remains relevant to organizations with outdated IDEs.\n\nAffected Technologies: Visual Studio Code and affected VS Code-based AI IDEs; VS Code before 1.145.3; tested Antigravity 2.8.0, Grok Build 3.34.14 and Positron 2026.11.1-4; see remediation\n\nMitigation and Immediate Actions:\n1. Update VS Code to 1.145.3 or later, Devin Desktop to 3.17.16 or later, and Positron to 2026.12.0-353 or later. Check Kiro and other forks against their vendor's current guidance and verify the running version; do not assume upstream fixes are inherited.\n2. For affected forks without verified fixes, avoid opening untrusted folders directly; inspect unfamiliar repositories in a browser or disposable isolated environment. Review developer endpoint and credential access if compromise is suspected.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-70094\n\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70094\n\nhttps://pluto.security/blog/ai-ides-zero-click-rce/\n\nhttps://positron.posit.co/release-notes\n\nhttps://docs.devin.ai/desktop/changelog\n\nhttps://kiro.dev/changelog/extensions/1-7-25/"
+          },
+          "translations": {
+            "ar": {
+              "title": "CVE-2026-70094: خطر تنفيذ التعليمات البرمجية من مساحات العمل غير الموثوقة يمتد إلى محررات الذكاء الاصطناعي المبنية على VS Code",
+              "type": "تنبيه ثغرة",
+              "product": "Visual Studio Code ومحررات الذكاء الاصطناعي المتأثرة المبنية عليه",
+              "summary": "صنفت Microsoft الثغرة CVE-2026-70094 بدرجة عالية (8.8). وأظهر تقرير Pluto Security في 21 ديسمبر إمكانية تنفيذ تعليمات برمجية عند فتح مشروع غير موثوق في محررات متأثرة مبنية على VS Code قبل ظهور طلب الثقة. يلزم فتح المشروع، ولا يلزم تفاعل إضافي في التجربة. صدر إصلاح VS Code في 10 نوفمبر بالإصدار 1.145.3. حدد الباحثون إصدارات متأثرة من Antigravity وGrok Build وPositron وأفادوا بإصلاح Devin Desktop. وتؤكد ملاحظات إصدار Posit الحالي الإصلاح في 2026.12.0-353. ويُذكر أن Kiro 1.7.25 يتضمن المكون المصحح، لكن الباحثين لم يختبروه للتحقق. لم يثبت الاستغلال الفعلي. رُصد التقرير متأخراً خلال إعادة الفحص ويظل مهماً لمن يستخدم إصدارات قديمة.",
+              "recommended_action": "1. حدّث VS Code إلى 1.145.3 أو أحدث، وDevin Desktop إلى 3.17.16 أو أحدث، وPositron إلى 2026.12.0-353 أو أحدث. راجع إرشادات Kiro والمحررات الأخرى وتحقق من الإصدار الفعلي، ولا تفترض انتقال إصلاحات المكون الأصلي تلقائياً.\n2. للمحررات المتأثرة دون إصلاح مثبت، تجنب فتح مجلدات غير موثوقة مباشرة وافحص المستودعات في المتصفح أو بيئة معزولة مؤقتة. راجع أجهزة المطورين والوصول لبيانات الاعتماد عند الاشتباه باختراق.",
+              "relevant_audience": "المؤسسات والأفراد الذين يستخدمون أدوات تطوير مبنية على VS Code",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Visual Studio Code ومحررات الذكاء الاصطناعي المتأثرة المبنية عليه\n*الخطورة:* عالية\n*CVSS:* 8.8 (3.1)\n*CVE:* CVE-2026-70094\n*الإصدارات المتأثرة:* VS Code قبل 1.145.3؛ وإصدارات Antigravity 2.8.0 وGrok Build 3.34.14 وPositron 2026.11.1-4 التي اختبرها الباحثون؛ راجع إجراءات المعالجة\n\n📅 *التسلسل الزمني*\n- 10 نوفمبر 2026: إصدار إصلاح VS Code الأصلي.\n- 21 ديسمبر 2026: نشر البحث المستقل عن المحررات المبنية عليه.\n- 23 ديسمبر 2026: مراجعة ملاحظات إصدار Posit الحالي.\n\n🎯 *الجمهور المعني:* المؤسسات والأفراد الذين يستخدمون أدوات تطوير مبنية على VS Code\n\n📝 *الملخص*\nصنفت Microsoft الثغرة CVE-2026-70094 بدرجة عالية (8.8). وأظهر تقرير Pluto Security في 21 ديسمبر إمكانية تنفيذ تعليمات برمجية عند فتح مشروع غير موثوق في محررات متأثرة مبنية على VS Code قبل ظهور طلب الثقة. يلزم فتح المشروع، ولا يلزم تفاعل إضافي في التجربة. صدر إصلاح VS Code في 10 نوفمبر بالإصدار 1.145.3. حدد الباحثون إصدارات متأثرة من Antigravity وGrok Build وPositron وأفادوا بإصلاح Devin Desktop. وتؤكد ملاحظات إصدار Posit الحالي الإصلاح في 2026.12.0-353. ويُذكر أن Kiro 1.7.25 يتضمن المكون المصحح، لكن الباحثين لم يختبروه للتحقق. لم يثبت الاستغلال الفعلي. رُصد التقرير متأخراً خلال إعادة الفحص ويظل مهماً لمن يستخدم إصدارات قديمة.\n\n✅ *الإجراء المطلوب*\n1. حدّث VS Code إلى 1.145.3 أو أحدث، وDevin Desktop إلى 3.17.16 أو أحدث، وPositron إلى 2026.12.0-353 أو أحدث. راجع إرشادات Kiro والمحررات الأخرى وتحقق من الإصدار الفعلي، ولا تفترض انتقال إصلاحات المكون الأصلي تلقائياً.\n2. للمحررات المتأثرة دون إصلاح مثبت، تجنب فتح مجلدات غير موثوقة مباشرة وافحص المستودعات في المتصفح أو بيئة معزولة مؤقتة. راجع أجهزة المطورين والوصول لبيانات الاعتماد عند الاشتباه باختراق.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-70094\n\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70094\n\nhttps://pluto.security/blog/ai-ides-zero-click-rce/\n\nhttps://positron.posit.co/release-notes\n\nhttps://docs.devin.ai/desktop/changelog\n\nhttps://kiro.dev/changelog/extensions/1-7-25/",
+                "website": "العنوان: CVE-2026-70094: خطر تنفيذ التعليمات البرمجية من مساحات العمل غير الموثوقة يمتد إلى محررات الذكاء الاصطناعي المبنية على VS Code\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 8.8 (3.1)\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-70094\n\nنظرة عامة: صنفت Microsoft الثغرة CVE-2026-70094 بدرجة عالية (8.8). وأظهر تقرير Pluto Security في 21 ديسمبر إمكانية تنفيذ تعليمات برمجية عند فتح مشروع غير موثوق في محررات متأثرة مبنية على VS Code قبل ظهور طلب الثقة. يلزم فتح المشروع، ولا يلزم تفاعل إضافي في التجربة. صدر إصلاح VS Code في 10 نوفمبر بالإصدار 1.145.3. حدد الباحثون إصدارات متأثرة من Antigravity وGrok Build وPositron وأفادوا بإصلاح Devin Desktop. وتؤكد ملاحظات إصدار Posit الحالي الإصلاح في 2026.12.0-353. ويُذكر أن Kiro 1.7.25 يتضمن المكون المصحح، لكن الباحثين لم يختبروه للتحقق. لم يثبت الاستغلال الفعلي. رُصد التقرير متأخراً خلال إعادة الفحص ويظل مهماً لمن يستخدم إصدارات قديمة.\n\nالتقنيات المتأثرة: Visual Studio Code ومحررات الذكاء الاصطناعي المتأثرة المبنية عليه؛ VS Code قبل 1.145.3؛ وإصدارات Antigravity 2.8.0 وGrok Build 3.34.14 وPositron 2026.11.1-4 التي اختبرها الباحثون؛ راجع إجراءات المعالجة\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث VS Code إلى 1.145.3 أو أحدث، وDevin Desktop إلى 3.17.16 أو أحدث، وPositron إلى 2026.12.0-353 أو أحدث. راجع إرشادات Kiro والمحررات الأخرى وتحقق من الإصدار الفعلي، ولا تفترض انتقال إصلاحات المكون الأصلي تلقائياً.\n2. للمحررات المتأثرة دون إصلاح مثبت، تجنب فتح مجلدات غير موثوقة مباشرة وافحص المستودعات في المتصفح أو بيئة معزولة مؤقتة. راجع أجهزة المطورين والوصول لبيانات الاعتماد عند الاشتباه باختراق.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-70094\n\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70094\n\nhttps://pluto.security/blog/ai-ides-zero-click-rce/\n\nhttps://positron.posit.co/release-notes\n\nhttps://docs.devin.ai/desktop/changelog\n\nhttps://kiro.dev/changelog/extensions/1-7-25/"
+              },
+              "evidence": {
+                "exploitability_evidence": "أثبت الباحثون تنفيذ التعليمات البرمجية في محررات متأثرة عند فتح مشروع غير موثوق، ولم يثبت الاستغلال الفعلي.",
+                "configuration_required_evidence": "فتح مشروع غير موثوق شرط في التجربة؛ لم يثبت شرط إعداد إضافي.",
+                "typical_exposure_evidence": "تعمل الثغرة عند فتح مشروع في المحرر؛ لم يثبت وجود خدمة عامة مكشوفة.",
+                "public_exploit_evidence": "أفاد الباحثون بتوفر إثبات مفهوم علني؛ لم ندرج روابطه أو شفرته.",
+                "social_trend_evidence": "لم يثبت خط أساس مقارن للمناقشات المستقلة."
+              }
+            }
+          },
+          "delayed_alert": true
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-156569",
+      "type": "vulnerability",
+      "title": "Critical Webmin authentication bypass in full PAM conversation mode (CVE-2026-156569)",
+      "product": "Webmin",
+      "vendor": "Webmin",
+      "cves": [
+        "CVE-2026-156569"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-23T12:58:05.040Z",
+      "updated_at": "2026-12-23T12:58:05.040Z",
+      "display_identity": {
+        "product": "Webmin",
+        "company": {
+          "name": "Webmin",
+          "domain": "webmin.com"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "Webmin",
+        "product": "Webmin",
+        "exploitability_status": "unknown",
+        "exploitability_evidence": "CNA and Webmin describe remote authentication bypass conditional on full PAM conversations. CISA ADP SSVC exploitation none as of 21 December; no evidence of actual exploitation or verified current fixed release.",
+        "configuration_required": "required",
+        "configuration_required_evidence": "CNA and Webmin describe remote authentication bypass conditional on full PAM conversations. CISA ADP SSVC exploitation none as of 21 December; no evidence of actual exploitation or verified current fixed release.",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "typical_exposure_evidence": "CNA and Webmin describe remote authentication bypass conditional on full PAM conversations. CISA ADP SSVC exploitation none as of 21 December; no evidence of actual exploitation or verified current fixed release.",
+        "public_exploit_status": "unknown",
+        "public_exploit_evidence": "No verified working public PoC in reviewed sources.",
+        "social_trend": "unknown",
+        "social_trend_evidence": "No comparative independent discussion baseline verified.",
+        "social_trend_checked_at": null
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-156569-webmin-2026-12-21",
+          "type": "Vulnerability Alert",
+          "title": "Critical Webmin authentication bypass in full PAM conversation mode (CVE-2026-156569)",
+          "product": "Webmin",
+          "severity": "Critical",
+          "reported_at": "2026-12-23T12:58:05.040Z",
+          "source_date": "2026-12-21",
+          "source_published_at": "2026-12-21T14:28:12.540Z",
+          "cves": [
+            "CVE-2026-156569"
+          ],
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-156569",
+            "https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection",
+            "https://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
+            "https://webmin.com/security/",
+            "https://webmin.com/changelog/"
+          ],
+          "summary": "VulnCheck published CVE-2026-156569 on 21 December. The critical authentication bypass may allow unauthenticated root access to affected Webmin systems when full PAM conversation mode is enabled, which is not the default. The CNA includes version 2.680; the older project security page refers to versions before 2.680, so do not assume that build is safe. The Canadian Cyber Centre issued an advisory on 22 December. A fixed stable release has not been verified; the official changelog still lists 2.680. No confirmed exploitation is established. The original disclosure was identified late; the risk remains relevant until mitigation or a verified fix.",
+          "recommended_action": "1. Check whether full PAM conversations are enabled. Disable that option where administratively feasible and restrict Webmin access to trusted administration networks or VPN; verify the effective configuration.\n2. Monitor the vendor's release guidance and deploy a version confirmed to fix CVE-2026-156569 when available. Do not treat 2.680 as verified fixed. If potentially exposed, review authentication, privileged-session and system logs; preserve evidence and investigate unauthorized activity.",
+          "relevant_audience": "Organizations and individuals administering Webmin installations",
+          "display_identity": {
+            "product": "Webmin",
+            "company": {
+              "name": "Webmin",
+              "domain": "webmin.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Webmin",
+            "Webmin through 2.680 according to CNA; no verified fixed stable release"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-156569",
+              "https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection",
+              "https://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
+              "https://webmin.com/security/",
+              "https://webmin.com/changelog/"
+            ],
+            "checked_at": "2026-12-23T12:58:35.881Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "timeline": [
+            "21 December 2026: CNA publishes CVE-2026-156569.",
+            "22 December 2026: Canadian Cyber Centre advisory."
+          ],
+          "assessment": {
+            "vendor": "Webmin",
+            "product": "Webmin",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "CNA and Webmin describe remote authentication bypass conditional on full PAM conversations. CISA ADP SSVC exploitation none as of 21 December; no evidence of actual exploitation or verified current fixed release.",
+            "configuration_required": "required",
+            "configuration_required_evidence": "CNA and Webmin describe remote authentication bypass conditional on full PAM conversations. CISA ADP SSVC exploitation none as of 21 December; no evidence of actual exploitation or verified current fixed release.",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": "CNA and Webmin describe remote authentication bypass conditional on full PAM conversations. CISA ADP SSVC exploitation none as of 21 December; no evidence of actual exploitation or verified current fixed release.",
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "No verified working public PoC in reviewed sources.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No comparative independent discussion baseline verified.",
+            "social_trend_checked_at": null
+          },
+          "formats": {
+            "chat": "*Delayed alert*\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Webmin\n*Severity:* Critical\n*CVSS:* 9.8 (3.1); 9.3 (4.0)\n*CVE:* CVE-2026-156569\n*Affected versions:* Webmin through 2.680 according to CNA; no verified fixed stable release\n\n📅 *Timeline*\n- 21 December 2026: CNA publishes CVE-2026-156569.\n- 22 December 2026: Canadian Cyber Centre advisory.\n\n🎯 *Relevant audience:* Organizations and individuals administering Webmin installations\n\n📝 *Summary*\nVulnCheck published CVE-2026-156569 on 21 December. The critical authentication bypass may allow unauthenticated root access to affected Webmin systems when full PAM conversation mode is enabled, which is not the default. The CNA includes version 2.680; the older project security page refers to versions before 2.680, so do not assume that build is safe. The Canadian Cyber Centre issued an advisory on 22 December. A fixed stable release has not been verified; the official changelog still lists 2.680. No confirmed exploitation is established. The original disclosure was identified late; the risk remains relevant until mitigation or a verified fix.\n\n✅ *Required action*\n1. Check whether full PAM conversations are enabled. Disable that option where administratively feasible and restrict Webmin access to trusted administration networks or VPN; verify the effective configuration.\n2. Monitor the vendor's release guidance and deploy a version confirmed to fix CVE-2026-156569 when available. Do not treat 2.680 as verified fixed. If potentially exposed, review authentication, privileged-session and system logs; preserve evidence and investigate unauthorized activity.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-156569\n\nhttps://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection\n\nhttps://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296\n\nhttps://webmin.com/security/\n\nhttps://webmin.com/changelog/",
+            "website": "Title: Critical Webmin authentication bypass in full PAM conversation mode (CVE-2026-156569)\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8 (3.1); 9.3 (4.0)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-156569\n\nOverview: VulnCheck published CVE-2026-156569 on 21 December. The critical authentication bypass may allow unauthenticated root access to affected Webmin systems when full PAM conversation mode is enabled, which is not the default. The CNA includes version 2.680; the older project security page refers to versions before 2.680, so do not assume that build is safe. The Canadian Cyber Centre issued an advisory on 22 December. A fixed stable release has not been verified; the official changelog still lists 2.680. No confirmed exploitation is established. The original disclosure was identified late; the risk remains relevant until mitigation or a verified fix.\n\nAffected Technologies: Webmin; Webmin through 2.680 according to CNA; no verified fixed stable release\n\nMitigation and Immediate Actions:\n1. Check whether full PAM conversations are enabled. Disable that option where administratively feasible and restrict Webmin access to trusted administration networks or VPN; verify the effective configuration.\n2. Monitor the vendor's release guidance and deploy a version confirmed to fix CVE-2026-156569 when available. Do not treat 2.680 as verified fixed. If potentially exposed, review authentication, privileged-session and system logs; preserve evidence and investigate unauthorized activity.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-156569\n\nhttps://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection\n\nhttps://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296\n\nhttps://webmin.com/security/\n\nhttps://webmin.com/changelog/"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة حرجة لتجاوز المصادقة في Webmin عند تفعيل محادثات PAM الكاملة (CVE-2026-156569)",
+              "type": "تنبيه ثغرة",
+              "product": "Webmin",
+              "summary": "نشرت VulnCheck سجل CVE-2026-156569 في 21 ديسمبر. قد تسمح ثغرة تجاوز المصادقة الحرجة بالوصول إلى صلاحيات root دون مصادقة في الأنظمة المتأثرة عند تفعيل وضع محادثات PAM الكاملة، وهو ليس الإعداد الافتراضي. تشمل الجهة المخولة الإصدار 2.680، بينما تشير صفحة الأمان السابقة للمشروع إلى الإصدارات الأقدم منه، فلا تفترض سلامته. وأصدر المركز الكندي للأمن السيبراني تنبيهاً في 22 ديسمبر. لم يثبت توفر إصدار مستقر مصحح؛ لا يزال السجل الرسمي يعرض 2.680. لم يثبت الاستغلال الفعلي. رُصد الإفصاح متأخراً ولا يزال الخطر قائماً حتى التخفيف أو التحديث المصحح.",
+              "recommended_action": "1. تحقق من تفعيل محادثات PAM الكاملة. عطّل هذا الخيار حيثما أمكن إدارياً وقيّد الوصول إلى Webmin بالشبكات الإدارية الموثوقة أو VPN وتحقق من الإعداد الفعلي.\n2. تابع إرشادات الإصدارات الرسمية وثبّت إصداراً يثبت إصلاح CVE-2026-156569 عند توفره. لا تعتبر 2.680 مصححاً دون إثبات. راجع سجلات المصادقة والجلسات ذات الصلاحيات والنظام عند احتمال التعرض، واحفظ الأدلة وحقق في الأنشطة غير المصرح بها.",
+              "relevant_audience": "المؤسسات والأفراد المسؤولون عن إدارة Webmin",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Webmin\n*الخطورة:* حرجة\n*CVSS:* 9.8 (3.1); 9.3 (4.0)\n*CVE:* CVE-2026-156569\n*الإصدارات المتأثرة:* Webmin حتى 2.680 وفق الجهة المخولة بتخصيص CVE؛ لم يتحقق توفر إصدار مستقر مصحح\n\n📅 *التسلسل الزمني*\n- 21 ديسمبر 2026: نشر سجل CVE-2026-156569.\n- 22 ديسمبر 2026: صدور تنبيه المركز الكندي للأمن السيبراني.\n\n🎯 *الجمهور المعني:* المؤسسات والأفراد المسؤولون عن إدارة Webmin\n\n📝 *الملخص*\nنشرت VulnCheck سجل CVE-2026-156569 في 21 ديسمبر. قد تسمح ثغرة تجاوز المصادقة الحرجة بالوصول إلى صلاحيات root دون مصادقة في الأنظمة المتأثرة عند تفعيل وضع محادثات PAM الكاملة، وهو ليس الإعداد الافتراضي. تشمل الجهة المخولة الإصدار 2.680، بينما تشير صفحة الأمان السابقة للمشروع إلى الإصدارات الأقدم منه، فلا تفترض سلامته. وأصدر المركز الكندي للأمن السيبراني تنبيهاً في 22 ديسمبر. لم يثبت توفر إصدار مستقر مصحح؛ لا يزال السجل الرسمي يعرض 2.680. لم يثبت الاستغلال الفعلي. رُصد الإفصاح متأخراً ولا يزال الخطر قائماً حتى التخفيف أو التحديث المصحح.\n\n✅ *الإجراء المطلوب*\n1. تحقق من تفعيل محادثات PAM الكاملة. عطّل هذا الخيار حيثما أمكن إدارياً وقيّد الوصول إلى Webmin بالشبكات الإدارية الموثوقة أو VPN وتحقق من الإعداد الفعلي.\n2. تابع إرشادات الإصدارات الرسمية وثبّت إصداراً يثبت إصلاح CVE-2026-156569 عند توفره. لا تعتبر 2.680 مصححاً دون إثبات. راجع سجلات المصادقة والجلسات ذات الصلاحيات والنظام عند احتمال التعرض، واحفظ الأدلة وحقق في الأنشطة غير المصرح بها.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-156569\n\nhttps://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection\n\nhttps://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296\n\nhttps://webmin.com/security/\n\nhttps://webmin.com/changelog/",
+                "website": "العنوان: ثغرة حرجة لتجاوز المصادقة في Webmin عند تفعيل محادثات PAM الكاملة (CVE-2026-156569)\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8 (3.1); 9.3 (4.0)\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-156569\n\nنظرة عامة: نشرت VulnCheck سجل CVE-2026-156569 في 21 ديسمبر. قد تسمح ثغرة تجاوز المصادقة الحرجة بالوصول إلى صلاحيات root دون مصادقة في الأنظمة المتأثرة عند تفعيل وضع محادثات PAM الكاملة، وهو ليس الإعداد الافتراضي. تشمل الجهة المخولة الإصدار 2.680، بينما تشير صفحة الأمان السابقة للمشروع إلى الإصدارات الأقدم منه، فلا تفترض سلامته. وأصدر المركز الكندي للأمن السيبراني تنبيهاً في 22 ديسمبر. لم يثبت توفر إصدار مستقر مصحح؛ لا يزال السجل الرسمي يعرض 2.680. لم يثبت الاستغلال الفعلي. رُصد الإفصاح متأخراً ولا يزال الخطر قائماً حتى التخفيف أو التحديث المصحح.\n\nالتقنيات المتأثرة: Webmin؛ Webmin حتى 2.680 وفق الجهة المخولة بتخصيص CVE؛ لم يتحقق توفر إصدار مستقر مصحح\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من تفعيل محادثات PAM الكاملة. عطّل هذا الخيار حيثما أمكن إدارياً وقيّد الوصول إلى Webmin بالشبكات الإدارية الموثوقة أو VPN وتحقق من الإعداد الفعلي.\n2. تابع إرشادات الإصدارات الرسمية وثبّت إصداراً يثبت إصلاح CVE-2026-156569 عند توفره. لا تعتبر 2.680 مصححاً دون إثبات. راجع سجلات المصادقة والجلسات ذات الصلاحيات والنظام عند احتمال التعرض، واحفظ الأدلة وحقق في الأنشطة غير المصرح بها.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-156569\n\nhttps://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection\n\nhttps://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296\n\nhttps://webmin.com/security/\n\nhttps://webmin.com/changelog/"
+              },
+              "evidence": {
+                "exploitability_evidence": "تصف الجهة المخولة والمشروع تجاوز المصادقة عند تفعيل محادثات PAM الكاملة؛ ولم يثبت الاستغلال الفعلي.",
+                "configuration_required_evidence": "يلزم تفعيل محادثات PAM الكاملة، وهي غير مفعلة افتراضياً.",
+                "typical_exposure_evidence": "لم يثبت التعرض المعتاد للإنترنت للمكون المتأثر.",
+                "public_exploit_evidence": "لم يثبت توفر إثبات مفهوم علني عامل في المصادر المراجعة.",
+                "social_trend_evidence": "لم يثبت خط أساس مقارن للمناقشات المستقلة."
+              }
+            }
+          },
+          "delayed_alert": true
+        }
+      ]
+    },
+    {
+      "id": "news-live-coruna-darksword-kaspersky-2026-12-21",
+      "type": "news",
+      "title": "Kaspersky identifies new Coruna and DarkSword campaign compromising iPhone users' accounts",
+      "product": "Apple iPhone / iOS",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-23T12:58:05.040Z",
+      "updated_at": "2026-12-23T12:58:05.040Z",
+      "display_identity": {
+        "product": "Apple iPhone / iOS",
+        "company": {
+          "name": "Apple",
+          "domain": "apple.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-coruna-darksword-kaspersky-ios-account-theft-2026-12-21",
+          "type": "Cyber News – Mobile Malware",
+          "title": "Kaspersky identifies new Coruna and DarkSword campaign compromising iPhone users' accounts",
+          "product": "Apple iPhone / iOS",
+          "severity": "Not rated",
+          "reported_at": "2026-12-23T12:58:05.040Z",
+          "source_date": "2026-12-21",
+          "source_published_at": null,
+          "cves": [],
+          "sources": [
+            "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts",
+            "https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain",
+            "https://support.apple.com/en-us/100100"
+          ],
+          "summary": "Kaspersky reported on 21 December that a new campaign uses Coruna and DarkSword to target cryptocurrency assets and private data on vulnerable iPhones. The researchers confirmed compromise of victims' Instagram and Telegram accounts, with malware running when malicious web content is loaded without additional clicks. Coruna covers older iOS 13–17 generations, while the investigated DarkSword chain targets iOS 18. Kaspersky observed execution from Instagram but has not established the exact delivery route. This does not establish a breach of Instagram or Telegram services, or exploitation of fully updated iPhones. The number of victims and exact affected builds are unknown. The disclosure was identified late and remains relevant to unpatched phones.",
+          "recommended_action": "1. Reboot iPhones and install the latest supported iOS security updates. Current fixes address the reported chains; reboot alone does not prevent reinfection, and updating alone does not undo account compromise.\n2. Avoid unfamiliar in-app links; high-risk users should consider Lockdown Mode. If exposure is suspected, preserve evidence where possible, review and terminate unrecognized Instagram/Telegram sessions, secure accounts from a clean device and seek incident-response support. Where cryptocurrency wallet secrets may be compromised, move assets to a new wallet using a clean device.",
+          "relevant_audience": "Both: iPhone users and organizations managing iOS devices",
+          "display_identity": {
+            "product": "Apple iPhone / iOS",
+            "company": {
+              "name": "Apple",
+              "domain": "apple.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Apple iPhone / iOS"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts",
+              "https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain",
+              "https://support.apple.com/en-us/100100"
+            ],
+            "checked_at": "2026-12-23T12:58:35.881Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "timeline": [
+            "Early December 2026: Kaspersky detected the campaign.",
+            "21 December 2026: published findings and confirmed account compromise."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Mobile Malware\n\n*Product:* Apple iPhone / iOS\n*Severity:* Not rated\n\n📅 *Timeline*\n- Early December 2026: Kaspersky detected the campaign.\n- 21 December 2026: published findings and confirmed account compromise.\n\n🎯 *Relevant audience:* Both: iPhone users and organizations managing iOS devices\n\n📝 *Summary*\nKaspersky reported on 21 December that a new campaign uses Coruna and DarkSword to target cryptocurrency assets and private data on vulnerable iPhones. The researchers confirmed compromise of victims' Instagram and Telegram accounts, with malware running when malicious web content is loaded without additional clicks. Coruna covers older iOS 13–17 generations, while the investigated DarkSword chain targets iOS 18. Kaspersky observed execution from Instagram but has not established the exact delivery route. This does not establish a breach of Instagram or Telegram services, or exploitation of fully updated iPhones. The number of victims and exact affected builds are unknown. The disclosure was identified late and remains relevant to unpatched phones.\n\n✅ *Required action*\n1. Reboot iPhones and install the latest supported iOS security updates. Current fixes address the reported chains; reboot alone does not prevent reinfection, and updating alone does not undo account compromise.\n2. Avoid unfamiliar in-app links; high-risk users should consider Lockdown Mode. If exposure is suspected, preserve evidence where possible, review and terminate unrecognized Instagram/Telegram sessions, secure accounts from a clean device and seek incident-response support. Where cryptocurrency wallet secrets may be compromised, move assets to a new wallet using a clean device.\n\n🔗 *Sources*\nhttps://www.kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts\n\nhttps://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain\n\nhttps://support.apple.com/en-us/100100",
+            "website": "Title: Kaspersky identifies new Coruna and DarkSword campaign compromising iPhone users' accounts\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Mobile Malware\nTLP: CLEAR\nCVE: N/A\n\nOverview: Kaspersky reported on 21 December that a new campaign uses Coruna and DarkSword to target cryptocurrency assets and private data on vulnerable iPhones. The researchers confirmed compromise of victims' Instagram and Telegram accounts, with malware running when malicious web content is loaded without additional clicks. Coruna covers older iOS 13–17 generations, while the investigated DarkSword chain targets iOS 18. Kaspersky observed execution from Instagram but has not established the exact delivery route. This does not establish a breach of Instagram or Telegram services, or exploitation of fully updated iPhones. The number of victims and exact affected builds are unknown. The disclosure was identified late and remains relevant to unpatched phones.\n\nAffected Technologies: Apple iPhone / iOS\n\nMitigation and Immediate Actions:\n1. Reboot iPhones and install the latest supported iOS security updates. Current fixes address the reported chains; reboot alone does not prevent reinfection, and updating alone does not undo account compromise.\n2. Avoid unfamiliar in-app links; high-risk users should consider Lockdown Mode. If exposure is suspected, preserve evidence where possible, review and terminate unrecognized Instagram/Telegram sessions, secure accounts from a clean device and seek incident-response support. Where cryptocurrency wallet secrets may be compromised, move assets to a new wallet using a clean device.\n\nReferences:\nhttps://www.kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts\n\nhttps://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain\n\nhttps://support.apple.com/en-us/100100"
+          },
+          "translations": {
+            "ar": {
+              "title": "Kaspersky ترصد حملة Coruna وDarkSword جديدة لاختراق حسابات مستخدمي iPhone",
+              "type": "خبر سيبراني: برمجيات خبيثة للأجهزة المحمولة",
+              "product": "أجهزة iPhone ونظام iOS من Apple",
+              "summary": "أفادت Kaspersky في 21 ديسمبر برصد حملة جديدة تستخدم Coruna وDarkSword لاستهداف الأصول الرقمية والبيانات الخاصة على أجهزة iPhone غير المحدثة. وأكد الباحثون اختراق حسابات ضحايا على Instagram وTelegram، وتشغيل البرمجيات عند تحميل محتوى ويب خبيث دون نقر إضافي. تستهدف Coruna أجيال iOS 13–17 الأقدم، بينما تستهدف سلسلة DarkSword المدروسة iOS 18. لاحظت Kaspersky التنفيذ من تطبيق Instagram دون إثبات مسار التوصيل الدقيق. لا يثبت ذلك اختراق خدمات Instagram أو Telegram أو الأجهزة المحدثة بالكامل. لم يحدد عدد الضحايا أو نطاق الإصدارات الدقيق. رُصد الإفصاح متأخراً ويظل مهماً للأجهزة غير المحدثة.",
+              "recommended_action": "1. أعد تشغيل أجهزة iPhone وثبّت أحدث تحديثات iOS الأمنية المدعومة. تعالج التحديثات السلاسل المبلغ عنها؛ لا تمنع إعادة التشغيل وحدها تكرار الإصابة، ولا يعالج التحديث وحده اختراق الحسابات السابق.\n2. تجنب الروابط غير المعروفة داخل التطبيقات، وللمستخدمين المعرضين لمخاطر مرتفعة يُنصح بالنظر في وضع التأمين. عند الاشتباه بالتعرض احفظ الأدلة حيثما أمكن، وراجع وأنهِ جلسات Instagram وTelegram غير المعروفة وأمّن الحسابات من جهاز موثوق واطلب دعم الاستجابة للحوادث. إذا احتمل اختراق أسرار المحفظة الرقمية، انقل الأصول إلى محفظة جديدة من جهاز سليم.",
+              "relevant_audience": "الأفراد والجهات: مستخدمو iPhone والجهات التي تدير أجهزة iOS",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: برمجيات خبيثة للأجهزة المحمولة\n\n*المنتج:* أجهزة iPhone ونظام iOS من Apple\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- أوائل ديسمبر 2026: رصدت Kaspersky الحملة.\n- 21 ديسمبر 2026: نشر النتائج وتأكيد اختراق حسابات ضحايا.\n\n🎯 *الجمهور المعني:* الأفراد والجهات: مستخدمو iPhone والجهات التي تدير أجهزة iOS\n\n📝 *الملخص*\nأفادت Kaspersky في 21 ديسمبر برصد حملة جديدة تستخدم Coruna وDarkSword لاستهداف الأصول الرقمية والبيانات الخاصة على أجهزة iPhone غير المحدثة. وأكد الباحثون اختراق حسابات ضحايا على Instagram وTelegram، وتشغيل البرمجيات عند تحميل محتوى ويب خبيث دون نقر إضافي. تستهدف Coruna أجيال iOS 13–17 الأقدم، بينما تستهدف سلسلة DarkSword المدروسة iOS 18. لاحظت Kaspersky التنفيذ من تطبيق Instagram دون إثبات مسار التوصيل الدقيق. لا يثبت ذلك اختراق خدمات Instagram أو Telegram أو الأجهزة المحدثة بالكامل. لم يحدد عدد الضحايا أو نطاق الإصدارات الدقيق. رُصد الإفصاح متأخراً ويظل مهماً للأجهزة غير المحدثة.\n\n✅ *الإجراء المطلوب*\n1. أعد تشغيل أجهزة iPhone وثبّت أحدث تحديثات iOS الأمنية المدعومة. تعالج التحديثات السلاسل المبلغ عنها؛ لا تمنع إعادة التشغيل وحدها تكرار الإصابة، ولا يعالج التحديث وحده اختراق الحسابات السابق.\n2. تجنب الروابط غير المعروفة داخل التطبيقات، وللمستخدمين المعرضين لمخاطر مرتفعة يُنصح بالنظر في وضع التأمين. عند الاشتباه بالتعرض احفظ الأدلة حيثما أمكن، وراجع وأنهِ جلسات Instagram وTelegram غير المعروفة وأمّن الحسابات من جهاز موثوق واطلب دعم الاستجابة للحوادث. إذا احتمل اختراق أسرار المحفظة الرقمية، انقل الأصول إلى محفظة جديدة من جهاز سليم.\n\n🔗 *المصادر*\nhttps://www.kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts\n\nhttps://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain\n\nhttps://support.apple.com/en-us/100100",
+                "website": "العنوان: Kaspersky ترصد حملة Coruna وDarkSword جديدة لاختراق حسابات مستخدمي iPhone\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني: برمجيات خبيثة للأجهزة المحمولة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت Kaspersky في 21 ديسمبر برصد حملة جديدة تستخدم Coruna وDarkSword لاستهداف الأصول الرقمية والبيانات الخاصة على أجهزة iPhone غير المحدثة. وأكد الباحثون اختراق حسابات ضحايا على Instagram وTelegram، وتشغيل البرمجيات عند تحميل محتوى ويب خبيث دون نقر إضافي. تستهدف Coruna أجيال iOS 13–17 الأقدم، بينما تستهدف سلسلة DarkSword المدروسة iOS 18. لاحظت Kaspersky التنفيذ من تطبيق Instagram دون إثبات مسار التوصيل الدقيق. لا يثبت ذلك اختراق خدمات Instagram أو Telegram أو الأجهزة المحدثة بالكامل. لم يحدد عدد الضحايا أو نطاق الإصدارات الدقيق. رُصد الإفصاح متأخراً ويظل مهماً للأجهزة غير المحدثة.\n\nالتقنيات المتأثرة: أجهزة iPhone ونظام iOS من Apple\n\nإجراءات التخفيف والإجراءات الفورية:\n1. أعد تشغيل أجهزة iPhone وثبّت أحدث تحديثات iOS الأمنية المدعومة. تعالج التحديثات السلاسل المبلغ عنها؛ لا تمنع إعادة التشغيل وحدها تكرار الإصابة، ولا يعالج التحديث وحده اختراق الحسابات السابق.\n2. تجنب الروابط غير المعروفة داخل التطبيقات، وللمستخدمين المعرضين لمخاطر مرتفعة يُنصح بالنظر في وضع التأمين. عند الاشتباه بالتعرض احفظ الأدلة حيثما أمكن، وراجع وأنهِ جلسات Instagram وTelegram غير المعروفة وأمّن الحسابات من جهاز موثوق واطلب دعم الاستجابة للحوادث. إذا احتمل اختراق أسرار المحفظة الرقمية، انقل الأصول إلى محفظة جديدة من جهاز سليم.\n\nالمراجع:\nhttps://www.kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts\n\nhttps://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain\n\nhttps://support.apple.com/en-us/100100"
+              }
+            }
+          },
+          "delayed_alert": true
         }
       ]
     }
