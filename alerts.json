@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T09:00:06.442Z",
+    "last_included_at": "2026-12-24T10:57:07.739Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2009,
+    "records": 2010,
     "vulnerability": 534,
-    "news": 1475,
+    "news": 1476,
     "updates": 2116
   },
   "items": [
@@ -2779,14 +2779,14 @@
     {
       "id": "cve-2026-155101",
       "type": "vulnerability",
-      "title": "MongoDB Ops Manager critical account takeover flaw has no verified fixed release",
+      "title": "MongoDB Ops Manager: revised advisory identifies 8.0.29 and 9.0.3 as unaffected",
       "product": "MongoDB Ops Manager",
       "cves": [
         "CVE-2026-155101"
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-23T17:57:52.784Z",
-      "updated_at": "2026-12-23T17:57:52.784Z",
+      "updated_at": "2026-12-24T10:57:07.739Z",
       "display_identity": {
         "product": "MongoDB Ops Manager",
         "company": {
@@ -2884,6 +2884,122 @@
             "9.0.0–9.0.3"
           ],
           "fixed_versions": []
+        },
+        {
+          "id": "evt-live-cve-2026-155101-mongodb-affected-range-correction-2026-12-24",
+          "type": "Vulnerability Alert",
+          "title": "MongoDB Ops Manager: revised advisory identifies 8.0.29 and 9.0.3 as unaffected",
+          "product": "MongoDB Ops Manager",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-155101"
+          ],
+          "reported_at": "2026-12-24T10:57:07.739Z",
+          "source_date": "2026-12-24",
+          "source_published_at": "2026-12-24T00:00:11.047Z",
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-155101",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json",
+            "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903",
+            "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
+          ],
+          "summary": "MongoDB revised its CNA record on 24 December to clarify the affected ranges: 8.0.0 to before 8.0.29 and 9.0.0 to before 9.0.3, with the default status now listed as unaffected. The revised record references the 8.0.29 and 9.0.3 releases, both dated 3 December. This supersedes the initial inclusive version boundaries and identifies these two releases as unaffected by this CVE. The Critical flaw permits account takeover without authentication on installations with self-registration enabled (the default); it can grant administrative control. CVSS 4.0 is 9.3 and CVSS 3.1 is 9.8. No working public exploit or real-world exploitation was verified in the reviewed sources.",
+          "recommended_action": "Update affected Ops Manager installations to 8.0.29 or 9.0.3, or a later supported unaffected release as appropriate. Verify the actual running Ops Manager version, not the MongoDB database server version. Restrict management access to trusted networks and, pending upgrade, disable self-registration where operationally feasible. Review unexpected password resets and privileged account changes; investigate signs of compromise, revoke affected sessions and rotate credentials from a clean system.",
+          "relevant_audience": "Self-managed MongoDB Ops Manager operators and database/security administrators",
+          "display_identity": {
+            "product": "MongoDB Ops Manager",
+            "company": {
+              "name": "MongoDB",
+              "domain": "mongodb.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Ops Manager 8.0.0 to before 8.0.29; 9.0.0 to before 9.0.3; self-registration enabled."
+          ],
+          "timeline": [
+            "3 December: Ops Manager 8.0.29 and 9.0.3 released.",
+            "22 December: CVE first published.",
+            "24 December 00:00 UTC: MongoDB revised the affected version boundaries."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* MongoDB Ops Manager\n*Severity:* Critical\n*CVSS:* 9.3 (v4.0)\n*CVE:* CVE-2026-155101\n*Affected technologies:* Ops Manager 8.0.0 to before 8.0.29; 9.0.0 to before 9.0.3; self-registration enabled.\n\n📅 *Timeline*\n3 December: Ops Manager 8.0.29 and 9.0.3 released.\n22 December: CVE first published.\n24 December 00:00 UTC: MongoDB revised the affected version boundaries.\n\n🎯 *Relevant audience:* Self-managed MongoDB Ops Manager operators and database/security administrators\n\n📝 *Summary*\nMongoDB revised its CNA record on 24 December to clarify the affected ranges: 8.0.0 to before 8.0.29 and 9.0.0 to before 9.0.3, with the default status now listed as unaffected. The revised record references the 8.0.29 and 9.0.3 releases, both dated 3 December. This supersedes the initial inclusive version boundaries and identifies these two releases as unaffected by this CVE. The Critical flaw permits account takeover without authentication on installations with self-registration enabled (the default); it can grant administrative control. CVSS 4.0 is 9.3 and CVSS 3.1 is 9.8. No working public exploit or real-world exploitation was verified in the reviewed sources.\n\n✅ *Required action*\nUpdate affected Ops Manager installations to 8.0.29 or 9.0.3, or a later supported unaffected release as appropriate. Verify the actual running Ops Manager version, not the MongoDB database server version. Restrict management access to trusted networks and, pending upgrade, disable self-registration where operationally feasible. Review unexpected password resets and privileged account changes; investigate signs of compromise, revoke affected sessions and rotate credentials from a clean system.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-155101\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json\nhttps://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903\nhttps://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029",
+            "website": "Title: MongoDB Ops Manager: revised advisory identifies 8.0.29 and 9.0.3 as unaffected\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-155101\n\nOverview: MongoDB revised its CNA record on 24 December to clarify the affected ranges: 8.0.0 to before 8.0.29 and 9.0.0 to before 9.0.3, with the default status now listed as unaffected. The revised record references the 8.0.29 and 9.0.3 releases, both dated 3 December. This supersedes the initial inclusive version boundaries and identifies these two releases as unaffected by this CVE. The Critical flaw permits account takeover without authentication on installations with self-registration enabled (the default); it can grant administrative control. CVSS 4.0 is 9.3 and CVSS 3.1 is 9.8. No working public exploit or real-world exploitation was verified in the reviewed sources.\n\nAffected Technologies: Ops Manager 8.0.0 to before 8.0.29; 9.0.0 to before 9.0.3; self-registration enabled.\n\nTimeline:\n3 December: Ops Manager 8.0.29 and 9.0.3 released.\n22 December: CVE first published.\n24 December 00:00 UTC: MongoDB revised the affected version boundaries.\n\nMitigation and Immediate Actions:\nUpdate affected Ops Manager installations to 8.0.29 or 9.0.3, or a later supported unaffected release as appropriate. Verify the actual running Ops Manager version, not the MongoDB database server version. Restrict management access to trusted networks and, pending upgrade, disable self-registration where operationally feasible. Review unexpected password resets and privileged account changes; investigate signs of compromise, revoke affected sessions and rotate credentials from a clean system.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-155101\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json\nhttps://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903\nhttps://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
+          },
+          "translations": {
+            "ar": {
+              "title": "MongoDB Ops Manager: التحديث الرسمي يستبعد الإصدارين 8.0.29 و9.0.3 من النطاق المتأثر",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "MongoDB Ops Manager",
+              "summary": "عدّلت MongoDB سجل الثغرة في 24 ديسمبر لتوضيح النطاق المتأثر: من 8.0.0 إلى ما قبل 8.0.29 ومن 9.0.0 إلى ما قبل 9.0.3، مع تصنيف الإصدارات الأخرى افتراضياً على أنها غير متأثرة. ويحيل السجل المحدث إلى الإصدارين 8.0.29 و9.0.3 الصادرين في 3 ديسمبر. وهذا يصحح الحدود السابقة ويحدد هذين الإصدارين كغير متأثرين بهذه الثغرة. تتيح الثغرة الحرجة الاستيلاء على الحساب دون مصادقة عند تمكين التسجيل الذاتي (الوضع الافتراضي) وقد تمنح صلاحيات إدارية. التقييم 9.3 وفق CVSS 4.0 و9.8 وفق CVSS 3.1. لم يثبت استغلال فعلي أو نموذج استغلال علني عامل في المصادر المراجعة.",
+              "recommended_action": "حدّث الأنظمة المتأثرة إلى Ops Manager 8.0.29 أو 9.0.3 أو إصدار مدعوم أحدث غير متأثر بحسب الفرع. تحقق من إصدار Ops Manager الفعلي وليس إصدار خادم قاعدة البيانات. احصر الإدارة في الشبكات الموثوقة وعطّل التسجيل الذاتي مؤقتاً إن أمكن. راجع عمليات إعادة تعيين كلمات المرور وتغييرات الحسابات الإدارية غير المعتادة، وحقق في مؤشرات الاختراق وألغ الجلسات المتأثرة وغيّر بيانات الاعتماد من نظام سليم.",
+              "relevant_audience": "مشغلو MongoDB Ops Manager ذاتياً ومسؤولو قواعد البيانات والأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* MongoDB Ops Manager\n*الخطورة:* حرجة\n*CVSS:* 9.3 (v4.0)\n*CVE:* CVE-2026-155101\n*التقنيات المتأثرة:* Ops Manager من 8.0.0 إلى ما قبل 8.0.29؛ ومن 9.0.0 إلى ما قبل 9.0.3؛ مع تمكين التسجيل الذاتي.\n\n📅 *التسلسل الزمني*\n3 ديسمبر: إصدار Ops Manager 8.0.29 و9.0.3.\n22 ديسمبر: النشر الأول للثغرة.\n24 ديسمبر 00:00 UTC: تعديل الحدود المتأثرة في سجل MongoDB.\n\n🎯 *الجمهور المعني:* مشغلو MongoDB Ops Manager ذاتياً ومسؤولو قواعد البيانات والأمن\n\n📝 *الملخص*\nعدّلت MongoDB سجل الثغرة في 24 ديسمبر لتوضيح النطاق المتأثر: من 8.0.0 إلى ما قبل 8.0.29 ومن 9.0.0 إلى ما قبل 9.0.3، مع تصنيف الإصدارات الأخرى افتراضياً على أنها غير متأثرة. ويحيل السجل المحدث إلى الإصدارين 8.0.29 و9.0.3 الصادرين في 3 ديسمبر. وهذا يصحح الحدود السابقة ويحدد هذين الإصدارين كغير متأثرين بهذه الثغرة. تتيح الثغرة الحرجة الاستيلاء على الحساب دون مصادقة عند تمكين التسجيل الذاتي (الوضع الافتراضي) وقد تمنح صلاحيات إدارية. التقييم 9.3 وفق CVSS 4.0 و9.8 وفق CVSS 3.1. لم يثبت استغلال فعلي أو نموذج استغلال علني عامل في المصادر المراجعة.\n\n✅ *الإجراء المطلوب*\nحدّث الأنظمة المتأثرة إلى Ops Manager 8.0.29 أو 9.0.3 أو إصدار مدعوم أحدث غير متأثر بحسب الفرع. تحقق من إصدار Ops Manager الفعلي وليس إصدار خادم قاعدة البيانات. احصر الإدارة في الشبكات الموثوقة وعطّل التسجيل الذاتي مؤقتاً إن أمكن. راجع عمليات إعادة تعيين كلمات المرور وتغييرات الحسابات الإدارية غير المعتادة، وحقق في مؤشرات الاختراق وألغ الجلسات المتأثرة وغيّر بيانات الاعتماد من نظام سليم.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-155101\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json\nhttps://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903\nhttps://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029",
+                "website": "العنوان: MongoDB Ops Manager: التحديث الرسمي يستبعد الإصدارين 8.0.29 و9.0.3 من النطاق المتأثر\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-155101\n\nنظرة عامة: عدّلت MongoDB سجل الثغرة في 24 ديسمبر لتوضيح النطاق المتأثر: من 8.0.0 إلى ما قبل 8.0.29 ومن 9.0.0 إلى ما قبل 9.0.3، مع تصنيف الإصدارات الأخرى افتراضياً على أنها غير متأثرة. ويحيل السجل المحدث إلى الإصدارين 8.0.29 و9.0.3 الصادرين في 3 ديسمبر. وهذا يصحح الحدود السابقة ويحدد هذين الإصدارين كغير متأثرين بهذه الثغرة. تتيح الثغرة الحرجة الاستيلاء على الحساب دون مصادقة عند تمكين التسجيل الذاتي (الوضع الافتراضي) وقد تمنح صلاحيات إدارية. التقييم 9.3 وفق CVSS 4.0 و9.8 وفق CVSS 3.1. لم يثبت استغلال فعلي أو نموذج استغلال علني عامل في المصادر المراجعة.\n\nالتقنيات المتأثرة: Ops Manager من 8.0.0 إلى ما قبل 8.0.29؛ ومن 9.0.0 إلى ما قبل 9.0.3؛ مع تمكين التسجيل الذاتي.\n\nالتسلسل الزمني:\n3 ديسمبر: إصدار Ops Manager 8.0.29 و9.0.3.\n22 ديسمبر: النشر الأول للثغرة.\n24 ديسمبر 00:00 UTC: تعديل الحدود المتأثرة في سجل MongoDB.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث الأنظمة المتأثرة إلى Ops Manager 8.0.29 أو 9.0.3 أو إصدار مدعوم أحدث غير متأثر بحسب الفرع. تحقق من إصدار Ops Manager الفعلي وليس إصدار خادم قاعدة البيانات. احصر الإدارة في الشبكات الموثوقة وعطّل التسجيل الذاتي مؤقتاً إن أمكن. راجع عمليات إعادة تعيين كلمات المرور وتغييرات الحسابات الإدارية غير المعتادة، وحقق في مؤشرات الاختراق وألغ الجلسات المتأثرة وغيّر بيانات الاعتماد من نظام سليم.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-155101\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json\nhttps://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903\nhttps://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-155101",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json",
+              "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903",
+              "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029"
+            ],
+            "checked_at": "2026-12-24T10:57:25.375Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "cvss": 9.3,
+          "cvss_version": "4.0",
+          "affected_versions": [
+            "8.0.0 to before 8.0.29",
+            "9.0.0 to before 9.0.3"
+          ],
+          "fixed_versions": [
+            "8.0.29",
+            "9.0.3"
+          ],
+          "assessment": {
+            "vendor": "MongoDB",
+            "product": "MongoDB Ops Manager",
+            "exploitability_status": "unknown",
+            "exploitability_evidence": "CISA ADP assessment 22 December: no known exploitation; current primary review did not establish actual exploitation.",
+            "configuration_required": "no",
+            "configuration_required_evidence": "Self-registration must be enabled, which is the default according to the CNA.",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.mongodb.com/resources/products/alerts",
+                "https://www.cve.org/CVERecord?id=CVE-2026-155101"
+              ],
+              "notes": "The vendor describes network access to the management application and default self-registration; typical internet placement is not established by the reviewed official documentation. Actual exposure must be checked.",
+              "reviewed_at": "2026-12-24T10:57:07.739Z"
+            },
+            "public_exploit_status": "unknown",
+            "public_exploit_evidence": "No verified working public PoC from reviewed primary sources.",
+            "social_trend": "unknown",
+            "social_trend_evidence": "No independently quantified trend.",
+            "social_trend_checked_at": null,
+            "components": [
+              {
+                "cve": "CVE-2026-155101",
+                "product": "MongoDB Ops Manager",
+                "affected_versions": "8.0.0 to before 8.0.29; 9.0.0 to before 9.0.3",
+                "fixed_versions": [
+                  "8.0.29",
+                  "9.0.3"
+                ],
+                "cvss": 9.3,
+                "cvss_version": "4.0",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json"
+              }
+            ]
+          }
         }
       ],
       "vendor": "MongoDB",
@@ -2891,7 +3007,7 @@
         "vendor": "MongoDB",
         "product": "MongoDB Ops Manager",
         "exploitability_status": "unknown",
-        "exploitability_evidence": "CISA ADP lists exploitation none on 22 December; no confirmed exploitation in reviewed sources.",
+        "exploitability_evidence": "CISA ADP assessment 22 December: no known exploitation; current primary review did not establish actual exploitation.",
         "configuration_required": "no",
         "configuration_required_evidence": "Self-registration must be enabled, which is the default according to the CNA.",
         "typical_exposure": "unknown",
@@ -2902,13 +3018,27 @@
             "https://www.cve.org/CVERecord?id=CVE-2026-155101"
           ],
           "notes": "The vendor describes network access to the management application and default self-registration; typical internet placement is not established by the reviewed official documentation. Actual exposure must be checked.",
-          "reviewed_at": "2026-12-23T17:57:52.784Z"
+          "reviewed_at": "2026-12-24T10:57:07.739Z"
         },
         "public_exploit_status": "unknown",
         "public_exploit_evidence": "No verified working public PoC from reviewed primary sources.",
         "social_trend": "unknown",
         "social_trend_evidence": "No independently quantified trend.",
-        "social_trend_checked_at": null
+        "social_trend_checked_at": null,
+        "components": [
+          {
+            "cve": "CVE-2026-155101",
+            "product": "MongoDB Ops Manager",
+            "affected_versions": "8.0.0 to before 8.0.29; 9.0.0 to before 9.0.3",
+            "fixed_versions": [
+              "8.0.29",
+              "9.0.3"
+            ],
+            "cvss": 9.3,
+            "cvss_version": "4.0",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155101.json"
+          }
+        ]
       },
       "typical_exposure": "unknown",
       "exposure_detail": "unknown",
@@ -2918,7 +3048,7 @@
           "https://www.cve.org/CVERecord?id=CVE-2026-155101"
         ],
         "notes": "The vendor describes network access to the management application and default self-registration; typical internet placement is not established by the reviewed official documentation. Actual exposure must be checked.",
-        "reviewed_at": "2026-12-23T17:57:52.784Z"
+        "reviewed_at": "2026-12-24T10:57:07.739Z"
       }
     },
     {
@@ -100596,6 +100726,101 @@
               "https://www.mass.gov/doc/2026-2297-alphasense-inc/download"
             ],
             "checked_at": "2026-12-24T09:56:44.978Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-aj-bell-data-breach-2026-12-14",
+      "type": "news",
+      "title": "AJ Bell customer data breach: affected clients notified of information exposed",
+      "product": "AJ Bell investment platform",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T10:57:07.739Z",
+      "updated_at": "2026-12-24T10:57:07.739Z",
+      "display_identity": {
+        "product": "AJ Bell investment platform",
+        "affected_organizations": [
+          {
+            "name": "AJ Bell",
+            "domain": "ajbell.co.uk"
+          },
+          {
+            "name": "Fiducia Wealth",
+            "domain": "fiduciawealth.co.uk"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-aj-bell-data-breach-2026-12-24",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "AJ Bell customer data breach: affected clients notified of information exposed",
+          "product": "AJ Bell investment platform",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T10:57:07.739Z",
+          "source_date": "2026-12-24",
+          "source_published_at": "2026-12-24T10:48:45Z",
+          "sources": [
+            "https://www.fiduciawealth.co.uk/aj-bell-security-incident/",
+            "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack",
+            "https://www.thesun.co.uk/money/41498063/uk-investment-giant-hack-stoles-savers-data/"
+          ],
+          "summary": "AJ Bell confirmed on 14 December that an unauthorized party accessed information relating to a limited number of customers. A 24 December report citing customer notifications identifies names, account identifiers, portfolio values and holdings as exposed for some customers. Fiducia Wealth's own notice, reviewed on 21 December, confirms one of its clients was affected, with only a postal address involved; Fiducia's systems were not compromised. AJ Bell says affected customers have been contacted, assets and investments remain safe, and additional security and monitoring are in place. An exact total and any further data categories are not verified; the company has not confirmed a breach of login credentials.",
+          "recommended_action": "AJ Bell customers should verify notices through the official app or website, enable two-factor authentication, monitor account activity and never share security codes or act on unsolicited money-transfer instructions. Contact AJ Bell through a known channel if suspicious activity is observed. Financial advisers using the platform should confirm the scope of any affected clients and coordinate verified notifications.",
+          "relevant_audience": "AJ Bell customers and financial advisers using its investment services",
+          "display_identity": {
+            "product": "AJ Bell investment platform",
+            "affected_organizations": [
+              {
+                "name": "AJ Bell",
+                "domain": "ajbell.co.uk"
+              },
+              {
+                "name": "Fiducia Wealth",
+                "domain": "fiduciawealth.co.uk"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "AJ Bell investment platform"
+          ],
+          "timeline": [
+            "14 December: AJ Bell publicly confirmed the incident.",
+            "21 December: Fiducia Wealth notice reviewed; one client affected.",
+            "24 December: additional data categories reported from client notifications."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* AJ Bell investment platform\n*Severity:* Not rated\n\n📅 *Timeline*\n14 December: AJ Bell publicly confirmed the incident.\n21 December: Fiducia Wealth notice reviewed; one client affected.\n24 December: additional data categories reported from client notifications.\n\n🎯 *Relevant audience:* AJ Bell customers and financial advisers using its investment services\n\n📝 *Summary*\nAJ Bell confirmed on 14 December that an unauthorized party accessed information relating to a limited number of customers. A 24 December report citing customer notifications identifies names, account identifiers, portfolio values and holdings as exposed for some customers. Fiducia Wealth's own notice, reviewed on 21 December, confirms one of its clients was affected, with only a postal address involved; Fiducia's systems were not compromised. AJ Bell says affected customers have been contacted, assets and investments remain safe, and additional security and monitoring are in place. An exact total and any further data categories are not verified; the company has not confirmed a breach of login credentials.\n\n✅ *Required action*\nAJ Bell customers should verify notices through the official app or website, enable two-factor authentication, monitor account activity and never share security codes or act on unsolicited money-transfer instructions. Contact AJ Bell through a known channel if suspicious activity is observed. Financial advisers using the platform should confirm the scope of any affected clients and coordinate verified notifications.\n\n🔗 *Sources*\nhttps://www.fiduciawealth.co.uk/aj-bell-security-incident/\nhttps://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack\nhttps://www.thesun.co.uk/money/41498063/uk-investment-giant-hack-stoles-savers-data/",
+            "website": "Title: AJ Bell customer data breach: affected clients notified of information exposed\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: AJ Bell confirmed on 14 December that an unauthorized party accessed information relating to a limited number of customers. A 24 December report citing customer notifications identifies names, account identifiers, portfolio values and holdings as exposed for some customers. Fiducia Wealth's own notice, reviewed on 21 December, confirms one of its clients was affected, with only a postal address involved; Fiducia's systems were not compromised. AJ Bell says affected customers have been contacted, assets and investments remain safe, and additional security and monitoring are in place. An exact total and any further data categories are not verified; the company has not confirmed a breach of login credentials.\n\nAffected Technologies: AJ Bell investment platform\n\nTimeline:\n14 December: AJ Bell publicly confirmed the incident.\n21 December: Fiducia Wealth notice reviewed; one client affected.\n24 December: additional data categories reported from client notifications.\n\nMitigation and Immediate Actions:\nAJ Bell customers should verify notices through the official app or website, enable two-factor authentication, monitor account activity and never share security codes or act on unsolicited money-transfer instructions. Contact AJ Bell through a known channel if suspicious activity is observed. Financial advisers using the platform should confirm the scope of any affected clients and coordinate verified notifications.\n\nReferences:\nhttps://www.fiduciawealth.co.uk/aj-bell-security-incident/\nhttps://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack\nhttps://www.thesun.co.uk/money/41498063/uk-investment-giant-hack-stoles-savers-data/"
+          },
+          "translations": {
+            "ar": {
+              "title": "اختراق بيانات عملاء AJ Bell: إخطار المتأثرين بالمعلومات المكشوفة",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "AJ Bell investment platform",
+              "summary": "أكدت AJ Bell في 14 ديسمبر وصول طرف غير مصرح له إلى معلومات عدد محدود من العملاء. وذكر تقرير في 24 ديسمبر استناداً إلى إخطارات العملاء أن البيانات المكشوفة لبعضهم شملت الأسماء ومعرفات الحسابات وقيم المحافظ والاستثمارات التي يحتفظون بها. وأكد إخطار Fiducia Wealth الذي روجع في 21 ديسمبر تأثر أحد عملائها بعنوان بريدي فقط وعدم تأثر أنظمتها. أفادت AJ Bell بإخطار المتأثرين وبسلامة الأصول والاستثمارات وتطبيق رقابة أمنية إضافية. لم يثبت العدد الإجمالي أو فئات أخرى من البيانات، ولم تؤكد الشركة اختراق بيانات الدخول.",
+              "recommended_action": "على العملاء التحقق من الإخطارات عبر الموقع أو التطبيق الرسمي وتفعيل المصادقة الثنائية ومراقبة الحسابات وعدم مشاركة رموز الأمان أو الاستجابة لطلبات تحويل غير متوقعة. تواصل مع AJ Bell عبر قناة معروفة عند رصد نشاط مشبوه. وعلى المستشارين الماليين التحقق من نطاق التأثير على عملائهم وتنسيق الإخطارات الموثوقة.",
+              "relevant_audience": "عملاء AJ Bell والمستشارون الماليون المستخدمون لخدماتها",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* AJ Bell investment platform\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n14 ديسمبر: إعلان AJ Bell عن الحادث.\n21 ديسمبر: مراجعة إخطار Fiducia Wealth وتأكيد تأثر عميل واحد.\n24 ديسمبر: الإبلاغ عن فئات بيانات إضافية استناداً إلى إخطارات العملاء.\n\n🎯 *الجمهور المعني:* عملاء AJ Bell والمستشارون الماليون المستخدمون لخدماتها\n\n📝 *الملخص*\nأكدت AJ Bell في 14 ديسمبر وصول طرف غير مصرح له إلى معلومات عدد محدود من العملاء. وذكر تقرير في 24 ديسمبر استناداً إلى إخطارات العملاء أن البيانات المكشوفة لبعضهم شملت الأسماء ومعرفات الحسابات وقيم المحافظ والاستثمارات التي يحتفظون بها. وأكد إخطار Fiducia Wealth الذي روجع في 21 ديسمبر تأثر أحد عملائها بعنوان بريدي فقط وعدم تأثر أنظمتها. أفادت AJ Bell بإخطار المتأثرين وبسلامة الأصول والاستثمارات وتطبيق رقابة أمنية إضافية. لم يثبت العدد الإجمالي أو فئات أخرى من البيانات، ولم تؤكد الشركة اختراق بيانات الدخول.\n\n✅ *الإجراء المطلوب*\nعلى العملاء التحقق من الإخطارات عبر الموقع أو التطبيق الرسمي وتفعيل المصادقة الثنائية ومراقبة الحسابات وعدم مشاركة رموز الأمان أو الاستجابة لطلبات تحويل غير متوقعة. تواصل مع AJ Bell عبر قناة معروفة عند رصد نشاط مشبوه. وعلى المستشارين الماليين التحقق من نطاق التأثير على عملائهم وتنسيق الإخطارات الموثوقة.\n\n🔗 *المصادر*\nhttps://www.fiduciawealth.co.uk/aj-bell-security-incident/\nhttps://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack\nhttps://www.thesun.co.uk/money/41498063/uk-investment-giant-hack-stoles-savers-data/",
+                "website": "العنوان: اختراق بيانات عملاء AJ Bell: إخطار المتأثرين بالمعلومات المكشوفة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت AJ Bell في 14 ديسمبر وصول طرف غير مصرح له إلى معلومات عدد محدود من العملاء. وذكر تقرير في 24 ديسمبر استناداً إلى إخطارات العملاء أن البيانات المكشوفة لبعضهم شملت الأسماء ومعرفات الحسابات وقيم المحافظ والاستثمارات التي يحتفظون بها. وأكد إخطار Fiducia Wealth الذي روجع في 21 ديسمبر تأثر أحد عملائها بعنوان بريدي فقط وعدم تأثر أنظمتها. أفادت AJ Bell بإخطار المتأثرين وبسلامة الأصول والاستثمارات وتطبيق رقابة أمنية إضافية. لم يثبت العدد الإجمالي أو فئات أخرى من البيانات، ولم تؤكد الشركة اختراق بيانات الدخول.\n\nالتقنيات المتأثرة: AJ Bell investment platform\n\nالتسلسل الزمني:\n14 ديسمبر: إعلان AJ Bell عن الحادث.\n21 ديسمبر: مراجعة إخطار Fiducia Wealth وتأكيد تأثر عميل واحد.\n24 ديسمبر: الإبلاغ عن فئات بيانات إضافية استناداً إلى إخطارات العملاء.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء التحقق من الإخطارات عبر الموقع أو التطبيق الرسمي وتفعيل المصادقة الثنائية ومراقبة الحسابات وعدم مشاركة رموز الأمان أو الاستجابة لطلبات تحويل غير متوقعة. تواصل مع AJ Bell عبر قناة معروفة عند رصد نشاط مشبوه. وعلى المستشارين الماليين التحقق من نطاق التأثير على عملائهم وتنسيق الإخطارات الموثوقة.\n\nالمراجع:\nhttps://www.fiduciawealth.co.uk/aj-bell-security-incident/\nhttps://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack\nhttps://www.thesun.co.uk/money/41498063/uk-investment-giant-hack-stoles-savers-data/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.fiduciawealth.co.uk/aj-bell-security-incident/",
+              "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack",
+              "https://www.thesun.co.uk/money/41498063/uk-investment-giant-hack-stoles-savers-data/"
+            ],
+            "checked_at": "2026-12-24T10:57:25.375Z",
             "reason": "No verified deliberate sector targeting."
           }
         }
