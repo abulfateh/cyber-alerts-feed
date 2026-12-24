@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T07:56:52.781Z",
+    "last_included_at": "2026-12-24T09:00:06.442Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2006,
+    "records": 2009,
     "vulnerability": 534,
-    "news": 1472,
+    "news": 1475,
     "updates": 2116
   },
   "items": [
@@ -48259,12 +48259,12 @@
     {
       "id": "news-m0u6qj",
       "type": "news",
-      "title": "Digital Arts cloud services, including i-FILTER@Cloud, m-FILTER cloud offerings and FINAL CODE@Cloud — Supplier Incident Update",
+      "title": "Digital Arts email tool incident: Japan's MHLW identifies potential exposure involving 285 job cards",
       "product": "Digital Arts cloud services, including i-FILTER@Cloud, m-FILTER cloud offerings and FINAL CODE@Cloud",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-01T10:55:33.059Z",
-      "updated_at": "2026-12-01T10:55:33.059Z",
+      "updated_at": "2026-12-24T09:00:06.442Z",
       "events": [
         {
           "id": "evt-2026-12-01-11wym1w",
@@ -48277,8 +48277,95 @@
           "summary": "Digital Arts published its investigation results and began asking affected customers to notify relevant staff. It confirmed that a third party could have viewed customer logs and settings, which can contain email addresses depending on configuration. The company had not verified actual viewing, copying, exfiltration or misuse of customer information as of noon Japan time on 30 November. This is a follow-up to the October intrusion, not a new compromise.",
           "recommended_action": "1. Affected customers should verify and follow Digital Arts’ notification instructions and use its template where applicable. 2. If not already done, follow the October guidance to change administrator and user passwords for affected services.",
           "product": "Digital Arts cloud services, including i-FILTER@Cloud, m-FILTER cloud offerings and FINAL CODE@Cloud"
+        },
+        {
+          "id": "evt-live-digital-arts-mhlw-pasona-downstream-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Digital Arts email tool incident: Japan's MHLW identifies potential exposure involving 285 job cards",
+          "product": "Digital Arts email sending tool",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T09:00:06.442Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T05:05:00Z",
+          "sources": [
+            "https://carigaku.mhlw.go.jp/255749/",
+            "https://www.mhlw.go.jp/stf/newpage_78189.html"
+          ],
+          "summary": "Japan's Ministry of Health, Labour and Welfare and its career development program disclosed on 23 December that an unauthorized party may have viewed emails and addresses sent through a Digital Arts tool from 2 June 2024 to 8 July 2025. Links and file passwords for cloud-hosted career job cards for 285 individuals may also have been viewed. The cards contain contact, employment and career-counseling information. Actual access to or copying of the files is not confirmed. Digital Arts reported taking security measures; contractor Pasona is contacting potentially affected people individually. No misuse has been confirmed.",
+          "recommended_action": "Affected organizations should follow the official notification, invalidate potentially exposed file links and passwords if still active, review access logs, and notify affected people securely. Recipients should be cautious about unsolicited messages referencing career records and verify them through official program channels.",
+          "relevant_audience": "Affected Japanese career-services participants, program operators and Digital Arts customers",
+          "display_identity": {
+            "product": "Digital Arts email sending tool",
+            "affected_organizations": [
+              {
+                "name": "Digital Arts",
+                "domain": "daj.jp"
+              },
+              {
+                "name": "Ministry of Health, Labour and Welfare (Japan)",
+                "domain": "mhlw.go.jp"
+              },
+              {
+                "name": "Pasona"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Digital Arts email sending tool"
+          ],
+          "timeline": [
+            "2 June 2024–8 July 2025: period of potentially exposed emails.",
+            "23 December 2026: MHLW program disclosed downstream scope."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Disclosed 2026-12-23; verified after the prior cutoff.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Digital Arts email sending tool\n*Severity:* Not rated\n\n📅 *Timeline*\n2 June 2024–8 July 2025: period of potentially exposed emails.\n23 December 2026: MHLW program disclosed downstream scope.\n\n🎯 *Relevant audience:* Affected Japanese career-services participants, program operators and Digital Arts customers\n\n📝 *Summary*\nJapan's Ministry of Health, Labour and Welfare and its career development program disclosed on 23 December that an unauthorized party may have viewed emails and addresses sent through a Digital Arts tool from 2 June 2024 to 8 July 2025. Links and file passwords for cloud-hosted career job cards for 285 individuals may also have been viewed. The cards contain contact, employment and career-counseling information. Actual access to or copying of the files is not confirmed. Digital Arts reported taking security measures; contractor Pasona is contacting potentially affected people individually. No misuse has been confirmed.\n\n✅ *Required action*\nAffected organizations should follow the official notification, invalidate potentially exposed file links and passwords if still active, review access logs, and notify affected people securely. Recipients should be cautious about unsolicited messages referencing career records and verify them through official program channels.\n\n🔗 *Sources*\nhttps://carigaku.mhlw.go.jp/255749/\nhttps://www.mhlw.go.jp/stf/newpage_78189.html",
+            "website": "Title: Digital Arts email tool incident: Japan's MHLW identifies potential exposure involving 285 job cards\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Japan's Ministry of Health, Labour and Welfare and its career development program disclosed on 23 December that an unauthorized party may have viewed emails and addresses sent through a Digital Arts tool from 2 June 2024 to 8 July 2025. Links and file passwords for cloud-hosted career job cards for 285 individuals may also have been viewed. The cards contain contact, employment and career-counseling information. Actual access to or copying of the files is not confirmed. Digital Arts reported taking security measures; contractor Pasona is contacting potentially affected people individually. No misuse has been confirmed.\n\nAffected Technologies: Digital Arts email sending tool\n\nTimeline:\n2 June 2024–8 July 2025: period of potentially exposed emails.\n23 December 2026: MHLW program disclosed downstream scope.\n\nMitigation and Immediate Actions:\nAffected organizations should follow the official notification, invalidate potentially exposed file links and passwords if still active, review access logs, and notify affected people securely. Recipients should be cautious about unsolicited messages referencing career records and verify them through official program channels.\n\nReferences:\nhttps://carigaku.mhlw.go.jp/255749/\nhttps://www.mhlw.go.jp/stf/newpage_78189.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "حادث أداة البريد لدى Digital Arts: احتمال كشف روابط وبيانات وصول تخص 285 بطاقة مهنية في اليابان",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Digital Arts email sending tool",
+              "summary": "أعلنت وزارة الصحة والعمل والرفاه اليابانية وبرنامج التطوير المهني في 23 ديسمبر احتمال اطلاع طرف غير مصرح له على رسائل وعناوين بريد أُرسلت عبر أداة Digital Arts بين 2 يونيو 2024 و8 يوليو 2025. كما قد يكون اطلع على روابط وكلمات مرور ملفات البطاقات المهنية السحابية لـ285 شخصاً، التي تتضمن بيانات اتصال وعمل وإرشاد مهني. لم يثبت الوصول إلى الملفات نفسها أو نسخها. أفادت Digital Arts باتخاذ تدابير أمنية، ويتواصل المتعهد Pasona مع المتأثرين المحتملين فردياً. لم يثبت سوء استخدام.",
+              "recommended_action": "على الجهات المتأثرة اتباع الإخطارات الرسمية وإبطال روابط الملفات وكلمات مرورها المحتمل كشفها إن كانت لا تزال فعالة ومراجعة سجلات الوصول وإخطار الأفراد بأمان. على المستفيدين الحذر من الرسائل غير المطلوبة المتعلقة بسجلاتهم المهنية والتحقق منها عبر القنوات الرسمية.",
+              "relevant_audience": "المستفيدون من خدمات التطوير المهني في اليابان ومشغلو البرنامج وعملاء Digital Arts المتأثرون",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات في 2026-12-23؛ تم التحقق منها في الدورة السابقة.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Digital Arts email sending tool\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2 يونيو 2024–8 يوليو 2025: فترة الرسائل المحتمل كشفها.\n23 ديسمبر 2026: إعلان نطاق التأثير لدى البرنامج.\n\n🎯 *الجمهور المعني:* المستفيدون من خدمات التطوير المهني في اليابان ومشغلو البرنامج وعملاء Digital Arts المتأثرون\n\n📝 *الملخص*\nأعلنت وزارة الصحة والعمل والرفاه اليابانية وبرنامج التطوير المهني في 23 ديسمبر احتمال اطلاع طرف غير مصرح له على رسائل وعناوين بريد أُرسلت عبر أداة Digital Arts بين 2 يونيو 2024 و8 يوليو 2025. كما قد يكون اطلع على روابط وكلمات مرور ملفات البطاقات المهنية السحابية لـ285 شخصاً، التي تتضمن بيانات اتصال وعمل وإرشاد مهني. لم يثبت الوصول إلى الملفات نفسها أو نسخها. أفادت Digital Arts باتخاذ تدابير أمنية، ويتواصل المتعهد Pasona مع المتأثرين المحتملين فردياً. لم يثبت سوء استخدام.\n\n✅ *الإجراء المطلوب*\nعلى الجهات المتأثرة اتباع الإخطارات الرسمية وإبطال روابط الملفات وكلمات مرورها المحتمل كشفها إن كانت لا تزال فعالة ومراجعة سجلات الوصول وإخطار الأفراد بأمان. على المستفيدين الحذر من الرسائل غير المطلوبة المتعلقة بسجلاتهم المهنية والتحقق منها عبر القنوات الرسمية.\n\n🔗 *المصادر*\nhttps://carigaku.mhlw.go.jp/255749/\nhttps://www.mhlw.go.jp/stf/newpage_78189.html",
+                "website": "العنوان: حادث أداة البريد لدى Digital Arts: احتمال كشف روابط وبيانات وصول تخص 285 بطاقة مهنية في اليابان\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت وزارة الصحة والعمل والرفاه اليابانية وبرنامج التطوير المهني في 23 ديسمبر احتمال اطلاع طرف غير مصرح له على رسائل وعناوين بريد أُرسلت عبر أداة Digital Arts بين 2 يونيو 2024 و8 يوليو 2025. كما قد يكون اطلع على روابط وكلمات مرور ملفات البطاقات المهنية السحابية لـ285 شخصاً، التي تتضمن بيانات اتصال وعمل وإرشاد مهني. لم يثبت الوصول إلى الملفات نفسها أو نسخها. أفادت Digital Arts باتخاذ تدابير أمنية، ويتواصل المتعهد Pasona مع المتأثرين المحتملين فردياً. لم يثبت سوء استخدام.\n\nالتقنيات المتأثرة: Digital Arts email sending tool\n\nالتسلسل الزمني:\n2 يونيو 2024–8 يوليو 2025: فترة الرسائل المحتمل كشفها.\n23 ديسمبر 2026: إعلان نطاق التأثير لدى البرنامج.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الجهات المتأثرة اتباع الإخطارات الرسمية وإبطال روابط الملفات وكلمات مرورها المحتمل كشفها إن كانت لا تزال فعالة ومراجعة سجلات الوصول وإخطار الأفراد بأمان. على المستفيدين الحذر من الرسائل غير المطلوبة المتعلقة بسجلاتهم المهنية والتحقق منها عبر القنوات الرسمية.\n\nالمراجع:\nhttps://carigaku.mhlw.go.jp/255749/\nhttps://www.mhlw.go.jp/stf/newpage_78189.html"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Verified after previous cutoff; reason for prior omission unknown.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://carigaku.mhlw.go.jp/255749/",
+              "https://www.mhlw.go.jp/stf/newpage_78189.html"
+            ],
+            "checked_at": "2026-12-24T09:56:44.978Z",
+            "reason": "No verified deliberate sector targeting."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Digital Arts email sending tool",
+        "affected_organizations": [
+          {
+            "name": "Digital Arts",
+            "domain": "daj.jp"
+          },
+          {
+            "name": "Ministry of Health, Labour and Welfare (Japan)",
+            "domain": "mhlw.go.jp"
+          },
+          {
+            "name": "Pasona"
+          }
+        ]
+      }
     },
     {
       "id": "news-cqjsu2",
@@ -100247,6 +100334,270 @@
           },
           "delayed_alert": true,
           "delay_reason": "First verified over 24 hours after original disclosure; prior omission cause not established."
+        }
+      ]
+    },
+    {
+      "id": "news-live-korea-federation-banks-loan-brokers-2026-12-24",
+      "type": "news",
+      "title": "Korea Federation of Banks confirms personal data breach affecting about 59,000 loan brokers",
+      "product": "Korea Federation of Banks loan broker lookup system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T09:00:06.442Z",
+      "updated_at": "2026-12-24T09:00:06.442Z",
+      "display_identity": {
+        "product": "Korea Federation of Banks loan broker lookup system",
+        "affected_organizations": [
+          {
+            "name": "Korea Federation of Banks"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-korea-federation-banks-loan-brokers-2026-12-24",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Korea Federation of Banks confirms personal data breach affecting about 59,000 loan brokers",
+          "product": "Korea Federation of Banks loan broker lookup system",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T09:00:06.442Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://www.kif.re.kr/KIF/publication/reportdetail.aspx?controlno=371457&nodeid=402&pageno=1&parentnodeid=0&searchindex=-1&searchtext=&volumeid=0",
+            "https://www.yna.co.kr/view/AKR20261224070500002"
+          ],
+          "summary": "The federation confirmed on 24 December that external unauthorized access to its loan broker lookup system exposed personal information of approximately 59,000 brokers. Reported data includes names, national identification numbers, mobile numbers, broker registration details, contracted financial institutions and, for some brokers, supporting registration documents. It detected suspicious activity early on 22 December, blocked the access used in the attack, reported the incident to authorities and notified affected brokers. No secondary harm has been confirmed; customer bank-account compromise has not been established.",
+          "recommended_action": "Affected brokers should verify notices through the federation's official channels, remain alert for impersonation and phishing, and review identity and financial activity for unauthorized changes. Financial institutions should treat unexpected broker-related requests as suspicious and verify them independently.",
+          "relevant_audience": "Loan brokers and financial institutions in South Korea",
+          "display_identity": {
+            "product": "Korea Federation of Banks loan broker lookup system",
+            "affected_organizations": [
+              {
+                "name": "Korea Federation of Banks"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Korea Federation of Banks loan broker lookup system"
+          ],
+          "timeline": [
+            "22 December: suspicious activity detected and unauthorized access blocked.",
+            "24 December: federation disclosed the incident and notifications."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Korea Federation of Banks loan broker lookup system\n*Severity:* Not rated\n\n📅 *Timeline*\n22 December: suspicious activity detected and unauthorized access blocked.\n24 December: federation disclosed the incident and notifications.\n\n🎯 *Relevant audience:* Loan brokers and financial institutions in South Korea\n\n📝 *Summary*\nThe federation confirmed on 24 December that external unauthorized access to its loan broker lookup system exposed personal information of approximately 59,000 brokers. Reported data includes names, national identification numbers, mobile numbers, broker registration details, contracted financial institutions and, for some brokers, supporting registration documents. It detected suspicious activity early on 22 December, blocked the access used in the attack, reported the incident to authorities and notified affected brokers. No secondary harm has been confirmed; customer bank-account compromise has not been established.\n\n✅ *Required action*\nAffected brokers should verify notices through the federation's official channels, remain alert for impersonation and phishing, and review identity and financial activity for unauthorized changes. Financial institutions should treat unexpected broker-related requests as suspicious and verify them independently.\n\n🔗 *Sources*\nhttps://www.kif.re.kr/KIF/publication/reportdetail.aspx?controlno=371457&nodeid=402&pageno=1&parentnodeid=0&searchindex=-1&searchtext=&volumeid=0\nhttps://www.yna.co.kr/view/AKR20261224070500002",
+            "website": "Title: Korea Federation of Banks confirms personal data breach affecting about 59,000 loan brokers\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: The federation confirmed on 24 December that external unauthorized access to its loan broker lookup system exposed personal information of approximately 59,000 brokers. Reported data includes names, national identification numbers, mobile numbers, broker registration details, contracted financial institutions and, for some brokers, supporting registration documents. It detected suspicious activity early on 22 December, blocked the access used in the attack, reported the incident to authorities and notified affected brokers. No secondary harm has been confirmed; customer bank-account compromise has not been established.\n\nAffected Technologies: Korea Federation of Banks loan broker lookup system\n\nTimeline:\n22 December: suspicious activity detected and unauthorized access blocked.\n24 December: federation disclosed the incident and notifications.\n\nMitigation and Immediate Actions:\nAffected brokers should verify notices through the federation's official channels, remain alert for impersonation and phishing, and review identity and financial activity for unauthorized changes. Financial institutions should treat unexpected broker-related requests as suspicious and verify them independently.\n\nReferences:\nhttps://www.kif.re.kr/KIF/publication/reportdetail.aspx?controlno=371457&nodeid=402&pageno=1&parentnodeid=0&searchindex=-1&searchtext=&volumeid=0\nhttps://www.yna.co.kr/view/AKR20261224070500002"
+          },
+          "translations": {
+            "ar": {
+              "title": "اتحاد البنوك الكورية يؤكد تسرب بيانات نحو 59 ألف وسيط قروض",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Korea Federation of Banks loan broker lookup system",
+              "summary": "أكد الاتحاد في 24 ديسمبر تعرض نظام الاستعلام عن وسطاء القروض لوصول خارجي غير مصرح به أدى إلى تسرب بيانات نحو 59 ألف وسيط. تشمل البيانات المبلغ عنها الأسماء وأرقام الهوية الوطنية والهواتف وبيانات التسجيل والمؤسسات المالية المتعاقد معها وبعض مستندات التسجيل. رصد الاتحاد النشاط في 22 ديسمبر وحظر مصدر الوصول وأبلغ الجهات المختصة والمتأثرين. لم يثبت ضرر لاحق أو اختراق حسابات العملاء المصرفية.",
+              "recommended_action": "على الوسطاء التحقق من الإخطارات عبر قنوات الاتحاد الرسمية ومراقبة محاولات انتحال الهوية والتصيد والنشاط المالي غير المصرح به. وعلى المؤسسات المالية التحقق بشكل مستقل من الطلبات غير المعتادة المتعلقة بالوسطاء.",
+              "relevant_audience": "وسطاء القروض والمؤسسات المالية في كوريا الجنوبية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Korea Federation of Banks loan broker lookup system\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n22 ديسمبر: رصد النشاط وحظر الوصول غير المصرح به.\n24 ديسمبر: الإفصاح عن الحادث والإخطارات.\n\n🎯 *الجمهور المعني:* وسطاء القروض والمؤسسات المالية في كوريا الجنوبية\n\n📝 *الملخص*\nأكد الاتحاد في 24 ديسمبر تعرض نظام الاستعلام عن وسطاء القروض لوصول خارجي غير مصرح به أدى إلى تسرب بيانات نحو 59 ألف وسيط. تشمل البيانات المبلغ عنها الأسماء وأرقام الهوية الوطنية والهواتف وبيانات التسجيل والمؤسسات المالية المتعاقد معها وبعض مستندات التسجيل. رصد الاتحاد النشاط في 22 ديسمبر وحظر مصدر الوصول وأبلغ الجهات المختصة والمتأثرين. لم يثبت ضرر لاحق أو اختراق حسابات العملاء المصرفية.\n\n✅ *الإجراء المطلوب*\nعلى الوسطاء التحقق من الإخطارات عبر قنوات الاتحاد الرسمية ومراقبة محاولات انتحال الهوية والتصيد والنشاط المالي غير المصرح به. وعلى المؤسسات المالية التحقق بشكل مستقل من الطلبات غير المعتادة المتعلقة بالوسطاء.\n\n🔗 *المصادر*\nhttps://www.kif.re.kr/KIF/publication/reportdetail.aspx?controlno=371457&nodeid=402&pageno=1&parentnodeid=0&searchindex=-1&searchtext=&volumeid=0\nhttps://www.yna.co.kr/view/AKR20261224070500002",
+                "website": "العنوان: اتحاد البنوك الكورية يؤكد تسرب بيانات نحو 59 ألف وسيط قروض\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد الاتحاد في 24 ديسمبر تعرض نظام الاستعلام عن وسطاء القروض لوصول خارجي غير مصرح به أدى إلى تسرب بيانات نحو 59 ألف وسيط. تشمل البيانات المبلغ عنها الأسماء وأرقام الهوية الوطنية والهواتف وبيانات التسجيل والمؤسسات المالية المتعاقد معها وبعض مستندات التسجيل. رصد الاتحاد النشاط في 22 ديسمبر وحظر مصدر الوصول وأبلغ الجهات المختصة والمتأثرين. لم يثبت ضرر لاحق أو اختراق حسابات العملاء المصرفية.\n\nالتقنيات المتأثرة: Korea Federation of Banks loan broker lookup system\n\nالتسلسل الزمني:\n22 ديسمبر: رصد النشاط وحظر الوصول غير المصرح به.\n24 ديسمبر: الإفصاح عن الحادث والإخطارات.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الوسطاء التحقق من الإخطارات عبر قنوات الاتحاد الرسمية ومراقبة محاولات انتحال الهوية والتصيد والنشاط المالي غير المصرح به. وعلى المؤسسات المالية التحقق بشكل مستقل من الطلبات غير المعتادة المتعلقة بالوسطاء.\n\nالمراجع:\nhttps://www.kif.re.kr/KIF/publication/reportdetail.aspx?controlno=371457&nodeid=402&pageno=1&parentnodeid=0&searchindex=-1&searchtext=&volumeid=0\nhttps://www.yna.co.kr/view/AKR20261224070500002"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "delay_reason": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.kif.re.kr/KIF/publication/reportdetail.aspx?controlno=371457&nodeid=402&pageno=1&parentnodeid=0&searchindex=-1&searchtext=&volumeid=0",
+              "https://www.yna.co.kr/view/AKR20261224070500002"
+            ],
+            "checked_at": "2026-12-24T09:56:44.978Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-cuanswers-banking-service-disruption-2026-12-18",
+      "type": "news",
+      "title": "CU*Answers supplier security incident: MEMBERS1st restores most digital banking services",
+      "product": "CU*Answers / MEMBERS1st digital banking",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T09:00:06.442Z",
+      "updated_at": "2026-12-24T09:00:06.442Z",
+      "display_identity": {
+        "product": "CU*Answers / MEMBERS1st digital banking",
+        "affected_organizations": [
+          {
+            "name": "CU*Answers",
+            "domain": "cuanswers.com"
+          },
+          {
+            "name": "MEMBERS1st Community Credit Union",
+            "domain": "members1st.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-cuanswers-banking-service-disruption-2026-12-23",
+          "type": "Cyber News – Service Disruption",
+          "title": "CU*Answers supplier security incident: MEMBERS1st restores most digital banking services",
+          "product": "CU*Answers / MEMBERS1st digital banking",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T09:00:06.442Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://www.members1st.com/12-18-2026-service-interruption/"
+          ],
+          "summary": "MEMBERS1st Community Credit Union reported that a targeted security incident at its supplier CU*Answers led to precautionary restrictions affecting digital banking on 18 December. Browser banking was restored on 21 December; on 23 December the mobile app, member transfers and bill pay returned. Quick biometric or PIN login and mobile deposit remained unavailable at the last update. Core banking continued normally, and MEMBERS1st stated it had no reason to believe member personal information had been compromised. The scope beyond this credit union and any link to other supplier incidents are unverified.",
+          "recommended_action": "Members should use the credit union's official login and support channels and follow its guidance on unavailable features and outage-related fees. Credit unions using CU*Answers should verify their own service and data-impact status with the provider and preserve relevant records for incident review.",
+          "relevant_audience": "CU*Answers customer credit unions and MEMBERS1st members",
+          "display_identity": {
+            "product": "CU*Answers / MEMBERS1st digital banking",
+            "affected_organizations": [
+              {
+                "name": "CU*Answers",
+                "domain": "cuanswers.com"
+              },
+              {
+                "name": "MEMBERS1st Community Credit Union",
+                "domain": "members1st.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "CU*Answers / MEMBERS1st digital banking"
+          ],
+          "timeline": [
+            "18 December: digital banking restrictions.",
+            "21 December: browser banking restored.",
+            "23 December: most mobile functions restored."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Service Disruption\n\n*Product:* CU*Answers / MEMBERS1st digital banking\n*Severity:* Not rated\n\n📅 *Timeline*\n18 December: digital banking restrictions.\n21 December: browser banking restored.\n23 December: most mobile functions restored.\n\n🎯 *Relevant audience:* CU*Answers customer credit unions and MEMBERS1st members\n\n📝 *Summary*\nMEMBERS1st Community Credit Union reported that a targeted security incident at its supplier CU*Answers led to precautionary restrictions affecting digital banking on 18 December. Browser banking was restored on 21 December; on 23 December the mobile app, member transfers and bill pay returned. Quick biometric or PIN login and mobile deposit remained unavailable at the last update. Core banking continued normally, and MEMBERS1st stated it had no reason to believe member personal information had been compromised. The scope beyond this credit union and any link to other supplier incidents are unverified.\n\n✅ *Required action*\nMembers should use the credit union's official login and support channels and follow its guidance on unavailable features and outage-related fees. Credit unions using CU*Answers should verify their own service and data-impact status with the provider and preserve relevant records for incident review.\n\n🔗 *Sources*\nhttps://www.members1st.com/12-18-2026-service-interruption/",
+            "website": "Title: CU*Answers supplier security incident: MEMBERS1st restores most digital banking services\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Service Disruption\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: MEMBERS1st Community Credit Union reported that a targeted security incident at its supplier CU*Answers led to precautionary restrictions affecting digital banking on 18 December. Browser banking was restored on 21 December; on 23 December the mobile app, member transfers and bill pay returned. Quick biometric or PIN login and mobile deposit remained unavailable at the last update. Core banking continued normally, and MEMBERS1st stated it had no reason to believe member personal information had been compromised. The scope beyond this credit union and any link to other supplier incidents are unverified.\n\nAffected Technologies: CU*Answers / MEMBERS1st digital banking\n\nTimeline:\n18 December: digital banking restrictions.\n21 December: browser banking restored.\n23 December: most mobile functions restored.\n\nMitigation and Immediate Actions:\nMembers should use the credit union's official login and support channels and follow its guidance on unavailable features and outage-related fees. Credit unions using CU*Answers should verify their own service and data-impact status with the provider and preserve relevant records for incident review.\n\nReferences:\nhttps://www.members1st.com/12-18-2026-service-interruption/"
+          },
+          "translations": {
+            "ar": {
+              "title": "حادث أمني لدى CU*Answers: استعادة معظم الخدمات المصرفية الرقمية لدى MEMBERS1st",
+              "type": "خبر سيبراني: تعطل خدمة",
+              "product": "CU*Answers / MEMBERS1st digital banking",
+              "summary": "أفاد اتحاد MEMBERS1st الائتماني بأن حادثاً أمنياً مستهدفاً لدى مزوده CU*Answers أدى إلى فرض قيود احترازية على الخدمات المصرفية الرقمية في 18 ديسمبر. استعيدت خدمات المتصفح في 21 ديسمبر، والتطبيق والتحويلات ودفع الفواتير في 23 ديسمبر. ظل الدخول السريع بالبصمة أو الرقم السري والإيداع عبر الهاتف غير متاحين وفق آخر تحديث. استمر النظام المصرفي الأساسي بصورة طبيعية، ولم يجد الاتحاد سبباً للاعتقاد بتعرض بيانات الأعضاء للاختراق. لم يثبت نطاق أوسع أو ارتباط بحوادث أخرى للمزود.",
+              "recommended_action": "على الأعضاء استخدام قنوات الدخول والدعم الرسمية واتباع إرشادات الاتحاد بشأن الخدمات غير المتاحة والرسوم الناجمة عن الانقطاع. وعلى الاتحادات التي تستخدم المزود التحقق من حالة خدماتها وتأثر بياناتها معه وحفظ السجلات ذات الصلة للمراجعة.",
+              "relevant_audience": "الاتحادات الائتمانية المستخدمة لـCU*Answers وأعضاء MEMBERS1st",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تعطل خدمة\n\n*المنتج:* CU*Answers / MEMBERS1st digital banking\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n18 ديسمبر: قيود الخدمات الرقمية.\n21 ديسمبر: استعادة خدمات المتصفح.\n23 ديسمبر: استعادة معظم خدمات التطبيق.\n\n🎯 *الجمهور المعني:* الاتحادات الائتمانية المستخدمة لـCU*Answers وأعضاء MEMBERS1st\n\n📝 *الملخص*\nأفاد اتحاد MEMBERS1st الائتماني بأن حادثاً أمنياً مستهدفاً لدى مزوده CU*Answers أدى إلى فرض قيود احترازية على الخدمات المصرفية الرقمية في 18 ديسمبر. استعيدت خدمات المتصفح في 21 ديسمبر، والتطبيق والتحويلات ودفع الفواتير في 23 ديسمبر. ظل الدخول السريع بالبصمة أو الرقم السري والإيداع عبر الهاتف غير متاحين وفق آخر تحديث. استمر النظام المصرفي الأساسي بصورة طبيعية، ولم يجد الاتحاد سبباً للاعتقاد بتعرض بيانات الأعضاء للاختراق. لم يثبت نطاق أوسع أو ارتباط بحوادث أخرى للمزود.\n\n✅ *الإجراء المطلوب*\nعلى الأعضاء استخدام قنوات الدخول والدعم الرسمية واتباع إرشادات الاتحاد بشأن الخدمات غير المتاحة والرسوم الناجمة عن الانقطاع. وعلى الاتحادات التي تستخدم المزود التحقق من حالة خدماتها وتأثر بياناتها معه وحفظ السجلات ذات الصلة للمراجعة.\n\n🔗 *المصادر*\nhttps://www.members1st.com/12-18-2026-service-interruption/",
+                "website": "العنوان: حادث أمني لدى CU*Answers: استعادة معظم الخدمات المصرفية الرقمية لدى MEMBERS1st\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: تعطل خدمة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفاد اتحاد MEMBERS1st الائتماني بأن حادثاً أمنياً مستهدفاً لدى مزوده CU*Answers أدى إلى فرض قيود احترازية على الخدمات المصرفية الرقمية في 18 ديسمبر. استعيدت خدمات المتصفح في 21 ديسمبر، والتطبيق والتحويلات ودفع الفواتير في 23 ديسمبر. ظل الدخول السريع بالبصمة أو الرقم السري والإيداع عبر الهاتف غير متاحين وفق آخر تحديث. استمر النظام المصرفي الأساسي بصورة طبيعية، ولم يجد الاتحاد سبباً للاعتقاد بتعرض بيانات الأعضاء للاختراق. لم يثبت نطاق أوسع أو ارتباط بحوادث أخرى للمزود.\n\nالتقنيات المتأثرة: CU*Answers / MEMBERS1st digital banking\n\nالتسلسل الزمني:\n18 ديسمبر: قيود الخدمات الرقمية.\n21 ديسمبر: استعادة خدمات المتصفح.\n23 ديسمبر: استعادة معظم خدمات التطبيق.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الأعضاء استخدام قنوات الدخول والدعم الرسمية واتباع إرشادات الاتحاد بشأن الخدمات غير المتاحة والرسوم الناجمة عن الانقطاع. وعلى الاتحادات التي تستخدم المزود التحقق من حالة خدماتها وتأثر بياناتها معه وحفظ السجلات ذات الصلة للمراجعة.\n\nالمراجع:\nhttps://www.members1st.com/12-18-2026-service-interruption/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "delay_reason": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.members1st.com/12-18-2026-service-interruption/"
+            ],
+            "checked_at": "2026-12-24T09:56:44.978Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-envoy-global-alphasense-supplier-2026-12-14",
+      "type": "news",
+      "title": "AlphaSense notifies employees of potential data exposure at immigration supplier Envoy Global",
+      "product": "Envoy Global immigration support systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T09:00:06.442Z",
+      "updated_at": "2026-12-24T09:00:06.442Z",
+      "display_identity": {
+        "product": "Envoy Global immigration support systems",
+        "affected_organizations": [
+          {
+            "name": "Envoy Global",
+            "domain": "envoyglobal.com"
+          },
+          {
+            "name": "AlphaSense",
+            "domain": "alpha-sense.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-envoy-global-alphasense-supplier-2026-12-14",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "AlphaSense notifies employees of potential data exposure at immigration supplier Envoy Global",
+          "product": "Envoy Global immigration support systems",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T09:00:06.442Z",
+          "source_date": "2026-12-14",
+          "sources": [
+            "https://www.mass.gov/doc/2026-2297-alphasense-inc/download"
+          ],
+          "summary": "An AlphaSense employee notice filed with Massachusetts states that its immigration support supplier Envoy Global detected suspicious back-office activity on 25 September. Forensic investigators found unauthorized access and assessed that certain files or records were reasonably likely to have been acquired. Envoy informed AlphaSense on 14 December. AlphaSense says its own systems, employment and planned or pending immigration filings were unaffected. Sensitive personal information may have been exposed; the exact data categories and number affected are not stated. Individual notices were planned for early January, with 24 months of monitoring offered.",
+          "recommended_action": "Affected employees should confirm the notice through their employer's official support channels, use offered monitoring where appropriate and remain vigilant against immigration-related impersonation. Organizations using Envoy should confirm their own affected scope and notification obligations directly with the supplier.",
+          "relevant_audience": "Affected AlphaSense employees and organizations using Envoy Global",
+          "display_identity": {
+            "product": "Envoy Global immigration support systems",
+            "affected_organizations": [
+              {
+                "name": "Envoy Global",
+                "domain": "envoyglobal.com"
+              },
+              {
+                "name": "AlphaSense",
+                "domain": "alpha-sense.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Envoy Global immigration support systems"
+          ],
+          "timeline": [
+            "25 September: suspicious activity detected.",
+            "14 December: supplier notified AlphaSense.",
+            "Early January: individual notices planned."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Envoy Global immigration support systems\n*Severity:* Not rated\n\n📅 *Timeline*\n25 September: suspicious activity detected.\n14 December: supplier notified AlphaSense.\nEarly January: individual notices planned.\n\n🎯 *Relevant audience:* Affected AlphaSense employees and organizations using Envoy Global\n\n📝 *Summary*\nAn AlphaSense employee notice filed with Massachusetts states that its immigration support supplier Envoy Global detected suspicious back-office activity on 25 September. Forensic investigators found unauthorized access and assessed that certain files or records were reasonably likely to have been acquired. Envoy informed AlphaSense on 14 December. AlphaSense says its own systems, employment and planned or pending immigration filings were unaffected. Sensitive personal information may have been exposed; the exact data categories and number affected are not stated. Individual notices were planned for early January, with 24 months of monitoring offered.\n\n✅ *Required action*\nAffected employees should confirm the notice through their employer's official support channels, use offered monitoring where appropriate and remain vigilant against immigration-related impersonation. Organizations using Envoy should confirm their own affected scope and notification obligations directly with the supplier.\n\n🔗 *Sources*\nhttps://www.mass.gov/doc/2026-2297-alphasense-inc/download",
+            "website": "Title: AlphaSense notifies employees of potential data exposure at immigration supplier Envoy Global\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: An AlphaSense employee notice filed with Massachusetts states that its immigration support supplier Envoy Global detected suspicious back-office activity on 25 September. Forensic investigators found unauthorized access and assessed that certain files or records were reasonably likely to have been acquired. Envoy informed AlphaSense on 14 December. AlphaSense says its own systems, employment and planned or pending immigration filings were unaffected. Sensitive personal information may have been exposed; the exact data categories and number affected are not stated. Individual notices were planned for early January, with 24 months of monitoring offered.\n\nAffected Technologies: Envoy Global immigration support systems\n\nTimeline:\n25 September: suspicious activity detected.\n14 December: supplier notified AlphaSense.\nEarly January: individual notices planned.\n\nMitigation and Immediate Actions:\nAffected employees should confirm the notice through their employer's official support channels, use offered monitoring where appropriate and remain vigilant against immigration-related impersonation. Organizations using Envoy should confirm their own affected scope and notification obligations directly with the supplier.\n\nReferences:\nhttps://www.mass.gov/doc/2026-2297-alphasense-inc/download"
+          },
+          "translations": {
+            "ar": {
+              "title": "AlphaSense تخطر موظفيها باحتمال كشف بيانات لدى مزود خدمات الهجرة Envoy Global",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Envoy Global immigration support systems",
+              "summary": "يشير إخطار موظفي AlphaSense المنشور لدى ولاية ماساتشوستس إلى أن مزود خدمات الهجرة Envoy Global رصد نشاطاً مشبوهاً في أنظمته الإدارية في 25 سبتمبر. توصل التحقيق الجنائي الرقمي إلى حدوث وصول غير مصرح به ورجح الحصول على بعض الملفات أو السجلات. أخطر المزود AlphaSense في 14 ديسمبر. وأكدت AlphaSense عدم تأثر أنظمتها أو الوظائف أو معاملات الهجرة الحالية والمخطط لها. يُحتمل كشف معلومات شخصية حساسة دون تحديد الفئات أو عدد المتأثرين. خُطط لإخطارات فردية مطلع يناير مع عرض مراقبة لمدة 24 شهراً.",
+              "recommended_action": "على الموظفين المتأثرين التحقق من الإخطار عبر قنوات دعم جهة العمل الرسمية والاستفادة من المراقبة المعروضة عند الحاجة والحذر من انتحال خدمات الهجرة. وعلى الجهات المستخدمة للمزود التحقق معه مباشرة من نطاق تأثرها والتزامات الإخطار.",
+              "relevant_audience": "موظفو AlphaSense المتأثرون والجهات المستخدمة لـEnvoy Global",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Envoy Global immigration support systems\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n25 سبتمبر: رصد النشاط المشبوه.\n14 ديسمبر: إخطار AlphaSense.\nمطلع يناير: الإخطارات الفردية المخطط لها.\n\n🎯 *الجمهور المعني:* موظفو AlphaSense المتأثرون والجهات المستخدمة لـEnvoy Global\n\n📝 *الملخص*\nيشير إخطار موظفي AlphaSense المنشور لدى ولاية ماساتشوستس إلى أن مزود خدمات الهجرة Envoy Global رصد نشاطاً مشبوهاً في أنظمته الإدارية في 25 سبتمبر. توصل التحقيق الجنائي الرقمي إلى حدوث وصول غير مصرح به ورجح الحصول على بعض الملفات أو السجلات. أخطر المزود AlphaSense في 14 ديسمبر. وأكدت AlphaSense عدم تأثر أنظمتها أو الوظائف أو معاملات الهجرة الحالية والمخطط لها. يُحتمل كشف معلومات شخصية حساسة دون تحديد الفئات أو عدد المتأثرين. خُطط لإخطارات فردية مطلع يناير مع عرض مراقبة لمدة 24 شهراً.\n\n✅ *الإجراء المطلوب*\nعلى الموظفين المتأثرين التحقق من الإخطار عبر قنوات دعم جهة العمل الرسمية والاستفادة من المراقبة المعروضة عند الحاجة والحذر من انتحال خدمات الهجرة. وعلى الجهات المستخدمة للمزود التحقق معه مباشرة من نطاق تأثرها والتزامات الإخطار.\n\n🔗 *المصادر*\nhttps://www.mass.gov/doc/2026-2297-alphasense-inc/download",
+                "website": "العنوان: AlphaSense تخطر موظفيها باحتمال كشف بيانات لدى مزود خدمات الهجرة Envoy Global\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: يشير إخطار موظفي AlphaSense المنشور لدى ولاية ماساتشوستس إلى أن مزود خدمات الهجرة Envoy Global رصد نشاطاً مشبوهاً في أنظمته الإدارية في 25 سبتمبر. توصل التحقيق الجنائي الرقمي إلى حدوث وصول غير مصرح به ورجح الحصول على بعض الملفات أو السجلات. أخطر المزود AlphaSense في 14 ديسمبر. وأكدت AlphaSense عدم تأثر أنظمتها أو الوظائف أو معاملات الهجرة الحالية والمخطط لها. يُحتمل كشف معلومات شخصية حساسة دون تحديد الفئات أو عدد المتأثرين. خُطط لإخطارات فردية مطلع يناير مع عرض مراقبة لمدة 24 شهراً.\n\nالتقنيات المتأثرة: Envoy Global immigration support systems\n\nالتسلسل الزمني:\n25 سبتمبر: رصد النشاط المشبوه.\n14 ديسمبر: إخطار AlphaSense.\nمطلع يناير: الإخطارات الفردية المخطط لها.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الموظفين المتأثرين التحقق من الإخطار عبر قنوات دعم جهة العمل الرسمية والاستفادة من المراقبة المعروضة عند الحاجة والحذر من انتحال خدمات الهجرة. وعلى الجهات المستخدمة للمزود التحقق معه مباشرة من نطاق تأثرها والتزامات الإخطار.\n\nالمراجع:\nhttps://www.mass.gov/doc/2026-2297-alphasense-inc/download"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "delay_reason": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.mass.gov/doc/2026-2297-alphasense-inc/download"
+            ],
+            "checked_at": "2026-12-24T09:56:44.978Z",
+            "reason": "No verified deliberate sector targeting."
+          }
         }
       ]
     }
