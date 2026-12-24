@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T13:00:16.687Z",
+    "last_included_at": "2026-12-24T14:57:23.137Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,435 @@
     }
   },
   "counts": {
-    "records": 2017,
+    "records": 2022,
     "vulnerability": 536,
-    "news": 1481,
+    "news": 1486,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-kfc-japan-analytics-exposure-2026-12-23",
+      "type": "news",
+      "title": "KFC Japan investigates possible exposure of up to 17.45 million app members",
+      "product": "KFC Japan third-party cloud analytics",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T14:57:23.137Z",
+      "updated_at": "2026-12-24T14:57:23.137Z",
+      "display_identity": {
+        "product": "KFC Japan third-party cloud analytics",
+        "affected_organizations": [
+          {
+            "name": "KFC Japan",
+            "domain": "japan.kfc.co.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-kfc-japan-analytics-exposure-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "KFC Japan investigates possible exposure of up to 17.45 million app members",
+          "product": "KFC Japan third-party cloud analytics",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T14:57:23.137Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://japan.kfc.co.jp/news_release/8208",
+            "https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP"
+          ],
+          "summary": "KFC Japan disclosed unauthorized access to its external cloud analytics service on 18 December, discovered 19 December with unauthorized extraction operations. Up to 17.45 million app members are within the investigation scope; the actual number leaked remains unknown. Potential data includes member/contact details, birth dates, prepaid-card numbers and PINs, and linked loyalty identifiers. Employee data may also be involved, with scope unknown. Credit-card numbers and login passwords were not stored. KFC blocked the access path, suspended some prepaid-card functions, notified the privacy regulator and confirmed normal ordering and reservation operations.",
+          "recommended_action": "Members should monitor prepaid-card activity and contact KFC support about unrecognized use. Be alert to impersonation and never disclose PINs or authentication codes to unexpected callers. Review supplier access and payment-fraud monitoring.",
+          "relevant_audience": "KFC Japan app and prepaid-card users; organizations using external analytics services",
+          "display_identity": {
+            "product": "KFC Japan third-party cloud analytics",
+            "affected_organizations": [
+              {
+                "name": "KFC Japan",
+                "domain": "japan.kfc.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "KFC Japan third-party cloud analytics"
+          ],
+          "timeline": [
+            "18 Dec: unauthorized access.",
+            "19 Dec: extraction operations identified.",
+            "23 Dec: public notice."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* KFC Japan third-party cloud analytics\n*Severity:* Not rated\n\n📅 *Timeline*\n18 Dec: unauthorized access.\n19 Dec: extraction operations identified.\n23 Dec: public notice.\n\n🎯 *Relevant audience:* KFC Japan app and prepaid-card users; organizations using external analytics services\n\n📝 *Summary*\nKFC Japan disclosed unauthorized access to its external cloud analytics service on 18 December, discovered 19 December with unauthorized extraction operations. Up to 17.45 million app members are within the investigation scope; the actual number leaked remains unknown. Potential data includes member/contact details, birth dates, prepaid-card numbers and PINs, and linked loyalty identifiers. Employee data may also be involved, with scope unknown. Credit-card numbers and login passwords were not stored. KFC blocked the access path, suspended some prepaid-card functions, notified the privacy regulator and confirmed normal ordering and reservation operations.\n\n✅ *Required action*\nMembers should monitor prepaid-card activity and contact KFC support about unrecognized use. Be alert to impersonation and never disclose PINs or authentication codes to unexpected callers. Review supplier access and payment-fraud monitoring.\n\n🔗 *Sources*\nhttps://japan.kfc.co.jp/news_release/8208\nhttps://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP",
+            "website": "Title: KFC Japan investigates possible exposure of up to 17.45 million app members\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: KFC Japan disclosed unauthorized access to its external cloud analytics service on 18 December, discovered 19 December with unauthorized extraction operations. Up to 17.45 million app members are within the investigation scope; the actual number leaked remains unknown. Potential data includes member/contact details, birth dates, prepaid-card numbers and PINs, and linked loyalty identifiers. Employee data may also be involved, with scope unknown. Credit-card numbers and login passwords were not stored. KFC blocked the access path, suspended some prepaid-card functions, notified the privacy regulator and confirmed normal ordering and reservation operations.\n\nAffected Technologies: KFC Japan third-party cloud analytics\n\nTimeline:\n18 Dec: unauthorized access.\n19 Dec: extraction operations identified.\n23 Dec: public notice.\n\nMitigation and Immediate Actions:\nMembers should monitor prepaid-card activity and contact KFC support about unrecognized use. Be alert to impersonation and never disclose PINs or authentication codes to unexpected callers. Review supplier access and payment-fraud monitoring.\n\nReferences:\nhttps://japan.kfc.co.jp/news_release/8208\nhttps://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP"
+          },
+          "translations": {
+            "ar": {
+              "title": "KFC اليابان تحقق في احتمال كشف بيانات ما يصل إلى 17.45 مليون عضو",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "KFC Japan third-party cloud analytics",
+              "summary": "أعلنت KFC اليابان وصولاً غير مصرح به إلى خدمة تحليلات سحابية خارجية في 18 ديسمبر، اكتشف في 19 ديسمبر مع عمليات استخراج غير مصرح بها. يشمل نطاق التحقيق ما يصل إلى 17.45 مليون عضو في التطبيق؛ العدد الفعلي المتسرب غير مؤكد. قد تشمل البيانات معلومات العضوية والاتصال وتواريخ الميلاد وأرقام بطاقات مسبقة الدفع ورموز PIN ومعرفات ولاء مرتبطة. قد تشمل بيانات موظفين بنطاق غير معلوم. لم تكن أرقام بطاقات الائتمان وكلمات مرور الدخول مخزنة. أُغلق مسار الوصول وأُوقفت بعض وظائف البطاقات المسبقة وأُخطرت الهيئة الرقابية، وتستمر الطلبات والحجوزات بصورة طبيعية.",
+              "recommended_action": "راقب معاملات البطاقات المسبقة واتصل بالدعم الرسمي عند أي استخدام غير معروف. احذر الانتحال ولا تفصح عن الرموز لمتصل غير متوقع. راجع صلاحيات الموردين وضوابط مراقبة الاحتيال.",
+              "relevant_audience": "مستخدمو تطبيق KFC اليابان وبطاقاتها المسبقة والجهات المعتمدة على التحليلات الخارجية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* KFC Japan third-party cloud analytics\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n18 ديسمبر: وصول غير مصرح به.\n19 ديسمبر: اكتشاف عمليات الاستخراج.\n23 ديسمبر: إعلان الشركة.\n\n🎯 *الجمهور المعني:* مستخدمو تطبيق KFC اليابان وبطاقاتها المسبقة والجهات المعتمدة على التحليلات الخارجية\n\n📝 *الملخص*\nأعلنت KFC اليابان وصولاً غير مصرح به إلى خدمة تحليلات سحابية خارجية في 18 ديسمبر، اكتشف في 19 ديسمبر مع عمليات استخراج غير مصرح بها. يشمل نطاق التحقيق ما يصل إلى 17.45 مليون عضو في التطبيق؛ العدد الفعلي المتسرب غير مؤكد. قد تشمل البيانات معلومات العضوية والاتصال وتواريخ الميلاد وأرقام بطاقات مسبقة الدفع ورموز PIN ومعرفات ولاء مرتبطة. قد تشمل بيانات موظفين بنطاق غير معلوم. لم تكن أرقام بطاقات الائتمان وكلمات مرور الدخول مخزنة. أُغلق مسار الوصول وأُوقفت بعض وظائف البطاقات المسبقة وأُخطرت الهيئة الرقابية، وتستمر الطلبات والحجوزات بصورة طبيعية.\n\n✅ *الإجراء المطلوب*\nراقب معاملات البطاقات المسبقة واتصل بالدعم الرسمي عند أي استخدام غير معروف. احذر الانتحال ولا تفصح عن الرموز لمتصل غير متوقع. راجع صلاحيات الموردين وضوابط مراقبة الاحتيال.\n\n🔗 *المصادر*\nhttps://japan.kfc.co.jp/news_release/8208\nhttps://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP",
+                "website": "العنوان: KFC اليابان تحقق في احتمال كشف بيانات ما يصل إلى 17.45 مليون عضو\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت KFC اليابان وصولاً غير مصرح به إلى خدمة تحليلات سحابية خارجية في 18 ديسمبر، اكتشف في 19 ديسمبر مع عمليات استخراج غير مصرح بها. يشمل نطاق التحقيق ما يصل إلى 17.45 مليون عضو في التطبيق؛ العدد الفعلي المتسرب غير مؤكد. قد تشمل البيانات معلومات العضوية والاتصال وتواريخ الميلاد وأرقام بطاقات مسبقة الدفع ورموز PIN ومعرفات ولاء مرتبطة. قد تشمل بيانات موظفين بنطاق غير معلوم. لم تكن أرقام بطاقات الائتمان وكلمات مرور الدخول مخزنة. أُغلق مسار الوصول وأُوقفت بعض وظائف البطاقات المسبقة وأُخطرت الهيئة الرقابية، وتستمر الطلبات والحجوزات بصورة طبيعية.\n\nالتقنيات المتأثرة: KFC Japan third-party cloud analytics\n\nالتسلسل الزمني:\n18 ديسمبر: وصول غير مصرح به.\n19 ديسمبر: اكتشاف عمليات الاستخراج.\n23 ديسمبر: إعلان الشركة.\n\nإجراءات التخفيف والإجراءات الفورية:\nراقب معاملات البطاقات المسبقة واتصل بالدعم الرسمي عند أي استخدام غير معروف. احذر الانتحال ولا تفصح عن الرموز لمتصل غير متوقع. راجع صلاحيات الموردين وضوابط مراقبة الاحتيال.\n\nالمراجع:\nhttps://japan.kfc.co.jp/news_release/8208\nhttps://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://japan.kfc.co.jp/news_release/8208",
+              "https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP"
+            ],
+            "checked_at": "2026-12-24T14:57:23.137Z",
+            "reason": "Deliberate sector targeting not established; affected organizations and services are separately identified."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-milbon-education-id-supplier-2026-12-21",
+      "type": "news",
+      "title": "Milbon confirms 47,245 records leaked from Education iD supplier",
+      "product": "Milbon Education iD",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T14:00:24.805Z",
+      "updated_at": "2026-12-24T14:00:24.805Z",
+      "display_identity": {
+        "product": "Milbon Education iD",
+        "affected_organizations": [
+          {
+            "name": "Milbon",
+            "domain": "milbon.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-milbon-education-id-supplier-2026-12-21",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Milbon confirms 47,245 records leaked from Education iD supplier",
+          "product": "Milbon Education iD",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T14:00:24.805Z",
+          "source_date": "2026-12-21",
+          "sources": [
+            "https://milbon.com/ja/news/detail_003254.html",
+            "https://www.milbon.com/ja/news/"
+          ],
+          "summary": "Milbon confirmed 47,245 records were leaked through the supplier operating Education iD, following unauthorized access on 5 December identified 10 December. The data includes salon, distributor and beauty school names, addresses, phones and salon/owner codes. A separate incident at a workflow supplier on 11 December may expose business-contact and invoice records; exfiltration and count are not established. Both incidents were reported to Japan's privacy regulator on 17 December and remain under investigation. No misuse confirmed. The separate Milbon shipment-server incident is not included in the 47,245.",
+          "recommended_action": "Salons, distributors and schools should verify payment or contact-change requests through trusted channels. Review supplier permissions, investigate data access and follow official notification updates.",
+          "relevant_audience": "Milbon salons, distributors, beauty schools and supplier security teams",
+          "display_identity": {
+            "product": "Milbon Education iD",
+            "affected_organizations": [
+              {
+                "name": "Milbon",
+                "domain": "milbon.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Milbon Education iD"
+          ],
+          "timeline": [
+            "5 Dec: Education iD incident.",
+            "10 Dec: identified.",
+            "11 Dec: separate workflow supplier incident.",
+            "21 Dec: notification."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Milbon Education iD\n*Severity:* Not rated\n*Late:* Recovered after earlier disclosure.\n\n📅 *Timeline*\n5 Dec: Education iD incident.\n10 Dec: identified.\n11 Dec: separate workflow supplier incident.\n21 Dec: notification.\n\n🎯 *Relevant audience:* Milbon salons, distributors, beauty schools and supplier security teams\n\n📝 *Summary*\nMilbon confirmed 47,245 records were leaked through the supplier operating Education iD, following unauthorized access on 5 December identified 10 December. The data includes salon, distributor and beauty school names, addresses, phones and salon/owner codes. A separate incident at a workflow supplier on 11 December may expose business-contact and invoice records; exfiltration and count are not established. Both incidents were reported to Japan's privacy regulator on 17 December and remain under investigation. No misuse confirmed. The separate Milbon shipment-server incident is not included in the 47,245.\n\n✅ *Required action*\nSalons, distributors and schools should verify payment or contact-change requests through trusted channels. Review supplier permissions, investigate data access and follow official notification updates.\n\n🔗 *Sources*\nhttps://milbon.com/ja/news/detail_003254.html\nhttps://www.milbon.com/ja/news/",
+            "website": "Title: Milbon confirms 47,245 records leaked from Education iD supplier\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Milbon confirmed 47,245 records were leaked through the supplier operating Education iD, following unauthorized access on 5 December identified 10 December. The data includes salon, distributor and beauty school names, addresses, phones and salon/owner codes. A separate incident at a workflow supplier on 11 December may expose business-contact and invoice records; exfiltration and count are not established. Both incidents were reported to Japan's privacy regulator on 17 December and remain under investigation. No misuse confirmed. The separate Milbon shipment-server incident is not included in the 47,245.\n\nAffected Technologies: Milbon Education iD\n\nTimeline:\n5 Dec: Education iD incident.\n10 Dec: identified.\n11 Dec: separate workflow supplier incident.\n21 Dec: notification.\n\nMitigation and Immediate Actions:\nSalons, distributors and schools should verify payment or contact-change requests through trusted channels. Review supplier permissions, investigate data access and follow official notification updates.\n\nReferences:\nhttps://milbon.com/ja/news/detail_003254.html\nhttps://www.milbon.com/ja/news/\n\nDelay note: Recovered after earlier disclosure."
+          },
+          "translations": {
+            "ar": {
+              "title": "Milbon تؤكد تسرب 47,245 سجلاً عبر مزود Education iD",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Milbon Education iD",
+              "summary": "أكدت Milbon تسرب 47,245 سجلاً عبر مزود تشغيل Education iD بعد وصول غير مصرح به في 5 ديسمبر اكتشف في 10 ديسمبر. تشمل البيانات أسماء وعناوين وهواتف الصالونات والموزعين ومدارس التجميل ورموز الصالونات والمالكين. حادث منفصل لدى مزود نظام الموافقات في 11 ديسمبر قد يكشف بيانات الاتصال والفواتير دون تأكيد التسريب أو العدد. أُخطرت هيئة حماية البيانات في اليابان في 17 ديسمبر ويستمر التحقيق. لم يتأكد سوء استخدام. حادث خادم الشحن المنفصل لا يدخل في 47,245 سجلاً.",
+              "recommended_action": "تحقق من طلبات الدفع وتغيير بيانات الاتصال عبر القنوات الموثوقة؛ راجع صلاحيات الموردين والتحقيقات والإخطارات الرسمية.",
+              "relevant_audience": "صالونات وموزعو ومدارس تجميل Milbon وفرق أمن الموردين",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Milbon Education iD\n*الخطورة:* غير مصنفة\n*متأخر:* اكتُشف أثناء استدراك الإفصاحات السابقة.\n\n📅 *التسلسل الزمني*\n5 ديسمبر: حادث Education iD.\n10 ديسمبر: اكتشاف الحادث.\n11 ديسمبر: حادث مزود منفصل.\n21 ديسمبر: الإعلان.\n\n🎯 *الجمهور المعني:* صالونات وموزعو ومدارس تجميل Milbon وفرق أمن الموردين\n\n📝 *الملخص*\nأكدت Milbon تسرب 47,245 سجلاً عبر مزود تشغيل Education iD بعد وصول غير مصرح به في 5 ديسمبر اكتشف في 10 ديسمبر. تشمل البيانات أسماء وعناوين وهواتف الصالونات والموزعين ومدارس التجميل ورموز الصالونات والمالكين. حادث منفصل لدى مزود نظام الموافقات في 11 ديسمبر قد يكشف بيانات الاتصال والفواتير دون تأكيد التسريب أو العدد. أُخطرت هيئة حماية البيانات في اليابان في 17 ديسمبر ويستمر التحقيق. لم يتأكد سوء استخدام. حادث خادم الشحن المنفصل لا يدخل في 47,245 سجلاً.\n\n✅ *الإجراء المطلوب*\nتحقق من طلبات الدفع وتغيير بيانات الاتصال عبر القنوات الموثوقة؛ راجع صلاحيات الموردين والتحقيقات والإخطارات الرسمية.\n\n🔗 *المصادر*\nhttps://milbon.com/ja/news/detail_003254.html\nhttps://www.milbon.com/ja/news/",
+                "website": "العنوان: Milbon تؤكد تسرب 47,245 سجلاً عبر مزود Education iD\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت Milbon تسرب 47,245 سجلاً عبر مزود تشغيل Education iD بعد وصول غير مصرح به في 5 ديسمبر اكتشف في 10 ديسمبر. تشمل البيانات أسماء وعناوين وهواتف الصالونات والموزعين ومدارس التجميل ورموز الصالونات والمالكين. حادث منفصل لدى مزود نظام الموافقات في 11 ديسمبر قد يكشف بيانات الاتصال والفواتير دون تأكيد التسريب أو العدد. أُخطرت هيئة حماية البيانات في اليابان في 17 ديسمبر ويستمر التحقيق. لم يتأكد سوء استخدام. حادث خادم الشحن المنفصل لا يدخل في 47,245 سجلاً.\n\nالتقنيات المتأثرة: Milbon Education iD\n\nالتسلسل الزمني:\n5 ديسمبر: حادث Education iD.\n10 ديسمبر: اكتشاف الحادث.\n11 ديسمبر: حادث مزود منفصل.\n21 ديسمبر: الإعلان.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من طلبات الدفع وتغيير بيانات الاتصال عبر القنوات الموثوقة؛ راجع صلاحيات الموردين والتحقيقات والإخطارات الرسمية.\n\nالمراجع:\nhttps://milbon.com/ja/news/detail_003254.html\nhttps://www.milbon.com/ja/news/\n\nملاحظة: اكتُشف أثناء استدراك الإفصاحات السابقة."
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://milbon.com/ja/news/detail_003254.html",
+              "https://www.milbon.com/ja/news/"
+            ],
+            "checked_at": "2026-12-24T14:57:23.137Z",
+            "reason": "Deliberate sector targeting not established; affected organizations and services are separately identified."
+          },
+          "delay_reason": "Verified during recovery after original public disclosure."
+        }
+      ]
+    },
+    {
+      "id": "news-live-tokyo-shoko-research-data-access-2026-12-21",
+      "type": "news",
+      "title": "Tokyo Shoko Research reports unauthorized viewing of corporate information",
+      "product": "Tokyo Shoko Research corporate information search",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T14:00:24.805Z",
+      "updated_at": "2026-12-24T14:00:24.805Z",
+      "display_identity": {
+        "product": "Tokyo Shoko Research corporate information search",
+        "affected_organizations": [
+          {
+            "name": "Tokyo Shoko Research",
+            "domain": "tsr-net.co.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-tokyo-shoko-research-data-access-2026-12-21",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Tokyo Shoko Research reports unauthorized viewing of corporate information",
+          "product": "Tokyo Shoko Research corporate information search",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T14:00:24.805Z",
+          "source_date": "2026-12-21",
+          "sources": [
+            "https://www.tsr-net.co.jp/release/detail/1203671_1522.html"
+          ],
+          "summary": "Tokyo Shoko Research disclosed unauthorized searches and viewing of corporate information between 10 and 13 December. Up to approximately 4.34 million companies' information may have been viewed, not a confirmed quantity of downloaded records or individuals. The fields were company name, industry, TSR code, headquarters municipality and representative name; only the last is personal information. The account was disabled, no further access by it was observed, and the regulator was notified. Investigation continues; download, misuse and confirmed financial-data exposure have not been established.",
+          "recommended_action": "Organizations should be cautious of impersonation based on business-directory information. Service operators should investigate abnormal search access, revoke unauthorized sessions and review access limits.",
+          "relevant_audience": "Corporate information service customers and operator security teams",
+          "display_identity": {
+            "product": "Tokyo Shoko Research corporate information search",
+            "affected_organizations": [
+              {
+                "name": "Tokyo Shoko Research",
+                "domain": "tsr-net.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Tokyo Shoko Research corporate information search"
+          ],
+          "timeline": [
+            "10–13 Dec: unauthorized queries and viewing.",
+            "21 Dec: official disclosure."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Tokyo Shoko Research corporate information search\n*Severity:* Not rated\n*Late:* Recovered after earlier disclosure.\n\n📅 *Timeline*\n10–13 Dec: unauthorized queries and viewing.\n21 Dec: official disclosure.\n\n🎯 *Relevant audience:* Corporate information service customers and operator security teams\n\n📝 *Summary*\nTokyo Shoko Research disclosed unauthorized searches and viewing of corporate information between 10 and 13 December. Up to approximately 4.34 million companies' information may have been viewed, not a confirmed quantity of downloaded records or individuals. The fields were company name, industry, TSR code, headquarters municipality and representative name; only the last is personal information. The account was disabled, no further access by it was observed, and the regulator was notified. Investigation continues; download, misuse and confirmed financial-data exposure have not been established.\n\n✅ *Required action*\nOrganizations should be cautious of impersonation based on business-directory information. Service operators should investigate abnormal search access, revoke unauthorized sessions and review access limits.\n\n🔗 *Sources*\nhttps://www.tsr-net.co.jp/release/detail/1203671_1522.html",
+            "website": "Title: Tokyo Shoko Research reports unauthorized viewing of corporate information\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Tokyo Shoko Research disclosed unauthorized searches and viewing of corporate information between 10 and 13 December. Up to approximately 4.34 million companies' information may have been viewed, not a confirmed quantity of downloaded records or individuals. The fields were company name, industry, TSR code, headquarters municipality and representative name; only the last is personal information. The account was disabled, no further access by it was observed, and the regulator was notified. Investigation continues; download, misuse and confirmed financial-data exposure have not been established.\n\nAffected Technologies: Tokyo Shoko Research corporate information search\n\nTimeline:\n10–13 Dec: unauthorized queries and viewing.\n21 Dec: official disclosure.\n\nMitigation and Immediate Actions:\nOrganizations should be cautious of impersonation based on business-directory information. Service operators should investigate abnormal search access, revoke unauthorized sessions and review access limits.\n\nReferences:\nhttps://www.tsr-net.co.jp/release/detail/1203671_1522.html\n\nDelay note: Recovered after earlier disclosure."
+          },
+          "translations": {
+            "ar": {
+              "title": "Tokyo Shoko Research تعلن عن استعراض غير مصرح به لبيانات شركات",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Tokyo Shoko Research corporate information search",
+              "summary": "أعلنت Tokyo Shoko Research وصولاً غير مصرح به واستعراض بيانات شركات بين 10 و13 ديسمبر. ربما شمل الاستعراض معلومات ما يصل إلى 4.34 مليون شركة تقريباً، وليس عدداً مؤكداً لسجلات محملة أو أشخاص. تشمل الحقول اسم الشركة والقطاع ورمز TSR وبلدية المقر واسم ممثل الشركة، والأخير وحده يعد بيانات شخصية. أوقف الحساب ولم يلاحظ وصول لاحق عبره وأُخطرت الهيئة الرقابية. يستمر التحقيق ولا يوجد تأكيد لتنزيل البيانات أو سوء استخدامها أو كشف بيانات مالية.",
+              "recommended_action": "احذر الانتحال المعتمد على بيانات الشركات، وعلى مشغلي الخدمة التحقيق في استعلامات غير طبيعية وإلغاء الجلسات غير المصرح بها ومراجعة قيود الوصول.",
+              "relevant_audience": "عملاء خدمة معلومات الشركات وفرق أمنها",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Tokyo Shoko Research corporate information search\n*الخطورة:* غير مصنفة\n*متأخر:* اكتُشف أثناء استدراك الإفصاحات السابقة.\n\n📅 *التسلسل الزمني*\n10–13 ديسمبر: استعلامات واستعراض غير مصرح به.\n21 ديسمبر: الإعلان الرسمي.\n\n🎯 *الجمهور المعني:* عملاء خدمة معلومات الشركات وفرق أمنها\n\n📝 *الملخص*\nأعلنت Tokyo Shoko Research وصولاً غير مصرح به واستعراض بيانات شركات بين 10 و13 ديسمبر. ربما شمل الاستعراض معلومات ما يصل إلى 4.34 مليون شركة تقريباً، وليس عدداً مؤكداً لسجلات محملة أو أشخاص. تشمل الحقول اسم الشركة والقطاع ورمز TSR وبلدية المقر واسم ممثل الشركة، والأخير وحده يعد بيانات شخصية. أوقف الحساب ولم يلاحظ وصول لاحق عبره وأُخطرت الهيئة الرقابية. يستمر التحقيق ولا يوجد تأكيد لتنزيل البيانات أو سوء استخدامها أو كشف بيانات مالية.\n\n✅ *الإجراء المطلوب*\nاحذر الانتحال المعتمد على بيانات الشركات، وعلى مشغلي الخدمة التحقيق في استعلامات غير طبيعية وإلغاء الجلسات غير المصرح بها ومراجعة قيود الوصول.\n\n🔗 *المصادر*\nhttps://www.tsr-net.co.jp/release/detail/1203671_1522.html",
+                "website": "العنوان: Tokyo Shoko Research تعلن عن استعراض غير مصرح به لبيانات شركات\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت Tokyo Shoko Research وصولاً غير مصرح به واستعراض بيانات شركات بين 10 و13 ديسمبر. ربما شمل الاستعراض معلومات ما يصل إلى 4.34 مليون شركة تقريباً، وليس عدداً مؤكداً لسجلات محملة أو أشخاص. تشمل الحقول اسم الشركة والقطاع ورمز TSR وبلدية المقر واسم ممثل الشركة، والأخير وحده يعد بيانات شخصية. أوقف الحساب ولم يلاحظ وصول لاحق عبره وأُخطرت الهيئة الرقابية. يستمر التحقيق ولا يوجد تأكيد لتنزيل البيانات أو سوء استخدامها أو كشف بيانات مالية.\n\nالتقنيات المتأثرة: Tokyo Shoko Research corporate information search\n\nالتسلسل الزمني:\n10–13 ديسمبر: استعلامات واستعراض غير مصرح به.\n21 ديسمبر: الإعلان الرسمي.\n\nإجراءات التخفيف والإجراءات الفورية:\nاحذر الانتحال المعتمد على بيانات الشركات، وعلى مشغلي الخدمة التحقيق في استعلامات غير طبيعية وإلغاء الجلسات غير المصرح بها ومراجعة قيود الوصول.\n\nالمراجع:\nhttps://www.tsr-net.co.jp/release/detail/1203671_1522.html\n\nملاحظة: اكتُشف أثناء استدراك الإفصاحات السابقة."
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.tsr-net.co.jp/release/detail/1203671_1522.html"
+            ],
+            "checked_at": "2026-12-24T14:57:23.137Z",
+            "reason": "Deliberate sector targeting not established; affected organizations and services are separately identified."
+          },
+          "delay_reason": "Verified during recovery after original public disclosure."
+        }
+      ]
+    },
+    {
+      "id": "news-live-ipsos-ba-irish-government-research-2026-12-23",
+      "type": "news",
+      "title": "Irish government research contractor reports unauthorized copying of survey records",
+      "product": "Ipsos Behaviour & Attitudes research systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T14:00:24.805Z",
+      "updated_at": "2026-12-24T14:00:24.805Z",
+      "display_identity": {
+        "product": "Ipsos Behaviour & Attitudes research systems",
+        "affected_organizations": [
+          {
+            "name": "Ipsos Behaviour & Attitudes"
+          },
+          {
+            "name": "Department of Enterprise, Tourism and Employment",
+            "domain": "enterprise.gov.ie"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-ipsos-ba-irish-government-research-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Irish government research contractor reports unauthorized copying of survey records",
+          "product": "Ipsos Behaviour & Attitudes research systems",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T14:00:24.805Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://enterprise.gov.ie/en/publications/publication-files/data-protection-notice-cybersecurity-incident-at-ipsos-b-a.pdf#page=1"
+          ],
+          "summary": "Ireland's Department of Enterprise, Tourism and Employment reported on 23 December that contractor Ipsos Behaviour & Attitudes suffered unauthorized access and copying of files from the statutory remote-working consultation and surveys. Approximately 10,230 respondent records were involved, potentially including contact information, consultation responses and identifying survey comments; duplicate records mean the number of people affected is unknown. The incident was contained 11 November and reported to the Department 21 December. It did not occur in the Department's systems. The data protection regulator was informed and external forensic investigation continues.",
+          "recommended_action": "Participants should verify unexpected messages claiming to be from the Department or Ipsos before sharing information. Contracting organizations should verify the affected records and monitor supplier remediation.",
+          "relevant_audience": "Research participants; public-sector research and data protection teams",
+          "display_identity": {
+            "product": "Ipsos Behaviour & Attitudes research systems",
+            "affected_organizations": [
+              {
+                "name": "Ipsos Behaviour & Attitudes"
+              },
+              {
+                "name": "Department of Enterprise, Tourism and Employment",
+                "domain": "enterprise.gov.ie"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Ipsos Behaviour & Attitudes research systems"
+          ],
+          "timeline": [
+            "11 Nov: contained.",
+            "21 Dec: Department notified.",
+            "23 Dec: official notice."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Ipsos Behaviour & Attitudes research systems\n*Severity:* Not rated\n\n📅 *Timeline*\n11 Nov: contained.\n21 Dec: Department notified.\n23 Dec: official notice.\n\n🎯 *Relevant audience:* Research participants; public-sector research and data protection teams\n\n📝 *Summary*\nIreland's Department of Enterprise, Tourism and Employment reported on 23 December that contractor Ipsos Behaviour & Attitudes suffered unauthorized access and copying of files from the statutory remote-working consultation and surveys. Approximately 10,230 respondent records were involved, potentially including contact information, consultation responses and identifying survey comments; duplicate records mean the number of people affected is unknown. The incident was contained 11 November and reported to the Department 21 December. It did not occur in the Department's systems. The data protection regulator was informed and external forensic investigation continues.\n\n✅ *Required action*\nParticipants should verify unexpected messages claiming to be from the Department or Ipsos before sharing information. Contracting organizations should verify the affected records and monitor supplier remediation.\n\n🔗 *Sources*\nhttps://enterprise.gov.ie/en/publications/publication-files/data-protection-notice-cybersecurity-incident-at-ipsos-b-a.pdf#page=1",
+            "website": "Title: Irish government research contractor reports unauthorized copying of survey records\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Ireland's Department of Enterprise, Tourism and Employment reported on 23 December that contractor Ipsos Behaviour & Attitudes suffered unauthorized access and copying of files from the statutory remote-working consultation and surveys. Approximately 10,230 respondent records were involved, potentially including contact information, consultation responses and identifying survey comments; duplicate records mean the number of people affected is unknown. The incident was contained 11 November and reported to the Department 21 December. It did not occur in the Department's systems. The data protection regulator was informed and external forensic investigation continues.\n\nAffected Technologies: Ipsos Behaviour & Attitudes research systems\n\nTimeline:\n11 Nov: contained.\n21 Dec: Department notified.\n23 Dec: official notice.\n\nMitigation and Immediate Actions:\nParticipants should verify unexpected messages claiming to be from the Department or Ipsos before sharing information. Contracting organizations should verify the affected records and monitor supplier remediation.\n\nReferences:\nhttps://enterprise.gov.ie/en/publications/publication-files/data-protection-notice-cybersecurity-incident-at-ipsos-b-a.pdf#page=1"
+          },
+          "translations": {
+            "ar": {
+              "title": "إخطار حكومي أيرلندي عن نسخ غير مصرح به لسجلات أبحاث Ipsos",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Ipsos Behaviour & Attitudes research systems",
+              "summary": "أعلنت وزارة المؤسسات والسياحة والتوظيف الأيرلندية في 23 ديسمبر أن مزود الأبحاث Ipsos Behaviour & Attitudes تعرض لوصول ونسخ غير مصرح به لملفات استشارات واستبيانات العمل عن بعد. شمل الحادث نحو 10,230 سجل استجابة، وقد تتضمن بيانات اتصال وإجابات وتعليقات تعريفية. قد تكون سجلات مكررة، وعدد الأشخاص غير معلوم. احتوي الحادث في 11 نوفمبر وأُخطرت الوزارة في 21 ديسمبر. وقع داخل أنظمة المزود لا الوزارة. أُخطرت هيئة حماية البيانات ويستمر التحقيق الجنائي الرقمي.",
+              "recommended_action": "تحقق من الرسائل غير المتوقعة قبل مشاركة المعلومات، وعلى الجهات المتعاقدة التحقق من نطاق البيانات ومتابعة معالجة المزود.",
+              "relevant_audience": "المشاركون في الأبحاث وفرق حماية البيانات في القطاع العام",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Ipsos Behaviour & Attitudes research systems\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n11 نوفمبر: احتواء الحادث.\n21 ديسمبر: إخطار الوزارة.\n23 ديسمبر: الإعلان الرسمي.\n\n🎯 *الجمهور المعني:* المشاركون في الأبحاث وفرق حماية البيانات في القطاع العام\n\n📝 *الملخص*\nأعلنت وزارة المؤسسات والسياحة والتوظيف الأيرلندية في 23 ديسمبر أن مزود الأبحاث Ipsos Behaviour & Attitudes تعرض لوصول ونسخ غير مصرح به لملفات استشارات واستبيانات العمل عن بعد. شمل الحادث نحو 10,230 سجل استجابة، وقد تتضمن بيانات اتصال وإجابات وتعليقات تعريفية. قد تكون سجلات مكررة، وعدد الأشخاص غير معلوم. احتوي الحادث في 11 نوفمبر وأُخطرت الوزارة في 21 ديسمبر. وقع داخل أنظمة المزود لا الوزارة. أُخطرت هيئة حماية البيانات ويستمر التحقيق الجنائي الرقمي.\n\n✅ *الإجراء المطلوب*\nتحقق من الرسائل غير المتوقعة قبل مشاركة المعلومات، وعلى الجهات المتعاقدة التحقق من نطاق البيانات ومتابعة معالجة المزود.\n\n🔗 *المصادر*\nhttps://enterprise.gov.ie/en/publications/publication-files/data-protection-notice-cybersecurity-incident-at-ipsos-b-a.pdf#page=1",
+                "website": "العنوان: إخطار حكومي أيرلندي عن نسخ غير مصرح به لسجلات أبحاث Ipsos\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت وزارة المؤسسات والسياحة والتوظيف الأيرلندية في 23 ديسمبر أن مزود الأبحاث Ipsos Behaviour & Attitudes تعرض لوصول ونسخ غير مصرح به لملفات استشارات واستبيانات العمل عن بعد. شمل الحادث نحو 10,230 سجل استجابة، وقد تتضمن بيانات اتصال وإجابات وتعليقات تعريفية. قد تكون سجلات مكررة، وعدد الأشخاص غير معلوم. احتوي الحادث في 11 نوفمبر وأُخطرت الوزارة في 21 ديسمبر. وقع داخل أنظمة المزود لا الوزارة. أُخطرت هيئة حماية البيانات ويستمر التحقيق الجنائي الرقمي.\n\nالتقنيات المتأثرة: Ipsos Behaviour & Attitudes research systems\n\nالتسلسل الزمني:\n11 نوفمبر: احتواء الحادث.\n21 ديسمبر: إخطار الوزارة.\n23 ديسمبر: الإعلان الرسمي.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الرسائل غير المتوقعة قبل مشاركة المعلومات، وعلى الجهات المتعاقدة التحقق من نطاق البيانات ومتابعة معالجة المزود.\n\nالمراجع:\nhttps://enterprise.gov.ie/en/publications/publication-files/data-protection-notice-cybersecurity-incident-at-ipsos-b-a.pdf#page=1"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://enterprise.gov.ie/en/publications/publication-files/data-protection-notice-cybersecurity-incident-at-ipsos-b-a.pdf#page=1"
+            ],
+            "checked_at": "2026-12-24T14:57:23.137Z",
+            "reason": "Deliberate sector targeting not established; affected organizations and services are separately identified."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-united-arrows-online-store-breach-2026-12-22",
+      "type": "news",
+      "title": "United Arrows confirms data theft affecting approximately 5.42 million people",
+      "product": "United Arrows online-store systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T14:00:24.805Z",
+      "updated_at": "2026-12-24T14:00:24.805Z",
+      "display_identity": {
+        "product": "United Arrows online-store systems",
+        "affected_organizations": [
+          {
+            "name": "United Arrows",
+            "domain": "united-arrows.co.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-united-arrows-5420000-data-2026-12-22",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "United Arrows confirms data theft affecting approximately 5.42 million people",
+          "product": "United Arrows online-store systems",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T14:00:24.805Z",
+          "source_date": "2026-12-22",
+          "sources": [
+            "https://www.united-arrows.co.jp/news/16762/"
+          ],
+          "summary": "United Arrows confirmed theft from external online-store management and analytics systems on 5–6 December. Its 22 December update gives three non-overlapping groups: about 1.31 million management-only, 2.75 million analytics-only and 1.36 million both (about 5.42 million combined, calculated from rounded figures). Data varied by customer and included contact/member data, hashed passwords, purchase and browser activity and partial payment-card details; full card numbers and security codes were excluded. The store and app remain operational; access was blocked, credentials invalidated and customer and regulator notifications are underway. No misuse has been confirmed.",
+          "recommended_action": "Affected customers should follow the issuer's notice, change reused passwords and verify unusual messages or charges directly. Online-store operators should review supplier access, account security and monitoring.",
+          "relevant_audience": "United Arrows customers and online-store operators",
+          "display_identity": {
+            "product": "United Arrows online-store systems",
+            "affected_organizations": [
+              {
+                "name": "United Arrows",
+                "domain": "united-arrows.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "United Arrows online-store systems"
+          ],
+          "timeline": [
+            "5–6 Dec: unauthorized access and theft.",
+            "7 Dec: initial disclosure.",
+            "22 Dec: confirmed scope."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* United Arrows online-store systems\n*Severity:* Not rated\n*Late:* Recovered after earlier disclosure.\n\n📅 *Timeline*\n5–6 Dec: unauthorized access and theft.\n7 Dec: initial disclosure.\n22 Dec: confirmed scope.\n\n🎯 *Relevant audience:* United Arrows customers and online-store operators\n\n📝 *Summary*\nUnited Arrows confirmed theft from external online-store management and analytics systems on 5–6 December. Its 22 December update gives three non-overlapping groups: about 1.31 million management-only, 2.75 million analytics-only and 1.36 million both (about 5.42 million combined, calculated from rounded figures). Data varied by customer and included contact/member data, hashed passwords, purchase and browser activity and partial payment-card details; full card numbers and security codes were excluded. The store and app remain operational; access was blocked, credentials invalidated and customer and regulator notifications are underway. No misuse has been confirmed.\n\n✅ *Required action*\nAffected customers should follow the issuer's notice, change reused passwords and verify unusual messages or charges directly. Online-store operators should review supplier access, account security and monitoring.\n\n🔗 *Sources*\nhttps://www.united-arrows.co.jp/news/16762/",
+            "website": "Title: United Arrows confirms data theft affecting approximately 5.42 million people\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: United Arrows confirmed theft from external online-store management and analytics systems on 5–6 December. Its 22 December update gives three non-overlapping groups: about 1.31 million management-only, 2.75 million analytics-only and 1.36 million both (about 5.42 million combined, calculated from rounded figures). Data varied by customer and included contact/member data, hashed passwords, purchase and browser activity and partial payment-card details; full card numbers and security codes were excluded. The store and app remain operational; access was blocked, credentials invalidated and customer and regulator notifications are underway. No misuse has been confirmed.\n\nAffected Technologies: United Arrows online-store systems\n\nTimeline:\n5–6 Dec: unauthorized access and theft.\n7 Dec: initial disclosure.\n22 Dec: confirmed scope.\n\nMitigation and Immediate Actions:\nAffected customers should follow the issuer's notice, change reused passwords and verify unusual messages or charges directly. Online-store operators should review supplier access, account security and monitoring.\n\nReferences:\nhttps://www.united-arrows.co.jp/news/16762/\n\nDelay note: Recovered after earlier disclosure."
+          },
+          "translations": {
+            "ar": {
+              "title": "United Arrows تؤكد سرقة بيانات نحو 5.42 مليون شخص",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "United Arrows online-store systems",
+              "summary": "أكدت United Arrows سرقة بيانات من أنظمة خارجية لإدارة وتحليل متجرها الإلكتروني في 5 و6 ديسمبر. حدد تحديث 22 ديسمبر ثلاث مجموعات غير متداخلة: نحو 1.31 مليون لنظام الإدارة، و2.75 مليون للتحليلات، و1.36 مليون لكليهما؛ المجموع التقريبي 5.42 مليون بناء على الأرقام المقربة. اختلفت البيانات بين العملاء وشملت معلومات الاتصال والعضوية وكلمات مرور مجزأة وسجل الشراء والتصفح وبيانات جزئية للبطاقات، دون الأرقام الكاملة أو رموز الأمان. المتجر والتطبيق يعملان، وعُطّل الوصول وأُبطلت بيانات الاعتماد وبدأ الإخطار. لم يتأكد سوء استخدام.",
+              "recommended_action": "اتبع إخطار الشركة، وغيّر كلمات المرور المعاد استخدامها، وتحقق من الرسائل والمعاملات المشبوهة عبر القنوات الرسمية. راجع صلاحيات المزود وأمن الحسابات والمراقبة.",
+              "relevant_audience": "عملاء United Arrows ومشغلو المتاجر الإلكترونية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* United Arrows online-store systems\n*الخطورة:* غير مصنفة\n*متأخر:* اكتُشف أثناء استدراك الإفصاحات السابقة.\n\n📅 *التسلسل الزمني*\n5–6 ديسمبر: وصول غير مصرح به وسرقة.\n7 ديسمبر: الإعلان الأول.\n22 ديسمبر: تأكيد النطاق.\n\n🎯 *الجمهور المعني:* عملاء United Arrows ومشغلو المتاجر الإلكترونية\n\n📝 *الملخص*\nأكدت United Arrows سرقة بيانات من أنظمة خارجية لإدارة وتحليل متجرها الإلكتروني في 5 و6 ديسمبر. حدد تحديث 22 ديسمبر ثلاث مجموعات غير متداخلة: نحو 1.31 مليون لنظام الإدارة، و2.75 مليون للتحليلات، و1.36 مليون لكليهما؛ المجموع التقريبي 5.42 مليون بناء على الأرقام المقربة. اختلفت البيانات بين العملاء وشملت معلومات الاتصال والعضوية وكلمات مرور مجزأة وسجل الشراء والتصفح وبيانات جزئية للبطاقات، دون الأرقام الكاملة أو رموز الأمان. المتجر والتطبيق يعملان، وعُطّل الوصول وأُبطلت بيانات الاعتماد وبدأ الإخطار. لم يتأكد سوء استخدام.\n\n✅ *الإجراء المطلوب*\nاتبع إخطار الشركة، وغيّر كلمات المرور المعاد استخدامها، وتحقق من الرسائل والمعاملات المشبوهة عبر القنوات الرسمية. راجع صلاحيات المزود وأمن الحسابات والمراقبة.\n\n🔗 *المصادر*\nhttps://www.united-arrows.co.jp/news/16762/",
+                "website": "العنوان: United Arrows تؤكد سرقة بيانات نحو 5.42 مليون شخص\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت United Arrows سرقة بيانات من أنظمة خارجية لإدارة وتحليل متجرها الإلكتروني في 5 و6 ديسمبر. حدد تحديث 22 ديسمبر ثلاث مجموعات غير متداخلة: نحو 1.31 مليون لنظام الإدارة، و2.75 مليون للتحليلات، و1.36 مليون لكليهما؛ المجموع التقريبي 5.42 مليون بناء على الأرقام المقربة. اختلفت البيانات بين العملاء وشملت معلومات الاتصال والعضوية وكلمات مرور مجزأة وسجل الشراء والتصفح وبيانات جزئية للبطاقات، دون الأرقام الكاملة أو رموز الأمان. المتجر والتطبيق يعملان، وعُطّل الوصول وأُبطلت بيانات الاعتماد وبدأ الإخطار. لم يتأكد سوء استخدام.\n\nالتقنيات المتأثرة: United Arrows online-store systems\n\nالتسلسل الزمني:\n5–6 ديسمبر: وصول غير مصرح به وسرقة.\n7 ديسمبر: الإعلان الأول.\n22 ديسمبر: تأكيد النطاق.\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع إخطار الشركة، وغيّر كلمات المرور المعاد استخدامها، وتحقق من الرسائل والمعاملات المشبوهة عبر القنوات الرسمية. راجع صلاحيات المزود وأمن الحسابات والمراقبة.\n\nالمراجع:\nhttps://www.united-arrows.co.jp/news/16762/\n\nملاحظة: اكتُشف أثناء استدراك الإفصاحات السابقة."
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.united-arrows.co.jp/news/16762/"
+            ],
+            "checked_at": "2026-12-24T14:57:23.137Z",
+            "reason": "Deliberate sector targeting not established; affected organizations and services are separately identified."
+          },
+          "delay_reason": "Verified during recovery after original public disclosure."
+        }
+      ]
+    },
     {
       "id": "news-live-tokyo-gas-miletos-stream-2026-12-23",
       "type": "news",
@@ -3135,12 +3558,12 @@
     {
       "id": "news-live-quickfetch-website-supply-chain-2026-12-22",
       "type": "news",
-      "title": "QuickFetch compromises third-party website scripts used by DigiCert and Barnes & Noble",
+      "title": "QuickFetch-related ArrowPOS supply-chain skimmer exposes roughly 290 ordering pages",
       "product": "DigiCert shopping cart and Barnes & Noble website scripts",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-23T18:58:14.553Z",
-      "updated_at": "2026-12-23T18:58:14.553Z",
+      "updated_at": "2026-12-24T14:57:23.137Z",
       "display_identity": {
         "product": "DigiCert shopping cart and Barnes & Noble website scripts",
         "affected_organizations": [
@@ -3151,6 +3574,9 @@
           {
             "name": "Barnes & Noble",
             "domain": "barnesandnoble.com"
+          },
+          {
+            "name": "ArrowPOS"
           }
         ]
       },
@@ -3228,6 +3654,72 @@
             ],
             "checked_at": "2026-12-23T18:58:38.364Z"
           }
+        },
+        {
+          "id": "evt-live-quickfetch-arrowpos-2026-12-20",
+          "type": "Supply-chain",
+          "title": "QuickFetch-related ArrowPOS supply-chain skimmer exposes roughly 290 ordering pages",
+          "product": "ArrowPOS online ordering / QuickFetch",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T14:57:23.137Z",
+          "source_date": "2026-12-20",
+          "sources": [
+            "https://www.reflectiz.com/blog/arrowpos-supply-chain-skimmer/"
+          ],
+          "summary": "Reflectiz reported a compromised shared ArrowPOS ordering script affecting roughly 290 restaurant ordering pages, including Rosati's Pizza and Snappy Tomato. Infection was observed on 7 December, removed on 11 December, reinjected on 16 December and still present on 20 December. The researcher relates it to QuickFetch/UserWay based on matching artifacts and infrastructure. The number of customers or cards actually stolen is unknown, and the initial access method and current remediation status are unverified. This expands the reported campaign scope beyond DigiCert and Barnes & Noble.",
+          "recommended_action": "Ordering-site operators should verify checkout script integrity and ask ArrowPOS to confirm containment and revoke compromised access. Coordinate with the payment processor, investigate affected checkout activity and monitor for unauthorized script changes. Customers should review card activity and contact their issuer if they see unexpected charges.",
+          "relevant_audience": "ArrowPOS restaurant ordering operators, payment security teams and customers",
+          "display_identity": {
+            "product": "ArrowPOS online ordering / QuickFetch",
+            "affected_organizations": [
+              {
+                "name": "ArrowPOS"
+              },
+              {
+                "name": "Reflectiz",
+                "domain": "reflectiz.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "ArrowPOS online ordering / QuickFetch"
+          ],
+          "timeline": [
+            "7 Dec: first observed infection.",
+            "11 Dec: clean build.",
+            "16 Dec: reinjection.",
+            "20 Dec: Reflectiz report; still present then."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Supply-chain\n\n*Product:* ArrowPOS online ordering / QuickFetch\n*Severity:* Not rated\n*Late:* Recovered after earlier disclosure.\n\n📅 *Timeline*\n7 Dec: first observed infection.\n11 Dec: clean build.\n16 Dec: reinjection.\n20 Dec: Reflectiz report; still present then.\n\n🎯 *Relevant audience:* ArrowPOS restaurant ordering operators, payment security teams and customers\n\n📝 *Summary*\nReflectiz reported a compromised shared ArrowPOS ordering script affecting roughly 290 restaurant ordering pages, including Rosati's Pizza and Snappy Tomato. Infection was observed on 7 December, removed on 11 December, reinjected on 16 December and still present on 20 December. The researcher relates it to QuickFetch/UserWay based on matching artifacts and infrastructure. The number of customers or cards actually stolen is unknown, and the initial access method and current remediation status are unverified. This expands the reported campaign scope beyond DigiCert and Barnes & Noble.\n\n✅ *Required action*\nOrdering-site operators should verify checkout script integrity and ask ArrowPOS to confirm containment and revoke compromised access. Coordinate with the payment processor, investigate affected checkout activity and monitor for unauthorized script changes. Customers should review card activity and contact their issuer if they see unexpected charges.\n\n🔗 *Sources*\nhttps://www.reflectiz.com/blog/arrowpos-supply-chain-skimmer/",
+            "website": "Title: QuickFetch-related ArrowPOS supply-chain skimmer exposes roughly 290 ordering pages\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Supply-chain\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Reflectiz reported a compromised shared ArrowPOS ordering script affecting roughly 290 restaurant ordering pages, including Rosati's Pizza and Snappy Tomato. Infection was observed on 7 December, removed on 11 December, reinjected on 16 December and still present on 20 December. The researcher relates it to QuickFetch/UserWay based on matching artifacts and infrastructure. The number of customers or cards actually stolen is unknown, and the initial access method and current remediation status are unverified. This expands the reported campaign scope beyond DigiCert and Barnes & Noble.\n\nAffected Technologies: ArrowPOS online ordering / QuickFetch\n\nTimeline:\n7 Dec: first observed infection.\n11 Dec: clean build.\n16 Dec: reinjection.\n20 Dec: Reflectiz report; still present then.\n\nMitigation and Immediate Actions:\nOrdering-site operators should verify checkout script integrity and ask ArrowPOS to confirm containment and revoke compromised access. Coordinate with the payment processor, investigate affected checkout activity and monitor for unauthorized script changes. Customers should review card activity and contact their issuer if they see unexpected charges.\n\nReferences:\nhttps://www.reflectiz.com/blog/arrowpos-supply-chain-skimmer/\n\nDelay note: Recovered after earlier disclosure."
+          },
+          "translations": {
+            "ar": {
+              "title": "حملة QuickFetch المرتبطة بـ ArrowPOS تكشف نحو 290 صفحة طلب",
+              "type": "اختراق سلسلة التوريد",
+              "product": "ArrowPOS online ordering / QuickFetch",
+              "summary": "أفادت Reflectiz باختراق ملف برمجي مشترك في ArrowPOS يؤثر في نحو 290 صفحة طلب مطاعم، منها Rosati's Pizza وSnappy Tomato. لوحظت الإصابة في 7 ديسمبر، وأزيلت في 11 ديسمبر، وأعيدت في 16 ديسمبر وظلت موجودة في 20 ديسمبر. ربط الباحث العملية بحملة QuickFetch وUserWay استناداً إلى تطابق المكونات والبنية التحتية. عدد العملاء أو البطاقات المسروقة فعلياً غير معلوم، وطريقة الوصول الأولي وحالة المعالجة الحالية غير مؤكدتين. يوسع هذا نطاق الحملة إلى ما يتجاوز DigiCert وBarnes & Noble.",
+              "recommended_action": "تحقق من سلامة برمجيات الدفع واطلب من ArrowPOS إثبات الاحتواء وإلغاء الوصول المخترق. نسق مع معالج المدفوعات وراجع النشاط المتأثر وراقب التعديلات غير المصرح بها. على العملاء مراجعة المعاملات وإبلاغ الجهة المصدرة عند ظهور رسوم غير معروفة.",
+              "relevant_audience": "مشغلو مطاعم ArrowPOS وفرق أمن الدفع والعملاء",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* اختراق سلسلة التوريد\n\n*المنتج:* ArrowPOS online ordering / QuickFetch\n*الخطورة:* غير مصنفة\n*متأخر:* اكتُشف أثناء استدراك الإفصاحات السابقة.\n\n📅 *التسلسل الزمني*\n7 ديسمبر: رصد الإصابة.\n11 ديسمبر: إصدار نظيف.\n16 ديسمبر: إعادة الإصابة.\n20 ديسمبر: تقرير Reflectiz واستمرار الإصابة آنذاك.\n\n🎯 *الجمهور المعني:* مشغلو مطاعم ArrowPOS وفرق أمن الدفع والعملاء\n\n📝 *الملخص*\nأفادت Reflectiz باختراق ملف برمجي مشترك في ArrowPOS يؤثر في نحو 290 صفحة طلب مطاعم، منها Rosati's Pizza وSnappy Tomato. لوحظت الإصابة في 7 ديسمبر، وأزيلت في 11 ديسمبر، وأعيدت في 16 ديسمبر وظلت موجودة في 20 ديسمبر. ربط الباحث العملية بحملة QuickFetch وUserWay استناداً إلى تطابق المكونات والبنية التحتية. عدد العملاء أو البطاقات المسروقة فعلياً غير معلوم، وطريقة الوصول الأولي وحالة المعالجة الحالية غير مؤكدتين. يوسع هذا نطاق الحملة إلى ما يتجاوز DigiCert وBarnes & Noble.\n\n✅ *الإجراء المطلوب*\nتحقق من سلامة برمجيات الدفع واطلب من ArrowPOS إثبات الاحتواء وإلغاء الوصول المخترق. نسق مع معالج المدفوعات وراجع النشاط المتأثر وراقب التعديلات غير المصرح بها. على العملاء مراجعة المعاملات وإبلاغ الجهة المصدرة عند ظهور رسوم غير معروفة.\n\n🔗 *المصادر*\nhttps://www.reflectiz.com/blog/arrowpos-supply-chain-skimmer/",
+                "website": "العنوان: حملة QuickFetch المرتبطة بـ ArrowPOS تكشف نحو 290 صفحة طلب\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: اختراق سلسلة التوريد\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت Reflectiz باختراق ملف برمجي مشترك في ArrowPOS يؤثر في نحو 290 صفحة طلب مطاعم، منها Rosati's Pizza وSnappy Tomato. لوحظت الإصابة في 7 ديسمبر، وأزيلت في 11 ديسمبر، وأعيدت في 16 ديسمبر وظلت موجودة في 20 ديسمبر. ربط الباحث العملية بحملة QuickFetch وUserWay استناداً إلى تطابق المكونات والبنية التحتية. عدد العملاء أو البطاقات المسروقة فعلياً غير معلوم، وطريقة الوصول الأولي وحالة المعالجة الحالية غير مؤكدتين. يوسع هذا نطاق الحملة إلى ما يتجاوز DigiCert وBarnes & Noble.\n\nالتقنيات المتأثرة: ArrowPOS online ordering / QuickFetch\n\nالتسلسل الزمني:\n7 ديسمبر: رصد الإصابة.\n11 ديسمبر: إصدار نظيف.\n16 ديسمبر: إعادة الإصابة.\n20 ديسمبر: تقرير Reflectiz واستمرار الإصابة آنذاك.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من سلامة برمجيات الدفع واطلب من ArrowPOS إثبات الاحتواء وإلغاء الوصول المخترق. نسق مع معالج المدفوعات وراجع النشاط المتأثر وراقب التعديلات غير المصرح بها. على العملاء مراجعة المعاملات وإبلاغ الجهة المصدرة عند ظهور رسوم غير معروفة.\n\nالمراجع:\nhttps://www.reflectiz.com/blog/arrowpos-supply-chain-skimmer/\n\nملاحظة: اكتُشف أثناء استدراك الإفصاحات السابقة."
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.reflectiz.com/blog/arrowpos-supply-chain-skimmer/"
+            ],
+            "checked_at": "2026-12-24T14:57:23.137Z",
+            "reason": "Deliberate sector targeting not established; affected organizations and services are separately identified."
+          },
+          "delay_reason": "Verified during recovery after original public disclosure."
         }
       ]
     },
@@ -54955,12 +55447,12 @@
     {
       "id": "news-10t6kgj",
       "type": "news",
-      "title": "Thinca (Kaikura provider, Japan) — Supplier Data Breach",
+      "title": "Thinca final report confirms 5,310 leaked records and root cause",
       "product": "Thinca (Kaikura provider, Japan)",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-28T06:49:31.941Z",
-      "updated_at": "2026-11-28T06:49:31.941Z",
+      "updated_at": "2026-12-24T14:00:24.805Z",
       "events": [
         {
           "id": "evt-2026-11-28-1yg2a2p",
@@ -54973,8 +55465,77 @@
           "summary": "Thinca confirmed theft of 5,286 records, including 4,777 containing personal information. The records included customer and partner billing contacts and employee names. Thinca says the stolen data did not include user IDs, passwords, card or bank details. It found no evidence that the Kaikura service or call recordings were accessed; the service remained operational.",
           "recommended_action": "1. Treat unexpected messages claiming to be from Thinca or its partners as suspicious. Do not open links or attachments or share authentication codes. Verify through the contact in Thinca’s official notice.",
           "product": "Thinca (Kaikura provider, Japan)"
+        },
+        {
+          "id": "evt-live-thinca-final-breach-report-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Thinca final report confirms 5,310 leaked records and root cause",
+          "product": "Thinca (Kaikura provider, Japan)",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T14:00:24.805Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://www.thinca.co.jp/news/20261223-2/"
+          ],
+          "summary": "Thinca's final report on 23 December confirms 5,310 leaked records, including 4,785 personal-information records and 525 nonpersonal records. This is 24 more than the initial 5,286, based on reconciliation rather than a new breach. Investigation attributed unauthorized administrator access to a vulnerability in an internal web application, without disclosing the CVE or specific technique. The server was retired, credentials renewed and security monitoring strengthened. No new intrusion or misuse was identified. Kaikura and its call recordings were confirmed unaffected; sensitive personal data, account passwords and card/bank details were excluded.",
+          "recommended_action": "Affected customers and partners should verify suspicious contact through official channels. Review supplier remediation and alert on impersonation; continue monitoring for unauthorized access.",
+          "relevant_audience": "Thinca customers, partners and supplier security teams",
+          "display_identity": {
+            "product": "Thinca (Kaikura provider, Japan)",
+            "affected_organizations": [
+              {
+                "name": "Thinca",
+                "domain": "thinca.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Thinca (Kaikura provider, Japan)"
+          ],
+          "timeline": [
+            "26 Nov: initial report, 5,286 records.",
+            "23 Dec: final 5,310 and cause; investigation complete."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Thinca (Kaikura provider, Japan)\n*Severity:* Not rated\n\n📅 *Timeline*\n26 Nov: initial report, 5,286 records.\n23 Dec: final 5,310 and cause; investigation complete.\n\n🎯 *Relevant audience:* Thinca customers, partners and supplier security teams\n\n📝 *Summary*\nThinca's final report on 23 December confirms 5,310 leaked records, including 4,785 personal-information records and 525 nonpersonal records. This is 24 more than the initial 5,286, based on reconciliation rather than a new breach. Investigation attributed unauthorized administrator access to a vulnerability in an internal web application, without disclosing the CVE or specific technique. The server was retired, credentials renewed and security monitoring strengthened. No new intrusion or misuse was identified. Kaikura and its call recordings were confirmed unaffected; sensitive personal data, account passwords and card/bank details were excluded.\n\n✅ *Required action*\nAffected customers and partners should verify suspicious contact through official channels. Review supplier remediation and alert on impersonation; continue monitoring for unauthorized access.\n\n🔗 *Sources*\nhttps://www.thinca.co.jp/news/20261223-2/",
+            "website": "Title: Thinca final report confirms 5,310 leaked records and root cause\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Thinca's final report on 23 December confirms 5,310 leaked records, including 4,785 personal-information records and 525 nonpersonal records. This is 24 more than the initial 5,286, based on reconciliation rather than a new breach. Investigation attributed unauthorized administrator access to a vulnerability in an internal web application, without disclosing the CVE or specific technique. The server was retired, credentials renewed and security monitoring strengthened. No new intrusion or misuse was identified. Kaikura and its call recordings were confirmed unaffected; sensitive personal data, account passwords and card/bank details were excluded.\n\nAffected Technologies: Thinca (Kaikura provider, Japan)\n\nTimeline:\n26 Nov: initial report, 5,286 records.\n23 Dec: final 5,310 and cause; investigation complete.\n\nMitigation and Immediate Actions:\nAffected customers and partners should verify suspicious contact through official channels. Review supplier remediation and alert on impersonation; continue monitoring for unauthorized access.\n\nReferences:\nhttps://www.thinca.co.jp/news/20261223-2/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Thinca تؤكد في التقرير النهائي تسرب 5,310 سجلات وتوضح السبب",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Thinca (Kaikura provider, Japan)",
+              "summary": "أكدت Thinca في تقريرها النهائي في 23 ديسمبر تسرب 5,310 سجلات، منها 4,785 تتضمن بيانات شخصية و525 غير شخصية. الزيادة البالغة 24 عن الرقم الأولي 5,286 نتيجة التحقق وليست اختراقاً جديداً. عزا التحقيق الوصول غير المصرح به بصلاحيات مسؤول إلى ثغرة في تطبيق ويب داخلي، دون نشر تفاصيل تقنية أو رقم CVE. أُوقف الخادم وجُددت بيانات الاعتماد وعُززت المراقبة. لم يتأكد اختراق جديد أو سوء استخدام. تأكد عدم تأثر Kaikura وتسجيلات المكالمات، ولم تشمل البيانات معلومات شخصية حساسة أو كلمات مرور أو بيانات البطاقات والحسابات البنكية.",
+              "recommended_action": "تحقق من الاتصالات المشبوهة عبر القنوات الرسمية، وراجع معالجة المزود وراقب محاولات الانتحال والوصول غير المصرح به.",
+              "relevant_audience": "عملاء Thinca وشركاؤها وفرق أمن الموردين",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Thinca (Kaikura provider, Japan)\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26 نوفمبر: الإعلان الأول و5,286 سجلاً.\n23 ديسمبر: التقرير النهائي و5,310 سجلات والسبب.\n\n🎯 *الجمهور المعني:* عملاء Thinca وشركاؤها وفرق أمن الموردين\n\n📝 *الملخص*\nأكدت Thinca في تقريرها النهائي في 23 ديسمبر تسرب 5,310 سجلات، منها 4,785 تتضمن بيانات شخصية و525 غير شخصية. الزيادة البالغة 24 عن الرقم الأولي 5,286 نتيجة التحقق وليست اختراقاً جديداً. عزا التحقيق الوصول غير المصرح به بصلاحيات مسؤول إلى ثغرة في تطبيق ويب داخلي، دون نشر تفاصيل تقنية أو رقم CVE. أُوقف الخادم وجُددت بيانات الاعتماد وعُززت المراقبة. لم يتأكد اختراق جديد أو سوء استخدام. تأكد عدم تأثر Kaikura وتسجيلات المكالمات، ولم تشمل البيانات معلومات شخصية حساسة أو كلمات مرور أو بيانات البطاقات والحسابات البنكية.\n\n✅ *الإجراء المطلوب*\nتحقق من الاتصالات المشبوهة عبر القنوات الرسمية، وراجع معالجة المزود وراقب محاولات الانتحال والوصول غير المصرح به.\n\n🔗 *المصادر*\nhttps://www.thinca.co.jp/news/20261223-2/",
+                "website": "العنوان: Thinca تؤكد في التقرير النهائي تسرب 5,310 سجلات وتوضح السبب\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت Thinca في تقريرها النهائي في 23 ديسمبر تسرب 5,310 سجلات، منها 4,785 تتضمن بيانات شخصية و525 غير شخصية. الزيادة البالغة 24 عن الرقم الأولي 5,286 نتيجة التحقق وليست اختراقاً جديداً. عزا التحقيق الوصول غير المصرح به بصلاحيات مسؤول إلى ثغرة في تطبيق ويب داخلي، دون نشر تفاصيل تقنية أو رقم CVE. أُوقف الخادم وجُددت بيانات الاعتماد وعُززت المراقبة. لم يتأكد اختراق جديد أو سوء استخدام. تأكد عدم تأثر Kaikura وتسجيلات المكالمات، ولم تشمل البيانات معلومات شخصية حساسة أو كلمات مرور أو بيانات البطاقات والحسابات البنكية.\n\nالتقنيات المتأثرة: Thinca (Kaikura provider, Japan)\n\nالتسلسل الزمني:\n26 نوفمبر: الإعلان الأول و5,286 سجلاً.\n23 ديسمبر: التقرير النهائي و5,310 سجلات والسبب.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الاتصالات المشبوهة عبر القنوات الرسمية، وراجع معالجة المزود وراقب محاولات الانتحال والوصول غير المصرح به.\n\nالمراجع:\nhttps://www.thinca.co.jp/news/20261223-2/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.thinca.co.jp/news/20261223-2/"
+            ],
+            "checked_at": "2026-12-24T14:57:23.137Z",
+            "reason": "Deliberate sector targeting not established; affected organizations and services are separately identified."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Thinca (Kaikura provider, Japan)",
+        "affected_organizations": [
+          {
+            "name": "Thinca",
+            "domain": "thinca.co.jp"
+          }
+        ]
+      }
     },
     {
       "id": "news-taadb0",
