@@ -46719,7 +46719,7 @@
     {
       "id": "cve-group-1wl5juc",
       "type": "vulnerability",
-      "title": "Healthcare integration engines at risk from unchanged administrative credentials",
+      "title": "Active exploitation reported for critical healthcare integration engine vulnerability",
       "product": "NextGen Healthcare Mirth Connect, Innovar Healthcare BridgeLink, Open Integration Engine",
       "cves": [
         "CVE-2026-128050",
@@ -46728,9 +46728,9 @@
       ],
       "severity": "Critical (CVE-2026-128050); Medium (the other two)",
       "first_reported_at": "2026-12-01T22:15:47.078Z",
-      "updated_at": "2026-12-01T22:15:47.078Z",
+      "updated_at": "2026-12-24T05:59:33.254Z",
       "vendor": null,
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
@@ -46878,6 +46878,133 @@
             "CVE-2026-128061",
             "CVE-2026-128062"
           ]
+        },
+        {
+          "id": "evt-live-cve-2026-128050-nhs-exploitation-2026-12-23",
+          "type": "Vulnerability Alert",
+          "title": "Active exploitation reported for critical healthcare integration engine vulnerability",
+          "product": "NextGen Healthcare Mirth Connect, Innovar Healthcare BridgeLink, Open Integration Engine",
+          "severity": "Critical (CVSS 9.8)",
+          "cves": [
+            "CVE-2026-128050"
+          ],
+          "reported_at": "2026-12-24T05:59:33.254Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T13:40:00Z",
+          "sources": [
+            "https://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907",
+            "https://www.cve.org/CVERecord?id=CVE-2026-128050"
+          ],
+          "summary": "NHS England's National CSOC updated advisory CC-4907 on 23 December after researchers reported real-world exploitation of CVE-2026-128050. The flaw concerns unchanged administrative credentials and a reachable management interface, potentially enabling remote code execution. Mirth Connect releases before 4.7.0, BridgeLink before 26.3.1 and Open Integration Engine through 4.6.0 are affected. The CNA rates the CVE 9.8 (CVSS 3.1) and 9.3 (CVSS 4.0). NHS assesses further exploitation as likely. The report does not confirm exploitation of the two companion CVEs, specific products among observed victims, or healthcare-sector targeting.",
+          "recommended_action": "Update Mirth Connect to 4.7.0 or later (check the companion CVEs separately and keep channel scripting disabled unless required), BridgeLink to 26.3.1 or later, and Open Integration Engine to 4.6.1 or later. Replace default administrator credentials, enforce strong passwords and least-privilege role restrictions, and restrict management access to trusted networks. Review authentication, administrative activity and configuration changes for possible prior compromise. Preserve evidence, contain affected systems, and rotate affected secrets if suspicious activity is found. Verify the installed fixed release and access restrictions.",
+          "relevant_audience": "Administrators and security teams operating affected healthcare integration engines",
+          "display_identity": {
+            "product": "Mirth Connect / BridgeLink / Open Integration Engine",
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Mirth Connect <4.7.0",
+            "BridgeLink <26.3.1",
+            "Open Integration Engine <=4.6.0"
+          ],
+          "timeline": [
+            "1 December 2026: CNA published CVE-2026-128050.",
+            "23 December 2026: NHS England reported in-the-wild exploitation in its updated advisory."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* NextGen Healthcare Mirth Connect, Innovar Healthcare BridgeLink, Open Integration Engine\n*Severity:* Critical (CVSS 9.8)\n*CVE:* CVE-2026-128050\n\n📅 *Timeline*\n1 December 2026: CNA published CVE-2026-128050.\n23 December 2026: NHS England reported in-the-wild exploitation in its updated advisory.\n\n🎯 *Relevant audience:* Administrators and security teams operating affected healthcare integration engines\n\n📝 *Summary*\nNHS England's National CSOC updated advisory CC-4907 on 23 December after researchers reported real-world exploitation of CVE-2026-128050. The flaw concerns unchanged administrative credentials and a reachable management interface, potentially enabling remote code execution. Mirth Connect releases before 4.7.0, BridgeLink before 26.3.1 and Open Integration Engine through 4.6.0 are affected. The CNA rates the CVE 9.8 (CVSS 3.1) and 9.3 (CVSS 4.0). NHS assesses further exploitation as likely. The report does not confirm exploitation of the two companion CVEs, specific products among observed victims, or healthcare-sector targeting.\n\n✅ *Required action*\nUpdate Mirth Connect to 4.7.0 or later (check the companion CVEs separately and keep channel scripting disabled unless required), BridgeLink to 26.3.1 or later, and Open Integration Engine to 4.6.1 or later. Replace default administrator credentials, enforce strong passwords and least-privilege role restrictions, and restrict management access to trusted networks. Review authentication, administrative activity and configuration changes for possible prior compromise. Preserve evidence, contain affected systems, and rotate affected secrets if suspicious activity is found. Verify the installed fixed release and access restrictions.\n\n🔗 *Sources*\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907\nhttps://www.cve.org/CVERecord?id=CVE-2026-128050",
+            "website": "Title: Active exploitation reported for critical healthcare integration engine vulnerability\nSeverity Level: Critical (CVSS 9.8)\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-128050\n\nOverview: NHS England's National CSOC updated advisory CC-4907 on 23 December after researchers reported real-world exploitation of CVE-2026-128050. The flaw concerns unchanged administrative credentials and a reachable management interface, potentially enabling remote code execution. Mirth Connect releases before 4.7.0, BridgeLink before 26.3.1 and Open Integration Engine through 4.6.0 are affected. The CNA rates the CVE 9.8 (CVSS 3.1) and 9.3 (CVSS 4.0). NHS assesses further exploitation as likely. The report does not confirm exploitation of the two companion CVEs, specific products among observed victims, or healthcare-sector targeting.\n\nAffected Technologies: Mirth Connect <4.7.0; BridgeLink <26.3.1; Open Integration Engine <=4.6.0\n\nTimeline:\n1 December 2026: CNA published CVE-2026-128050.\n23 December 2026: NHS England reported in-the-wild exploitation in its updated advisory.\n\nMitigation and Immediate Actions:\nUpdate Mirth Connect to 4.7.0 or later (check the companion CVEs separately and keep channel scripting disabled unless required), BridgeLink to 26.3.1 or later, and Open Integration Engine to 4.6.1 or later. Replace default administrator credentials, enforce strong passwords and least-privilege role restrictions, and restrict management access to trusted networks. Review authentication, administrative activity and configuration changes for possible prior compromise. Preserve evidence, contain affected systems, and rotate affected secrets if suspicious activity is found. Verify the installed fixed release and access restrictions.\n\nReferences:\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907\nhttps://www.cve.org/CVERecord?id=CVE-2026-128050"
+          },
+          "translations": {
+            "ar": {
+              "title": "الإبلاغ عن استغلال فعلي لثغرة حرجة في محركات التكامل الصحي",
+              "product": "NextGen Healthcare Mirth Connect وInnovar Healthcare BridgeLink وOpen Integration Engine",
+              "severity": "حرجة (CVSS 9.8)",
+              "summary": "حدّث المركز الوطني للعمليات السيبرانية التابع لـNHS England تنبيهه CC-4907 في 23 ديسمبر عقب تقارير باحثين عن استغلال فعلي للثغرة CVE-2026-128050. تتعلق الثغرة ببقاء بيانات اعتماد الإدارة الافتراضية وإمكانية الوصول إلى واجهة الإدارة، مما قد يتيح تنفيذ تعليمات برمجية عن بُعد. تشمل الإصدارات المتأثرة Mirth Connect قبل 4.7.0، وBridgeLink قبل 26.3.1، وOpen Integration Engine حتى 4.6.0. درجة CVSS 3.1 هي 9.8 وCVSS 4.0 هي 9.3. يرجح NHS استمرار الاستغلال. لا يؤكد التقرير استغلال الثغرتين المصاحبتين أو المنتجات المحددة لدى الضحايا أو استهداف القطاع الصحي تحديداً.",
+              "recommended_action": "حدّث Mirth Connect إلى 4.7.0 أو أحدث (راجع الثغرتين المصاحبتين بشكل منفصل واترك برمجة القنوات معطلة ما لم تكن ضرورية)، وBridgeLink إلى 26.3.1 أو أحدث، وOpen Integration Engine إلى 4.6.1 أو أحدث. استبدل بيانات اعتماد الإدارة الافتراضية وطبّق كلمات مرور قوية ومبدأ أقل الصلاحيات، واقصر الوصول إلى الإدارة على الشبكات الموثوقة. راجع سجلات المصادقة والأنشطة الإدارية وتغييرات الإعدادات بحثاً عن آثار اختراق سابق. احفظ الأدلة واحتوِ الأنظمة المتأثرة وغيّر الأسرار المتأثرة عند اكتشاف نشاط مشبوه. تحقق من الإصدار المثبت وقيود الوصول.",
+              "relevant_audience": "مسؤولو الأنظمة وفرق الأمن التي تدير محركات التكامل الصحي المتأثرة",
+              "affected_technologies": [
+                "Mirth Connect <4.7.0",
+                "BridgeLink <26.3.1",
+                "Open Integration Engine <=4.6.0"
+              ],
+              "timeline": [
+                "1 ديسمبر 2026: نشر سجل CVE-2026-128050.",
+                "23 ديسمبر 2026: أبلغ NHS England عن استغلال فعلي في تحديث التنبيه."
+              ],
+              "type": "تنبيه ثغرة أمنية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* NextGen Healthcare Mirth Connect وInnovar Healthcare BridgeLink وOpen Integration Engine\n*الخطورة:* حرجة (CVSS 9.8)\n*CVE:* CVE-2026-128050\n\n📅 *التسلسل الزمني*\n1 ديسمبر 2026: نشر سجل CVE-2026-128050.\n23 ديسمبر 2026: أبلغ NHS England عن استغلال فعلي في تحديث التنبيه.\n\n🎯 *الجمهور المعني:* مسؤولو الأنظمة وفرق الأمن التي تدير محركات التكامل الصحي المتأثرة\n\n📝 *الملخص*\nحدّث المركز الوطني للعمليات السيبرانية التابع لـNHS England تنبيهه CC-4907 في 23 ديسمبر عقب تقارير باحثين عن استغلال فعلي للثغرة CVE-2026-128050. تتعلق الثغرة ببقاء بيانات اعتماد الإدارة الافتراضية وإمكانية الوصول إلى واجهة الإدارة، مما قد يتيح تنفيذ تعليمات برمجية عن بُعد. تشمل الإصدارات المتأثرة Mirth Connect قبل 4.7.0، وBridgeLink قبل 26.3.1، وOpen Integration Engine حتى 4.6.0. درجة CVSS 3.1 هي 9.8 وCVSS 4.0 هي 9.3. يرجح NHS استمرار الاستغلال. لا يؤكد التقرير استغلال الثغرتين المصاحبتين أو المنتجات المحددة لدى الضحايا أو استهداف القطاع الصحي تحديداً.\n\n✅ *الإجراء المطلوب*\nحدّث Mirth Connect إلى 4.7.0 أو أحدث (راجع الثغرتين المصاحبتين بشكل منفصل واترك برمجة القنوات معطلة ما لم تكن ضرورية)، وBridgeLink إلى 26.3.1 أو أحدث، وOpen Integration Engine إلى 4.6.1 أو أحدث. استبدل بيانات اعتماد الإدارة الافتراضية وطبّق كلمات مرور قوية ومبدأ أقل الصلاحيات، واقصر الوصول إلى الإدارة على الشبكات الموثوقة. راجع سجلات المصادقة والأنشطة الإدارية وتغييرات الإعدادات بحثاً عن آثار اختراق سابق. احفظ الأدلة واحتوِ الأنظمة المتأثرة وغيّر الأسرار المتأثرة عند اكتشاف نشاط مشبوه. تحقق من الإصدار المثبت وقيود الوصول.\n\n🔗 *المصادر*\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907\nhttps://www.cve.org/CVERecord?id=CVE-2026-128050",
+                "website": "العنوان: الإبلاغ عن استغلال فعلي لثغرة حرجة في محركات التكامل الصحي\nمستوى الخطورة: حرجة (CVSS 9.8)\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-128050\n\nنظرة عامة: حدّث المركز الوطني للعمليات السيبرانية التابع لـNHS England تنبيهه CC-4907 في 23 ديسمبر عقب تقارير باحثين عن استغلال فعلي للثغرة CVE-2026-128050. تتعلق الثغرة ببقاء بيانات اعتماد الإدارة الافتراضية وإمكانية الوصول إلى واجهة الإدارة، مما قد يتيح تنفيذ تعليمات برمجية عن بُعد. تشمل الإصدارات المتأثرة Mirth Connect قبل 4.7.0، وBridgeLink قبل 26.3.1، وOpen Integration Engine حتى 4.6.0. درجة CVSS 3.1 هي 9.8 وCVSS 4.0 هي 9.3. يرجح NHS استمرار الاستغلال. لا يؤكد التقرير استغلال الثغرتين المصاحبتين أو المنتجات المحددة لدى الضحايا أو استهداف القطاع الصحي تحديداً.\n\nالتقنيات المتأثرة: Mirth Connect <4.7.0; BridgeLink <26.3.1; Open Integration Engine <=4.6.0\n\nالتسلسل الزمني:\n1 ديسمبر 2026: نشر سجل CVE-2026-128050.\n23 ديسمبر 2026: أبلغ NHS England عن استغلال فعلي في تحديث التنبيه.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث Mirth Connect إلى 4.7.0 أو أحدث (راجع الثغرتين المصاحبتين بشكل منفصل واترك برمجة القنوات معطلة ما لم تكن ضرورية)، وBridgeLink إلى 26.3.1 أو أحدث، وOpen Integration Engine إلى 4.6.1 أو أحدث. استبدل بيانات اعتماد الإدارة الافتراضية وطبّق كلمات مرور قوية ومبدأ أقل الصلاحيات، واقصر الوصول إلى الإدارة على الشبكات الموثوقة. راجع سجلات المصادقة والأنشطة الإدارية وتغييرات الإعدادات بحثاً عن آثار اختراق سابق. احفظ الأدلة واحتوِ الأنظمة المتأثرة وغيّر الأسرار المتأثرة عند اكتشاف نشاط مشبوه. تحقق من الإصدار المثبت وقيود الوصول.\n\nالمراجع:\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907\nhttps://www.cve.org/CVERecord?id=CVE-2026-128050"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907",
+              "https://www.cve.org/CVERecord?id=CVE-2026-128050"
+            ],
+            "checked_at": "2026-12-24T06:56:58.725Z",
+            "reason": "No evidence of deliberate sector targeting or affected victims by product."
+          },
+          "delayed_alert": false,
+          "assessment": {
+            "vendor": null,
+            "product": "NextGen Healthcare Mirth Connect, Innovar Healthcare BridgeLink, Open Integration Engine",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907",
+                "https://www.cve.org/CVERecord?id=CVE-2026-128050"
+              ],
+              "reviewed_at": "2026-12-24T06:56:58.725Z",
+              "notes": "NHS England CC-4907 specifically reports exploitation of CVE-2026-128050. No companion CVE or individual affected product attribution."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907",
+                "https://www.cve.org/CVERecord?id=CVE-2026-128050"
+              ],
+              "reviewed_at": "2026-12-24T06:56:58.725Z",
+              "notes": "Reachable management API is a precondition; no evidence of typical public internet placement."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-128050",
+                "product": "NextGen Healthcare Mirth Connect, Innovar Healthcare BridgeLink, Open Integration Engine",
+                "source": "https://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907",
+                "exploitability_status": "confirmed_in_the_wild",
+                "configuration_required": "unknown",
+                "typical_exposure": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "notes": "CVE-level exploitation evidence; victim product not verified."
+              }
+            ],
+            "components": [
+              {
+                "cve": "CVE-2026-128050",
+                "product": "NextGen Healthcare Mirth Connect, Innovar Healthcare BridgeLink, Open Integration Engine",
+                "affected_versions": "Mirth Connect <4.7.0; BridgeLink <26.3.1; Open Integration Engine <=4.6.0",
+                "fixed_versions": [
+                  "Mirth Connect 4.7.0",
+                  "BridgeLink 26.3.1",
+                  "Open Integration Engine 4.6.1"
+                ],
+                "cvss": 9.8,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-128050"
+              }
+            ]
+          }
         }
       ],
       "vendors": [],
@@ -46887,14 +47014,15 @@
       },
       "research_review": {
         "status": "reviewed_with_gaps",
-        "reviewed_at": "2026-12-14T11:19:49.371Z",
+        "reviewed_at": "2026-12-24T06:56:58.725Z",
         "sources": [
-          "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
-          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+          "https://digital.nhs.uk/cyber-alerts/2026/cc-4907/cc-4907",
+          "https://www.cve.org/CVERecord?id=CVE-2026-128050"
         ],
-        "notes": "CISA and NHS distinguish the management-credential issue from default keystore credentials and password-strength issues. Do not transfer the vulnerable-version ranges, configuration or public-placement claims across products; no verified real-world exploitation. Historical social trend remains unknown."
+        "notes": "NHS confirms CVE-2026-128050 exploitation only; public exposure, specific affected victims and companion CVE exploitation unverified."
       },
       "display_identity": {
+        "product": "Mirth Connect / BridgeLink / Open Integration Engine",
         "affected_organizations": []
       }
     },
