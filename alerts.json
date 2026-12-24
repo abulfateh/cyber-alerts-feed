@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T11:00:07.627Z",
+    "last_included_at": "2026-12-24T12:57:19.225Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,255 @@
     }
   },
   "counts": {
-    "records": 2012,
-    "vulnerability": 534,
-    "news": 1478,
+    "records": 2014,
+    "vulnerability": 535,
+    "news": 1479,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "cve-2026-139968",
+      "type": "vulnerability",
+      "title": "Six Apart confirms active exploitation of critical Movable Type RCE (CVE-2026-139968)",
+      "product": "Six Apart Movable Type",
+      "cves": [
+        "CVE-2026-139968"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-24T12:57:19.225Z",
+      "updated_at": "2026-12-24T12:57:19.225Z",
+      "display_identity": {
+        "product": "Six Apart Movable Type",
+        "company": {
+          "name": "Six Apart",
+          "domain": "sixapart.jp"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Six Apart",
+      "exploitability_status": "confirmed_exploitation",
+      "typical_exposure": "usually_internet_facing",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "Six Apart",
+        "product": "Six Apart Movable Type",
+        "exploitability_status": "confirmed_exploitation",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+            "https://www.jpcert.or.jp/m/at/2026/at260042.html",
+            "https://jvn.jp/en/jp/JVN87281170/"
+          ],
+          "notes": "Vendor 24 Dec 15:00 JST revision and JPCERT/CC confirm observed exploitation of this CVE individually.",
+          "reviewed_at": "2026-12-24T12:57:19.225Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+            "https://www.jpcert.or.jp/m/at/2026/at260042.html"
+          ],
+          "notes": "Vendor recommends restricting access to public web management and Data API scripts in website deployments; internet reachability depends on deployment and access controls.",
+          "reviewed_at": "2026-12-24T12:57:19.225Z"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-139968-movable-type-exploitation-2026-12-24",
+          "type": "Vulnerability Alert",
+          "title": "Six Apart confirms active exploitation of critical Movable Type RCE (CVE-2026-139968)",
+          "product": "Six Apart Movable Type",
+          "severity": "Critical",
+          "cvss": 9.8,
+          "cves": [
+            "CVE-2026-139968"
+          ],
+          "reported_at": "2026-12-24T12:57:19.225Z",
+          "source_date": "2026-12-24",
+          "source_published_at": "2026-12-24T06:00:00Z",
+          "sources": [
+            "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+            "https://www.jpcert.or.jp/m/at/2026/at260042.html",
+            "https://jvn.jp/en/jp/JVN87281170/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-139968"
+          ],
+          "summary": "Six Apart added a 24 December 15:00 JST update confirming observed attacks exploiting CVE-2026-139968, a critical unauthenticated remote code execution flaw in the listing framework. JPCERT/CC and JVN independently relay the vendor confirmation. The CNA rates it 9.8 (CVSS 3.0) and 9.3 (CVSS 4.0). It is distinct from CVE-2026-144980 and CVE-2026-125615 already covered. The vendor says 22 December fixes cover this issue and hosted Cloud Edition was updated. Vendor guidance identifies Premium 2.21 as fixed, whereas the current CNA machine-readable record marks 2.21 affected; confirm the applicable Premium build with Six Apart. No victim count or ransomware use is verified.",
+          "recommended_action": "Immediately apply the vendor's applicable fixed release (9.3.3, 9.0.13, 8.8.9; Premium 9.3.3 or 9.0.13, and verify Premium 2.21 with Six Apart) or migrate unsupported editions. Back up the database and follow the supplier upgrade instructions. If delayed, restrict management/API access to trusted networks and disable unused Data API per vendor guidance; disabling it alone may leave authenticated administrators with access. Establish exposure window, review access and application logs for suspicious activity, preserve evidence and investigate possible compromise before and after patching. If compromise is suspected, contain and rotate exposed credentials. Patching does not remove prior compromise.",
+          "relevant_audience": "Movable Type website administrators, hosting providers and incident responders",
+          "display_identity": {
+            "product": "Six Apart Movable Type",
+            "company": {
+              "name": "Six Apart",
+              "domain": "sixapart.jp"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Movable Type/Advanced 9.3.2, 9.0.12, 8.8.8 and earlier; EOL 5.1 onward; Premium per vendor matrix, CNA conflict on Premium 2.21"
+          ],
+          "timeline": [
+            "22 December: vendor releases fixes.",
+            "24 December 06:00 UTC: vendor confirms observed attacks; JPCERT/CC updates advisory."
+          ],
+          "assessment": {
+            "vendor": "Six Apart",
+            "product": "Six Apart Movable Type",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+                "https://www.jpcert.or.jp/m/at/2026/at260042.html",
+                "https://jvn.jp/en/jp/JVN87281170/"
+              ],
+              "notes": "Vendor 24 Dec 15:00 JST revision and JPCERT/CC confirm observed exploitation of this CVE individually.",
+              "reviewed_at": "2026-12-24T12:57:19.225Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+                "https://www.jpcert.or.jp/m/at/2026/at260042.html"
+              ],
+              "notes": "Vendor recommends restricting access to public web management and Data API scripts in website deployments; internet reachability depends on deployment and access controls.",
+              "reviewed_at": "2026-12-24T12:57:19.225Z"
+            }
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Six Apart Movable Type\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-139968\n*Affected scope:* Movable Type/Advanced 9.3.2, 9.0.12, 8.8.8 and earlier; EOL 5.1 onward; Premium per vendor matrix, CNA conflict on Premium 2.21\n\n📅 *Timeline*\n22 December: vendor releases fixes.\n24 December 06:00 UTC: vendor confirms observed attacks; JPCERT/CC updates advisory.\n\n🎯 *Relevant audience:* Movable Type website administrators, hosting providers and incident responders\n\n📝 *Summary*\nSix Apart added a 24 December 15:00 JST update confirming observed attacks exploiting CVE-2026-139968, a critical unauthenticated remote code execution flaw in the listing framework. JPCERT/CC and JVN independently relay the vendor confirmation. The CNA rates it 9.8 (CVSS 3.0) and 9.3 (CVSS 4.0). It is distinct from CVE-2026-144980 and CVE-2026-125615 already covered. The vendor says 22 December fixes cover this issue and hosted Cloud Edition was updated. Vendor guidance identifies Premium 2.21 as fixed, whereas the current CNA machine-readable record marks 2.21 affected; confirm the applicable Premium build with Six Apart. No victim count or ransomware use is verified.\n\n✅ *Required action*\nImmediately apply the vendor's applicable fixed release (9.3.3, 9.0.13, 8.8.9; Premium 9.3.3 or 9.0.13, and verify Premium 2.21 with Six Apart) or migrate unsupported editions. Back up the database and follow the supplier upgrade instructions. If delayed, restrict management/API access to trusted networks and disable unused Data API per vendor guidance; disabling it alone may leave authenticated administrators with access. Establish exposure window, review access and application logs for suspicious activity, preserve evidence and investigate possible compromise before and after patching. If compromise is suspected, contain and rotate exposed credentials. Patching does not remove prior compromise.\n\n🔗 *Sources*\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://www.jpcert.or.jp/m/at/2026/at260042.html\nhttps://jvn.jp/en/jp/JVN87281170/\nhttps://www.cve.org/CVERecord?id=CVE-2026-139968",
+            "website": "Title: Six Apart confirms active exploitation of critical Movable Type RCE (CVE-2026-139968)\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-139968\n\nOverview: Six Apart added a 24 December 15:00 JST update confirming observed attacks exploiting CVE-2026-139968, a critical unauthenticated remote code execution flaw in the listing framework. JPCERT/CC and JVN independently relay the vendor confirmation. The CNA rates it 9.8 (CVSS 3.0) and 9.3 (CVSS 4.0). It is distinct from CVE-2026-144980 and CVE-2026-125615 already covered. The vendor says 22 December fixes cover this issue and hosted Cloud Edition was updated. Vendor guidance identifies Premium 2.21 as fixed, whereas the current CNA machine-readable record marks 2.21 affected; confirm the applicable Premium build with Six Apart. No victim count or ransomware use is verified.\n\nAffected Technologies: Movable Type/Advanced 9.3.2, 9.0.12, 8.8.8 and earlier; EOL 5.1 onward; Premium per vendor matrix, CNA conflict on Premium 2.21\n\nTimeline:\n22 December: vendor releases fixes.\n24 December 06:00 UTC: vendor confirms observed attacks; JPCERT/CC updates advisory.\n\nMitigation and Immediate Actions:\nImmediately apply the vendor's applicable fixed release (9.3.3, 9.0.13, 8.8.9; Premium 9.3.3 or 9.0.13, and verify Premium 2.21 with Six Apart) or migrate unsupported editions. Back up the database and follow the supplier upgrade instructions. If delayed, restrict management/API access to trusted networks and disable unused Data API per vendor guidance; disabling it alone may leave authenticated administrators with access. Establish exposure window, review access and application logs for suspicious activity, preserve evidence and investigate possible compromise before and after patching. If compromise is suspected, contain and rotate exposed credentials. Patching does not remove prior compromise.\n\nReferences:\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://www.jpcert.or.jp/m/at/2026/at260042.html\nhttps://jvn.jp/en/jp/JVN87281170/\nhttps://www.cve.org/CVERecord?id=CVE-2026-139968"
+          },
+          "translations": {
+            "ar": {
+              "title": "Six Apart تؤكد استغلال ثغرة تنفيذ أوامر برمجية حرجة في Movable Type (CVE-2026-139968)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Six Apart Movable Type",
+              "summary": "أضافت Six Apart تحديثاً في 24 ديسمبر الساعة 15:00 بتوقيت اليابان يؤكد رصد هجمات تستغل CVE-2026-139968، وهي ثغرة حرجة لتنفيذ شفرة برمجية عن بعد دون مصادقة في إطار عرض القوائم. ونقلت JPCERT/CC وJVN تأكيد المزود. صنفتها الجهة المخصصة للثغرة بدرجة 9.8 وفق CVSS 3.0 و9.3 وفق CVSS 4.0. وهي منفصلة عن CVE-2026-144980 وCVE-2026-125615 المغطّاتين سابقاً. أفاد المزود بأن إصلاحات 22 ديسمبر تعالجها وتم تحديث النسخة السحابية المستضافة. يحدد المزود Premium 2.21 كنسخة مصححة بينما يصنفها سجل CNA المقروء آلياً كمتأثرة، لذا تحقق من الإصدار المناسب لدى Six Apart. لم يثبت عدد الضحايا أو استخدامها في هجمات فدية.",
+              "recommended_action": "طبّق فوراً إصدار المزود المصحح المناسب (9.3.3 أو 9.0.13 أو 8.8.9؛ وPremium 9.3.3 أو 9.0.13، وتحقق من Premium 2.21 مع Six Apart) أو انتقل من الإصدارات غير المدعومة. خذ نسخة احتياطية من قاعدة البيانات واتبع إرشادات الترقية. عند تأخر التحديث قيّد الوصول للإدارة وAPI إلى الشبكات الموثوقة وعطّل Data API غير المستخدمة وفق إرشادات المزود؛ التعطيل وحده قد لا يمنع وصول المسؤولين المصادق عليهم. حدد فترة التعرض وراجع سجلات الوصول والتطبيق بحثاً عن نشاط مشبوه واحفظ الأدلة وحقق في احتمال اختراق سابق ولاحق للتحديث. عند الاشتباه احتوِ الحادث وغيّر بيانات الاعتماد المكشوفة. التحديث لا يزيل اختراقاً سابقاً.",
+              "relevant_audience": "مسؤولو مواقع Movable Type ومزودو الاستضافة وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Six Apart Movable Type\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-139968\n*النطاق المتأثر:* Movable Type/Advanced حتى 9.3.2 و9.0.12 و8.8.8؛ الإصدارات القديمة غير المدعومة منذ 5.1؛ Premium حسب مصفوفة المزود مع تعارض سجل CNA بشأن 2.21.\n\n📅 *التسلسل الزمني*\n22 ديسمبر: إصدار الإصلاحات.\n24 ديسمبر 06:00 UTC: تأكيد المزود رصد هجمات وتحديث تنبيه JPCERT/CC.\n\n🎯 *الجمهور المعني:* مسؤولو مواقع Movable Type ومزودو الاستضافة وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأضافت Six Apart تحديثاً في 24 ديسمبر الساعة 15:00 بتوقيت اليابان يؤكد رصد هجمات تستغل CVE-2026-139968، وهي ثغرة حرجة لتنفيذ شفرة برمجية عن بعد دون مصادقة في إطار عرض القوائم. ونقلت JPCERT/CC وJVN تأكيد المزود. صنفتها الجهة المخصصة للثغرة بدرجة 9.8 وفق CVSS 3.0 و9.3 وفق CVSS 4.0. وهي منفصلة عن CVE-2026-144980 وCVE-2026-125615 المغطّاتين سابقاً. أفاد المزود بأن إصلاحات 22 ديسمبر تعالجها وتم تحديث النسخة السحابية المستضافة. يحدد المزود Premium 2.21 كنسخة مصححة بينما يصنفها سجل CNA المقروء آلياً كمتأثرة، لذا تحقق من الإصدار المناسب لدى Six Apart. لم يثبت عدد الضحايا أو استخدامها في هجمات فدية.\n\n✅ *الإجراء المطلوب*\nطبّق فوراً إصدار المزود المصحح المناسب (9.3.3 أو 9.0.13 أو 8.8.9؛ وPremium 9.3.3 أو 9.0.13، وتحقق من Premium 2.21 مع Six Apart) أو انتقل من الإصدارات غير المدعومة. خذ نسخة احتياطية من قاعدة البيانات واتبع إرشادات الترقية. عند تأخر التحديث قيّد الوصول للإدارة وAPI إلى الشبكات الموثوقة وعطّل Data API غير المستخدمة وفق إرشادات المزود؛ التعطيل وحده قد لا يمنع وصول المسؤولين المصادق عليهم. حدد فترة التعرض وراجع سجلات الوصول والتطبيق بحثاً عن نشاط مشبوه واحفظ الأدلة وحقق في احتمال اختراق سابق ولاحق للتحديث. عند الاشتباه احتوِ الحادث وغيّر بيانات الاعتماد المكشوفة. التحديث لا يزيل اختراقاً سابقاً.\n\n🔗 *المصادر*\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://www.jpcert.or.jp/m/at/2026/at260042.html\nhttps://jvn.jp/en/jp/JVN87281170/\nhttps://www.cve.org/CVERecord?id=CVE-2026-139968",
+                "website": "العنوان: Six Apart تؤكد استغلال ثغرة تنفيذ أوامر برمجية حرجة في Movable Type (CVE-2026-139968)\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-139968\n\nنظرة عامة: أضافت Six Apart تحديثاً في 24 ديسمبر الساعة 15:00 بتوقيت اليابان يؤكد رصد هجمات تستغل CVE-2026-139968، وهي ثغرة حرجة لتنفيذ شفرة برمجية عن بعد دون مصادقة في إطار عرض القوائم. ونقلت JPCERT/CC وJVN تأكيد المزود. صنفتها الجهة المخصصة للثغرة بدرجة 9.8 وفق CVSS 3.0 و9.3 وفق CVSS 4.0. وهي منفصلة عن CVE-2026-144980 وCVE-2026-125615 المغطّاتين سابقاً. أفاد المزود بأن إصلاحات 22 ديسمبر تعالجها وتم تحديث النسخة السحابية المستضافة. يحدد المزود Premium 2.21 كنسخة مصححة بينما يصنفها سجل CNA المقروء آلياً كمتأثرة، لذا تحقق من الإصدار المناسب لدى Six Apart. لم يثبت عدد الضحايا أو استخدامها في هجمات فدية.\n\nالتقنيات المتأثرة: Movable Type/Advanced حتى 9.3.2 و9.0.12 و8.8.8؛ الإصدارات القديمة غير المدعومة منذ 5.1؛ Premium حسب مصفوفة المزود مع تعارض سجل CNA بشأن 2.21.\n\nالتسلسل الزمني:\n22 ديسمبر: إصدار الإصلاحات.\n24 ديسمبر 06:00 UTC: تأكيد المزود رصد هجمات وتحديث تنبيه JPCERT/CC.\n\nإجراءات التخفيف والإجراءات الفورية:\nطبّق فوراً إصدار المزود المصحح المناسب (9.3.3 أو 9.0.13 أو 8.8.9؛ وPremium 9.3.3 أو 9.0.13، وتحقق من Premium 2.21 مع Six Apart) أو انتقل من الإصدارات غير المدعومة. خذ نسخة احتياطية من قاعدة البيانات واتبع إرشادات الترقية. عند تأخر التحديث قيّد الوصول للإدارة وAPI إلى الشبكات الموثوقة وعطّل Data API غير المستخدمة وفق إرشادات المزود؛ التعطيل وحده قد لا يمنع وصول المسؤولين المصادق عليهم. حدد فترة التعرض وراجع سجلات الوصول والتطبيق بحثاً عن نشاط مشبوه واحفظ الأدلة وحقق في احتمال اختراق سابق ولاحق للتحديث. عند الاشتباه احتوِ الحادث وغيّر بيانات الاعتماد المكشوفة. التحديث لا يزيل اختراقاً سابقاً.\n\nالمراجع:\nhttps://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\nhttps://www.jpcert.or.jp/m/at/2026/at260042.html\nhttps://jvn.jp/en/jp/JVN87281170/\nhttps://www.cve.org/CVERecord?id=CVE-2026-139968"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+              "https://www.jpcert.or.jp/m/at/2026/at260042.html",
+              "https://jvn.jp/en/jp/JVN87281170/",
+              "https://www.cve.org/CVERecord?id=CVE-2026-139968"
+            ],
+            "checked_at": "2026-12-24T12:57:19.225Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-kobe-spool-waste-service-2026-12-23",
+      "type": "news",
+      "title": "Kobe City suspends online bulky-waste bookings after contractor intrusion",
+      "product": "Kobe City bulky-waste online booking system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T12:00:24.172Z",
+      "updated_at": "2026-12-24T12:00:24.172Z",
+      "display_identity": {
+        "product": "Kobe City bulky-waste online booking system",
+        "affected_organizations": [
+          {
+            "name": "Kobe City",
+            "domain": "city.kobe.lg.jp"
+          },
+          {
+            "name": "S-Pool Glocal"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-kobe-spool-waste-service-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Kobe City suspends online bulky-waste bookings after contractor intrusion",
+          "product": "Kobe City bulky-waste online booking system",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T12:00:24.172Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://www.city.kobe.lg.jp/a04164/395371918854.html",
+            "https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/ogatagomi/"
+          ],
+          "summary": "Kobe City disclosed on 23 December that its contractor S-Pool Glocal notified it on 22 December of unauthorized database access and possible information leakage. The city suspended online bulky-waste bookings; telephone and fax bookings remain available. The operator is investigating and the city warns residents about suspicious calls and emails. The number of affected people, exact data categories accessed, confirmed exfiltration and restoration time remain unknown. This is distinct from the city's earlier external email-service incident.",
+          "recommended_action": "Use the city's official telephone or fax booking options while the online service is suspended. Verify any unexpected request for payment or personal information. Municipal and supplier security teams should investigate the affected database and communicate confirmed scope.",
+          "relevant_audience": "Kobe residents using the service and municipal technology operators",
+          "display_identity": {
+            "product": "Kobe City bulky-waste online booking system",
+            "affected_organizations": [
+              {
+                "name": "Kobe City",
+                "domain": "city.kobe.lg.jp"
+              },
+              {
+                "name": "S-Pool Glocal"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Kobe City bulky-waste online booking system"
+          ],
+          "timeline": [
+            "22 December: contractor reports unauthorized database access.",
+            "23 December: city confirms online service suspension and potential leak."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Kobe City bulky-waste online booking system\n*Severity:* Not rated\n\n📅 *Timeline*\n22 December: contractor reports unauthorized database access.\n23 December: city confirms online service suspension and potential leak.\n\n🎯 *Relevant audience:* Kobe residents using the service and municipal technology operators\n\n📝 *Summary*\nKobe City disclosed on 23 December that its contractor S-Pool Glocal notified it on 22 December of unauthorized database access and possible information leakage. The city suspended online bulky-waste bookings; telephone and fax bookings remain available. The operator is investigating and the city warns residents about suspicious calls and emails. The number of affected people, exact data categories accessed, confirmed exfiltration and restoration time remain unknown. This is distinct from the city's earlier external email-service incident.\n\n✅ *Required action*\nUse the city's official telephone or fax booking options while the online service is suspended. Verify any unexpected request for payment or personal information. Municipal and supplier security teams should investigate the affected database and communicate confirmed scope.\n\n🔗 *Sources*\nhttps://www.city.kobe.lg.jp/a04164/395371918854.html\nhttps://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/ogatagomi/",
+            "website": "Title: Kobe City suspends online bulky-waste bookings after contractor intrusion\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Kobe City disclosed on 23 December that its contractor S-Pool Glocal notified it on 22 December of unauthorized database access and possible information leakage. The city suspended online bulky-waste bookings; telephone and fax bookings remain available. The operator is investigating and the city warns residents about suspicious calls and emails. The number of affected people, exact data categories accessed, confirmed exfiltration and restoration time remain unknown. This is distinct from the city's earlier external email-service incident.\n\nAffected Technologies: Kobe City bulky-waste online booking system\n\nTimeline:\n22 December: contractor reports unauthorized database access.\n23 December: city confirms online service suspension and potential leak.\n\nMitigation and Immediate Actions:\nUse the city's official telephone or fax booking options while the online service is suspended. Verify any unexpected request for payment or personal information. Municipal and supplier security teams should investigate the affected database and communicate confirmed scope.\n\nReferences:\nhttps://www.city.kobe.lg.jp/a04164/395371918854.html\nhttps://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/ogatagomi/"
+          },
+          "translations": {
+            "ar": {
+              "title": "مدينة كوبي تعلق حجز جمع النفايات الكبيرة إلكترونياً إثر اختراق مزود الخدمة",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Kobe City bulky-waste online booking system",
+              "summary": "أعلنت مدينة كوبي في 23 ديسمبر أن متعاقدها S-Pool Glocal أبلغها في 22 ديسمبر بوصول غير مصرح به إلى قاعدة البيانات واحتمال تسرب معلومات. علقت المدينة الحجز الإلكتروني لجمع النفايات الكبيرة، فيما يظل الحجز بالهاتف والفاكس متاحاً. يحقق المشغل في الحادث وتحذر المدينة السكان من الاتصالات والرسائل المشبوهة. لا يزال عدد المتأثرين وفئات البيانات التي تم الوصول إليها وتأكيد إخراج البيانات وموعد استعادة الخدمة غير معروفة. يختلف هذا الحادث عن حادث خدمة البريد الإلكتروني الخارجية السابق.",
+              "recommended_action": "استخدم قنوات الحجز الرسمية بالهاتف أو الفاكس خلال تعليق الخدمة الإلكترونية. تحقق من أي طلب غير متوقع للدفع أو للبيانات الشخصية. على فرق أمن البلدية والمزود التحقيق في قاعدة البيانات المتأثرة والإبلاغ عن النطاق المؤكد.",
+              "relevant_audience": "سكان كوبي المستخدمون للخدمة ومشغلو الأنظمة البلدية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Kobe City bulky-waste online booking system\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n22 ديسمبر: إبلاغ المتعاقد بالوصول غير المصرح به.\n23 ديسمبر: تأكيد المدينة تعليق الخدمة الإلكترونية واحتمال التسرب.\n\n🎯 *الجمهور المعني:* سكان كوبي المستخدمون للخدمة ومشغلو الأنظمة البلدية\n\n📝 *الملخص*\nأعلنت مدينة كوبي في 23 ديسمبر أن متعاقدها S-Pool Glocal أبلغها في 22 ديسمبر بوصول غير مصرح به إلى قاعدة البيانات واحتمال تسرب معلومات. علقت المدينة الحجز الإلكتروني لجمع النفايات الكبيرة، فيما يظل الحجز بالهاتف والفاكس متاحاً. يحقق المشغل في الحادث وتحذر المدينة السكان من الاتصالات والرسائل المشبوهة. لا يزال عدد المتأثرين وفئات البيانات التي تم الوصول إليها وتأكيد إخراج البيانات وموعد استعادة الخدمة غير معروفة. يختلف هذا الحادث عن حادث خدمة البريد الإلكتروني الخارجية السابق.\n\n✅ *الإجراء المطلوب*\nاستخدم قنوات الحجز الرسمية بالهاتف أو الفاكس خلال تعليق الخدمة الإلكترونية. تحقق من أي طلب غير متوقع للدفع أو للبيانات الشخصية. على فرق أمن البلدية والمزود التحقيق في قاعدة البيانات المتأثرة والإبلاغ عن النطاق المؤكد.\n\n🔗 *المصادر*\nhttps://www.city.kobe.lg.jp/a04164/395371918854.html\nhttps://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/ogatagomi/",
+                "website": "العنوان: مدينة كوبي تعلق حجز جمع النفايات الكبيرة إلكترونياً إثر اختراق مزود الخدمة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت مدينة كوبي في 23 ديسمبر أن متعاقدها S-Pool Glocal أبلغها في 22 ديسمبر بوصول غير مصرح به إلى قاعدة البيانات واحتمال تسرب معلومات. علقت المدينة الحجز الإلكتروني لجمع النفايات الكبيرة، فيما يظل الحجز بالهاتف والفاكس متاحاً. يحقق المشغل في الحادث وتحذر المدينة السكان من الاتصالات والرسائل المشبوهة. لا يزال عدد المتأثرين وفئات البيانات التي تم الوصول إليها وتأكيد إخراج البيانات وموعد استعادة الخدمة غير معروفة. يختلف هذا الحادث عن حادث خدمة البريد الإلكتروني الخارجية السابق.\n\nالتقنيات المتأثرة: Kobe City bulky-waste online booking system\n\nالتسلسل الزمني:\n22 ديسمبر: إبلاغ المتعاقد بالوصول غير المصرح به.\n23 ديسمبر: تأكيد المدينة تعليق الخدمة الإلكترونية واحتمال التسرب.\n\nإجراءات التخفيف والإجراءات الفورية:\nاستخدم قنوات الحجز الرسمية بالهاتف أو الفاكس خلال تعليق الخدمة الإلكترونية. تحقق من أي طلب غير متوقع للدفع أو للبيانات الشخصية. على فرق أمن البلدية والمزود التحقيق في قاعدة البيانات المتأثرة والإبلاغ عن النطاق المؤكد.\n\nالمراجع:\nhttps://www.city.kobe.lg.jp/a04164/395371918854.html\nhttps://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/ogatagomi/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.city.kobe.lg.jp/a04164/395371918854.html",
+              "https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/ogatagomi/"
+            ],
+            "checked_at": "2026-12-24T12:57:19.225Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-nagashima-ohno-tsunematsu-tepco-supplier-2026-12-18",
       "type": "news",
@@ -17534,12 +17777,12 @@
     {
       "id": "news-sql03h",
       "type": "news",
-      "title": "Suntory’s domestic shipping systems in Japan — Cyberattack and Shipping Disruption",
+      "title": "Suntory shipping-system breach: 3,000 driver records leaked; HR data potentially exposed",
       "product": "Suntory’s domestic shipping systems in Japan",
       "cves": [],
       "severity": null,
       "first_reported_at": "2026-12-11T21:31:42.721Z",
-      "updated_at": "2026-12-11T21:31:42.721Z",
+      "updated_at": "2026-12-24T12:00:24.172Z",
       "events": [
         {
           "id": "evt-2026-12-11-cfcv3n",
@@ -17554,8 +17797,91 @@
           "summary": "Suntory confirmed that a cyberattack disrupted its shipping systems on 10 December and stopped domestic dispatch of drinks and food on 11 December. It plans to resume shipping on 12 December using an alternative system. Actual dispatch and backlog clearance have not been verified. This is distinct from the October cloud-storage breach; no link has been established.",
           "recommended_action": "Distributors should confirm dispatch for their specific orders before committing to delivery dates.",
           "product": "Suntory’s domestic shipping systems in Japan"
+        },
+        {
+          "id": "evt-live-suntory-shipping-breach-data-scope-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Suntory shipping-system breach: 3,000 driver records leaked; HR data potentially exposed",
+          "product": "Suntory shipping management and HR systems",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T12:00:24.172Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://www.suntory.co.jp/note/detail/261223_008220.html"
+          ],
+          "summary": "Suntory's 23 December notice confirms names, employer names and phone numbers of about 3,000 logistics drivers were leaked in the shipping-system incident detected 10 December. Separately, historic HR data for approximately 31,000 employees and 102,000 family members across 37 domestic group entities, and approximately 900 Dynac employees, may have leaked. The potential Dynac scope includes attendance information and, for eight people, birth dates and payroll account details. These groups are not a confirmed total of unique victims. The company restored shipments through an alternative system, reported to the privacy regulator and began notifying affected people; no misuse has been confirmed. This is distinct from its earlier external cloud-storage breach.",
+          "recommended_action": "Verify communications through official Suntory channels. Treat unexpected payroll, delivery or identity-related requests as suspect; affected people should follow individual notices, and those notified of possible bank-account exposure should monitor accounts. Organizations should review segregation and retention of historic HR records.",
+          "relevant_audience": "Suntory logistics contractors, affected employees and families",
+          "display_identity": {
+            "product": "Suntory shipping management and HR systems",
+            "affected_organizations": [
+              {
+                "name": "Suntory",
+                "domain": "suntory.co.jp"
+              },
+              {
+                "name": "Suntory Logistics"
+              },
+              {
+                "name": "Dynac"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Suntory shipping management and HR systems"
+          ],
+          "timeline": [
+            "10 December: intrusion detected and external access blocked.",
+            "12 December: shipments resumed using alternate system.",
+            "17 December: affected data scope identified.",
+            "23 December: privacy regulator notified and individual notifications began."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Suntory shipping management and HR systems\n*Severity:* Not rated\n\n📅 *Timeline*\n10 December: intrusion detected and external access blocked.\n12 December: shipments resumed using alternate system.\n17 December: affected data scope identified.\n23 December: privacy regulator notified and individual notifications began.\n\n🎯 *Relevant audience:* Suntory logistics contractors, affected employees and families\n\n📝 *Summary*\nSuntory's 23 December notice confirms names, employer names and phone numbers of about 3,000 logistics drivers were leaked in the shipping-system incident detected 10 December. Separately, historic HR data for approximately 31,000 employees and 102,000 family members across 37 domestic group entities, and approximately 900 Dynac employees, may have leaked. The potential Dynac scope includes attendance information and, for eight people, birth dates and payroll account details. These groups are not a confirmed total of unique victims. The company restored shipments through an alternative system, reported to the privacy regulator and began notifying affected people; no misuse has been confirmed. This is distinct from its earlier external cloud-storage breach.\n\n✅ *Required action*\nVerify communications through official Suntory channels. Treat unexpected payroll, delivery or identity-related requests as suspect; affected people should follow individual notices, and those notified of possible bank-account exposure should monitor accounts. Organizations should review segregation and retention of historic HR records.\n\n🔗 *Sources*\nhttps://www.suntory.co.jp/note/detail/261223_008220.html",
+            "website": "Title: Suntory shipping-system breach: 3,000 driver records leaked; HR data potentially exposed\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Suntory's 23 December notice confirms names, employer names and phone numbers of about 3,000 logistics drivers were leaked in the shipping-system incident detected 10 December. Separately, historic HR data for approximately 31,000 employees and 102,000 family members across 37 domestic group entities, and approximately 900 Dynac employees, may have leaked. The potential Dynac scope includes attendance information and, for eight people, birth dates and payroll account details. These groups are not a confirmed total of unique victims. The company restored shipments through an alternative system, reported to the privacy regulator and began notifying affected people; no misuse has been confirmed. This is distinct from its earlier external cloud-storage breach.\n\nAffected Technologies: Suntory shipping management and HR systems\n\nTimeline:\n10 December: intrusion detected and external access blocked.\n12 December: shipments resumed using alternate system.\n17 December: affected data scope identified.\n23 December: privacy regulator notified and individual notifications began.\n\nMitigation and Immediate Actions:\nVerify communications through official Suntory channels. Treat unexpected payroll, delivery or identity-related requests as suspect; affected people should follow individual notices, and those notified of possible bank-account exposure should monitor accounts. Organizations should review segregation and retention of historic HR records.\n\nReferences:\nhttps://www.suntory.co.jp/note/detail/261223_008220.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "اختراق نظام الشحن لدى Suntory: تسرب بيانات 3,000 سائق واحتمال كشف بيانات الموارد البشرية",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Suntory shipping management and HR systems",
+              "summary": "أكدت Suntory في 23 ديسمبر تسرب أسماء ونطاق عمل وأرقام هواتف نحو 3,000 من سائقي شركات الخدمات اللوجستية في حادث نظام الشحن المكتشف في 10 ديسمبر. وبشكل منفصل قد تكون تسربت بيانات موارد بشرية تاريخية لنحو 31,000 موظف و102,000 من أفراد أسرهم عبر 37 جهة محلية تابعة للمجموعة، ونحو 900 موظف لدى Dynac. يشمل النطاق المحتمل لدى Dynac بيانات الحضور، وتواريخ الميلاد وحسابات الرواتب لثمانية أشخاص. هذه الأعداد لا تمثل إجمالياً مؤكداً لأشخاص مختلفين. استأنفت الشركة الشحن عبر نظام بديل وأبلغت جهة حماية البيانات وبدأت إخطار المتأثرين، ولم تؤكد إساءة الاستخدام. يختلف هذا الحادث عن اختراق التخزين السحابي الخارجي السابق.",
+              "recommended_action": "تحقق من المراسلات عبر قنوات Suntory الرسمية وانتبه للطلبات غير المتوقعة المتعلقة بالرواتب أو الشحن أو الهوية. اتبع الإخطارات الفردية وراقب الحسابات البنكية عند تلقي إخطار باحتمال كشف بياناتها. راجع فصل بيانات الموارد البشرية التاريخية وسياسات الاحتفاظ بها.",
+              "relevant_audience": "متعاقدو الخدمات اللوجستية وموظفو Suntory وأسرهم المتأثرون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Suntory shipping management and HR systems\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n10 ديسمبر: اكتشاف الاختراق وحجب الوصول الخارجي.\n12 ديسمبر: استئناف الشحن بنظام بديل.\n17 ديسمبر: تحديد نطاق البيانات.\n23 ديسمبر: إبلاغ جهة حماية البيانات وبدء الإخطارات الفردية.\n\n🎯 *الجمهور المعني:* متعاقدو الخدمات اللوجستية وموظفو Suntory وأسرهم المتأثرون\n\n📝 *الملخص*\nأكدت Suntory في 23 ديسمبر تسرب أسماء ونطاق عمل وأرقام هواتف نحو 3,000 من سائقي شركات الخدمات اللوجستية في حادث نظام الشحن المكتشف في 10 ديسمبر. وبشكل منفصل قد تكون تسربت بيانات موارد بشرية تاريخية لنحو 31,000 موظف و102,000 من أفراد أسرهم عبر 37 جهة محلية تابعة للمجموعة، ونحو 900 موظف لدى Dynac. يشمل النطاق المحتمل لدى Dynac بيانات الحضور، وتواريخ الميلاد وحسابات الرواتب لثمانية أشخاص. هذه الأعداد لا تمثل إجمالياً مؤكداً لأشخاص مختلفين. استأنفت الشركة الشحن عبر نظام بديل وأبلغت جهة حماية البيانات وبدأت إخطار المتأثرين، ولم تؤكد إساءة الاستخدام. يختلف هذا الحادث عن اختراق التخزين السحابي الخارجي السابق.\n\n✅ *الإجراء المطلوب*\nتحقق من المراسلات عبر قنوات Suntory الرسمية وانتبه للطلبات غير المتوقعة المتعلقة بالرواتب أو الشحن أو الهوية. اتبع الإخطارات الفردية وراقب الحسابات البنكية عند تلقي إخطار باحتمال كشف بياناتها. راجع فصل بيانات الموارد البشرية التاريخية وسياسات الاحتفاظ بها.\n\n🔗 *المصادر*\nhttps://www.suntory.co.jp/note/detail/261223_008220.html",
+                "website": "العنوان: اختراق نظام الشحن لدى Suntory: تسرب بيانات 3,000 سائق واحتمال كشف بيانات الموارد البشرية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت Suntory في 23 ديسمبر تسرب أسماء ونطاق عمل وأرقام هواتف نحو 3,000 من سائقي شركات الخدمات اللوجستية في حادث نظام الشحن المكتشف في 10 ديسمبر. وبشكل منفصل قد تكون تسربت بيانات موارد بشرية تاريخية لنحو 31,000 موظف و102,000 من أفراد أسرهم عبر 37 جهة محلية تابعة للمجموعة، ونحو 900 موظف لدى Dynac. يشمل النطاق المحتمل لدى Dynac بيانات الحضور، وتواريخ الميلاد وحسابات الرواتب لثمانية أشخاص. هذه الأعداد لا تمثل إجمالياً مؤكداً لأشخاص مختلفين. استأنفت الشركة الشحن عبر نظام بديل وأبلغت جهة حماية البيانات وبدأت إخطار المتأثرين، ولم تؤكد إساءة الاستخدام. يختلف هذا الحادث عن اختراق التخزين السحابي الخارجي السابق.\n\nالتقنيات المتأثرة: Suntory shipping management and HR systems\n\nالتسلسل الزمني:\n10 ديسمبر: اكتشاف الاختراق وحجب الوصول الخارجي.\n12 ديسمبر: استئناف الشحن بنظام بديل.\n17 ديسمبر: تحديد نطاق البيانات.\n23 ديسمبر: إبلاغ جهة حماية البيانات وبدء الإخطارات الفردية.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من المراسلات عبر قنوات Suntory الرسمية وانتبه للطلبات غير المتوقعة المتعلقة بالرواتب أو الشحن أو الهوية. اتبع الإخطارات الفردية وراقب الحسابات البنكية عند تلقي إخطار باحتمال كشف بياناتها. راجع فصل بيانات الموارد البشرية التاريخية وسياسات الاحتفاظ بها.\n\nالمراجع:\nhttps://www.suntory.co.jp/note/detail/261223_008220.html"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.suntory.co.jp/note/detail/261223_008220.html"
+            ],
+            "checked_at": "2026-12-24T12:57:19.225Z",
+            "reason": "No verified deliberate sector targeting."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Suntory shipping management and HR systems",
+        "affected_organizations": [
+          {
+            "name": "Suntory",
+            "domain": "suntory.co.jp"
+          },
+          {
+            "name": "Suntory Logistics"
+          },
+          {
+            "name": "Dynac"
+          }
+        ]
+      }
     },
     {
       "id": "news-5z9zf4",
@@ -79418,12 +79744,12 @@
     {
       "id": "news-l7xphy",
       "type": "news",
-      "title": "TeamSpirit — Data Breach",
+      "title": "TeamSpirit confirms credential revocation and revised sensitive-data scope",
       "product": "TeamSpirit",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-07T08:23:14.427Z",
-      "updated_at": "2026-11-07T08:23:14.427Z",
+      "updated_at": "2026-12-24T12:00:24.172Z",
       "events": [
         {
           "id": "evt-2026-11-07-1xc3xgy",
@@ -79436,8 +79762,77 @@
           "summary": "TeamSpirit confirmed theft of 28,824 deduplicated personal-information records. An attacker accessed a development server and used credentials stored there to retrieve cloud data. The records included customer contacts and users, support requests, separately held copies of attendance records, and employee or former-employee information. The company identified 35 records containing sensitive personal information, without specifying its type. It did not confirm intrusion into production attendance or work data.",
           "recommended_action": "1. Follow any individual notice from TeamSpirit and independently verify unexpected communications claiming to be from the company. 2. Do not disclose authentication information in response to unsolicited calls or emails.",
           "product": "TeamSpirit"
+        },
+        {
+          "id": "evt-live-teamspirit-data-breach-remediation-update-2026-12-18",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "TeamSpirit confirms credential revocation and revised sensitive-data scope",
+          "product": "TeamSpirit development server and cloud environment",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T12:00:24.172Z",
+          "source_date": "2026-12-18",
+          "sources": [
+            "https://corp.teamspirit.com/news/information/2026/12/2026_1218_01/"
+          ],
+          "summary": "TeamSpirit's 18 December investigation update retains the confirmed total of 28,824 deduplicated personal-data records, but revises sensitive inquiry records from 35 to 28. All leaked credentials that were still valid have been revoked; the credentials used by the intruder did not include access to customers' environments. Reviewable logs showed no traces before 27 October, which does not exclude earlier activity beyond retained evidence. TeamSpirit attributes the incident to configuration, credential-management and monitoring shortcomings, not a newly disclosed third-party vulnerability. The development server was stopped, multi-factor authentication mandated for externally accessible services and cloud monitoring introduced. Additional access, logging and design work is planned. No misuse was confirmed.",
+          "recommended_action": "Review official notices and reset reused exposed credentials. Verify supplier remediation, monitor abnormal authentication activity, and assess access controls and retained customer data. Do not assume the planned cloud audit has been completed.",
+          "relevant_audience": "TeamSpirit customers and security teams managing development and cloud environments",
+          "display_identity": {
+            "product": "TeamSpirit development server and cloud environment",
+            "affected_organizations": [
+              {
+                "name": "TeamSpirit",
+                "domain": "teamspirit.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "TeamSpirit development server and cloud environment"
+          ],
+          "timeline": [
+            "6 November: initial breach disclosure.",
+            "18 December: confirmed credential revocation and corrected sensitive-data count."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* TeamSpirit development server and cloud environment\n*Severity:* Not rated\n\n📅 *Timeline*\n6 November: initial breach disclosure.\n18 December: confirmed credential revocation and corrected sensitive-data count.\n\n🎯 *Relevant audience:* TeamSpirit customers and security teams managing development and cloud environments\n\n📝 *Summary*\nTeamSpirit's 18 December investigation update retains the confirmed total of 28,824 deduplicated personal-data records, but revises sensitive inquiry records from 35 to 28. All leaked credentials that were still valid have been revoked; the credentials used by the intruder did not include access to customers' environments. Reviewable logs showed no traces before 27 October, which does not exclude earlier activity beyond retained evidence. TeamSpirit attributes the incident to configuration, credential-management and monitoring shortcomings, not a newly disclosed third-party vulnerability. The development server was stopped, multi-factor authentication mandated for externally accessible services and cloud monitoring introduced. Additional access, logging and design work is planned. No misuse was confirmed.\n\n✅ *Required action*\nReview official notices and reset reused exposed credentials. Verify supplier remediation, monitor abnormal authentication activity, and assess access controls and retained customer data. Do not assume the planned cloud audit has been completed.\n\n🔗 *Sources*\nhttps://corp.teamspirit.com/news/information/2026/12/2026_1218_01/",
+            "website": "Title: TeamSpirit confirms credential revocation and revised sensitive-data scope\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: TeamSpirit's 18 December investigation update retains the confirmed total of 28,824 deduplicated personal-data records, but revises sensitive inquiry records from 35 to 28. All leaked credentials that were still valid have been revoked; the credentials used by the intruder did not include access to customers' environments. Reviewable logs showed no traces before 27 October, which does not exclude earlier activity beyond retained evidence. TeamSpirit attributes the incident to configuration, credential-management and monitoring shortcomings, not a newly disclosed third-party vulnerability. The development server was stopped, multi-factor authentication mandated for externally accessible services and cloud monitoring introduced. Additional access, logging and design work is planned. No misuse was confirmed.\n\nAffected Technologies: TeamSpirit development server and cloud environment\n\nTimeline:\n6 November: initial breach disclosure.\n18 December: confirmed credential revocation and corrected sensitive-data count.\n\nMitigation and Immediate Actions:\nReview official notices and reset reused exposed credentials. Verify supplier remediation, monitor abnormal authentication activity, and assess access controls and retained customer data. Do not assume the planned cloud audit has been completed.\n\nReferences:\nhttps://corp.teamspirit.com/news/information/2026/12/2026_1218_01/"
+          },
+          "translations": {
+            "ar": {
+              "title": "TeamSpirit تؤكد إلغاء بيانات الاعتماد وتصحيح نطاق البيانات الحساسة",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "TeamSpirit development server and cloud environment",
+              "summary": "أبقت TeamSpirit في تحديث التحقيق بتاريخ 18 ديسمبر على إجمالي 28,824 سجلاً شخصياً مسرباً بعد إزالة التكرار، وصححت عدد سجلات الاستفسارات الحساسة من 35 إلى 28. ألغيت جميع بيانات الاعتماد المسربة التي ظلت سارية، ولم تشمل بيانات الاعتماد المستخدمة في الاختراق الوصول إلى بيئات العملاء. لم تظهر آثار قبل 27 أكتوبر في السجلات المتاحة، دون استبعاد نشاط سابق خارج الأدلة المحفوظة. نسبت الشركة الحادث إلى قصور الإعدادات وإدارة بيانات الاعتماد والمراقبة، وليس إلى ثغرة جديدة لدى مزود خارجي. أوقفت خادم التطوير وفرضت المصادقة متعددة العوامل للخدمات المتاحة خارجياً وبدأت مراقبة البيئة السحابية. تخطط لتحسينات إضافية في الوصول والسجلات والتصميم، ولم تؤكد إساءة الاستخدام.",
+              "recommended_action": "راجع الإخطارات الرسمية وغيّر بيانات الاعتماد المكشوفة المعاد استخدامها. تحقق من معالجة المزود وراقب نشاط المصادقة غير المعتاد وراجع ضوابط الوصول والبيانات المحتفظ بها. لا تفترض اكتمال تدقيق السحابة المخطط له.",
+              "relevant_audience": "عملاء TeamSpirit وفرق أمن بيئات التطوير والسحابة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* TeamSpirit development server and cloud environment\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n6 نوفمبر: الإعلان الأول عن الاختراق.\n18 ديسمبر: تأكيد إلغاء بيانات الاعتماد وتصحيح عدد السجلات الحساسة.\n\n🎯 *الجمهور المعني:* عملاء TeamSpirit وفرق أمن بيئات التطوير والسحابة\n\n📝 *الملخص*\nأبقت TeamSpirit في تحديث التحقيق بتاريخ 18 ديسمبر على إجمالي 28,824 سجلاً شخصياً مسرباً بعد إزالة التكرار، وصححت عدد سجلات الاستفسارات الحساسة من 35 إلى 28. ألغيت جميع بيانات الاعتماد المسربة التي ظلت سارية، ولم تشمل بيانات الاعتماد المستخدمة في الاختراق الوصول إلى بيئات العملاء. لم تظهر آثار قبل 27 أكتوبر في السجلات المتاحة، دون استبعاد نشاط سابق خارج الأدلة المحفوظة. نسبت الشركة الحادث إلى قصور الإعدادات وإدارة بيانات الاعتماد والمراقبة، وليس إلى ثغرة جديدة لدى مزود خارجي. أوقفت خادم التطوير وفرضت المصادقة متعددة العوامل للخدمات المتاحة خارجياً وبدأت مراقبة البيئة السحابية. تخطط لتحسينات إضافية في الوصول والسجلات والتصميم، ولم تؤكد إساءة الاستخدام.\n\n✅ *الإجراء المطلوب*\nراجع الإخطارات الرسمية وغيّر بيانات الاعتماد المكشوفة المعاد استخدامها. تحقق من معالجة المزود وراقب نشاط المصادقة غير المعتاد وراجع ضوابط الوصول والبيانات المحتفظ بها. لا تفترض اكتمال تدقيق السحابة المخطط له.\n\n🔗 *المصادر*\nhttps://corp.teamspirit.com/news/information/2026/12/2026_1218_01/",
+                "website": "العنوان: TeamSpirit تؤكد إلغاء بيانات الاعتماد وتصحيح نطاق البيانات الحساسة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أبقت TeamSpirit في تحديث التحقيق بتاريخ 18 ديسمبر على إجمالي 28,824 سجلاً شخصياً مسرباً بعد إزالة التكرار، وصححت عدد سجلات الاستفسارات الحساسة من 35 إلى 28. ألغيت جميع بيانات الاعتماد المسربة التي ظلت سارية، ولم تشمل بيانات الاعتماد المستخدمة في الاختراق الوصول إلى بيئات العملاء. لم تظهر آثار قبل 27 أكتوبر في السجلات المتاحة، دون استبعاد نشاط سابق خارج الأدلة المحفوظة. نسبت الشركة الحادث إلى قصور الإعدادات وإدارة بيانات الاعتماد والمراقبة، وليس إلى ثغرة جديدة لدى مزود خارجي. أوقفت خادم التطوير وفرضت المصادقة متعددة العوامل للخدمات المتاحة خارجياً وبدأت مراقبة البيئة السحابية. تخطط لتحسينات إضافية في الوصول والسجلات والتصميم، ولم تؤكد إساءة الاستخدام.\n\nالتقنيات المتأثرة: TeamSpirit development server and cloud environment\n\nالتسلسل الزمني:\n6 نوفمبر: الإعلان الأول عن الاختراق.\n18 ديسمبر: تأكيد إلغاء بيانات الاعتماد وتصحيح عدد السجلات الحساسة.\n\nإجراءات التخفيف والإجراءات الفورية:\nراجع الإخطارات الرسمية وغيّر بيانات الاعتماد المكشوفة المعاد استخدامها. تحقق من معالجة المزود وراقب نشاط المصادقة غير المعتاد وراجع ضوابط الوصول والبيانات المحتفظ بها. لا تفترض اكتمال تدقيق السحابة المخطط له.\n\nالمراجع:\nhttps://corp.teamspirit.com/news/information/2026/12/2026_1218_01/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://corp.teamspirit.com/news/information/2026/12/2026_1218_01/"
+            ],
+            "checked_at": "2026-12-24T12:57:19.225Z",
+            "reason": "No verified deliberate sector targeting."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "TeamSpirit development server and cloud environment",
+        "affected_organizations": [
+          {
+            "name": "TeamSpirit",
+            "domain": "teamspirit.com"
+          }
+        ]
+      }
     },
     {
       "id": "news-xfjqia",
