@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T19:57:11.539Z",
+    "last_included_at": "2026-12-24T20:57:44.496Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2035,
+    "records": 2036,
     "vulnerability": 540,
-    "news": 1495,
+    "news": 1496,
     "updates": 2116
   },
   "items": [
@@ -5427,16 +5427,21 @@
     {
       "id": "news-live-bpost-cyber-shipping-disruption-2026-12-19",
       "type": "news",
-      "title": "Bpost cyber incident interrupts shipping labels and some Belgian parcel services",
-      "product": "bpost Shipping Manager and Belgian parcel shipping",
+      "title": "Bpost confirms exfiltration of identity-card data for 292,000 citizens",
+      "product": "Bpost Sign4Me and business contact database",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-21T20:57:38.929Z",
-      "updated_at": "2026-12-21T20:57:38.929Z",
+      "updated_at": "2026-12-24T19:59:48.889Z",
       "display_identity": {
+        "product": "Bpost Sign4Me and business contact database",
+        "company": {
+          "name": "Bpost",
+          "domain": "bpost.be"
+        },
         "affected_organizations": [
           {
-            "name": "bpost",
+            "name": "Bpost",
             "domain": "bpost.be"
           }
         ]
@@ -5505,6 +5510,72 @@
             }
           },
           "delayed_alert": true
+        },
+        {
+          "id": "evt-live-bpost-confirmed-data-exfiltration-2026-12-22",
+          "type": "Cyber News – Data Breach Update",
+          "title": "Bpost confirms exfiltration of identity-card data for 292,000 citizens",
+          "product": "Bpost Sign4Me and business contact database",
+          "severity": "Not rated",
+          "reported_at": "2026-12-24T19:59:48.889Z",
+          "source_date": "2026-12-22",
+          "cves": [],
+          "sources": [
+            "https://press.bnode.com/cyberattack-bpost-confirms-that-personal-data-has-been-unlawfully-extracted",
+            "https://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0"
+          ],
+          "summary": "In an update to the December 18 cyberattack, Bpost confirmed that data was extracted. This includes identity-card data relating to 292,000 citizens using Sign4Me for registered mail. Customers who authenticated via itsme were not affected. A separate B2B database contained approximately 100,000 professional contacts, including names, business email addresses and work addresses. The database is not directly linked to operational mail and parcel systems. These figures represent different datasets and should not be added as a unique-person count. Bpost notified authorities and will contact affected people directly. No confirmed misuse or total restoration was established.",
+          "recommended_action": "Verify any unexpected postal, identity or payment request through official Bpost channels; avoid unsolicited links and report suspicious communications. Affected businesses should alert staff to impersonation using previously exposed contact details and review unusual requests. Follow Bpost and the authorities' direct guidance.",
+          "relevant_audience": "Bpost Sign4Me users, business contacts and Belgian logistics organizations",
+          "display_identity": {
+            "product": "Bpost Sign4Me and business contact database",
+            "company": {
+              "name": "Bpost",
+              "domain": "bpost.be"
+            },
+            "affected_organizations": [
+              {
+                "name": "Bpost",
+                "domain": "bpost.be"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Sign4Me identity-card data; separate B2B contact database"
+          ],
+          "timeline": [
+            "18 December: Bpost detected the cyberattack.",
+            "22 December: company confirmed data extraction and scope."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach Update\n\n*Product:* Bpost Sign4Me and business contact database\n*Severity:* Not rated\n*Affected scope:* Sign4Me identity-card data; separate B2B contact database\n\n📅 *Timeline*\n18 December: Bpost detected the cyberattack.\n22 December: company confirmed data extraction and scope.\n\n🎯 *Relevant audience:* Bpost Sign4Me users, business contacts and Belgian logistics organizations\n\n📝 *Summary*\nIn an update to the December 18 cyberattack, Bpost confirmed that data was extracted. This includes identity-card data relating to 292,000 citizens using Sign4Me for registered mail. Customers who authenticated via itsme were not affected. A separate B2B database contained approximately 100,000 professional contacts, including names, business email addresses and work addresses. The database is not directly linked to operational mail and parcel systems. These figures represent different datasets and should not be added as a unique-person count. Bpost notified authorities and will contact affected people directly. No confirmed misuse or total restoration was established.\n\n✅ *Required action*\nVerify any unexpected postal, identity or payment request through official Bpost channels; avoid unsolicited links and report suspicious communications. Affected businesses should alert staff to impersonation using previously exposed contact details and review unusual requests. Follow Bpost and the authorities' direct guidance.\n\n🔗 *Sources*\nhttps://press.bnode.com/cyberattack-bpost-confirms-that-personal-data-has-been-unlawfully-extracted\nhttps://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0",
+            "website": "Title: Bpost confirms exfiltration of identity-card data for 292,000 citizens\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach Update\nTLP: CLEAR\n\nOverview: In an update to the December 18 cyberattack, Bpost confirmed that data was extracted. This includes identity-card data relating to 292,000 citizens using Sign4Me for registered mail. Customers who authenticated via itsme were not affected. A separate B2B database contained approximately 100,000 professional contacts, including names, business email addresses and work addresses. The database is not directly linked to operational mail and parcel systems. These figures represent different datasets and should not be added as a unique-person count. Bpost notified authorities and will contact affected people directly. No confirmed misuse or total restoration was established.\n\nAffected Technologies: Sign4Me identity-card data; separate B2B contact database\n\nTimeline:\n18 December: Bpost detected the cyberattack.\n22 December: company confirmed data extraction and scope.\n\nMitigation and Immediate Actions:\nVerify any unexpected postal, identity or payment request through official Bpost channels; avoid unsolicited links and report suspicious communications. Affected businesses should alert staff to impersonation using previously exposed contact details and review unusual requests. Follow Bpost and the authorities' direct guidance.\n\nReferences:\nhttps://press.bnode.com/cyberattack-bpost-confirms-that-personal-data-has-been-unlawfully-extracted\nhttps://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0"
+          },
+          "translations": {
+            "ar": {
+              "title": "Bpost تؤكد تسريب بيانات هويات 292 ألف مواطن",
+              "type": "خبر سيبراني – تحديث تسرب بيانات",
+              "product": "Bpost Sign4Me and business contact database",
+              "summary": "أكدت Bpost في تحديث لحادث 18 ديسمبر استخراج بيانات شخصية، تشمل بيانات بطاقات هوية 292 ألف مواطن استخدموا خدمة Sign4Me للبريد المسجل. لم تتأثر بيانات العملاء الذين استخدموا itsme للمصادقة على الخدمة. وشملت البيانات قاعدة منفصلة تضم نحو 100 ألف جهة اتصال مهنية بأسماء وعناوين بريد إلكتروني وعناوين عمل. لا ترتبط هذه القاعدة مباشرة بأنظمة تشغيل البريد والطرود. الأعداد تخص مجموعتي بيانات مختلفتين ولا يجوز جمعها باعتبارها عدداً لأشخاص فريدين. أخطرت الشركة السلطات وستتواصل مباشرة مع المتأثرين. لم يتأكد إساءة استخدام البيانات أو استعادة الخدمات بالكامل.",
+              "recommended_action": "تحقق من أي طلب غير متوقع متعلق بالبريد أو الهوية أو الدفع عبر قنوات Bpost الرسمية، وتجنب الروابط غير المطلوبة وأبلغ عن الرسائل المشبوهة. على المؤسسات المتأثرة تنبيه موظفيها لمحاولات الانتحال باستخدام بيانات الاتصال المكشوفة والتحقق من الطلبات غير المعتادة. اتبع إرشادات Bpost والسلطات.",
+              "relevant_audience": "مستخدمو Sign4Me وجهات الاتصال المهنية والمؤسسات اللوجستية البلجيكية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث تسرب بيانات\n\n*المنتج:* Bpost Sign4Me and business contact database\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* بيانات بطاقات الهوية في خدمة Sign4Me؛ قاعدة بيانات جهات الاتصال المهنية المنفصلة\n\n📅 *التسلسل الزمني*\n18 ديسمبر: اكتشاف الهجوم.\n22 ديسمبر: أكدت الشركة استخراج البيانات والنطاق.\n\n🎯 *الجمهور المعني:* مستخدمو Sign4Me وجهات الاتصال المهنية والمؤسسات اللوجستية البلجيكية\n\n📝 *الملخص*\nأكدت Bpost في تحديث لحادث 18 ديسمبر استخراج بيانات شخصية، تشمل بيانات بطاقات هوية 292 ألف مواطن استخدموا خدمة Sign4Me للبريد المسجل. لم تتأثر بيانات العملاء الذين استخدموا itsme للمصادقة على الخدمة. وشملت البيانات قاعدة منفصلة تضم نحو 100 ألف جهة اتصال مهنية بأسماء وعناوين بريد إلكتروني وعناوين عمل. لا ترتبط هذه القاعدة مباشرة بأنظمة تشغيل البريد والطرود. الأعداد تخص مجموعتي بيانات مختلفتين ولا يجوز جمعها باعتبارها عدداً لأشخاص فريدين. أخطرت الشركة السلطات وستتواصل مباشرة مع المتأثرين. لم يتأكد إساءة استخدام البيانات أو استعادة الخدمات بالكامل.\n\n✅ *الإجراء المطلوب*\nتحقق من أي طلب غير متوقع متعلق بالبريد أو الهوية أو الدفع عبر قنوات Bpost الرسمية، وتجنب الروابط غير المطلوبة وأبلغ عن الرسائل المشبوهة. على المؤسسات المتأثرة تنبيه موظفيها لمحاولات الانتحال باستخدام بيانات الاتصال المكشوفة والتحقق من الطلبات غير المعتادة. اتبع إرشادات Bpost والسلطات.\n\n🔗 *المصادر*\nhttps://press.bnode.com/cyberattack-bpost-confirms-that-personal-data-has-been-unlawfully-extracted\nhttps://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0",
+                "website": "العنوان: Bpost تؤكد تسريب بيانات هويات 292 ألف مواطن\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت Bpost في تحديث لحادث 18 ديسمبر استخراج بيانات شخصية، تشمل بيانات بطاقات هوية 292 ألف مواطن استخدموا خدمة Sign4Me للبريد المسجل. لم تتأثر بيانات العملاء الذين استخدموا itsme للمصادقة على الخدمة. وشملت البيانات قاعدة منفصلة تضم نحو 100 ألف جهة اتصال مهنية بأسماء وعناوين بريد إلكتروني وعناوين عمل. لا ترتبط هذه القاعدة مباشرة بأنظمة تشغيل البريد والطرود. الأعداد تخص مجموعتي بيانات مختلفتين ولا يجوز جمعها باعتبارها عدداً لأشخاص فريدين. أخطرت الشركة السلطات وستتواصل مباشرة مع المتأثرين. لم يتأكد إساءة استخدام البيانات أو استعادة الخدمات بالكامل.\n\nالنطاق المتأثر: بيانات بطاقات الهوية في خدمة Sign4Me؛ قاعدة بيانات جهات الاتصال المهنية المنفصلة\n\nالتسلسل الزمني:\n18 ديسمبر: اكتشاف الهجوم.\n22 ديسمبر: أكدت الشركة استخراج البيانات والنطاق.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من أي طلب غير متوقع متعلق بالبريد أو الهوية أو الدفع عبر قنوات Bpost الرسمية، وتجنب الروابط غير المطلوبة وأبلغ عن الرسائل المشبوهة. على المؤسسات المتأثرة تنبيه موظفيها لمحاولات الانتحال باستخدام بيانات الاتصال المكشوفة والتحقق من الطلبات غير المعتادة. اتبع إرشادات Bpost والسلطات.\n\nالمراجع:\nhttps://press.bnode.com/cyberattack-bpost-confirms-that-personal-data-has-been-unlawfully-extracted\nhttps://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://press.bnode.com/cyberattack-bpost-confirms-that-personal-data-has-been-unlawfully-extracted",
+              "https://www.bpost.be/en/faq/was-personal-data-stolen-during-cybersecurity-incident-0"
+            ],
+            "checked_at": "2026-12-24T20:57:44.496Z",
+            "reason": "No verified deliberate sector targeting."
+          }
         }
       ]
     },
@@ -96507,25 +96578,25 @@
     },
     {
       "id": "news-live-yazio-user-data-breach-2026-12-17",
-      "title": "Yazio breach: regulator reportedly estimates 26.5 million affected users",
+      "title": "Yazio confirms user information was copied using compromised credentials",
       "type": "news",
       "product": "Yazio nutrition and fitness app",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-21T23:57:10.521Z",
-      "updated_at": "2026-12-22T16:59:54.032Z",
+      "updated_at": "2026-12-24T19:59:48.889Z",
       "display_identity": {
+        "product": "Yazio nutrition and fitness app",
+        "company": {
+          "name": "YAZIO GmbH",
+          "domain": "yazio.com"
+        },
         "affected_organizations": [
           {
             "name": "YAZIO GmbH",
             "domain": "yazio.com"
           }
-        ],
-        "product": "Yazio nutrition and fitness app",
-        "company": {
-          "name": "YAZIO GmbH",
-          "domain": "yazio.com"
-        }
+        ]
       },
       "events": [
         {
@@ -96661,6 +96732,73 @@
           },
           "delayed_alert": true,
           "delay_reason": "The regulator's reported estimate was identified during follow-up reporting; the user-data exposure remains relevant to impersonation risk."
+        },
+        {
+          "id": "evt-live-yazio-confirmed-copying-notice-2026-12-24",
+          "type": "Cyber News – Data Breach Update",
+          "title": "Yazio confirms user information was copied using compromised credentials",
+          "product": "Yazio nutrition and fitness app",
+          "severity": "Not rated",
+          "reported_at": "2026-12-24T19:59:48.889Z",
+          "source_date": null,
+          "cves": [],
+          "sources": [
+            "https://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach",
+            "https://help.yazio.com/hc/pt-br/articles/53342829722129-Important-Security-Update-from-Yazio"
+          ],
+          "summary": "Yazio’s own undated notice now explicitly confirms that an unauthorized individual used compromised credentials to copy user information on 15–16 November. This is the same incident previously reported, not a new intrusion. The data may include email, profile details such as name and birth date, nutrition and fitness measurements and goals, subscription and invoice information; for a small subset, location, device/IP details, support communications or connected service information may also be involved. Yazio says passwords, full card numbers and bank account numbers were not accessed. The earlier reported regulator estimate of 26.5 million affected users is not a verified count of copied records; this notice does not provide a number. The company blocked access, replaced compromised credentials and disconnected Polar integrations.",
+          "recommended_action": "Open the Yazio app directly for account checks and verify unexpected messages through official support. Avoid unsolicited links or attachments and never provide personal or payment information in response to breach-themed messages. Reconnect Polar only through the app if desired.",
+          "relevant_audience": "Yazio users",
+          "display_identity": {
+            "product": "Yazio nutrition and fitness app",
+            "company": {
+              "name": "YAZIO GmbH",
+              "domain": "yazio.com"
+            },
+            "affected_organizations": [
+              {
+                "name": "YAZIO GmbH",
+                "domain": "yazio.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Internal user information, app profile and linked-service information"
+          ],
+          "timeline": [
+            "15–16 November: user information copied.",
+            "17 November: warning received; 18 November: breach confirmed.",
+            "Undated issuer notice verified 24 December; original publication date unknown."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach Update\n\n*Product:* Yazio nutrition and fitness app\n*Severity:* Not rated\n*Affected scope:* Internal user information, app profile and linked-service information\n\n📅 *Timeline*\n15–16 November: user information copied.\n17 November: warning received; 18 November: breach confirmed.\nUndated issuer notice verified 24 December; original publication date unknown.\n\n🎯 *Relevant audience:* Yazio users\n\n📝 *Summary*\nYazio’s own undated notice now explicitly confirms that an unauthorized individual used compromised credentials to copy user information on 15–16 November. This is the same incident previously reported, not a new intrusion. The data may include email, profile details such as name and birth date, nutrition and fitness measurements and goals, subscription and invoice information; for a small subset, location, device/IP details, support communications or connected service information may also be involved. Yazio says passwords, full card numbers and bank account numbers were not accessed. The earlier reported regulator estimate of 26.5 million affected users is not a verified count of copied records; this notice does not provide a number. The company blocked access, replaced compromised credentials and disconnected Polar integrations.\n\n✅ *Required action*\nOpen the Yazio app directly for account checks and verify unexpected messages through official support. Avoid unsolicited links or attachments and never provide personal or payment information in response to breach-themed messages. Reconnect Polar only through the app if desired.\n\n🔗 *Sources*\nhttps://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach\nhttps://help.yazio.com/hc/pt-br/articles/53342829722129-Important-Security-Update-from-Yazio",
+            "website": "Title: Yazio confirms user information was copied using compromised credentials\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach Update\nTLP: CLEAR\n\nOverview: Yazio’s own undated notice now explicitly confirms that an unauthorized individual used compromised credentials to copy user information on 15–16 November. This is the same incident previously reported, not a new intrusion. The data may include email, profile details such as name and birth date, nutrition and fitness measurements and goals, subscription and invoice information; for a small subset, location, device/IP details, support communications or connected service information may also be involved. Yazio says passwords, full card numbers and bank account numbers were not accessed. The earlier reported regulator estimate of 26.5 million affected users is not a verified count of copied records; this notice does not provide a number. The company blocked access, replaced compromised credentials and disconnected Polar integrations.\n\nAffected Technologies: Internal user information, app profile and linked-service information\n\nTimeline:\n15–16 November: user information copied.\n17 November: warning received; 18 November: breach confirmed.\nUndated issuer notice verified 24 December; original publication date unknown.\n\nMitigation and Immediate Actions:\nOpen the Yazio app directly for account checks and verify unexpected messages through official support. Avoid unsolicited links or attachments and never provide personal or payment information in response to breach-themed messages. Reconnect Polar only through the app if desired.\n\nReferences:\nhttps://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach\nhttps://help.yazio.com/hc/pt-br/articles/53342829722129-Important-Security-Update-from-Yazio"
+          },
+          "translations": {
+            "ar": {
+              "title": "Yazio تؤكد نسخ بيانات المستخدمين باستخدام بيانات اعتماد مخترقة",
+              "type": "خبر سيبراني – تحديث تسرب بيانات",
+              "product": "Yazio nutrition and fitness app",
+              "summary": "أكد إخطار Yazio المنشور دون تاريخ صريح أن طرفاً غير مصرح له استخدم بيانات اعتماد مخترقة لنسخ معلومات المستخدمين يومي 15 و16 نوفمبر. يتعلق ذلك بالحادث نفسه الذي سبق الإبلاغ عنه وليس اختراقاً جديداً. قد تشمل البيانات البريد الإلكتروني وبيانات الملف الشخصي كالاسم وتاريخ الميلاد والقياسات والأهداف الغذائية والرياضية وبيانات الاشتراكات والفواتير؛ وقد تشمل لدى فئة صغيرة الموقع ومعرّفات الأجهزة وعناوين IP ومراسلات الدعم وبيانات الخدمات المرتبطة. وتؤكد الشركة عدم الوصول إلى كلمات المرور أو أرقام البطاقات الكاملة أو الحسابات المصرفية. لا يمثل التقدير المنقول سابقاً عن الجهة الرقابية البالغ 26.5 مليون مستخدم عدداً مؤكداً للسجلات المنسوخة؛ ولم يحدد الإخطار عدداً. حجبت الشركة الوصول واستبدلت بيانات الاعتماد المخترقة وفصلت ارتباطات Polar.",
+              "recommended_action": "افتح تطبيق Yazio مباشرة لفحص الحساب وتحقق من الرسائل غير المتوقعة عبر الدعم الرسمي. تجنب الروابط والمرفقات غير المطلوبة ولا تقدم بيانات شخصية أو معلومات دفع استجابة لرسائل تتعلق بالحادث. أعد ربط Polar من داخل التطبيق عند الرغبة.",
+              "relevant_audience": "مستخدمو Yazio",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث تسرب بيانات\n\n*المنتج:* Yazio nutrition and fitness app\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* بيانات المستخدمين الداخلية وملفاتهم الشخصية وبيانات الخدمات المرتبطة\n\n📅 *التسلسل الزمني*\n15–16 نوفمبر: نسخ معلومات المستخدمين.\n17 نوفمبر: تلقي تحذير؛ 18 نوفمبر: تأكيد الاختراق.\n24 ديسمبر: التحقق من إخطار الشركة غير المؤرخ؛ تاريخ نشره الأصلي غير معروف.\n\n🎯 *الجمهور المعني:* مستخدمو Yazio\n\n📝 *الملخص*\nأكد إخطار Yazio المنشور دون تاريخ صريح أن طرفاً غير مصرح له استخدم بيانات اعتماد مخترقة لنسخ معلومات المستخدمين يومي 15 و16 نوفمبر. يتعلق ذلك بالحادث نفسه الذي سبق الإبلاغ عنه وليس اختراقاً جديداً. قد تشمل البيانات البريد الإلكتروني وبيانات الملف الشخصي كالاسم وتاريخ الميلاد والقياسات والأهداف الغذائية والرياضية وبيانات الاشتراكات والفواتير؛ وقد تشمل لدى فئة صغيرة الموقع ومعرّفات الأجهزة وعناوين IP ومراسلات الدعم وبيانات الخدمات المرتبطة. وتؤكد الشركة عدم الوصول إلى كلمات المرور أو أرقام البطاقات الكاملة أو الحسابات المصرفية. لا يمثل التقدير المنقول سابقاً عن الجهة الرقابية البالغ 26.5 مليون مستخدم عدداً مؤكداً للسجلات المنسوخة؛ ولم يحدد الإخطار عدداً. حجبت الشركة الوصول واستبدلت بيانات الاعتماد المخترقة وفصلت ارتباطات Polar.\n\n✅ *الإجراء المطلوب*\nافتح تطبيق Yazio مباشرة لفحص الحساب وتحقق من الرسائل غير المتوقعة عبر الدعم الرسمي. تجنب الروابط والمرفقات غير المطلوبة ولا تقدم بيانات شخصية أو معلومات دفع استجابة لرسائل تتعلق بالحادث. أعد ربط Polar من داخل التطبيق عند الرغبة.\n\n🔗 *المصادر*\nhttps://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach\nhttps://help.yazio.com/hc/pt-br/articles/53342829722129-Important-Security-Update-from-Yazio",
+                "website": "العنوان: Yazio تؤكد نسخ بيانات المستخدمين باستخدام بيانات اعتماد مخترقة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكد إخطار Yazio المنشور دون تاريخ صريح أن طرفاً غير مصرح له استخدم بيانات اعتماد مخترقة لنسخ معلومات المستخدمين يومي 15 و16 نوفمبر. يتعلق ذلك بالحادث نفسه الذي سبق الإبلاغ عنه وليس اختراقاً جديداً. قد تشمل البيانات البريد الإلكتروني وبيانات الملف الشخصي كالاسم وتاريخ الميلاد والقياسات والأهداف الغذائية والرياضية وبيانات الاشتراكات والفواتير؛ وقد تشمل لدى فئة صغيرة الموقع ومعرّفات الأجهزة وعناوين IP ومراسلات الدعم وبيانات الخدمات المرتبطة. وتؤكد الشركة عدم الوصول إلى كلمات المرور أو أرقام البطاقات الكاملة أو الحسابات المصرفية. لا يمثل التقدير المنقول سابقاً عن الجهة الرقابية البالغ 26.5 مليون مستخدم عدداً مؤكداً للسجلات المنسوخة؛ ولم يحدد الإخطار عدداً. حجبت الشركة الوصول واستبدلت بيانات الاعتماد المخترقة وفصلت ارتباطات Polar.\n\nالنطاق المتأثر: بيانات المستخدمين الداخلية وملفاتهم الشخصية وبيانات الخدمات المرتبطة\n\nالتسلسل الزمني:\n15–16 نوفمبر: نسخ معلومات المستخدمين.\n17 نوفمبر: تلقي تحذير؛ 18 نوفمبر: تأكيد الاختراق.\n24 ديسمبر: التحقق من إخطار الشركة غير المؤرخ؛ تاريخ نشره الأصلي غير معروف.\n\nإجراءات التخفيف والإجراءات الفورية:\nافتح تطبيق Yazio مباشرة لفحص الحساب وتحقق من الرسائل غير المتوقعة عبر الدعم الرسمي. تجنب الروابط والمرفقات غير المطلوبة ولا تقدم بيانات شخصية أو معلومات دفع استجابة لرسائل تتعلق بالحادث. أعد ربط Polar من داخل التطبيق عند الرغبة.\n\nالمراجع:\nhttps://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach\nhttps://help.yazio.com/hc/pt-br/articles/53342829722129-Important-Security-Update-from-Yazio"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach",
+              "https://help.yazio.com/hc/pt-br/articles/53342829722129-Important-Security-Update-from-Yazio"
+            ],
+            "checked_at": "2026-12-24T20:57:44.496Z",
+            "reason": "No verified deliberate sector targeting."
+          }
         }
       ]
     },
@@ -104177,6 +104315,98 @@
               "https://ago.vermont.gov/categories/security-breach-notices?page=14&wpmobileexternal=true"
             ],
             "checked_at": "2026-12-24T19:57:11.539Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-cegid-crb-csb-cyber-incident-2026-12-22",
+      "type": "news",
+      "title": "Cegid banking integration cyber incident disrupts approximately 22,000 Qonto customers",
+      "product": "Cegid Relations Bancaires (CRB) and Cegid Serveur Bancaire (CSB)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T20:57:44.496Z",
+      "updated_at": "2026-12-24T20:57:44.496Z",
+      "display_identity": {
+        "product": "Cegid Relations Bancaires (CRB) and Cegid Serveur Bancaire (CSB)",
+        "company": {
+          "name": "Cegid",
+          "domain": "cegid.com"
+        },
+        "affected_organizations": [
+          {
+            "name": "Qonto",
+            "domain": "qonto.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-cegid-crb-csb-qonto-disruption-2026-12-23",
+          "type": "Cyber News – Service Disruption",
+          "title": "Cegid banking integration cyber incident disrupts approximately 22,000 Qonto customers",
+          "product": "Cegid Relations Bancaires (CRB) and Cegid Serveur Bancaire (CSB)",
+          "severity": "Not rated",
+          "reported_at": "2026-12-24T20:57:44.496Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.leprogres.fr/economie/2026/12/22/l-entreprise-lyonnaise-cegid-victime-d-une-cyberattaque-une-enquete-en-cours",
+            "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+          ],
+          "summary": "Cegid confirmed to Le Progrès on 22 December that it was investigating a security incident affecting its CRB and CSB banking integration platforms; both were taken offline as a precaution. Qonto told Recorded Future News on 23 December that the incident was detected on 20 December and that it suspended the connection, disrupting transaction synchronization and payment initiation through Cegid for roughly 22,000 businesses and freelancers (around 3% of Qonto customers). Qonto reported apparent low-value testing attempts affecting a small number of accounts through this connection, but did not establish successful transactions, wider account impact or compromise of Qonto's own systems. No total affected population, data theft, actor or restoration date is established. The company statements are directly attributed in published interviews; an issuer-hosted incident notice was not available.",
+          "recommended_action": "Use approved alternative banking channels for urgent payments and reconcile pending transactions before retrying. Confirm restoration with the provider before reconnecting Cegid integrations. Financial institutions and affected businesses should monitor unexpected payment attempts, verify account changes through trusted channels and preserve records of suspicious activity for incident response.",
+          "relevant_audience": "Cegid banking integration users, financial institutions, accounting teams and incident responders",
+          "display_identity": {
+            "product": "Cegid Relations Bancaires (CRB) and Cegid Serveur Bancaire (CSB)",
+            "company": {
+              "name": "Cegid",
+              "domain": "cegid.com"
+            },
+            "affected_organizations": [
+              {
+                "name": "Qonto",
+                "domain": "qonto.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "CRB and CSB banking connectivity; affected Qonto accounting integrations"
+          ],
+          "timeline": [
+            "20 December: incident detected, according to Qonto.",
+            "22 December: Cegid confirmed investigation and precautionary suspension.",
+            "23 December: Qonto disclosed service impact and apparent testing attempts to Recorded Future News."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Service Disruption\n\n*Product:* Cegid Relations Bancaires (CRB) and Cegid Serveur Bancaire (CSB)\n*Severity:* Not rated\n*Affected scope:* CRB and CSB banking connectivity; affected Qonto accounting integrations\n\n📅 *Timeline*\n20 December: incident detected, according to Qonto.\n22 December: Cegid confirmed investigation and precautionary suspension.\n23 December: Qonto disclosed service impact and apparent testing attempts to Recorded Future News.\n\n🎯 *Relevant audience:* Cegid banking integration users, financial institutions, accounting teams and incident responders\n\n📝 *Summary*\nCegid confirmed to Le Progrès on 22 December that it was investigating a security incident affecting its CRB and CSB banking integration platforms; both were taken offline as a precaution. Qonto told Recorded Future News on 23 December that the incident was detected on 20 December and that it suspended the connection, disrupting transaction synchronization and payment initiation through Cegid for roughly 22,000 businesses and freelancers (around 3% of Qonto customers). Qonto reported apparent low-value testing attempts affecting a small number of accounts through this connection, but did not establish successful transactions, wider account impact or compromise of Qonto's own systems. No total affected population, data theft, actor or restoration date is established. The company statements are directly attributed in published interviews; an issuer-hosted incident notice was not available.\n\n✅ *Required action*\nUse approved alternative banking channels for urgent payments and reconcile pending transactions before retrying. Confirm restoration with the provider before reconnecting Cegid integrations. Financial institutions and affected businesses should monitor unexpected payment attempts, verify account changes through trusted channels and preserve records of suspicious activity for incident response.\n\n🔗 *Sources*\nhttps://www.leprogres.fr/economie/2026/12/22/l-entreprise-lyonnaise-cegid-victime-d-une-cyberattaque-une-enquete-en-cours\nhttps://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+            "website": "Title: Cegid banking integration cyber incident disrupts approximately 22,000 Qonto customers\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Service Disruption\nTLP: CLEAR\n\nOverview: Cegid confirmed to Le Progrès on 22 December that it was investigating a security incident affecting its CRB and CSB banking integration platforms; both were taken offline as a precaution. Qonto told Recorded Future News on 23 December that the incident was detected on 20 December and that it suspended the connection, disrupting transaction synchronization and payment initiation through Cegid for roughly 22,000 businesses and freelancers (around 3% of Qonto customers). Qonto reported apparent low-value testing attempts affecting a small number of accounts through this connection, but did not establish successful transactions, wider account impact or compromise of Qonto's own systems. No total affected population, data theft, actor or restoration date is established. The company statements are directly attributed in published interviews; an issuer-hosted incident notice was not available.\n\nAffected Technologies: CRB and CSB banking connectivity; affected Qonto accounting integrations\n\nTimeline:\n20 December: incident detected, according to Qonto.\n22 December: Cegid confirmed investigation and precautionary suspension.\n23 December: Qonto disclosed service impact and apparent testing attempts to Recorded Future News.\n\nMitigation and Immediate Actions:\nUse approved alternative banking channels for urgent payments and reconcile pending transactions before retrying. Confirm restoration with the provider before reconnecting Cegid integrations. Financial institutions and affected businesses should monitor unexpected payment attempts, verify account changes through trusted channels and preserve records of suspicious activity for incident response.\n\nReferences:\nhttps://www.leprogres.fr/economie/2026/12/22/l-entreprise-lyonnaise-cegid-victime-d-une-cyberattaque-une-enquete-en-cours\nhttps://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+          },
+          "translations": {
+            "ar": {
+              "title": "حادث سيبراني في منصات Cegid المصرفية يعطل خدمة نحو 22 ألف عميل لدى Qonto",
+              "type": "خبر سيبراني – تعطل خدمات",
+              "product": "Cegid Relations Bancaires (CRB) and Cegid Serveur Bancaire (CSB)",
+              "summary": "أكدت Cegid لصحيفة Le Progrès في 22 ديسمبر أنها تحقق في حادث أمني يمس منصتي الربط المصرفي CRB وCSB، وأوقفتهما احترازياً. وأوضحت Qonto لموقع Recorded Future News في 23 ديسمبر أن الحادث اكتشف في 20 ديسمبر وأنها علقت الربط، ما عطل مزامنة المعاملات وبدء المدفوعات عبر Cegid لنحو 22 ألف شركة وعامل مستقل (قرابة 3% من عملاء Qonto). وأبلغت Qonto عن محاولات اختبار مبالغ منخفضة ظاهرة على عدد محدود من الحسابات عبر هذا الربط، دون تأكيد نجاح المعاملات أو تأثير أوسع على الحسابات أو اختراق أنظمة Qonto نفسها. لم يتأكد الإجمالي أو سرقة بيانات أو هوية الفاعل أو موعد الاستعادة. التصريحات منسوبة للشركتين مباشرة في مقابلات منشورة؛ لم يتوفر إخطار للحادث على موقع المزود.",
+              "recommended_action": "استخدم القنوات المصرفية البديلة المعتمدة للمدفوعات العاجلة وطابق المعاملات المعلقة قبل إعادة المحاولة. تحقق من استعادة الخدمة لدى المزود قبل إعادة ربط تكاملات Cegid. على المؤسسات المالية والشركات المتأثرة مراقبة محاولات الدفع غير المتوقعة والتحقق من تغييرات الحساب عبر القنوات الموثوقة وحفظ سجلات النشاط المشبوه للاستجابة للحادث.",
+              "relevant_audience": "مستخدمو الربط المصرفي لدى Cegid والمؤسسات المالية وفرق المحاسبة والاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تعطل خدمات\n\n*المنتج:* Cegid Relations Bancaires (CRB) and Cegid Serveur Bancaire (CSB)\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* منصتا الربط المصرفي CRB وCSB؛ تكاملات Qonto المحاسبية المتأثرة\n\n📅 *التسلسل الزمني*\n20 ديسمبر: اكتشاف الحادث وفق Qonto.\n22 ديسمبر: أكدت Cegid التحقيق والإيقاف الاحترازي.\n23 ديسمبر: أوضحت Qonto تأثير الخدمة ومحاولات الاختبار لموقع Recorded Future News.\n\n🎯 *الجمهور المعني:* مستخدمو الربط المصرفي لدى Cegid والمؤسسات المالية وفرق المحاسبة والاستجابة للحوادث\n\n📝 *الملخص*\nأكدت Cegid لصحيفة Le Progrès في 22 ديسمبر أنها تحقق في حادث أمني يمس منصتي الربط المصرفي CRB وCSB، وأوقفتهما احترازياً. وأوضحت Qonto لموقع Recorded Future News في 23 ديسمبر أن الحادث اكتشف في 20 ديسمبر وأنها علقت الربط، ما عطل مزامنة المعاملات وبدء المدفوعات عبر Cegid لنحو 22 ألف شركة وعامل مستقل (قرابة 3% من عملاء Qonto). وأبلغت Qonto عن محاولات اختبار مبالغ منخفضة ظاهرة على عدد محدود من الحسابات عبر هذا الربط، دون تأكيد نجاح المعاملات أو تأثير أوسع على الحسابات أو اختراق أنظمة Qonto نفسها. لم يتأكد الإجمالي أو سرقة بيانات أو هوية الفاعل أو موعد الاستعادة. التصريحات منسوبة للشركتين مباشرة في مقابلات منشورة؛ لم يتوفر إخطار للحادث على موقع المزود.\n\n✅ *الإجراء المطلوب*\nاستخدم القنوات المصرفية البديلة المعتمدة للمدفوعات العاجلة وطابق المعاملات المعلقة قبل إعادة المحاولة. تحقق من استعادة الخدمة لدى المزود قبل إعادة ربط تكاملات Cegid. على المؤسسات المالية والشركات المتأثرة مراقبة محاولات الدفع غير المتوقعة والتحقق من تغييرات الحساب عبر القنوات الموثوقة وحفظ سجلات النشاط المشبوه للاستجابة للحادث.\n\n🔗 *المصادر*\nhttps://www.leprogres.fr/economie/2026/12/22/l-entreprise-lyonnaise-cegid-victime-d-une-cyberattaque-une-enquete-en-cours\nhttps://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+                "website": "العنوان: حادث سيبراني في منصات Cegid المصرفية يعطل خدمة نحو 22 ألف عميل لدى Qonto\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تعطل خدمات\nTLP: CLEAR\n\nنظرة عامة: أكدت Cegid لصحيفة Le Progrès في 22 ديسمبر أنها تحقق في حادث أمني يمس منصتي الربط المصرفي CRB وCSB، وأوقفتهما احترازياً. وأوضحت Qonto لموقع Recorded Future News في 23 ديسمبر أن الحادث اكتشف في 20 ديسمبر وأنها علقت الربط، ما عطل مزامنة المعاملات وبدء المدفوعات عبر Cegid لنحو 22 ألف شركة وعامل مستقل (قرابة 3% من عملاء Qonto). وأبلغت Qonto عن محاولات اختبار مبالغ منخفضة ظاهرة على عدد محدود من الحسابات عبر هذا الربط، دون تأكيد نجاح المعاملات أو تأثير أوسع على الحسابات أو اختراق أنظمة Qonto نفسها. لم يتأكد الإجمالي أو سرقة بيانات أو هوية الفاعل أو موعد الاستعادة. التصريحات منسوبة للشركتين مباشرة في مقابلات منشورة؛ لم يتوفر إخطار للحادث على موقع المزود.\n\nالنطاق المتأثر: منصتا الربط المصرفي CRB وCSB؛ تكاملات Qonto المحاسبية المتأثرة\n\nالتسلسل الزمني:\n20 ديسمبر: اكتشاف الحادث وفق Qonto.\n22 ديسمبر: أكدت Cegid التحقيق والإيقاف الاحترازي.\n23 ديسمبر: أوضحت Qonto تأثير الخدمة ومحاولات الاختبار لموقع Recorded Future News.\n\nإجراءات التخفيف والإجراءات الفورية:\nاستخدم القنوات المصرفية البديلة المعتمدة للمدفوعات العاجلة وطابق المعاملات المعلقة قبل إعادة المحاولة. تحقق من استعادة الخدمة لدى المزود قبل إعادة ربط تكاملات Cegid. على المؤسسات المالية والشركات المتأثرة مراقبة محاولات الدفع غير المتوقعة والتحقق من تغييرات الحساب عبر القنوات الموثوقة وحفظ سجلات النشاط المشبوه للاستجابة للحادث.\n\nالمراجع:\nhttps://www.leprogres.fr/economie/2026/12/22/l-entreprise-lyonnaise-cegid-victime-d-une-cyberattaque-une-enquete-en-cours\nhttps://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.leprogres.fr/economie/2026/12/22/l-entreprise-lyonnaise-cegid-victime-d-une-cyberattaque-une-enquete-en-cours",
+              "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+            ],
+            "checked_at": "2026-12-24T20:57:44.496Z",
             "reason": "No verified deliberate sector targeting."
           }
         }
