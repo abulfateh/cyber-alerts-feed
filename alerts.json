@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-23T10:56:48.768Z",
+    "last_included_at": "2026-12-24T07:56:52.781Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2004,
-    "vulnerability": 533,
-    "news": 1471,
+    "records": 2006,
+    "vulnerability": 534,
+    "news": 1472,
     "updates": 2116
   },
   "items": [
@@ -99961,6 +99961,294 @@
       "exposure_detail": "unknown",
       "social_trend": "unknown",
       "social_trend_checked_at": null
+    },
+    {
+      "id": "cve-2026-126983",
+      "type": "vulnerability",
+      "title": "SMB signing weakness affects Samba and other SMB implementations",
+      "product": "Samba and Windows SMB 3.1.1",
+      "cves": [
+        "CVE-2026-126983"
+      ],
+      "severity": "High (CVSS 8.1 Samba; 7.4 Red Hat)",
+      "first_reported_at": "2026-12-24T07:56:52.781Z",
+      "updated_at": "2026-12-24T07:56:52.781Z",
+      "display_identity": {
+        "product": "Samba / Windows SMB 3.1.1",
+        "company": {
+          "name": "Samba",
+          "domain": "samba.org"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-126983-smb-signing-2026-12-10",
+          "type": "Vulnerability Alert",
+          "title": "SMB signing weakness affects Samba and other SMB implementations",
+          "product": "Samba and Windows SMB 3.1.1",
+          "severity": "High (CVSS 8.1 Samba; 7.4 Red Hat)",
+          "cves": [
+            "CVE-2026-126983"
+          ],
+          "reported_at": "2026-12-24T07:56:52.781Z",
+          "source_date": "2026-12-10",
+          "sources": [
+            "https://www.samba.org/samba/security/CVE-2026-126983.html",
+            "https://www.samba.org/samba/latest_news.html",
+            "https://access.redhat.com/security/cve/cve-2026-126983",
+            "https://www.cve.org/CVERecord?id=CVE-2026-126983",
+            "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+          ],
+          "summary": "Samba disclosed a protocol-level weakness in SMB 3.1.1 AES-GMAC signing that can allow an attacker positioned to intercept traffic to compromise file confidentiality and integrity even when signing is mandatory. The Samba team confirms Windows is also affected and cites a publicly discussed proof of concept. Samba 4.15.0 onward is affected until the relevant fixed release; Samba scores the flaw 8.1, while Red Hat's CNA scores it 7.4. No confirmed real-world exploitation was identified. Microsoft's ADV260003 is indexed in secondary reporting; its official page contents could not be retrieved, so the precise Windows versions and update status are unverified.",
+          "recommended_action": "Update supported Samba branches to 4.23.14, 4.24.10, 4.25.3 or later fixed vendor releases; apply distribution-specific security packages where applicable. Remove AES-GMAC-only signing configurations and verify clients can negotiate supported signing algorithms. On unpatched Samba, exclude AES-GMAC from both client and server signing choices; Red Hat advises restarting Samba, which interrupts active sessions, so coordinate the restart. Restrict SMB to trusted network paths, retain signing and use encryption where supported. For Windows, consult the official ADV260003 for affected builds and supported mitigations before making changes. Review suspicious file and authentication activity; verify negotiated security and connectivity.",
+          "relevant_audience": "Enterprise file-service administrators, Windows and Linux security teams and storage operators",
+          "display_identity": {
+            "product": "Samba / Windows SMB 3.1.1",
+            "company": {
+              "name": "Samba",
+              "domain": "samba.org"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Samba 4.15.0 through versions before 4.23.14; 4.24.x before 4.24.10; 4.25.x before 4.25.3",
+            "Windows SMB 3.1.1 (specific builds unverified)",
+            "Red Hat packages: consult vendor advisory"
+          ],
+          "timeline": [
+            "10 December 2026: Samba security releases issued.",
+            "11 December 2026: Red Hat CNA published CVE-2026-126983.",
+            "23 December 2026: Microsoft ADV260003 indexed; direct contents not verified."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Official disclosure 2026-12-10; prior omission cause not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Samba and Windows SMB 3.1.1\n*Severity:* High (CVSS 8.1 Samba; 7.4 Red Hat)\n*CVE:* CVE-2026-126983\n\n📅 *Timeline*\n10 December 2026: Samba security releases issued.\n11 December 2026: Red Hat CNA published CVE-2026-126983.\n23 December 2026: Microsoft ADV260003 indexed; direct contents not verified.\n\n🎯 *Relevant audience:* Enterprise file-service administrators, Windows and Linux security teams and storage operators\n\n📝 *Summary*\nSamba disclosed a protocol-level weakness in SMB 3.1.1 AES-GMAC signing that can allow an attacker positioned to intercept traffic to compromise file confidentiality and integrity even when signing is mandatory. The Samba team confirms Windows is also affected and cites a publicly discussed proof of concept. Samba 4.15.0 onward is affected until the relevant fixed release; Samba scores the flaw 8.1, while Red Hat's CNA scores it 7.4. No confirmed real-world exploitation was identified. Microsoft's ADV260003 is indexed in secondary reporting; its official page contents could not be retrieved, so the precise Windows versions and update status are unverified.\n\n✅ *Required action*\nUpdate supported Samba branches to 4.23.14, 4.24.10, 4.25.3 or later fixed vendor releases; apply distribution-specific security packages where applicable. Remove AES-GMAC-only signing configurations and verify clients can negotiate supported signing algorithms. On unpatched Samba, exclude AES-GMAC from both client and server signing choices; Red Hat advises restarting Samba, which interrupts active sessions, so coordinate the restart. Restrict SMB to trusted network paths, retain signing and use encryption where supported. For Windows, consult the official ADV260003 for affected builds and supported mitigations before making changes. Review suspicious file and authentication activity; verify negotiated security and connectivity.\n\n🔗 *Sources*\nhttps://www.samba.org/samba/security/CVE-2026-126983.html\nhttps://www.samba.org/samba/latest_news.html\nhttps://access.redhat.com/security/cve/cve-2026-126983\nhttps://www.cve.org/CVERecord?id=CVE-2026-126983\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+            "website": "Title: SMB signing weakness affects Samba and other SMB implementations\nSeverity Level: High (CVSS 8.1 Samba; 7.4 Red Hat)\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 8.1 / 7.4\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-126983\n\nOverview: Samba disclosed a protocol-level weakness in SMB 3.1.1 AES-GMAC signing that can allow an attacker positioned to intercept traffic to compromise file confidentiality and integrity even when signing is mandatory. The Samba team confirms Windows is also affected and cites a publicly discussed proof of concept. Samba 4.15.0 onward is affected until the relevant fixed release; Samba scores the flaw 8.1, while Red Hat's CNA scores it 7.4. No confirmed real-world exploitation was identified. Microsoft's ADV260003 is indexed in secondary reporting; its official page contents could not be retrieved, so the precise Windows versions and update status are unverified.\n\nAffected Technologies: Samba 4.15.0 through versions before 4.23.14; 4.24.x before 4.24.10; 4.25.x before 4.25.3; Windows SMB 3.1.1 (specific builds unverified); Red Hat packages: consult vendor advisory\n\nTimeline:\n10 December 2026: Samba security releases issued.\n11 December 2026: Red Hat CNA published CVE-2026-126983.\n23 December 2026: Microsoft ADV260003 indexed; direct contents not verified.\n\nMitigation and Immediate Actions:\nUpdate supported Samba branches to 4.23.14, 4.24.10, 4.25.3 or later fixed vendor releases; apply distribution-specific security packages where applicable. Remove AES-GMAC-only signing configurations and verify clients can negotiate supported signing algorithms. On unpatched Samba, exclude AES-GMAC from both client and server signing choices; Red Hat advises restarting Samba, which interrupts active sessions, so coordinate the restart. Restrict SMB to trusted network paths, retain signing and use encryption where supported. For Windows, consult the official ADV260003 for affected builds and supported mitigations before making changes. Review suspicious file and authentication activity; verify negotiated security and connectivity.\n\nReferences:\nhttps://www.samba.org/samba/security/CVE-2026-126983.html\nhttps://www.samba.org/samba/latest_news.html\nhttps://access.redhat.com/security/cve/cve-2026-126983\nhttps://www.cve.org/CVERecord?id=CVE-2026-126983\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+          },
+          "translations": {
+            "ar": {
+              "title": "ضعف توقيع SMB يؤثر على Samba وتطبيقات أخرى للبروتوكول",
+              "product": "Samba وWindows SMB 3.1.1",
+              "severity": "عالية (CVSS 8.1 من Samba؛ 7.4 من Red Hat)",
+              "summary": "أعلن فريق Samba عن ضعف في توقيع AES-GMAC ضمن بروتوكول SMB 3.1.1 قد يتيح لمهاجم قادر على اعتراض حركة الشبكة المساس بسرية الملفات وسلامتها رغم إلزامية التوقيع. وأكد الفريق تأثر Windows أيضاً وأشار إلى إثبات مفهوم نوقش علناً. تتأثر Samba من الإصدار 4.15.0 حتى الإصدار المعالج في كل فرع. درجة Samba هي 8.1 ودرجة سجل Red Hat هي 7.4. لم يثبت استغلال فعلي في المصادر المراجعة. أشارت مصادر ثانوية إلى تنبيه Microsoft ADV260003، لكن لم يتسن قراءة محتوى صفحته الرسمية، ولذلك لم تُتحقق إصدارات Windows المتأثرة وحالة تحديثها بدقة.",
+              "recommended_action": "حدّث فروع Samba المدعومة إلى 4.23.14 أو 4.24.10 أو 4.25.3 أو إصدار أحدث مثبت الإصلاح، وطبّق حزم التوزيعات الأمنية المناسبة. أزل إعدادات التوقيع التي تقتصر على AES-GMAC وتحقق من توافق العملاء مع خوارزميات التوقيع المدعومة. في Samba غير المحدثة استبعد AES-GMAC من خيارات توقيع العميل والخادم؛ وتوصي Red Hat بإعادة تشغيل الخدمة، مما يقطع الجلسات النشطة مؤقتاً، فنسّق وقت التنفيذ. اقصر SMB على الشبكات الموثوقة وأبقِ التوقيع مفعلاً واستخدم التشفير حيث يكون مدعوماً. راجع ADV260003 الرسمي لتحديد إصدارات Windows والإجراءات المدعومة قبل تغيير الإعدادات. راجع الأنشطة المريبة المتعلقة بالملفات والمصادقة وتحقق من أمان الاتصال وتوافره.",
+              "relevant_audience": "مسؤولو خدمات الملفات وفرق أمن Windows وLinux ومشغلو وحدات التخزين",
+              "affected_technologies": [
+                "Samba من 4.15.0 إلى ما قبل 4.23.14؛ وإصدارات 4.24 قبل 4.24.10؛ وإصدارات 4.25 قبل 4.25.3",
+                "Windows SMB 3.1.1 (الإصدارات المحددة غير متحققة)",
+                "حزم Red Hat حسب تنبيه المورد"
+              ],
+              "timeline": [
+                "10 ديسمبر 2026: صدرت إصدارات Samba الأمنية.",
+                "11 ديسمبر 2026: نشر سجل CVE من Red Hat.",
+                "23 ديسمبر 2026: ظهرت إشارة إلى ADV260003؛ لم يتحقق محتواه الرسمي مباشرة."
+              ],
+              "type": "تنبيه ثغرة أمنية",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات الرسمية في 2026-12-10؛ لم يتحدد سبب عدم الرصد سابقاً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Samba وWindows SMB 3.1.1\n*الخطورة:* عالية (CVSS 8.1 من Samba؛ 7.4 من Red Hat)\n*CVE:* CVE-2026-126983\n\n📅 *التسلسل الزمني*\n10 ديسمبر 2026: صدرت إصدارات Samba الأمنية.\n11 ديسمبر 2026: نشر سجل CVE من Red Hat.\n23 ديسمبر 2026: ظهرت إشارة إلى ADV260003؛ لم يتحقق محتواه الرسمي مباشرة.\n\n🎯 *الجمهور المعني:* مسؤولو خدمات الملفات وفرق أمن Windows وLinux ومشغلو وحدات التخزين\n\n📝 *الملخص*\nأعلن فريق Samba عن ضعف في توقيع AES-GMAC ضمن بروتوكول SMB 3.1.1 قد يتيح لمهاجم قادر على اعتراض حركة الشبكة المساس بسرية الملفات وسلامتها رغم إلزامية التوقيع. وأكد الفريق تأثر Windows أيضاً وأشار إلى إثبات مفهوم نوقش علناً. تتأثر Samba من الإصدار 4.15.0 حتى الإصدار المعالج في كل فرع. درجة Samba هي 8.1 ودرجة سجل Red Hat هي 7.4. لم يثبت استغلال فعلي في المصادر المراجعة. أشارت مصادر ثانوية إلى تنبيه Microsoft ADV260003، لكن لم يتسن قراءة محتوى صفحته الرسمية، ولذلك لم تُتحقق إصدارات Windows المتأثرة وحالة تحديثها بدقة.\n\n✅ *الإجراء المطلوب*\nحدّث فروع Samba المدعومة إلى 4.23.14 أو 4.24.10 أو 4.25.3 أو إصدار أحدث مثبت الإصلاح، وطبّق حزم التوزيعات الأمنية المناسبة. أزل إعدادات التوقيع التي تقتصر على AES-GMAC وتحقق من توافق العملاء مع خوارزميات التوقيع المدعومة. في Samba غير المحدثة استبعد AES-GMAC من خيارات توقيع العميل والخادم؛ وتوصي Red Hat بإعادة تشغيل الخدمة، مما يقطع الجلسات النشطة مؤقتاً، فنسّق وقت التنفيذ. اقصر SMB على الشبكات الموثوقة وأبقِ التوقيع مفعلاً واستخدم التشفير حيث يكون مدعوماً. راجع ADV260003 الرسمي لتحديد إصدارات Windows والإجراءات المدعومة قبل تغيير الإعدادات. راجع الأنشطة المريبة المتعلقة بالملفات والمصادقة وتحقق من أمان الاتصال وتوافره.\n\n🔗 *المصادر*\nhttps://www.samba.org/samba/security/CVE-2026-126983.html\nhttps://www.samba.org/samba/latest_news.html\nhttps://access.redhat.com/security/cve/cve-2026-126983\nhttps://www.cve.org/CVERecord?id=CVE-2026-126983\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+                "website": "العنوان: ضعف توقيع SMB يؤثر على Samba وتطبيقات أخرى للبروتوكول\nمستوى الخطورة: عالية (CVSS 8.1 من Samba؛ 7.4 من Red Hat)\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 8.1 / 7.4\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-126983\n\nنظرة عامة: أعلن فريق Samba عن ضعف في توقيع AES-GMAC ضمن بروتوكول SMB 3.1.1 قد يتيح لمهاجم قادر على اعتراض حركة الشبكة المساس بسرية الملفات وسلامتها رغم إلزامية التوقيع. وأكد الفريق تأثر Windows أيضاً وأشار إلى إثبات مفهوم نوقش علناً. تتأثر Samba من الإصدار 4.15.0 حتى الإصدار المعالج في كل فرع. درجة Samba هي 8.1 ودرجة سجل Red Hat هي 7.4. لم يثبت استغلال فعلي في المصادر المراجعة. أشارت مصادر ثانوية إلى تنبيه Microsoft ADV260003، لكن لم يتسن قراءة محتوى صفحته الرسمية، ولذلك لم تُتحقق إصدارات Windows المتأثرة وحالة تحديثها بدقة.\n\nالتقنيات المتأثرة: Samba من 4.15.0 إلى ما قبل 4.23.14؛ وإصدارات 4.24 قبل 4.24.10؛ وإصدارات 4.25 قبل 4.25.3; Windows SMB 3.1.1 (الإصدارات المحددة غير متحققة); حزم Red Hat حسب تنبيه المورد\n\nالتسلسل الزمني:\n10 ديسمبر 2026: صدرت إصدارات Samba الأمنية.\n11 ديسمبر 2026: نشر سجل CVE من Red Hat.\n23 ديسمبر 2026: ظهرت إشارة إلى ADV260003؛ لم يتحقق محتواه الرسمي مباشرة.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث فروع Samba المدعومة إلى 4.23.14 أو 4.24.10 أو 4.25.3 أو إصدار أحدث مثبت الإصلاح، وطبّق حزم التوزيعات الأمنية المناسبة. أزل إعدادات التوقيع التي تقتصر على AES-GMAC وتحقق من توافق العملاء مع خوارزميات التوقيع المدعومة. في Samba غير المحدثة استبعد AES-GMAC من خيارات توقيع العميل والخادم؛ وتوصي Red Hat بإعادة تشغيل الخدمة، مما يقطع الجلسات النشطة مؤقتاً، فنسّق وقت التنفيذ. اقصر SMB على الشبكات الموثوقة وأبقِ التوقيع مفعلاً واستخدم التشفير حيث يكون مدعوماً. راجع ADV260003 الرسمي لتحديد إصدارات Windows والإجراءات المدعومة قبل تغيير الإعدادات. راجع الأنشطة المريبة المتعلقة بالملفات والمصادقة وتحقق من أمان الاتصال وتوافره.\n\nالمراجع:\nhttps://www.samba.org/samba/security/CVE-2026-126983.html\nhttps://www.samba.org/samba/latest_news.html\nhttps://access.redhat.com/security/cve/cve-2026-126983\nhttps://www.cve.org/CVERecord?id=CVE-2026-126983\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://www.samba.org/samba/security/CVE-2026-126983.html",
+              "https://www.samba.org/samba/latest_news.html",
+              "https://access.redhat.com/security/cve/cve-2026-126983",
+              "https://www.cve.org/CVERecord?id=CVE-2026-126983",
+              "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+            ],
+            "checked_at": "2026-12-24T07:57:09.670Z",
+            "reason": "Product disclosure without verified real-world attack."
+          },
+          "delayed_alert": true,
+          "delay_reason": "First verified over 24 hours after original disclosure; prior omission cause not established.",
+          "assessment": {
+            "vendor": "Samba; Microsoft",
+            "product": "Samba and Windows SMB 3.1.1",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "public_poc",
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.samba.org/samba/security/CVE-2026-126983.html",
+                "https://www.samba.org/samba/latest_news.html",
+                "https://access.redhat.com/security/cve/cve-2026-126983",
+                "https://www.cve.org/CVERecord?id=CVE-2026-126983"
+              ],
+              "reviewed_at": "2026-12-24T07:57:09.670Z",
+              "notes": "Samba vendor cites public proof of concept; no verified wild exploitation. Proof not accessed."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.samba.org/samba/security/CVE-2026-126983.html",
+                "https://access.redhat.com/security/cve/cve-2026-126983"
+              ],
+              "reviewed_at": "2026-12-24T07:57:09.670Z",
+              "notes": "On-path interception is a prerequisite; the reviewed pre-cutoff vulnerability sources do not establish usual network placement."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-126983",
+                "vendor": "Samba",
+                "product": "Samba SMB 3.1.1",
+                "public_exploit_status": "public_poc",
+                "exploitability_status": "unknown",
+                "typical_exposure": "unknown",
+                "configuration_required": "default",
+                "source": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+              },
+              {
+                "cve": "CVE-2026-126983",
+                "vendor": "Microsoft",
+                "product": "Windows SMB 3.1.1",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "source": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+              }
+            ],
+            "components": [
+              {
+                "cve": "CVE-2026-126983",
+                "product": "Samba",
+                "affected_versions": "Samba 4.15.0 through versions before 4.23.14; 4.24.x before 4.24.10; 4.25.x before 4.25.3",
+                "fixed_versions": [
+                  "4.23.14",
+                  "4.24.10",
+                  "4.25.3"
+                ],
+                "cvss": 8.1,
+                "cvss_version": "3.1",
+                "source": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+              }
+            ]
+          },
+          "post_patch": {
+            "status": "conditional",
+            "en": "Samba systems configured with AES-GMAC as the sole signing algorithm must change that selection after upgrading; verify compatible signing and connectivity.",
+            "ar": "يجب تعديل إعدادات Samba بعد التحديث إذا كانت تقتصر على خوارزمية التوقيع AES-GMAC؛ تحقق من توافق التوقيع والاتصال.",
+            "source": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+          }
+        }
+      ],
+      "vendor": "Samba; Microsoft",
+      "vendors": [
+        "Samba",
+        "Microsoft"
+      ],
+      "exploitability_status": "unknown",
+      "public_exploit_status": "public_poc",
+      "typical_exposure": "unknown",
+      "exposure_detail": "unknown",
+      "configuration_required": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null
+    },
+    {
+      "id": "news-live-papa-partner-data-2026-12-18",
+      "type": "news",
+      "title": "Papa reports network intrusion potentially exposing health-plan member information",
+      "product": "Papa companion-support services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T07:56:52.781Z",
+      "updated_at": "2026-12-24T07:56:52.781Z",
+      "display_identity": {
+        "product": "Papa companion-support services",
+        "affected_organizations": [
+          {
+            "name": "Papa, Inc.",
+            "domain": "papa.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-papa-partner-data-2026-12-18",
+          "type": "Cyber News – Data Leak",
+          "title": "Papa reports network intrusion potentially exposing health-plan member information",
+          "product": "Papa companion-support services",
+          "severity": null,
+          "cves": [],
+          "reported_at": "2026-12-24T07:56:52.781Z",
+          "source_date": "2026-12-18",
+          "sources": [
+            "https://oag.ca.gov/ecrime/databreach/reports/sb24-634735",
+            "https://oag.ca.gov/system/files/Papa%2C%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf",
+            "https://www.oag.ca.gov/privacy/databreach/list",
+            "https://www.papa.com/health-plans"
+          ],
+          "summary": "Papa, Inc., a companion-support provider working with health plans, filed a breach notification in California on 18 December. Its investigation established unauthorized network access during 2–3 October and possible viewing of certain records. A review completed on 16 November identified potentially impacted individuals, whom Papa is notifying on behalf of certain partners. Names and other unspecified personal information may be affected; the notice excludes Social Security numbers, financial and bank details, and clinical, diagnostic or treatment information. The provider has not identified actual or attempted misuse. The total number of affected individuals, partner identities and any actual exfiltration are unconfirmed.",
+          "recommended_action": "Affected individuals should verify any notice through Papa or their health plan, consider the offered 12-month monitoring and identity-restoration service, and watch for phishing or suspicious account activity. Organizations using Papa should establish whether their members are affected, coordinate notification and response, preserve evidence, and review third-party access and data handling. Avoid sharing personal information in response to unsolicited messages.",
+          "relevant_audience": "Papa members, health-plan partners and organizations handling member information",
+          "display_identity": {
+            "product": "Papa companion-support services",
+            "affected_organizations": [
+              {
+                "name": "Papa, Inc.",
+                "domain": "papa.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Papa network and potentially impacted partner-member personal information"
+          ],
+          "timeline": [
+            "2–3 October 2026: unauthorized network access.",
+            "16 November 2026: data review completed.",
+            "18 December 2026: California Attorney General listed the breach notice."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Official disclosure 2026-12-18; prior omission cause not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Organization:* Papa companion-support services\n\n📅 *Timeline*\n2–3 October 2026: unauthorized network access.\n16 November 2026: data review completed.\n18 December 2026: California Attorney General listed the breach notice.\n\n🎯 *Relevant audience:* Papa members, health-plan partners and organizations handling member information\n\n📝 *Summary*\nPapa, Inc., a companion-support provider working with health plans, filed a breach notification in California on 18 December. Its investigation established unauthorized network access during 2–3 October and possible viewing of certain records. A review completed on 16 November identified potentially impacted individuals, whom Papa is notifying on behalf of certain partners. Names and other unspecified personal information may be affected; the notice excludes Social Security numbers, financial and bank details, and clinical, diagnostic or treatment information. The provider has not identified actual or attempted misuse. The total number of affected individuals, partner identities and any actual exfiltration are unconfirmed.\n\n✅ *Required action*\nAffected individuals should verify any notice through Papa or their health plan, consider the offered 12-month monitoring and identity-restoration service, and watch for phishing or suspicious account activity. Organizations using Papa should establish whether their members are affected, coordinate notification and response, preserve evidence, and review third-party access and data handling. Avoid sharing personal information in response to unsolicited messages.\n\n🔗 *Sources*\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634735\nhttps://oag.ca.gov/system/files/Papa%2C%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf\nhttps://www.oag.ca.gov/privacy/databreach/list\nhttps://www.papa.com/health-plans",
+            "website": "Title: Papa reports network intrusion potentially exposing health-plan member information\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Papa, Inc., a companion-support provider working with health plans, filed a breach notification in California on 18 December. Its investigation established unauthorized network access during 2–3 October and possible viewing of certain records. A review completed on 16 November identified potentially impacted individuals, whom Papa is notifying on behalf of certain partners. Names and other unspecified personal information may be affected; the notice excludes Social Security numbers, financial and bank details, and clinical, diagnostic or treatment information. The provider has not identified actual or attempted misuse. The total number of affected individuals, partner identities and any actual exfiltration are unconfirmed.\n\nAffected Technologies: Papa network and potentially impacted partner-member personal information\n\nTimeline:\n2–3 October 2026: unauthorized network access.\n16 November 2026: data review completed.\n18 December 2026: California Attorney General listed the breach notice.\n\nMitigation and Immediate Actions:\nAffected individuals should verify any notice through Papa or their health plan, consider the offered 12-month monitoring and identity-restoration service, and watch for phishing or suspicious account activity. Organizations using Papa should establish whether their members are affected, coordinate notification and response, preserve evidence, and review third-party access and data handling. Avoid sharing personal information in response to unsolicited messages.\n\nReferences:\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634735\nhttps://oag.ca.gov/system/files/Papa%2C%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf\nhttps://www.oag.ca.gov/privacy/databreach/list\nhttps://www.papa.com/health-plans"
+          },
+          "translations": {
+            "ar": {
+              "title": "شركة Papa تبلغ عن اختراق شبكتها واحتمال كشف بيانات أعضاء خطط التأمين الصحي",
+              "product": "خدمات الدعم والمرافقة من Papa",
+              "severity": null,
+              "summary": "قدمت شركة Papa، التي توفر الدعم والمرافقة بالتعاون مع خطط التأمين الصحي، إخطاراً بالاختراق في كاليفورنيا بتاريخ 18 ديسمبر. أثبت التحقيق وصولاً غير مصرح به إلى الشبكة خلال 2 و3 أكتوبر مع احتمال اطلاع المهاجم على بعض السجلات. واكتملت مراجعة البيانات في 16 نوفمبر لتحديد الأشخاص المحتمل تأثرهم، وتخطرهم الشركة نيابة عن بعض شركائها. قد تشمل المعلومات الأسماء وبيانات شخصية أخرى غير محددة، ويستبعد الإخطار أرقام الضمان الاجتماعي والبيانات المالية والمصرفية والمعلومات السريرية والتشخيصية والعلاجية. لم ترصد الشركة إساءة استخدام فعلية أو محاولة إساءة استخدام. لم يتأكد إجمالي المتأثرين أو أسماء الشركاء أو تسريب البيانات فعلياً.",
+              "recommended_action": "على المتأثرين التحقق من الإخطار عبر Papa أو جهة التأمين الصحي، والنظر في خدمة المراقبة واستعادة الهوية المتاحة لمدة 12 شهراً، ومراقبة محاولات التصيد والأنشطة المريبة. على الجهات التي تستخدم خدمات Papa تحديد ما إذا تأثر أعضاؤها وتنسيق الإخطار والاستجابة وحفظ الأدلة ومراجعة وصول الأطراف الخارجية والتعامل مع البيانات. تجنب مشاركة المعلومات الشخصية استجابة لرسائل غير متوقعة.",
+              "relevant_audience": "أعضاء Papa وشركاؤها من خطط التأمين الصحي والجهات التي تتعامل مع بيانات الأعضاء",
+              "affected_technologies": [
+                "شبكة Papa وبيانات الأعضاء المحتمل تأثرها"
+              ],
+              "timeline": [
+                "2–3 أكتوبر 2026: وصول غير مصرح به إلى الشبكة.",
+                "16 نوفمبر 2026: اكتمال مراجعة البيانات.",
+                "18 ديسمبر 2026: إدراج إخطار الاختراق لدى المدعي العام في كاليفورنيا."
+              ],
+              "type": "أخبار الأمن السيبراني – تسرب بيانات",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات الرسمية في 2026-12-18؛ لم يتحدد سبب عدم الرصد سابقاً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* أخبار الأمن السيبراني – تسرب بيانات\n\n*الجهة:* خدمات الدعم والمرافقة من Papa\n\n📅 *التسلسل الزمني*\n2–3 أكتوبر 2026: وصول غير مصرح به إلى الشبكة.\n16 نوفمبر 2026: اكتمال مراجعة البيانات.\n18 ديسمبر 2026: إدراج إخطار الاختراق لدى المدعي العام في كاليفورنيا.\n\n🎯 *الجمهور المعني:* أعضاء Papa وشركاؤها من خطط التأمين الصحي والجهات التي تتعامل مع بيانات الأعضاء\n\n📝 *الملخص*\nقدمت شركة Papa، التي توفر الدعم والمرافقة بالتعاون مع خطط التأمين الصحي، إخطاراً بالاختراق في كاليفورنيا بتاريخ 18 ديسمبر. أثبت التحقيق وصولاً غير مصرح به إلى الشبكة خلال 2 و3 أكتوبر مع احتمال اطلاع المهاجم على بعض السجلات. واكتملت مراجعة البيانات في 16 نوفمبر لتحديد الأشخاص المحتمل تأثرهم، وتخطرهم الشركة نيابة عن بعض شركائها. قد تشمل المعلومات الأسماء وبيانات شخصية أخرى غير محددة، ويستبعد الإخطار أرقام الضمان الاجتماعي والبيانات المالية والمصرفية والمعلومات السريرية والتشخيصية والعلاجية. لم ترصد الشركة إساءة استخدام فعلية أو محاولة إساءة استخدام. لم يتأكد إجمالي المتأثرين أو أسماء الشركاء أو تسريب البيانات فعلياً.\n\n✅ *الإجراء المطلوب*\nعلى المتأثرين التحقق من الإخطار عبر Papa أو جهة التأمين الصحي، والنظر في خدمة المراقبة واستعادة الهوية المتاحة لمدة 12 شهراً، ومراقبة محاولات التصيد والأنشطة المريبة. على الجهات التي تستخدم خدمات Papa تحديد ما إذا تأثر أعضاؤها وتنسيق الإخطار والاستجابة وحفظ الأدلة ومراجعة وصول الأطراف الخارجية والتعامل مع البيانات. تجنب مشاركة المعلومات الشخصية استجابة لرسائل غير متوقعة.\n\n🔗 *المصادر*\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634735\nhttps://oag.ca.gov/system/files/Papa%2C%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf\nhttps://www.oag.ca.gov/privacy/databreach/list\nhttps://www.papa.com/health-plans",
+                "website": "العنوان: شركة Papa تبلغ عن اختراق شبكتها واحتمال كشف بيانات أعضاء خطط التأمين الصحي\nمستوى الخطورة: غير مصنف\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: أخبار الأمن السيبراني – تسرب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: قدمت شركة Papa، التي توفر الدعم والمرافقة بالتعاون مع خطط التأمين الصحي، إخطاراً بالاختراق في كاليفورنيا بتاريخ 18 ديسمبر. أثبت التحقيق وصولاً غير مصرح به إلى الشبكة خلال 2 و3 أكتوبر مع احتمال اطلاع المهاجم على بعض السجلات. واكتملت مراجعة البيانات في 16 نوفمبر لتحديد الأشخاص المحتمل تأثرهم، وتخطرهم الشركة نيابة عن بعض شركائها. قد تشمل المعلومات الأسماء وبيانات شخصية أخرى غير محددة، ويستبعد الإخطار أرقام الضمان الاجتماعي والبيانات المالية والمصرفية والمعلومات السريرية والتشخيصية والعلاجية. لم ترصد الشركة إساءة استخدام فعلية أو محاولة إساءة استخدام. لم يتأكد إجمالي المتأثرين أو أسماء الشركاء أو تسريب البيانات فعلياً.\n\nالتقنيات المتأثرة: شبكة Papa وبيانات الأعضاء المحتمل تأثرها\n\nالتسلسل الزمني:\n2–3 أكتوبر 2026: وصول غير مصرح به إلى الشبكة.\n16 نوفمبر 2026: اكتمال مراجعة البيانات.\n18 ديسمبر 2026: إدراج إخطار الاختراق لدى المدعي العام في كاليفورنيا.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المتأثرين التحقق من الإخطار عبر Papa أو جهة التأمين الصحي، والنظر في خدمة المراقبة واستعادة الهوية المتاحة لمدة 12 شهراً، ومراقبة محاولات التصيد والأنشطة المريبة. على الجهات التي تستخدم خدمات Papa تحديد ما إذا تأثر أعضاؤها وتنسيق الإخطار والاستجابة وحفظ الأدلة ومراجعة وصول الأطراف الخارجية والتعامل مع البيانات. تجنب مشاركة المعلومات الشخصية استجابة لرسائل غير متوقعة.\n\nالمراجع:\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634735\nhttps://oag.ca.gov/system/files/Papa%2C%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf\nhttps://www.oag.ca.gov/privacy/databreach/list\nhttps://www.papa.com/health-plans"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://oag.ca.gov/ecrime/databreach/reports/sb24-634735",
+              "https://oag.ca.gov/system/files/Papa%2C%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf",
+              "https://www.oag.ca.gov/privacy/databreach/list",
+              "https://www.papa.com/health-plans"
+            ],
+            "checked_at": "2026-12-24T07:57:09.670Z",
+            "reason": "Confirmed provider intrusion, no evidence deliberate health-sector targeting."
+          },
+          "delayed_alert": true,
+          "delay_reason": "First verified over 24 hours after original disclosure; prior omission cause not established."
+        }
+      ]
     }
   ],
   "enrichment": {
