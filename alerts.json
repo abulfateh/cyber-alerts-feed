@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T15:56:49.810Z",
+    "last_included_at": "2026-12-24T16:57:23.342Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2025,
-    "vulnerability": 536,
-    "news": 1489,
+    "records": 2027,
+    "vulnerability": 537,
+    "news": 1490,
     "updates": 2116
   },
   "items": [
@@ -94545,21 +94545,21 @@
     },
     {
       "id": "news-live-redis-development-breach-2026-12-16",
-      "title": "Redis completes release review and finds no software tampering",
+      "title": "Redis confirms reuse of exposed credentials and restricts obtained access",
       "type": "news",
       "product": "Redis",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-16T21:34:18.490Z",
-      "updated_at": "2026-12-18T08:34:34.371Z",
+      "updated_at": "2026-12-24T16:00:42.673Z",
       "display_identity": {
+        "product": "Redis",
         "affected_organizations": [
           {
             "name": "Redis",
             "domain": "redis.io"
           }
-        ],
-        "product": "Redis"
+        ]
       },
       "events": [
         {
@@ -94677,6 +94677,68 @@
               }
             }
           }
+        },
+        {
+          "id": "evt-live-redis-credential-reuse-access-2026-12-22",
+          "type": "Supply-chain Incident Update",
+          "title": "Redis confirms reuse of exposed credentials and restricts obtained access",
+          "product": "Redis",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T16:00:42.673Z",
+          "source_date": "2026-12-22",
+          "sources": [
+            "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+          ],
+          "summary": "Redis confirmed that some previously exposed credentials were used to obtain access, which it has restricted; verification of invalidated credentials and sessions continues. Automated password guessing against Redis Cloud sign-in on 21 December was blocked, with no evidence of customer account access from that activity. No additional affected customers, database contents exposure beyond the 26 previously disclosed backups, or published software tampering have been identified.",
+          "recommended_action": "Enable MFA or SSO and a unique Redis Cloud password. Review unexpected sign-ins and follow any direct Redis notification about exposed backups. Continue following official signing-key guidance for package installations.",
+          "relevant_audience": "Redis Cloud customers and security teams",
+          "display_identity": {
+            "product": "Redis",
+            "affected_organizations": [
+              {
+                "name": "Redis",
+                "domain": "redis.io"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Redis development incident; Redis Cloud sign-in"
+          ],
+          "timeline": [
+            "16 Dec: original disclosure.",
+            "21 Dec: automated password guessing blocked.",
+            "22 Dec 20:33 UTC: credential reuse access confirmed and restricted."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Supply-chain Incident Update\n\n*Product:* Redis\n*Severity:* Not rated\n*Late:* Recovered after earlier disclosure (>24 hours).\n\n📅 *Timeline*\n16 Dec: original disclosure.\n21 Dec: automated password guessing blocked.\n22 Dec 20:33 UTC: credential reuse access confirmed and restricted.\n\n🎯 *Relevant audience:* Redis Cloud customers and security teams\n\n📝 *Summary*\nRedis confirmed that some previously exposed credentials were used to obtain access, which it has restricted; verification of invalidated credentials and sessions continues. Automated password guessing against Redis Cloud sign-in on 21 December was blocked, with no evidence of customer account access from that activity. No additional affected customers, database contents exposure beyond the 26 previously disclosed backups, or published software tampering have been identified.\n\n✅ *Required action*\nEnable MFA or SSO and a unique Redis Cloud password. Review unexpected sign-ins and follow any direct Redis notification about exposed backups. Continue following official signing-key guidance for package installations.\n\n🔗 *Sources*\nhttps://redis.io/blog/security-incident-redis-development-systems-122026/",
+            "website": "Title: Redis confirms reuse of exposed credentials and restricts obtained access\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Supply-chain Incident Update\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Redis confirmed that some previously exposed credentials were used to obtain access, which it has restricted; verification of invalidated credentials and sessions continues. Automated password guessing against Redis Cloud sign-in on 21 December was blocked, with no evidence of customer account access from that activity. No additional affected customers, database contents exposure beyond the 26 previously disclosed backups, or published software tampering have been identified.\n\nAffected Technologies: Redis development incident; Redis Cloud sign-in\n\nTimeline:\n16 Dec: original disclosure.\n21 Dec: automated password guessing blocked.\n22 Dec 20:33 UTC: credential reuse access confirmed and restricted.\n\nMitigation and Immediate Actions:\nEnable MFA or SSO and a unique Redis Cloud password. Review unexpected sign-ins and follow any direct Redis notification about exposed backups. Continue following official signing-key guidance for package installations.\n\nReferences:\nhttps://redis.io/blog/security-incident-redis-development-systems-122026/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Redis تؤكد استخدام بيانات اعتماد مكشوفة وتقيّد الوصول الناتج",
+              "type": "خبر سيبراني: تحديث أو كشف بيانات",
+              "product": "Redis",
+              "summary": "أكدت Redis استخدام بعض بيانات الاعتماد المكشوفة سابقاً للوصول، وقيّدت هذا الوصول؛ ولا يزال التحقق من إبطال بيانات الاعتماد والجلسات مستمراً. حُجبت محاولات تخمين كلمات المرور آلياً على تسجيل دخول Redis Cloud في 21 ديسمبر دون دليل على وصولها لحسابات العملاء. لم ترصد الشركة عملاء متأثرين إضافيين أو كشف محتويات قواعد بيانات بخلاف النسخ الاحتياطية الـ26 المعلنة سابقاً أو تلاعباً بالبرمجيات المنشورة.",
+              "recommended_action": "فعّل المصادقة متعددة العوامل أو SSO واستخدم كلمة مرور فريدة لـ Redis Cloud. راجع تسجيلات الدخول غير المتوقعة واتبع أي إخطار مباشر بشأن النسخ الاحتياطية المكشوفة. واصل اتباع إرشادات مفاتيح التوقيع الرسمية عند تثبيت الحزم.",
+              "relevant_audience": "عملاء Redis Cloud وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث أو كشف بيانات\n\n*المنتج:* Redis\n*الخطورة:* غير مصنفة\n*متأخر:* رُصد أثناء الاستدراك بعد أكثر من 24 ساعة.\n\n📅 *التسلسل الزمني*\n16 ديسمبر: الإفصاح الأول.\n21 ديسمبر: حجب محاولات تخمين كلمات المرور آلياً.\n22 ديسمبر 20:33 UTC: تأكيد الوصول باستخدام بيانات اعتماد مكشوفة وتقييده.\n\n🎯 *الجمهور المعني:* عملاء Redis Cloud وفرق الأمن\n\n📝 *الملخص*\nأكدت Redis استخدام بعض بيانات الاعتماد المكشوفة سابقاً للوصول، وقيّدت هذا الوصول؛ ولا يزال التحقق من إبطال بيانات الاعتماد والجلسات مستمراً. حُجبت محاولات تخمين كلمات المرور آلياً على تسجيل دخول Redis Cloud في 21 ديسمبر دون دليل على وصولها لحسابات العملاء. لم ترصد الشركة عملاء متأثرين إضافيين أو كشف محتويات قواعد بيانات بخلاف النسخ الاحتياطية الـ26 المعلنة سابقاً أو تلاعباً بالبرمجيات المنشورة.\n\n✅ *الإجراء المطلوب*\nفعّل المصادقة متعددة العوامل أو SSO واستخدم كلمة مرور فريدة لـ Redis Cloud. راجع تسجيلات الدخول غير المتوقعة واتبع أي إخطار مباشر بشأن النسخ الاحتياطية المكشوفة. واصل اتباع إرشادات مفاتيح التوقيع الرسمية عند تثبيت الحزم.\n\n🔗 *المصادر*\nhttps://redis.io/blog/security-incident-redis-development-systems-122026/",
+                "website": "العنوان: Redis تؤكد استخدام بيانات اعتماد مكشوفة وتقيّد الوصول الناتج\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار الاعتماد\nCVSS: Not applicable\nنوع التهديد: خبر سيبراني: تحديث أو كشف بيانات\nTLP: CLEAR\nCVE: Not applicable\n\nنظرة عامة: أكدت Redis استخدام بعض بيانات الاعتماد المكشوفة سابقاً للوصول، وقيّدت هذا الوصول؛ ولا يزال التحقق من إبطال بيانات الاعتماد والجلسات مستمراً. حُجبت محاولات تخمين كلمات المرور آلياً على تسجيل دخول Redis Cloud في 21 ديسمبر دون دليل على وصولها لحسابات العملاء. لم ترصد الشركة عملاء متأثرين إضافيين أو كشف محتويات قواعد بيانات بخلاف النسخ الاحتياطية الـ26 المعلنة سابقاً أو تلاعباً بالبرمجيات المنشورة.\n\nالتقنيات المتأثرة: Redis development incident; Redis Cloud sign-in\n\nالتسلسل الزمني:\n16 ديسمبر: الإفصاح الأول.\n21 ديسمبر: حجب محاولات تخمين كلمات المرور آلياً.\n22 ديسمبر 20:33 UTC: تأكيد الوصول باستخدام بيانات اعتماد مكشوفة وتقييده.\n\nإجراءات التخفيف والإجراءات الفورية:\nفعّل المصادقة متعددة العوامل أو SSO واستخدم كلمة مرور فريدة لـ Redis Cloud. راجع تسجيلات الدخول غير المتوقعة واتبع أي إخطار مباشر بشأن النسخ الاحتياطية المكشوفة. واصل اتباع إرشادات مفاتيح التوقيع الرسمية عند تثبيت الحزم.\n\nالمراجع:\nhttps://redis.io/blog/security-incident-redis-development-systems-122026/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+            ],
+            "checked_at": "2026-12-24T16:57:23.342Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "delay_reason": "Verified during reconciliation more than 24 hours after disclosure."
         }
       ]
     },
@@ -102097,14 +102159,14 @@
     {
       "id": "cve-2026-126983",
       "type": "vulnerability",
-      "title": "SMB signing weakness affects Samba and other SMB implementations",
+      "title": "NHS confirms Windows versions affected by SMB signing vulnerability",
       "product": "Samba and Windows SMB 3.1.1",
       "cves": [
         "CVE-2026-126983"
       ],
       "severity": "High (CVSS 8.1 Samba; 7.4 Red Hat)",
       "first_reported_at": "2026-12-24T07:56:52.781Z",
-      "updated_at": "2026-12-24T07:56:52.781Z",
+      "updated_at": "2026-12-24T16:00:42.673Z",
       "display_identity": {
         "product": "Samba / Windows SMB 3.1.1",
         "company": {
@@ -102268,6 +102330,146 @@
             "en": "Samba systems configured with AES-GMAC as the sole signing algorithm must change that selection after upgrading; verify compatible signing and connectivity.",
             "ar": "يجب تعديل إعدادات Samba بعد التحديث إذا كانت تقتصر على خوارزمية التوقيع AES-GMAC؛ تحقق من توافق التوقيع والاتصال.",
             "source": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+          }
+        },
+        {
+          "id": "evt-live-cve-2026-126983-nhs-windows-advisory-2026-12-24",
+          "type": "Vulnerability Alert – Material Update",
+          "title": "NHS confirms Windows versions affected by SMB signing vulnerability",
+          "product": "Samba and Windows SMB 3.1.1",
+          "severity": "High (CVSS 8.1 Samba; 7.4 NHS)",
+          "cves": [
+            "CVE-2026-126983"
+          ],
+          "reported_at": "2026-12-24T16:00:42.673Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://digital.nhs.uk/cyber-alerts/2026/cc-4929",
+            "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+            "https://www.samba.org/samba/security/CVE-2026-126983.html"
+          ],
+          "summary": "NHS England National CSOC confirms CVE-2026-126983 affects SMB 3.1.1 in Windows 11 23H2, 24H2, 25H2, 26H1 and 26H2 and Windows Server 2022/2025 including Server Core. An on-path attacker could forge signed messages and modify or delete files. NHS reports a public proof-of-concept claim and assesses future exploitation as realistic; no actual exploitation is confirmed. NHS threat severity is Medium and CVSS v3.1 is 7.4; Samba reports 8.1. Exact Windows patch availability remains unverified.",
+          "recommended_action": "Follow Microsoft's ADV260003 for supported mitigations and verify update availability for each Windows build. Restrict SMB to trusted network paths and review suspicious file activity. Apply Samba 4.23.14, 4.24.10 or 4.25.3 or later supported fixes; follow vendor guidance for compatible signing and encryption, including any required configuration change.",
+          "relevant_audience": "Windows and Samba administrators; enterprise storage and security teams",
+          "display_identity": {
+            "product": "Samba / Windows SMB 3.1.1",
+            "company": {
+              "name": "Samba",
+              "domain": "samba.org"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Windows 11 23H2, 24H2, 25H2, 26H1, 26H2; Windows Server 2022 and 2025 including Server Core; Samba 4.15 onward before fixed branches"
+          ],
+          "timeline": [
+            "10 Dec: Samba fixes issued.",
+            "24 Dec 12:56 UTC: NHS confirms Windows scope and reports of PoC."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert – Material Update\n\n*Product:* Samba and Windows SMB 3.1.1\n*Severity:* High (CVSS 8.1 Samba; 7.4 NHS)\n*CVE:* CVE-2026-126983\n\n📅 *Timeline*\n10 Dec: Samba fixes issued.\n24 Dec 12:56 UTC: NHS confirms Windows scope and reports of PoC.\n\n🎯 *Relevant audience:* Windows and Samba administrators; enterprise storage and security teams\n\n📝 *Summary*\nNHS England National CSOC confirms CVE-2026-126983 affects SMB 3.1.1 in Windows 11 23H2, 24H2, 25H2, 26H1 and 26H2 and Windows Server 2022/2025 including Server Core. An on-path attacker could forge signed messages and modify or delete files. NHS reports a public proof-of-concept claim and assesses future exploitation as realistic; no actual exploitation is confirmed. NHS threat severity is Medium and CVSS v3.1 is 7.4; Samba reports 8.1. Exact Windows patch availability remains unverified.\n\n✅ *Required action*\nFollow Microsoft's ADV260003 for supported mitigations and verify update availability for each Windows build. Restrict SMB to trusted network paths and review suspicious file activity. Apply Samba 4.23.14, 4.24.10 or 4.25.3 or later supported fixes; follow vendor guidance for compatible signing and encryption, including any required configuration change.\n\n🔗 *Sources*\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4929\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260003\nhttps://www.samba.org/samba/security/CVE-2026-126983.html",
+            "website": "Title: NHS confirms Windows versions affected by SMB signing vulnerability\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 8.1 / 7.4\nThreat Type: Vulnerability Alert – Material Update\nTLP: CLEAR\nCVE: CVE-2026-126983\n\nOverview: NHS England National CSOC confirms CVE-2026-126983 affects SMB 3.1.1 in Windows 11 23H2, 24H2, 25H2, 26H1 and 26H2 and Windows Server 2022/2025 including Server Core. An on-path attacker could forge signed messages and modify or delete files. NHS reports a public proof-of-concept claim and assesses future exploitation as realistic; no actual exploitation is confirmed. NHS threat severity is Medium and CVSS v3.1 is 7.4; Samba reports 8.1. Exact Windows patch availability remains unverified.\n\nAffected Technologies: Windows 11 23H2, 24H2, 25H2, 26H1, 26H2; Windows Server 2022 and 2025 including Server Core; Samba 4.15 onward before fixed branches\n\nTimeline:\n10 Dec: Samba fixes issued.\n24 Dec 12:56 UTC: NHS confirms Windows scope and reports of PoC.\n\nMitigation and Immediate Actions:\nFollow Microsoft's ADV260003 for supported mitigations and verify update availability for each Windows build. Restrict SMB to trusted network paths and review suspicious file activity. Apply Samba 4.23.14, 4.24.10 or 4.25.3 or later supported fixes; follow vendor guidance for compatible signing and encryption, including any required configuration change.\n\nReferences:\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4929\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260003\nhttps://www.samba.org/samba/security/CVE-2026-126983.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "NHS تؤكد إصدارات Windows المتأثرة بثغرة توقيع SMB",
+              "type": "تنبيه ثغرة: تحديث جوهري",
+              "product": "Samba and Windows SMB 3.1.1",
+              "summary": "أكد National CSOC التابع لـ NHS England تأثر SMB 3.1.1 بالثغرة CVE-2026-126983 في Windows 11 بإصدارات 23H2 و24H2 و25H2 و26H1 و26H2 وWindows Server 2022 و2025 بما فيها Server Core. قد يتمكن مهاجم على مسار الاتصال من تزوير الرسائل الموقعة وتعديل الملفات أو حذفها. أشارت NHS إلى تقارير عن إثبات مفهوم وتعتبر الاستغلال المستقبلي احتمالاً واقعياً؛ لم يتأكد استغلال فعلي. صنفت NHS التهديد متوسطاً بدرجة CVSS 3.1 تبلغ 7.4، وSamba بدرجة 8.1. لم يتأكد توفر تصحيح Windows بالتحديد.",
+              "recommended_action": "اتبع ADV260003 من Microsoft للتخفيف المدعوم وتحقق من توفر التحديث لكل إصدار Windows. قيّد SMB بمسارات الشبكة الموثوقة وراجع النشاط المشبوه للملفات. طبّق Samba 4.23.14 أو 4.24.10 أو 4.25.3 أو إصلاحات مدعومة أحدث؛ اتبع إرشادات التوقيع والتشفير المتوافق بما فيها تغييرات الإعدادات المطلوبة.",
+              "relevant_audience": "مسؤولو Windows وSamba وفرق التخزين والأمن المؤسسي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة: تحديث جوهري\n\n*المنتج:* Samba and Windows SMB 3.1.1\n*الخطورة:* مرتفعة (8.1 Samba؛ 7.4 NHS)\n*CVE:* CVE-2026-126983\n\n📅 *التسلسل الزمني*\n10 ديسمبر: صدور إصلاحات Samba.\n24 ديسمبر 12:56 UTC: تأكيد NHS لنطاق Windows وتقارير إثبات المفهوم.\n\n🎯 *الجمهور المعني:* مسؤولو Windows وSamba وفرق التخزين والأمن المؤسسي\n\n📝 *الملخص*\nأكد National CSOC التابع لـ NHS England تأثر SMB 3.1.1 بالثغرة CVE-2026-126983 في Windows 11 بإصدارات 23H2 و24H2 و25H2 و26H1 و26H2 وWindows Server 2022 و2025 بما فيها Server Core. قد يتمكن مهاجم على مسار الاتصال من تزوير الرسائل الموقعة وتعديل الملفات أو حذفها. أشارت NHS إلى تقارير عن إثبات مفهوم وتعتبر الاستغلال المستقبلي احتمالاً واقعياً؛ لم يتأكد استغلال فعلي. صنفت NHS التهديد متوسطاً بدرجة CVSS 3.1 تبلغ 7.4، وSamba بدرجة 8.1. لم يتأكد توفر تصحيح Windows بالتحديد.\n\n✅ *الإجراء المطلوب*\nاتبع ADV260003 من Microsoft للتخفيف المدعوم وتحقق من توفر التحديث لكل إصدار Windows. قيّد SMB بمسارات الشبكة الموثوقة وراجع النشاط المشبوه للملفات. طبّق Samba 4.23.14 أو 4.24.10 أو 4.25.3 أو إصلاحات مدعومة أحدث؛ اتبع إرشادات التوقيع والتشفير المتوافق بما فيها تغييرات الإعدادات المطلوبة.\n\n🔗 *المصادر*\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4929\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260003\nhttps://www.samba.org/samba/security/CVE-2026-126983.html",
+                "website": "العنوان: NHS تؤكد إصدارات Windows المتأثرة بثغرة توقيع SMB\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار الاعتماد\nCVSS: 8.1 / 7.4\nنوع التهديد: تنبيه ثغرة: تحديث جوهري\nTLP: CLEAR\nCVE: CVE-2026-126983\n\nنظرة عامة: أكد National CSOC التابع لـ NHS England تأثر SMB 3.1.1 بالثغرة CVE-2026-126983 في Windows 11 بإصدارات 23H2 و24H2 و25H2 و26H1 و26H2 وWindows Server 2022 و2025 بما فيها Server Core. قد يتمكن مهاجم على مسار الاتصال من تزوير الرسائل الموقعة وتعديل الملفات أو حذفها. أشارت NHS إلى تقارير عن إثبات مفهوم وتعتبر الاستغلال المستقبلي احتمالاً واقعياً؛ لم يتأكد استغلال فعلي. صنفت NHS التهديد متوسطاً بدرجة CVSS 3.1 تبلغ 7.4، وSamba بدرجة 8.1. لم يتأكد توفر تصحيح Windows بالتحديد.\n\nالتقنيات المتأثرة: Windows 11 23H2, 24H2, 25H2, 26H1, 26H2; Windows Server 2022 and 2025 including Server Core; Samba 4.15 onward before fixed branches\n\nالتسلسل الزمني:\n10 ديسمبر: صدور إصلاحات Samba.\n24 ديسمبر 12:56 UTC: تأكيد NHS لنطاق Windows وتقارير إثبات المفهوم.\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع ADV260003 من Microsoft للتخفيف المدعوم وتحقق من توفر التحديث لكل إصدار Windows. قيّد SMB بمسارات الشبكة الموثوقة وراجع النشاط المشبوه للملفات. طبّق Samba 4.23.14 أو 4.24.10 أو 4.25.3 أو إصلاحات مدعومة أحدث؛ اتبع إرشادات التوقيع والتشفير المتوافق بما فيها تغييرات الإعدادات المطلوبة.\n\nالمراجع:\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4929\nhttps://msrc.microsoft.com/update-guide/vulnerability/ADV260003\nhttps://www.samba.org/samba/security/CVE-2026-126983.html"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://digital.nhs.uk/cyber-alerts/2026/cc-4929",
+              "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+              "https://www.samba.org/samba/security/CVE-2026-126983.html"
+            ],
+            "checked_at": "2026-12-24T16:57:23.342Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "assessment": {
+            "vendor": "Samba; Microsoft",
+            "product": "Samba and Windows SMB 3.1.1",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "public_poc",
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.samba.org/samba/security/CVE-2026-126983.html",
+                "https://www.samba.org/samba/latest_news.html",
+                "https://access.redhat.com/security/cve/cve-2026-126983",
+                "https://www.cve.org/CVERecord?id=CVE-2026-126983"
+              ],
+              "reviewed_at": "2026-12-24T07:57:09.670Z",
+              "notes": "Samba vendor cites public proof of concept; no verified wild exploitation. Proof not accessed."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.samba.org/samba/security/CVE-2026-126983.html",
+                "https://access.redhat.com/security/cve/cve-2026-126983"
+              ],
+              "reviewed_at": "2026-12-24T07:57:09.670Z",
+              "notes": "On-path interception is a prerequisite; the reviewed pre-cutoff vulnerability sources do not establish usual network placement."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-126983",
+                "vendor": "Samba",
+                "product": "Samba SMB 3.1.1",
+                "public_exploit_status": "public_poc",
+                "exploitability_status": "unknown",
+                "typical_exposure": "unknown",
+                "configuration_required": "default",
+                "source": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+              },
+              {
+                "cve": "CVE-2026-126983",
+                "vendor": "Microsoft",
+                "product": "Windows SMB 3.1.1",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown",
+                "typical_exposure": "unknown",
+                "configuration_required": "unknown",
+                "source": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
+              }
+            ],
+            "components": [
+              {
+                "cve": "CVE-2026-126983",
+                "product": "Samba",
+                "affected_versions": "Samba 4.15.0 through versions before 4.23.14; 4.24.x before 4.24.10; 4.25.x before 4.25.3",
+                "fixed_versions": [
+                  "4.23.14",
+                  "4.24.10",
+                  "4.25.3"
+                ],
+                "cvss": 8.1,
+                "cvss_version": "3.1",
+                "source": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+              },
+              {
+                "cve": "CVE-2026-126983",
+                "product": "Windows SMB 3.1.1",
+                "affected_versions": "Windows 11 23H2, 24H2, 25H2, 26H1, 26H2; Windows Server 2022 and 2025 including Server Core; Samba 4.15 onward before fixed branches",
+                "fixed_versions": [],
+                "cvss": 7.4,
+                "cvss_version": "3.1",
+                "source": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
+              }
+            ]
           }
         }
       ],
@@ -102736,6 +102938,207 @@
               "https://www.thesun.co.uk/money/41498063/uk-investment-giant-hack-stoles-savers-data/"
             ],
             "checked_at": "2026-12-24T10:57:25.375Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-papercut-ngmf-advance-2026-12-24",
+      "type": "vulnerability",
+      "title": "PaperCut warns of active exploitation; NG/MF security patches due 29 December",
+      "product": "PaperCut NG/MF",
+      "cves": [],
+      "severity": "Not rated (urgent active exploitation)",
+      "first_reported_at": "2026-12-24T16:57:23.342Z",
+      "updated_at": "2026-12-24T16:57:23.342Z",
+      "display_identity": {
+        "product": "PaperCut NG/MF",
+        "company": {
+          "name": "PaperCut",
+          "domain": "papercut.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-papercut-ngmf-advance-2026-12-24",
+          "type": "Patch Advance Notice",
+          "title": "PaperCut warns of active exploitation; NG/MF security patches due 29 December",
+          "product": "PaperCut NG/MF",
+          "severity": "Not rated (urgent active exploitation)",
+          "cves": [],
+          "reported_at": "2026-12-24T16:57:23.342Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+            "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+            "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+          ],
+          "summary": "France's CERT-FR reports targeted exploitation of internet-accessible PaperCut NG/MF servers, citing the vendor's warning of AI-assisted multi-stage attacks. The 10 December releases 26.0.7 and 25.0.14 do not contain all upcoming fixes. Versions 26.0.8 and 25.0.15 are planned for 28 December 23:00 UTC (29 December in Bahrain); fixes are not yet released. CVE identifiers, attack impact and victim count remain undisclosed. Hive, Pocket, Mobility Print and Print Deploy are not affected by this campaign. The vendor notice itself could not be directly retrieved; CERT-FR confirms the scope and mitigation.",
+          "recommended_action": "Immediately block all inbound internet access to NG/MF application servers, including via reverse proxies; use approved VPN access for necessary remote work. Review for unknown administrators, unauthorized configuration changes, unexpected plugins, altered or missing logs and suspicious outbound activity. Preserve evidence and initiate incident response if compromise is suspected; patching does not remove an existing compromise. Prepare the supported 25/26 branches and apply the scheduled fixes when officially available, then verify versions and security configuration. CERT-FR lists versions 24 and earlier as affected; migrate to a supported branch.",
+          "relevant_audience": "PaperCut NG/MF administrators, IT and security teams",
+          "display_identity": {
+            "product": "PaperCut NG/MF",
+            "company": {
+              "name": "PaperCut",
+              "domain": "papercut.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "PaperCut NG/MF 24 and earlier; 25.0.x before 25.0.15; 26.0.x before 26.0.8 (CERT-FR)"
+          ],
+          "timeline": [
+            "24 Dec: CERT-FR confirms observed exploitation and advance warning.",
+            "28 Dec 23:00 UTC / 29 Dec 02:00 Bahrain: scheduled patches; availability not yet confirmed."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Patch Advance Notice\n\n*Product:* PaperCut NG/MF\n*Severity:* Not rated (urgent active exploitation)\n*CVE:* Not disclosed\n\n📅 *Timeline*\n24 Dec: CERT-FR confirms observed exploitation and advance warning.\n28 Dec 23:00 UTC / 29 Dec 02:00 Bahrain: scheduled patches; availability not yet confirmed.\n\n🎯 *Relevant audience:* PaperCut NG/MF administrators, IT and security teams\n\n📝 *Summary*\nFrance's CERT-FR reports targeted exploitation of internet-accessible PaperCut NG/MF servers, citing the vendor's warning of AI-assisted multi-stage attacks. The 10 December releases 26.0.7 and 25.0.14 do not contain all upcoming fixes. Versions 26.0.8 and 25.0.15 are planned for 28 December 23:00 UTC (29 December in Bahrain); fixes are not yet released. CVE identifiers, attack impact and victim count remain undisclosed. Hive, Pocket, Mobility Print and Print Deploy are not affected by this campaign. The vendor notice itself could not be directly retrieved; CERT-FR confirms the scope and mitigation.\n\n✅ *Required action*\nImmediately block all inbound internet access to NG/MF application servers, including via reverse proxies; use approved VPN access for necessary remote work. Review for unknown administrators, unauthorized configuration changes, unexpected plugins, altered or missing logs and suspicious outbound activity. Preserve evidence and initiate incident response if compromise is suspected; patching does not remove an existing compromise. Prepare the supported 25/26 branches and apply the scheduled fixes when officially available, then verify versions and security configuration. CERT-FR lists versions 24 and earlier as affected; migrate to a supported branch.\n\n🔗 *Sources*\nhttps://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/\nhttps://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/\nhttps://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+            "website": "Title: PaperCut warns of active exploitation; NG/MF security patches due 29 December\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not disclosed\nThreat Type: Patch Advance Notice\nTLP: CLEAR\nCVE: Not disclosed\n\nOverview: France's CERT-FR reports targeted exploitation of internet-accessible PaperCut NG/MF servers, citing the vendor's warning of AI-assisted multi-stage attacks. The 10 December releases 26.0.7 and 25.0.14 do not contain all upcoming fixes. Versions 26.0.8 and 25.0.15 are planned for 28 December 23:00 UTC (29 December in Bahrain); fixes are not yet released. CVE identifiers, attack impact and victim count remain undisclosed. Hive, Pocket, Mobility Print and Print Deploy are not affected by this campaign. The vendor notice itself could not be directly retrieved; CERT-FR confirms the scope and mitigation.\n\nAffected Technologies: PaperCut NG/MF 24 and earlier; 25.0.x before 25.0.15; 26.0.x before 26.0.8 (CERT-FR)\n\nTimeline:\n24 Dec: CERT-FR confirms observed exploitation and advance warning.\n28 Dec 23:00 UTC / 29 Dec 02:00 Bahrain: scheduled patches; availability not yet confirmed.\n\nMitigation and Immediate Actions:\nImmediately block all inbound internet access to NG/MF application servers, including via reverse proxies; use approved VPN access for necessary remote work. Review for unknown administrators, unauthorized configuration changes, unexpected plugins, altered or missing logs and suspicious outbound activity. Preserve evidence and initiate incident response if compromise is suspected; patching does not remove an existing compromise. Prepare the supported 25/26 branches and apply the scheduled fixes when officially available, then verify versions and security configuration. CERT-FR lists versions 24 and earlier as affected; migrate to a supported branch.\n\nReferences:\nhttps://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/\nhttps://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/\nhttps://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+          },
+          "translations": {
+            "ar": {
+              "title": "PaperCut تحذر من استغلال فعلي وتعلن تحديثات NG/MF في 29 ديسمبر",
+              "type": "إشعار مسبق بتحديث أمني",
+              "product": "PaperCut NG/MF",
+              "summary": "أفاد CERT-FR باستغلال موجّه لخوادم PaperCut NG/MF المتاحة عبر الإنترنت، نقلاً عن تحذير الشركة من هجمات متعددة المراحل مدعومة بالذكاء الاصطناعي. لا يشمل الإصداران 26.0.7 و25.0.14 الصادران في 10 ديسمبر جميع الإصلاحات المقبلة. من المقرر إصدار 26.0.8 و25.0.15 في 28 ديسمبر 23:00 UTC (29 ديسمبر في البحرين)، ولم تتوفر الإصلاحات بعد. لم يُكشف عن أرقام CVE أو أثر الهجوم أو عدد الضحايا. لا تتأثر Hive وPocket وMobility Print وPrint Deploy بهذه الحملة. تعذر جلب نص الشركة مباشرة، وأكد CERT-FR النطاق والتخفيف.",
+              "recommended_action": "احجب فوراً جميع الاتصالات الواردة من الإنترنت إلى خوادم NG/MF بما فيها الوكيل العكسي، واستخدم VPN معتمداً للوصول البعيد الضروري. راجع الحسابات الإدارية المجهولة وتغييرات الإعدادات غير المصرح بها والإضافات غير المتوقعة والسجلات المعدلة أو المفقودة والاتصالات الصادرة المشبوهة. احفظ الأدلة وفعّل الاستجابة للحوادث عند الاشتباه؛ التحديث لا يزيل اختراقاً قائماً. جهّز فرعي 25 و26 المدعومين وطبّق الإصلاحات عند توفرها رسمياً، ثم تحقق من الإصدارات والإعدادات الأمنية. يصنف CERT-FR الإصدارات 24 وما قبلها متأثرة؛ انتقل إلى فرع مدعوم.",
+              "relevant_audience": "مسؤولو PaperCut NG/MF وفرق تقنية المعلومات والأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إشعار مسبق بتحديث أمني\n\n*المنتج:* PaperCut NG/MF\n*الخطورة:* لم تُعلن درجة الخطورة (استغلال فعلي عاجل)\n*CVE:* Not disclosed\n\n📅 *التسلسل الزمني*\n24 ديسمبر: أكد CERT-FR الاستغلال المرصود والتحذير المسبق.\n28 ديسمبر 23:00 UTC / 29 ديسمبر 02:00 البحرين: موعد التحديث المتوقع، لم يتأكد توفره بعد.\n\n🎯 *الجمهور المعني:* مسؤولو PaperCut NG/MF وفرق تقنية المعلومات والأمن\n\n📝 *الملخص*\nأفاد CERT-FR باستغلال موجّه لخوادم PaperCut NG/MF المتاحة عبر الإنترنت، نقلاً عن تحذير الشركة من هجمات متعددة المراحل مدعومة بالذكاء الاصطناعي. لا يشمل الإصداران 26.0.7 و25.0.14 الصادران في 10 ديسمبر جميع الإصلاحات المقبلة. من المقرر إصدار 26.0.8 و25.0.15 في 28 ديسمبر 23:00 UTC (29 ديسمبر في البحرين)، ولم تتوفر الإصلاحات بعد. لم يُكشف عن أرقام CVE أو أثر الهجوم أو عدد الضحايا. لا تتأثر Hive وPocket وMobility Print وPrint Deploy بهذه الحملة. تعذر جلب نص الشركة مباشرة، وأكد CERT-FR النطاق والتخفيف.\n\n✅ *الإجراء المطلوب*\nاحجب فوراً جميع الاتصالات الواردة من الإنترنت إلى خوادم NG/MF بما فيها الوكيل العكسي، واستخدم VPN معتمداً للوصول البعيد الضروري. راجع الحسابات الإدارية المجهولة وتغييرات الإعدادات غير المصرح بها والإضافات غير المتوقعة والسجلات المعدلة أو المفقودة والاتصالات الصادرة المشبوهة. احفظ الأدلة وفعّل الاستجابة للحوادث عند الاشتباه؛ التحديث لا يزيل اختراقاً قائماً. جهّز فرعي 25 و26 المدعومين وطبّق الإصلاحات عند توفرها رسمياً، ثم تحقق من الإصدارات والإعدادات الأمنية. يصنف CERT-FR الإصدارات 24 وما قبلها متأثرة؛ انتقل إلى فرع مدعوم.\n\n🔗 *المصادر*\nhttps://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/\nhttps://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/\nhttps://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+                "website": "العنوان: PaperCut تحذر من استغلال فعلي وتعلن تحديثات NG/MF في 29 ديسمبر\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار الاعتماد\nCVSS: Not disclosed\nنوع التهديد: إشعار مسبق بتحديث أمني\nTLP: CLEAR\nCVE: Not disclosed\n\nنظرة عامة: أفاد CERT-FR باستغلال موجّه لخوادم PaperCut NG/MF المتاحة عبر الإنترنت، نقلاً عن تحذير الشركة من هجمات متعددة المراحل مدعومة بالذكاء الاصطناعي. لا يشمل الإصداران 26.0.7 و25.0.14 الصادران في 10 ديسمبر جميع الإصلاحات المقبلة. من المقرر إصدار 26.0.8 و25.0.15 في 28 ديسمبر 23:00 UTC (29 ديسمبر في البحرين)، ولم تتوفر الإصلاحات بعد. لم يُكشف عن أرقام CVE أو أثر الهجوم أو عدد الضحايا. لا تتأثر Hive وPocket وMobility Print وPrint Deploy بهذه الحملة. تعذر جلب نص الشركة مباشرة، وأكد CERT-FR النطاق والتخفيف.\n\nالتقنيات المتأثرة: PaperCut NG/MF 24 and earlier; 25.0.x before 25.0.15; 26.0.x before 26.0.8 (CERT-FR)\n\nالتسلسل الزمني:\n24 ديسمبر: أكد CERT-FR الاستغلال المرصود والتحذير المسبق.\n28 ديسمبر 23:00 UTC / 29 ديسمبر 02:00 البحرين: موعد التحديث المتوقع، لم يتأكد توفره بعد.\n\nإجراءات التخفيف والإجراءات الفورية:\nاحجب فوراً جميع الاتصالات الواردة من الإنترنت إلى خوادم NG/MF بما فيها الوكيل العكسي، واستخدم VPN معتمداً للوصول البعيد الضروري. راجع الحسابات الإدارية المجهولة وتغييرات الإعدادات غير المصرح بها والإضافات غير المتوقعة والسجلات المعدلة أو المفقودة والاتصالات الصادرة المشبوهة. احفظ الأدلة وفعّل الاستجابة للحوادث عند الاشتباه؛ التحديث لا يزيل اختراقاً قائماً. جهّز فرعي 25 و26 المدعومين وطبّق الإصلاحات عند توفرها رسمياً، ثم تحقق من الإصدارات والإعدادات الأمنية. يصنف CERT-FR الإصدارات 24 وما قبلها متأثرة؛ انتقل إلى فرع مدعوم.\n\nالمراجع:\nhttps://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/\nhttps://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/\nhttps://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+              "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+              "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+            ],
+            "checked_at": "2026-12-24T16:57:23.342Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "assessment": {
+            "vendor": "PaperCut",
+            "product": "PaperCut NG/MF",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/"
+              ],
+              "notes": "CERT-FR reports actual exploitation of internet-reachable servers, including reverse-proxied access; public reachability is deployment-dependent.",
+              "reviewed_at": "2026-12-24T16:57:23.342Z"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/"
+              ],
+              "notes": "CERT-FR confirms observed targeted exploitation per vendor warning. CVE details pending.",
+              "reviewed_at": "2026-12-24T16:57:23.342Z"
+            }
+          }
+        }
+      ],
+      "vendor": "PaperCut",
+      "vendors": [
+        "PaperCut"
+      ],
+      "exploitability_status": "confirmed_in_the_wild",
+      "public_exploit_status": "unknown",
+      "typical_exposure": "usually_internet_facing",
+      "exposure_detail": "potentially_internet_facing",
+      "configuration_required": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null
+    },
+    {
+      "id": "news-live-jfa-media-services-breach-2026-12-23",
+      "type": "news",
+      "title": "Japan Football Association confirms service data exposure; 4,200 media accounts potentially affected",
+      "product": "JFA media channel and related services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T16:00:42.673Z",
+      "updated_at": "2026-12-24T16:00:42.673Z",
+      "display_identity": {
+        "product": "JFA media channel and related services",
+        "affected_organizations": [
+          {
+            "name": "Japan Football Association",
+            "domain": "jfa.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-jfa-media-services-breach-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Japan Football Association confirms service data exposure; 4,200 media accounts potentially affected",
+          "product": "JFA media channel and related services",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T16:00:42.673Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://www.jfa.jp/news/00037203/"
+          ],
+          "summary": "Japan Football Association confirmed unauthorized access to a shared service server on 9 December through an unspecified vulnerability. Confirmed exposure includes 10 provisional media registrants (five email only, five email and password hashes), four coach registration IDs, four contractor group email records, 193 referee registration numbers and three contractor contact email records. About 4,200 fully registered media-channel users' email addresses and password hashes were potentially exposed, not confirmed. No payment card information or misuse was confirmed. KICKOFF is unaffected. Counts refer to different categories, not a combined unique-person total.",
+          "recommended_action": "Media-channel users should follow JFA's required password reset after service resumes, replace reused passwords elsewhere and watch for phishing. Verify unexpected communications through trusted channels. JFA has suspended the affected server and reported the incident to the regulator.",
+          "relevant_audience": "JFA registered media users, coaches, referees and service suppliers",
+          "display_identity": {
+            "product": "JFA media channel and related services",
+            "affected_organizations": [
+              {
+                "name": "Japan Football Association",
+                "domain": "jfa.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "JFA media channel, coach e-learning, referee site and legacy CMS tools"
+          ],
+          "timeline": [
+            "9 Dec: shared server intrusion confirmed.",
+            "11 Dec: email delivery resumed.",
+            "23 Dec: data exposure disclosed; media channel remains suspended."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* JFA media channel and related services\n*Severity:* Not rated\n\n📅 *Timeline*\n9 Dec: shared server intrusion confirmed.\n11 Dec: email delivery resumed.\n23 Dec: data exposure disclosed; media channel remains suspended.\n\n🎯 *Relevant audience:* JFA registered media users, coaches, referees and service suppliers\n\n📝 *Summary*\nJapan Football Association confirmed unauthorized access to a shared service server on 9 December through an unspecified vulnerability. Confirmed exposure includes 10 provisional media registrants (five email only, five email and password hashes), four coach registration IDs, four contractor group email records, 193 referee registration numbers and three contractor contact email records. About 4,200 fully registered media-channel users' email addresses and password hashes were potentially exposed, not confirmed. No payment card information or misuse was confirmed. KICKOFF is unaffected. Counts refer to different categories, not a combined unique-person total.\n\n✅ *Required action*\nMedia-channel users should follow JFA's required password reset after service resumes, replace reused passwords elsewhere and watch for phishing. Verify unexpected communications through trusted channels. JFA has suspended the affected server and reported the incident to the regulator.\n\n🔗 *Sources*\nhttps://www.jfa.jp/news/00037203/",
+            "website": "Title: Japan Football Association confirms service data exposure; 4,200 media accounts potentially affected\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Japan Football Association confirmed unauthorized access to a shared service server on 9 December through an unspecified vulnerability. Confirmed exposure includes 10 provisional media registrants (five email only, five email and password hashes), four coach registration IDs, four contractor group email records, 193 referee registration numbers and three contractor contact email records. About 4,200 fully registered media-channel users' email addresses and password hashes were potentially exposed, not confirmed. No payment card information or misuse was confirmed. KICKOFF is unaffected. Counts refer to different categories, not a combined unique-person total.\n\nAffected Technologies: JFA media channel, coach e-learning, referee site and legacy CMS tools\n\nTimeline:\n9 Dec: shared server intrusion confirmed.\n11 Dec: email delivery resumed.\n23 Dec: data exposure disclosed; media channel remains suspended.\n\nMitigation and Immediate Actions:\nMedia-channel users should follow JFA's required password reset after service resumes, replace reused passwords elsewhere and watch for phishing. Verify unexpected communications through trusted channels. JFA has suspended the affected server and reported the incident to the regulator.\n\nReferences:\nhttps://www.jfa.jp/news/00037203/"
+          },
+          "translations": {
+            "ar": {
+              "title": "الاتحاد الياباني لكرة القدم يؤكد كشف بيانات خدمات واحتمال تأثر 4,200 حساب إعلامي",
+              "type": "خبر سيبراني: تحديث أو كشف بيانات",
+              "product": "JFA media channel and related services",
+              "summary": "أكد الاتحاد الياباني لكرة القدم وصولاً غير مصرح به إلى خادم خدمات مشترك في 9 ديسمبر عبر ثغرة غير محددة. يشمل الكشف المؤكد 10 مسجلين مؤقتاً بالقناة الإعلامية (خمسة بريد فقط وخمسة بريد وتجزئات كلمات مرور)، وأربعة أرقام تسجيل مدربين وأربعة سجلات بريد جماعي لموردين و193 رقم تسجيل حكم وثلاثة سجلات بريد لجهات اتصال موردين. قد تكون عناوين البريد وتجزئات كلمات المرور لنحو 4,200 مسجل مكتمل بالقناة الإعلامية قد انكشفت دون تأكيد. لم يتأكد كشف بيانات بطاقات الدفع أو سوء الاستخدام. لا يتأثر KICKOFF. الأعداد تخص فئات مختلفة وليست إجمالي أشخاص فريدين.",
+              "recommended_action": "على مستخدمي القناة الإعلامية اتباع إعادة تعيين كلمة المرور المطلوبة بعد استئناف الخدمة، وتغيير كلمات المرور المعاد استخدامها في خدمات أخرى والانتباه للتصيد. تحقق من الاتصالات غير المتوقعة عبر قنوات موثوقة. أوقف الاتحاد الخادم المتأثر وأبلغ الجهة الرقابية.",
+              "relevant_audience": "المسجلون الإعلاميون والمدربون والحكام وموردو خدمات JFA",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: تحديث أو كشف بيانات\n\n*المنتج:* JFA media channel and related services\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n9 ديسمبر: تأكيد اختراق الخادم المشترك.\n11 ديسمبر: استئناف إرسال البريد.\n23 ديسمبر: الإفصاح عن كشف البيانات واستمرار تعليق القناة الإعلامية.\n\n🎯 *الجمهور المعني:* المسجلون الإعلاميون والمدربون والحكام وموردو خدمات JFA\n\n📝 *الملخص*\nأكد الاتحاد الياباني لكرة القدم وصولاً غير مصرح به إلى خادم خدمات مشترك في 9 ديسمبر عبر ثغرة غير محددة. يشمل الكشف المؤكد 10 مسجلين مؤقتاً بالقناة الإعلامية (خمسة بريد فقط وخمسة بريد وتجزئات كلمات مرور)، وأربعة أرقام تسجيل مدربين وأربعة سجلات بريد جماعي لموردين و193 رقم تسجيل حكم وثلاثة سجلات بريد لجهات اتصال موردين. قد تكون عناوين البريد وتجزئات كلمات المرور لنحو 4,200 مسجل مكتمل بالقناة الإعلامية قد انكشفت دون تأكيد. لم يتأكد كشف بيانات بطاقات الدفع أو سوء الاستخدام. لا يتأثر KICKOFF. الأعداد تخص فئات مختلفة وليست إجمالي أشخاص فريدين.\n\n✅ *الإجراء المطلوب*\nعلى مستخدمي القناة الإعلامية اتباع إعادة تعيين كلمة المرور المطلوبة بعد استئناف الخدمة، وتغيير كلمات المرور المعاد استخدامها في خدمات أخرى والانتباه للتصيد. تحقق من الاتصالات غير المتوقعة عبر قنوات موثوقة. أوقف الاتحاد الخادم المتأثر وأبلغ الجهة الرقابية.\n\n🔗 *المصادر*\nhttps://www.jfa.jp/news/00037203/",
+                "website": "العنوان: الاتحاد الياباني لكرة القدم يؤكد كشف بيانات خدمات واحتمال تأثر 4,200 حساب إعلامي\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار الاعتماد\nCVSS: Not applicable\nنوع التهديد: خبر سيبراني: تحديث أو كشف بيانات\nTLP: CLEAR\nCVE: Not applicable\n\nنظرة عامة: أكد الاتحاد الياباني لكرة القدم وصولاً غير مصرح به إلى خادم خدمات مشترك في 9 ديسمبر عبر ثغرة غير محددة. يشمل الكشف المؤكد 10 مسجلين مؤقتاً بالقناة الإعلامية (خمسة بريد فقط وخمسة بريد وتجزئات كلمات مرور)، وأربعة أرقام تسجيل مدربين وأربعة سجلات بريد جماعي لموردين و193 رقم تسجيل حكم وثلاثة سجلات بريد لجهات اتصال موردين. قد تكون عناوين البريد وتجزئات كلمات المرور لنحو 4,200 مسجل مكتمل بالقناة الإعلامية قد انكشفت دون تأكيد. لم يتأكد كشف بيانات بطاقات الدفع أو سوء الاستخدام. لا يتأثر KICKOFF. الأعداد تخص فئات مختلفة وليست إجمالي أشخاص فريدين.\n\nالتقنيات المتأثرة: JFA media channel, coach e-learning, referee site and legacy CMS tools\n\nالتسلسل الزمني:\n9 ديسمبر: تأكيد اختراق الخادم المشترك.\n11 ديسمبر: استئناف إرسال البريد.\n23 ديسمبر: الإفصاح عن كشف البيانات واستمرار تعليق القناة الإعلامية.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى مستخدمي القناة الإعلامية اتباع إعادة تعيين كلمة المرور المطلوبة بعد استئناف الخدمة، وتغيير كلمات المرور المعاد استخدامها في خدمات أخرى والانتباه للتصيد. تحقق من الاتصالات غير المتوقعة عبر قنوات موثوقة. أوقف الاتحاد الخادم المتأثر وأبلغ الجهة الرقابية.\n\nالمراجع:\nhttps://www.jfa.jp/news/00037203/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.jfa.jp/news/00037203/"
+            ],
+            "checked_at": "2026-12-24T16:57:23.342Z",
             "reason": "No verified deliberate sector targeting."
           }
         }
