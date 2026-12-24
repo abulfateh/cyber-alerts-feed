@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T18:58:40.053Z",
+    "last_included_at": "2026-12-24T19:57:11.539Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2033,
-    "vulnerability": 539,
-    "news": 1494,
+    "records": 2035,
+    "vulnerability": 540,
+    "news": 1495,
     "updates": 2116
   },
   "items": [
@@ -103930,6 +103930,253 @@
               "https://docs.verify.ibm.com/ibm-security-verify-access/docs/deployment-isva_configuration"
             ],
             "checked_at": "2026-12-24T18:58:40.053Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-facilemanager-cve-2026-159152-159443",
+      "type": "vulnerability",
+      "title": "facileManager fixes critical unauthenticated key disclosure and SQL injection",
+      "product": "facileManager",
+      "cves": [
+        "CVE-2026-159152",
+        "CVE-2026-159443"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-24T19:01:17.522Z",
+      "updated_at": "2026-12-24T19:01:17.522Z",
+      "display_identity": {
+        "product": "facileManager",
+        "company": {
+          "name": "facileManager",
+          "domain": "facilemanager.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "facileManager",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "facileManager",
+        "product": "facileManager",
+        "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.facilemanager.com/version-history/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-159152",
+            "https://www.cve.org/CVERecord?id=CVE-2026-159443",
+            "https://www.vulncheck.com/advisories/facilemanager-before-6.0.11-unauthenticated-sql-injection-via-admin-servers-php"
+          ],
+          "notes": "CNA verified critical authentication/SQL injection flaws; researcher demonstration, no verified exploitation in the wild.",
+          "reviewed_at": "2026-12-24T19:57:11.539Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.facilemanager.com/version-history/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-159152",
+            "https://www.cve.org/CVERecord?id=CVE-2026-159443"
+          ],
+          "notes": "Network-reachable management console; no verified typical Internet-facing deployment. SSH management configuration matters for downstream key exposure.",
+          "reviewed_at": "2026-12-24T19:57:11.539Z"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-facilemanager-159152-159443-2026-12-24",
+          "type": "Vulnerability Alert",
+          "title": "facileManager fixes critical unauthenticated key disclosure and SQL injection",
+          "product": "facileManager",
+          "severity": "Critical",
+          "cvss": 10,
+          "cves": [
+            "CVE-2026-159152",
+            "CVE-2026-159443"
+          ],
+          "reported_at": "2026-12-24T19:01:17.522Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://www.facilemanager.com/version-history/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-159152",
+            "https://www.cve.org/CVERecord?id=CVE-2026-159443",
+            "https://www.vulncheck.com/advisories/facilemanager-before-6.0.11-unauthenticated-sql-injection-via-admin-servers-php"
+          ],
+          "summary": "Two critical weaknesses in the management console can allow an unauthenticated party with network access to disclose management SSH keys or perform SQL injection. Both CNA records assign CVSS 10.0 (v4.0 and v3.1). The key exposure could affect systems managed through SSH where configured. The issues were demonstrated by researchers; no confirmed real-world exploitation was established. Deployment exposure is unknown.",
+          "recommended_action": "Restrict the management console to trusted networks and upgrade to 6.0.11 or later. If a vulnerable console was accessible to untrusted users and SSH management was configured, treat its management key as potentially exposed: replace and revoke the old key on managed hosts, review unexpected access and preserve evidence. Contain suspected compromise and verify the installed version and management functions after remediation.",
+          "relevant_audience": "DNS, DHCP, firewall and infrastructure management administrators",
+          "display_identity": {
+            "product": "facileManager",
+            "company": {
+              "name": "facileManager",
+              "domain": "facilemanager.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "facileManager versions before 6.0.11"
+          ],
+          "timeline": [
+            "19 December: version 6.0.11 released with security fixes.",
+            "23–24 December: CNA published both CVE records."
+          ],
+          "assessment": {
+            "vendor": "facileManager",
+            "product": "facileManager",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.facilemanager.com/version-history/",
+                "https://www.cve.org/CVERecord?id=CVE-2026-159152",
+                "https://www.cve.org/CVERecord?id=CVE-2026-159443",
+                "https://www.vulncheck.com/advisories/facilemanager-before-6.0.11-unauthenticated-sql-injection-via-admin-servers-php"
+              ],
+              "notes": "CNA verified critical authentication/SQL injection flaws; researcher demonstration, no verified exploitation in the wild.",
+              "reviewed_at": "2026-12-24T19:57:11.539Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.facilemanager.com/version-history/",
+                "https://www.cve.org/CVERecord?id=CVE-2026-159152",
+                "https://www.cve.org/CVERecord?id=CVE-2026-159443"
+              ],
+              "notes": "Network-reachable management console; no verified typical Internet-facing deployment. SSH management configuration matters for downstream key exposure.",
+              "reviewed_at": "2026-12-24T19:57:11.539Z"
+            }
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* facileManager\n*Severity:* Critical\nCVSS: 10\nCVE: CVE-2026-159152, CVE-2026-159443\n*Affected scope:* facileManager versions before 6.0.11\n\n📅 *Timeline*\n19 December: version 6.0.11 released with security fixes.\n23–24 December: CNA published both CVE records.\n\n🎯 *Relevant audience:* DNS, DHCP, firewall and infrastructure management administrators\n\n📝 *Summary*\nTwo critical weaknesses in the management console can allow an unauthenticated party with network access to disclose management SSH keys or perform SQL injection. Both CNA records assign CVSS 10.0 (v4.0 and v3.1). The key exposure could affect systems managed through SSH where configured. The issues were demonstrated by researchers; no confirmed real-world exploitation was established. Deployment exposure is unknown.\n\n✅ *Required action*\nRestrict the management console to trusted networks and upgrade to 6.0.11 or later. If a vulnerable console was accessible to untrusted users and SSH management was configured, treat its management key as potentially exposed: replace and revoke the old key on managed hosts, review unexpected access and preserve evidence. Contain suspected compromise and verify the installed version and management functions after remediation.\n\n🔗 *Sources*\nhttps://www.facilemanager.com/version-history/\nhttps://www.cve.org/CVERecord?id=CVE-2026-159152\nhttps://www.cve.org/CVERecord?id=CVE-2026-159443\nhttps://www.vulncheck.com/advisories/facilemanager-before-6.0.11-unauthenticated-sql-injection-via-admin-servers-php",
+            "website": "Title: facileManager fixes critical unauthenticated key disclosure and SQL injection\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVSS: 10\nCVE: CVE-2026-159152, CVE-2026-159443\n\nOverview: Two critical weaknesses in the management console can allow an unauthenticated party with network access to disclose management SSH keys or perform SQL injection. Both CNA records assign CVSS 10.0 (v4.0 and v3.1). The key exposure could affect systems managed through SSH where configured. The issues were demonstrated by researchers; no confirmed real-world exploitation was established. Deployment exposure is unknown.\n\nAffected Technologies: facileManager versions before 6.0.11\n\nTimeline:\n19 December: version 6.0.11 released with security fixes.\n23–24 December: CNA published both CVE records.\n\nMitigation and Immediate Actions:\nRestrict the management console to trusted networks and upgrade to 6.0.11 or later. If a vulnerable console was accessible to untrusted users and SSH management was configured, treat its management key as potentially exposed: replace and revoke the old key on managed hosts, review unexpected access and preserve evidence. Contain suspected compromise and verify the installed version and management functions after remediation.\n\nReferences:\nhttps://www.facilemanager.com/version-history/\nhttps://www.cve.org/CVERecord?id=CVE-2026-159152\nhttps://www.cve.org/CVERecord?id=CVE-2026-159443\nhttps://www.vulncheck.com/advisories/facilemanager-before-6.0.11-unauthenticated-sql-injection-via-admin-servers-php"
+          },
+          "translations": {
+            "ar": {
+              "title": "إصلاح ثغرتين حرجتين في facileManager تتيحان كشف مفاتيح وتعديل قواعد البيانات دون مصادقة",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "facileManager",
+              "summary": "تتيح ثغرتان حرجتان في لوحة الإدارة لطرف غير مصادق عليه لديه وصول شبكي كشف مفاتيح SSH الإدارية أو حقن SQL. تصنف سجلات الجهة المانحة للثغرتين كلاهما بدرجة CVSS 10.0 (الإصداران 4.0 و3.1). قد يؤثر كشف المفاتيح على الأنظمة المدارة عبر SSH عند تهيئته. أثبت الباحثون إمكانية الاستغلال ولم يتأكد استغلال فعلي. انكشاف الأنظمة للإنترنت غير معروف.",
+              "recommended_action": "قيّد الوصول إلى لوحة الإدارة بالشبكات الموثوقة وحدّث إلى 6.0.11 أو أحدث. إذا كانت اللوحة الضعيفة متاحة لجهات غير موثوقة وكان استخدام SSH مهيأً، تعامل مع مفتاح الإدارة باعتباره محتملاً أن يكون مكشوفاً: استبدله وأبطل المفتاح القديم على الأجهزة المُدارة، وراجع أي وصول غير معتاد واحفظ الأدلة. احتوِ أي اختراق مشتبه به وتحقق من الإصدار ووظائف الإدارة بعد المعالجة.",
+              "relevant_audience": "مسؤولو إدارة DNS وDHCP والجدران النارية والبنية التحتية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* facileManager\n*الخطورة:* حرجة\nCVSS: 10\nCVE: CVE-2026-159152, CVE-2026-159443\n*النطاق المتأثر:* إصدارات facileManager قبل 6.0.11\n\n📅 *التسلسل الزمني*\n19 ديسمبر: إصدار 6.0.11 يتضمن إصلاحات أمنية.\n23–24 ديسمبر: نشر سجلي الثغرتين.\n\n🎯 *الجمهور المعني:* مسؤولو إدارة DNS وDHCP والجدران النارية والبنية التحتية\n\n📝 *الملخص*\nتتيح ثغرتان حرجتان في لوحة الإدارة لطرف غير مصادق عليه لديه وصول شبكي كشف مفاتيح SSH الإدارية أو حقن SQL. تصنف سجلات الجهة المانحة للثغرتين كلاهما بدرجة CVSS 10.0 (الإصداران 4.0 و3.1). قد يؤثر كشف المفاتيح على الأنظمة المدارة عبر SSH عند تهيئته. أثبت الباحثون إمكانية الاستغلال ولم يتأكد استغلال فعلي. انكشاف الأنظمة للإنترنت غير معروف.\n\n✅ *الإجراء المطلوب*\nقيّد الوصول إلى لوحة الإدارة بالشبكات الموثوقة وحدّث إلى 6.0.11 أو أحدث. إذا كانت اللوحة الضعيفة متاحة لجهات غير موثوقة وكان استخدام SSH مهيأً، تعامل مع مفتاح الإدارة باعتباره محتملاً أن يكون مكشوفاً: استبدله وأبطل المفتاح القديم على الأجهزة المُدارة، وراجع أي وصول غير معتاد واحفظ الأدلة. احتوِ أي اختراق مشتبه به وتحقق من الإصدار ووظائف الإدارة بعد المعالجة.\n\n🔗 *المصادر*\nhttps://www.facilemanager.com/version-history/\nhttps://www.cve.org/CVERecord?id=CVE-2026-159152\nhttps://www.cve.org/CVERecord?id=CVE-2026-159443\nhttps://www.vulncheck.com/advisories/facilemanager-before-6.0.11-unauthenticated-sql-injection-via-admin-servers-php",
+                "website": "العنوان: إصلاح ثغرتين حرجتين في facileManager تتيحان كشف مفاتيح وتعديل قواعد البيانات دون مصادقة\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVSS: 10\nCVE: CVE-2026-159152, CVE-2026-159443\n\nنظرة عامة: تتيح ثغرتان حرجتان في لوحة الإدارة لطرف غير مصادق عليه لديه وصول شبكي كشف مفاتيح SSH الإدارية أو حقن SQL. تصنف سجلات الجهة المانحة للثغرتين كلاهما بدرجة CVSS 10.0 (الإصداران 4.0 و3.1). قد يؤثر كشف المفاتيح على الأنظمة المدارة عبر SSH عند تهيئته. أثبت الباحثون إمكانية الاستغلال ولم يتأكد استغلال فعلي. انكشاف الأنظمة للإنترنت غير معروف.\n\nالنطاق المتأثر: إصدارات facileManager قبل 6.0.11\n\nالتسلسل الزمني:\n19 ديسمبر: إصدار 6.0.11 يتضمن إصلاحات أمنية.\n23–24 ديسمبر: نشر سجلي الثغرتين.\n\nإجراءات التخفيف والإجراءات الفورية:\nقيّد الوصول إلى لوحة الإدارة بالشبكات الموثوقة وحدّث إلى 6.0.11 أو أحدث. إذا كانت اللوحة الضعيفة متاحة لجهات غير موثوقة وكان استخدام SSH مهيأً، تعامل مع مفتاح الإدارة باعتباره محتملاً أن يكون مكشوفاً: استبدله وأبطل المفتاح القديم على الأجهزة المُدارة، وراجع أي وصول غير معتاد واحفظ الأدلة. احتوِ أي اختراق مشتبه به وتحقق من الإصدار ووظائف الإدارة بعد المعالجة.\n\nالمراجع:\nhttps://www.facilemanager.com/version-history/\nhttps://www.cve.org/CVERecord?id=CVE-2026-159152\nhttps://www.cve.org/CVERecord?id=CVE-2026-159443\nhttps://www.vulncheck.com/advisories/facilemanager-before-6.0.11-unauthenticated-sql-injection-via-admin-servers-php"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.facilemanager.com/version-history/",
+              "https://www.cve.org/CVERecord?id=CVE-2026-159152",
+              "https://www.cve.org/CVERecord?id=CVE-2026-159443",
+              "https://www.vulncheck.com/advisories/facilemanager-before-6.0.11-unauthenticated-sql-injection-via-admin-servers-php"
+            ],
+            "checked_at": "2026-12-24T19:57:11.539Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-iso-claims-iix-aall-insurance-2026-12-17",
+      "type": "news",
+      "title": "Insurance Information Exchange notifies customers of incident at AALL Insurance Group Southwest",
+      "product": "Insurance Information Exchange (iiX)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T19:57:11.539Z",
+      "updated_at": "2026-12-24T19:57:11.539Z",
+      "display_identity": {
+        "product": "Insurance Information Exchange (iiX)",
+        "company": {
+          "name": "ISO Claims Services, Inc."
+        },
+        "affected_organizations": [
+          {
+            "name": "AALL Insurance Group Southwest, LLC"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-iso-claims-iix-aall-insurance-2026-12-17",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Insurance Information Exchange notifies customers of incident at AALL Insurance Group Southwest",
+          "product": "Insurance Information Exchange (iiX)",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T19:57:11.539Z",
+          "source_date": "2026-12-17",
+          "sources": [
+            "https://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=1",
+            "https://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=3",
+            "https://ago.vermont.gov/categories/security-breach-notices?page=14&wpmobileexternal=true"
+          ],
+          "summary": "Insurance Information Exchange, a unit of ISO Claims Services, notified residents of a security incident at the agency AALL Insurance Group Southwest. Its Iowa filing states about 1,234 Iowa residents may be affected; Vermont records 547 affected residents and government ID information. These are state-specific counts, not a verified national total. The company says its own and other Verisk systems were not compromised, financial account information was not involved to its knowledge, and it has no evidence of misuse. The exact number of records accessed and actor remain unverified.",
+          "recommended_action": "Recipients should verify notifications through the official company or regulator, review credit reports and financial statements for anomalies, and report suspected identity fraud to their financial institution. Insurance organizations should verify third-party access entitlements and review unusual data-order activity, preserving evidence if suspicious.",
+          "relevant_audience": "Affected insurance customers, insurance-sector security and privacy teams",
+          "display_identity": {
+            "product": "Insurance Information Exchange (iiX)",
+            "company": {
+              "name": "ISO Claims Services, Inc."
+            },
+            "affected_organizations": [
+              {
+                "name": "AALL Insurance Group Southwest, LLC"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "AALL Insurance Group Southwest agency environment; iiX/Verisk systems not reported compromised"
+          ],
+          "timeline": [
+            "17 November: iiX identified possible unauthorized access or acquisition of personal information.",
+            "7 December: notifications to state data providers began.",
+            "17 December: state breach notices filed."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Insurance Information Exchange (iiX)\n*Severity:* Not rated\n*Affected scope:* AALL Insurance Group Southwest agency environment; iiX/Verisk systems not reported compromised\n\n📅 *Timeline*\n17 November: iiX identified possible unauthorized access or acquisition of personal information.\n7 December: notifications to state data providers began.\n17 December: state breach notices filed.\n\n🎯 *Relevant audience:* Affected insurance customers, insurance-sector security and privacy teams\n\n📝 *Summary*\nInsurance Information Exchange, a unit of ISO Claims Services, notified residents of a security incident at the agency AALL Insurance Group Southwest. Its Iowa filing states about 1,234 Iowa residents may be affected; Vermont records 547 affected residents and government ID information. These are state-specific counts, not a verified national total. The company says its own and other Verisk systems were not compromised, financial account information was not involved to its knowledge, and it has no evidence of misuse. The exact number of records accessed and actor remain unverified.\n\n✅ *Required action*\nRecipients should verify notifications through the official company or regulator, review credit reports and financial statements for anomalies, and report suspected identity fraud to their financial institution. Insurance organizations should verify third-party access entitlements and review unusual data-order activity, preserving evidence if suspicious.\n\n🔗 *Sources*\nhttps://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=1\nhttps://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=3\nhttps://ago.vermont.gov/categories/security-breach-notices?page=14&wpmobileexternal=true",
+            "website": "Title: Insurance Information Exchange notifies customers of incident at AALL Insurance Group Southwest\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\n\nOverview: Insurance Information Exchange, a unit of ISO Claims Services, notified residents of a security incident at the agency AALL Insurance Group Southwest. Its Iowa filing states about 1,234 Iowa residents may be affected; Vermont records 547 affected residents and government ID information. These are state-specific counts, not a verified national total. The company says its own and other Verisk systems were not compromised, financial account information was not involved to its knowledge, and it has no evidence of misuse. The exact number of records accessed and actor remain unverified.\n\nAffected Technologies: AALL Insurance Group Southwest agency environment; iiX/Verisk systems not reported compromised\n\nTimeline:\n17 November: iiX identified possible unauthorized access or acquisition of personal information.\n7 December: notifications to state data providers began.\n17 December: state breach notices filed.\n\nMitigation and Immediate Actions:\nRecipients should verify notifications through the official company or regulator, review credit reports and financial statements for anomalies, and report suspected identity fraud to their financial institution. Insurance organizations should verify third-party access entitlements and review unusual data-order activity, preserving evidence if suspicious.\n\nReferences:\nhttps://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=1\nhttps://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=3\nhttps://ago.vermont.gov/categories/security-breach-notices?page=14&wpmobileexternal=true"
+          },
+          "translations": {
+            "ar": {
+              "title": "Insurance Information Exchange تخطر العملاء بحادث لدى AALL Insurance Group Southwest",
+              "type": "خبر سيبراني – تسرب أو انكشاف بيانات",
+              "product": "Insurance Information Exchange (iiX)",
+              "summary": "أخطرت Insurance Information Exchange، التابعة لـ ISO Claims Services، السكان بحادث أمني لدى وكالة AALL Insurance Group Southwest. يفيد إخطار ولاية آيوا بأن نحو 1,234 من سكانها قد يتأثرون، فيما يشير سجل فيرمونت إلى 547 متأثراً وبيانات هويات حكومية. هذه أعداد خاصة بالولايات وليست إجمالياً وطنياً مؤكداً. وتقول الشركة إن أنظمتها وأنظمة Verisk الأخرى لم تُخترق، ولم تشمل البيانات معلومات الحسابات المالية بحسب علمها، ولا يوجد لديها دليل على إساءة استخدامها. لم يتأكد العدد الدقيق للسجلات التي تم الوصول إليها أو هوية الفاعل.",
+              "recommended_action": "على متلقي الإخطارات التحقق منها عبر الشركة أو الجهة الرقابية الرسمية، ومراجعة التقارير الائتمانية وكشوف الحسابات لرصد أي نشاط غير مألوف وإبلاغ المؤسسات المالية عند الاشتباه بانتحال الهوية. وعلى جهات التأمين مراجعة صلاحيات وصول الأطراف الخارجية وطلبات البيانات غير المعتادة وحفظ الأدلة عند الاشتباه.",
+              "relevant_audience": "عملاء التأمين المتأثرون وفرق الأمن والخصوصية بقطاع التأمين",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب أو انكشاف بيانات\n\n*المنتج:* Insurance Information Exchange (iiX)\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* بيئة وكالة AALL Insurance Group Southwest؛ لم يُبلغ عن اختراق أنظمة iiX أو Verisk\n\n📅 *التسلسل الزمني*\n17 نوفمبر: حددت iiX احتمال الوصول غير المصرح به إلى البيانات الشخصية أو الحصول عليها.\n7 ديسمبر: بدء إخطار مزودي البيانات في الولايات.\n17 ديسمبر: تقديم إخطارات الحادث للولايات.\n\n🎯 *الجمهور المعني:* عملاء التأمين المتأثرون وفرق الأمن والخصوصية بقطاع التأمين\n\n📝 *الملخص*\nأخطرت Insurance Information Exchange، التابعة لـ ISO Claims Services، السكان بحادث أمني لدى وكالة AALL Insurance Group Southwest. يفيد إخطار ولاية آيوا بأن نحو 1,234 من سكانها قد يتأثرون، فيما يشير سجل فيرمونت إلى 547 متأثراً وبيانات هويات حكومية. هذه أعداد خاصة بالولايات وليست إجمالياً وطنياً مؤكداً. وتقول الشركة إن أنظمتها وأنظمة Verisk الأخرى لم تُخترق، ولم تشمل البيانات معلومات الحسابات المالية بحسب علمها، ولا يوجد لديها دليل على إساءة استخدامها. لم يتأكد العدد الدقيق للسجلات التي تم الوصول إليها أو هوية الفاعل.\n\n✅ *الإجراء المطلوب*\nعلى متلقي الإخطارات التحقق منها عبر الشركة أو الجهة الرقابية الرسمية، ومراجعة التقارير الائتمانية وكشوف الحسابات لرصد أي نشاط غير مألوف وإبلاغ المؤسسات المالية عند الاشتباه بانتحال الهوية. وعلى جهات التأمين مراجعة صلاحيات وصول الأطراف الخارجية وطلبات البيانات غير المعتادة وحفظ الأدلة عند الاشتباه.\n\n🔗 *المصادر*\nhttps://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=1\nhttps://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=3\nhttps://ago.vermont.gov/categories/security-breach-notices?page=14&wpmobileexternal=true",
+                "website": "العنوان: Insurance Information Exchange تخطر العملاء بحادث لدى AALL Insurance Group Southwest\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب أو انكشاف بيانات\nTLP: CLEAR\n\nنظرة عامة: أخطرت Insurance Information Exchange، التابعة لـ ISO Claims Services، السكان بحادث أمني لدى وكالة AALL Insurance Group Southwest. يفيد إخطار ولاية آيوا بأن نحو 1,234 من سكانها قد يتأثرون، فيما يشير سجل فيرمونت إلى 547 متأثراً وبيانات هويات حكومية. هذه أعداد خاصة بالولايات وليست إجمالياً وطنياً مؤكداً. وتقول الشركة إن أنظمتها وأنظمة Verisk الأخرى لم تُخترق، ولم تشمل البيانات معلومات الحسابات المالية بحسب علمها، ولا يوجد لديها دليل على إساءة استخدامها. لم يتأكد العدد الدقيق للسجلات التي تم الوصول إليها أو هوية الفاعل.\n\nالنطاق المتأثر: بيئة وكالة AALL Insurance Group Southwest؛ لم يُبلغ عن اختراق أنظمة iiX أو Verisk\n\nالتسلسل الزمني:\n17 نوفمبر: حددت iiX احتمال الوصول غير المصرح به إلى البيانات الشخصية أو الحصول عليها.\n7 ديسمبر: بدء إخطار مزودي البيانات في الولايات.\n17 ديسمبر: تقديم إخطارات الحادث للولايات.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى متلقي الإخطارات التحقق منها عبر الشركة أو الجهة الرقابية الرسمية، ومراجعة التقارير الائتمانية وكشوف الحسابات لرصد أي نشاط غير مألوف وإبلاغ المؤسسات المالية عند الاشتباه بانتحال الهوية. وعلى جهات التأمين مراجعة صلاحيات وصول الأطراف الخارجية وطلبات البيانات غير المعتادة وحفظ الأدلة عند الاشتباه.\n\nالمراجع:\nhttps://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=1\nhttps://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=3\nhttps://ago.vermont.gov/categories/security-breach-notices?page=14&wpmobileexternal=true"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=1",
+              "https://www.iowaattorneygeneral.gov/media/cms/12172026_Insurance_Information_Exch_0737AEBEF597F.pdf#page=3",
+              "https://ago.vermont.gov/categories/security-breach-notices?page=14&wpmobileexternal=true"
+            ],
+            "checked_at": "2026-12-24T19:57:11.539Z",
             "reason": "No verified deliberate sector targeting."
           }
         }
