@@ -311,7 +311,8 @@
       "display_identity": {
         "product": "ZITADEL",
         "company": {
-          "name": "ZITADEL"
+          "name": "ZITADEL",
+          "domain": "zitadel.com"
         },
         "affected_organizations": []
       },
@@ -410,7 +411,8 @@
           "display_identity": {
             "product": "ZITADEL",
             "company": {
-              "name": "ZITADEL"
+              "name": "ZITADEL",
+              "domain": "zitadel.com"
             },
             "affected_organizations": []
           },
@@ -16217,12 +16219,12 @@
     {
       "id": "news-jrtmdy",
       "type": "news",
-      "title": "US state health insurance marketplaces — Health Insurance Enrollment Disruption",
+      "title": "Vimo incident: Illinois and Nevada confirm exposure of health insurance enrollment data",
       "product": "US state health insurance marketplaces",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-12T15:31:25.797Z",
-      "updated_at": "2026-12-12T15:31:25.797Z",
+      "updated_at": "2026-12-24T02:56:42.889Z",
       "events": [
         {
           "id": "evt-2026-12-12-16uhy4x",
@@ -16237,8 +16239,102 @@
           "summary": "Nine state marketplaces were reported disrupted after their technology provider took systems offline. Pennsylvania confirmed its vendor identified a cybersecurity incident. Federal officials said HealthCare.gov remained operational. There is no confirmed customer-data exposure in the public notices reviewed, and a link to the separate CGI incident is not established.",
           "recommended_action": "Check your own state’s official marketplace for enrollment options and deadlines. For coverage starting 1 January, Pennsylvania extended enrollment to 22 December and Illinois to 31 December. Don’t assume the same extension applies elsewhere.",
           "product": "US state health insurance marketplaces"
+        },
+        {
+          "id": "evt-live-vimo-illinois-nevada-data-breach-2026-12-17",
+          "type": "Cyber News – Material Update",
+          "title": "Vimo incident: Illinois and Nevada confirm exposure of health insurance enrollment data",
+          "product": "US state health insurance marketplaces",
+          "severity": null,
+          "reported_at": "2026-12-24T02:56:42.889Z",
+          "source_date": "2026-12-17",
+          "cves": [],
+          "sources": [
+            "https://getcovered.illinois.gov/latest-news/release-1216202611.html",
+            "https://nevadahealthlink.com/wp-content/uploads/2026/12/NVHA_NVHL_PR-Incident_Update12.17.26.pdf",
+            "https://getcovered.illinois.gov/latest-news/release-121520261.html",
+            "https://www.gov.nv.gov/press-releases/nevada-health-link-back-online--deadline-for-open-enrollment-period-extended",
+            "https://www.gov.nv.gov/press-releases/core.nv-service-outage-and-nevada-health-link-update"
+          ],
+          "summary": "Illinois confirmed on 16 December that an unauthorized party accessed personal information in its enrollment system on 10 December, affecting 63,126 customers. Nevada confirmed on 17 December that personal information had been accessed and obtained on the same date; its preliminary estimate is approximately 41,000 consumers. Both relate to the previously reported incident involving enrollment vendor Vimo. Illinois and Nevada enrollment platforms have been restored. The reviewed official notices do not specify the data categories or establish exposure in the other states. Nevada separately identifies the CGI outage as unrelated.",
+          "recommended_action": "Affected consumers should review official notices, enroll in offered identity-protection or credit-monitoring services if eligible, watch for fraudulent communications, and monitor accounts. Use the official marketplace sites for enrollment and updated deadlines. Marketplace operators should confirm the remediation of the affected vendor systems, monitor for unauthorized access and coordinate notifications with the vendor; preserve relevant evidence.",
+          "relevant_audience": "Affected Illinois and Nevada marketplace consumers; state health insurance marketplace operators and security teams",
+          "display_identity": {
+            "product": "US state health insurance marketplaces",
+            "company": {
+              "name": "Vimo"
+            },
+            "affected_organizations": [
+              {
+                "name": "Get Covered Illinois",
+                "domain": "getcovered.illinois.gov"
+              },
+              {
+                "name": "Nevada Health Link",
+                "domain": "nevadahealthlink.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Get Covered Illinois and Nevada Health Link enrollment systems operated by Vimo"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://getcovered.illinois.gov/latest-news/release-1216202611.html",
+              "https://nevadahealthlink.com/wp-content/uploads/2026/12/NVHA_NVHL_PR-Incident_Update12.17.26.pdf",
+              "https://getcovered.illinois.gov/latest-news/release-121520261.html",
+              "https://www.gov.nv.gov/press-releases/nevada-health-link-back-online--deadline-for-open-enrollment-period-extended",
+              "https://www.gov.nv.gov/press-releases/core.nv-service-outage-and-nevada-health-link-update"
+            ],
+            "checked_at": "2026-12-24T02:56:42.889Z",
+            "reason": "No evidence of intentional sector targeting."
+          },
+          "timeline": [
+            "10 December: unauthorized access to enrollment data; platforms taken offline.",
+            "13–14 December: Illinois and Nevada platforms restored.",
+            "16 December: Illinois confirms 63,126 affected customers.",
+            "17 December: Nevada confirms approximately 41,000 affected consumers (preliminary)."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Official information published 2026-12-17; first verified during this pass.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Material Update\n\n*Product:* US state health insurance marketplaces\n*Severity:* Not rated\n\n📅 *Timeline*\n10 December: unauthorized access to enrollment data; platforms taken offline.\n13–14 December: Illinois and Nevada platforms restored.\n16 December: Illinois confirms 63,126 affected customers.\n17 December: Nevada confirms approximately 41,000 affected consumers (preliminary).\n\n🎯 *Relevant audience:* Affected Illinois and Nevada marketplace consumers; state health insurance marketplace operators and security teams\n\n📝 *Summary*\nIllinois confirmed on 16 December that an unauthorized party accessed personal information in its enrollment system on 10 December, affecting 63,126 customers. Nevada confirmed on 17 December that personal information had been accessed and obtained on the same date; its preliminary estimate is approximately 41,000 consumers. Both relate to the previously reported incident involving enrollment vendor Vimo. Illinois and Nevada enrollment platforms have been restored. The reviewed official notices do not specify the data categories or establish exposure in the other states. Nevada separately identifies the CGI outage as unrelated.\n\n✅ *Required action*\nAffected consumers should review official notices, enroll in offered identity-protection or credit-monitoring services if eligible, watch for fraudulent communications, and monitor accounts. Use the official marketplace sites for enrollment and updated deadlines. Marketplace operators should confirm the remediation of the affected vendor systems, monitor for unauthorized access and coordinate notifications with the vendor; preserve relevant evidence.\n\n🔗 *Sources*\nhttps://getcovered.illinois.gov/latest-news/release-1216202611.html\nhttps://nevadahealthlink.com/wp-content/uploads/2026/12/NVHA_NVHL_PR-Incident_Update12.17.26.pdf\nhttps://getcovered.illinois.gov/latest-news/release-121520261.html\nhttps://www.gov.nv.gov/press-releases/nevada-health-link-back-online--deadline-for-open-enrollment-period-extended\nhttps://www.gov.nv.gov/press-releases/core.nv-service-outage-and-nevada-health-link-update",
+            "website": "Title: Vimo incident: Illinois and Nevada confirm exposure of health insurance enrollment data\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Material Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Illinois confirmed on 16 December that an unauthorized party accessed personal information in its enrollment system on 10 December, affecting 63,126 customers. Nevada confirmed on 17 December that personal information had been accessed and obtained on the same date; its preliminary estimate is approximately 41,000 consumers. Both relate to the previously reported incident involving enrollment vendor Vimo. Illinois and Nevada enrollment platforms have been restored. The reviewed official notices do not specify the data categories or establish exposure in the other states. Nevada separately identifies the CGI outage as unrelated.\n\nAffected Technologies: Get Covered Illinois and Nevada Health Link enrollment systems operated by Vimo\n\nTimeline:\n10 December: unauthorized access to enrollment data; platforms taken offline.\n13–14 December: Illinois and Nevada platforms restored.\n16 December: Illinois confirms 63,126 affected customers.\n17 December: Nevada confirms approximately 41,000 affected consumers (preliminary).\n\nMitigation and Immediate Actions:\nAffected consumers should review official notices, enroll in offered identity-protection or credit-monitoring services if eligible, watch for fraudulent communications, and monitor accounts. Use the official marketplace sites for enrollment and updated deadlines. Marketplace operators should confirm the remediation of the affected vendor systems, monitor for unauthorized access and coordinate notifications with the vendor; preserve relevant evidence.\n\nReferences:\nhttps://getcovered.illinois.gov/latest-news/release-1216202611.html\nhttps://nevadahealthlink.com/wp-content/uploads/2026/12/NVHA_NVHL_PR-Incident_Update12.17.26.pdf\nhttps://getcovered.illinois.gov/latest-news/release-121520261.html\nhttps://www.gov.nv.gov/press-releases/nevada-health-link-back-online--deadline-for-open-enrollment-period-extended\nhttps://www.gov.nv.gov/press-releases/core.nv-service-outage-and-nevada-health-link-update"
+          },
+          "translations": {
+            "ar": {
+              "title": "حادثة Vimo: إلينوي ونيفادا تؤكدان انكشاف بيانات التسجيل في التأمين الصحي",
+              "type": "خبر سيبراني – تحديث جوهري",
+              "product": "أسواق التأمين الصحي في الولايات الأمريكية",
+              "summary": "أكدت إلينوي في 16 ديسمبر وصول طرف غير مصرح له إلى بيانات شخصية في نظام التسجيل في 10 ديسمبر، مما أثر على 63,126 عميلاً. وأكدت نيفادا في 17 ديسمبر الوصول إلى بيانات شخصية والحصول عليها في التاريخ نفسه؛ ويبلغ التقدير الأولي نحو 41,000 مستفيد. ترتبط الحالتان بالحادثة المعلن عنها سابقاً لدى مزود نظام التسجيل Vimo. وقد استعيدت منصتا التسجيل. لم تحدد الإعلانات الرسمية التي روجعت أنواع البيانات أو تثبت انكشاف بيانات في الولايات الأخرى. وأوضحت نيفادا أن انقطاع نظام CGI حادثة منفصلة.",
+              "recommended_action": "على المستفيدين المتأثرين مراجعة الإشعارات الرسمية والاستفادة من خدمات حماية الهوية أو مراقبة الائتمان المتاحة للمؤهلين، والحذر من الاتصالات الاحتيالية ومراقبة الحسابات. استخدموا مواقع الأسواق الرسمية للتسجيل ومعرفة المواعيد المحدثة. وعلى مشغلي الأسواق التحقق من معالجة الأنظمة المتأثرة لدى المزود ومراقبة الوصول غير المصرح به وتنسيق الإشعارات معه وحفظ الأدلة ذات الصلة.",
+              "relevant_audience": "المستفيدون المتأثرون في إلينوي ونيفادا، ومشغلو أسواق التأمين الصحي وفرق الأمن",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات الرسمية في 2026-12-17؛ وتم التحقق في هذه الدورة.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تحديث جوهري\n\n*المنتج:* أسواق التأمين الصحي في الولايات الأمريكية\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n10 ديسمبر: وصول غير مصرح به إلى بيانات التسجيل وإيقاف المنصات.\n13–14 ديسمبر: استعادة منصتي إلينوي ونيفادا.\n16 ديسمبر: تأكيد تأثر 63,126 عميلاً في إلينوي.\n17 ديسمبر: تأكيد تأثر نحو 41,000 مستفيد في نيفادا وفق تقدير أولي.\n\n🎯 *الجمهور المعني:* المستفيدون المتأثرون في إلينوي ونيفادا، ومشغلو أسواق التأمين الصحي وفرق الأمن\n\n📝 *الملخص*\nأكدت إلينوي في 16 ديسمبر وصول طرف غير مصرح له إلى بيانات شخصية في نظام التسجيل في 10 ديسمبر، مما أثر على 63,126 عميلاً. وأكدت نيفادا في 17 ديسمبر الوصول إلى بيانات شخصية والحصول عليها في التاريخ نفسه؛ ويبلغ التقدير الأولي نحو 41,000 مستفيد. ترتبط الحالتان بالحادثة المعلن عنها سابقاً لدى مزود نظام التسجيل Vimo. وقد استعيدت منصتا التسجيل. لم تحدد الإعلانات الرسمية التي روجعت أنواع البيانات أو تثبت انكشاف بيانات في الولايات الأخرى. وأوضحت نيفادا أن انقطاع نظام CGI حادثة منفصلة.\n\n✅ *الإجراء المطلوب*\nعلى المستفيدين المتأثرين مراجعة الإشعارات الرسمية والاستفادة من خدمات حماية الهوية أو مراقبة الائتمان المتاحة للمؤهلين، والحذر من الاتصالات الاحتيالية ومراقبة الحسابات. استخدموا مواقع الأسواق الرسمية للتسجيل ومعرفة المواعيد المحدثة. وعلى مشغلي الأسواق التحقق من معالجة الأنظمة المتأثرة لدى المزود ومراقبة الوصول غير المصرح به وتنسيق الإشعارات معه وحفظ الأدلة ذات الصلة.\n\n🔗 *المصادر*\nhttps://getcovered.illinois.gov/latest-news/release-1216202611.html\nhttps://nevadahealthlink.com/wp-content/uploads/2026/12/NVHA_NVHL_PR-Incident_Update12.17.26.pdf\nhttps://getcovered.illinois.gov/latest-news/release-121520261.html\nhttps://www.gov.nv.gov/press-releases/nevada-health-link-back-online--deadline-for-open-enrollment-period-extended\nhttps://www.gov.nv.gov/press-releases/core.nv-service-outage-and-nevada-health-link-update",
+                "website": "العنوان: حادثة Vimo: إلينوي ونيفادا تؤكدان انكشاف بيانات التسجيل في التأمين الصحي\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متوفر\nنوع التهديد: خبر سيبراني – تحديث جوهري\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت إلينوي في 16 ديسمبر وصول طرف غير مصرح له إلى بيانات شخصية في نظام التسجيل في 10 ديسمبر، مما أثر على 63,126 عميلاً. وأكدت نيفادا في 17 ديسمبر الوصول إلى بيانات شخصية والحصول عليها في التاريخ نفسه؛ ويبلغ التقدير الأولي نحو 41,000 مستفيد. ترتبط الحالتان بالحادثة المعلن عنها سابقاً لدى مزود نظام التسجيل Vimo. وقد استعيدت منصتا التسجيل. لم تحدد الإعلانات الرسمية التي روجعت أنواع البيانات أو تثبت انكشاف بيانات في الولايات الأخرى. وأوضحت نيفادا أن انقطاع نظام CGI حادثة منفصلة.\n\nالتقنيات المتأثرة: أنظمة التسجيل في Get Covered Illinois وNevada Health Link التي يشغلها Vimo\n\nالتسلسل الزمني:\n10 ديسمبر: وصول غير مصرح به إلى بيانات التسجيل وإيقاف المنصات.\n13–14 ديسمبر: استعادة منصتي إلينوي ونيفادا.\n16 ديسمبر: تأكيد تأثر 63,126 عميلاً في إلينوي.\n17 ديسمبر: تأكيد تأثر نحو 41,000 مستفيد في نيفادا وفق تقدير أولي.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المستفيدين المتأثرين مراجعة الإشعارات الرسمية والاستفادة من خدمات حماية الهوية أو مراقبة الائتمان المتاحة للمؤهلين، والحذر من الاتصالات الاحتيالية ومراقبة الحسابات. استخدموا مواقع الأسواق الرسمية للتسجيل ومعرفة المواعيد المحدثة. وعلى مشغلي الأسواق التحقق من معالجة الأنظمة المتأثرة لدى المزود ومراقبة الوصول غير المصرح به وتنسيق الإشعارات معه وحفظ الأدلة ذات الصلة.\n\nالمراجع:\nhttps://getcovered.illinois.gov/latest-news/release-1216202611.html\nhttps://nevadahealthlink.com/wp-content/uploads/2026/12/NVHA_NVHL_PR-Incident_Update12.17.26.pdf\nhttps://getcovered.illinois.gov/latest-news/release-121520261.html\nhttps://www.gov.nv.gov/press-releases/nevada-health-link-back-online--deadline-for-open-enrollment-period-extended\nhttps://www.gov.nv.gov/press-releases/core.nv-service-outage-and-nevada-health-link-update"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "First verified during this pass; earlier omission cause not established."
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "US state health insurance marketplaces",
+        "company": {
+          "name": "Vimo"
+        },
+        "affected_organizations": [
+          {
+            "name": "Get Covered Illinois",
+            "domain": "getcovered.illinois.gov"
+          },
+          {
+            "name": "Nevada Health Link",
+            "domain": "nevadahealthlink.com"
+          }
+        ]
+      }
     },
     {
       "id": "news-1wpaii1",
