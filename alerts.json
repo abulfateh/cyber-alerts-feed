@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T12:57:19.225Z",
+    "last_included_at": "2026-12-24T13:00:16.687Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,374 @@
     }
   },
   "counts": {
-    "records": 2014,
-    "vulnerability": 535,
-    "news": 1479,
+    "records": 2017,
+    "vulnerability": 536,
+    "news": 1481,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-tokyo-gas-miletos-stream-2026-12-23",
+      "type": "news",
+      "title": "Tokyo Gas confirms roughly 45,000 records leaked through Miletos Stream",
+      "product": "Miletos Stream payment reconciliation service",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T13:00:16.687Z",
+      "updated_at": "2026-12-24T13:00:16.687Z",
+      "display_identity": {
+        "product": "Miletos Stream payment reconciliation service",
+        "affected_organizations": [
+          {
+            "name": "Tokyo Gas",
+            "domain": "tokyo-gas.co.jp"
+          },
+          {
+            "name": "Tokyo Gas Network"
+          },
+          {
+            "name": "Miletos",
+            "domain": "miletos.tech"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-tokyo-gas-miletos-stream-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Tokyo Gas confirms roughly 45,000 records leaked through Miletos Stream",
+          "product": "Miletos Stream payment reconciliation service",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T13:00:16.687Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://www.tokyo-gas.co.jp/news/press/20261223-01.html",
+            "https://miletos.tech/news/0088"
+          ],
+          "summary": "Tokyo Gas and Tokyo Gas Network confirmed on 23 December that about 45,000 customer records were leaked through Miletos's Stream payment reconciliation service. The affected data covers certain gas construction and other service transactions between March 2024 and September 2026, including customer names, addresses, phone numbers, dates and transaction amounts. Ordinary gas and electricity bills are excluded, and customer bank-account details were not included. Miletos reported unauthorized access on 14 December and a leak on 15 December. The investigation and individual notifications continue; no misuse or impact on gas operations was confirmed. This is distinct from the earlier PLAID KARTE supplier incident.",
+          "recommended_action": "Verify any notification or payment instruction through official Tokyo Gas channels. Be particularly cautious about requests to change remittance details, false invoices and impersonation. Supplier-dependent organizations should confirm affected data and review access, retention and invoice-payment verification controls.",
+          "relevant_audience": "Tokyo Gas and Tokyo Gas Network customers with affected transactions; payment-service operators",
+          "display_identity": {
+            "product": "Miletos Stream payment reconciliation service",
+            "affected_organizations": [
+              {
+                "name": "Tokyo Gas",
+                "domain": "tokyo-gas.co.jp"
+              },
+              {
+                "name": "Tokyo Gas Network"
+              },
+              {
+                "name": "Miletos",
+                "domain": "miletos.tech"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Miletos Stream payment reconciliation service"
+          ],
+          "timeline": [
+            "14 December: supplier reports unauthorized access.",
+            "15 December: supplier reports data leakage.",
+            "23 December: Tokyo Gas confirms scope."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Miletos Stream payment reconciliation service\n*Severity:* Not rated\n\n📅 *Timeline*\n14 December: supplier reports unauthorized access.\n15 December: supplier reports data leakage.\n23 December: Tokyo Gas confirms scope.\n\n🎯 *Relevant audience:* Tokyo Gas and Tokyo Gas Network customers with affected transactions; payment-service operators\n\n📝 *Summary*\nTokyo Gas and Tokyo Gas Network confirmed on 23 December that about 45,000 customer records were leaked through Miletos's Stream payment reconciliation service. The affected data covers certain gas construction and other service transactions between March 2024 and September 2026, including customer names, addresses, phone numbers, dates and transaction amounts. Ordinary gas and electricity bills are excluded, and customer bank-account details were not included. Miletos reported unauthorized access on 14 December and a leak on 15 December. The investigation and individual notifications continue; no misuse or impact on gas operations was confirmed. This is distinct from the earlier PLAID KARTE supplier incident.\n\n✅ *Required action*\nVerify any notification or payment instruction through official Tokyo Gas channels. Be particularly cautious about requests to change remittance details, false invoices and impersonation. Supplier-dependent organizations should confirm affected data and review access, retention and invoice-payment verification controls.\n\n🔗 *Sources*\nhttps://www.tokyo-gas.co.jp/news/press/20261223-01.html\nhttps://miletos.tech/news/0088",
+            "website": "Title: Tokyo Gas confirms roughly 45,000 records leaked through Miletos Stream\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Tokyo Gas and Tokyo Gas Network confirmed on 23 December that about 45,000 customer records were leaked through Miletos's Stream payment reconciliation service. The affected data covers certain gas construction and other service transactions between March 2024 and September 2026, including customer names, addresses, phone numbers, dates and transaction amounts. Ordinary gas and electricity bills are excluded, and customer bank-account details were not included. Miletos reported unauthorized access on 14 December and a leak on 15 December. The investigation and individual notifications continue; no misuse or impact on gas operations was confirmed. This is distinct from the earlier PLAID KARTE supplier incident.\n\nAffected Technologies: Miletos Stream payment reconciliation service\n\nTimeline:\n14 December: supplier reports unauthorized access.\n15 December: supplier reports data leakage.\n23 December: Tokyo Gas confirms scope.\n\nMitigation and Immediate Actions:\nVerify any notification or payment instruction through official Tokyo Gas channels. Be particularly cautious about requests to change remittance details, false invoices and impersonation. Supplier-dependent organizations should confirm affected data and review access, retention and invoice-payment verification controls.\n\nReferences:\nhttps://www.tokyo-gas.co.jp/news/press/20261223-01.html\nhttps://miletos.tech/news/0088"
+          },
+          "translations": {
+            "ar": {
+              "title": "Tokyo Gas تؤكد تسرب نحو 45,000 سجل عبر Miletos Stream",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Miletos Stream payment reconciliation service",
+              "summary": "أكدت Tokyo Gas وTokyo Gas Network في 23 ديسمبر تسرب نحو 45,000 سجل عملاء عبر خدمة مطابقة المدفوعات Stream التابعة لـ Miletos. تشمل البيانات بعض معاملات أعمال الغاز والخدمات الأخرى من مارس 2024 إلى سبتمبر 2026، بما فيها أسماء العملاء وعناوينهم وأرقام هواتفهم وتواريخ المعاملات ومبالغها. تستثنى فواتير الغاز والكهرباء العادية ولم تشمل البيانات أرقام الحسابات البنكية للعملاء. أبلغ Miletos عن وصول غير مصرح به في 14 ديسمبر وعن تسرب في 15 ديسمبر. يستمر التحقيق والإخطار الفردي، ولم يؤكد سوء استخدام أو أثر على عمليات الغاز. يختلف هذا الحادث عن اختراق مزود PLAID KARTE السابق.",
+              "recommended_action": "تحقق من أي إخطار أو تعليمات دفع من خلال قنوات Tokyo Gas الرسمية، وانتبه خصوصاً لطلبات تغيير بيانات التحويل والفواتير الوهمية والانتحال. على الجهات المعتمدة على المزود التحقق من البيانات المتأثرة ومراجعة ضوابط الوصول والاحتفاظ والتحقق من دفع الفواتير.",
+              "relevant_audience": "عملاء Tokyo Gas وTokyo Gas Network ذوو المعاملات المتأثرة ومشغلو خدمات المدفوعات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Miletos Stream payment reconciliation service\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n14 ديسمبر: إبلاغ المزود عن وصول غير مصرح به.\n15 ديسمبر: إبلاغ المزود بتسرب البيانات.\n23 ديسمبر: تأكيد Tokyo Gas للنطاق.\n\n🎯 *الجمهور المعني:* عملاء Tokyo Gas وTokyo Gas Network ذوو المعاملات المتأثرة ومشغلو خدمات المدفوعات\n\n📝 *الملخص*\nأكدت Tokyo Gas وTokyo Gas Network في 23 ديسمبر تسرب نحو 45,000 سجل عملاء عبر خدمة مطابقة المدفوعات Stream التابعة لـ Miletos. تشمل البيانات بعض معاملات أعمال الغاز والخدمات الأخرى من مارس 2024 إلى سبتمبر 2026، بما فيها أسماء العملاء وعناوينهم وأرقام هواتفهم وتواريخ المعاملات ومبالغها. تستثنى فواتير الغاز والكهرباء العادية ولم تشمل البيانات أرقام الحسابات البنكية للعملاء. أبلغ Miletos عن وصول غير مصرح به في 14 ديسمبر وعن تسرب في 15 ديسمبر. يستمر التحقيق والإخطار الفردي، ولم يؤكد سوء استخدام أو أثر على عمليات الغاز. يختلف هذا الحادث عن اختراق مزود PLAID KARTE السابق.\n\n✅ *الإجراء المطلوب*\nتحقق من أي إخطار أو تعليمات دفع من خلال قنوات Tokyo Gas الرسمية، وانتبه خصوصاً لطلبات تغيير بيانات التحويل والفواتير الوهمية والانتحال. على الجهات المعتمدة على المزود التحقق من البيانات المتأثرة ومراجعة ضوابط الوصول والاحتفاظ والتحقق من دفع الفواتير.\n\n🔗 *المصادر*\nhttps://www.tokyo-gas.co.jp/news/press/20261223-01.html\nhttps://miletos.tech/news/0088",
+                "website": "العنوان: Tokyo Gas تؤكد تسرب نحو 45,000 سجل عبر Miletos Stream\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت Tokyo Gas وTokyo Gas Network في 23 ديسمبر تسرب نحو 45,000 سجل عملاء عبر خدمة مطابقة المدفوعات Stream التابعة لـ Miletos. تشمل البيانات بعض معاملات أعمال الغاز والخدمات الأخرى من مارس 2024 إلى سبتمبر 2026، بما فيها أسماء العملاء وعناوينهم وأرقام هواتفهم وتواريخ المعاملات ومبالغها. تستثنى فواتير الغاز والكهرباء العادية ولم تشمل البيانات أرقام الحسابات البنكية للعملاء. أبلغ Miletos عن وصول غير مصرح به في 14 ديسمبر وعن تسرب في 15 ديسمبر. يستمر التحقيق والإخطار الفردي، ولم يؤكد سوء استخدام أو أثر على عمليات الغاز. يختلف هذا الحادث عن اختراق مزود PLAID KARTE السابق.\n\nالتقنيات المتأثرة: Miletos Stream payment reconciliation service\n\nالتسلسل الزمني:\n14 ديسمبر: إبلاغ المزود عن وصول غير مصرح به.\n15 ديسمبر: إبلاغ المزود بتسرب البيانات.\n23 ديسمبر: تأكيد Tokyo Gas للنطاق.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من أي إخطار أو تعليمات دفع من خلال قنوات Tokyo Gas الرسمية، وانتبه خصوصاً لطلبات تغيير بيانات التحويل والفواتير الوهمية والانتحال. على الجهات المعتمدة على المزود التحقق من البيانات المتأثرة ومراجعة ضوابط الوصول والاحتفاظ والتحقق من دفع الفواتير.\n\nالمراجع:\nhttps://www.tokyo-gas.co.jp/news/press/20261223-01.html\nhttps://miletos.tech/news/0088"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.tokyo-gas.co.jp/news/press/20261223-01.html",
+              "https://miletos.tech/news/0088"
+            ],
+            "checked_at": "2026-12-24T13:56:31.344Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-seven-eleven-japan-chatplus-2026-12-23",
+      "type": "news",
+      "title": "7-Eleven Japan warns 25,006 inquiry records potentially exposed through ChatPlus",
+      "product": "ChatPlus AI chatbot customer inquiry service",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T13:00:16.687Z",
+      "updated_at": "2026-12-24T13:00:16.687Z",
+      "display_identity": {
+        "product": "ChatPlus AI chatbot customer inquiry service",
+        "affected_organizations": [
+          {
+            "name": "7-Eleven Japan",
+            "domain": "sej.co.jp"
+          },
+          {
+            "name": "Seven Dream dot-com"
+          },
+          {
+            "name": "Seven Net Shopping"
+          },
+          {
+            "name": "ChatPlus"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-seven-eleven-japan-chatplus-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "7-Eleven Japan warns 25,006 inquiry records potentially exposed through ChatPlus",
+          "product": "ChatPlus AI chatbot customer inquiry service",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T13:00:16.687Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://www.sej.co.jp/company/important/185581.html"
+          ],
+          "summary": "7-Eleven Japan, Seven Dream dot-com and Seven Net Shopping jointly disclosed on 23 December that 25,006 inquiry-form records may have been exposed through their ChatPlus chatbot supplier. ChatPlus detected and isolated unauthorized access on 17 November following activity from 12–17 November. Potentially affected data includes contact details, and in some cases other information voluntarily entered into forms. 20,253 records include names, phone numbers, email and postal addresses. The total is not confirmed stolen records or unique individuals. Payment and login credentials were not standard form inputs; no intrusion into core systems or modification of authentication data was confirmed. Customer inquiry channels remain available, the regulator was informed and notifications began on 23 December. No misuse was confirmed.",
+          "recommended_action": "Verify notifications and suspicious messages independently through official channels; do not follow unsolicited links or reveal credentials or payment information. Organizations using the supplier should determine their own data scope and review third-party access and retention practices.",
+          "relevant_audience": "Customers of affected 7-Eleven Japan inquiry services and third-party chatbot operators",
+          "display_identity": {
+            "product": "ChatPlus AI chatbot customer inquiry service",
+            "affected_organizations": [
+              {
+                "name": "7-Eleven Japan",
+                "domain": "sej.co.jp"
+              },
+              {
+                "name": "Seven Dream dot-com"
+              },
+              {
+                "name": "Seven Net Shopping"
+              },
+              {
+                "name": "ChatPlus"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "ChatPlus AI chatbot customer inquiry service"
+          ],
+          "timeline": [
+            "12–17 November: unauthorized access at supplier.",
+            "17 November: detection and isolation.",
+            "23 December: joint customer notice and notification process."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* ChatPlus AI chatbot customer inquiry service\n*Severity:* Not rated\n\n📅 *Timeline*\n12–17 November: unauthorized access at supplier.\n17 November: detection and isolation.\n23 December: joint customer notice and notification process.\n\n🎯 *Relevant audience:* Customers of affected 7-Eleven Japan inquiry services and third-party chatbot operators\n\n📝 *Summary*\n7-Eleven Japan, Seven Dream dot-com and Seven Net Shopping jointly disclosed on 23 December that 25,006 inquiry-form records may have been exposed through their ChatPlus chatbot supplier. ChatPlus detected and isolated unauthorized access on 17 November following activity from 12–17 November. Potentially affected data includes contact details, and in some cases other information voluntarily entered into forms. 20,253 records include names, phone numbers, email and postal addresses. The total is not confirmed stolen records or unique individuals. Payment and login credentials were not standard form inputs; no intrusion into core systems or modification of authentication data was confirmed. Customer inquiry channels remain available, the regulator was informed and notifications began on 23 December. No misuse was confirmed.\n\n✅ *Required action*\nVerify notifications and suspicious messages independently through official channels; do not follow unsolicited links or reveal credentials or payment information. Organizations using the supplier should determine their own data scope and review third-party access and retention practices.\n\n🔗 *Sources*\nhttps://www.sej.co.jp/company/important/185581.html",
+            "website": "Title: 7-Eleven Japan warns 25,006 inquiry records potentially exposed through ChatPlus\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: 7-Eleven Japan, Seven Dream dot-com and Seven Net Shopping jointly disclosed on 23 December that 25,006 inquiry-form records may have been exposed through their ChatPlus chatbot supplier. ChatPlus detected and isolated unauthorized access on 17 November following activity from 12–17 November. Potentially affected data includes contact details, and in some cases other information voluntarily entered into forms. 20,253 records include names, phone numbers, email and postal addresses. The total is not confirmed stolen records or unique individuals. Payment and login credentials were not standard form inputs; no intrusion into core systems or modification of authentication data was confirmed. Customer inquiry channels remain available, the regulator was informed and notifications began on 23 December. No misuse was confirmed.\n\nAffected Technologies: ChatPlus AI chatbot customer inquiry service\n\nTimeline:\n12–17 November: unauthorized access at supplier.\n17 November: detection and isolation.\n23 December: joint customer notice and notification process.\n\nMitigation and Immediate Actions:\nVerify notifications and suspicious messages independently through official channels; do not follow unsolicited links or reveal credentials or payment information. Organizations using the supplier should determine their own data scope and review third-party access and retention practices.\n\nReferences:\nhttps://www.sej.co.jp/company/important/185581.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "7-Eleven Japan تحذر من احتمال كشف 25,006 سجلات استفسار عبر ChatPlus",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "ChatPlus AI chatbot customer inquiry service",
+              "summary": "أعلنت 7-Eleven Japan وSeven Dream dot-com وSeven Net Shopping في 23 ديسمبر احتمال كشف 25,006 سجلات استفسار عبر مزود روبوت المحادثة ChatPlus. اكتشف المزود الوصول غير المصرح به وعزله في 17 نوفمبر بعد نشاط امتد من 12 إلى 17 نوفمبر. تشمل البيانات المحتملة تفاصيل الاتصال وبعض المعلومات التي أدخلها العملاء اختيارياً. شملت 20,253 من السجلات الأسماء وأرقام الهواتف والبريد الإلكتروني والعناوين البريدية. لا يمثل الإجمالي سجلات مؤكدة السرقة أو أشخاصاً مختلفين. لم تكن بيانات الدفع أو الدخول من حقول النماذج المعتادة، ولم يؤكد اختراق الأنظمة الأساسية أو تعديل بيانات المصادقة. قنوات الاستفسار متاحة وأبلغت الجهة الرقابية وبدأت الإخطارات في 23 ديسمبر، دون تأكيد إساءة استخدام.",
+              "recommended_action": "تحقق من الإخطارات والرسائل المشبوهة عبر القنوات الرسمية بصورة مستقلة، ولا تتبع روابط غير مطلوبة أو تفصح عن بيانات الدخول أو الدفع. على الجهات المستخدمة للمزود تحديد نطاق بياناتها ومراجعة ضوابط وصول الطرف الثالث والاحتفاظ بالبيانات.",
+              "relevant_audience": "عملاء قنوات استفسار 7-Eleven Japan المتأثرة ومشغلو خدمات المحادثة الخارجية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* ChatPlus AI chatbot customer inquiry service\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n12–17 نوفمبر: وصول غير مصرح به لدى المزود.\n17 نوفمبر: اكتشاف الحادث وعزله.\n23 ديسمبر: إخطار العملاء المشترك وبدء التواصل.\n\n🎯 *الجمهور المعني:* عملاء قنوات استفسار 7-Eleven Japan المتأثرة ومشغلو خدمات المحادثة الخارجية\n\n📝 *الملخص*\nأعلنت 7-Eleven Japan وSeven Dream dot-com وSeven Net Shopping في 23 ديسمبر احتمال كشف 25,006 سجلات استفسار عبر مزود روبوت المحادثة ChatPlus. اكتشف المزود الوصول غير المصرح به وعزله في 17 نوفمبر بعد نشاط امتد من 12 إلى 17 نوفمبر. تشمل البيانات المحتملة تفاصيل الاتصال وبعض المعلومات التي أدخلها العملاء اختيارياً. شملت 20,253 من السجلات الأسماء وأرقام الهواتف والبريد الإلكتروني والعناوين البريدية. لا يمثل الإجمالي سجلات مؤكدة السرقة أو أشخاصاً مختلفين. لم تكن بيانات الدفع أو الدخول من حقول النماذج المعتادة، ولم يؤكد اختراق الأنظمة الأساسية أو تعديل بيانات المصادقة. قنوات الاستفسار متاحة وأبلغت الجهة الرقابية وبدأت الإخطارات في 23 ديسمبر، دون تأكيد إساءة استخدام.\n\n✅ *الإجراء المطلوب*\nتحقق من الإخطارات والرسائل المشبوهة عبر القنوات الرسمية بصورة مستقلة، ولا تتبع روابط غير مطلوبة أو تفصح عن بيانات الدخول أو الدفع. على الجهات المستخدمة للمزود تحديد نطاق بياناتها ومراجعة ضوابط وصول الطرف الثالث والاحتفاظ بالبيانات.\n\n🔗 *المصادر*\nhttps://www.sej.co.jp/company/important/185581.html",
+                "website": "العنوان: 7-Eleven Japan تحذر من احتمال كشف 25,006 سجلات استفسار عبر ChatPlus\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت 7-Eleven Japan وSeven Dream dot-com وSeven Net Shopping في 23 ديسمبر احتمال كشف 25,006 سجلات استفسار عبر مزود روبوت المحادثة ChatPlus. اكتشف المزود الوصول غير المصرح به وعزله في 17 نوفمبر بعد نشاط امتد من 12 إلى 17 نوفمبر. تشمل البيانات المحتملة تفاصيل الاتصال وبعض المعلومات التي أدخلها العملاء اختيارياً. شملت 20,253 من السجلات الأسماء وأرقام الهواتف والبريد الإلكتروني والعناوين البريدية. لا يمثل الإجمالي سجلات مؤكدة السرقة أو أشخاصاً مختلفين. لم تكن بيانات الدفع أو الدخول من حقول النماذج المعتادة، ولم يؤكد اختراق الأنظمة الأساسية أو تعديل بيانات المصادقة. قنوات الاستفسار متاحة وأبلغت الجهة الرقابية وبدأت الإخطارات في 23 ديسمبر، دون تأكيد إساءة استخدام.\n\nالتقنيات المتأثرة: ChatPlus AI chatbot customer inquiry service\n\nالتسلسل الزمني:\n12–17 نوفمبر: وصول غير مصرح به لدى المزود.\n17 نوفمبر: اكتشاف الحادث وعزله.\n23 ديسمبر: إخطار العملاء المشترك وبدء التواصل.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الإخطارات والرسائل المشبوهة عبر القنوات الرسمية بصورة مستقلة، ولا تتبع روابط غير مطلوبة أو تفصح عن بيانات الدخول أو الدفع. على الجهات المستخدمة للمزود تحديد نطاق بياناتها ومراجعة ضوابط وصول الطرف الثالث والاحتفاظ بالبيانات.\n\nالمراجع:\nhttps://www.sej.co.jp/company/important/185581.html"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.sej.co.jp/company/important/185581.html"
+            ],
+            "checked_at": "2026-12-24T13:56:31.344Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-apple-ios-hotd0g-2026-12-24",
+      "type": "vulnerability",
+      "title": "MyCERT warns of publicly demonstrated iOS/iPadOS Hotd0g sandbox escape; fix status unconfirmed",
+      "product": "Apple iOS and iPadOS",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T13:00:16.687Z",
+      "updated_at": "2026-12-24T13:00:16.687Z",
+      "display_identity": {
+        "product": "Apple iOS and iPadOS",
+        "company": {
+          "name": "Apple",
+          "domain": "apple.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Apple",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "typical_exposure": "usually_internal",
+      "configuration_required": "unknown",
+      "public_exploit_status": "public_poc",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "Apple",
+        "product": "Apple iOS and iPadOS",
+        "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+        "typical_exposure": "usually_internal",
+        "exposure_detail": "usually_internal",
+        "configuration_required": "unknown",
+        "public_exploit_status": "public_poc",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.mycert.org.my/portal/advisory?id=MA-1523.122026",
+            "https://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security",
+            "https://isc.sans.edu/diary/33626"
+          ],
+          "notes": "MyCERT official indexed advisory reports public working proof of concept and malicious installed app prerequisite; no active exploitation confirmed.",
+          "reviewed_at": "2026-12-24T13:56:31.344Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.mycert.org.my/portal/advisory?id=MA-1523.122026"
+          ],
+          "notes": "Requires malicious installed app; not a public-facing network listener.",
+          "reviewed_at": "2026-12-24T13:56:31.344Z"
+        },
+        "public_exploit_evidence": {
+          "sources": [
+            "https://www.mycert.org.my/portal/advisory?id=MA-1523.122026",
+            "https://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security"
+          ],
+          "notes": "National CERT confirms published working public proof of concept; no exploit link or code reproduced.",
+          "reviewed_at": "2026-12-24T13:56:31.344Z"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-apple-hotd0g-mycert-2026-12-24",
+          "type": "Vulnerability Alert",
+          "title": "MyCERT warns of publicly demonstrated iOS/iPadOS Hotd0g sandbox escape; fix status unconfirmed",
+          "product": "Apple iOS and iPadOS",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T13:00:16.687Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://www.mycert.org.my/portal/advisory?id=MA-1523.122026",
+            "https://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security",
+            "https://isc.sans.edu/diary/33626",
+            "https://support.apple.com/en-us/150281"
+          ],
+          "summary": "Malaysia's MyCERT warned on 24 December that the publicly demonstrated Hotd0g sandbox escape may allow a malicious installed app to read or modify data belonging to other apps. MyCERT cites a working public demonstration released 11 December. Independent SANS analysis said it did not appear explicitly addressed by iOS/iPadOS 27.3, while noting a fix could exist among other sandbox updates. Apple's 21 December 27.3.1 release notes do not identify Hotd0g; the unrelated MobileBackup CVE-2026-145459 is separately patched. The affected version range, CVE identifier, severity score and Hotd0g-specific fix remain unconfirmed. No verified in-the-wild exploitation or zero-click attack is established.",
+          "recommended_action": "Install the latest available iOS/iPadOS security updates for their known fixes, but do not assume they resolve Hotd0g. Install only trusted and necessary apps; avoid unknown or sideloaded apps and verify publisher identity. Organizations should review managed-app allowlists and BYOD exposure. Follow Apple and MyCERT guidance for a confirmed fix. If suspicious activity is found on a managed device, contact incident response before deleting apps or resetting it so evidence can be preserved.",
+          "relevant_audience": "iPhone and iPad users; enterprise mobile-device and BYOD administrators",
+          "display_identity": {
+            "product": "Apple iOS and iPadOS",
+            "company": {
+              "name": "Apple",
+              "domain": "apple.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Apple iOS/iPadOS; exact affected version range and specific fix unconfirmed"
+          ],
+          "timeline": [
+            "11 December: public demonstration reported by MyCERT.",
+            "15 December: SANS review notes uncertainty over 27.3 fix.",
+            "21 December: Apple 27.3.1 release, no explicit Hotd0g mapping.",
+            "24 December: MyCERT advisory."
+          ],
+          "assessment": {
+            "vendor": "Apple",
+            "product": "Apple iOS and iPadOS",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "unknown",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.mycert.org.my/portal/advisory?id=MA-1523.122026",
+                "https://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security",
+                "https://isc.sans.edu/diary/33626"
+              ],
+              "notes": "MyCERT official indexed advisory reports public working proof of concept and malicious installed app prerequisite; no active exploitation confirmed.",
+              "reviewed_at": "2026-12-24T13:56:31.344Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.mycert.org.my/portal/advisory?id=MA-1523.122026"
+              ],
+              "notes": "Requires malicious installed app; not a public-facing network listener.",
+              "reviewed_at": "2026-12-24T13:56:31.344Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.mycert.org.my/portal/advisory?id=MA-1523.122026",
+                "https://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security"
+              ],
+              "notes": "National CERT confirms published working public proof of concept; no exploit link or code reproduced.",
+              "reviewed_at": "2026-12-24T13:56:31.344Z"
+            }
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Apple iOS and iPadOS\n*Severity:* Not rated\n*CVE:* Not assigned or verified\n*Affected scope:* iPhone and iPad; exact versions unconfirmed\n\n📅 *Timeline*\n11 December: public demonstration reported by MyCERT.\n15 December: SANS review notes uncertainty over 27.3 fix.\n21 December: Apple 27.3.1 release, no explicit Hotd0g mapping.\n24 December: MyCERT advisory.\n\n🎯 *Relevant audience:* iPhone and iPad users; enterprise mobile-device and BYOD administrators\n\n📝 *Summary*\nMalaysia's MyCERT warned on 24 December that the publicly demonstrated Hotd0g sandbox escape may allow a malicious installed app to read or modify data belonging to other apps. MyCERT cites a working public demonstration released 11 December. Independent SANS analysis said it did not appear explicitly addressed by iOS/iPadOS 27.3, while noting a fix could exist among other sandbox updates. Apple's 21 December 27.3.1 release notes do not identify Hotd0g; the unrelated MobileBackup CVE-2026-145459 is separately patched. The affected version range, CVE identifier, severity score and Hotd0g-specific fix remain unconfirmed. No verified in-the-wild exploitation or zero-click attack is established.\n\n✅ *Required action*\nInstall the latest available iOS/iPadOS security updates for their known fixes, but do not assume they resolve Hotd0g. Install only trusted and necessary apps; avoid unknown or sideloaded apps and verify publisher identity. Organizations should review managed-app allowlists and BYOD exposure. Follow Apple and MyCERT guidance for a confirmed fix. If suspicious activity is found on a managed device, contact incident response before deleting apps or resetting it so evidence can be preserved.\n\n🔗 *Sources*\nhttps://www.mycert.org.my/portal/advisory?id=MA-1523.122026\nhttps://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security\nhttps://isc.sans.edu/diary/33626\nhttps://support.apple.com/en-us/150281",
+            "website": "Title: MyCERT warns of publicly demonstrated iOS/iPadOS Hotd0g sandbox escape; fix status unconfirmed\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not verified\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: Not verified\n\nOverview: Malaysia's MyCERT warned on 24 December that the publicly demonstrated Hotd0g sandbox escape may allow a malicious installed app to read or modify data belonging to other apps. MyCERT cites a working public demonstration released 11 December. Independent SANS analysis said it did not appear explicitly addressed by iOS/iPadOS 27.3, while noting a fix could exist among other sandbox updates. Apple's 21 December 27.3.1 release notes do not identify Hotd0g; the unrelated MobileBackup CVE-2026-145459 is separately patched. The affected version range, CVE identifier, severity score and Hotd0g-specific fix remain unconfirmed. No verified in-the-wild exploitation or zero-click attack is established.\n\nAffected Technologies: Apple iOS/iPadOS; exact affected version range and specific fix unconfirmed\n\nTimeline:\n11 December: public demonstration reported by MyCERT.\n15 December: SANS review notes uncertainty over 27.3 fix.\n21 December: Apple 27.3.1 release, no explicit Hotd0g mapping.\n24 December: MyCERT advisory.\n\nMitigation and Immediate Actions:\nInstall the latest available iOS/iPadOS security updates for their known fixes, but do not assume they resolve Hotd0g. Install only trusted and necessary apps; avoid unknown or sideloaded apps and verify publisher identity. Organizations should review managed-app allowlists and BYOD exposure. Follow Apple and MyCERT guidance for a confirmed fix. If suspicious activity is found on a managed device, contact incident response before deleting apps or resetting it so evidence can be preserved.\n\nReferences:\nhttps://www.mycert.org.my/portal/advisory?id=MA-1523.122026\nhttps://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security\nhttps://isc.sans.edu/diary/33626\nhttps://support.apple.com/en-us/150281"
+          },
+          "translations": {
+            "ar": {
+              "title": "MyCERT تحذر من تجاوز العزل في iOS وiPadOS المعروف باسم Hotd0g؛ حالة الإصلاح غير مؤكدة",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Apple iOS and iPadOS",
+              "summary": "حذر MyCERT الماليزي في 24 ديسمبر من ثغرة تجاوز عزل التطبيقات المعروفة باسم Hotd0g والتي قد تتيح لتطبيق خبيث مثبت قراءة بيانات تطبيقات أخرى أو تعديلها. أشار المركز إلى إثبات مفهوم عملي منشور في 11 ديسمبر. وأوضح تحليل SANS المستقل أنها لا تبدو معالجة صراحة في iOS وiPadOS 27.3، مع احتمال وجود إصلاح ضمن تحديثات عزل أخرى. لا تحدد ملاحظات إصدار Apple 27.3.1 بتاريخ 21 ديسمبر هذه الثغرة، فيما عولجت ثغرة MobileBackup المنفصلة CVE-2026-145459. لم يتأكد نطاق الإصدارات المتأثرة أو معرف CVE أو درجة الخطورة أو إصلاح خاص بـ Hotd0g. لا يوجد دليل مؤكد على استغلال فعلي أو هجوم دون تفاعل.",
+              "recommended_action": "ثبّت أحدث تحديثات iOS وiPadOS المتاحة لمعالجة الثغرات المعروفة دون افتراض أنها تعالج Hotd0g. ثبّت التطبيقات الموثوقة والضرورية فقط وتجنب التطبيقات المجهولة أو المثبتة من مصادر خارجية وتحقق من هوية الناشر. على المؤسسات مراجعة قوائم التطبيقات المسموح بها ومخاطر الأجهزة الشخصية. تابع إرشادات Apple وMyCERT بشأن الإصلاح المؤكد. عند الاشتباه بنشاط على جهاز مُدار تواصل مع فريق الاستجابة قبل حذف التطبيقات أو إعادة ضبطه لحفظ الأدلة.",
+              "relevant_audience": "مستخدمو iPhone وiPad ومسؤولو الأجهزة المحمولة والأجهزة الشخصية في المؤسسات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Apple iOS and iPadOS\n*الخطورة:* غير مصنفة\n*CVE:* غير مؤكد\n*النطاق المتأثر:* iPhone وiPad؛ نطاق الإصدارات الدقيق والإصلاح الخاص بالثغرة غير مؤكدين.\n\n📅 *التسلسل الزمني*\n11 ديسمبر: إثبات مفهوم علني حسب MyCERT.\n15 ديسمبر: مراجعة SANS تشير إلى عدم حسم إصلاح 27.3.\n21 ديسمبر: إصدار Apple 27.3.1 دون إشارة صريحة لـ Hotd0g.\n24 ديسمبر: تنبيه MyCERT.\n\n🎯 *الجمهور المعني:* مستخدمو iPhone وiPad ومسؤولو الأجهزة المحمولة والأجهزة الشخصية في المؤسسات\n\n📝 *الملخص*\nحذر MyCERT الماليزي في 24 ديسمبر من ثغرة تجاوز عزل التطبيقات المعروفة باسم Hotd0g والتي قد تتيح لتطبيق خبيث مثبت قراءة بيانات تطبيقات أخرى أو تعديلها. أشار المركز إلى إثبات مفهوم عملي منشور في 11 ديسمبر. وأوضح تحليل SANS المستقل أنها لا تبدو معالجة صراحة في iOS وiPadOS 27.3، مع احتمال وجود إصلاح ضمن تحديثات عزل أخرى. لا تحدد ملاحظات إصدار Apple 27.3.1 بتاريخ 21 ديسمبر هذه الثغرة، فيما عولجت ثغرة MobileBackup المنفصلة CVE-2026-145459. لم يتأكد نطاق الإصدارات المتأثرة أو معرف CVE أو درجة الخطورة أو إصلاح خاص بـ Hotd0g. لا يوجد دليل مؤكد على استغلال فعلي أو هجوم دون تفاعل.\n\n✅ *الإجراء المطلوب*\nثبّت أحدث تحديثات iOS وiPadOS المتاحة لمعالجة الثغرات المعروفة دون افتراض أنها تعالج Hotd0g. ثبّت التطبيقات الموثوقة والضرورية فقط وتجنب التطبيقات المجهولة أو المثبتة من مصادر خارجية وتحقق من هوية الناشر. على المؤسسات مراجعة قوائم التطبيقات المسموح بها ومخاطر الأجهزة الشخصية. تابع إرشادات Apple وMyCERT بشأن الإصلاح المؤكد. عند الاشتباه بنشاط على جهاز مُدار تواصل مع فريق الاستجابة قبل حذف التطبيقات أو إعادة ضبطه لحفظ الأدلة.\n\n🔗 *المصادر*\nhttps://www.mycert.org.my/portal/advisory?id=MA-1523.122026\nhttps://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security\nhttps://isc.sans.edu/diary/33626\nhttps://support.apple.com/en-us/150281",
+                "website": "العنوان: MyCERT تحذر من تجاوز العزل في iOS وiPadOS المعروف باسم Hotd0g؛ حالة الإصلاح غير مؤكدة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير مؤكد\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: غير مؤكد\n\nنظرة عامة: حذر MyCERT الماليزي في 24 ديسمبر من ثغرة تجاوز عزل التطبيقات المعروفة باسم Hotd0g والتي قد تتيح لتطبيق خبيث مثبت قراءة بيانات تطبيقات أخرى أو تعديلها. أشار المركز إلى إثبات مفهوم عملي منشور في 11 ديسمبر. وأوضح تحليل SANS المستقل أنها لا تبدو معالجة صراحة في iOS وiPadOS 27.3، مع احتمال وجود إصلاح ضمن تحديثات عزل أخرى. لا تحدد ملاحظات إصدار Apple 27.3.1 بتاريخ 21 ديسمبر هذه الثغرة، فيما عولجت ثغرة MobileBackup المنفصلة CVE-2026-145459. لم يتأكد نطاق الإصدارات المتأثرة أو معرف CVE أو درجة الخطورة أو إصلاح خاص بـ Hotd0g. لا يوجد دليل مؤكد على استغلال فعلي أو هجوم دون تفاعل.\n\nالتقنيات المتأثرة: iPhone وiPad؛ نطاق الإصدارات الدقيق والإصلاح الخاص بالثغرة غير مؤكدين.\n\nالتسلسل الزمني:\n11 ديسمبر: إثبات مفهوم علني حسب MyCERT.\n15 ديسمبر: مراجعة SANS تشير إلى عدم حسم إصلاح 27.3.\n21 ديسمبر: إصدار Apple 27.3.1 دون إشارة صريحة لـ Hotd0g.\n24 ديسمبر: تنبيه MyCERT.\n\nإجراءات التخفيف والإجراءات الفورية:\nثبّت أحدث تحديثات iOS وiPadOS المتاحة لمعالجة الثغرات المعروفة دون افتراض أنها تعالج Hotd0g. ثبّت التطبيقات الموثوقة والضرورية فقط وتجنب التطبيقات المجهولة أو المثبتة من مصادر خارجية وتحقق من هوية الناشر. على المؤسسات مراجعة قوائم التطبيقات المسموح بها ومخاطر الأجهزة الشخصية. تابع إرشادات Apple وMyCERT بشأن الإصلاح المؤكد. عند الاشتباه بنشاط على جهاز مُدار تواصل مع فريق الاستجابة قبل حذف التطبيقات أو إعادة ضبطه لحفظ الأدلة.\n\nالمراجع:\nhttps://www.mycert.org.my/portal/advisory?id=MA-1523.122026\nhttps://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security\nhttps://isc.sans.edu/diary/33626\nhttps://support.apple.com/en-us/150281"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.mycert.org.my/portal/advisory?id=MA-1523.122026",
+              "https://www.mycert.org.my/portal/advisories?id=431fab9c-d24c-4a27-ba93-e92edafdefa5&keyword=security",
+              "https://isc.sans.edu/diary/33626",
+              "https://support.apple.com/en-us/150281"
+            ],
+            "checked_at": "2026-12-24T13:56:31.344Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
     {
       "id": "cve-2026-139968",
       "type": "vulnerability",
@@ -99027,12 +99389,12 @@
     {
       "id": "news-live-scylla-cloud-security-incident-2026-12",
       "type": "news",
-      "title": "Scylla Cloud confirms breach affecting 11 customers; independent investigation published",
+      "title": "Scylla Cloud breach: investigators confirm private source-code access and blocked supply-chain changes",
       "product": "Scylla Cloud",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-23T11:58:17.629Z",
-      "updated_at": "2026-12-23T11:58:17.629Z",
+      "updated_at": "2026-12-24T13:00:16.687Z",
       "display_identity": {
         "product": "Scylla Cloud",
         "affected_organizations": [
@@ -99108,6 +99470,69 @@
             }
           },
           "delayed_alert": null
+        },
+        {
+          "id": "evt-live-scylla-cloud-source-code-supply-chain-scope-2026-12-24",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Scylla Cloud breach: investigators confirm private source-code access and blocked supply-chain changes",
+          "product": "Scylla Cloud",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T13:00:16.687Z",
+          "source_date": "2026-12-22",
+          "sources": [
+            "https://nebusec.ai/research/scylladb-security-incident/",
+            "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"
+          ],
+          "summary": "NebuSec's independent investigation confirms that the previously reported Scylla Cloud breach reached private source code, CI credentials and infrastructure state files, including customer infrastructure objects. Attempted changes to the software supply chain were stopped or reverted before release; ScyllaDB found no changes in published release files during the incident window. A second wave on 19 December used credentials removed from the build system but still valid at their issuers; the provider subsequently revoked or rotated them at the issuers. The fixed internal-only build-monitor service was verified on 21 December. The prior confirmed scope of 11 notified customers is unchanged; no additional customer-data access during the second wave or compromised released software was established.",
+          "recommended_action": "Follow ScyllaDB's customer-specific guidance: rotate customer-managed database credentials, review authorized access and cloud audit logs, and verify cluster replacement status. Validate software release integrity. Revoke exposed credentials at their issuers, not only from local stores; review CI/CD access and preserve evidence. Coordinate suspicious findings with incident response.",
+          "relevant_audience": "Scylla Cloud customers, CI/CD operators and incident responders",
+          "display_identity": {
+            "product": "Scylla Cloud",
+            "affected_organizations": [
+              {
+                "name": "ScyllaDB",
+                "domain": "scylladb.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Scylla Cloud"
+          ],
+          "timeline": [
+            "16–19 December: cloud incident and second wave.",
+            "21 December: remediation verification.",
+            "22 December: independent report published; additional scope identified in later review."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Scylla Cloud\n*Severity:* Not rated\n\n📅 *Timeline*\n16–19 December: cloud incident and second wave.\n21 December: remediation verification.\n22 December: independent report published; additional scope identified in later review.\n\n🎯 *Relevant audience:* Scylla Cloud customers, CI/CD operators and incident responders\n\n📝 *Summary*\nNebuSec's independent investigation confirms that the previously reported Scylla Cloud breach reached private source code, CI credentials and infrastructure state files, including customer infrastructure objects. Attempted changes to the software supply chain were stopped or reverted before release; ScyllaDB found no changes in published release files during the incident window. A second wave on 19 December used credentials removed from the build system but still valid at their issuers; the provider subsequently revoked or rotated them at the issuers. The fixed internal-only build-monitor service was verified on 21 December. The prior confirmed scope of 11 notified customers is unchanged; no additional customer-data access during the second wave or compromised released software was established.\n\n✅ *Required action*\nFollow ScyllaDB's customer-specific guidance: rotate customer-managed database credentials, review authorized access and cloud audit logs, and verify cluster replacement status. Validate software release integrity. Revoke exposed credentials at their issuers, not only from local stores; review CI/CD access and preserve evidence. Coordinate suspicious findings with incident response.\n\n🔗 *Sources*\nhttps://nebusec.ai/research/scylladb-security-incident/\nhttps://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
+            "website": "Title: Scylla Cloud breach: investigators confirm private source-code access and blocked supply-chain changes\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: NebuSec's independent investigation confirms that the previously reported Scylla Cloud breach reached private source code, CI credentials and infrastructure state files, including customer infrastructure objects. Attempted changes to the software supply chain were stopped or reverted before release; ScyllaDB found no changes in published release files during the incident window. A second wave on 19 December used credentials removed from the build system but still valid at their issuers; the provider subsequently revoked or rotated them at the issuers. The fixed internal-only build-monitor service was verified on 21 December. The prior confirmed scope of 11 notified customers is unchanged; no additional customer-data access during the second wave or compromised released software was established.\n\nAffected Technologies: Scylla Cloud\n\nTimeline:\n16–19 December: cloud incident and second wave.\n21 December: remediation verification.\n22 December: independent report published; additional scope identified in later review.\n\nMitigation and Immediate Actions:\nFollow ScyllaDB's customer-specific guidance: rotate customer-managed database credentials, review authorized access and cloud audit logs, and verify cluster replacement status. Validate software release integrity. Revoke exposed credentials at their issuers, not only from local stores; review CI/CD access and preserve evidence. Coordinate suspicious findings with incident response.\n\nReferences:\nhttps://nebusec.ai/research/scylladb-security-incident/\nhttps://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"
+          },
+          "translations": {
+            "ar": {
+              "title": "اختراق Scylla Cloud: تأكيد وصول إلى الشفرة الخاصة وإحباط تغييرات في سلسلة التوريد",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Scylla Cloud",
+              "summary": "أكد التحقيق المستقل لـ NebuSec أن اختراق Scylla Cloud المعلن سابقاً شمل الوصول إلى الشفرة المصدرية الخاصة وبيانات اعتماد التكامل المستمر وملفات حالة البنية التحتية التي تضم عناصر من بنية العملاء. أوقفت محاولات التغيير في سلسلة توريد البرمجيات أو تراجعت عنها قبل الإصدار، ولم ترصد ScyllaDB تغييرات في ملفات الإصدارات المنشورة خلال الحادث. استخدمت موجة ثانية في 19 ديسمبر بيانات اعتماد أزيلت من نظام البناء لكنها ظلت سارية عند جهات إصدارها؛ وألغتها أو استبدلتها الشركة لاحقاً لدى جهات الإصدار. جرى التحقق من إصلاح خدمة مراقبة البناء الداخلية في 21 ديسمبر. لم يتغير النطاق المؤكد السابق البالغ 11 عميلاً تم إخطارهم، ولم يثبت وصول إضافي لبيانات العملاء خلال الموجة الثانية أو اختراق البرمجيات المنشورة.",
+              "recommended_action": "اتبع إرشادات ScyllaDB الخاصة بالعملاء: غيّر بيانات اعتماد قواعد البيانات التي يديرها العميل وراجع صلاحيات الوصول وسجلات تدقيق السحابة وتحقق من حالة استبدال العقد. تحقق من سلامة إصدارات البرمجيات. ألغِ بيانات الاعتماد المكشوفة لدى جهات إصدارها لا في المخازن المحلية فقط، وراجع صلاحيات التكامل والنشر المستمر واحفظ الأدلة. نسق معالجة المؤشرات المشبوهة مع الاستجابة للحوادث.",
+              "relevant_audience": "عملاء Scylla Cloud ومشغلو التكامل والنشر المستمر وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Scylla Cloud\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n16–19 ديسمبر: حادث السحابة والموجة الثانية.\n21 ديسمبر: التحقق من المعالجة.\n22 ديسمبر: نشر التحقيق المستقل؛ تحديد النطاق الإضافي خلال مراجعة لاحقة.\n\n🎯 *الجمهور المعني:* عملاء Scylla Cloud ومشغلو التكامل والنشر المستمر وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأكد التحقيق المستقل لـ NebuSec أن اختراق Scylla Cloud المعلن سابقاً شمل الوصول إلى الشفرة المصدرية الخاصة وبيانات اعتماد التكامل المستمر وملفات حالة البنية التحتية التي تضم عناصر من بنية العملاء. أوقفت محاولات التغيير في سلسلة توريد البرمجيات أو تراجعت عنها قبل الإصدار، ولم ترصد ScyllaDB تغييرات في ملفات الإصدارات المنشورة خلال الحادث. استخدمت موجة ثانية في 19 ديسمبر بيانات اعتماد أزيلت من نظام البناء لكنها ظلت سارية عند جهات إصدارها؛ وألغتها أو استبدلتها الشركة لاحقاً لدى جهات الإصدار. جرى التحقق من إصلاح خدمة مراقبة البناء الداخلية في 21 ديسمبر. لم يتغير النطاق المؤكد السابق البالغ 11 عميلاً تم إخطارهم، ولم يثبت وصول إضافي لبيانات العملاء خلال الموجة الثانية أو اختراق البرمجيات المنشورة.\n\n✅ *الإجراء المطلوب*\nاتبع إرشادات ScyllaDB الخاصة بالعملاء: غيّر بيانات اعتماد قواعد البيانات التي يديرها العميل وراجع صلاحيات الوصول وسجلات تدقيق السحابة وتحقق من حالة استبدال العقد. تحقق من سلامة إصدارات البرمجيات. ألغِ بيانات الاعتماد المكشوفة لدى جهات إصدارها لا في المخازن المحلية فقط، وراجع صلاحيات التكامل والنشر المستمر واحفظ الأدلة. نسق معالجة المؤشرات المشبوهة مع الاستجابة للحوادث.\n\n🔗 *المصادر*\nhttps://nebusec.ai/research/scylladb-security-incident/\nhttps://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
+                "website": "العنوان: اختراق Scylla Cloud: تأكيد وصول إلى الشفرة الخاصة وإحباط تغييرات في سلسلة التوريد\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد التحقيق المستقل لـ NebuSec أن اختراق Scylla Cloud المعلن سابقاً شمل الوصول إلى الشفرة المصدرية الخاصة وبيانات اعتماد التكامل المستمر وملفات حالة البنية التحتية التي تضم عناصر من بنية العملاء. أوقفت محاولات التغيير في سلسلة توريد البرمجيات أو تراجعت عنها قبل الإصدار، ولم ترصد ScyllaDB تغييرات في ملفات الإصدارات المنشورة خلال الحادث. استخدمت موجة ثانية في 19 ديسمبر بيانات اعتماد أزيلت من نظام البناء لكنها ظلت سارية عند جهات إصدارها؛ وألغتها أو استبدلتها الشركة لاحقاً لدى جهات الإصدار. جرى التحقق من إصلاح خدمة مراقبة البناء الداخلية في 21 ديسمبر. لم يتغير النطاق المؤكد السابق البالغ 11 عميلاً تم إخطارهم، ولم يثبت وصول إضافي لبيانات العملاء خلال الموجة الثانية أو اختراق البرمجيات المنشورة.\n\nالتقنيات المتأثرة: Scylla Cloud\n\nالتسلسل الزمني:\n16–19 ديسمبر: حادث السحابة والموجة الثانية.\n21 ديسمبر: التحقق من المعالجة.\n22 ديسمبر: نشر التحقيق المستقل؛ تحديد النطاق الإضافي خلال مراجعة لاحقة.\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع إرشادات ScyllaDB الخاصة بالعملاء: غيّر بيانات اعتماد قواعد البيانات التي يديرها العميل وراجع صلاحيات الوصول وسجلات تدقيق السحابة وتحقق من حالة استبدال العقد. تحقق من سلامة إصدارات البرمجيات. ألغِ بيانات الاعتماد المكشوفة لدى جهات إصدارها لا في المخازن المحلية فقط، وراجع صلاحيات التكامل والنشر المستمر واحفظ الأدلة. نسق معالجة المؤشرات المشبوهة مع الاستجابة للحوادث.\n\nالمراجع:\nhttps://nebusec.ai/research/scylladb-security-incident/\nhttps://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://nebusec.ai/research/scylladb-security-incident/",
+              "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"
+            ],
+            "checked_at": "2026-12-24T13:56:31.344Z",
+            "reason": "No verified deliberate sector targeting."
+          }
         }
       ]
     },
