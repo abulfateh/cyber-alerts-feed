@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T16:59:53.890Z",
+    "last_included_at": "2026-12-24T18:58:40.053Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2029,
-    "vulnerability": 538,
-    "news": 1491,
+    "records": 2033,
+    "vulnerability": 539,
+    "news": 1494,
     "updates": 2116
   },
   "items": [
@@ -10584,7 +10584,7 @@
     {
       "id": "cve-group-live-trellix-hx-console-2026-12-15",
       "type": "vulnerability",
-      "title": "Trellix HX: vendor confirms exploitation and issues critical HX-DMZ remediation",
+      "title": "ENISA catalog lists all three Trellix HX vulnerabilities as exploited; exact attack chain unconfirmed",
       "product": "Trellix HX Console",
       "cves": [
         "CVE-2026-13403",
@@ -10593,7 +10593,7 @@
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-16T02:34:08.187Z",
-      "updated_at": "2026-12-20T20:55:14.301Z",
+      "updated_at": "2026-12-24T18:58:40.053Z",
       "display_identity": {
         "affected_organizations": [],
         "product": "Trellix HX Console",
@@ -10766,14 +10766,116 @@
               }
             }
           }
+        },
+        {
+          "id": "evt-live-trellix-hx-enisa-eu-kev-2026-12-16",
+          "type": "Material Update",
+          "title": "ENISA catalog lists all three Trellix HX vulnerabilities as exploited; exact attack chain unconfirmed",
+          "product": "Trellix HX Console",
+          "severity": "Critical",
+          "cvss": 10,
+          "cves": [
+            "CVE-2026-13403",
+            "CVE-2026-107105",
+            "CVE-2026-107101"
+          ],
+          "reported_at": "2026-12-24T18:58:40.053Z",
+          "source_date": "2026-12-16",
+          "sources": [
+            "https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json",
+            "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+            "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293"
+          ],
+          "summary": "ENISA's EU known-exploited-vulnerability catalogue lists CVE-2026-13403, CVE-2026-107101 and CVE-2026-107105 individually, with 16 December report dates from CERT-Bulgaria and exploitation type unknown. This adds per-CVE catalog evidence to the already archived Trellix HX exploitation confirmation. Trellix confirms observed exploitation at the product level in a small number of customer environments, but has not publicly identified which flaw was used or whether they were chained. The Canadian Cyber Centre's 22 December notice reiterates the vendor's product-level confirmation. The three CVEs are critical, 10.0, 9.2 and 9.2 respectively; they were not present in the CISA catalog at this check.",
+          "recommended_action": "1. For HX-DMZ 10.0.4 or 10.0.5, disconnect from the network immediately and apply HX-DMZ Hotfix 1; verify Security Content 999.110 (999.210 for Managed Defense) or higher.\n2. For HX Primary, verify Security Content 999.108/999.208 or higher for 10.0.1, 10.0.2, 10.0.4, 10.0.5 and 5.3.3; use 999.109/999.209 or higher for 5.3.0–5.3.2. Follow the vendor's version-specific table; contact Trellix if the installed version is below the requirement.\n3. Limit direct internet access to the controller and restrict management access to trusted networks. Obtain the official indicators from Trellix and investigate earlier exposure; on-appliance checks may be unreliable if compromised. Use the vendor's check or offline disk images. Trellix states that a clean hunting result is confirmed only after a reboot; the automatic hotfix itself does not require reboot. If indicators are found, coordinate response, rotate PKI keys and redeploy agents as directed.",
+          "relevant_audience": "Organizations; Trellix HX administrators, security operations and incident response teams",
+          "display_identity": {
+            "affected_organizations": [],
+            "product": "Trellix HX Console",
+            "company": {
+              "name": "Trellix",
+              "domain": "trellix.com"
+            }
+          },
+          "affected_technologies": [
+            "Trellix HX Primary and HX-DMZ appliances (version-specific requirements in the advisory)"
+          ],
+          "timeline": [
+            "5 December: Trellix confirmed exploitation.",
+            "14–16 December: public vendor advisory and critical HX-DMZ remediation.",
+            "16 December: EU catalogue records all three CVEs individually.",
+            "22 December: Canadian Cyber Centre advisory."
+          ],
+          "assessment": {
+            "vendor": "Trellix",
+            "product": "Trellix HX Console",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "EU catalog lists each CVE as known exploited (report date 16 Dec, type unknown, CERT-Bulgaria). Vendor remains product-level; exact observed combination not disclosed.",
+              "reviewed_at": "2026-12-24T18:58:40.053Z"
+            },
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "Vendor confirms agent-facing service is typically reachable on Internet-exposed deployments; strictly isolated deployments have reduced exposure. Not a claim all appliances are public."
+            },
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Material Update\n\n*Product:* Trellix HX Console\n*Severity:* Critical\n*CVSS:* 10\n*CVE:* CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n*Affected scope:* Trellix HX Primary and HX-DMZ appliances (version-specific requirements in the advisory)\n\n📅 *Timeline*\n5 December: Trellix confirmed exploitation.\n14–16 December: public vendor advisory and critical HX-DMZ remediation.\n16 December: EU catalogue records all three CVEs individually.\n22 December: Canadian Cyber Centre advisory.\n\n🎯 *Relevant audience:* Organizations; Trellix HX administrators, security operations and incident response teams\n\n📝 *Summary*\nENISA's EU known-exploited-vulnerability catalogue lists CVE-2026-13403, CVE-2026-107101 and CVE-2026-107105 individually, with 16 December report dates from CERT-Bulgaria and exploitation type unknown. This adds per-CVE catalog evidence to the already archived Trellix HX exploitation confirmation. Trellix confirms observed exploitation at the product level in a small number of customer environments, but has not publicly identified which flaw was used or whether they were chained. The Canadian Cyber Centre's 22 December notice reiterates the vendor's product-level confirmation. The three CVEs are critical, 10.0, 9.2 and 9.2 respectively; they were not present in the CISA catalog at this check.\n\n✅ *Required action*\n1. For HX-DMZ 10.0.4 or 10.0.5, disconnect from the network immediately and apply HX-DMZ Hotfix 1; verify Security Content 999.110 (999.210 for Managed Defense) or higher.\n2. For HX Primary, verify Security Content 999.108/999.208 or higher for 10.0.1, 10.0.2, 10.0.4, 10.0.5 and 5.3.3; use 999.109/999.209 or higher for 5.3.0–5.3.2. Follow the vendor's version-specific table; contact Trellix if the installed version is below the requirement.\n3. Limit direct internet access to the controller and restrict management access to trusted networks. Obtain the official indicators from Trellix and investigate earlier exposure; on-appliance checks may be unreliable if compromised. Use the vendor's check or offline disk images. Trellix states that a clean hunting result is confirmed only after a reboot; the automatic hotfix itself does not require reboot. If indicators are found, coordinate response, rotate PKI keys and redeploy agents as directed.\n\n🔗 *Sources*\nhttps://github.com/enisaeu/CNW/blob/main/eukev/eukev.json\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+            "website": "Title: ENISA catalog lists all three Trellix HX vulnerabilities as exploited; exact attack chain unconfirmed\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 10\nThreat Type: Material Update\nTLP: CLEAR\nCVE: CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n\nOverview: ENISA's EU known-exploited-vulnerability catalogue lists CVE-2026-13403, CVE-2026-107101 and CVE-2026-107105 individually, with 16 December report dates from CERT-Bulgaria and exploitation type unknown. This adds per-CVE catalog evidence to the already archived Trellix HX exploitation confirmation. Trellix confirms observed exploitation at the product level in a small number of customer environments, but has not publicly identified which flaw was used or whether they were chained. The Canadian Cyber Centre's 22 December notice reiterates the vendor's product-level confirmation. The three CVEs are critical, 10.0, 9.2 and 9.2 respectively; they were not present in the CISA catalog at this check.\n\nAffected Technologies: Trellix HX Primary and HX-DMZ appliances (version-specific requirements in the advisory)\n\nTimeline:\n5 December: Trellix confirmed exploitation.\n14–16 December: public vendor advisory and critical HX-DMZ remediation.\n16 December: EU catalogue records all three CVEs individually.\n22 December: Canadian Cyber Centre advisory.\n\nMitigation and Immediate Actions:\n1. For HX-DMZ 10.0.4 or 10.0.5, disconnect from the network immediately and apply HX-DMZ Hotfix 1; verify Security Content 999.110 (999.210 for Managed Defense) or higher.\n2. For HX Primary, verify Security Content 999.108/999.208 or higher for 10.0.1, 10.0.2, 10.0.4, 10.0.5 and 5.3.3; use 999.109/999.209 or higher for 5.3.0–5.3.2. Follow the vendor's version-specific table; contact Trellix if the installed version is below the requirement.\n3. Limit direct internet access to the controller and restrict management access to trusted networks. Obtain the official indicators from Trellix and investigate earlier exposure; on-appliance checks may be unreliable if compromised. Use the vendor's check or offline disk images. Trellix states that a clean hunting result is confirmed only after a reboot; the automatic hotfix itself does not require reboot. If indicators are found, coordinate response, rotate PKI keys and redeploy agents as directed.\n\nReferences:\nhttps://github.com/enisaeu/CNW/blob/main/eukev/eukev.json\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293"
+          },
+          "translations": {
+            "ar": {
+              "title": "قائمة ENISA تدرج ثغرات Trellix HX الثلاث كمعروفة الاستغلال دون تأكيد سلسلة الهجوم",
+              "type": "تحديث جوهري",
+              "product": "Trellix HX Console",
+              "summary": "تدرج قائمة الثغرات المستغلة الأوروبية لدى ENISA الثغرات CVE-2026-13403 وCVE-2026-107101 وCVE-2026-107105 بشكل منفرد، بتاريخ إبلاغ 16 ديسمبر من CERT-Bulgaria ونوع استغلال غير محدد. يضيف ذلك دليلاً رسمياً على مستوى كل ثغرة إلى تأكيد استغلال منتج Trellix HX المؤرشف سابقاً. تؤكد Trellix رصد استغلال على مستوى المنتج في عدد محدود من بيئات العملاء، لكنها لم تحدد علناً الثغرة المستخدمة أو إن كانت الثغرات استُخدمت ضمن سلسلة. أعاد المركز الكندي للأمن السيبراني في 22 ديسمبر تأكيد إفادة المزود على مستوى المنتج. درجات الثغرات الحرجة 10 و9.2 و9.2 على الترتيب، ولا تظهر في قائمة CISA وقت الفحص.",
+              "recommended_action": "افصل HX-DMZ 10.0.4 أو 10.0.5 من الشبكة فوراً وطبّق Hotfix 1 وتحقق من Security Content 999.110 أو 999.210 لخدمة Managed Defense أو أحدث. تحقق من إصدارات HX Primary وحزم التحديث المطابقة لجدول المزود (999.108/999.208 أو أحدث للفروع المبينة، و999.109/999.209 أو أحدث لـ5.3.0–5.3.2). قيّد الوصول المباشر من الإنترنت والإدارة للشبكات الموثوقة. احصل على المؤشرات من Trellix وحقق في التعرض السابق؛ فحوص الجهاز المخترق قد لا تكون موثوقة، واستخدم فحص المزود أو صورة قرص غير متصلة. يؤكد المزود النتيجة النظيفة بعد إعادة التشغيل، بينما لا يتطلب الإصلاح التلقائي إعادة التشغيل. عند رصد مؤشرات نسّق الاستجابة وغيّر مفاتيح PKI وأعد نشر الوكلاء حسب إرشاد المزود.",
+              "relevant_audience": "الجهات المستخدمة لـTrellix HX وفرق العمليات الأمنية والاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث جوهري\n\n*المنتج:* Trellix HX Console\n*الخطورة:* حرجة\n*CVSS:* 10\n*CVE:* CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n*النطاق المتأثر:* أجهزة Trellix HX Primary وHX-DMZ حسب جدول إصدارات المزود\n\n📅 *التسلسل الزمني*\n5 ديسمبر: تأكيد Trellix رصد الاستغلال.\n14–16 ديسمبر: نشر التنبيه وإصلاح HX-DMZ الحرج.\n16 ديسمبر: إدراج الثغرات الثلاث منفردة في القائمة الأوروبية.\n22 ديسمبر: تنبيه المركز الكندي للأمن السيبراني.\n\n🎯 *الجمهور المعني:* الجهات المستخدمة لـTrellix HX وفرق العمليات الأمنية والاستجابة للحوادث\n\n📝 *الملخص*\nتدرج قائمة الثغرات المستغلة الأوروبية لدى ENISA الثغرات CVE-2026-13403 وCVE-2026-107101 وCVE-2026-107105 بشكل منفرد، بتاريخ إبلاغ 16 ديسمبر من CERT-Bulgaria ونوع استغلال غير محدد. يضيف ذلك دليلاً رسمياً على مستوى كل ثغرة إلى تأكيد استغلال منتج Trellix HX المؤرشف سابقاً. تؤكد Trellix رصد استغلال على مستوى المنتج في عدد محدود من بيئات العملاء، لكنها لم تحدد علناً الثغرة المستخدمة أو إن كانت الثغرات استُخدمت ضمن سلسلة. أعاد المركز الكندي للأمن السيبراني في 22 ديسمبر تأكيد إفادة المزود على مستوى المنتج. درجات الثغرات الحرجة 10 و9.2 و9.2 على الترتيب، ولا تظهر في قائمة CISA وقت الفحص.\n\n✅ *الإجراء المطلوب*\nافصل HX-DMZ 10.0.4 أو 10.0.5 من الشبكة فوراً وطبّق Hotfix 1 وتحقق من Security Content 999.110 أو 999.210 لخدمة Managed Defense أو أحدث. تحقق من إصدارات HX Primary وحزم التحديث المطابقة لجدول المزود (999.108/999.208 أو أحدث للفروع المبينة، و999.109/999.209 أو أحدث لـ5.3.0–5.3.2). قيّد الوصول المباشر من الإنترنت والإدارة للشبكات الموثوقة. احصل على المؤشرات من Trellix وحقق في التعرض السابق؛ فحوص الجهاز المخترق قد لا تكون موثوقة، واستخدم فحص المزود أو صورة قرص غير متصلة. يؤكد المزود النتيجة النظيفة بعد إعادة التشغيل، بينما لا يتطلب الإصلاح التلقائي إعادة التشغيل. عند رصد مؤشرات نسّق الاستجابة وغيّر مفاتيح PKI وأعد نشر الوكلاء حسب إرشاد المزود.\n\n🔗 *المصادر*\nhttps://github.com/enisaeu/CNW/blob/main/eukev/eukev.json\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                "website": "العنوان: قائمة ENISA تدرج ثغرات Trellix HX الثلاث كمعروفة الاستغلال دون تأكيد سلسلة الهجوم\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 10\nنوع التهديد: تحديث جوهري\nTLP: CLEAR\nCVE: CVE-2026-13403, CVE-2026-107105, CVE-2026-107101\n\nنظرة عامة: تدرج قائمة الثغرات المستغلة الأوروبية لدى ENISA الثغرات CVE-2026-13403 وCVE-2026-107101 وCVE-2026-107105 بشكل منفرد، بتاريخ إبلاغ 16 ديسمبر من CERT-Bulgaria ونوع استغلال غير محدد. يضيف ذلك دليلاً رسمياً على مستوى كل ثغرة إلى تأكيد استغلال منتج Trellix HX المؤرشف سابقاً. تؤكد Trellix رصد استغلال على مستوى المنتج في عدد محدود من بيئات العملاء، لكنها لم تحدد علناً الثغرة المستخدمة أو إن كانت الثغرات استُخدمت ضمن سلسلة. أعاد المركز الكندي للأمن السيبراني في 22 ديسمبر تأكيد إفادة المزود على مستوى المنتج. درجات الثغرات الحرجة 10 و9.2 و9.2 على الترتيب، ولا تظهر في قائمة CISA وقت الفحص.\n\nالتقنيات المتأثرة: أجهزة Trellix HX Primary وHX-DMZ حسب جدول إصدارات المزود\n\nالتسلسل الزمني:\n5 ديسمبر: تأكيد Trellix رصد الاستغلال.\n14–16 ديسمبر: نشر التنبيه وإصلاح HX-DMZ الحرج.\n16 ديسمبر: إدراج الثغرات الثلاث منفردة في القائمة الأوروبية.\n22 ديسمبر: تنبيه المركز الكندي للأمن السيبراني.\n\nإجراءات التخفيف والإجراءات الفورية:\nافصل HX-DMZ 10.0.4 أو 10.0.5 من الشبكة فوراً وطبّق Hotfix 1 وتحقق من Security Content 999.110 أو 999.210 لخدمة Managed Defense أو أحدث. تحقق من إصدارات HX Primary وحزم التحديث المطابقة لجدول المزود (999.108/999.208 أو أحدث للفروع المبينة، و999.109/999.209 أو أحدث لـ5.3.0–5.3.2). قيّد الوصول المباشر من الإنترنت والإدارة للشبكات الموثوقة. احصل على المؤشرات من Trellix وحقق في التعرض السابق؛ فحوص الجهاز المخترق قد لا تكون موثوقة، واستخدم فحص المزود أو صورة قرص غير متصلة. يؤكد المزود النتيجة النظيفة بعد إعادة التشغيل، بينما لا يتطلب الإصلاح التلقائي إعادة التشغيل. عند رصد مؤشرات نسّق الاستجابة وغيّر مفاتيح PKI وأعد نشر الوكلاء حسب إرشاد المزود.\n\nالمراجع:\nhttps://github.com/enisaeu/CNW/blob/main/eukev/eukev.json\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json",
+              "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+              "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293"
+            ],
+            "checked_at": "2026-12-24T18:58:40.053Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "post_patch": {
+            "status": "conditional",
+            "en": "The automatic hotfix does not require reboot. If conducting the vendor-directed prior-exploitation check, Trellix says a clean result can be confirmed only after reboot.",
+            "ar": "لا يتطلب الإصلاح التلقائي إعادة التشغيل. عند إجراء فحص الاستغلال السابق وفق توجيهات الشركة، تؤكد Trellix أن نتيجة الفحص النظيفة لا يتم تأكيدها إلا بعد إعادة التشغيل.",
+            "source": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+          }
         }
       ],
       "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": {
         "sources": [
+          "https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json",
           "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
         ],
-        "notes": "Vendor reports exploitation on product level in small number of customer environments; no per-CVE attribution."
+        "notes": "EU catalog lists each CVE as known exploited (report date 16 Dec, type unknown, CERT-Bulgaria). Vendor remains product-level; exact observed combination not disclosed.",
+        "reviewed_at": "2026-12-24T18:58:40.053Z"
       },
       "typical_exposure": "usually_internet_facing",
       "exposure_detail": "potentially_internet_facing",
@@ -10782,6 +10884,30 @@
           "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
         ],
         "notes": "Vendor confirms agent-facing service is typically reachable on Internet-exposed deployments; strictly isolated deployments have reduced exposure. Not a claim all appliances are public."
+      },
+      "assessment": {
+        "vendor": "Trellix",
+        "product": "Trellix HX Console",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json",
+            "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+          ],
+          "notes": "EU catalog lists each CVE as known exploited (report date 16 Dec, type unknown, CERT-Bulgaria). Vendor remains product-level; exact observed combination not disclosed.",
+          "reviewed_at": "2026-12-24T18:58:40.053Z"
+        },
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+          ],
+          "notes": "Vendor confirms agent-facing service is typically reachable on Internet-exposed deployments; strictly isolated deployments have reduced exposure. Not a claim all appliances are public."
+        },
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown"
       }
     },
     {
@@ -103372,6 +103498,438 @@
               "https://oag.ca.gov/system/files/Scripps%20-%20FINAL%20Adult%20No%20CM_.pdf"
             ],
             "checked_at": "2026-12-24T17:55:58.213Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-mhlw-rizaen-training-data-breach-2026-12-18",
+      "type": "news",
+      "title": "Japan MHLW confirms data leak affecting 992 care-work training registrants via Rizaen",
+      "product": "Rizaen external booking system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T17:59:46.746Z",
+      "updated_at": "2026-12-24T17:59:46.746Z",
+      "display_identity": {
+        "product": "Rizaen external booking system",
+        "company": {
+          "name": "Suzuyo Shinwart"
+        },
+        "affected_organizations": [
+          {
+            "name": "Japan Ministry of Health, Labour and Welfare",
+            "domain": "mhlw.go.jp"
+          },
+          {
+            "name": "Care Work Foundation"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-mhlw-rizaen-training-data-breach-2026-12-18",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Japan MHLW confirms data leak affecting 992 care-work training registrants via Rizaen",
+          "product": "Rizaen external booking system",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T17:59:46.746Z",
+          "source_date": "2026-12-18",
+          "sources": [
+            "https://www.mhlw.go.jp/stf/newpage_78151.html"
+          ],
+          "summary": "Japan's Ministry of Health, Labour and Welfare disclosed unauthorized access to the Rizaen reservation service used by its contracted Care Work Foundation for course enrolment. Names, email addresses, telephone numbers and other registration information of 992 people who registered in fiscal years 2025 and 2026 were confirmed exposed. Payment information, My Number identifiers and special-category information were not collected for this service. The supplier suspended the system after discovering unauthorized access on 14 December. The affected scope is still being investigated; no misuse or secondary harm was confirmed.",
+          "recommended_action": "Affected registrants should follow individual notification and verify unexpected messages through trusted contacts, avoiding suspicious attachments and links. Organizations using the service should confirm affected data and restoration status with their service provider. The ministry is reviewing the cause with its contractor and strengthening controls.",
+          "relevant_audience": "Training registrants, public-sector service owners and supplier security teams",
+          "display_identity": {
+            "product": "Rizaen external booking system",
+            "company": {
+              "name": "Suzuyo Shinwart"
+            },
+            "affected_organizations": [
+              {
+                "name": "Japan Ministry of Health, Labour and Welfare",
+                "domain": "mhlw.go.jp"
+              },
+              {
+                "name": "Care Work Foundation"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Rizaen reservations for care-worker employment-management training"
+          ],
+          "timeline": [
+            "14 December: supplier discovered unauthorized access; service suspended.",
+            "18 December: ministry disclosed 992 confirmed affected registrants."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Rizaen external booking system\n*Severity:* Not rated\n*Affected scope:* Rizaen reservations for care-worker employment-management training\n\n📅 *Timeline*\n14 December: supplier discovered unauthorized access; service suspended.\n18 December: ministry disclosed 992 confirmed affected registrants.\n\n🎯 *Relevant audience:* Training registrants, public-sector service owners and supplier security teams\n\n📝 *Summary*\nJapan's Ministry of Health, Labour and Welfare disclosed unauthorized access to the Rizaen reservation service used by its contracted Care Work Foundation for course enrolment. Names, email addresses, telephone numbers and other registration information of 992 people who registered in fiscal years 2025 and 2026 were confirmed exposed. Payment information, My Number identifiers and special-category information were not collected for this service. The supplier suspended the system after discovering unauthorized access on 14 December. The affected scope is still being investigated; no misuse or secondary harm was confirmed.\n\n✅ *Required action*\nAffected registrants should follow individual notification and verify unexpected messages through trusted contacts, avoiding suspicious attachments and links. Organizations using the service should confirm affected data and restoration status with their service provider. The ministry is reviewing the cause with its contractor and strengthening controls.\n\n🔗 *Sources*\nhttps://www.mhlw.go.jp/stf/newpage_78151.html",
+            "website": "Title: Japan MHLW confirms data leak affecting 992 care-work training registrants via Rizaen\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Japan's Ministry of Health, Labour and Welfare disclosed unauthorized access to the Rizaen reservation service used by its contracted Care Work Foundation for course enrolment. Names, email addresses, telephone numbers and other registration information of 992 people who registered in fiscal years 2025 and 2026 were confirmed exposed. Payment information, My Number identifiers and special-category information were not collected for this service. The supplier suspended the system after discovering unauthorized access on 14 December. The affected scope is still being investigated; no misuse or secondary harm was confirmed.\n\nAffected Technologies: Rizaen reservations for care-worker employment-management training\n\nTimeline:\n14 December: supplier discovered unauthorized access; service suspended.\n18 December: ministry disclosed 992 confirmed affected registrants.\n\nMitigation and Immediate Actions:\nAffected registrants should follow individual notification and verify unexpected messages through trusted contacts, avoiding suspicious attachments and links. Organizations using the service should confirm affected data and restoration status with their service provider. The ministry is reviewing the cause with its contractor and strengthening controls.\n\nReferences:\nhttps://www.mhlw.go.jp/stf/newpage_78151.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "وزارة الصحة والعمل اليابانية تؤكد تسرب بيانات 992 مسجلاً عبر نظام Rizaen",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Rizaen external booking system",
+              "summary": "أعلنت وزارة الصحة والعمل والرعاية الاجتماعية اليابانية وصولاً غير مصرح به إلى نظام الحجز Rizaen المستخدم لدى مؤسسة رعاية العاملين المتعاقدة معها لتسجيل الدورات. تأكد كشف أسماء وعناوين بريد وأرقام هواتف ومعلومات تسجيل أخرى تخص 992 شخصاً سجلوا في السنتين الماليتين 2025 و2026. لم تُجمع معلومات الدفع أو أرقام My Number أو المعلومات الشخصية ذات الحساسية الخاصة في هذه الخدمة. أوقف المورد النظام عقب اكتشاف الوصول في 14 ديسمبر. لا يزال تحديد النطاق جارياً ولم يتأكد سوء الاستخدام أو وقوع أضرار لاحقة.",
+              "recommended_action": "على المسجلين المتأثرين اتباع الإشعارات الفردية والتحقق من الرسائل غير المتوقعة عبر جهات موثوقة وتجنب الروابط والمرفقات المشبوهة. على الجهات المستخدمة للخدمة التحقق من البيانات المتأثرة وحالة الاستعادة لدى المزود. تراجع الوزارة السبب مع المتعاقد وتعزز الضوابط.",
+              "relevant_audience": "المسجلون في الدورات ومالكو الخدمات الحكومية وفرق أمن الموردين",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Rizaen external booking system\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* نظام Rizaen لحجوزات دورات إدارة توظيف العاملين في الرعاية\n\n📅 *التسلسل الزمني*\n14 ديسمبر: اكتشاف الوصول غير المصرح به وتعليق الخدمة.\n18 ديسمبر: إعلان الوزارة تأثر 992 مسجلاً.\n\n🎯 *الجمهور المعني:* المسجلون في الدورات ومالكو الخدمات الحكومية وفرق أمن الموردين\n\n📝 *الملخص*\nأعلنت وزارة الصحة والعمل والرعاية الاجتماعية اليابانية وصولاً غير مصرح به إلى نظام الحجز Rizaen المستخدم لدى مؤسسة رعاية العاملين المتعاقدة معها لتسجيل الدورات. تأكد كشف أسماء وعناوين بريد وأرقام هواتف ومعلومات تسجيل أخرى تخص 992 شخصاً سجلوا في السنتين الماليتين 2025 و2026. لم تُجمع معلومات الدفع أو أرقام My Number أو المعلومات الشخصية ذات الحساسية الخاصة في هذه الخدمة. أوقف المورد النظام عقب اكتشاف الوصول في 14 ديسمبر. لا يزال تحديد النطاق جارياً ولم يتأكد سوء الاستخدام أو وقوع أضرار لاحقة.\n\n✅ *الإجراء المطلوب*\nعلى المسجلين المتأثرين اتباع الإشعارات الفردية والتحقق من الرسائل غير المتوقعة عبر جهات موثوقة وتجنب الروابط والمرفقات المشبوهة. على الجهات المستخدمة للخدمة التحقق من البيانات المتأثرة وحالة الاستعادة لدى المزود. تراجع الوزارة السبب مع المتعاقد وتعزز الضوابط.\n\n🔗 *المصادر*\nhttps://www.mhlw.go.jp/stf/newpage_78151.html",
+                "website": "العنوان: وزارة الصحة والعمل اليابانية تؤكد تسرب بيانات 992 مسجلاً عبر نظام Rizaen\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: Not applicable\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: Not applicable\n\nنظرة عامة: أعلنت وزارة الصحة والعمل والرعاية الاجتماعية اليابانية وصولاً غير مصرح به إلى نظام الحجز Rizaen المستخدم لدى مؤسسة رعاية العاملين المتعاقدة معها لتسجيل الدورات. تأكد كشف أسماء وعناوين بريد وأرقام هواتف ومعلومات تسجيل أخرى تخص 992 شخصاً سجلوا في السنتين الماليتين 2025 و2026. لم تُجمع معلومات الدفع أو أرقام My Number أو المعلومات الشخصية ذات الحساسية الخاصة في هذه الخدمة. أوقف المورد النظام عقب اكتشاف الوصول في 14 ديسمبر. لا يزال تحديد النطاق جارياً ولم يتأكد سوء الاستخدام أو وقوع أضرار لاحقة.\n\nالتقنيات المتأثرة: نظام Rizaen لحجوزات دورات إدارة توظيف العاملين في الرعاية\n\nالتسلسل الزمني:\n14 ديسمبر: اكتشاف الوصول غير المصرح به وتعليق الخدمة.\n18 ديسمبر: إعلان الوزارة تأثر 992 مسجلاً.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المسجلين المتأثرين اتباع الإشعارات الفردية والتحقق من الرسائل غير المتوقعة عبر جهات موثوقة وتجنب الروابط والمرفقات المشبوهة. على الجهات المستخدمة للخدمة التحقق من البيانات المتأثرة وحالة الاستعادة لدى المزود. تراجع الوزارة السبب مع المتعاقد وتعزز الضوابط.\n\nالمراجع:\nhttps://www.mhlw.go.jp/stf/newpage_78151.html"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.mhlw.go.jp/stf/newpage_78151.html"
+            ],
+            "checked_at": "2026-12-24T18:58:40.053Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-nhg-health-crm-breach-2026-12-24",
+      "type": "news",
+      "title": "Singapore NHG Health confirms unauthorized access to data of approximately 1.1 million people",
+      "product": "NHG Health CRM",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T18:58:40.053Z",
+      "updated_at": "2026-12-24T18:58:40.053Z",
+      "display_identity": {
+        "product": "NHG Health CRM",
+        "affected_organizations": [
+          {
+            "name": "NHG Health",
+            "domain": "nhghealth.com.sg"
+          },
+          {
+            "name": "Synapxe"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-nhg-health-crm-breach-2026-12-24",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Singapore NHG Health confirms unauthorized access to data of approximately 1.1 million people",
+          "product": "NHG Health CRM",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T18:58:40.053Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem"
+          ],
+          "summary": "NHG Health and Synapxe report that unauthorized access to the externally hosted customer relationship management system affected personal information relating to approximately 1.1 million individuals. Preliminary findings identify three occasions in August and September involving a suspected weakness in a vendor survey application and misuse of a session key. The incident was discovered on 22 December. Accessed information includes names, contact details, national registration identity card numbers, ages and administrative codes for chronic diseases. Medical records, card and banking information are held separately and were not accessed. The precise cause, actor and extent of any downloading or exfiltration remain unconfirmed.",
+          "recommended_action": "Affected individuals should be vigilant for impersonation and phishing, verify unexpected messages through the organization's official contacts and never share credentials or verification codes. NHG Health and Synapxe disabled the affected account and took the survey service offline; they are reviewing logs, investigating the cause and strengthening internet-facing safeguards. Ensure any affected session keys and related credentials are invalidated through the incident response process.",
+          "relevant_audience": "NHG Health residents and patients, healthcare security teams and vendor service owners",
+          "display_identity": {
+            "product": "NHG Health CRM",
+            "affected_organizations": [
+              {
+                "name": "NHG Health",
+                "domain": "nhghealth.com.sg"
+              },
+              {
+                "name": "Synapxe"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "NHG Health externally hosted CRM and customer survey service; critical healthcare systems and medical records are separate"
+          ],
+          "timeline": [
+            "August–September: three unauthorized access occasions, preliminary.",
+            "22 December: unusual access identified during security checks.",
+            "24 December: joint disclosure, approximately 1.1 million individuals' information accessed."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* NHG Health CRM\n*Severity:* Not rated\n*Affected scope:* NHG Health externally hosted CRM and customer survey service; critical healthcare systems and medical records are separate\n\n📅 *Timeline*\nAugust–September: three unauthorized access occasions, preliminary.\n22 December: unusual access identified during security checks.\n24 December: joint disclosure, approximately 1.1 million individuals' information accessed.\n\n🎯 *Relevant audience:* NHG Health residents and patients, healthcare security teams and vendor service owners\n\n📝 *Summary*\nNHG Health and Synapxe report that unauthorized access to the externally hosted customer relationship management system affected personal information relating to approximately 1.1 million individuals. Preliminary findings identify three occasions in August and September involving a suspected weakness in a vendor survey application and misuse of a session key. The incident was discovered on 22 December. Accessed information includes names, contact details, national registration identity card numbers, ages and administrative codes for chronic diseases. Medical records, card and banking information are held separately and were not accessed. The precise cause, actor and extent of any downloading or exfiltration remain unconfirmed.\n\n✅ *Required action*\nAffected individuals should be vigilant for impersonation and phishing, verify unexpected messages through the organization's official contacts and never share credentials or verification codes. NHG Health and Synapxe disabled the affected account and took the survey service offline; they are reviewing logs, investigating the cause and strengthening internet-facing safeguards. Ensure any affected session keys and related credentials are invalidated through the incident response process.\n\n🔗 *Sources*\nhttps://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem",
+            "website": "Title: Singapore NHG Health confirms unauthorized access to data of approximately 1.1 million people\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: NHG Health and Synapxe report that unauthorized access to the externally hosted customer relationship management system affected personal information relating to approximately 1.1 million individuals. Preliminary findings identify three occasions in August and September involving a suspected weakness in a vendor survey application and misuse of a session key. The incident was discovered on 22 December. Accessed information includes names, contact details, national registration identity card numbers, ages and administrative codes for chronic diseases. Medical records, card and banking information are held separately and were not accessed. The precise cause, actor and extent of any downloading or exfiltration remain unconfirmed.\n\nAffected Technologies: NHG Health externally hosted CRM and customer survey service; critical healthcare systems and medical records are separate\n\nTimeline:\nAugust–September: three unauthorized access occasions, preliminary.\n22 December: unusual access identified during security checks.\n24 December: joint disclosure, approximately 1.1 million individuals' information accessed.\n\nMitigation and Immediate Actions:\nAffected individuals should be vigilant for impersonation and phishing, verify unexpected messages through the organization's official contacts and never share credentials or verification codes. NHG Health and Synapxe disabled the affected account and took the survey service offline; they are reviewing logs, investigating the cause and strengthening internet-facing safeguards. Ensure any affected session keys and related credentials are invalidated through the incident response process.\n\nReferences:\nhttps://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem"
+          },
+          "translations": {
+            "ar": {
+              "title": "NHG Health في سنغافورة تؤكد وصولاً غير مصرح به إلى بيانات نحو 1.1 مليون شخص",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "NHG Health CRM",
+              "summary": "أفادت NHG Health وSynapxe بأن وصولاً غير مصرح به إلى نظام إدارة علاقات العملاء المستضاف خارجياً طال معلومات شخصية لنحو 1.1 مليون فرد. تشير النتائج الأولية إلى ثلاث مناسبات في أغسطس وسبتمبر مرتبطة بضعف محتمل في تطبيق استطلاعات تابع لمورد وإساءة استخدام مفتاح جلسة. اكتُشف الحادث في 22 ديسمبر. تشمل المعلومات الأسماء وبيانات الاتصال وأرقام الهوية الوطنية والأعمار والرموز الإدارية للأمراض المزمنة. السجلات الطبية وبيانات البطاقات والمصارف منفصلة ولم يتم الوصول إليها. لا يزال السبب الدقيق وهوية المهاجم ومدى التنزيل أو الاستخراج الفعلي غير مؤكد.",
+              "recommended_action": "على المتأثرين الحذر من الانتحال والتصيد والتحقق من الرسائل غير المتوقعة عبر قنوات المؤسسة الرسمية وعدم مشاركة بيانات الاعتماد أو رموز التحقق. عطلت المؤسستان الحساب المتأثر وأوقفتا خدمة الاستطلاع وتراجعان السجلات والسبب وتعززان حماية الأنظمة المكشوفة للإنترنت. يجب التأكد من إبطال مفاتيح الجلسات المتأثرة وبيانات الاعتماد ذات الصلة ضمن الاستجابة للحادث.",
+              "relevant_audience": "المقيمون والمرضى لدى NHG Health وفرق أمن الرعاية الصحية ومالكو خدمات الموردين",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* NHG Health CRM\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* نظام CRM الخارجي وخدمة استطلاعات العملاء؛ الأنظمة الصحية الحرجة والسجلات الطبية منفصلة\n\n📅 *التسلسل الزمني*\nأغسطس–سبتمبر: ثلاث مناسبات وصول غير مصرح به وفق النتائج الأولية.\n22 ديسمبر: رصد وصول غير معتاد خلال الفحوص الأمنية.\n24 ديسمبر: الإفصاح المشترك عن الوصول إلى معلومات نحو 1.1 مليون فرد.\n\n🎯 *الجمهور المعني:* المقيمون والمرضى لدى NHG Health وفرق أمن الرعاية الصحية ومالكو خدمات الموردين\n\n📝 *الملخص*\nأفادت NHG Health وSynapxe بأن وصولاً غير مصرح به إلى نظام إدارة علاقات العملاء المستضاف خارجياً طال معلومات شخصية لنحو 1.1 مليون فرد. تشير النتائج الأولية إلى ثلاث مناسبات في أغسطس وسبتمبر مرتبطة بضعف محتمل في تطبيق استطلاعات تابع لمورد وإساءة استخدام مفتاح جلسة. اكتُشف الحادث في 22 ديسمبر. تشمل المعلومات الأسماء وبيانات الاتصال وأرقام الهوية الوطنية والأعمار والرموز الإدارية للأمراض المزمنة. السجلات الطبية وبيانات البطاقات والمصارف منفصلة ولم يتم الوصول إليها. لا يزال السبب الدقيق وهوية المهاجم ومدى التنزيل أو الاستخراج الفعلي غير مؤكد.\n\n✅ *الإجراء المطلوب*\nعلى المتأثرين الحذر من الانتحال والتصيد والتحقق من الرسائل غير المتوقعة عبر قنوات المؤسسة الرسمية وعدم مشاركة بيانات الاعتماد أو رموز التحقق. عطلت المؤسستان الحساب المتأثر وأوقفتا خدمة الاستطلاع وتراجعان السجلات والسبب وتعززان حماية الأنظمة المكشوفة للإنترنت. يجب التأكد من إبطال مفاتيح الجلسات المتأثرة وبيانات الاعتماد ذات الصلة ضمن الاستجابة للحادث.\n\n🔗 *المصادر*\nhttps://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem",
+                "website": "العنوان: NHG Health في سنغافورة تؤكد وصولاً غير مصرح به إلى بيانات نحو 1.1 مليون شخص\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: Not applicable\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: Not applicable\n\nنظرة عامة: أفادت NHG Health وSynapxe بأن وصولاً غير مصرح به إلى نظام إدارة علاقات العملاء المستضاف خارجياً طال معلومات شخصية لنحو 1.1 مليون فرد. تشير النتائج الأولية إلى ثلاث مناسبات في أغسطس وسبتمبر مرتبطة بضعف محتمل في تطبيق استطلاعات تابع لمورد وإساءة استخدام مفتاح جلسة. اكتُشف الحادث في 22 ديسمبر. تشمل المعلومات الأسماء وبيانات الاتصال وأرقام الهوية الوطنية والأعمار والرموز الإدارية للأمراض المزمنة. السجلات الطبية وبيانات البطاقات والمصارف منفصلة ولم يتم الوصول إليها. لا يزال السبب الدقيق وهوية المهاجم ومدى التنزيل أو الاستخراج الفعلي غير مؤكد.\n\nالتقنيات المتأثرة: نظام CRM الخارجي وخدمة استطلاعات العملاء؛ الأنظمة الصحية الحرجة والسجلات الطبية منفصلة\n\nالتسلسل الزمني:\nأغسطس–سبتمبر: ثلاث مناسبات وصول غير مصرح به وفق النتائج الأولية.\n22 ديسمبر: رصد وصول غير معتاد خلال الفحوص الأمنية.\n24 ديسمبر: الإفصاح المشترك عن الوصول إلى معلومات نحو 1.1 مليون فرد.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المتأثرين الحذر من الانتحال والتصيد والتحقق من الرسائل غير المتوقعة عبر قنوات المؤسسة الرسمية وعدم مشاركة بيانات الاعتماد أو رموز التحقق. عطلت المؤسستان الحساب المتأثر وأوقفتا خدمة الاستطلاع وتراجعان السجلات والسبب وتعززان حماية الأنظمة المكشوفة للإنترنت. يجب التأكد من إبطال مفاتيح الجلسات المتأثرة وبيانات الاعتماد ذات الصلة ضمن الاستجابة للحادث.\n\nالمراجع:\nhttps://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem"
+            ],
+            "checked_at": "2026-12-24T18:58:40.053Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-basware-ramirent-invoice-platform-2026-12-22",
+      "type": "news",
+      "title": "Ramirent confirms limited business-data impact from Basware invoice-platform incident",
+      "product": "Basware invoice processing platform",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T18:58:40.053Z",
+      "updated_at": "2026-12-24T18:58:40.053Z",
+      "display_identity": {
+        "product": "Basware invoice processing platform",
+        "company": {
+          "name": "Basware",
+          "domain": "basware.com"
+        },
+        "affected_organizations": [
+          {
+            "name": "Ramirent",
+            "domain": "ramirent.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-basware-ramirent-invoice-platform-2026-12-24",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Ramirent confirms limited business-data impact from Basware invoice-platform incident",
+          "product": "Basware invoice processing platform",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T18:58:40.053Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/"
+          ],
+          "summary": "Ramirent disclosed on 22 December that its invoice-processing supplier Basware reported unauthorized access to customer data on 21 December. The affected systems were unavailable, with possible invoice and payment delays. Ramirent initially listed supplier, invoice and user-account information as potentially affected. In a 24 December update, Ramirent says Basware confirmed only a very limited amount of Ramirent-related business data was affected, with no identified changes or indication of misuse. Vendor master data was not stored on the attacked servers. The exact data categories, affected-customer count, attack mechanism and restoration status are not established.",
+          "recommended_action": "Organizations using Basware should verify their own exposure and service availability through trusted supplier contacts. Ramirent advises independently confirming requests to change payment details before paying and treating unexpected or urgent payment messages cautiously. Continue established payment verification controls and track supplier notices; no immediate action is required for Ramirent's customers in its 24 December update.",
+          "relevant_audience": "Finance, procurement and security teams using Basware invoice processing; Ramirent customers and suppliers",
+          "display_identity": {
+            "product": "Basware invoice processing platform",
+            "company": {
+              "name": "Basware",
+              "domain": "basware.com"
+            },
+            "affected_organizations": [
+              {
+                "name": "Ramirent",
+                "domain": "ramirent.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Third-party Basware invoice-processing services used by Ramirent Group companies"
+          ],
+          "timeline": [
+            "21 December: Basware notified Ramirent of unauthorized access.",
+            "22 December: Ramirent disclosed disruption and possible affected data.",
+            "24 December: confirmed limited Ramirent business-information impact; no misuse indicated."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Basware invoice processing platform\n*Severity:* Not rated\n*Affected scope:* Third-party Basware invoice-processing services used by Ramirent Group companies\n\n📅 *Timeline*\n21 December: Basware notified Ramirent of unauthorized access.\n22 December: Ramirent disclosed disruption and possible affected data.\n24 December: confirmed limited Ramirent business-information impact; no misuse indicated.\n\n🎯 *Relevant audience:* Finance, procurement and security teams using Basware invoice processing; Ramirent customers and suppliers\n\n📝 *Summary*\nRamirent disclosed on 22 December that its invoice-processing supplier Basware reported unauthorized access to customer data on 21 December. The affected systems were unavailable, with possible invoice and payment delays. Ramirent initially listed supplier, invoice and user-account information as potentially affected. In a 24 December update, Ramirent says Basware confirmed only a very limited amount of Ramirent-related business data was affected, with no identified changes or indication of misuse. Vendor master data was not stored on the attacked servers. The exact data categories, affected-customer count, attack mechanism and restoration status are not established.\n\n✅ *Required action*\nOrganizations using Basware should verify their own exposure and service availability through trusted supplier contacts. Ramirent advises independently confirming requests to change payment details before paying and treating unexpected or urgent payment messages cautiously. Continue established payment verification controls and track supplier notices; no immediate action is required for Ramirent's customers in its 24 December update.\n\n🔗 *Sources*\nhttps://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/",
+            "website": "Title: Ramirent confirms limited business-data impact from Basware invoice-platform incident\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Ramirent disclosed on 22 December that its invoice-processing supplier Basware reported unauthorized access to customer data on 21 December. The affected systems were unavailable, with possible invoice and payment delays. Ramirent initially listed supplier, invoice and user-account information as potentially affected. In a 24 December update, Ramirent says Basware confirmed only a very limited amount of Ramirent-related business data was affected, with no identified changes or indication of misuse. Vendor master data was not stored on the attacked servers. The exact data categories, affected-customer count, attack mechanism and restoration status are not established.\n\nAffected Technologies: Third-party Basware invoice-processing services used by Ramirent Group companies\n\nTimeline:\n21 December: Basware notified Ramirent of unauthorized access.\n22 December: Ramirent disclosed disruption and possible affected data.\n24 December: confirmed limited Ramirent business-information impact; no misuse indicated.\n\nMitigation and Immediate Actions:\nOrganizations using Basware should verify their own exposure and service availability through trusted supplier contacts. Ramirent advises independently confirming requests to change payment details before paying and treating unexpected or urgent payment messages cautiously. Continue established payment verification controls and track supplier notices; no immediate action is required for Ramirent's customers in its 24 December update.\n\nReferences:\nhttps://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Ramirent تؤكد محدودية تأثر بيانات أعمالها بحادث منصة الفواتير Basware",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Basware invoice processing platform",
+              "summary": "كشفت Ramirent في 22 ديسمبر أن مورد معالجة الفواتير Basware أبلغها في 21 ديسمبر بوصول غير مصرح به إلى بيانات العملاء. تعطلت الأنظمة المتأثرة مع احتمال تأخر الفواتير والمدفوعات. ذكرت Ramirent أولاً احتمال تأثر بيانات الموردين والفواتير وحسابات المستخدمين. وفي تحديث 24 ديسمبر أفادت بأن Basware أكدت تأثر كمية محدودة جداً من بيانات أعمال Ramirent دون تغيرات مرصودة أو مؤشرات إساءة استخدام. لم تكن بيانات الموردين الرئيسية مخزنة في الخوادم المتأثرة. لم يتحدد نوع البيانات الفعلي أو عدد العملاء المتأثرين أو آلية الهجوم أو حالة الاستعادة.",
+              "recommended_action": "على الجهات المستخدمة لـBasware التحقق من نطاق تأثرها وتوفر الخدمة عبر قنوات موثوقة. توصي Ramirent بالتحقق من طلبات تغيير بيانات الدفع من خلال جهة موثوقة قبل الدفع والحذر من الطلبات المفاجئة أو العاجلة. استمر في ضوابط التحقق من المدفوعات ومتابعة إشعارات المورد؛ لا يتطلب تحديث 24 ديسمبر إجراءً فورياً من عملاء Ramirent.",
+              "relevant_audience": "فرق المالية والمشتريات والأمن المستخدمة لخدمات Basware وعملاء وموردو Ramirent",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Basware invoice processing platform\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* خدمات معالجة الفواتير الخارجية Basware المستخدمة لدى مجموعة Ramirent\n\n📅 *التسلسل الزمني*\n21 ديسمبر: إخطار Ramirent بالوصول غير المصرح به.\n22 ديسمبر: الإفصاح عن تعطل الخدمة واحتمال تأثر البيانات.\n24 ديسمبر: تأكيد تأثير محدود في بيانات أعمال Ramirent دون مؤشر إساءة استخدام.\n\n🎯 *الجمهور المعني:* فرق المالية والمشتريات والأمن المستخدمة لخدمات Basware وعملاء وموردو Ramirent\n\n📝 *الملخص*\nكشفت Ramirent في 22 ديسمبر أن مورد معالجة الفواتير Basware أبلغها في 21 ديسمبر بوصول غير مصرح به إلى بيانات العملاء. تعطلت الأنظمة المتأثرة مع احتمال تأخر الفواتير والمدفوعات. ذكرت Ramirent أولاً احتمال تأثر بيانات الموردين والفواتير وحسابات المستخدمين. وفي تحديث 24 ديسمبر أفادت بأن Basware أكدت تأثر كمية محدودة جداً من بيانات أعمال Ramirent دون تغيرات مرصودة أو مؤشرات إساءة استخدام. لم تكن بيانات الموردين الرئيسية مخزنة في الخوادم المتأثرة. لم يتحدد نوع البيانات الفعلي أو عدد العملاء المتأثرين أو آلية الهجوم أو حالة الاستعادة.\n\n✅ *الإجراء المطلوب*\nعلى الجهات المستخدمة لـBasware التحقق من نطاق تأثرها وتوفر الخدمة عبر قنوات موثوقة. توصي Ramirent بالتحقق من طلبات تغيير بيانات الدفع من خلال جهة موثوقة قبل الدفع والحذر من الطلبات المفاجئة أو العاجلة. استمر في ضوابط التحقق من المدفوعات ومتابعة إشعارات المورد؛ لا يتطلب تحديث 24 ديسمبر إجراءً فورياً من عملاء Ramirent.\n\n🔗 *المصادر*\nhttps://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/",
+                "website": "العنوان: Ramirent تؤكد محدودية تأثر بيانات أعمالها بحادث منصة الفواتير Basware\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: Not applicable\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: Not applicable\n\nنظرة عامة: كشفت Ramirent في 22 ديسمبر أن مورد معالجة الفواتير Basware أبلغها في 21 ديسمبر بوصول غير مصرح به إلى بيانات العملاء. تعطلت الأنظمة المتأثرة مع احتمال تأخر الفواتير والمدفوعات. ذكرت Ramirent أولاً احتمال تأثر بيانات الموردين والفواتير وحسابات المستخدمين. وفي تحديث 24 ديسمبر أفادت بأن Basware أكدت تأثر كمية محدودة جداً من بيانات أعمال Ramirent دون تغيرات مرصودة أو مؤشرات إساءة استخدام. لم تكن بيانات الموردين الرئيسية مخزنة في الخوادم المتأثرة. لم يتحدد نوع البيانات الفعلي أو عدد العملاء المتأثرين أو آلية الهجوم أو حالة الاستعادة.\n\nالتقنيات المتأثرة: خدمات معالجة الفواتير الخارجية Basware المستخدمة لدى مجموعة Ramirent\n\nالتسلسل الزمني:\n21 ديسمبر: إخطار Ramirent بالوصول غير المصرح به.\n22 ديسمبر: الإفصاح عن تعطل الخدمة واحتمال تأثر البيانات.\n24 ديسمبر: تأكيد تأثير محدود في بيانات أعمال Ramirent دون مؤشر إساءة استخدام.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الجهات المستخدمة لـBasware التحقق من نطاق تأثرها وتوفر الخدمة عبر قنوات موثوقة. توصي Ramirent بالتحقق من طلبات تغيير بيانات الدفع من خلال جهة موثوقة قبل الدفع والحذر من الطلبات المفاجئة أو العاجلة. استمر في ضوابط التحقق من المدفوعات ومتابعة إشعارات المورد؛ لا يتطلب تحديث 24 ديسمبر إجراءً فورياً من عملاء Ramirent.\n\nالمراجع:\nhttps://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/"
+            ],
+            "checked_at": "2026-12-24T18:58:40.053Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-ibm-verify-access-critical-2026-12-21",
+      "type": "vulnerability",
+      "title": "IBM fixes six critical first-party Verify Access and Verify Identity Access vulnerabilities",
+      "product": "IBM Security Verify Access and IBM Verify Identity Access",
+      "cves": [
+        "CVE-2026-17205",
+        "CVE-2026-125351",
+        "CVE-2026-16820",
+        "CVE-2026-13261",
+        "CVE-2026-19495",
+        "CVE-2026-16995"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-24T18:58:40.053Z",
+      "updated_at": "2026-12-24T18:58:40.053Z",
+      "display_identity": {
+        "product": "IBM Security Verify Access and IBM Verify Identity Access",
+        "company": {
+          "name": "IBM",
+          "domain": "ibm.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "IBM",
+      "exploitability_status": "unknown",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "IBM",
+        "product": "IBM Security Verify Access and IBM Verify Identity Access",
+        "exploitability_status": "unknown",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.ibm.com/support/pages/node/7301977",
+            "https://www.cve.org/CVERecord?id=CVE-2026-125351"
+          ],
+          "notes": "Current CNA SSVC assessments none; no independent confirmation of exploitation.",
+          "reviewed_at": "2026-12-24T18:58:40.053Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://docs.verify.ibm.com/ibm-security-verify-access/docs/deployment-isva_configuration"
+          ],
+          "notes": "Web Reverse Proxy acts as authentication point of contact, but exact affected externally reachable components for these CVEs are not established.",
+          "reviewed_at": "2026-12-24T18:58:40.053Z"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-ibm-verify-access-critical-2026-12-21",
+          "type": "Vulnerability Alert",
+          "title": "IBM fixes six critical first-party Verify Access and Verify Identity Access vulnerabilities",
+          "product": "IBM Security Verify Access and IBM Verify Identity Access",
+          "severity": "Critical",
+          "cvss": 9.8,
+          "cves": [
+            "CVE-2026-17205",
+            "CVE-2026-125351",
+            "CVE-2026-16820",
+            "CVE-2026-13261",
+            "CVE-2026-19495",
+            "CVE-2026-16995"
+          ],
+          "reported_at": "2026-12-24T18:58:40.053Z",
+          "source_date": "2026-12-21",
+          "sources": [
+            "https://www.ibm.com/support/pages/node/7301977",
+            "https://www.ibm.com/support/pages/node/7301976",
+            "https://csirt.regione.toscana.it/risolte-vulnerabilita-in-prodotti-ibm-al03-261224-csirt-ita/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-125351",
+            "https://docs.verify.ibm.com/ibm-security-verify-access/docs/deployment-isva_configuration"
+          ],
+          "summary": "IBM's security bulletins address critical flaws in its enterprise authentication and access-control products. Six directly relevant IBM product CVEs rated critical are CVE-2026-17205 (9.8, authentication bypass), CVE-2026-125351 (9.8, unauthorized command execution), CVE-2026-16820 (9.1, impersonation), CVE-2026-13261 (9.1, weaker cryptographic validation in certain configurations), CVE-2026-19495 (9.1, security token forgery) and CVE-2026-16995 (9.0, code execution). The Italian CSIRT's 24 December advisory covers additional vulnerabilities and third-party components. No confirmed exploitation or public exploit was established; CNA records show SSVC exploitation none. IBM lists no workaround.",
+          "recommended_action": "Update Security Verify Access to 10.0.9.5 or Verify Identity Access to 11.0.4; use the applicable IBM appliance or container distribution and review the release notes. Check authentication and session management after the upgrade. Restrict unnecessary external and administration access to trusted networks while arranging the upgrade; this is general risk reduction, not a vendor-authorized workaround. Review authentication logs and unusual session activity if exposure is suspected, preserve evidence and coordinate session revocation or credential rotation with incident response.",
+          "relevant_audience": "Enterprise IAM administrators, application security and incident response teams",
+          "display_identity": {
+            "product": "IBM Security Verify Access and IBM Verify Identity Access",
+            "company": {
+              "name": "IBM",
+              "domain": "ibm.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "IBM Security Verify Access 10.0 through 10.0.9.4 IF1",
+            "IBM Verify Identity Access 11.0 through 11.0.3.2 IF1"
+          ],
+          "timeline": [
+            "21 December: IBM security bulletin modified.",
+            "23 December: IBM CNA records published for critical product CVEs.",
+            "24 December: Italian CSIRT advises upgrading both product branches."
+          ],
+          "assessment": {
+            "vendor": "IBM",
+            "product": "IBM Security Verify Access and IBM Verify Identity Access",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.ibm.com/support/pages/node/7301977",
+                "https://www.cve.org/CVERecord?id=CVE-2026-125351"
+              ],
+              "notes": "Current CNA SSVC assessments none; no independent confirmation of exploitation.",
+              "reviewed_at": "2026-12-24T18:58:40.053Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://docs.verify.ibm.com/ibm-security-verify-access/docs/deployment-isva_configuration"
+              ],
+              "notes": "Web Reverse Proxy acts as authentication point of contact, but exact affected externally reachable components for these CVEs are not established.",
+              "reviewed_at": "2026-12-24T18:58:40.053Z"
+            }
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* IBM Security Verify Access and IBM Verify Identity Access\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-17205, CVE-2026-125351, CVE-2026-16820, CVE-2026-13261, CVE-2026-19495, CVE-2026-16995\n*Affected scope:* IBM Security Verify Access 10.0 through 10.0.9.4 IF1; IBM Verify Identity Access 11.0 through 11.0.3.2 IF1\n\n📅 *Timeline*\n21 December: IBM security bulletin modified.\n23 December: IBM CNA records published for critical product CVEs.\n24 December: Italian CSIRT advises upgrading both product branches.\n\n🎯 *Relevant audience:* Enterprise IAM administrators, application security and incident response teams\n\n📝 *Summary*\nIBM's security bulletins address critical flaws in its enterprise authentication and access-control products. Six directly relevant IBM product CVEs rated critical are CVE-2026-17205 (9.8, authentication bypass), CVE-2026-125351 (9.8, unauthorized command execution), CVE-2026-16820 (9.1, impersonation), CVE-2026-13261 (9.1, weaker cryptographic validation in certain configurations), CVE-2026-19495 (9.1, security token forgery) and CVE-2026-16995 (9.0, code execution). The Italian CSIRT's 24 December advisory covers additional vulnerabilities and third-party components. No confirmed exploitation or public exploit was established; CNA records show SSVC exploitation none. IBM lists no workaround.\n\n✅ *Required action*\nUpdate Security Verify Access to 10.0.9.5 or Verify Identity Access to 11.0.4; use the applicable IBM appliance or container distribution and review the release notes. Check authentication and session management after the upgrade. Restrict unnecessary external and administration access to trusted networks while arranging the upgrade; this is general risk reduction, not a vendor-authorized workaround. Review authentication logs and unusual session activity if exposure is suspected, preserve evidence and coordinate session revocation or credential rotation with incident response.\n\n🔗 *Sources*\nhttps://www.ibm.com/support/pages/node/7301977\nhttps://www.ibm.com/support/pages/node/7301976\nhttps://csirt.regione.toscana.it/risolte-vulnerabilita-in-prodotti-ibm-al03-261224-csirt-ita/\nhttps://www.cve.org/CVERecord?id=CVE-2026-125351\nhttps://docs.verify.ibm.com/ibm-security-verify-access/docs/deployment-isva_configuration",
+            "website": "Title: IBM fixes six critical first-party Verify Access and Verify Identity Access vulnerabilities\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-17205, CVE-2026-125351, CVE-2026-16820, CVE-2026-13261, CVE-2026-19495, CVE-2026-16995\n\nOverview: IBM's security bulletins address critical flaws in its enterprise authentication and access-control products. Six directly relevant IBM product CVEs rated critical are CVE-2026-17205 (9.8, authentication bypass), CVE-2026-125351 (9.8, unauthorized command execution), CVE-2026-16820 (9.1, impersonation), CVE-2026-13261 (9.1, weaker cryptographic validation in certain configurations), CVE-2026-19495 (9.1, security token forgery) and CVE-2026-16995 (9.0, code execution). The Italian CSIRT's 24 December advisory covers additional vulnerabilities and third-party components. No confirmed exploitation or public exploit was established; CNA records show SSVC exploitation none. IBM lists no workaround.\n\nAffected Technologies: IBM Security Verify Access 10.0 through 10.0.9.4 IF1; IBM Verify Identity Access 11.0 through 11.0.3.2 IF1\n\nTimeline:\n21 December: IBM security bulletin modified.\n23 December: IBM CNA records published for critical product CVEs.\n24 December: Italian CSIRT advises upgrading both product branches.\n\nMitigation and Immediate Actions:\nUpdate Security Verify Access to 10.0.9.5 or Verify Identity Access to 11.0.4; use the applicable IBM appliance or container distribution and review the release notes. Check authentication and session management after the upgrade. Restrict unnecessary external and administration access to trusted networks while arranging the upgrade; this is general risk reduction, not a vendor-authorized workaround. Review authentication logs and unusual session activity if exposure is suspected, preserve evidence and coordinate session revocation or credential rotation with incident response.\n\nReferences:\nhttps://www.ibm.com/support/pages/node/7301977\nhttps://www.ibm.com/support/pages/node/7301976\nhttps://csirt.regione.toscana.it/risolte-vulnerabilita-in-prodotti-ibm-al03-261224-csirt-ita/\nhttps://www.cve.org/CVERecord?id=CVE-2026-125351\nhttps://docs.verify.ibm.com/ibm-security-verify-access/docs/deployment-isva_configuration"
+          },
+          "translations": {
+            "ar": {
+              "title": "IBM تصلح ست ثغرات حرجة مباشرة في Verify Access وVerify Identity Access",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "IBM Security Verify Access and IBM Verify Identity Access",
+              "summary": "تعالج نشرات IBM ثغرات حرجة في منتجات المصادقة والتحكم في الوصول للمؤسسات. تشمل ست ثغرات مباشرة مصنفة حرجة: CVE-2026-17205 (9.8، تجاوز المصادقة)، CVE-2026-125351 (9.8، تنفيذ أوامر غير مصرح به)، CVE-2026-16820 (9.1، انتحال المستخدم)، CVE-2026-13261 (9.1، ضعف التحقق التشفيري في إعدادات معينة)، CVE-2026-19495 (9.1، تزوير رموز الأمان)، CVE-2026-16995 (9.0، تنفيذ شفرة). يشمل تنبيه CSIRT الإيطالي في 24 ديسمبر ثغرات ومكونات خارجية إضافية. لم يتأكد استغلال فعلي أو وجود استغلال علني، وتصنف سجلات CNA حالة الاستغلال none. لا تذكر IBM حلاً مؤقتاً.",
+              "recommended_action": "حدّث Security Verify Access إلى 10.0.9.5 أو Verify Identity Access إلى 11.0.4 باستخدام إصدار الجهاز أو الحاوية المناسب ومراجعة ملاحظات الإصدار. تحقق من المصادقة وإدارة الجلسات عقب التحديث. قيّد الوصول الخارجي والإداري غير الضروري إلى شبكات موثوقة أثناء ترتيب التحديث؛ هذا تخفيف عام للمخاطر وليس حلاً مؤقتاً معتمداً من المزود. عند الاشتباه بالتعرض راجع سجلات المصادقة والجلسات غير المعتادة واحفظ الأدلة ونسق إبطال الجلسات أو تغيير بيانات الاعتماد مع الاستجابة للحادث.",
+              "relevant_audience": "مسؤولو إدارة الهوية والوصول وأمن التطبيقات وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* IBM Security Verify Access and IBM Verify Identity Access\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-17205, CVE-2026-125351, CVE-2026-16820, CVE-2026-13261, CVE-2026-19495, CVE-2026-16995\n*النطاق المتأثر:* IBM Security Verify Access من 10.0 إلى 10.0.9.4 IF1؛ IBM Verify Identity Access من 11.0 إلى 11.0.3.2 IF1\n\n📅 *التسلسل الزمني*\n21 ديسمبر: تحديث نشرة IBM.\n23 ديسمبر: نشر سجلات CNA للثغرات الحرجة المباشرة.\n24 ديسمبر: تنبيه CSIRT الإيطالي بتحديث الفرعين.\n\n🎯 *الجمهور المعني:* مسؤولو إدارة الهوية والوصول وأمن التطبيقات وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nتعالج نشرات IBM ثغرات حرجة في منتجات المصادقة والتحكم في الوصول للمؤسسات. تشمل ست ثغرات مباشرة مصنفة حرجة: CVE-2026-17205 (9.8، تجاوز المصادقة)، CVE-2026-125351 (9.8، تنفيذ أوامر غير مصرح به)، CVE-2026-16820 (9.1، انتحال المستخدم)، CVE-2026-13261 (9.1، ضعف التحقق التشفيري في إعدادات معينة)، CVE-2026-19495 (9.1، تزوير رموز الأمان)، CVE-2026-16995 (9.0، تنفيذ شفرة). يشمل تنبيه CSIRT الإيطالي في 24 ديسمبر ثغرات ومكونات خارجية إضافية. لم يتأكد استغلال فعلي أو وجود استغلال علني، وتصنف سجلات CNA حالة الاستغلال none. لا تذكر IBM حلاً مؤقتاً.\n\n✅ *الإجراء المطلوب*\nحدّث Security Verify Access إلى 10.0.9.5 أو Verify Identity Access إلى 11.0.4 باستخدام إصدار الجهاز أو الحاوية المناسب ومراجعة ملاحظات الإصدار. تحقق من المصادقة وإدارة الجلسات عقب التحديث. قيّد الوصول الخارجي والإداري غير الضروري إلى شبكات موثوقة أثناء ترتيب التحديث؛ هذا تخفيف عام للمخاطر وليس حلاً مؤقتاً معتمداً من المزود. عند الاشتباه بالتعرض راجع سجلات المصادقة والجلسات غير المعتادة واحفظ الأدلة ونسق إبطال الجلسات أو تغيير بيانات الاعتماد مع الاستجابة للحادث.\n\n🔗 *المصادر*\nhttps://www.ibm.com/support/pages/node/7301977\nhttps://www.ibm.com/support/pages/node/7301976\nhttps://csirt.regione.toscana.it/risolte-vulnerabilita-in-prodotti-ibm-al03-261224-csirt-ita/\nhttps://www.cve.org/CVERecord?id=CVE-2026-125351\nhttps://docs.verify.ibm.com/ibm-security-verify-access/docs/deployment-isva_configuration",
+                "website": "العنوان: IBM تصلح ست ثغرات حرجة مباشرة في Verify Access وVerify Identity Access\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-17205, CVE-2026-125351, CVE-2026-16820, CVE-2026-13261, CVE-2026-19495, CVE-2026-16995\n\nنظرة عامة: تعالج نشرات IBM ثغرات حرجة في منتجات المصادقة والتحكم في الوصول للمؤسسات. تشمل ست ثغرات مباشرة مصنفة حرجة: CVE-2026-17205 (9.8، تجاوز المصادقة)، CVE-2026-125351 (9.8، تنفيذ أوامر غير مصرح به)، CVE-2026-16820 (9.1، انتحال المستخدم)، CVE-2026-13261 (9.1، ضعف التحقق التشفيري في إعدادات معينة)، CVE-2026-19495 (9.1، تزوير رموز الأمان)، CVE-2026-16995 (9.0، تنفيذ شفرة). يشمل تنبيه CSIRT الإيطالي في 24 ديسمبر ثغرات ومكونات خارجية إضافية. لم يتأكد استغلال فعلي أو وجود استغلال علني، وتصنف سجلات CNA حالة الاستغلال none. لا تذكر IBM حلاً مؤقتاً.\n\nالتقنيات المتأثرة: IBM Security Verify Access من 10.0 إلى 10.0.9.4 IF1؛ IBM Verify Identity Access من 11.0 إلى 11.0.3.2 IF1\n\nالتسلسل الزمني:\n21 ديسمبر: تحديث نشرة IBM.\n23 ديسمبر: نشر سجلات CNA للثغرات الحرجة المباشرة.\n24 ديسمبر: تنبيه CSIRT الإيطالي بتحديث الفرعين.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث Security Verify Access إلى 10.0.9.5 أو Verify Identity Access إلى 11.0.4 باستخدام إصدار الجهاز أو الحاوية المناسب ومراجعة ملاحظات الإصدار. تحقق من المصادقة وإدارة الجلسات عقب التحديث. قيّد الوصول الخارجي والإداري غير الضروري إلى شبكات موثوقة أثناء ترتيب التحديث؛ هذا تخفيف عام للمخاطر وليس حلاً مؤقتاً معتمداً من المزود. عند الاشتباه بالتعرض راجع سجلات المصادقة والجلسات غير المعتادة واحفظ الأدلة ونسق إبطال الجلسات أو تغيير بيانات الاعتماد مع الاستجابة للحادث.\n\nالمراجع:\nhttps://www.ibm.com/support/pages/node/7301977\nhttps://www.ibm.com/support/pages/node/7301976\nhttps://csirt.regione.toscana.it/risolte-vulnerabilita-in-prodotti-ibm-al03-261224-csirt-ita/\nhttps://www.cve.org/CVERecord?id=CVE-2026-125351\nhttps://docs.verify.ibm.com/ibm-security-verify-access/docs/deployment-isva_configuration"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.ibm.com/support/pages/node/7301977",
+              "https://www.ibm.com/support/pages/node/7301976",
+              "https://csirt.regione.toscana.it/risolte-vulnerabilita-in-prodotti-ibm-al03-261224-csirt-ita/",
+              "https://www.cve.org/CVERecord?id=CVE-2026-125351",
+              "https://docs.verify.ibm.com/ibm-security-verify-access/docs/deployment-isva_configuration"
+            ],
+            "checked_at": "2026-12-24T18:58:40.053Z",
             "reason": "No verified deliberate sector targeting."
           }
         }
