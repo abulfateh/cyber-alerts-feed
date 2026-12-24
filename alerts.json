@@ -16262,7 +16262,8 @@
           "display_identity": {
             "product": "US state health insurance marketplaces",
             "company": {
-              "name": "Vimo"
+              "name": "Vimo",
+              "domain": "getinsured.com"
             },
             "affected_organizations": [
               {
@@ -16322,7 +16323,8 @@
       "display_identity": {
         "product": "US state health insurance marketplaces",
         "company": {
-          "name": "Vimo"
+          "name": "Vimo",
+          "domain": "getinsured.com"
         },
         "affected_organizations": [
           {
@@ -48266,18 +48268,20 @@
     {
       "id": "cve-group-1vqxg2l",
       "type": "vulnerability",
-      "title": "CODESYS vulnerabilities threaten industrial controller availability and integrity",
+      "title": "ABB confirms CODESYS flaws affect AC500 V3 controllers; fixes planned for Q1 2027",
       "product": "CODESYS Control, Development System V3 and related industrial automation products",
       "cves": [
         "CVE-2026-127148",
         "CVE-2026-127146",
         "CVE-2026-127147",
         "CVE-2026-127149",
-        "CVE-2026-127150"
+        "CVE-2026-127150",
+        "CVE-2026-127072",
+        "CVE-2026-127168"
       ],
       "severity": "Critical (CVSS 3.1: 9.8 for CVE-2026-127148)",
       "first_reported_at": "2026-12-01T10:54:57.741Z",
-      "updated_at": "2026-12-01T10:54:57.741Z",
+      "updated_at": "2026-12-24T02:59:52.587Z",
       "vendor": "CODESYS",
       "exploitability_status": "unknown",
       "typical_exposure": "unknown",
@@ -48345,17 +48349,194 @@
             "CVE-2026-127149",
             "CVE-2026-127150"
           ]
+        },
+        {
+          "id": "evt-live-codesys-abb-ac500-v3-2026-12-15",
+          "type": "Material Update",
+          "title": "ABB confirms CODESYS flaws affect AC500 V3 controllers; fixes planned for Q1 2027",
+          "product": "ABB AC500 V3 / AC500-eCo V3",
+          "severity": "Critical",
+          "cvss": 9.8,
+          "reported_at": "2026-12-24T02:59:52.587Z",
+          "source_date": "2026-12-15",
+          "cves": [
+            "CVE-2026-127072",
+            "CVE-2026-127146",
+            "CVE-2026-127147",
+            "CVE-2026-127148",
+            "CVE-2026-127149",
+            "CVE-2026-127150",
+            "CVE-2026-127168"
+          ],
+          "sources": [
+            "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1",
+            "https://certvde.com/en/advisories/VDE-2026-169/"
+          ],
+          "summary": "ABB's 15 December security advisory identifies seven CODESYS-related vulnerabilities in AC500 V3 controllers, including AC500-eCo V3. Six affect firmware 3.9.1 and earlier; CVE-2026-127168 applies from 3.7.0 within the affected product range. CVE-2026-127148 has a vendor CVSS 3.1 score of 9.8 (CVSS 4.0: 9.3) and can permit code execution without authentication if an attacker can reach the vulnerable service. Other issues may expose limited information or disrupt controller operation. ABB plans to address the flaws with firmware 3.10.0, scheduled for Q1 2027 with Automation Builder 2.10.0. The advisory reports no known exploitation at issuance; the fix is planned, not confirmed released.",
+          "recommended_action": "Restrict controller network access to authorized systems and networks. Disable unused online access on TCP 11740 if operationally safe, segment PLC networks, prevent direct Internet exposure, and secure needed remote access with VPN and strong authentication. ABB lists no workaround; retain mitigations until the vendor releases the planned firmware 3.10.0. Coordinate the update through OT change control and verify the installed version and controller operation after deployment.",
+          "relevant_audience": "OT and industrial control system operators with ABB AC500 V3 or AC500-eCo V3 controllers",
+          "display_identity": {
+            "product": "ABB AC500 V3 / AC500-eCo V3",
+            "company": {
+              "name": "ABB",
+              "domain": "abb.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "ABB AC500 V3 PM5xxx and AC500-eCo V3 firmware 3.9.1 and earlier (six CVEs); CVE-2026-127168 affects firmware from 3.7.0 in affected scope"
+          ],
+          "assessment": {
+            "vendor": "ABB",
+            "product": "ABB AC500 V3 / AC500-eCo V3",
+            "exploitability_status": "unknown",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1"
+              ],
+              "notes": "ABB reports no known exploitation at the original advisory date; no later exploitation verified.",
+              "reviewed_at": "2026-12-24T03:56:19.062Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1"
+              ],
+              "notes": "Vendor describes PLC deployment on isolated industrial networks and recommends no direct Internet exposure; public exposure not typical.",
+              "reviewed_at": "2026-12-24T03:56:19.062Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-127072",
+                "product": "ABB AC500 V3 / AC500-eCo V3",
+                "affected_versions": "3.9.1 and earlier",
+                "fixed_versions": [],
+                "planned_fixed_version": "3.10.0",
+                "cvss": 7.5,
+                "cvss_version": "3.1",
+                "cvss_v4": 8.7,
+                "source": "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1"
+              },
+              {
+                "cve": "CVE-2026-127146",
+                "product": "ABB AC500 V3 / AC500-eCo V3",
+                "affected_versions": "3.9.1 and earlier",
+                "fixed_versions": [],
+                "planned_fixed_version": "3.10.0",
+                "cvss": 4.3,
+                "cvss_version": "3.1",
+                "cvss_v4": 5.3,
+                "source": "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1"
+              },
+              {
+                "cve": "CVE-2026-127147",
+                "product": "ABB AC500 V3 / AC500-eCo V3",
+                "affected_versions": "3.9.1 and earlier",
+                "fixed_versions": [],
+                "planned_fixed_version": "3.10.0",
+                "cvss": 6.5,
+                "cvss_version": "3.1",
+                "cvss_v4": 7.1,
+                "source": "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1"
+              },
+              {
+                "cve": "CVE-2026-127148",
+                "product": "ABB AC500 V3 / AC500-eCo V3",
+                "affected_versions": "3.9.1 and earlier",
+                "fixed_versions": [],
+                "planned_fixed_version": "3.10.0",
+                "cvss": 9.8,
+                "cvss_version": "3.1",
+                "cvss_v4": 9.3,
+                "source": "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1"
+              },
+              {
+                "cve": "CVE-2026-127149",
+                "product": "ABB AC500 V3 / AC500-eCo V3",
+                "affected_versions": "3.9.1 and earlier",
+                "fixed_versions": [],
+                "planned_fixed_version": "3.10.0",
+                "cvss": 7.1,
+                "cvss_version": "3.1",
+                "cvss_v4": 7.1,
+                "source": "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1"
+              },
+              {
+                "cve": "CVE-2026-127150",
+                "product": "ABB AC500 V3 / AC500-eCo V3",
+                "affected_versions": "3.9.1 and earlier",
+                "fixed_versions": [],
+                "planned_fixed_version": "3.10.0",
+                "cvss": 5.5,
+                "cvss_version": "3.1",
+                "cvss_v4": 7,
+                "source": "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1"
+              },
+              {
+                "cve": "CVE-2026-127168",
+                "product": "ABB AC500 V3 / AC500-eCo V3",
+                "affected_versions": "3.7.0 and later within affected range",
+                "fixed_versions": [],
+                "planned_fixed_version": "3.10.0",
+                "cvss": 4.3,
+                "cvss_version": "3.1",
+                "cvss_v4": 5.3,
+                "source": "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1"
+              }
+            ]
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1",
+              "https://certvde.com/en/advisories/VDE-2026-169/"
+            ],
+            "checked_at": "2026-12-24T03:56:19.062Z",
+            "reason": "Vendor advisory; no verified sector-specific attacks."
+          },
+          "timeline": [
+            "30 November 2026: original CODESYS disclosure.",
+            "15 December 2026: ABB advisory 3ADR011637 revision A identifies affected controllers.",
+            "Q1 2027: ABB's planned firmware 3.10.0 release; availability not confirmed."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Information published 2026-12-15; verified during the previous pass and recovered here.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Material Update\n\n*Product:* ABB AC500 V3 / AC500-eCo V3\n*Severity:* Critical\n*CVSS:* 9.8 (CVSS 3.1) / 9.3 (CVSS 4.0) for CVE-2026-127148\n*CVE:* CVE-2026-127072, CVE-2026-127146, CVE-2026-127147, CVE-2026-127148, CVE-2026-127149, CVE-2026-127150, CVE-2026-127168\n\n📅 *Timeline*\n30 November 2026: original CODESYS disclosure.\n15 December 2026: ABB advisory 3ADR011637 revision A identifies affected controllers.\nQ1 2027: ABB's planned firmware 3.10.0 release; availability not confirmed.\n\n🎯 *Relevant audience:* OT and industrial control system operators with ABB AC500 V3 or AC500-eCo V3 controllers\n\n📝 *Summary*\nABB's 15 December security advisory identifies seven CODESYS-related vulnerabilities in AC500 V3 controllers, including AC500-eCo V3. Six affect firmware 3.9.1 and earlier; CVE-2026-127168 applies from 3.7.0 within the affected product range. CVE-2026-127148 has a vendor CVSS 3.1 score of 9.8 (CVSS 4.0: 9.3) and can permit code execution without authentication if an attacker can reach the vulnerable service. Other issues may expose limited information or disrupt controller operation. ABB plans to address the flaws with firmware 3.10.0, scheduled for Q1 2027 with Automation Builder 2.10.0. The advisory reports no known exploitation at issuance; the fix is planned, not confirmed released.\n\n✅ *Required action*\nRestrict controller network access to authorized systems and networks. Disable unused online access on TCP 11740 if operationally safe, segment PLC networks, prevent direct Internet exposure, and secure needed remote access with VPN and strong authentication. ABB lists no workaround; retain mitigations until the vendor releases the planned firmware 3.10.0. Coordinate the update through OT change control and verify the installed version and controller operation after deployment.\n\n🔗 *Sources*\nhttps://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1\nhttps://certvde.com/en/advisories/VDE-2026-169/",
+            "website": "Title: ABB confirms CODESYS flaws affect AC500 V3 controllers; fixes planned for Q1 2027\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8 (CVSS 3.1) / 9.3 (CVSS 4.0) for CVE-2026-127148\nThreat Type: Material Update\nTLP: CLEAR\nCVE: CVE-2026-127072, CVE-2026-127146, CVE-2026-127147, CVE-2026-127148, CVE-2026-127149, CVE-2026-127150, CVE-2026-127168\n\nOverview: ABB's 15 December security advisory identifies seven CODESYS-related vulnerabilities in AC500 V3 controllers, including AC500-eCo V3. Six affect firmware 3.9.1 and earlier; CVE-2026-127168 applies from 3.7.0 within the affected product range. CVE-2026-127148 has a vendor CVSS 3.1 score of 9.8 (CVSS 4.0: 9.3) and can permit code execution without authentication if an attacker can reach the vulnerable service. Other issues may expose limited information or disrupt controller operation. ABB plans to address the flaws with firmware 3.10.0, scheduled for Q1 2027 with Automation Builder 2.10.0. The advisory reports no known exploitation at issuance; the fix is planned, not confirmed released.\n\nAffected Technologies: ABB AC500 V3 PM5xxx and AC500-eCo V3 firmware 3.9.1 and earlier (six CVEs); CVE-2026-127168 affects firmware from 3.7.0 in affected scope\n\nTimeline:\n30 November 2026: original CODESYS disclosure.\n15 December 2026: ABB advisory 3ADR011637 revision A identifies affected controllers.\nQ1 2027: ABB's planned firmware 3.10.0 release; availability not confirmed.\n\nMitigation and Immediate Actions:\nRestrict controller network access to authorized systems and networks. Disable unused online access on TCP 11740 if operationally safe, segment PLC networks, prevent direct Internet exposure, and secure needed remote access with VPN and strong authentication. ABB lists no workaround; retain mitigations until the vendor releases the planned firmware 3.10.0. Coordinate the update through OT change control and verify the installed version and controller operation after deployment.\n\nReferences:\nhttps://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1\nhttps://certvde.com/en/advisories/VDE-2026-169/"
+          },
+          "translations": {
+            "ar": {
+              "title": "ABB تؤكد تأثر متحكمات AC500 V3 بثغرات CODESYS وتخطط لإصلاحها في الربع الأول 2027",
+              "type": "تحديث جوهري",
+              "product": "ABB AC500 V3 / AC500-eCo V3",
+              "summary": "حدد التنبيه الأمني الصادر عن ABB في 15 ديسمبر سبع ثغرات مرتبطة بـ CODESYS في متحكمات AC500 V3 بما فيها AC500-eCo V3. تؤثر ست ثغرات على البرامج الثابتة 3.9.1 وما قبلها، فيما تنطبق CVE-2026-127168 بدءاً من 3.7.0 ضمن نطاق المنتجات المتأثرة. تبلغ درجة CVE-2026-127148 وفق تقييم الشركة 9.8 في CVSS 3.1 و9.3 في CVSS 4.0، وقد تتيح تنفيذ التعليمات البرمجية دون مصادقة إذا تمكن المهاجم من الوصول إلى الخدمة المتأثرة. وقد تؤدي الثغرات الأخرى إلى إفشاء معلومات محدودة أو تعطيل تشغيل المتحكم. تخطط ABB لمعالجة الثغرات في الإصدار 3.10.0 المقرر في الربع الأول من 2027 مع Automation Builder 2.10.0. لم تكن الشركة على علم باستغلال فعلي عند إصدار التنبيه، ولم يثبت إصدار التصحيح بعد.",
+              "recommended_action": "احصر الوصول الشبكي إلى المتحكمات بالأنظمة والشبكات المصرح لها. عطّل الوصول عبر منفذ TCP 11740 غير المستخدم إذا كان ذلك آمناً تشغيلياً، واعزل شبكات PLC وامنع انكشافها مباشرة على الإنترنت وأمّن الوصول البعيد اللازم عبر VPN ومصادقة قوية. لا تذكر ABB حلاً بديلاً؛ استمر في إجراءات التخفيف حتى إصدار البرنامج الثابت 3.10.0 المقرر. نسق التحديث وفق إدارة التغيير في بيئات التشغيل الصناعي وتحقق من الإصدار وعمل المتحكم بعد التحديث.",
+              "relevant_audience": "مشغلو أنظمة التحكم الصناعي وفرق أمن التقنية التشغيلية التي تستخدم متحكمات ABB AC500 V3 أو AC500-eCo V3",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات بتاريخ 2026-12-15؛ وتم التحقق في الدورة السابقة واستكمال الحفظ في هذه الدورة.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث جوهري\n\n*المنتج:* ABB AC500 V3 / AC500-eCo V3\n*الخطورة:* حرجة\n*CVSS:* 9.8 (CVSS 3.1) / 9.3 (CVSS 4.0) for CVE-2026-127148\n*CVE:* CVE-2026-127072, CVE-2026-127146, CVE-2026-127147, CVE-2026-127148, CVE-2026-127149, CVE-2026-127150, CVE-2026-127168\n\n📅 *التسلسل الزمني*\n30 نوفمبر 2026: الإفصاح الأولي عن ثغرات CODESYS.\n15 ديسمبر 2026: تنبيه ABB رقم 3ADR011637، المراجعة A، يحدد المتحكمات المتأثرة.\nالربع الأول 2027: الإصدار المخطط 3.10.0؛ لم يثبت توفره.\n\n🎯 *الجمهور المعني:* مشغلو أنظمة التحكم الصناعي وفرق أمن التقنية التشغيلية التي تستخدم متحكمات ABB AC500 V3 أو AC500-eCo V3\n\n📝 *الملخص*\nحدد التنبيه الأمني الصادر عن ABB في 15 ديسمبر سبع ثغرات مرتبطة بـ CODESYS في متحكمات AC500 V3 بما فيها AC500-eCo V3. تؤثر ست ثغرات على البرامج الثابتة 3.9.1 وما قبلها، فيما تنطبق CVE-2026-127168 بدءاً من 3.7.0 ضمن نطاق المنتجات المتأثرة. تبلغ درجة CVE-2026-127148 وفق تقييم الشركة 9.8 في CVSS 3.1 و9.3 في CVSS 4.0، وقد تتيح تنفيذ التعليمات البرمجية دون مصادقة إذا تمكن المهاجم من الوصول إلى الخدمة المتأثرة. وقد تؤدي الثغرات الأخرى إلى إفشاء معلومات محدودة أو تعطيل تشغيل المتحكم. تخطط ABB لمعالجة الثغرات في الإصدار 3.10.0 المقرر في الربع الأول من 2027 مع Automation Builder 2.10.0. لم تكن الشركة على علم باستغلال فعلي عند إصدار التنبيه، ولم يثبت إصدار التصحيح بعد.\n\n✅ *الإجراء المطلوب*\nاحصر الوصول الشبكي إلى المتحكمات بالأنظمة والشبكات المصرح لها. عطّل الوصول عبر منفذ TCP 11740 غير المستخدم إذا كان ذلك آمناً تشغيلياً، واعزل شبكات PLC وامنع انكشافها مباشرة على الإنترنت وأمّن الوصول البعيد اللازم عبر VPN ومصادقة قوية. لا تذكر ABB حلاً بديلاً؛ استمر في إجراءات التخفيف حتى إصدار البرنامج الثابت 3.10.0 المقرر. نسق التحديث وفق إدارة التغيير في بيئات التشغيل الصناعي وتحقق من الإصدار وعمل المتحكم بعد التحديث.\n\n🔗 *المصادر*\nhttps://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1\nhttps://certvde.com/en/advisories/VDE-2026-169/",
+                "website": "العنوان: ABB تؤكد تأثر متحكمات AC500 V3 بثغرات CODESYS وتخطط لإصلاحها في الربع الأول 2027\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8 (CVSS 3.1) / 9.3 (CVSS 4.0) for CVE-2026-127148\nنوع التهديد: تحديث جوهري\nTLP: CLEAR\nCVE: CVE-2026-127072, CVE-2026-127146, CVE-2026-127147, CVE-2026-127148, CVE-2026-127149, CVE-2026-127150, CVE-2026-127168\n\nنظرة عامة: حدد التنبيه الأمني الصادر عن ABB في 15 ديسمبر سبع ثغرات مرتبطة بـ CODESYS في متحكمات AC500 V3 بما فيها AC500-eCo V3. تؤثر ست ثغرات على البرامج الثابتة 3.9.1 وما قبلها، فيما تنطبق CVE-2026-127168 بدءاً من 3.7.0 ضمن نطاق المنتجات المتأثرة. تبلغ درجة CVE-2026-127148 وفق تقييم الشركة 9.8 في CVSS 3.1 و9.3 في CVSS 4.0، وقد تتيح تنفيذ التعليمات البرمجية دون مصادقة إذا تمكن المهاجم من الوصول إلى الخدمة المتأثرة. وقد تؤدي الثغرات الأخرى إلى إفشاء معلومات محدودة أو تعطيل تشغيل المتحكم. تخطط ABB لمعالجة الثغرات في الإصدار 3.10.0 المقرر في الربع الأول من 2027 مع Automation Builder 2.10.0. لم تكن الشركة على علم باستغلال فعلي عند إصدار التنبيه، ولم يثبت إصدار التصحيح بعد.\n\nالتقنيات المتأثرة: متحكمات ABB AC500 V3 PM5xxx وAC500-eCo V3، البرامج الثابتة 3.9.1 وما قبلها (ست ثغرات)؛ الثغرة CVE-2026-127168 بدءاً من 3.7.0 ضمن النطاق المتأثر\n\nالتسلسل الزمني:\n30 نوفمبر 2026: الإفصاح الأولي عن ثغرات CODESYS.\n15 ديسمبر 2026: تنبيه ABB رقم 3ADR011637، المراجعة A، يحدد المتحكمات المتأثرة.\nالربع الأول 2027: الإصدار المخطط 3.10.0؛ لم يثبت توفره.\n\nإجراءات التخفيف والإجراءات الفورية:\nاحصر الوصول الشبكي إلى المتحكمات بالأنظمة والشبكات المصرح لها. عطّل الوصول عبر منفذ TCP 11740 غير المستخدم إذا كان ذلك آمناً تشغيلياً، واعزل شبكات PLC وامنع انكشافها مباشرة على الإنترنت وأمّن الوصول البعيد اللازم عبر VPN ومصادقة قوية. لا تذكر ABB حلاً بديلاً؛ استمر في إجراءات التخفيف حتى إصدار البرنامج الثابت 3.10.0 المقرر. نسق التحديث وفق إدارة التغيير في بيئات التشغيل الصناعي وتحقق من الإصدار وعمل المتحكم بعد التحديث.\n\nالمراجع:\nhttps://library.e.abb.com/public/d4cad7d2114a41e0918a78709d9b8d94/3ADR011637%20AC500%20V3%20-%20Multiple%20CODESYS%20vulnerabilities.pdf?x-sign=D06Em0YkHGCl0Zv9x0FfkNGqyq7g47VVYRV5ppNEw7PEL%2BiRNx2O782dZMQwKBJh#page=1\nhttps://certvde.com/en/advisories/VDE-2026-169/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Verified during previous pass after cutoff; preserved original detection and recovered in next pass."
         }
       ],
       "vendors": [
         "CODESYS"
       ],
       "display_identity": {
-        "affected_organizations": [],
+        "product": "ABB AC500 V3 / AC500-eCo V3",
         "company": {
-          "name": "CODESYS"
+          "name": "ABB",
+          "domain": "abb.com"
         },
-        "product": "CODESYS Control, Development System V3 and related industrial automation products"
+        "affected_organizations": []
       }
     },
     {
