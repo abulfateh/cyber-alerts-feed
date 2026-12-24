@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2002,
-    "vulnerability": 532,
-    "news": 1470,
+    "records": 2004,
+    "vulnerability": 533,
+    "news": 1471,
     "updates": 2116
   },
   "items": [
@@ -99595,6 +99595,244 @@
           "delayed_alert": false
         }
       ]
+    },
+    {
+      "id": "news-live-cloudsek-mott-adb-botnet-2026-12-22",
+      "type": "news",
+      "title": "CloudSEK identifies MOTT.ADB botnet targeting Android devices and TV boxes",
+      "product": "Android devices and TV boxes with exposed debugging services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T04:59:23.104Z",
+      "updated_at": "2026-12-24T04:59:23.104Z",
+      "display_identity": {
+        "product": "Android devices and TV boxes",
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-cloudsek-mott-adb-botnet-2026-12-22",
+          "type": "Cyber News – Malware Campaign",
+          "title": "CloudSEK identifies MOTT.ADB botnet targeting Android devices and TV boxes",
+          "product": "Android devices and TV boxes with exposed debugging services",
+          "severity": null,
+          "cves": [],
+          "reported_at": "2026-12-24T04:59:23.104Z",
+          "source_date": "2026-12-22",
+          "sources": [
+            "https://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks"
+          ],
+          "summary": "CloudSEK identified an operational botnet targeting Android devices and TV boxes with insecure remotely accessible debugging services. The researchers found malware with DDoS capabilities and an attacker-held inventory containing 4,678 records associated with 2,720 distinct IP addresses across 83 countries and territories. These are inventory observations, not an independently confirmed count of distinct compromised devices. No specific software CVE or local impact was established.",
+          "recommended_action": "Disable unnecessary Android debugging services and restrict authorized debugging to trusted networks. Investigate unexpected debug access or abnormal traffic, isolate suspected devices, preserve evidence and restore with trusted vendor firmware if compromise is confirmed. Update devices and monitor for recurrence.",
+          "relevant_audience": "Android device and TV box users, IT administrators, managed-service providers and network defenders",
+          "display_identity": {
+            "product": "Android devices and TV boxes",
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Android devices and Android TV boxes with insecure remotely accessible debugging services"
+          ],
+          "timeline": [
+            "22 December 2026: CloudSEK published its investigation and defensive recommendations."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Official information published 2026-12-22; prior omission cause not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Malware Campaign\n\n*Product:* Android devices and TV boxes with exposed debugging services\n*Severity:* Not rated\n\n📅 *Timeline*\n22 December 2026: CloudSEK published its investigation and defensive recommendations.\n\n🎯 *Relevant audience:* Android device and TV box users, IT administrators, managed-service providers and network defenders\n\n📝 *Summary*\nCloudSEK identified an operational botnet targeting Android devices and TV boxes with insecure remotely accessible debugging services. The researchers found malware with DDoS capabilities and an attacker-held inventory containing 4,678 records associated with 2,720 distinct IP addresses across 83 countries and territories. These are inventory observations, not an independently confirmed count of distinct compromised devices. No specific software CVE or local impact was established.\n\n✅ *Required action*\nDisable unnecessary Android debugging services and restrict authorized debugging to trusted networks. Investigate unexpected debug access or abnormal traffic, isolate suspected devices, preserve evidence and restore with trusted vendor firmware if compromise is confirmed. Update devices and monitor for recurrence.\n\n🔗 *Sources*\nhttps://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks",
+            "website": "Title: CloudSEK identifies MOTT.ADB botnet targeting Android devices and TV boxes\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Malware Campaign\nTLP: CLEAR\nCVE: N/A\n\nOverview: CloudSEK identified an operational botnet targeting Android devices and TV boxes with insecure remotely accessible debugging services. The researchers found malware with DDoS capabilities and an attacker-held inventory containing 4,678 records associated with 2,720 distinct IP addresses across 83 countries and territories. These are inventory observations, not an independently confirmed count of distinct compromised devices. No specific software CVE or local impact was established.\n\nAffected Technologies: Android devices and Android TV boxes with insecure remotely accessible debugging services\n\nTimeline:\n22 December 2026: CloudSEK published its investigation and defensive recommendations.\n\nMitigation and Immediate Actions:\nDisable unnecessary Android debugging services and restrict authorized debugging to trusted networks. Investigate unexpected debug access or abnormal traffic, isolate suspected devices, preserve evidence and restore with trusted vendor firmware if compromise is confirmed. Update devices and monitor for recurrence.\n\nReferences:\nhttps://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks"
+          },
+          "translations": {
+            "ar": {
+              "title": "CloudSEK ترصد شبكة MOTT.ADB الخبيثة التي تستهدف أجهزة أندرويد وأجهزة التلفزيون",
+              "type": "خبر سيبراني – حملة برمجيات خبيثة",
+              "product": "أجهزة أندرويد وأجهزة التلفزيون التي تكشف خدمات تصحيح الأخطاء",
+              "severity": "غير مصنفة",
+              "summary": "رصدت CloudSEK حملة شبكة أجهزة مخترقة تستهدف أجهزة أندرويد وأجهزة التلفزيون التي تتاح فيها خدمات تصحيح الأخطاء عن بُعد بشكل غير آمن. وجد الباحثون برمجيات قادرة على تنفيذ هجمات حجب الخدمة الموزعة وسجلاً لدى المهاجم يتضمن 4,678 قيداً مرتبطة بـ2,720 عنوان IP مميزاً في 83 دولة وإقليماً. هذه قيود في سجل وليست حصراً مستقلاً مؤكداً للأجهزة المخترقة. ولم يثبت ارتباط الحملة بثغرة برمجية محددة أو تأثير محلي.",
+              "recommended_action": "عطّل خدمات تصحيح الأخطاء غير الضرورية في أندرويد واقصر الوصول المصرح به على شبكات موثوقة. حقّق في أي وصول غير متوقع أو حركة غير اعتيادية، واعزل الأجهزة المشتبه بها واحفظ الأدلة واستعد برنامجها الثابت من مصدر موثوق عند تأكيد الاختراق. حدّث الأجهزة وراقب تكرار النشاط.",
+              "relevant_audience": "مستخدمو أجهزة أندرويد وأجهزة التلفزيون ومسؤولو تقنية المعلومات ومزودو الخدمات المدارة وفرق حماية الشبكات",
+              "affected_technologies": [
+                "أجهزة أندرويد وأجهزة التلفزيون التي تتاح فيها خدمات تصحيح الأخطاء عن بُعد بشكل غير آمن"
+              ],
+              "timeline": [
+                "22 ديسمبر 2026: نشر CloudSEK التحقيق والتوصيات الدفاعية."
+              ],
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات الرسمية في 2026-12-22؛ ولم يتضح سبب عدم الرصد سابقاً.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – حملة برمجيات خبيثة\n\n*المنتج:* أجهزة أندرويد وأجهزة التلفزيون التي تكشف خدمات تصحيح الأخطاء\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n22 ديسمبر 2026: نشر CloudSEK التحقيق والتوصيات الدفاعية.\n\n🎯 *الجمهور المعني:* مستخدمو أجهزة أندرويد وأجهزة التلفزيون ومسؤولو تقنية المعلومات ومزودو الخدمات المدارة وفرق حماية الشبكات\n\n📝 *الملخص*\nرصدت CloudSEK حملة شبكة أجهزة مخترقة تستهدف أجهزة أندرويد وأجهزة التلفزيون التي تتاح فيها خدمات تصحيح الأخطاء عن بُعد بشكل غير آمن. وجد الباحثون برمجيات قادرة على تنفيذ هجمات حجب الخدمة الموزعة وسجلاً لدى المهاجم يتضمن 4,678 قيداً مرتبطة بـ2,720 عنوان IP مميزاً في 83 دولة وإقليماً. هذه قيود في سجل وليست حصراً مستقلاً مؤكداً للأجهزة المخترقة. ولم يثبت ارتباط الحملة بثغرة برمجية محددة أو تأثير محلي.\n\n✅ *الإجراء المطلوب*\nعطّل خدمات تصحيح الأخطاء غير الضرورية في أندرويد واقصر الوصول المصرح به على شبكات موثوقة. حقّق في أي وصول غير متوقع أو حركة غير اعتيادية، واعزل الأجهزة المشتبه بها واحفظ الأدلة واستعد برنامجها الثابت من مصدر موثوق عند تأكيد الاختراق. حدّث الأجهزة وراقب تكرار النشاط.\n\n🔗 *المصادر*\nhttps://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks",
+                "website": "العنوان: CloudSEK ترصد شبكة MOTT.ADB الخبيثة التي تستهدف أجهزة أندرويد وأجهزة التلفزيون\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متوفر\nنوع التهديد: خبر سيبراني – حملة برمجيات خبيثة\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: رصدت CloudSEK حملة شبكة أجهزة مخترقة تستهدف أجهزة أندرويد وأجهزة التلفزيون التي تتاح فيها خدمات تصحيح الأخطاء عن بُعد بشكل غير آمن. وجد الباحثون برمجيات قادرة على تنفيذ هجمات حجب الخدمة الموزعة وسجلاً لدى المهاجم يتضمن 4,678 قيداً مرتبطة بـ2,720 عنوان IP مميزاً في 83 دولة وإقليماً. هذه قيود في سجل وليست حصراً مستقلاً مؤكداً للأجهزة المخترقة. ولم يثبت ارتباط الحملة بثغرة برمجية محددة أو تأثير محلي.\n\nالتقنيات المتأثرة: أجهزة أندرويد وأجهزة التلفزيون التي تتاح فيها خدمات تصحيح الأخطاء عن بُعد بشكل غير آمن\n\nالتسلسل الزمني:\n22 ديسمبر 2026: نشر CloudSEK التحقيق والتوصيات الدفاعية.\n\nإجراءات التخفيف والإجراءات الفورية:\nعطّل خدمات تصحيح الأخطاء غير الضرورية في أندرويد واقصر الوصول المصرح به على شبكات موثوقة. حقّق في أي وصول غير متوقع أو حركة غير اعتيادية، واعزل الأجهزة المشتبه بها واحفظ الأدلة واستعد برنامجها الثابت من مصدر موثوق عند تأكيد الاختراق. حدّث الأجهزة وراقب تكرار النشاط.\n\nالمراجع:\nhttps://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks"
+            ],
+            "checked_at": "2026-12-24T05:56:02.174Z",
+            "reason": "No evidence of deliberate sector targeting."
+          },
+          "delayed_alert": true,
+          "delay_reason": "First verified after original release; prior omission cause not established."
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-60051",
+      "type": "vulnerability",
+      "title": "Critical vulnerability in MB connect line and Helmholz industrial remote-access routers",
+      "product": "MB connect line mbNET/mbNET.rokey/mbNET.mini and Helmholz REX200/REX250",
+      "cves": [
+        "CVE-2026-60051"
+      ],
+      "severity": "Critical (CVSS 9.8)",
+      "first_reported_at": "2026-12-24T05:56:02.174Z",
+      "updated_at": "2026-12-24T05:56:02.174Z",
+      "display_identity": {
+        "product": "MB connect line / Helmholz industrial routers",
+        "company": {
+          "name": "MB connect line",
+          "domain": "mbconnectline.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-60051-industrial-routers-2026-12-03",
+          "type": "Vulnerability Alert",
+          "title": "Critical vulnerability in MB connect line and Helmholz industrial remote-access routers",
+          "product": "MB connect line mbNET/mbNET.rokey/mbNET.mini and Helmholz REX200/REX250",
+          "severity": "Critical (CVSS 9.8)",
+          "cves": [
+            "CVE-2026-60051"
+          ],
+          "reported_at": "2026-12-24T05:56:02.174Z",
+          "source_date": "2026-12-03",
+          "sources": [
+            "https://certvde.com/en/advisories/VDE-2026-080/",
+            "https://certvde.com/en/advisories/VDE-2026-142/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-60051",
+            "https://helpdesk.mbconnectline.com/en/047102-261118-HW2-New-Firmware-900",
+            "https://www.helmholz.de/en/products/industrial-remote-solutions/ethernet-router/industrial-router-rex-200-with-wan/700-877-WAN02"
+          ],
+          "summary": "CERT@VDE published advisories VDE-2026-080 and VDE-2026-142 for industrial remote-access routers. CVE-2026-60051 allows unauthorized remote modification of device configuration due to weak credentials in the MQTT service, risking complete loss of confidentiality, integrity or availability when the service is reachable. The CNA specifies mbNET/mbNET.rokey and REX200/REX250 firmware 6.0.0 through versions before 9.0.0, and mbNET.mini 3.0.0 through versions before 3.0.4. CVSS 3.1 is 9.8; CVSS 4.0 is 9.3. No verified real-world exploitation was identified. The MB connect line advisory's remediation line lists 8.4.5, conflicting with the CNA's affected-range boundary of 9.0.0.",
+          "recommended_action": "For mbNET.mini use firmware 3.0.4 or a vendor-confirmed later fixed release. For mbNET/mbNET.rokey and REX200/REX250 use vendor-supported 9.0.0 or later confirmed fixed firmware for the exact hardware; verify with the vendor before relying on 8.4.5. Restrict the affected service to trusted networks, segment industrial devices, and coordinate updates and any access changes with OT safety and availability requirements. Review configurations and logs for unauthorized changes and preserve evidence if compromise is suspected.",
+          "relevant_audience": "Industrial control system operators, OT network administrators and integrators using affected routers",
+          "display_identity": {
+            "product": "MB connect line / Helmholz industrial routers",
+            "company": {
+              "name": "MB connect line",
+              "domain": "mbconnectline.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "MB connect line mbNET/mbNET.rokey firmware >=6.0.0 and <9.0.0",
+            "MB connect line mbNET.mini firmware >=3.0.0 and <3.0.4",
+            "Helmholz REX200/REX250 firmware >=6.0.0 and <9.0.0"
+          ],
+          "timeline": [
+            "3 December 2026: CERT@VDE published both coordinated advisories.",
+            "8 December 2026: CVE record updated; CISA ADP indicated no exploitation at that time."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Official information published 2026-12-03; prior omission cause not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* MB connect line mbNET/mbNET.rokey/mbNET.mini and Helmholz REX200/REX250\n*Severity:* Critical (CVSS 9.8)\n*CVE:* CVE-2026-60051\n\n📅 *Timeline*\n3 December 2026: CERT@VDE published both coordinated advisories.\n8 December 2026: CVE record updated; CISA ADP indicated no exploitation at that time.\n\n🎯 *Relevant audience:* Industrial control system operators, OT network administrators and integrators using affected routers\n\n📝 *Summary*\nCERT@VDE published advisories VDE-2026-080 and VDE-2026-142 for industrial remote-access routers. CVE-2026-60051 allows unauthorized remote modification of device configuration due to weak credentials in the MQTT service, risking complete loss of confidentiality, integrity or availability when the service is reachable. The CNA specifies mbNET/mbNET.rokey and REX200/REX250 firmware 6.0.0 through versions before 9.0.0, and mbNET.mini 3.0.0 through versions before 3.0.4. CVSS 3.1 is 9.8; CVSS 4.0 is 9.3. No verified real-world exploitation was identified. The MB connect line advisory's remediation line lists 8.4.5, conflicting with the CNA's affected-range boundary of 9.0.0.\n\n✅ *Required action*\nFor mbNET.mini use firmware 3.0.4 or a vendor-confirmed later fixed release. For mbNET/mbNET.rokey and REX200/REX250 use vendor-supported 9.0.0 or later confirmed fixed firmware for the exact hardware; verify with the vendor before relying on 8.4.5. Restrict the affected service to trusted networks, segment industrial devices, and coordinate updates and any access changes with OT safety and availability requirements. Review configurations and logs for unauthorized changes and preserve evidence if compromise is suspected.\n\n🔗 *Sources*\nhttps://certvde.com/en/advisories/VDE-2026-080/\nhttps://certvde.com/en/advisories/VDE-2026-142/\nhttps://www.cve.org/CVERecord?id=CVE-2026-60051\nhttps://helpdesk.mbconnectline.com/en/047102-261118-HW2-New-Firmware-900\nhttps://www.helmholz.de/en/products/industrial-remote-solutions/ethernet-router/industrial-router-rex-200-with-wan/700-877-WAN02",
+            "website": "Title: Critical vulnerability in MB connect line and Helmholz industrial remote-access routers\nSeverity Level: Critical (CVSS 9.8)\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-60051\n\nOverview: CERT@VDE published advisories VDE-2026-080 and VDE-2026-142 for industrial remote-access routers. CVE-2026-60051 allows unauthorized remote modification of device configuration due to weak credentials in the MQTT service, risking complete loss of confidentiality, integrity or availability when the service is reachable. The CNA specifies mbNET/mbNET.rokey and REX200/REX250 firmware 6.0.0 through versions before 9.0.0, and mbNET.mini 3.0.0 through versions before 3.0.4. CVSS 3.1 is 9.8; CVSS 4.0 is 9.3. No verified real-world exploitation was identified. The MB connect line advisory's remediation line lists 8.4.5, conflicting with the CNA's affected-range boundary of 9.0.0.\n\nAffected Technologies: MB connect line mbNET/mbNET.rokey firmware >=6.0.0 and <9.0.0; MB connect line mbNET.mini firmware >=3.0.0 and <3.0.4; Helmholz REX200/REX250 firmware >=6.0.0 and <9.0.0\n\nTimeline:\n3 December 2026: CERT@VDE published both coordinated advisories.\n8 December 2026: CVE record updated; CISA ADP indicated no exploitation at that time.\n\nMitigation and Immediate Actions:\nFor mbNET.mini use firmware 3.0.4 or a vendor-confirmed later fixed release. For mbNET/mbNET.rokey and REX200/REX250 use vendor-supported 9.0.0 or later confirmed fixed firmware for the exact hardware; verify with the vendor before relying on 8.4.5. Restrict the affected service to trusted networks, segment industrial devices, and coordinate updates and any access changes with OT safety and availability requirements. Review configurations and logs for unauthorized changes and preserve evidence if compromise is suspected.\n\nReferences:\nhttps://certvde.com/en/advisories/VDE-2026-080/\nhttps://certvde.com/en/advisories/VDE-2026-142/\nhttps://www.cve.org/CVERecord?id=CVE-2026-60051\nhttps://helpdesk.mbconnectline.com/en/047102-261118-HW2-New-Firmware-900\nhttps://www.helmholz.de/en/products/industrial-remote-solutions/ethernet-router/industrial-router-rex-200-with-wan/700-877-WAN02"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة حرجة في موجهات الوصول الصناعي عن بُعد من MB connect line وHelmholz",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "MB connect line mbNET/mbNET.rokey/mbNET.mini وHelmholz REX200/REX250",
+              "severity": "حرجة (CVSS 9.8)",
+              "summary": "نشر CERT@VDE تنبيهين VDE-2026-080 وVDE-2026-142 بشأن موجهات الوصول الصناعي عن بُعد. تتيح الثغرة CVE-2026-60051 تغيير إعدادات الأجهزة عن بُعد دون تصريح بسبب ضعف بيانات الاعتماد في خدمة MQTT، مما يهدد السرية والسلامة والتوافر عند إمكانية الوصول إلى الخدمة. يحدد سجل CVE إصدارات mbNET/mbNET.rokey وREX200/REX250 من 6.0.0 إلى ما قبل 9.0.0، وmbNET.mini من 3.0.0 إلى ما قبل 3.0.4. درجة CVSS 3.1 هي 9.8 وCVSS 4.0 هي 9.3. لم يثبت استغلال فعلي في المصادر المراجعة. يوجد تعارض بين سطر المعالجة في تنبيه MB connect line الذي يذكر 8.4.5 والحد المحدد في سجل CVE وهو 9.0.0.",
+              "recommended_action": "حدّث mbNET.mini إلى 3.0.4 أو إصدار أحدث يؤكد المورد أنه يعالج الثغرة. استخدم 9.0.0 أو إصداراً أحدث مثبت الإصلاح ومدعوماً للطراز العتادي المحدد من mbNET/mbNET.rokey وREX200/REX250، وتحقق من المورد قبل الاعتماد على 8.4.5. اقصر الوصول إلى الخدمة المتأثرة على الشبكات الموثوقة، وافصل الأجهزة الصناعية ونسّق التحديثات وتغييرات الوصول بما يحافظ على سلامة وتوافر أنظمة التشغيل الصناعي. راجع الإعدادات والسجلات بحثاً عن تغييرات غير مصرح بها واحفظ الأدلة إذا اشتبهت باختراق.",
+              "relevant_audience": "مشغلو أنظمة التحكم الصناعية ومسؤولو شبكات التشغيل الصناعي ومكاملو الأنظمة الذين يستخدمون الموجهات المتأثرة",
+              "affected_technologies": [
+                "mbNET/mbNET.rokey من 6.0.0 إلى ما قبل 9.0.0",
+                "mbNET.mini من 3.0.0 إلى ما قبل 3.0.4",
+                "REX200/REX250 من 6.0.0 إلى ما قبل 9.0.0"
+              ],
+              "timeline": [
+                "3 ديسمبر 2026: نشر CERT@VDE التنبيهين المنسقين.",
+                "8 ديسمبر 2026: تحديث سجل CVE؛ لم يسجل CISA ADP استغلالاً في ذلك الوقت."
+              ],
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات الرسمية في 2026-12-03؛ ولم يتضح سبب عدم الرصد سابقاً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* MB connect line mbNET/mbNET.rokey/mbNET.mini وHelmholz REX200/REX250\n*الخطورة:* حرجة (CVSS 9.8)\n*CVE:* CVE-2026-60051\n\n📅 *التسلسل الزمني*\n3 ديسمبر 2026: نشر CERT@VDE التنبيهين المنسقين.\n8 ديسمبر 2026: تحديث سجل CVE؛ لم يسجل CISA ADP استغلالاً في ذلك الوقت.\n\n🎯 *الجمهور المعني:* مشغلو أنظمة التحكم الصناعية ومسؤولو شبكات التشغيل الصناعي ومكاملو الأنظمة الذين يستخدمون الموجهات المتأثرة\n\n📝 *الملخص*\nنشر CERT@VDE تنبيهين VDE-2026-080 وVDE-2026-142 بشأن موجهات الوصول الصناعي عن بُعد. تتيح الثغرة CVE-2026-60051 تغيير إعدادات الأجهزة عن بُعد دون تصريح بسبب ضعف بيانات الاعتماد في خدمة MQTT، مما يهدد السرية والسلامة والتوافر عند إمكانية الوصول إلى الخدمة. يحدد سجل CVE إصدارات mbNET/mbNET.rokey وREX200/REX250 من 6.0.0 إلى ما قبل 9.0.0، وmbNET.mini من 3.0.0 إلى ما قبل 3.0.4. درجة CVSS 3.1 هي 9.8 وCVSS 4.0 هي 9.3. لم يثبت استغلال فعلي في المصادر المراجعة. يوجد تعارض بين سطر المعالجة في تنبيه MB connect line الذي يذكر 8.4.5 والحد المحدد في سجل CVE وهو 9.0.0.\n\n✅ *الإجراء المطلوب*\nحدّث mbNET.mini إلى 3.0.4 أو إصدار أحدث يؤكد المورد أنه يعالج الثغرة. استخدم 9.0.0 أو إصداراً أحدث مثبت الإصلاح ومدعوماً للطراز العتادي المحدد من mbNET/mbNET.rokey وREX200/REX250، وتحقق من المورد قبل الاعتماد على 8.4.5. اقصر الوصول إلى الخدمة المتأثرة على الشبكات الموثوقة، وافصل الأجهزة الصناعية ونسّق التحديثات وتغييرات الوصول بما يحافظ على سلامة وتوافر أنظمة التشغيل الصناعي. راجع الإعدادات والسجلات بحثاً عن تغييرات غير مصرح بها واحفظ الأدلة إذا اشتبهت باختراق.\n\n🔗 *المصادر*\nhttps://certvde.com/en/advisories/VDE-2026-080/\nhttps://certvde.com/en/advisories/VDE-2026-142/\nhttps://www.cve.org/CVERecord?id=CVE-2026-60051\nhttps://helpdesk.mbconnectline.com/en/047102-261118-HW2-New-Firmware-900\nhttps://www.helmholz.de/en/products/industrial-remote-solutions/ethernet-router/industrial-router-rex-200-with-wan/700-877-WAN02",
+                "website": "العنوان: ثغرة حرجة في موجهات الوصول الصناعي عن بُعد من MB connect line وHelmholz\nمستوى الخطورة: حرجة (CVSS 9.8)\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-60051\n\nنظرة عامة: نشر CERT@VDE تنبيهين VDE-2026-080 وVDE-2026-142 بشأن موجهات الوصول الصناعي عن بُعد. تتيح الثغرة CVE-2026-60051 تغيير إعدادات الأجهزة عن بُعد دون تصريح بسبب ضعف بيانات الاعتماد في خدمة MQTT، مما يهدد السرية والسلامة والتوافر عند إمكانية الوصول إلى الخدمة. يحدد سجل CVE إصدارات mbNET/mbNET.rokey وREX200/REX250 من 6.0.0 إلى ما قبل 9.0.0، وmbNET.mini من 3.0.0 إلى ما قبل 3.0.4. درجة CVSS 3.1 هي 9.8 وCVSS 4.0 هي 9.3. لم يثبت استغلال فعلي في المصادر المراجعة. يوجد تعارض بين سطر المعالجة في تنبيه MB connect line الذي يذكر 8.4.5 والحد المحدد في سجل CVE وهو 9.0.0.\n\nالتقنيات المتأثرة: mbNET/mbNET.rokey من 6.0.0 إلى ما قبل 9.0.0؛ mbNET.mini من 3.0.0 إلى ما قبل 3.0.4؛ REX200/REX250 من 6.0.0 إلى ما قبل 9.0.0\n\nالتسلسل الزمني:\n3 ديسمبر 2026: نشر CERT@VDE التنبيهين المنسقين.\n8 ديسمبر 2026: تحديث سجل CVE؛ لم يسجل CISA ADP استغلالاً في ذلك الوقت.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث mbNET.mini إلى 3.0.4 أو إصدار أحدث يؤكد المورد أنه يعالج الثغرة. استخدم 9.0.0 أو إصداراً أحدث مثبت الإصلاح ومدعوماً للطراز العتادي المحدد من mbNET/mbNET.rokey وREX200/REX250، وتحقق من المورد قبل الاعتماد على 8.4.5. اقصر الوصول إلى الخدمة المتأثرة على الشبكات الموثوقة، وافصل الأجهزة الصناعية ونسّق التحديثات وتغييرات الوصول بما يحافظ على سلامة وتوافر أنظمة التشغيل الصناعي. راجع الإعدادات والسجلات بحثاً عن تغييرات غير مصرح بها واحفظ الأدلة إذا اشتبهت باختراق.\n\nالمراجع:\nhttps://certvde.com/en/advisories/VDE-2026-080/\nhttps://certvde.com/en/advisories/VDE-2026-142/\nhttps://www.cve.org/CVERecord?id=CVE-2026-60051\nhttps://helpdesk.mbconnectline.com/en/047102-261118-HW2-New-Firmware-900\nhttps://www.helmholz.de/en/products/industrial-remote-solutions/ethernet-router/industrial-router-rex-200-with-wan/700-877-WAN02"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://certvde.com/en/advisories/VDE-2026-080/",
+              "https://certvde.com/en/advisories/VDE-2026-142/",
+              "https://www.cve.org/CVERecord?id=CVE-2026-60051",
+              "https://helpdesk.mbconnectline.com/en/047102-261118-HW2-New-Firmware-900",
+              "https://www.helmholz.de/en/products/industrial-remote-solutions/ethernet-router/industrial-router-rex-200-with-wan/700-877-WAN02"
+            ],
+            "checked_at": "2026-12-24T05:56:02.174Z",
+            "reason": "No evidence of deliberate sector targeting."
+          },
+          "delayed_alert": true,
+          "delay_reason": "First verified after original release; prior omission cause not established.",
+          "assessment": {
+            "vendor": "MB connect line; Helmholz",
+            "product": "MB connect line mbNET/mbNET.rokey/mbNET.mini and Helmholz REX200/REX250",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://certvde.com/en/advisories/VDE-2026-080/",
+                "https://certvde.com/en/advisories/VDE-2026-142/",
+                "https://www.cve.org/CVERecord?id=CVE-2026-60051"
+              ],
+              "reviewed_at": "2026-12-24T05:56:02.174Z",
+              "notes": "CNA and CISA ADP list Exploitation none as of 8 December; no later verified exploitation. Not a guarantee of no exploitation."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.helmholz.de/en/products/industrial-remote-solutions/ethernet-router/industrial-router-rex-200-with-wan/700-877-WAN02",
+                "https://certvde.com/en/advisories/VDE-2026-080/",
+                "https://certvde.com/en/advisories/VDE-2026-142/"
+              ],
+              "reviewed_at": "2026-12-24T05:56:02.174Z",
+              "notes": "Industrial routers provide remote maintenance; advisory does not establish typical internet placement of affected MQTT process."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-60051",
+                "product": "MB connect line mbNET/mbNET.rokey/mbNET.mini and Helmholz REX200/REX250",
+                "affected_versions": "MB connect line mbNET/mbNET.rokey firmware >=6.0.0 and <9.0.0; MB connect line mbNET.mini firmware >=3.0.0 and <3.0.4; Helmholz REX200/REX250 firmware >=6.0.0 and <9.0.0",
+                "fixed_versions": [
+                  "mbNET.mini 3.0.4",
+                  "mbNET/mbNET.rokey 9.0.0 (CNA boundary; vendor advisory remediation text conflicts)",
+                  "REX200/REX250 9.0.0"
+                ],
+                "cvss": 9.8,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-60051"
+              }
+            ]
+          }
+        }
+      ],
+      "vendor": "MB connect line; Helmholz",
+      "vendors": [
+        "MB connect line",
+        "Helmholz"
+      ],
+      "exploitability_status": "unknown",
+      "public_exploit_status": "unknown",
+      "configuration_required": "unknown",
+      "typical_exposure": "unknown",
+      "exposure_detail": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null
     }
   ],
   "enrichment": {
