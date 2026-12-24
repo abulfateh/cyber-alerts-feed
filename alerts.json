@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2000,
+    "records": 2002,
     "vulnerability": 532,
-    "news": 1468,
+    "news": 1470,
     "updates": 2116
   },
   "items": [
@@ -13820,14 +13820,14 @@
     {
       "id": "cve-2026-142748",
       "type": "vulnerability",
-      "title": "ESET reports self-spreading malware exploiting the NemesIIS vulnerability",
+      "title": "Lithuania reports 11 organizations with incidents linked to NemesIIS",
       "product": "Microsoft IIS running classic ASP.NET on .NET Framework",
       "cves": [
         "CVE-2026-142748"
       ],
       "severity": "Critical (CVSS 9.8)",
       "first_reported_at": "2026-12-09T18:32:08.065Z",
-      "updated_at": "2026-12-22T15:58:27.961Z",
+      "updated_at": "2026-12-24T03:59:05.947Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "usually_internet_facing",
@@ -14887,6 +14887,98 @@
             "ar": "اتبع تعليمات Microsoft لإعادة التشغيل بعد تثبيت التحديث الأمني الملائم وتحقق من التثبيت وإعادة التشغيل.",
             "source": "https://ja.crestron.com/Security?advisory=WANNACRY"
           }
+        },
+        {
+          "id": "evt-live-nemesiis-lithuania-nksc-2026-12-17",
+          "type": "Vulnerability Alert",
+          "title": "Lithuania reports 11 organizations with incidents linked to NemesIIS",
+          "product": "Microsoft IIS running classic ASP.NET on .NET Framework",
+          "severity": "Critical (CVSS 9.8)",
+          "cves": [
+            "CVE-2026-142748"
+          ],
+          "reported_at": "2026-12-24T03:59:05.947Z",
+          "source_date": "2026-12-17",
+          "sources": [
+            "https://www.nksc.lt/naujienos/visame_pasaulyje_isnaudojamas_microsoft_p_9902b400.html",
+            "https://kam.lt/visame-pasaulyje-isnaudojamas-microsoft-pazeidziamumas-incidentai-fiksuojami-ir-lietuvoje/"
+          ],
+          "summary": "Lithuania's National Cyber Security Centre (NKSC) reported on 17 December that 11 organizations had registered incidents associated with globally exploited CVE-2026-142748. Several dozen others could be affected and were receiving advice. NKSC re-notified cybersecurity entities on 16 December and requested assistance from ENISA. This establishes national incident impact, not a confirmed count of all affected organizations or deliberate sector targeting.",
+          "recommended_action": "Inventory IIS deployments and install applicable Microsoft security updates issued on 8 and 10 December. Isolate internet-exposed systems without available security updates, including Windows Server 2012 and 2012 R2. Review IIS, operating-system and security logs for compromise predating patching. If indicators are found, isolate affected systems, preserve evidence, notify the appropriate national authority and initiate incident response. Assess and rotate compromised credentials, authentication keys and other secrets as required.",
+          "relevant_audience": "Administrators of IIS servers running affected ASP.NET applications; incident response teams",
+          "display_identity": {
+            "product": "ASP.NET on .NET Framework",
+            "company": {
+              "name": "Microsoft",
+              "domain": "microsoft.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "IIS servers running affected classic ASP.NET on .NET Framework"
+          ],
+          "timeline": [
+            "9 December: NKSC issued its first public warning.",
+            "16 December: NKSC re-notified cybersecurity entities.",
+            "17 December: NKSC reported 11 registered organization incidents and requested ENISA support."
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.nksc.lt/naujienos/visame_pasaulyje_isnaudojamas_microsoft_p_9902b400.html",
+              "https://kam.lt/visame-pasaulyje-isnaudojamas-microsoft-pazeidziamumas-incidentai-fiksuojami-ir-lietuvoje/"
+            ],
+            "checked_at": "2026-12-24T04:56:21.468Z",
+            "reason": "Reviewed public source does not establish deliberate sector targeting."
+          },
+          "formats": {
+            "chat": "*Delayed alert* · Official information published 2026-12-17; prior omission cause not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Microsoft IIS running classic ASP.NET on .NET Framework\n*Severity:* Critical (CVSS 9.8)\n*CVE:* CVE-2026-142748\n\n📅 *Timeline*\n9 December: NKSC issued its first public warning.\n16 December: NKSC re-notified cybersecurity entities.\n17 December: NKSC reported 11 registered organization incidents and requested ENISA support.\n\n🎯 *Relevant audience:* Administrators of IIS servers running affected ASP.NET applications; incident response teams\n\n📝 *Summary*\nLithuania's National Cyber Security Centre (NKSC) reported on 17 December that 11 organizations had registered incidents associated with globally exploited CVE-2026-142748. Several dozen others could be affected and were receiving advice. NKSC re-notified cybersecurity entities on 16 December and requested assistance from ENISA. This establishes national incident impact, not a confirmed count of all affected organizations or deliberate sector targeting.\n\n✅ *Required action*\nInventory IIS deployments and install applicable Microsoft security updates issued on 8 and 10 December. Isolate internet-exposed systems without available security updates, including Windows Server 2012 and 2012 R2. Review IIS, operating-system and security logs for compromise predating patching. If indicators are found, isolate affected systems, preserve evidence, notify the appropriate national authority and initiate incident response. Assess and rotate compromised credentials, authentication keys and other secrets as required.\n\n🔗 *Sources*\nhttps://www.nksc.lt/naujienos/visame_pasaulyje_isnaudojamas_microsoft_p_9902b400.html\nhttps://kam.lt/visame-pasaulyje-isnaudojamas-microsoft-pazeidziamumas-incidentai-fiksuojami-ir-lietuvoje/",
+            "website": "Title: Lithuania reports 11 organizations with incidents linked to NemesIIS\nSeverity Level: Critical (CVSS 9.8)\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nOverview: Lithuania's National Cyber Security Centre (NKSC) reported on 17 December that 11 organizations had registered incidents associated with globally exploited CVE-2026-142748. Several dozen others could be affected and were receiving advice. NKSC re-notified cybersecurity entities on 16 December and requested assistance from ENISA. This establishes national incident impact, not a confirmed count of all affected organizations or deliberate sector targeting.\n\nAffected Technologies: IIS servers running affected classic ASP.NET on .NET Framework\n\nTimeline:\n9 December: NKSC issued its first public warning.\n16 December: NKSC re-notified cybersecurity entities.\n17 December: NKSC reported 11 registered organization incidents and requested ENISA support.\n\nMitigation and Immediate Actions:\nInventory IIS deployments and install applicable Microsoft security updates issued on 8 and 10 December. Isolate internet-exposed systems without available security updates, including Windows Server 2012 and 2012 R2. Review IIS, operating-system and security logs for compromise predating patching. If indicators are found, isolate affected systems, preserve evidence, notify the appropriate national authority and initiate incident response. Assess and rotate compromised credentials, authentication keys and other secrets as required.\n\nReferences:\nhttps://www.nksc.lt/naujienos/visame_pasaulyje_isnaudojamas_microsoft_p_9902b400.html\nhttps://kam.lt/visame-pasaulyje-isnaudojamas-microsoft-pazeidziamumas-incidentai-fiksuojami-ir-lietuvoje/"
+          },
+          "translations": {
+            "ar": {
+              "title": "ليتوانيا ترصد حوادث لدى 11 جهة مرتبطة بثغرة NemesIIS",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Microsoft IIS مع ASP.NET التقليدي على .NET Framework",
+              "summary": "أعلن المركز الوطني للأمن السيبراني في ليتوانيا (NKSC) في 17 ديسمبر تسجيل حوادث لدى 11 جهة مرتبطة باستغلال الثغرة CVE-2026-142748 عالمياً. وقد تكون عشرات الجهات الأخرى متأثرة وتتلقى المشورة. أعاد المركز إخطار الجهات المعنية في 16 ديسمبر وطلب مساعدة وكالة ENISA. لا يمثل العدد حصراً لجميع الجهات المتأثرة ولا يثبت استهداف قطاع محدد عمداً.",
+              "recommended_action": "احصر خوادم IIS وثبّت تحديثات Microsoft الأمنية الملائمة الصادرة في 8 و10 ديسمبر. اعزل الأنظمة المكشوفة للإنترنت التي لا تتوفر لها تحديثات، ومنها Windows Server 2012 و2012 R2. راجع سجلات IIS ونظام التشغيل وأدوات الحماية بحثاً عن اختراق سابق للتحديث. عند اكتشاف مؤشرات اختراق، اعزل الأنظمة واحفظ الأدلة وأبلغ الجهة الوطنية المختصة وابدأ الاستجابة للحادث. قيّم انكشاف بيانات الاعتماد ومفاتيح المصادقة والأسرار الأخرى واستبدلها عند الحاجة.",
+              "relevant_audience": "مسؤولو خوادم IIS التي تشغّل تطبيقات ASP.NET المتأثرة وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات الرسمية في 2026-12-17؛ ولم يتضح سبب عدم الرصد سابقاً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Microsoft IIS مع ASP.NET التقليدي على .NET Framework\n*الخطورة:* حرجة (CVSS 9.8)\n*CVE:* CVE-2026-142748\n\n📅 *التسلسل الزمني*\n9 ديسمبر: نشر المركز أول تحذير علني.\n16 ديسمبر: أعاد المركز إخطار الجهات المعنية.\n17 ديسمبر: أعلن تسجيل حوادث لدى 11 جهة وطلب مساعدة ENISA.\n\n🎯 *الجمهور المعني:* مسؤولو خوادم IIS التي تشغّل تطبيقات ASP.NET المتأثرة وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأعلن المركز الوطني للأمن السيبراني في ليتوانيا (NKSC) في 17 ديسمبر تسجيل حوادث لدى 11 جهة مرتبطة باستغلال الثغرة CVE-2026-142748 عالمياً. وقد تكون عشرات الجهات الأخرى متأثرة وتتلقى المشورة. أعاد المركز إخطار الجهات المعنية في 16 ديسمبر وطلب مساعدة وكالة ENISA. لا يمثل العدد حصراً لجميع الجهات المتأثرة ولا يثبت استهداف قطاع محدد عمداً.\n\n✅ *الإجراء المطلوب*\nاحصر خوادم IIS وثبّت تحديثات Microsoft الأمنية الملائمة الصادرة في 8 و10 ديسمبر. اعزل الأنظمة المكشوفة للإنترنت التي لا تتوفر لها تحديثات، ومنها Windows Server 2012 و2012 R2. راجع سجلات IIS ونظام التشغيل وأدوات الحماية بحثاً عن اختراق سابق للتحديث. عند اكتشاف مؤشرات اختراق، اعزل الأنظمة واحفظ الأدلة وأبلغ الجهة الوطنية المختصة وابدأ الاستجابة للحادث. قيّم انكشاف بيانات الاعتماد ومفاتيح المصادقة والأسرار الأخرى واستبدلها عند الحاجة.\n\n🔗 *المصادر*\nhttps://www.nksc.lt/naujienos/visame_pasaulyje_isnaudojamas_microsoft_p_9902b400.html\nhttps://kam.lt/visame-pasaulyje-isnaudojamas-microsoft-pazeidziamumas-incidentai-fiksuojami-ir-lietuvoje/",
+                "website": "العنوان: ليتوانيا ترصد حوادث لدى 11 جهة مرتبطة بثغرة NemesIIS\nمستوى الخطورة: حرجة (CVSS 9.8)\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-142748\n\nنظرة عامة: أعلن المركز الوطني للأمن السيبراني في ليتوانيا (NKSC) في 17 ديسمبر تسجيل حوادث لدى 11 جهة مرتبطة باستغلال الثغرة CVE-2026-142748 عالمياً. وقد تكون عشرات الجهات الأخرى متأثرة وتتلقى المشورة. أعاد المركز إخطار الجهات المعنية في 16 ديسمبر وطلب مساعدة وكالة ENISA. لا يمثل العدد حصراً لجميع الجهات المتأثرة ولا يثبت استهداف قطاع محدد عمداً.\n\nالتقنيات المتأثرة: خوادم IIS التي تشغّل ASP.NET التقليدي المتأثر على .NET Framework\n\nالتسلسل الزمني:\n9 ديسمبر: نشر المركز أول تحذير علني.\n16 ديسمبر: أعاد المركز إخطار الجهات المعنية.\n17 ديسمبر: أعلن تسجيل حوادث لدى 11 جهة وطلب مساعدة ENISA.\n\nإجراءات التخفيف والإجراءات الفورية:\nاحصر خوادم IIS وثبّت تحديثات Microsoft الأمنية الملائمة الصادرة في 8 و10 ديسمبر. اعزل الأنظمة المكشوفة للإنترنت التي لا تتوفر لها تحديثات، ومنها Windows Server 2012 و2012 R2. راجع سجلات IIS ونظام التشغيل وأدوات الحماية بحثاً عن اختراق سابق للتحديث. عند اكتشاف مؤشرات اختراق، اعزل الأنظمة واحفظ الأدلة وأبلغ الجهة الوطنية المختصة وابدأ الاستجابة للحادث. قيّم انكشاف بيانات الاعتماد ومفاتيح المصادقة والأسرار الأخرى واستبدلها عند الحاجة.\n\nالمراجع:\nhttps://www.nksc.lt/naujienos/visame_pasaulyje_isnaudojamas_microsoft_p_9902b400.html\nhttps://kam.lt/visame-pasaulyje-isnaudojamas-microsoft-pazeidziamumas-incidentai-fiksuojami-ir-lietuvoje/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Prior omission cause not established; original first verification retained.",
+          "assessment": {
+            "exploitability_status": "confirmed_in_the_wild",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.nksc.lt/naujienos/visame_pasaulyje_isnaudojamas_microsoft_p_9902b400.html",
+                "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+              ],
+              "notes": "NKSC recommends isolating externally reachable unpatchable systems; affected IIS web application exposure depends on deployment.",
+              "reviewed_at": "2026-12-24T04:56:21.468Z"
+            },
+            "vendor": "Microsoft",
+            "product": "Microsoft IIS running classic ASP.NET on .NET Framework",
+            "configuration_required": "yes",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.nksc.lt/naujienos/visame_pasaulyje_isnaudojamas_microsoft_p_9902b400.html",
+                "https://kam.lt/visame-pasaulyje-isnaudojamas-microsoft-pazeidziamumas-incidentai-fiksuojami-ir-lietuvoje/"
+              ],
+              "notes": "NKSC records actual organization incidents associated with CVE-2026-142748, not merely probes.",
+              "reviewed_at": "2026-12-24T04:56:21.468Z"
+            }
+          }
         }
       ],
       "vendors": [
@@ -14917,12 +15009,12 @@
         "notes": "Led the tracked issue discussion and repeatedly appeared among hourly leaders. This sampled rank is not a platform-wide total or evidence of exploitation."
       },
       "display_identity": {
-        "affected_organizations": [],
+        "product": "ASP.NET on .NET Framework",
         "company": {
           "name": "Microsoft",
           "domain": "microsoft.com"
         },
-        "product": "ASP.NET on .NET Framework"
+        "affected_organizations": []
       }
     },
     {
@@ -99335,6 +99427,172 @@
               }
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "news-live-centro-polyclinic-lithuania-2026-12-21",
+      "type": "news",
+      "title": "Lithuanian prosecutor opens investigation into potential Centro Polyclinic patient data exposure",
+      "product": "Centro poliklinika information systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T03:59:05.947Z",
+      "updated_at": "2026-12-24T03:59:05.947Z",
+      "display_identity": {
+        "product": "Centro poliklinika information systems",
+        "affected_organizations": [
+          {
+            "name": "Centro poliklinika"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-centro-polyclinic-patient-exposure-2026-12-21",
+          "type": "Cyber News – Data Leak",
+          "title": "Lithuanian prosecutor opens investigation into potential Centro Polyclinic patient data exposure",
+          "product": "Centro poliklinika information systems",
+          "severity": null,
+          "cves": [],
+          "reported_at": "2026-12-24T03:59:05.947Z",
+          "source_date": "2026-12-21",
+          "sources": [
+            "https://www.prokuraturos.lt/lt/ikiteisminiai-tyrimai-ir-viesojo-intereso-gynimas/del-pacientu-duomenu-nutekinimo-pradetas-ikiteisminis-tyrimas/13149"
+          ],
+          "summary": "On 21 December, Lithuania’s Prosecutor General opened a pretrial investigation after public reports that unauthorized access to Centro poliklinika’s information systems during a December cyber incident may have exposed data concerning more than 120,000 patients. The investigation is confirmed; the reported number is potential scope, not a verified count of affected people or confirmation of exfiltration. The data categories, attack mechanism and operational impact remain undisclosed.",
+          "recommended_action": "Patients should follow official clinic and authority notices and be wary of suspicious contacts requesting personal or medical information. Healthcare operators should preserve relevant access logs and evidence, review unauthorized access, contain affected systems and coordinate assessment and notifications with the competent authorities.",
+          "relevant_audience": "Patients of Centro poliklinika; healthcare security, incident response and privacy teams",
+          "display_identity": {
+            "product": "Centro poliklinika information systems",
+            "affected_organizations": [
+              {
+                "name": "Centro poliklinika"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Centro poliklinika information systems; specific systems and exposed data categories not established"
+          ],
+          "timeline": [
+            "December 2026: cyber incident reported.",
+            "21 December: Prosecutor General opens a pretrial investigation."
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.prokuraturos.lt/lt/ikiteisminiai-tyrimai-ir-viesojo-intereso-gynimas/del-pacientu-duomenu-nutekinimo-pradetas-ikiteisminis-tyrimas/13149"
+            ],
+            "checked_at": "2026-12-24T04:56:21.468Z",
+            "reason": "Reviewed public source does not establish deliberate sector targeting."
+          },
+          "formats": {
+            "chat": "*Delayed alert* · Official information published 2026-12-21; prior omission cause not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Centro poliklinika information systems\n*Severity:* Not rated\n\n📅 *Timeline*\nDecember 2026: cyber incident reported.\n21 December: Prosecutor General opens a pretrial investigation.\n\n🎯 *Relevant audience:* Patients of Centro poliklinika; healthcare security, incident response and privacy teams\n\n📝 *Summary*\nOn 21 December, Lithuania’s Prosecutor General opened a pretrial investigation after public reports that unauthorized access to Centro poliklinika’s information systems during a December cyber incident may have exposed data concerning more than 120,000 patients. The investigation is confirmed; the reported number is potential scope, not a verified count of affected people or confirmation of exfiltration. The data categories, attack mechanism and operational impact remain undisclosed.\n\n✅ *Required action*\nPatients should follow official clinic and authority notices and be wary of suspicious contacts requesting personal or medical information. Healthcare operators should preserve relevant access logs and evidence, review unauthorized access, contain affected systems and coordinate assessment and notifications with the competent authorities.\n\n🔗 *Sources*\nhttps://www.prokuraturos.lt/lt/ikiteisminiai-tyrimai-ir-viesojo-intereso-gynimas/del-pacientu-duomenu-nutekinimo-pradetas-ikiteisminis-tyrimas/13149",
+            "website": "Title: Lithuanian prosecutor opens investigation into potential Centro Polyclinic patient data exposure\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: On 21 December, Lithuania’s Prosecutor General opened a pretrial investigation after public reports that unauthorized access to Centro poliklinika’s information systems during a December cyber incident may have exposed data concerning more than 120,000 patients. The investigation is confirmed; the reported number is potential scope, not a verified count of affected people or confirmation of exfiltration. The data categories, attack mechanism and operational impact remain undisclosed.\n\nAffected Technologies: Centro poliklinika information systems; specific systems and exposed data categories not established\n\nTimeline:\nDecember 2026: cyber incident reported.\n21 December: Prosecutor General opens a pretrial investigation.\n\nMitigation and Immediate Actions:\nPatients should follow official clinic and authority notices and be wary of suspicious contacts requesting personal or medical information. Healthcare operators should preserve relevant access logs and evidence, review unauthorized access, contain affected systems and coordinate assessment and notifications with the competent authorities.\n\nReferences:\nhttps://www.prokuraturos.lt/lt/ikiteisminiai-tyrimai-ir-viesojo-intereso-gynimas/del-pacientu-duomenu-nutekinimo-pradetas-ikiteisminis-tyrimas/13149"
+          },
+          "translations": {
+            "ar": {
+              "title": "النيابة الليتوانية تفتح تحقيقاً في احتمال انكشاف بيانات مرضى Centro Poliklinika",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "أنظمة المعلومات لدى Centro poliklinika",
+              "summary": "فتحت النيابة العامة في ليتوانيا في 21 ديسمبر تحقيقاً أولياً عقب تقارير علنية أفادت بأن وصولاً غير مصرح به إلى أنظمة معلومات المركز الصحي Centro poliklinika خلال حادثة في ديسمبر ربما أدى إلى انكشاف بيانات أكثر من 120 ألف مريض. المؤكد هو فتح التحقيق؛ والعدد نطاق محتمل وليس حصراً مؤكداً للمتأثرين أو إثباتاً لاستخراج البيانات. لم تُحدد أنواع البيانات أو آلية الهجوم أو الأثر التشغيلي.",
+              "recommended_action": "على المرضى متابعة الإعلانات الرسمية للمركز والسلطات والحذر من رسائل تطلب معلومات شخصية أو طبية. وعلى مشغلي القطاع الصحي حفظ سجلات الوصول والأدلة ذات الصلة، ومراجعة الوصول غير المصرح به واحتواء الأنظمة المتأثرة وتنسيق التقييم والإخطارات مع الجهات المختصة.",
+              "relevant_audience": "مرضى Centro poliklinika وفرق الأمن والاستجابة للحوادث والخصوصية في القطاع الصحي",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات الرسمية في 2026-12-21؛ ولم يتضح سبب عدم الرصد سابقاً.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* أنظمة المعلومات لدى Centro poliklinika\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\nديسمبر 2026: ورود تقارير عن حادثة سيبرانية.\n21 ديسمبر: فتح تحقيق أولي لدى النيابة العامة.\n\n🎯 *الجمهور المعني:* مرضى Centro poliklinika وفرق الأمن والاستجابة للحوادث والخصوصية في القطاع الصحي\n\n📝 *الملخص*\nفتحت النيابة العامة في ليتوانيا في 21 ديسمبر تحقيقاً أولياً عقب تقارير علنية أفادت بأن وصولاً غير مصرح به إلى أنظمة معلومات المركز الصحي Centro poliklinika خلال حادثة في ديسمبر ربما أدى إلى انكشاف بيانات أكثر من 120 ألف مريض. المؤكد هو فتح التحقيق؛ والعدد نطاق محتمل وليس حصراً مؤكداً للمتأثرين أو إثباتاً لاستخراج البيانات. لم تُحدد أنواع البيانات أو آلية الهجوم أو الأثر التشغيلي.\n\n✅ *الإجراء المطلوب*\nعلى المرضى متابعة الإعلانات الرسمية للمركز والسلطات والحذر من رسائل تطلب معلومات شخصية أو طبية. وعلى مشغلي القطاع الصحي حفظ سجلات الوصول والأدلة ذات الصلة، ومراجعة الوصول غير المصرح به واحتواء الأنظمة المتأثرة وتنسيق التقييم والإخطارات مع الجهات المختصة.\n\n🔗 *المصادر*\nhttps://www.prokuraturos.lt/lt/ikiteisminiai-tyrimai-ir-viesojo-intereso-gynimas/del-pacientu-duomenu-nutekinimo-pradetas-ikiteisminis-tyrimas/13149",
+                "website": "العنوان: النيابة الليتوانية تفتح تحقيقاً في احتمال انكشاف بيانات مرضى Centro Poliklinika\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متوفر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: فتحت النيابة العامة في ليتوانيا في 21 ديسمبر تحقيقاً أولياً عقب تقارير علنية أفادت بأن وصولاً غير مصرح به إلى أنظمة معلومات المركز الصحي Centro poliklinika خلال حادثة في ديسمبر ربما أدى إلى انكشاف بيانات أكثر من 120 ألف مريض. المؤكد هو فتح التحقيق؛ والعدد نطاق محتمل وليس حصراً مؤكداً للمتأثرين أو إثباتاً لاستخراج البيانات. لم تُحدد أنواع البيانات أو آلية الهجوم أو الأثر التشغيلي.\n\nالتقنيات المتأثرة: أنظمة معلومات Centro poliklinika؛ لم تُحدد الأنظمة أو أنواع البيانات المتأثرة\n\nالتسلسل الزمني:\nديسمبر 2026: ورود تقارير عن حادثة سيبرانية.\n21 ديسمبر: فتح تحقيق أولي لدى النيابة العامة.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المرضى متابعة الإعلانات الرسمية للمركز والسلطات والحذر من رسائل تطلب معلومات شخصية أو طبية. وعلى مشغلي القطاع الصحي حفظ سجلات الوصول والأدلة ذات الصلة، ومراجعة الوصول غير المصرح به واحتواء الأنظمة المتأثرة وتنسيق التقييم والإخطارات مع الجهات المختصة.\n\nالمراجع:\nhttps://www.prokuraturos.lt/lt/ikiteisminiai-tyrimai-ir-viesojo-intereso-gynimas/del-pacientu-duomenu-nutekinimo-pradetas-ikiteisminis-tyrimas/13149"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Prior omission cause not established; original first verification retained.",
+          "impacted_sectors": [
+            "Healthcare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-matchworks-data-breach-2026-12-24",
+      "type": "news",
+      "title": "MatchWorks confirms unauthorized download of client information",
+      "product": "MatchWorks employment services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T04:56:21.468Z",
+      "updated_at": "2026-12-24T04:56:21.468Z",
+      "display_identity": {
+        "product": "MatchWorks employment services",
+        "affected_organizations": [
+          {
+            "name": "MatchWorks",
+            "domain": "matchworks.com.au"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-matchworks-data-breach-2026-12-24",
+          "type": "Cyber News – Data Leak",
+          "title": "MatchWorks confirms unauthorized download of client information",
+          "product": "MatchWorks employment services",
+          "severity": null,
+          "cves": [],
+          "reported_at": "2026-12-24T04:56:21.468Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://www.matchworks.com.au/news/data-breach-december-2026/",
+            "https://www.matchworks.com.au/"
+          ],
+          "summary": "Australian employment services provider MatchWorks confirmed a breach on 23 December. Its 24 December update says an unauthorized third party accessed and downloaded client personal information, with directly affected clients notified. The provider stopped the access, secured its systems and is working with government bodies including Services Australia to protect impacted participant information. The information varied by client; its public notice does not state a total affected count or exact categories.",
+          "recommended_action": "Affected clients should consult the official notice and direct communication, use unique passwords or passkeys and MFA, and be alert for phishing impersonating MatchWorks. Verify unexpected messages through official channels and contact the bank promptly if financial details were disclosed to a scammer. Organizations receiving participant data should coordinate with MatchWorks and relevant authorities and monitor for misuse.",
+          "relevant_audience": "MatchWorks clients and organizations handling employment-services information",
+          "display_identity": {
+            "product": "MatchWorks employment services",
+            "affected_organizations": [
+              {
+                "name": "MatchWorks",
+                "domain": "matchworks.com.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "MatchWorks client information and files"
+          ],
+          "timeline": [
+            "23 December: provider confirmed the breach and file access.",
+            "24 December: provider confirmed unauthorized downloads and direct notification to affected clients."
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.matchworks.com.au/news/data-breach-december-2026/",
+              "https://www.matchworks.com.au/"
+            ],
+            "checked_at": "2026-12-24T04:56:21.468Z",
+            "reason": "Reviewed public source does not establish deliberate sector targeting."
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* MatchWorks employment services\n*Severity:* Not rated\n\n📅 *Timeline*\n23 December: provider confirmed the breach and file access.\n24 December: provider confirmed unauthorized downloads and direct notification to affected clients.\n\n🎯 *Relevant audience:* MatchWorks clients and organizations handling employment-services information\n\n📝 *Summary*\nAustralian employment services provider MatchWorks confirmed a breach on 23 December. Its 24 December update says an unauthorized third party accessed and downloaded client personal information, with directly affected clients notified. The provider stopped the access, secured its systems and is working with government bodies including Services Australia to protect impacted participant information. The information varied by client; its public notice does not state a total affected count or exact categories.\n\n✅ *Required action*\nAffected clients should consult the official notice and direct communication, use unique passwords or passkeys and MFA, and be alert for phishing impersonating MatchWorks. Verify unexpected messages through official channels and contact the bank promptly if financial details were disclosed to a scammer. Organizations receiving participant data should coordinate with MatchWorks and relevant authorities and monitor for misuse.\n\n🔗 *Sources*\nhttps://www.matchworks.com.au/news/data-breach-december-2026/\nhttps://www.matchworks.com.au/",
+            "website": "Title: MatchWorks confirms unauthorized download of client information\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\nCVE: N/A\n\nOverview: Australian employment services provider MatchWorks confirmed a breach on 23 December. Its 24 December update says an unauthorized third party accessed and downloaded client personal information, with directly affected clients notified. The provider stopped the access, secured its systems and is working with government bodies including Services Australia to protect impacted participant information. The information varied by client; its public notice does not state a total affected count or exact categories.\n\nAffected Technologies: MatchWorks client information and files\n\nTimeline:\n23 December: provider confirmed the breach and file access.\n24 December: provider confirmed unauthorized downloads and direct notification to affected clients.\n\nMitigation and Immediate Actions:\nAffected clients should consult the official notice and direct communication, use unique passwords or passkeys and MFA, and be alert for phishing impersonating MatchWorks. Verify unexpected messages through official channels and contact the bank promptly if financial details were disclosed to a scammer. Organizations receiving participant data should coordinate with MatchWorks and relevant authorities and monitor for misuse.\n\nReferences:\nhttps://www.matchworks.com.au/news/data-breach-december-2026/\nhttps://www.matchworks.com.au/"
+          },
+          "translations": {
+            "ar": {
+              "title": "MatchWorks تؤكد تنزيل معلومات عملائها دون تصريح",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "خدمات التوظيف لدى MatchWorks",
+              "summary": "أكد مزود خدمات التوظيف الأسترالي MatchWorks وقوع حادثة تسريب في 23 ديسمبر. وأوضح في تحديث 24 ديسمبر أن طرفاً غير مصرح له وصل إلى معلومات شخصية للعملاء ونزّلها، وأن العملاء المتأثرين أُخطروا مباشرة. أوقف المزود الوصول وأمّن أنظمته ويتعاون مع جهات حكومية منها Services Australia لحماية بيانات المشاركين المتأثرين. تختلف المعلومات حسب العميل، ولم يحدد الإعلان العام إجمالي المتأثرين أو أنواع البيانات بالتفصيل.",
+              "recommended_action": "على العملاء المتأثرين مراجعة الإعلان الرسمي والإشعارات المباشرة واستخدام كلمات مرور فريدة أو مفاتيح مرور وتفعيل المصادقة متعددة العوامل والحذر من التصيد باسم MatchWorks. تحقّق من الرسائل غير المتوقعة عبر القنوات الرسمية وتواصل مع البنك فوراً عند مشاركة بيانات مالية مع محتال. وعلى الجهات التي تتعامل مع بيانات المشاركين التنسيق مع MatchWorks والسلطات المعنية ومراقبة إساءة الاستخدام.",
+              "relevant_audience": "عملاء MatchWorks والجهات التي تتعامل مع معلومات خدمات التوظيف",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* خدمات التوظيف لدى MatchWorks\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n23 ديسمبر: أكد المزود الحادثة والوصول إلى الملفات.\n24 ديسمبر: أكد تنزيل معلومات دون تصريح وإخطار العملاء المتأثرين مباشرة.\n\n🎯 *الجمهور المعني:* عملاء MatchWorks والجهات التي تتعامل مع معلومات خدمات التوظيف\n\n📝 *الملخص*\nأكد مزود خدمات التوظيف الأسترالي MatchWorks وقوع حادثة تسريب في 23 ديسمبر. وأوضح في تحديث 24 ديسمبر أن طرفاً غير مصرح له وصل إلى معلومات شخصية للعملاء ونزّلها، وأن العملاء المتأثرين أُخطروا مباشرة. أوقف المزود الوصول وأمّن أنظمته ويتعاون مع جهات حكومية منها Services Australia لحماية بيانات المشاركين المتأثرين. تختلف المعلومات حسب العميل، ولم يحدد الإعلان العام إجمالي المتأثرين أو أنواع البيانات بالتفصيل.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين مراجعة الإعلان الرسمي والإشعارات المباشرة واستخدام كلمات مرور فريدة أو مفاتيح مرور وتفعيل المصادقة متعددة العوامل والحذر من التصيد باسم MatchWorks. تحقّق من الرسائل غير المتوقعة عبر القنوات الرسمية وتواصل مع البنك فوراً عند مشاركة بيانات مالية مع محتال. وعلى الجهات التي تتعامل مع بيانات المشاركين التنسيق مع MatchWorks والسلطات المعنية ومراقبة إساءة الاستخدام.\n\n🔗 *المصادر*\nhttps://www.matchworks.com.au/news/data-breach-december-2026/\nhttps://www.matchworks.com.au/",
+                "website": "العنوان: MatchWorks تؤكد تنزيل معلومات عملائها دون تصريح\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متوفر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد مزود خدمات التوظيف الأسترالي MatchWorks وقوع حادثة تسريب في 23 ديسمبر. وأوضح في تحديث 24 ديسمبر أن طرفاً غير مصرح له وصل إلى معلومات شخصية للعملاء ونزّلها، وأن العملاء المتأثرين أُخطروا مباشرة. أوقف المزود الوصول وأمّن أنظمته ويتعاون مع جهات حكومية منها Services Australia لحماية بيانات المشاركين المتأثرين. تختلف المعلومات حسب العميل، ولم يحدد الإعلان العام إجمالي المتأثرين أو أنواع البيانات بالتفصيل.\n\nالتقنيات المتأثرة: ملفات ومعلومات عملاء MatchWorks\n\nالتسلسل الزمني:\n23 ديسمبر: أكد المزود الحادثة والوصول إلى الملفات.\n24 ديسمبر: أكد تنزيل معلومات دون تصريح وإخطار العملاء المتأثرين مباشرة.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء المتأثرين مراجعة الإعلان الرسمي والإشعارات المباشرة واستخدام كلمات مرور فريدة أو مفاتيح مرور وتفعيل المصادقة متعددة العوامل والحذر من التصيد باسم MatchWorks. تحقّق من الرسائل غير المتوقعة عبر القنوات الرسمية وتواصل مع البنك فوراً عند مشاركة بيانات مالية مع محتال. وعلى الجهات التي تتعامل مع بيانات المشاركين التنسيق مع MatchWorks والسلطات المعنية ومراقبة إساءة الاستخدام.\n\nالمراجع:\nhttps://www.matchworks.com.au/news/data-breach-december-2026/\nhttps://www.matchworks.com.au/"
+              }
+            }
+          },
+          "delayed_alert": false
         }
       ]
     }
