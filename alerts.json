@@ -16,12 +16,936 @@
     }
   },
   "counts": {
-    "records": 1997,
-    "vulnerability": 529,
+    "records": 2000,
+    "vulnerability": 532,
     "news": 1468,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "vulnerability-live-capz-2026-12-18",
+      "type": "vulnerability",
+      "title": "Critical CAPZ identity authorization flaws expose management-cluster and Azure credentials",
+      "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+      "cves": [
+        "CVE-2026-150035",
+        "CVE-2026-153059",
+        "CVE-2026-153060",
+        "CVE-2026-153061"
+      ],
+      "severity": "Critical",
+      "cvss": 9.9,
+      "first_reported_at": "2026-12-24T01:56:29.139Z",
+      "updated_at": "2026-12-24T01:56:29.139Z",
+      "display_identity": {
+        "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+        "company": {
+          "name": "Kubernetes",
+          "domain": "kubernetes.io"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Kubernetes",
+      "exploitability_status": "unknown",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "assessment": {
+        "vendor": "Kubernetes",
+        "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+        "exploitability_status": "unknown",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-150035",
+            "https://www.cve.org/CVERecord?id=CVE-2026-153059",
+            "https://www.cve.org/CVERecord?id=CVE-2026-153060",
+            "https://www.cve.org/CVERecord?id=CVE-2026-153061"
+          ],
+          "notes": "No confirmed real-world exploitation established in reviewed primary notices.",
+          "reviewed_at": "2026-12-24T01:56:29.139Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/"
+          ],
+          "notes": "Deployment and access conditions vary; usual internet-facing placement not established.",
+          "reviewed_at": "2026-12-24T01:56:29.139Z"
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-150035",
+            "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+            "affected_versions": "0 to before 1.26.3; 1.27.0 to before 1.27.2; 1.28.0 to before 1.28.2",
+            "fixed_versions": [
+              "1.26.3",
+              "1.27.2",
+              "1.28.2"
+            ],
+            "cvss": 9.9,
+            "cvss_version": "3.1",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-150035"
+          },
+          {
+            "cve": "CVE-2026-153059",
+            "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+            "affected_versions": "1.18.0 to before 1.26.3; 1.27.0 to before 1.27.2; 1.28.0 to before 1.28.2",
+            "fixed_versions": [
+              "1.26.3",
+              "1.27.2",
+              "1.28.2"
+            ],
+            "cvss": 9.6,
+            "cvss_version": "3.1",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-153059"
+          },
+          {
+            "cve": "CVE-2026-153060",
+            "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+            "affected_versions": "0 to before 1.26.3; 1.27.0 to before 1.27.2; 1.28.0 to before 1.28.2",
+            "fixed_versions": [
+              "1.26.3",
+              "1.27.2",
+              "1.28.2"
+            ],
+            "cvss": 9.9,
+            "cvss_version": "3.1",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-153060"
+          },
+          {
+            "cve": "CVE-2026-153061",
+            "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+            "affected_versions": "1.19.0 to before 1.26.3; 1.27.0 to before 1.27.2; 1.28.0 to before 1.28.2",
+            "fixed_versions": [
+              "1.26.3",
+              "1.27.2",
+              "1.28.2"
+            ],
+            "cvss": 8.5,
+            "cvss_version": "3.1",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-153061"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-capz-2026-12-18",
+          "type": "Vulnerability Alert",
+          "title": "Critical CAPZ identity authorization flaws expose management-cluster and Azure credentials",
+          "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+          "severity": "Critical",
+          "cvss": 9.9,
+          "cves": [
+            "CVE-2026-150035",
+            "CVE-2026-153059",
+            "CVE-2026-153060",
+            "CVE-2026-153061"
+          ],
+          "reported_at": "2026-12-24T01:56:29.139Z",
+          "source_date": "2026-12-18",
+          "source_published_at": "2026-12-18T23:42:02.552Z",
+          "summary": "Kubernetes disclosed four flaws in the Azure infrastructure provider on 18 December. Three are Critical (CVSS 3.1: CVE-2026-150035 and CVE-2026-153060 9.9, CVE-2026-153059 9.6); CVE-2026-153061 is High 8.5. In susceptible multi-tenant management clusters, insufficient authorization of identity references or credential handling may expose cross-namespace secrets, the controller's tokens or permit use of another Azure managed identity. Core Kubernetes clusters without CAPZ are not affected by these issues. No real-world exploitation was established in reviewed sources.",
+          "recommended_action": "Update the CAPZ controller to a fixed supported release (1.26.3, 1.27.2, 1.28.2 or later as applicable); confirm the running controller image/version. Until updated, restrict creation and modification of AzureClusterIdentity and Cluster API objects to trusted administrators. Review identity references, Kubernetes audit logs and Azure sign-in/resource activity for unauthorized cross-namespace access. If exposure is suspected, preserve evidence, revoke and rotate affected tokens and credentials, and investigate.",
+          "relevant_audience": "CAPZ and Kubernetes management-cluster administrators, Azure identity administrators",
+          "affected_technologies": [
+            "Management clusters running affected CAPZ branches; tenant rights to create or modify relevant identity or Cluster API resources"
+          ],
+          "display_identity": {
+            "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+            "company": {
+              "name": "Kubernetes",
+              "domain": "kubernetes.io"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Kubernetes",
+            "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+                "https://www.cve.org/CVERecord?id=CVE-2026-150035",
+                "https://www.cve.org/CVERecord?id=CVE-2026-153059",
+                "https://www.cve.org/CVERecord?id=CVE-2026-153060",
+                "https://www.cve.org/CVERecord?id=CVE-2026-153061"
+              ],
+              "notes": "No confirmed real-world exploitation established in reviewed primary notices.",
+              "reviewed_at": "2026-12-24T01:56:29.139Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/"
+              ],
+              "notes": "Deployment and access conditions vary; usual internet-facing placement not established.",
+              "reviewed_at": "2026-12-24T01:56:29.139Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-150035",
+                "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+                "affected_versions": "0 to before 1.26.3; 1.27.0 to before 1.27.2; 1.28.0 to before 1.28.2",
+                "fixed_versions": [
+                  "1.26.3",
+                  "1.27.2",
+                  "1.28.2"
+                ],
+                "cvss": 9.9,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-150035"
+              },
+              {
+                "cve": "CVE-2026-153059",
+                "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+                "affected_versions": "1.18.0 to before 1.26.3; 1.27.0 to before 1.27.2; 1.28.0 to before 1.28.2",
+                "fixed_versions": [
+                  "1.26.3",
+                  "1.27.2",
+                  "1.28.2"
+                ],
+                "cvss": 9.6,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-153059"
+              },
+              {
+                "cve": "CVE-2026-153060",
+                "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+                "affected_versions": "0 to before 1.26.3; 1.27.0 to before 1.27.2; 1.28.0 to before 1.28.2",
+                "fixed_versions": [
+                  "1.26.3",
+                  "1.27.2",
+                  "1.28.2"
+                ],
+                "cvss": 9.9,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-153060"
+              },
+              {
+                "cve": "CVE-2026-153061",
+                "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+                "affected_versions": "1.19.0 to before 1.26.3; 1.27.0 to before 1.27.2; 1.28.0 to before 1.28.2",
+                "fixed_versions": [
+                  "1.26.3",
+                  "1.27.2",
+                  "1.28.2"
+                ],
+                "cvss": 8.5,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-153061"
+              }
+            ]
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+              "https://www.cve.org/CVERecord?id=CVE-2026-150035",
+              "https://www.cve.org/CVERecord?id=CVE-2026-153059",
+              "https://www.cve.org/CVERecord?id=CVE-2026-153060",
+              "https://www.cve.org/CVERecord?id=CVE-2026-153061"
+            ],
+            "checked_at": "2026-12-24T01:56:29.139Z",
+            "reason": "No verified targeted sector."
+          },
+          "timeline": [
+            "18 December: four Kubernetes CNA records published.",
+            "21–22 December: CNA records updated."
+          ],
+          "sources": [
+            "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-150035",
+            "https://www.cve.org/CVERecord?id=CVE-2026-153059",
+            "https://www.cve.org/CVERecord?id=CVE-2026-153060",
+            "https://www.cve.org/CVERecord?id=CVE-2026-153061"
+          ],
+          "delayed_alert": true,
+          "delay_reason": "First verified from primary evidence during this pass; cause of earlier omission not established.",
+          "formats": {
+            "chat": "*Delayed alert* · Information published 2026-12-18; first verified this pass. Updating remains relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Kubernetes Cluster API Provider Azure (CAPZ)\n*Severity:* Critical\n*CVSS:* 9.9 maximum (CVSS 3.1; see per-CVE scores)\n*CVE:* CVE-2026-150035, CVE-2026-153059, CVE-2026-153060, CVE-2026-153061\n*Affected scope:* Management clusters running affected CAPZ branches; tenant rights to create or modify relevant identity or Cluster API resources\n\n📅 *Timeline*\n18 December: four Kubernetes CNA records published.\n21–22 December: CNA records updated.\n\n🎯 *Relevant audience:* CAPZ and Kubernetes management-cluster administrators, Azure identity administrators\n\n📝 *Summary*\nKubernetes disclosed four flaws in the Azure infrastructure provider on 18 December. Three are Critical (CVSS 3.1: CVE-2026-150035 and CVE-2026-153060 9.9, CVE-2026-153059 9.6); CVE-2026-153061 is High 8.5. In susceptible multi-tenant management clusters, insufficient authorization of identity references or credential handling may expose cross-namespace secrets, the controller's tokens or permit use of another Azure managed identity. Core Kubernetes clusters without CAPZ are not affected by these issues. No real-world exploitation was established in reviewed sources.\n\n✅ *Required action*\nUpdate the CAPZ controller to a fixed supported release (1.26.3, 1.27.2, 1.28.2 or later as applicable); confirm the running controller image/version. Until updated, restrict creation and modification of AzureClusterIdentity and Cluster API objects to trusted administrators. Review identity references, Kubernetes audit logs and Azure sign-in/resource activity for unauthorized cross-namespace access. If exposure is suspected, preserve evidence, revoke and rotate affected tokens and credentials, and investigate.\n\n🔗 *Sources*\nhttps://kubernetes.io/docs/reference/issues-security/official-cve-feed/\nhttps://www.cve.org/CVERecord?id=CVE-2026-150035\nhttps://www.cve.org/CVERecord?id=CVE-2026-153059\nhttps://www.cve.org/CVERecord?id=CVE-2026-153060\nhttps://www.cve.org/CVERecord?id=CVE-2026-153061",
+            "website": "Title: Critical CAPZ identity authorization flaws expose management-cluster and Azure credentials\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.9 maximum (CVSS 3.1; see per-CVE scores)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-150035, CVE-2026-153059, CVE-2026-153060, CVE-2026-153061\n\nOverview: Kubernetes disclosed four flaws in the Azure infrastructure provider on 18 December. Three are Critical (CVSS 3.1: CVE-2026-150035 and CVE-2026-153060 9.9, CVE-2026-153059 9.6); CVE-2026-153061 is High 8.5. In susceptible multi-tenant management clusters, insufficient authorization of identity references or credential handling may expose cross-namespace secrets, the controller's tokens or permit use of another Azure managed identity. Core Kubernetes clusters without CAPZ are not affected by these issues. No real-world exploitation was established in reviewed sources.\n\nAffected Technologies: Management clusters running affected CAPZ branches; tenant rights to create or modify relevant identity or Cluster API resources\n\nTimeline:\n18 December: four Kubernetes CNA records published.\n21–22 December: CNA records updated.\n\nMitigation and Immediate Actions:\nUpdate the CAPZ controller to a fixed supported release (1.26.3, 1.27.2, 1.28.2 or later as applicable); confirm the running controller image/version. Until updated, restrict creation and modification of AzureClusterIdentity and Cluster API objects to trusted administrators. Review identity references, Kubernetes audit logs and Azure sign-in/resource activity for unauthorized cross-namespace access. If exposure is suspected, preserve evidence, revoke and rotate affected tokens and credentials, and investigate.\n\nReferences:\nhttps://kubernetes.io/docs/reference/issues-security/official-cve-feed/\nhttps://www.cve.org/CVERecord?id=CVE-2026-150035\nhttps://www.cve.org/CVERecord?id=CVE-2026-153059\nhttps://www.cve.org/CVERecord?id=CVE-2026-153060\nhttps://www.cve.org/CVERecord?id=CVE-2026-153061"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرات حرجة في CAPZ تتيح الوصول إلى بيانات اعتماد عنقود الإدارة وAzure",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Kubernetes Cluster API Provider Azure (CAPZ)",
+              "summary": "أعلن Kubernetes في 18 ديسمبر عن أربع ثغرات في مزود البنية التحتية لـAzure. ثلاث منها حرجة وفق CVSS 3.1: ‏CVE-2026-150035 وCVE-2026-153060 بدرجة 9.9، وCVE-2026-153059 بدرجة 9.6؛ أما CVE-2026-153061 فعالية بدرجة 8.5. في عناقيد الإدارة متعددة المستأجرين المتأثرة، قد يؤدي القصور في ضبط صلاحيات مراجع الهوية أو معالجة بيانات الاعتماد إلى كشف أسرار نطاقات أسماء أخرى أو رموز المتحكم أو استخدام هوية Azure مُدارة أخرى. لا تتأثر عناقيد Kubernetes الأساسية التي لا تستخدم CAPZ بهذه الثغرات. لم يثبت استغلال فعلي في المصادر التي روجعت.",
+              "recommended_action": "حدّث متحكم CAPZ إلى إصدار مدعوم ومصحح (1.26.3 أو 1.27.2 أو 1.28.2 أو أحدث بحسب الفرع)، وتحقق من إصدار المتحكم الفعلي. إلى حين التحديث، احصر إنشاء وتعديل AzureClusterIdentity وموارد Cluster API بالمسؤولين الموثوقين. راجع مراجع الهوية وسجلات تدقيق Kubernetes ونشاط تسجيل الدخول والموارد في Azure بحثاً عن وصول غير مصرح به بين نطاقات الأسماء. عند الاشتباه بالتعرض، احفظ الأدلة وألغِ وغيّر الرموز وبيانات الاعتماد المتأثرة وحقق في الحادث.",
+              "relevant_audience": "مسؤولو CAPZ وعناقيد إدارة Kubernetes وهويات Azure",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات في 2026-12-18؛ تم التحقق في هذه الدورة، ولا يزال التحديث مهماً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Kubernetes Cluster API Provider Azure (CAPZ)\n*الخطورة:* حرجة\n*CVSS:* 9.9 كحد أقصى وفق CVSS 3.1؛ الدرجات حسب الثغرة\n*CVE:* CVE-2026-150035, CVE-2026-153059, CVE-2026-153060, CVE-2026-153061\n*النطاق المتأثر:* عناقيد الإدارة التي تستخدم فروع CAPZ المتأثرة؛ صلاحيات المستأجر لإنشاء أو تعديل موارد الهوية أو Cluster API ذات الصلة\n\n📅 *التسلسل الزمني*\n18 ديسمبر: نشر أربعة سجلات للثغرات.\n21–22 ديسمبر: تحديث سجلات جهة الترقيم.\n\n🎯 *الجمهور المعني:* مسؤولو CAPZ وعناقيد إدارة Kubernetes وهويات Azure\n\n📝 *الملخص*\nأعلن Kubernetes في 18 ديسمبر عن أربع ثغرات في مزود البنية التحتية لـAzure. ثلاث منها حرجة وفق CVSS 3.1: ‏CVE-2026-150035 وCVE-2026-153060 بدرجة 9.9، وCVE-2026-153059 بدرجة 9.6؛ أما CVE-2026-153061 فعالية بدرجة 8.5. في عناقيد الإدارة متعددة المستأجرين المتأثرة، قد يؤدي القصور في ضبط صلاحيات مراجع الهوية أو معالجة بيانات الاعتماد إلى كشف أسرار نطاقات أسماء أخرى أو رموز المتحكم أو استخدام هوية Azure مُدارة أخرى. لا تتأثر عناقيد Kubernetes الأساسية التي لا تستخدم CAPZ بهذه الثغرات. لم يثبت استغلال فعلي في المصادر التي روجعت.\n\n✅ *الإجراء المطلوب*\nحدّث متحكم CAPZ إلى إصدار مدعوم ومصحح (1.26.3 أو 1.27.2 أو 1.28.2 أو أحدث بحسب الفرع)، وتحقق من إصدار المتحكم الفعلي. إلى حين التحديث، احصر إنشاء وتعديل AzureClusterIdentity وموارد Cluster API بالمسؤولين الموثوقين. راجع مراجع الهوية وسجلات تدقيق Kubernetes ونشاط تسجيل الدخول والموارد في Azure بحثاً عن وصول غير مصرح به بين نطاقات الأسماء. عند الاشتباه بالتعرض، احفظ الأدلة وألغِ وغيّر الرموز وبيانات الاعتماد المتأثرة وحقق في الحادث.\n\n🔗 *المصادر*\nhttps://kubernetes.io/docs/reference/issues-security/official-cve-feed/\nhttps://www.cve.org/CVERecord?id=CVE-2026-150035\nhttps://www.cve.org/CVERecord?id=CVE-2026-153059\nhttps://www.cve.org/CVERecord?id=CVE-2026-153060\nhttps://www.cve.org/CVERecord?id=CVE-2026-153061",
+                "website": "العنوان: ثغرات حرجة في CAPZ تتيح الوصول إلى بيانات اعتماد عنقود الإدارة وAzure\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.9 كحد أقصى وفق CVSS 3.1؛ الدرجات حسب الثغرة\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-150035, CVE-2026-153059, CVE-2026-153060, CVE-2026-153061\n\nنظرة عامة: أعلن Kubernetes في 18 ديسمبر عن أربع ثغرات في مزود البنية التحتية لـAzure. ثلاث منها حرجة وفق CVSS 3.1: ‏CVE-2026-150035 وCVE-2026-153060 بدرجة 9.9، وCVE-2026-153059 بدرجة 9.6؛ أما CVE-2026-153061 فعالية بدرجة 8.5. في عناقيد الإدارة متعددة المستأجرين المتأثرة، قد يؤدي القصور في ضبط صلاحيات مراجع الهوية أو معالجة بيانات الاعتماد إلى كشف أسرار نطاقات أسماء أخرى أو رموز المتحكم أو استخدام هوية Azure مُدارة أخرى. لا تتأثر عناقيد Kubernetes الأساسية التي لا تستخدم CAPZ بهذه الثغرات. لم يثبت استغلال فعلي في المصادر التي روجعت.\n\nالتقنيات المتأثرة: عناقيد الإدارة التي تستخدم فروع CAPZ المتأثرة؛ صلاحيات المستأجر لإنشاء أو تعديل موارد الهوية أو Cluster API ذات الصلة\n\nالتسلسل الزمني:\n18 ديسمبر: نشر أربعة سجلات للثغرات.\n21–22 ديسمبر: تحديث سجلات جهة الترقيم.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث متحكم CAPZ إلى إصدار مدعوم ومصحح (1.26.3 أو 1.27.2 أو 1.28.2 أو أحدث بحسب الفرع)، وتحقق من إصدار المتحكم الفعلي. إلى حين التحديث، احصر إنشاء وتعديل AzureClusterIdentity وموارد Cluster API بالمسؤولين الموثوقين. راجع مراجع الهوية وسجلات تدقيق Kubernetes ونشاط تسجيل الدخول والموارد في Azure بحثاً عن وصول غير مصرح به بين نطاقات الأسماء. عند الاشتباه بالتعرض، احفظ الأدلة وألغِ وغيّر الرموز وبيانات الاعتماد المتأثرة وحقق في الحادث.\n\nالمراجع:\nhttps://kubernetes.io/docs/reference/issues-security/official-cve-feed/\nhttps://www.cve.org/CVERecord?id=CVE-2026-150035\nhttps://www.cve.org/CVERecord?id=CVE-2026-153059\nhttps://www.cve.org/CVERecord?id=CVE-2026-153060\nhttps://www.cve.org/CVERecord?id=CVE-2026-153061"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vulnerability-live-zitadel-2026-12-18",
+      "type": "vulnerability",
+      "title": "Three critical ZITADEL flaws permit cross-organization or instance takeover",
+      "product": "ZITADEL",
+      "cves": [
+        "CVE-2026-155592",
+        "CVE-2026-155594",
+        "CVE-2026-155597"
+      ],
+      "severity": "Critical",
+      "cvss": 9.9,
+      "first_reported_at": "2026-12-24T01:56:29.139Z",
+      "updated_at": "2026-12-24T01:56:29.139Z",
+      "display_identity": {
+        "product": "ZITADEL",
+        "company": {
+          "name": "ZITADEL"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "ZITADEL",
+      "exploitability_status": "unknown",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "assessment": {
+        "vendor": "ZITADEL",
+        "product": "ZITADEL",
+        "exploitability_status": "unknown",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155592",
+            "https://github.com/zitadel/zitadel/security/advisories/GHSA-qx3g-qf45-rmvq",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155594",
+            "https://github.com/zitadel/zitadel/security/advisories/GHSA-68mv-8rxc-2rrr",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155597"
+          ],
+          "notes": "No confirmed real-world exploitation established in reviewed primary notices.",
+          "reviewed_at": "2026-12-24T01:56:29.139Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc"
+          ],
+          "notes": "Deployment and access conditions vary; usual internet-facing placement not established.",
+          "reviewed_at": "2026-12-24T01:56:29.139Z"
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-155592",
+            "product": "ZITADEL",
+            "affected_versions": "4.15.2 to before 4.22.1",
+            "fixed_versions": [
+              "4.22.1"
+            ],
+            "cvss": 9.9,
+            "cvss_version": "3.1",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-155592"
+          },
+          {
+            "cve": "CVE-2026-155594",
+            "product": "ZITADEL",
+            "affected_versions": "4.2.0 to before 4.20.8",
+            "fixed_versions": [
+              "4.20.8"
+            ],
+            "cvss": 9.9,
+            "cvss_version": "3.1",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-155594"
+          },
+          {
+            "cve": "CVE-2026-155597",
+            "product": "ZITADEL",
+            "affected_versions": "4.15.2 to before 4.20.8",
+            "fixed_versions": [
+              "4.20.8"
+            ],
+            "cvss": 9.6,
+            "cvss_version": "3.1",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-155597"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-zitadel-2026-12-18",
+          "type": "Vulnerability Alert",
+          "title": "Three critical ZITADEL flaws permit cross-organization or instance takeover",
+          "product": "ZITADEL",
+          "severity": "Critical",
+          "cvss": 9.9,
+          "cves": [
+            "CVE-2026-155592",
+            "CVE-2026-155594",
+            "CVE-2026-155597"
+          ],
+          "reported_at": "2026-12-24T01:56:29.139Z",
+          "source_date": "2026-12-18",
+          "source_published_at": "2026-12-18T12:28:17.305Z",
+          "summary": "ZITADEL disclosed two privilege-escalation issues on 1 December, and a related cross-organization project authorization flaw on 16 December; CVE records were published on 18 December. CVSS 3.1 scores: CVE-2026-155592 9.9 (4.15.2–4.22.0), CVE-2026-155594 9.9 (4.2.0–4.20.7), CVE-2026-155597 9.6 (4.15.2–4.20.7). An authenticated user with organization management or project-creation rights may gain unauthorized access across organizations, impersonate users or obtain instance-level control. Public organization self-registration can increase risk. The reviewed sources do not establish exploitation in the wild.",
+          "recommended_action": "Upgrade to 4.22.1 or a later supported fixed release to address all three. Version 4.20.8 addressed only the two earlier flaws. Until updated, consider disabling public organization registration and restricting organization-owner, user-management and project-creation rights to trusted users. Review projects, role assignments, user identities, token issuance and audit logs for unauthorized changes; revoke suspicious access and preserve evidence if compromise is suspected. Verify the running version.",
+          "relevant_audience": "ZITADEL operators, identity and access management teams",
+          "affected_technologies": [
+            "Self-hosted ZITADEL versions from 4.2.0; affected ranges differ by CVE (see component scores and versions)"
+          ],
+          "display_identity": {
+            "product": "ZITADEL",
+            "company": {
+              "name": "ZITADEL"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "ZITADEL",
+            "product": "ZITADEL",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc",
+                "https://www.cve.org/CVERecord?id=CVE-2026-155592",
+                "https://github.com/zitadel/zitadel/security/advisories/GHSA-qx3g-qf45-rmvq",
+                "https://www.cve.org/CVERecord?id=CVE-2026-155594",
+                "https://github.com/zitadel/zitadel/security/advisories/GHSA-68mv-8rxc-2rrr",
+                "https://www.cve.org/CVERecord?id=CVE-2026-155597"
+              ],
+              "notes": "No confirmed real-world exploitation established in reviewed primary notices.",
+              "reviewed_at": "2026-12-24T01:56:29.139Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc"
+              ],
+              "notes": "Deployment and access conditions vary; usual internet-facing placement not established.",
+              "reviewed_at": "2026-12-24T01:56:29.139Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-155592",
+                "product": "ZITADEL",
+                "affected_versions": "4.15.2 to before 4.22.1",
+                "fixed_versions": [
+                  "4.22.1"
+                ],
+                "cvss": 9.9,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-155592"
+              },
+              {
+                "cve": "CVE-2026-155594",
+                "product": "ZITADEL",
+                "affected_versions": "4.2.0 to before 4.20.8",
+                "fixed_versions": [
+                  "4.20.8"
+                ],
+                "cvss": 9.9,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-155594"
+              },
+              {
+                "cve": "CVE-2026-155597",
+                "product": "ZITADEL",
+                "affected_versions": "4.15.2 to before 4.20.8",
+                "fixed_versions": [
+                  "4.20.8"
+                ],
+                "cvss": 9.6,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-155597"
+              }
+            ]
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc",
+              "https://www.cve.org/CVERecord?id=CVE-2026-155592",
+              "https://github.com/zitadel/zitadel/security/advisories/GHSA-qx3g-qf45-rmvq",
+              "https://www.cve.org/CVERecord?id=CVE-2026-155594",
+              "https://github.com/zitadel/zitadel/security/advisories/GHSA-68mv-8rxc-2rrr",
+              "https://www.cve.org/CVERecord?id=CVE-2026-155597"
+            ],
+            "checked_at": "2026-12-24T01:56:29.139Z",
+            "reason": "No verified targeted sector."
+          },
+          "timeline": [
+            "1 December: two privilege-escalation advisories.",
+            "16 December: cross-organization project advisory and 4.22.1 fix.",
+            "18 December: CNA CVE records published."
+          ],
+          "sources": [
+            "https://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155592",
+            "https://github.com/zitadel/zitadel/security/advisories/GHSA-qx3g-qf45-rmvq",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155594",
+            "https://github.com/zitadel/zitadel/security/advisories/GHSA-68mv-8rxc-2rrr",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155597"
+          ],
+          "delayed_alert": true,
+          "delay_reason": "First verified from primary evidence during this pass; cause of earlier omission not established.",
+          "formats": {
+            "chat": "*Delayed alert* · Information published 2026-12-18; first verified this pass. Updating remains relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* ZITADEL\n*Severity:* Critical\n*CVSS:* 9.9 maximum (CVSS 3.1; see per-CVE scores)\n*CVE:* CVE-2026-155592, CVE-2026-155594, CVE-2026-155597\n*Affected scope:* Self-hosted ZITADEL versions from 4.2.0; affected ranges differ by CVE (see component scores and versions)\n\n📅 *Timeline*\n1 December: two privilege-escalation advisories.\n16 December: cross-organization project advisory and 4.22.1 fix.\n18 December: CNA CVE records published.\n\n🎯 *Relevant audience:* ZITADEL operators, identity and access management teams\n\n📝 *Summary*\nZITADEL disclosed two privilege-escalation issues on 1 December, and a related cross-organization project authorization flaw on 16 December; CVE records were published on 18 December. CVSS 3.1 scores: CVE-2026-155592 9.9 (4.15.2–4.22.0), CVE-2026-155594 9.9 (4.2.0–4.20.7), CVE-2026-155597 9.6 (4.15.2–4.20.7). An authenticated user with organization management or project-creation rights may gain unauthorized access across organizations, impersonate users or obtain instance-level control. Public organization self-registration can increase risk. The reviewed sources do not establish exploitation in the wild.\n\n✅ *Required action*\nUpgrade to 4.22.1 or a later supported fixed release to address all three. Version 4.20.8 addressed only the two earlier flaws. Until updated, consider disabling public organization registration and restricting organization-owner, user-management and project-creation rights to trusted users. Review projects, role assignments, user identities, token issuance and audit logs for unauthorized changes; revoke suspicious access and preserve evidence if compromise is suspected. Verify the running version.\n\n🔗 *Sources*\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc\nhttps://www.cve.org/CVERecord?id=CVE-2026-155592\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-qx3g-qf45-rmvq\nhttps://www.cve.org/CVERecord?id=CVE-2026-155594\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-68mv-8rxc-2rrr\nhttps://www.cve.org/CVERecord?id=CVE-2026-155597",
+            "website": "Title: Three critical ZITADEL flaws permit cross-organization or instance takeover\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.9 maximum (CVSS 3.1; see per-CVE scores)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-155592, CVE-2026-155594, CVE-2026-155597\n\nOverview: ZITADEL disclosed two privilege-escalation issues on 1 December, and a related cross-organization project authorization flaw on 16 December; CVE records were published on 18 December. CVSS 3.1 scores: CVE-2026-155592 9.9 (4.15.2–4.22.0), CVE-2026-155594 9.9 (4.2.0–4.20.7), CVE-2026-155597 9.6 (4.15.2–4.20.7). An authenticated user with organization management or project-creation rights may gain unauthorized access across organizations, impersonate users or obtain instance-level control. Public organization self-registration can increase risk. The reviewed sources do not establish exploitation in the wild.\n\nAffected Technologies: Self-hosted ZITADEL versions from 4.2.0; affected ranges differ by CVE (see component scores and versions)\n\nTimeline:\n1 December: two privilege-escalation advisories.\n16 December: cross-organization project advisory and 4.22.1 fix.\n18 December: CNA CVE records published.\n\nMitigation and Immediate Actions:\nUpgrade to 4.22.1 or a later supported fixed release to address all three. Version 4.20.8 addressed only the two earlier flaws. Until updated, consider disabling public organization registration and restricting organization-owner, user-management and project-creation rights to trusted users. Review projects, role assignments, user identities, token issuance and audit logs for unauthorized changes; revoke suspicious access and preserve evidence if compromise is suspected. Verify the running version.\n\nReferences:\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc\nhttps://www.cve.org/CVERecord?id=CVE-2026-155592\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-qx3g-qf45-rmvq\nhttps://www.cve.org/CVERecord?id=CVE-2026-155594\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-68mv-8rxc-2rrr\nhttps://www.cve.org/CVERecord?id=CVE-2026-155597"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثلاث ثغرات حرجة في ZITADEL تتيح الاستيلاء عبر المؤسسات أو على المثيل",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "ZITADEL",
+              "summary": "أفصح ZITADEL في 1 ديسمبر عن ثغرتين لتصعيد الصلاحيات، وفي 16 ديسمبر عن ثغرة مرتبطة بتجاوز صلاحيات المشاريع عبر المؤسسات؛ ونشرت سجلات CVE في 18 ديسمبر. درجات CVSS 3.1: ‏CVE-2026-155592 بدرجة 9.9 (4.15.2–4.22.0)، وCVE-2026-155594 بدرجة 9.9 (4.2.0–4.20.7)، وCVE-2026-155597 بدرجة 9.6 (4.15.2–4.20.7). قد يتمكن مستخدم مصادق عليه يملك صلاحيات إدارة المؤسسة أو إنشاء المشاريع من الوصول غير المصرح به عبر المؤسسات أو انتحال المستخدمين أو التحكم بالمثيل. وقد يزيد التسجيل الذاتي العام للمؤسسات من المخاطر. لم يثبت الاستغلال الفعلي في المصادر التي روجعت.",
+              "recommended_action": "حدّث إلى 4.22.1 أو إصدار مدعوم ومصحح أحدث لمعالجة الثغرات الثلاث. يعالج 4.20.8 الثغرتين الأقدم فقط. إلى حين التحديث، ادرس تعطيل التسجيل العام للمؤسسات وحصر صلاحيات مالك المؤسسة وإدارة المستخدمين وإنشاء المشاريع بالمستخدمين الموثوقين. راجع المشاريع والأدوار وهويات المستخدمين وإصدار الرموز وسجلات التدقيق بحثاً عن تغييرات غير مصرح بها؛ ألغِ الوصول المشبوه واحفظ الأدلة عند الاشتباه باختراق. تحقق من الإصدار الفعلي.",
+              "relevant_audience": "مشغلو ZITADEL وفرق إدارة الهوية والوصول",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات في 2026-12-18؛ تم التحقق في هذه الدورة، ولا يزال التحديث مهماً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* ZITADEL\n*الخطورة:* حرجة\n*CVSS:* 9.9 كحد أقصى وفق CVSS 3.1؛ الدرجات حسب الثغرة\n*CVE:* CVE-2026-155592, CVE-2026-155594, CVE-2026-155597\n*النطاق المتأثر:* إصدارات ZITADEL المستضافة ذاتياً بدءاً من 4.2.0؛ يختلف نطاق التأثر حسب الثغرة\n\n📅 *التسلسل الزمني*\n1 ديسمبر: تنبيهان لتصعيد الصلاحيات.\n16 ديسمبر: تنبيه تجاوز صلاحيات المشاريع والإصلاح 4.22.1.\n18 ديسمبر: نشر سجلات CVE.\n\n🎯 *الجمهور المعني:* مشغلو ZITADEL وفرق إدارة الهوية والوصول\n\n📝 *الملخص*\nأفصح ZITADEL في 1 ديسمبر عن ثغرتين لتصعيد الصلاحيات، وفي 16 ديسمبر عن ثغرة مرتبطة بتجاوز صلاحيات المشاريع عبر المؤسسات؛ ونشرت سجلات CVE في 18 ديسمبر. درجات CVSS 3.1: ‏CVE-2026-155592 بدرجة 9.9 (4.15.2–4.22.0)، وCVE-2026-155594 بدرجة 9.9 (4.2.0–4.20.7)، وCVE-2026-155597 بدرجة 9.6 (4.15.2–4.20.7). قد يتمكن مستخدم مصادق عليه يملك صلاحيات إدارة المؤسسة أو إنشاء المشاريع من الوصول غير المصرح به عبر المؤسسات أو انتحال المستخدمين أو التحكم بالمثيل. وقد يزيد التسجيل الذاتي العام للمؤسسات من المخاطر. لم يثبت الاستغلال الفعلي في المصادر التي روجعت.\n\n✅ *الإجراء المطلوب*\nحدّث إلى 4.22.1 أو إصدار مدعوم ومصحح أحدث لمعالجة الثغرات الثلاث. يعالج 4.20.8 الثغرتين الأقدم فقط. إلى حين التحديث، ادرس تعطيل التسجيل العام للمؤسسات وحصر صلاحيات مالك المؤسسة وإدارة المستخدمين وإنشاء المشاريع بالمستخدمين الموثوقين. راجع المشاريع والأدوار وهويات المستخدمين وإصدار الرموز وسجلات التدقيق بحثاً عن تغييرات غير مصرح بها؛ ألغِ الوصول المشبوه واحفظ الأدلة عند الاشتباه باختراق. تحقق من الإصدار الفعلي.\n\n🔗 *المصادر*\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc\nhttps://www.cve.org/CVERecord?id=CVE-2026-155592\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-qx3g-qf45-rmvq\nhttps://www.cve.org/CVERecord?id=CVE-2026-155594\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-68mv-8rxc-2rrr\nhttps://www.cve.org/CVERecord?id=CVE-2026-155597",
+                "website": "العنوان: ثلاث ثغرات حرجة في ZITADEL تتيح الاستيلاء عبر المؤسسات أو على المثيل\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.9 كحد أقصى وفق CVSS 3.1؛ الدرجات حسب الثغرة\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-155592, CVE-2026-155594, CVE-2026-155597\n\nنظرة عامة: أفصح ZITADEL في 1 ديسمبر عن ثغرتين لتصعيد الصلاحيات، وفي 16 ديسمبر عن ثغرة مرتبطة بتجاوز صلاحيات المشاريع عبر المؤسسات؛ ونشرت سجلات CVE في 18 ديسمبر. درجات CVSS 3.1: ‏CVE-2026-155592 بدرجة 9.9 (4.15.2–4.22.0)، وCVE-2026-155594 بدرجة 9.9 (4.2.0–4.20.7)، وCVE-2026-155597 بدرجة 9.6 (4.15.2–4.20.7). قد يتمكن مستخدم مصادق عليه يملك صلاحيات إدارة المؤسسة أو إنشاء المشاريع من الوصول غير المصرح به عبر المؤسسات أو انتحال المستخدمين أو التحكم بالمثيل. وقد يزيد التسجيل الذاتي العام للمؤسسات من المخاطر. لم يثبت الاستغلال الفعلي في المصادر التي روجعت.\n\nالتقنيات المتأثرة: إصدارات ZITADEL المستضافة ذاتياً بدءاً من 4.2.0؛ يختلف نطاق التأثر حسب الثغرة\n\nالتسلسل الزمني:\n1 ديسمبر: تنبيهان لتصعيد الصلاحيات.\n16 ديسمبر: تنبيه تجاوز صلاحيات المشاريع والإصلاح 4.22.1.\n18 ديسمبر: نشر سجلات CVE.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث إلى 4.22.1 أو إصدار مدعوم ومصحح أحدث لمعالجة الثغرات الثلاث. يعالج 4.20.8 الثغرتين الأقدم فقط. إلى حين التحديث، ادرس تعطيل التسجيل العام للمؤسسات وحصر صلاحيات مالك المؤسسة وإدارة المستخدمين وإنشاء المشاريع بالمستخدمين الموثوقين. راجع المشاريع والأدوار وهويات المستخدمين وإصدار الرموز وسجلات التدقيق بحثاً عن تغييرات غير مصرح بها؛ ألغِ الوصول المشبوه واحفظ الأدلة عند الاشتباه باختراق. تحقق من الإصدار الفعلي.\n\nالمراجع:\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc\nhttps://www.cve.org/CVERecord?id=CVE-2026-155592\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-qx3g-qf45-rmvq\nhttps://www.cve.org/CVERecord?id=CVE-2026-155594\nhttps://github.com/zitadel/zitadel/security/advisories/GHSA-68mv-8rxc-2rrr\nhttps://www.cve.org/CVERecord?id=CVE-2026-155597"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vulnerability-live-lxd-2026-12-18",
+      "type": "vulnerability",
+      "title": "Canonical LXD fixes nine critical isolation and authorization vulnerabilities",
+      "product": "Canonical LXD / MicroCloud",
+      "cves": [
+        "CVE-2026-153054",
+        "CVE-2026-153033",
+        "CVE-2026-153056",
+        "CVE-2026-153051",
+        "CVE-2026-127164",
+        "CVE-2026-153053",
+        "CVE-2026-153050",
+        "CVE-2026-153047",
+        "CVE-2026-153034"
+      ],
+      "severity": "Critical",
+      "cvss": 9.9,
+      "first_reported_at": "2026-12-24T01:56:29.139Z",
+      "updated_at": "2026-12-24T01:56:29.139Z",
+      "display_identity": {
+        "product": "Canonical LXD / MicroCloud",
+        "company": {
+          "name": "Canonical",
+          "domain": "canonical.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Canonical",
+      "exploitability_status": "unknown",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "assessment": {
+        "vendor": "Canonical",
+        "product": "Canonical LXD / MicroCloud",
+        "exploitability_status": "unknown",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "https://discourse.ubuntu.com/t/lxd-6-10-4-lts-has-been-released/93344"
+          ],
+          "notes": "No confirmed real-world exploitation established in reviewed primary notices.",
+          "reviewed_at": "2026-12-24T01:56:29.139Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          ],
+          "notes": "Deployment and access conditions vary; usual internet-facing placement not established.",
+          "reviewed_at": "2026-12-24T01:56:29.139Z"
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-153054",
+            "product": "LXD",
+            "cvss": 9.9,
+            "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+            "fixed_versions": [
+              "4.0.18",
+              "5.0.14",
+              "5.21.12",
+              "6.10.4"
+            ],
+            "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          },
+          {
+            "cve": "CVE-2026-153033",
+            "product": "LXD",
+            "cvss": 9.9,
+            "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+            "fixed_versions": [
+              "4.0.18",
+              "5.0.14",
+              "5.21.12",
+              "6.10.4"
+            ],
+            "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          },
+          {
+            "cve": "CVE-2026-153056",
+            "product": "LXD",
+            "cvss": 9.9,
+            "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+            "fixed_versions": [
+              "4.0.18",
+              "5.0.14",
+              "5.21.12",
+              "6.10.4"
+            ],
+            "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          },
+          {
+            "cve": "CVE-2026-153051",
+            "product": "LXD",
+            "cvss": 9.9,
+            "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+            "fixed_versions": [
+              "4.0.18",
+              "5.0.14",
+              "5.21.12",
+              "6.10.4"
+            ],
+            "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          },
+          {
+            "cve": "CVE-2026-127164",
+            "product": "LXD",
+            "cvss": 9.9,
+            "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+            "fixed_versions": [
+              "4.0.18",
+              "5.0.14",
+              "5.21.12",
+              "6.10.4"
+            ],
+            "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          },
+          {
+            "cve": "CVE-2026-153053",
+            "product": "LXD",
+            "cvss": 9.9,
+            "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+            "fixed_versions": [
+              "4.0.18",
+              "5.0.14",
+              "5.21.12",
+              "6.10.4"
+            ],
+            "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          },
+          {
+            "cve": "CVE-2026-153050",
+            "product": "LXD",
+            "cvss": 9.9,
+            "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+            "fixed_versions": [
+              "4.0.18",
+              "5.0.14",
+              "5.21.12",
+              "6.10.4"
+            ],
+            "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          },
+          {
+            "cve": "CVE-2026-153047",
+            "product": "LXD",
+            "cvss": 9.9,
+            "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+            "fixed_versions": [
+              "4.0.18",
+              "5.0.14",
+              "5.21.12",
+              "6.10.4"
+            ],
+            "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          },
+          {
+            "cve": "CVE-2026-153034",
+            "product": "LXD",
+            "cvss": 9.9,
+            "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+            "fixed_versions": [
+              "4.0.18",
+              "5.0.14",
+              "5.21.12",
+              "6.10.4"
+            ],
+            "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-lxd-2026-12-18",
+          "type": "Vulnerability Alert",
+          "title": "Canonical LXD fixes nine critical isolation and authorization vulnerabilities",
+          "product": "Canonical LXD / MicroCloud",
+          "severity": "Critical",
+          "cvss": 9.9,
+          "cves": [
+            "CVE-2026-153054",
+            "CVE-2026-153033",
+            "CVE-2026-153056",
+            "CVE-2026-153051",
+            "CVE-2026-127164",
+            "CVE-2026-153053",
+            "CVE-2026-153050",
+            "CVE-2026-153047",
+            "CVE-2026-153034"
+          ],
+          "reported_at": "2026-12-24T01:56:29.139Z",
+          "source_date": "2026-12-18",
+          "summary": "Canonical's December 18 advisory records nine Critical vulnerabilities, each rated 9.9 by the vendor, plus High and Moderate issues addressed in the same release. The critical set affects storage handling, host isolation, authorization and network isolation; depending on the affected feature, restricted project users may gain host-root privileges, read or alter host or other tenants' data, or interfere with networking. Canonical lists fixed 6.10.4 in 6/candidate on 18 December and 4.0.18, 5.0.14, 5.21.12 in their corresponding candidate channels on 21 December. Stable-channel availability was not established by the reviewed advisory. No confirmed exploitation was established.",
+          "recommended_action": "Follow the Canonical security notice to update the affected LXD snap to the fixed version for its branch, using the stated candidate channel until stable availability is verified. MicroCloud users should update the corresponding LXD component; Canonical does not require updating the other MicroCloud components for these issues. Verify the installed snap revision and version against the advisory. Restrict untrusted access to affected project operations and management interfaces while arranging the update; review host, project and network activity for suspected unauthorized changes.",
+          "relevant_audience": "LXD and MicroCloud administrators, Linux virtualization and multi-tenant infrastructure teams",
+          "affected_technologies": [
+            "Supported vulnerable LXD installations; corresponding LXD component in MicroCloud; fixed candidate-channel snaps listed below"
+          ],
+          "display_identity": {
+            "product": "Canonical LXD / MicroCloud",
+            "company": {
+              "name": "Canonical",
+              "domain": "canonical.com"
+            },
+            "affected_organizations": []
+          },
+          "assessment": {
+            "vendor": "Canonical",
+            "product": "Canonical LXD / MicroCloud",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "https://discourse.ubuntu.com/t/lxd-6-10-4-lts-has-been-released/93344"
+              ],
+              "notes": "No confirmed real-world exploitation established in reviewed primary notices.",
+              "reviewed_at": "2026-12-24T01:56:29.139Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              ],
+              "notes": "Deployment and access conditions vary; usual internet-facing placement not established.",
+              "reviewed_at": "2026-12-24T01:56:29.139Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-153054",
+                "product": "LXD",
+                "cvss": 9.9,
+                "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+                "fixed_versions": [
+                  "4.0.18",
+                  "5.0.14",
+                  "5.21.12",
+                  "6.10.4"
+                ],
+                "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              },
+              {
+                "cve": "CVE-2026-153033",
+                "product": "LXD",
+                "cvss": 9.9,
+                "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+                "fixed_versions": [
+                  "4.0.18",
+                  "5.0.14",
+                  "5.21.12",
+                  "6.10.4"
+                ],
+                "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              },
+              {
+                "cve": "CVE-2026-153056",
+                "product": "LXD",
+                "cvss": 9.9,
+                "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+                "fixed_versions": [
+                  "4.0.18",
+                  "5.0.14",
+                  "5.21.12",
+                  "6.10.4"
+                ],
+                "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              },
+              {
+                "cve": "CVE-2026-153051",
+                "product": "LXD",
+                "cvss": 9.9,
+                "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+                "fixed_versions": [
+                  "4.0.18",
+                  "5.0.14",
+                  "5.21.12",
+                  "6.10.4"
+                ],
+                "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              },
+              {
+                "cve": "CVE-2026-127164",
+                "product": "LXD",
+                "cvss": 9.9,
+                "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+                "fixed_versions": [
+                  "4.0.18",
+                  "5.0.14",
+                  "5.21.12",
+                  "6.10.4"
+                ],
+                "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              },
+              {
+                "cve": "CVE-2026-153053",
+                "product": "LXD",
+                "cvss": 9.9,
+                "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+                "fixed_versions": [
+                  "4.0.18",
+                  "5.0.14",
+                  "5.21.12",
+                  "6.10.4"
+                ],
+                "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              },
+              {
+                "cve": "CVE-2026-153050",
+                "product": "LXD",
+                "cvss": 9.9,
+                "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+                "fixed_versions": [
+                  "4.0.18",
+                  "5.0.14",
+                  "5.21.12",
+                  "6.10.4"
+                ],
+                "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              },
+              {
+                "cve": "CVE-2026-153047",
+                "product": "LXD",
+                "cvss": 9.9,
+                "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+                "fixed_versions": [
+                  "4.0.18",
+                  "5.0.14",
+                  "5.21.12",
+                  "6.10.4"
+                ],
+                "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              },
+              {
+                "cve": "CVE-2026-153034",
+                "product": "LXD",
+                "cvss": 9.9,
+                "cvss_source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+                "affected_versions": "Affected supported LXD branches; consult Canonical's per-advisory scope",
+                "fixed_versions": [
+                  "4.0.18",
+                  "5.0.14",
+                  "5.21.12",
+                  "6.10.4"
+                ],
+                "source": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/"
+              }
+            ]
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+              "https://discourse.ubuntu.com/t/lxd-6-10-4-lts-has-been-released/93344"
+            ],
+            "checked_at": "2026-12-24T01:56:29.139Z",
+            "reason": "No verified targeted sector."
+          },
+          "timeline": [
+            "18 December: Canonical notice and 6.10.4 candidate release.",
+            "21 December: fixed candidate snaps listed for 4.0, 5.0 and 5.21."
+          ],
+          "sources": [
+            "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/",
+            "https://discourse.ubuntu.com/t/lxd-6-10-4-lts-has-been-released/93344"
+          ],
+          "delayed_alert": true,
+          "delay_reason": "First verified from primary evidence during this pass; cause of earlier omission not established.",
+          "formats": {
+            "chat": "*Delayed alert* · Information published 2026-12-18; first verified this pass. Updating remains relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Canonical LXD / MicroCloud\n*Severity:* Critical\n*CVSS:* 9.9 each (vendor)\n*CVE:* CVE-2026-153054, CVE-2026-153033, CVE-2026-153056, CVE-2026-153051, CVE-2026-127164, CVE-2026-153053, CVE-2026-153050, CVE-2026-153047, CVE-2026-153034\n*Affected scope:* Supported vulnerable LXD installations; corresponding LXD component in MicroCloud; fixed candidate-channel snaps listed below\n\n📅 *Timeline*\n18 December: Canonical notice and 6.10.4 candidate release.\n21 December: fixed candidate snaps listed for 4.0, 5.0 and 5.21.\n\n🎯 *Relevant audience:* LXD and MicroCloud administrators, Linux virtualization and multi-tenant infrastructure teams\n\n📝 *Summary*\nCanonical's December 18 advisory records nine Critical vulnerabilities, each rated 9.9 by the vendor, plus High and Moderate issues addressed in the same release. The critical set affects storage handling, host isolation, authorization and network isolation; depending on the affected feature, restricted project users may gain host-root privileges, read or alter host or other tenants' data, or interfere with networking. Canonical lists fixed 6.10.4 in 6/candidate on 18 December and 4.0.18, 5.0.14, 5.21.12 in their corresponding candidate channels on 21 December. Stable-channel availability was not established by the reviewed advisory. No confirmed exploitation was established.\n\n✅ *Required action*\nFollow the Canonical security notice to update the affected LXD snap to the fixed version for its branch, using the stated candidate channel until stable availability is verified. MicroCloud users should update the corresponding LXD component; Canonical does not require updating the other MicroCloud components for these issues. Verify the installed snap revision and version against the advisory. Restrict untrusted access to affected project operations and management interfaces while arranging the update; review host, project and network activity for suspected unauthorized changes.\n\n🔗 *Sources*\nhttps://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/\nhttps://discourse.ubuntu.com/t/lxd-6-10-4-lts-has-been-released/93344",
+            "website": "Title: Canonical LXD fixes nine critical isolation and authorization vulnerabilities\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.9 each (vendor)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-153054, CVE-2026-153033, CVE-2026-153056, CVE-2026-153051, CVE-2026-127164, CVE-2026-153053, CVE-2026-153050, CVE-2026-153047, CVE-2026-153034\n\nOverview: Canonical's December 18 advisory records nine Critical vulnerabilities, each rated 9.9 by the vendor, plus High and Moderate issues addressed in the same release. The critical set affects storage handling, host isolation, authorization and network isolation; depending on the affected feature, restricted project users may gain host-root privileges, read or alter host or other tenants' data, or interfere with networking. Canonical lists fixed 6.10.4 in 6/candidate on 18 December and 4.0.18, 5.0.14, 5.21.12 in their corresponding candidate channels on 21 December. Stable-channel availability was not established by the reviewed advisory. No confirmed exploitation was established.\n\nAffected Technologies: Supported vulnerable LXD installations; corresponding LXD component in MicroCloud; fixed candidate-channel snaps listed below\n\nTimeline:\n18 December: Canonical notice and 6.10.4 candidate release.\n21 December: fixed candidate snaps listed for 4.0, 5.0 and 5.21.\n\nMitigation and Immediate Actions:\nFollow the Canonical security notice to update the affected LXD snap to the fixed version for its branch, using the stated candidate channel until stable availability is verified. MicroCloud users should update the corresponding LXD component; Canonical does not require updating the other MicroCloud components for these issues. Verify the installed snap revision and version against the advisory. Restrict untrusted access to affected project operations and management interfaces while arranging the update; review host, project and network activity for suspected unauthorized changes.\n\nReferences:\nhttps://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/\nhttps://discourse.ubuntu.com/t/lxd-6-10-4-lts-has-been-released/93344"
+          },
+          "translations": {
+            "ar": {
+              "title": "Canonical تصلح تسع ثغرات حرجة في عزل وصلاحيات LXD",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Canonical LXD / MicroCloud",
+              "summary": "يسجل تنبيه Canonical في 18 ديسمبر تسع ثغرات حرجة بدرجة 9.9 لكل منها وفق المزود، إضافة إلى ثغرات عالية ومتوسطة عولجت في الإصدار نفسه. وتشمل الثغرات الحرجة معالجة التخزين وعزل المضيف والصلاحيات وعزل الشبكات؛ وقد يتمكن مستخدمو المشاريع المقيدة، بحسب الميزة المتأثرة، من الحصول على صلاحيات root على المضيف أو قراءة أو تعديل بيانات المضيف أو مستأجرين آخرين أو التأثير في الشبكات. يسرد المزود الإصدار المصحح 6.10.4 في قناة 6/candidate بتاريخ 18 ديسمبر، والإصدارات 4.0.18 و5.0.14 و5.21.12 في قنوات candidate المقابلة في 21 ديسمبر. لم يثبت توفر الإصلاحات في القنوات المستقرة من التنبيه المراجع، ولم يثبت استغلال فعلي.",
+              "recommended_action": "اتبع تنبيه Canonical الأمني لتحديث حزمة LXD snap إلى الإصدار المصحح للفرع المناسب، باستخدام قناة candidate المحددة إلى أن يتم التحقق من توفر القناة المستقرة. على مستخدمي MicroCloud تحديث مكوّن LXD المقابل؛ ولا يشترط المزود تحديث المكونات الأخرى لهذه الثغرات. تحقق من رقم مراجعة الحزمة وإصدارها مقارنة بالتنبيه. قيّد الوصول غير الموثوق إلى عمليات المشاريع المتأثرة وواجهات الإدارة أثناء ترتيب التحديث، وراجع نشاط المضيف والمشاريع والشبكات بحثاً عن تغييرات غير مصرح بها.",
+              "relevant_audience": "مسؤولو LXD وMicroCloud وفرق البنية الافتراضية متعددة المستأجرين على Linux",
+              "formats": {
+                "chat": "*تنبيه متأخر* · نُشرت المعلومات في 2026-12-18؛ تم التحقق في هذه الدورة، ولا يزال التحديث مهماً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Canonical LXD / MicroCloud\n*الخطورة:* حرجة\n*CVSS:* 9.9 لكل ثغرة وفق المزود\n*CVE:* CVE-2026-153054, CVE-2026-153033, CVE-2026-153056, CVE-2026-153051, CVE-2026-127164, CVE-2026-153053, CVE-2026-153050, CVE-2026-153047, CVE-2026-153034\n*النطاق المتأثر:* تثبيتات LXD المدعومة والمتأثرة ومكوّن LXD في MicroCloud؛ إصدارات candidate المصححة موضحة أدناه\n\n📅 *التسلسل الزمني*\n18 ديسمبر: تنبيه Canonical وإصدار 6.10.4 في قناة candidate.\n21 ديسمبر: إدراج إصدارات candidate المصححة للفروع 4.0 و5.0 و5.21.\n\n🎯 *الجمهور المعني:* مسؤولو LXD وMicroCloud وفرق البنية الافتراضية متعددة المستأجرين على Linux\n\n📝 *الملخص*\nيسجل تنبيه Canonical في 18 ديسمبر تسع ثغرات حرجة بدرجة 9.9 لكل منها وفق المزود، إضافة إلى ثغرات عالية ومتوسطة عولجت في الإصدار نفسه. وتشمل الثغرات الحرجة معالجة التخزين وعزل المضيف والصلاحيات وعزل الشبكات؛ وقد يتمكن مستخدمو المشاريع المقيدة، بحسب الميزة المتأثرة، من الحصول على صلاحيات root على المضيف أو قراءة أو تعديل بيانات المضيف أو مستأجرين آخرين أو التأثير في الشبكات. يسرد المزود الإصدار المصحح 6.10.4 في قناة 6/candidate بتاريخ 18 ديسمبر، والإصدارات 4.0.18 و5.0.14 و5.21.12 في قنوات candidate المقابلة في 21 ديسمبر. لم يثبت توفر الإصلاحات في القنوات المستقرة من التنبيه المراجع، ولم يثبت استغلال فعلي.\n\n✅ *الإجراء المطلوب*\nاتبع تنبيه Canonical الأمني لتحديث حزمة LXD snap إلى الإصدار المصحح للفرع المناسب، باستخدام قناة candidate المحددة إلى أن يتم التحقق من توفر القناة المستقرة. على مستخدمي MicroCloud تحديث مكوّن LXD المقابل؛ ولا يشترط المزود تحديث المكونات الأخرى لهذه الثغرات. تحقق من رقم مراجعة الحزمة وإصدارها مقارنة بالتنبيه. قيّد الوصول غير الموثوق إلى عمليات المشاريع المتأثرة وواجهات الإدارة أثناء ترتيب التحديث، وراجع نشاط المضيف والمشاريع والشبكات بحثاً عن تغييرات غير مصرح بها.\n\n🔗 *المصادر*\nhttps://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/\nhttps://discourse.ubuntu.com/t/lxd-6-10-4-lts-has-been-released/93344",
+                "website": "العنوان: Canonical تصلح تسع ثغرات حرجة في عزل وصلاحيات LXD\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.9 لكل ثغرة وفق المزود\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-153054, CVE-2026-153033, CVE-2026-153056, CVE-2026-153051, CVE-2026-127164, CVE-2026-153053, CVE-2026-153050, CVE-2026-153047, CVE-2026-153034\n\nنظرة عامة: يسجل تنبيه Canonical في 18 ديسمبر تسع ثغرات حرجة بدرجة 9.9 لكل منها وفق المزود، إضافة إلى ثغرات عالية ومتوسطة عولجت في الإصدار نفسه. وتشمل الثغرات الحرجة معالجة التخزين وعزل المضيف والصلاحيات وعزل الشبكات؛ وقد يتمكن مستخدمو المشاريع المقيدة، بحسب الميزة المتأثرة، من الحصول على صلاحيات root على المضيف أو قراءة أو تعديل بيانات المضيف أو مستأجرين آخرين أو التأثير في الشبكات. يسرد المزود الإصدار المصحح 6.10.4 في قناة 6/candidate بتاريخ 18 ديسمبر، والإصدارات 4.0.18 و5.0.14 و5.21.12 في قنوات candidate المقابلة في 21 ديسمبر. لم يثبت توفر الإصلاحات في القنوات المستقرة من التنبيه المراجع، ولم يثبت استغلال فعلي.\n\nالتقنيات المتأثرة: تثبيتات LXD المدعومة والمتأثرة ومكوّن LXD في MicroCloud؛ إصدارات candidate المصححة موضحة أدناه\n\nالتسلسل الزمني:\n18 ديسمبر: تنبيه Canonical وإصدار 6.10.4 في قناة candidate.\n21 ديسمبر: إدراج إصدارات candidate المصححة للفروع 4.0 و5.0 و5.21.\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع تنبيه Canonical الأمني لتحديث حزمة LXD snap إلى الإصدار المصحح للفرع المناسب، باستخدام قناة candidate المحددة إلى أن يتم التحقق من توفر القناة المستقرة. على مستخدمي MicroCloud تحديث مكوّن LXD المقابل؛ ولا يشترط المزود تحديث المكونات الأخرى لهذه الثغرات. تحقق من رقم مراجعة الحزمة وإصدارها مقارنة بالتنبيه. قيّد الوصول غير الموثوق إلى عمليات المشاريع المتأثرة وواجهات الإدارة أثناء ترتيب التحديث، وراجع نشاط المضيف والمشاريع والشبكات بحثاً عن تغييرات غير مصرح بها.\n\nالمراجع:\nhttps://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377/\nhttps://discourse.ubuntu.com/t/lxd-6-10-4-lts-has-been-released/93344"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-designmodo-postcards-credential-exposure-2026-12-16",
       "type": "news",
