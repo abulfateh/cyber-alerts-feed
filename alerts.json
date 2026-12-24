@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T10:57:07.739Z",
+    "last_included_at": "2026-12-24T11:00:07.627Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,186 @@
     }
   },
   "counts": {
-    "records": 2010,
+    "records": 2012,
     "vulnerability": 534,
-    "news": 1476,
+    "news": 1478,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-nagashima-ohno-tsunematsu-tepco-supplier-2026-12-18",
+      "type": "news",
+      "title": "TEPCO confirms employee contact data leaked through law firm supplier",
+      "product": "Nagashima Ohno & Tsunematsu vendor-hosted web applications",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T11:00:07.627Z",
+      "updated_at": "2026-12-24T11:00:07.627Z",
+      "display_identity": {
+        "product": "Nagashima Ohno & Tsunematsu vendor-hosted web applications",
+        "affected_organizations": [
+          {
+            "name": "Tokyo Electric Power Company Holdings",
+            "domain": "tepco.co.jp"
+          },
+          {
+            "name": "Nagashima Ohno & Tsunematsu",
+            "domain": "nagashima.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-nagashima-ohno-tsunematsu-tepco-supplier-2026-12-18",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "TEPCO confirms employee contact data leaked through law firm supplier",
+          "product": "Nagashima Ohno & Tsunematsu vendor-hosted web applications",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T11:00:07.627Z",
+          "source_date": "2026-12-18",
+          "sources": [
+            "https://www.tepco.co.jp/press/news/2026/1673825_21538.html",
+            "https://www.nagashima.com/topics/topic20261120/"
+          ],
+          "summary": "TEPCO confirmed on 18 December that a breach at its law firm supplier Nagashima Ohno & Tsunematsu exposed names and email addresses of current and former staff participating in a 2021 nuclear material protection review survey. The survey contents were not confirmed leaked; no misuse or nuclear operations impact was verified. The law firm disclosed on 20 November that an external vendor platform supporting four web applications was breached on 9–10 November, including membership, alumni and recruitment data with password hashes and bulk-mail recipient lists. It stopped the affected services; no compromise of its ordinary case systems or email bodies was confirmed. TEPCO is notifying affected staff. The total is not stated.",
+          "recommended_action": "Verify notifications independently and be alert to targeted impersonation. Change reused credentials associated with the affected portals. Organizations using the supplier should confirm their own affected datasets and review vendor access and retention; do not infer operational-system compromise from the contact-data leak.",
+          "relevant_audience": "Affected TEPCO staff, law firm platform users and organizations relying on external legal service platforms",
+          "display_identity": {
+            "product": "Nagashima Ohno & Tsunematsu vendor-hosted web applications",
+            "affected_organizations": [
+              {
+                "name": "Tokyo Electric Power Company Holdings",
+                "domain": "tepco.co.jp"
+              },
+              {
+                "name": "Nagashima Ohno & Tsunematsu",
+                "domain": "nagashima.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Nagashima Ohno & Tsunematsu vendor-hosted web applications"
+          ],
+          "timeline": [
+            "9–10 November: supplier platform intrusion.",
+            "20 November: law firm publishes first disclosure.",
+            "18 December: TEPCO confirms its affected employee data."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Nagashima Ohno & Tsunematsu vendor-hosted web applications\n*Severity:* Not rated\n\n📅 *Timeline*\n9–10 November: supplier platform intrusion.\n20 November: law firm publishes first disclosure.\n18 December: TEPCO confirms its affected employee data.\n\n🎯 *Relevant audience:* Affected TEPCO staff, law firm platform users and organizations relying on external legal service platforms\n\n📝 *Summary*\nTEPCO confirmed on 18 December that a breach at its law firm supplier Nagashima Ohno & Tsunematsu exposed names and email addresses of current and former staff participating in a 2021 nuclear material protection review survey. The survey contents were not confirmed leaked; no misuse or nuclear operations impact was verified. The law firm disclosed on 20 November that an external vendor platform supporting four web applications was breached on 9–10 November, including membership, alumni and recruitment data with password hashes and bulk-mail recipient lists. It stopped the affected services; no compromise of its ordinary case systems or email bodies was confirmed. TEPCO is notifying affected staff. The total is not stated.\n\n✅ *Required action*\nVerify notifications independently and be alert to targeted impersonation. Change reused credentials associated with the affected portals. Organizations using the supplier should confirm their own affected datasets and review vendor access and retention; do not infer operational-system compromise from the contact-data leak.\n\n🔗 *Sources*\nhttps://www.tepco.co.jp/press/news/2026/1673825_21538.html\nhttps://www.nagashima.com/topics/topic20261120/",
+            "website": "Title: TEPCO confirms employee contact data leaked through law firm supplier\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: TEPCO confirmed on 18 December that a breach at its law firm supplier Nagashima Ohno & Tsunematsu exposed names and email addresses of current and former staff participating in a 2021 nuclear material protection review survey. The survey contents were not confirmed leaked; no misuse or nuclear operations impact was verified. The law firm disclosed on 20 November that an external vendor platform supporting four web applications was breached on 9–10 November, including membership, alumni and recruitment data with password hashes and bulk-mail recipient lists. It stopped the affected services; no compromise of its ordinary case systems or email bodies was confirmed. TEPCO is notifying affected staff. The total is not stated.\n\nAffected Technologies: Nagashima Ohno & Tsunematsu vendor-hosted web applications\n\nTimeline:\n9–10 November: supplier platform intrusion.\n20 November: law firm publishes first disclosure.\n18 December: TEPCO confirms its affected employee data.\n\nMitigation and Immediate Actions:\nVerify notifications independently and be alert to targeted impersonation. Change reused credentials associated with the affected portals. Organizations using the supplier should confirm their own affected datasets and review vendor access and retention; do not infer operational-system compromise from the contact-data leak.\n\nReferences:\nhttps://www.tepco.co.jp/press/news/2026/1673825_21538.html\nhttps://www.nagashima.com/topics/topic20261120/"
+          },
+          "translations": {
+            "ar": {
+              "title": "TEPCO تؤكد تسرب بيانات اتصال موظفين عبر مزود خدمات قانونية",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Nagashima Ohno & Tsunematsu vendor-hosted web applications",
+              "summary": "أكدت TEPCO في 18 ديسمبر تسرب أسماء وعناوين بريد إلكتروني لموظفين حاليين وسابقين شاركوا في استبيان لمراجعة حماية المواد النووية عام 2021 إثر اختراق مزود الخدمات القانونية Nagashima Ohno & Tsunematsu. لم يؤكد تسرب محتوى الاستبيان أو سوء استخدام البيانات أو تأثير على العمليات النووية. أعلن المكتب القانوني في 20 نوفمبر اختراق منصة مزود خارجي تدعم أربعة تطبيقات ويب في 9–10 نوفمبر، شمل بيانات العضوية والخريجين والتوظيف وتجزئات كلمات المرور وقوائم مستلمي البريد الجماعي. أوقف الخدمات المعنية ولم يؤكد اختراق أنظمة القضايا الاعتيادية أو محتوى الرسائل. تخطر TEPCO المتأثرين ولم يعلن العدد الإجمالي.",
+              "recommended_action": "تحقق من الإخطارات بصورة مستقلة وانتبه لمحاولات الانتحال الموجهة. غيّر بيانات الدخول المعاد استخدامها المرتبطة بالبوابات المتأثرة. على الجهات المستخدمة للمزود التحقق من نطاق بياناتها ومراجعة ضوابط الوصول والاحتفاظ، دون استنتاج اختراق الأنظمة التشغيلية من تسرب بيانات الاتصال.",
+              "relevant_audience": "موظفو TEPCO المتأثرون ومستخدمو منصات المكتب القانوني والجهات المعتمدة على منصات خدمات قانونية خارجية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Nagashima Ohno & Tsunematsu vendor-hosted web applications\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n9–10 نوفمبر: اختراق منصة المزود.\n20 نوفمبر: الإعلان الأول للمكتب القانوني.\n18 ديسمبر: TEPCO تؤكد نطاق بيانات موظفيها المتأثرين.\n\n🎯 *الجمهور المعني:* موظفو TEPCO المتأثرون ومستخدمو منصات المكتب القانوني والجهات المعتمدة على منصات خدمات قانونية خارجية\n\n📝 *الملخص*\nأكدت TEPCO في 18 ديسمبر تسرب أسماء وعناوين بريد إلكتروني لموظفين حاليين وسابقين شاركوا في استبيان لمراجعة حماية المواد النووية عام 2021 إثر اختراق مزود الخدمات القانونية Nagashima Ohno & Tsunematsu. لم يؤكد تسرب محتوى الاستبيان أو سوء استخدام البيانات أو تأثير على العمليات النووية. أعلن المكتب القانوني في 20 نوفمبر اختراق منصة مزود خارجي تدعم أربعة تطبيقات ويب في 9–10 نوفمبر، شمل بيانات العضوية والخريجين والتوظيف وتجزئات كلمات المرور وقوائم مستلمي البريد الجماعي. أوقف الخدمات المعنية ولم يؤكد اختراق أنظمة القضايا الاعتيادية أو محتوى الرسائل. تخطر TEPCO المتأثرين ولم يعلن العدد الإجمالي.\n\n✅ *الإجراء المطلوب*\nتحقق من الإخطارات بصورة مستقلة وانتبه لمحاولات الانتحال الموجهة. غيّر بيانات الدخول المعاد استخدامها المرتبطة بالبوابات المتأثرة. على الجهات المستخدمة للمزود التحقق من نطاق بياناتها ومراجعة ضوابط الوصول والاحتفاظ، دون استنتاج اختراق الأنظمة التشغيلية من تسرب بيانات الاتصال.\n\n🔗 *المصادر*\nhttps://www.tepco.co.jp/press/news/2026/1673825_21538.html\nhttps://www.nagashima.com/topics/topic20261120/",
+                "website": "العنوان: TEPCO تؤكد تسرب بيانات اتصال موظفين عبر مزود خدمات قانونية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت TEPCO في 18 ديسمبر تسرب أسماء وعناوين بريد إلكتروني لموظفين حاليين وسابقين شاركوا في استبيان لمراجعة حماية المواد النووية عام 2021 إثر اختراق مزود الخدمات القانونية Nagashima Ohno & Tsunematsu. لم يؤكد تسرب محتوى الاستبيان أو سوء استخدام البيانات أو تأثير على العمليات النووية. أعلن المكتب القانوني في 20 نوفمبر اختراق منصة مزود خارجي تدعم أربعة تطبيقات ويب في 9–10 نوفمبر، شمل بيانات العضوية والخريجين والتوظيف وتجزئات كلمات المرور وقوائم مستلمي البريد الجماعي. أوقف الخدمات المعنية ولم يؤكد اختراق أنظمة القضايا الاعتيادية أو محتوى الرسائل. تخطر TEPCO المتأثرين ولم يعلن العدد الإجمالي.\n\nالتقنيات المتأثرة: Nagashima Ohno & Tsunematsu vendor-hosted web applications\n\nالتسلسل الزمني:\n9–10 نوفمبر: اختراق منصة المزود.\n20 نوفمبر: الإعلان الأول للمكتب القانوني.\n18 ديسمبر: TEPCO تؤكد نطاق بيانات موظفيها المتأثرين.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الإخطارات بصورة مستقلة وانتبه لمحاولات الانتحال الموجهة. غيّر بيانات الدخول المعاد استخدامها المرتبطة بالبوابات المتأثرة. على الجهات المستخدمة للمزود التحقق من نطاق بياناتها ومراجعة ضوابط الوصول والاحتفاظ، دون استنتاج اختراق الأنظمة التشغيلية من تسرب بيانات الاتصال.\n\nالمراجع:\nhttps://www.tepco.co.jp/press/news/2026/1673825_21538.html\nhttps://www.nagashima.com/topics/topic20261120/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.tepco.co.jp/press/news/2026/1673825_21538.html",
+              "https://www.nagashima.com/topics/topic20261120/"
+            ],
+            "checked_at": "2026-12-24T11:57:20.440Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-south-korea-mofa-consular-call-center-2026-12-23",
+      "type": "news",
+      "title": "South Korea Foreign Ministry confirms consular call centre employee data breach",
+      "product": "Consular Safety Call Centre SNS consultation system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T11:00:07.627Z",
+      "updated_at": "2026-12-24T11:00:07.627Z",
+      "display_identity": {
+        "product": "Consular Safety Call Centre SNS consultation system",
+        "affected_organizations": [
+          {
+            "name": "South Korea Ministry of Foreign Affairs",
+            "domain": "mofa.go.kr"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-south-korea-mofa-consular-call-center-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "South Korea Foreign Ministry confirms consular call centre employee data breach",
+          "product": "Consular Safety Call Centre SNS consultation system",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T11:00:07.627Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795202&pWise=mSub&pWiseSub=C2"
+          ],
+          "summary": "South Korea's Foreign Ministry disclosed on 23 December that approximately 210 current and former personnel had information leaked following an intrusion into the Consular Safety Call Centre's social-media consultation system detected on 20 December. Data included names, user IDs, encrypted passwords, telephone numbers and email addresses. The ministry confirmed consultation records and citizens' personal information were not leaked. Social-media consultations were temporarily suspended; telephone and free-call-app consultations continue. The ministry blocked the intrusion and plans regulatory reporting and individual notification. No password plaintext or specific encryption algorithm was disclosed.",
+          "recommended_action": "Affected staff should follow official notifications, reset exposed or reused credentials via trusted channels, and watch for impersonation. Service operators should review authentication and third-party messaging integrations and verify restoration after investigation.",
+          "relevant_audience": "Foreign ministry staff and government service operators",
+          "display_identity": {
+            "product": "Consular Safety Call Centre SNS consultation system",
+            "affected_organizations": [
+              {
+                "name": "South Korea Ministry of Foreign Affairs",
+                "domain": "mofa.go.kr"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Consular Safety Call Centre SNS consultation system"
+          ],
+          "timeline": [
+            "20 December: intrusion detected and blocked.",
+            "21 December: emergency meeting and joint investigation.",
+            "23 December: ministry confirms personnel leak and consultative-service suspension."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Consular Safety Call Centre SNS consultation system\n*Severity:* Not rated\n\n📅 *Timeline*\n20 December: intrusion detected and blocked.\n21 December: emergency meeting and joint investigation.\n23 December: ministry confirms personnel leak and consultative-service suspension.\n\n🎯 *Relevant audience:* Foreign ministry staff and government service operators\n\n📝 *Summary*\nSouth Korea's Foreign Ministry disclosed on 23 December that approximately 210 current and former personnel had information leaked following an intrusion into the Consular Safety Call Centre's social-media consultation system detected on 20 December. Data included names, user IDs, encrypted passwords, telephone numbers and email addresses. The ministry confirmed consultation records and citizens' personal information were not leaked. Social-media consultations were temporarily suspended; telephone and free-call-app consultations continue. The ministry blocked the intrusion and plans regulatory reporting and individual notification. No password plaintext or specific encryption algorithm was disclosed.\n\n✅ *Required action*\nAffected staff should follow official notifications, reset exposed or reused credentials via trusted channels, and watch for impersonation. Service operators should review authentication and third-party messaging integrations and verify restoration after investigation.\n\n🔗 *Sources*\nhttps://m.korea.kr/briefing/pressReleaseView.do?newsId=156795202&pWise=mSub&pWiseSub=C2",
+            "website": "Title: South Korea Foreign Ministry confirms consular call centre employee data breach\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: South Korea's Foreign Ministry disclosed on 23 December that approximately 210 current and former personnel had information leaked following an intrusion into the Consular Safety Call Centre's social-media consultation system detected on 20 December. Data included names, user IDs, encrypted passwords, telephone numbers and email addresses. The ministry confirmed consultation records and citizens' personal information were not leaked. Social-media consultations were temporarily suspended; telephone and free-call-app consultations continue. The ministry blocked the intrusion and plans regulatory reporting and individual notification. No password plaintext or specific encryption algorithm was disclosed.\n\nAffected Technologies: Consular Safety Call Centre SNS consultation system\n\nTimeline:\n20 December: intrusion detected and blocked.\n21 December: emergency meeting and joint investigation.\n23 December: ministry confirms personnel leak and consultative-service suspension.\n\nMitigation and Immediate Actions:\nAffected staff should follow official notifications, reset exposed or reused credentials via trusted channels, and watch for impersonation. Service operators should review authentication and third-party messaging integrations and verify restoration after investigation.\n\nReferences:\nhttps://m.korea.kr/briefing/pressReleaseView.do?newsId=156795202&pWise=mSub&pWiseSub=C2"
+          },
+          "translations": {
+            "ar": {
+              "title": "وزارة الخارجية الكورية الجنوبية تؤكد تسرب بيانات موظفي مركز الاتصال القنصلي",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Consular Safety Call Centre SNS consultation system",
+              "summary": "أعلنت وزارة الخارجية الكورية الجنوبية في 23 ديسمبر تسرب بيانات نحو 210 من الموظفين الحاليين والسابقين عقب اختراق نظام الاستشارات عبر وسائل التواصل الاجتماعي في مركز الاتصال القنصلي اكتشف في 20 ديسمبر. شملت البيانات الأسماء ومعرفات المستخدمين وكلمات المرور المشفرة وأرقام الهواتف والبريد الإلكتروني. وأكدت الوزارة عدم تسرب سجلات الاستشارات أو بيانات المواطنين الشخصية. عُلقت الاستشارات عبر وسائل التواصل مؤقتاً فيما استمرت الخدمة عبر الهاتف وتطبيق الاتصال المجاني. أوقفت الوزارة الاختراق وتعتزم الإبلاغ التنظيمي وإخطار المتأثرين. لم يعلن عن تسرب كلمات مرور بنص واضح أو خوارزمية التشفير.",
+              "recommended_action": "على الموظفين المتأثرين اتباع الإخطارات الرسمية وتغيير بيانات الدخول المكشوفة أو المعاد استخدامها عبر قنوات موثوقة والانتباه للانتحال. على مشغلي الخدمات مراجعة المصادقة وتكاملات المراسلة الخارجية والتحقق من استعادة الخدمة بعد التحقيق.",
+              "relevant_audience": "موظفو وزارة الخارجية ومشغلو الخدمات الحكومية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Consular Safety Call Centre SNS consultation system\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n20 ديسمبر: اكتشاف الاختراق وإيقافه.\n21 ديسمبر: اجتماع طارئ وتحقيق مشترك.\n23 ديسمبر: تأكيد تسرب بيانات الموظفين وتعليق الاستشارات عبر التواصل الاجتماعي.\n\n🎯 *الجمهور المعني:* موظفو وزارة الخارجية ومشغلو الخدمات الحكومية\n\n📝 *الملخص*\nأعلنت وزارة الخارجية الكورية الجنوبية في 23 ديسمبر تسرب بيانات نحو 210 من الموظفين الحاليين والسابقين عقب اختراق نظام الاستشارات عبر وسائل التواصل الاجتماعي في مركز الاتصال القنصلي اكتشف في 20 ديسمبر. شملت البيانات الأسماء ومعرفات المستخدمين وكلمات المرور المشفرة وأرقام الهواتف والبريد الإلكتروني. وأكدت الوزارة عدم تسرب سجلات الاستشارات أو بيانات المواطنين الشخصية. عُلقت الاستشارات عبر وسائل التواصل مؤقتاً فيما استمرت الخدمة عبر الهاتف وتطبيق الاتصال المجاني. أوقفت الوزارة الاختراق وتعتزم الإبلاغ التنظيمي وإخطار المتأثرين. لم يعلن عن تسرب كلمات مرور بنص واضح أو خوارزمية التشفير.\n\n✅ *الإجراء المطلوب*\nعلى الموظفين المتأثرين اتباع الإخطارات الرسمية وتغيير بيانات الدخول المكشوفة أو المعاد استخدامها عبر قنوات موثوقة والانتباه للانتحال. على مشغلي الخدمات مراجعة المصادقة وتكاملات المراسلة الخارجية والتحقق من استعادة الخدمة بعد التحقيق.\n\n🔗 *المصادر*\nhttps://m.korea.kr/briefing/pressReleaseView.do?newsId=156795202&pWise=mSub&pWiseSub=C2",
+                "website": "العنوان: وزارة الخارجية الكورية الجنوبية تؤكد تسرب بيانات موظفي مركز الاتصال القنصلي\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت وزارة الخارجية الكورية الجنوبية في 23 ديسمبر تسرب بيانات نحو 210 من الموظفين الحاليين والسابقين عقب اختراق نظام الاستشارات عبر وسائل التواصل الاجتماعي في مركز الاتصال القنصلي اكتشف في 20 ديسمبر. شملت البيانات الأسماء ومعرفات المستخدمين وكلمات المرور المشفرة وأرقام الهواتف والبريد الإلكتروني. وأكدت الوزارة عدم تسرب سجلات الاستشارات أو بيانات المواطنين الشخصية. عُلقت الاستشارات عبر وسائل التواصل مؤقتاً فيما استمرت الخدمة عبر الهاتف وتطبيق الاتصال المجاني. أوقفت الوزارة الاختراق وتعتزم الإبلاغ التنظيمي وإخطار المتأثرين. لم يعلن عن تسرب كلمات مرور بنص واضح أو خوارزمية التشفير.\n\nالتقنيات المتأثرة: Consular Safety Call Centre SNS consultation system\n\nالتسلسل الزمني:\n20 ديسمبر: اكتشاف الاختراق وإيقافه.\n21 ديسمبر: اجتماع طارئ وتحقيق مشترك.\n23 ديسمبر: تأكيد تسرب بيانات الموظفين وتعليق الاستشارات عبر التواصل الاجتماعي.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الموظفين المتأثرين اتباع الإخطارات الرسمية وتغيير بيانات الدخول المكشوفة أو المعاد استخدامها عبر قنوات موثوقة والانتباه للانتحال. على مشغلي الخدمات مراجعة المصادقة وتكاملات المراسلة الخارجية والتحقق من استعادة الخدمة بعد التحقيق.\n\nالمراجع:\nhttps://m.korea.kr/briefing/pressReleaseView.do?newsId=156795202&pWise=mSub&pWiseSub=C2"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795202&pWise=mSub&pWiseSub=C2"
+            ],
+            "checked_at": "2026-12-24T11:57:20.440Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
     {
       "id": "vulnerability-live-capz-2026-12-18",
       "type": "vulnerability",
@@ -27755,12 +27929,12 @@
     {
       "id": "news-18wvctz",
       "type": "news",
-      "title": "Scala Communications i-entry; JACCS and Sigma Japan — Supplier Data Breach",
+      "title": "JACCS confirms 32,622 records leaked in Scala i-entry supplier breach",
       "product": "Scala Communications i-entry; JACCS and Sigma Japan",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-08T05:08:56.770Z",
-      "updated_at": "2026-12-08T05:08:56.770Z",
+      "updated_at": "2026-12-24T11:00:07.627Z",
       "events": [
         {
           "id": "evt-2026-12-08-nwcmfy",
@@ -27775,8 +27949,92 @@
           "summary": "JACCS confirmed data was taken from the supplier’s system, affecting up to 48,521 records. The exact data fields are under investigation. Potentially affected forms include loan documentation, corporate card and temporary credit-limit applications, and campaigns. Separately, Sigma found signs that 79,798 deduplicated records may have been taken, including site passwords; it did not disclose how those passwords were stored. i-entry was suspended.",
           "recommended_action": "1. If you reused a password from one of the affected Sigma services, change it on those other accounts now. 2. Check JACCS or Sigma’s official notice for your service. Verify unexpected messages directly and avoid links in them.",
           "product": "Scala Communications i-entry; JACCS and Sigma Japan"
+        },
+        {
+          "id": "evt-live-scala-ientry-jaccs-scope-2026-12-23",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "JACCS confirms 32,622 records leaked in Scala i-entry supplier breach",
+          "product": "Scala Communications i-entry; JACCS and Sigma Japan",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T11:00:07.627Z",
+          "source_date": "2026-12-23",
+          "sources": [
+            "https://www.jaccs.co.jp/information/emerge/page_01242.html"
+          ],
+          "summary": "JACCS's 23 December investigation update confirms 32,622 leaked records, replacing the earlier maximum of 48,521. These are records, not necessarily distinct people. The 4 December intrusion into supplier Scala Communications' i-entry affected contact details, dates of birth, customer identifiers, application information, some loan and identity-document images and employee/corporate applicant information. The service did not hold card numbers, expiry dates, security codes, PINs or bank account numbers. JACCS reports no confirmed misuse, is preparing individual notices and has informed authorities. This update concerns JACCS only, not the earlier separate Sigma figures.",
+          "recommended_action": "Verify any notification via JACCS official channels. Be alert to impersonation using loan or application details; do not disclose passwords, PINs or payment details to unsolicited callers. Review supplier access and retention controls.",
+          "relevant_audience": "Affected JACCS customers, employees and business applicants",
+          "display_identity": {
+            "product": "Scala Communications i-entry; JACCS and Sigma Japan",
+            "affected_organizations": [
+              {
+                "name": "JACCS",
+                "domain": "jaccs.co.jp"
+              },
+              {
+                "name": "Scala Communications"
+              },
+              {
+                "name": "Sigma Japan",
+                "domain": "sigma-global.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Scala Communications i-entry; JACCS and Sigma Japan"
+          ],
+          "timeline": [
+            "4 December: supplier intrusion; i-entry suspended.",
+            "7 December: first JACCS notice, up to 48,521 records.",
+            "23 December: confirmed scope of 32,622 leaked records."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Scala Communications i-entry; JACCS and Sigma Japan\n*Severity:* Not rated\n\n📅 *Timeline*\n4 December: supplier intrusion; i-entry suspended.\n7 December: first JACCS notice, up to 48,521 records.\n23 December: confirmed scope of 32,622 leaked records.\n\n🎯 *Relevant audience:* Affected JACCS customers, employees and business applicants\n\n📝 *Summary*\nJACCS's 23 December investigation update confirms 32,622 leaked records, replacing the earlier maximum of 48,521. These are records, not necessarily distinct people. The 4 December intrusion into supplier Scala Communications' i-entry affected contact details, dates of birth, customer identifiers, application information, some loan and identity-document images and employee/corporate applicant information. The service did not hold card numbers, expiry dates, security codes, PINs or bank account numbers. JACCS reports no confirmed misuse, is preparing individual notices and has informed authorities. This update concerns JACCS only, not the earlier separate Sigma figures.\n\n✅ *Required action*\nVerify any notification via JACCS official channels. Be alert to impersonation using loan or application details; do not disclose passwords, PINs or payment details to unsolicited callers. Review supplier access and retention controls.\n\n🔗 *Sources*\nhttps://www.jaccs.co.jp/information/emerge/page_01242.html",
+            "website": "Title: JACCS confirms 32,622 records leaked in Scala i-entry supplier breach\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: JACCS's 23 December investigation update confirms 32,622 leaked records, replacing the earlier maximum of 48,521. These are records, not necessarily distinct people. The 4 December intrusion into supplier Scala Communications' i-entry affected contact details, dates of birth, customer identifiers, application information, some loan and identity-document images and employee/corporate applicant information. The service did not hold card numbers, expiry dates, security codes, PINs or bank account numbers. JACCS reports no confirmed misuse, is preparing individual notices and has informed authorities. This update concerns JACCS only, not the earlier separate Sigma figures.\n\nAffected Technologies: Scala Communications i-entry; JACCS and Sigma Japan\n\nTimeline:\n4 December: supplier intrusion; i-entry suspended.\n7 December: first JACCS notice, up to 48,521 records.\n23 December: confirmed scope of 32,622 leaked records.\n\nMitigation and Immediate Actions:\nVerify any notification via JACCS official channels. Be alert to impersonation using loan or application details; do not disclose passwords, PINs or payment details to unsolicited callers. Review supplier access and retention controls.\n\nReferences:\nhttps://www.jaccs.co.jp/information/emerge/page_01242.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "JACCS تؤكد تسرب 32,622 سجلاً في اختراق مزود i-entry",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Scala Communications i-entry; JACCS and Sigma Japan",
+              "summary": "أكدت JACCS في تحديث التحقيق بتاريخ 23 ديسمبر تسرب 32,622 سجلاً بدلاً من الحد الأقصى السابق البالغ 48,521؛ ولا يمثل العدد بالضرورة أشخاصاً مختلفين. شمل اختراق نظام i-entry لدى مزود Scala Communications في 4 ديسمبر بيانات الاتصال وتواريخ الميلاد ومعرفات العملاء وبيانات الطلبات وبعض صور وثائق القروض والهوية وبيانات الموظفين ومقدمي الطلبات من الشركات. لم يحتفظ النظام بأرقام البطاقات أو تواريخ انتهائها أو رموز الأمان أو الأرقام السرية أو أرقام الحسابات البنكية. لم تؤكد JACCS إساءة استخدام البيانات، وتعد إخطارات فردية وأبلغت السلطات. يتعلق هذا التحديث بـ JACCS فقط وليس بأعداد Sigma السابقة.",
+              "recommended_action": "تحقق من الإخطارات عبر القنوات الرسمية لـ JACCS وانتبه لمحاولات الانتحال باستخدام تفاصيل القروض أو الطلبات. لا تفصح عن كلمات المرور أو الأرقام السرية أو بيانات الدفع لجهات تتواصل دون طلب. راجع ضوابط وصول الموردين والاحتفاظ بالبيانات.",
+              "relevant_audience": "عملاء وموظفو JACCS ومقدمو الطلبات من الشركات المتأثرون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Scala Communications i-entry; JACCS and Sigma Japan\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n4 ديسمبر: اختراق المزود وتعليق i-entry.\n7 ديسمبر: إخطار JACCS الأول بحد أقصى 48,521 سجلاً.\n23 ديسمبر: تأكيد نطاق التسرب البالغ 32,622 سجلاً.\n\n🎯 *الجمهور المعني:* عملاء وموظفو JACCS ومقدمو الطلبات من الشركات المتأثرون\n\n📝 *الملخص*\nأكدت JACCS في تحديث التحقيق بتاريخ 23 ديسمبر تسرب 32,622 سجلاً بدلاً من الحد الأقصى السابق البالغ 48,521؛ ولا يمثل العدد بالضرورة أشخاصاً مختلفين. شمل اختراق نظام i-entry لدى مزود Scala Communications في 4 ديسمبر بيانات الاتصال وتواريخ الميلاد ومعرفات العملاء وبيانات الطلبات وبعض صور وثائق القروض والهوية وبيانات الموظفين ومقدمي الطلبات من الشركات. لم يحتفظ النظام بأرقام البطاقات أو تواريخ انتهائها أو رموز الأمان أو الأرقام السرية أو أرقام الحسابات البنكية. لم تؤكد JACCS إساءة استخدام البيانات، وتعد إخطارات فردية وأبلغت السلطات. يتعلق هذا التحديث بـ JACCS فقط وليس بأعداد Sigma السابقة.\n\n✅ *الإجراء المطلوب*\nتحقق من الإخطارات عبر القنوات الرسمية لـ JACCS وانتبه لمحاولات الانتحال باستخدام تفاصيل القروض أو الطلبات. لا تفصح عن كلمات المرور أو الأرقام السرية أو بيانات الدفع لجهات تتواصل دون طلب. راجع ضوابط وصول الموردين والاحتفاظ بالبيانات.\n\n🔗 *المصادر*\nhttps://www.jaccs.co.jp/information/emerge/page_01242.html",
+                "website": "العنوان: JACCS تؤكد تسرب 32,622 سجلاً في اختراق مزود i-entry\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت JACCS في تحديث التحقيق بتاريخ 23 ديسمبر تسرب 32,622 سجلاً بدلاً من الحد الأقصى السابق البالغ 48,521؛ ولا يمثل العدد بالضرورة أشخاصاً مختلفين. شمل اختراق نظام i-entry لدى مزود Scala Communications في 4 ديسمبر بيانات الاتصال وتواريخ الميلاد ومعرفات العملاء وبيانات الطلبات وبعض صور وثائق القروض والهوية وبيانات الموظفين ومقدمي الطلبات من الشركات. لم يحتفظ النظام بأرقام البطاقات أو تواريخ انتهائها أو رموز الأمان أو الأرقام السرية أو أرقام الحسابات البنكية. لم تؤكد JACCS إساءة استخدام البيانات، وتعد إخطارات فردية وأبلغت السلطات. يتعلق هذا التحديث بـ JACCS فقط وليس بأعداد Sigma السابقة.\n\nالتقنيات المتأثرة: Scala Communications i-entry; JACCS and Sigma Japan\n\nالتسلسل الزمني:\n4 ديسمبر: اختراق المزود وتعليق i-entry.\n7 ديسمبر: إخطار JACCS الأول بحد أقصى 48,521 سجلاً.\n23 ديسمبر: تأكيد نطاق التسرب البالغ 32,622 سجلاً.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الإخطارات عبر القنوات الرسمية لـ JACCS وانتبه لمحاولات الانتحال باستخدام تفاصيل القروض أو الطلبات. لا تفصح عن كلمات المرور أو الأرقام السرية أو بيانات الدفع لجهات تتواصل دون طلب. راجع ضوابط وصول الموردين والاحتفاظ بالبيانات.\n\nالمراجع:\nhttps://www.jaccs.co.jp/information/emerge/page_01242.html"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.jaccs.co.jp/information/emerge/page_01242.html"
+            ],
+            "checked_at": "2026-12-24T11:57:20.440Z",
+            "reason": "No verified deliberate sector targeting."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Scala Communications i-entry; JACCS and Sigma Japan",
+        "affected_organizations": [
+          {
+            "name": "JACCS",
+            "domain": "jaccs.co.jp"
+          },
+          {
+            "name": "Scala Communications"
+          },
+          {
+            "name": "Sigma Japan",
+            "domain": "sigma-global.com"
+          }
+        ]
+      }
     },
     {
       "id": "news-1eyj7en",
