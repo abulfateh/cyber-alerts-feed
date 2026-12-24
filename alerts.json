@@ -16,12 +16,97 @@
     }
   },
   "counts": {
-    "records": 1996,
+    "records": 1997,
     "vulnerability": 529,
-    "news": 1467,
+    "news": 1468,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "news-live-designmodo-postcards-credential-exposure-2026-12-16",
+      "type": "news",
+      "title": "Designmodo confirms theft of customer data and Postcards integration credentials",
+      "product": "Designmodo / Postcards",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T00:56:47.723Z",
+      "updated_at": "2026-12-24T00:56:47.723Z",
+      "display_identity": {
+        "product": "Designmodo / Postcards",
+        "affected_organizations": [
+          {
+            "name": "Designmodo",
+            "domain": "designmodo.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-designmodo-postcards-credential-exposure-2026-12-16",
+          "type": "Cyber News – Credential Exposure",
+          "title": "Designmodo confirms theft of customer data and Postcards integration credentials",
+          "product": "Designmodo / Postcards",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T00:56:47.723Z",
+          "source_date": "2026-12-16",
+          "sources": [
+            "https://oag.ca.gov/system/files/Designmodo_Notice_of_Data_Breach_sample.pdf",
+            "https://oag.ca.gov/ecrime/databreach/reports/sb24-634532"
+          ],
+          "summary": "Designmodo notified customers of unauthorized access during 1–30 November 2026, discovered on 30 November, and confirmed that customer information was copied. Its investigation indicates that connected email-provider credentials, SMTP settings and API keys stored in Postcards were copied. Other potentially affected data includes contact and billing details, hashed account passwords and partial card details; the exact records and affected customer count are unknown. The company took services offline, reset account passwords and disabled stored integrations and API keys. It does not store full card numbers or security codes. Restoration status was not established by the notice filed on 16 December.",
+          "recommended_action": "1. Revoke Postcards' access at each connected email provider; rotate affected API keys and SMTP passwords directly with those providers now. Review provider logs for unfamiliar campaigns, contact lists and exports; preserve evidence and investigate unauthorized activity.\n2. Reset Designmodo and Postcards passwords when services are available, change reused passwords elsewhere, and reconnect only with fresh credentials after safe restoration. Watch for phishing and unexpected card transactions.",
+          "relevant_audience": "Organizations and individuals using Designmodo or Postcards, especially email integration administrators",
+          "display_identity": {
+            "product": "Designmodo / Postcards",
+            "affected_organizations": [
+              {
+                "name": "Designmodo",
+                "domain": "designmodo.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Designmodo / Postcards"
+          ],
+          "timeline": [
+            "1–30 November: unauthorized access.",
+            "30 November: incident discovered; services taken offline.",
+            "16 December: breach notice filed with California Attorney General."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* · Notice filed 2026-12-16; first verified in this pass following discovery of the regulator notice. Credential rotation remains relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Credential Exposure\n\n*Product:* Designmodo / Postcards\n*Severity:* Not rated\n\n📅 *Timeline*\n1–30 November: unauthorized access.\n30 November: incident discovered; services taken offline.\n16 December: breach notice filed with California Attorney General.\n\n🎯 *Relevant audience:* Organizations and individuals using Designmodo or Postcards, especially email integration administrators\n\n📝 *Summary*\nDesignmodo notified customers of unauthorized access during 1–30 November 2026, discovered on 30 November, and confirmed that customer information was copied. Its investigation indicates that connected email-provider credentials, SMTP settings and API keys stored in Postcards were copied. Other potentially affected data includes contact and billing details, hashed account passwords and partial card details; the exact records and affected customer count are unknown. The company took services offline, reset account passwords and disabled stored integrations and API keys. It does not store full card numbers or security codes. Restoration status was not established by the notice filed on 16 December.\n\n✅ *Required action*\n1. Revoke Postcards' access at each connected email provider; rotate affected API keys and SMTP passwords directly with those providers now. Review provider logs for unfamiliar campaigns, contact lists and exports; preserve evidence and investigate unauthorized activity.\n2. Reset Designmodo and Postcards passwords when services are available, change reused passwords elsewhere, and reconnect only with fresh credentials after safe restoration. Watch for phishing and unexpected card transactions.\n\n🔗 *Sources*\nCompany notice and regulator filing:\nhttps://oag.ca.gov/system/files/Designmodo_Notice_of_Data_Breach_sample.pdf\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634532",
+            "website": "Title: Designmodo confirms theft of customer data and Postcards integration credentials\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Credential Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Designmodo notified customers of unauthorized access during 1–30 November 2026, discovered on 30 November, and confirmed that customer information was copied. Its investigation indicates that connected email-provider credentials, SMTP settings and API keys stored in Postcards were copied. Other potentially affected data includes contact and billing details, hashed account passwords and partial card details; the exact records and affected customer count are unknown. The company took services offline, reset account passwords and disabled stored integrations and API keys. It does not store full card numbers or security codes. Restoration status was not established by the notice filed on 16 December.\n\nAffected Technologies: Designmodo / Postcards\n\nTimeline:\n1–30 November: unauthorized access.\n30 November: incident discovered; services taken offline.\n16 December: breach notice filed with California Attorney General.\n\nMitigation and Immediate Actions:\n1. Revoke Postcards' access at each connected email provider; rotate affected API keys and SMTP passwords directly with those providers now. Review provider logs for unfamiliar campaigns, contact lists and exports; preserve evidence and investigate unauthorized activity.\n2. Reset Designmodo and Postcards passwords when services are available, change reused passwords elsewhere, and reconnect only with fresh credentials after safe restoration. Watch for phishing and unexpected card transactions.\n\nReferences:\nhttps://oag.ca.gov/system/files/Designmodo_Notice_of_Data_Breach_sample.pdf\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634532"
+          },
+          "translations": {
+            "ar": {
+              "title": "Designmodo تؤكد نسخ بيانات العملاء وبيانات اعتماد تكاملات Postcards",
+              "type": "خبر سيبراني: كشف بيانات اعتماد",
+              "product": "Designmodo / Postcards",
+              "summary": "أخطرت Designmodo العملاء بحدوث وصول غير مصرح به خلال الفترة من 1 إلى 30 نوفمبر 2026، اكتُشف في 30 نوفمبر، وأكدت نسخ معلومات العملاء. وتشير نتائج التحقيق إلى نسخ بيانات اعتماد مزودي البريد المتصلين وإعدادات SMTP ومفاتيح API المخزنة في Postcards. وقد تشمل البيانات الأخرى تفاصيل الاتصال والفوترة وكلمات مرور الحسابات المخزنة بصيغة مجزأة وبعض تفاصيل البطاقات؛ ولم يُحدد نطاق السجلات بدقة أو عدد العملاء المتأثرين. أوقفت الشركة خدماتها وأعادت ضبط كلمات المرور وعطلت التكاملات والمفاتيح المخزنة. ولا تخزن أرقام البطاقات الكاملة أو رموز الأمان. ولم يحدد الإخطار المقدم في 16 ديسمبر وضع استعادة الخدمة.",
+              "recommended_action": "1. ألغِ صلاحية Postcards لدى كل مزود بريد متصل وغيّر مفاتيح API وكلمات مرور SMTP المتأثرة مباشرة لدى المزود الآن. راجع سجلات المزود بحثاً عن حملات وقوائم جهات اتصال وعمليات تصدير غير معروفة، واحفظ الأدلة وحقق في النشاط غير المصرح به.\n2. أعد تعيين كلمات مرور Designmodo وPostcards عند توفر الخدمة وغيّر كلمات المرور المعاد استخدامها، ولا تعِد ربط التكاملات إلا ببيانات جديدة بعد الاستعادة الآمنة. انتبه للتصيد ومعاملات البطاقات غير المتوقعة.",
+              "relevant_audience": "الجهات والأفراد المستخدمون لـDesignmodo أو Postcards، خصوصاً مسؤولي تكامل البريد الإلكتروني",
+              "formats": {
+                "chat": "*تنبيه متأخر* · قُدم الإخطار في 2026-12-16؛ جرى التحقق منه لأول مرة في هذه الدورة بعد العثور على إخطار الجهة التنظيمية. لا يزال تغيير بيانات الاعتماد مهماً.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني: كشف بيانات اعتماد\n\n*المنتج:* Designmodo / Postcards\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n1–30 نوفمبر: وصول غير مصرح به.\n30 نوفمبر: اكتشاف الحادث وإيقاف الخدمات.\n16 ديسمبر: تقديم إخطار الاختراق لدى المدعي العام لولاية كاليفورنيا.\n\n🎯 *الجمهور المعني:* الجهات والأفراد المستخدمون لـDesignmodo أو Postcards، خصوصاً مسؤولي تكامل البريد الإلكتروني\n\n📝 *الملخص*\nأخطرت Designmodo العملاء بحدوث وصول غير مصرح به خلال الفترة من 1 إلى 30 نوفمبر 2026، اكتُشف في 30 نوفمبر، وأكدت نسخ معلومات العملاء. وتشير نتائج التحقيق إلى نسخ بيانات اعتماد مزودي البريد المتصلين وإعدادات SMTP ومفاتيح API المخزنة في Postcards. وقد تشمل البيانات الأخرى تفاصيل الاتصال والفوترة وكلمات مرور الحسابات المخزنة بصيغة مجزأة وبعض تفاصيل البطاقات؛ ولم يُحدد نطاق السجلات بدقة أو عدد العملاء المتأثرين. أوقفت الشركة خدماتها وأعادت ضبط كلمات المرور وعطلت التكاملات والمفاتيح المخزنة. ولا تخزن أرقام البطاقات الكاملة أو رموز الأمان. ولم يحدد الإخطار المقدم في 16 ديسمبر وضع استعادة الخدمة.\n\n✅ *الإجراء المطلوب*\n1. ألغِ صلاحية Postcards لدى كل مزود بريد متصل وغيّر مفاتيح API وكلمات مرور SMTP المتأثرة مباشرة لدى المزود الآن. راجع سجلات المزود بحثاً عن حملات وقوائم جهات اتصال وعمليات تصدير غير معروفة، واحفظ الأدلة وحقق في النشاط غير المصرح به.\n2. أعد تعيين كلمات مرور Designmodo وPostcards عند توفر الخدمة وغيّر كلمات المرور المعاد استخدامها، ولا تعِد ربط التكاملات إلا ببيانات جديدة بعد الاستعادة الآمنة. انتبه للتصيد ومعاملات البطاقات غير المتوقعة.\n\n🔗 *المصادر*\nإخطار الشركة وسجل الجهة التنظيمية:\nhttps://oag.ca.gov/system/files/Designmodo_Notice_of_Data_Breach_sample.pdf\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634532",
+                "website": "العنوان: Designmodo تؤكد نسخ بيانات العملاء وبيانات اعتماد تكاملات Postcards\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: كشف بيانات اعتماد\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أخطرت Designmodo العملاء بحدوث وصول غير مصرح به خلال الفترة من 1 إلى 30 نوفمبر 2026، اكتُشف في 30 نوفمبر، وأكدت نسخ معلومات العملاء. وتشير نتائج التحقيق إلى نسخ بيانات اعتماد مزودي البريد المتصلين وإعدادات SMTP ومفاتيح API المخزنة في Postcards. وقد تشمل البيانات الأخرى تفاصيل الاتصال والفوترة وكلمات مرور الحسابات المخزنة بصيغة مجزأة وبعض تفاصيل البطاقات؛ ولم يُحدد نطاق السجلات بدقة أو عدد العملاء المتأثرين. أوقفت الشركة خدماتها وأعادت ضبط كلمات المرور وعطلت التكاملات والمفاتيح المخزنة. ولا تخزن أرقام البطاقات الكاملة أو رموز الأمان. ولم يحدد الإخطار المقدم في 16 ديسمبر وضع استعادة الخدمة.\n\nالتقنيات المتأثرة: Designmodo / Postcards\n\nالتسلسل الزمني:\n1–30 نوفمبر: وصول غير مصرح به.\n30 نوفمبر: اكتشاف الحادث وإيقاف الخدمات.\n16 ديسمبر: تقديم إخطار الاختراق لدى المدعي العام لولاية كاليفورنيا.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ألغِ صلاحية Postcards لدى كل مزود بريد متصل وغيّر مفاتيح API وكلمات مرور SMTP المتأثرة مباشرة لدى المزود الآن. راجع سجلات المزود بحثاً عن حملات وقوائم جهات اتصال وعمليات تصدير غير معروفة، واحفظ الأدلة وحقق في النشاط غير المصرح به.\n2. أعد تعيين كلمات مرور Designmodo وPostcards عند توفر الخدمة وغيّر كلمات المرور المعاد استخدامها، ولا تعِد ربط التكاملات إلا ببيانات جديدة بعد الاستعادة الآمنة. انتبه للتصيد ومعاملات البطاقات غير المتوقعة.\n\nالمراجع:\nhttps://oag.ca.gov/system/files/Designmodo_Notice_of_Data_Breach_sample.pdf\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634532"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "First verified in this pass from the regulator filing; actual cause of earlier omission unknown.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://oag.ca.gov/system/files/Designmodo_Notice_of_Data_Breach_sample.pdf",
+              "https://oag.ca.gov/ecrime/databreach/reports/sb24-634532"
+            ],
+            "checked_at": "2026-12-24T00:56:47.723Z",
+            "reason": "No deliberate sector targeting established."
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-jre-mall-2026-12-21",
       "type": "news",
