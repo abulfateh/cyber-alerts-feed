@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T16:57:23.342Z",
+    "last_included_at": "2026-12-24T16:59:53.890Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2027,
-    "vulnerability": 537,
-    "news": 1490,
+    "records": 2029,
+    "vulnerability": 538,
+    "news": 1491,
     "updates": 2116
   },
   "items": [
@@ -103139,6 +103139,239 @@
               "https://www.jfa.jp/news/00037203/"
             ],
             "checked_at": "2026-12-24T16:57:23.342Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-149358",
+      "type": "vulnerability",
+      "title": "CAREL confirms exploitation of critical boss supervisory device vulnerability (CVE-2026-149358)",
+      "product": "CAREL boss supervisors",
+      "cves": [
+        "CVE-2026-149358"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-24T16:59:53.890Z",
+      "updated_at": "2026-12-24T16:59:53.890Z",
+      "display_identity": {
+        "product": "CAREL boss supervisors",
+        "company": {
+          "name": "CAREL",
+          "domain": "carel.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "CAREL",
+      "exploitability_status": "confirmed_exploitation",
+      "typical_exposure": "usually_internet_facing",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "CAREL",
+        "product": "CAREL boss supervisors",
+        "exploitability_status": "confirmed_exploitation",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+            "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+          ],
+          "notes": "Vendor confirms observed exploitation in November; CERT-FR validates.",
+          "reviewed_at": "2026-12-24T17:55:58.213Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+            "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+          ],
+          "notes": "Network access to web management necessary; vendor advises against direct internet exposure. Deployment dependent.",
+          "reviewed_at": "2026-12-24T17:55:58.213Z"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-149358-carel-2026-12-21",
+          "type": "Vulnerability Alert",
+          "title": "CAREL confirms exploitation of critical boss supervisory device vulnerability (CVE-2026-149358)",
+          "product": "CAREL boss supervisors",
+          "severity": "Critical",
+          "cvss": 9.3,
+          "cves": [
+            "CVE-2026-149358"
+          ],
+          "reported_at": "2026-12-24T16:59:53.890Z",
+          "source_date": "2026-12-21",
+          "source_published_at": "2026-12-21T15:00:00Z",
+          "sources": [
+            "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+            "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+          ],
+          "summary": "CAREL confirms exploitation in November 2026 of a critical vulnerability involving weak privileged-account credentials on boss refrigeration and HVAC supervisors. Access to the web administration interface can allow unauthorized administrative access, reading supervisory data and changes to configuration that could disrupt supervision. The vendor rates the CVSS 4.0 base-plus-threat score 9.3. CERT-FR validates exploitation. No actual physical damage, victim count or actor has been established.",
+          "recommended_action": "Install the applicable service pack or later release without delay. Restrict administration to authorized networks and VPN access; do not expose management interfaces to the Internet. Review and preserve device logs before and after updating without delaying the fix. Verify the installed version. If compromise is suspected, preserve evidence, restrict access in coordination with facility operations, and arrange vendor-assisted recovery, resetting and reconfiguring the device and changing passwords. A clean log review cannot rule out compromise.",
+          "relevant_audience": "Facility and OT administrators responsible for refrigeration and HVAC supervision",
+          "display_identity": {
+            "product": "CAREL boss supervisors",
+            "company": {
+              "name": "CAREL",
+              "domain": "carel.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "boss, boss one, boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501. Release 2.x unaffected."
+          ],
+          "timeline": [
+            "10 April and 26 May: applicable fixed service packs released.",
+            "November: exploitation observed.",
+            "21 December 15:00 UTC: vendor advisory published; revised 22 December."
+          ],
+          "assessment": {
+            "vendor": "CAREL",
+            "product": "CAREL boss supervisors",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+                "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+              ],
+              "notes": "Vendor confirms observed exploitation in November; CERT-FR validates.",
+              "reviewed_at": "2026-12-24T17:55:58.213Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+                "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+              ],
+              "notes": "Network access to web management necessary; vendor advises against direct internet exposure. Deployment dependent.",
+              "reviewed_at": "2026-12-24T17:55:58.213Z"
+            }
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* CAREL boss supervisors\n*Severity:* Critical\n*CVSS:* 9.3\n*CVE:* CVE-2026-149358\n*Affected scope:* boss, boss one, boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501. Release 2.x unaffected.\n\n📅 *Timeline*\n10 April and 26 May: applicable fixed service packs released.\nNovember: exploitation observed.\n21 December 15:00 UTC: vendor advisory published; revised 22 December.\n\n🎯 *Relevant audience:* Facility and OT administrators responsible for refrigeration and HVAC supervision\n\n📝 *Summary*\nCAREL confirms exploitation in November 2026 of a critical vulnerability involving weak privileged-account credentials on boss refrigeration and HVAC supervisors. Access to the web administration interface can allow unauthorized administrative access, reading supervisory data and changes to configuration that could disrupt supervision. The vendor rates the CVSS 4.0 base-plus-threat score 9.3. CERT-FR validates exploitation. No actual physical damage, victim count or actor has been established.\n\n✅ *Required action*\nInstall the applicable service pack or later release without delay. Restrict administration to authorized networks and VPN access; do not expose management interfaces to the Internet. Review and preserve device logs before and after updating without delaying the fix. Verify the installed version. If compromise is suspected, preserve evidence, restrict access in coordination with facility operations, and arrange vendor-assisted recovery, resetting and reconfiguring the device and changing passwords. A clean log review cannot rule out compromise.\n\n🔗 *Sources*\nhttps://cmslr.carel.com/documents/d/global/202673_security_advisory\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+            "website": "Title: CAREL confirms exploitation of critical boss supervisory device vulnerability (CVE-2026-149358)\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-149358\n\nOverview: CAREL confirms exploitation in November 2026 of a critical vulnerability involving weak privileged-account credentials on boss refrigeration and HVAC supervisors. Access to the web administration interface can allow unauthorized administrative access, reading supervisory data and changes to configuration that could disrupt supervision. The vendor rates the CVSS 4.0 base-plus-threat score 9.3. CERT-FR validates exploitation. No actual physical damage, victim count or actor has been established.\n\nAffected Technologies: boss, boss one, boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501. Release 2.x unaffected.\n\nTimeline:\n10 April and 26 May: applicable fixed service packs released.\nNovember: exploitation observed.\n21 December 15:00 UTC: vendor advisory published; revised 22 December.\n\nMitigation and Immediate Actions:\nInstall the applicable service pack or later release without delay. Restrict administration to authorized networks and VPN access; do not expose management interfaces to the Internet. Review and preserve device logs before and after updating without delaying the fix. Verify the installed version. If compromise is suspected, preserve evidence, restrict access in coordination with facility operations, and arrange vendor-assisted recovery, resetting and reconfiguring the device and changing passwords. A clean log review cannot rule out compromise.\n\nReferences:\nhttps://cmslr.carel.com/documents/d/global/202673_security_advisory\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+          },
+          "translations": {
+            "ar": {
+              "title": "CAREL تؤكد استغلال ثغرة حرجة في أجهزة الإشراف boss (CVE-2026-149358)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "CAREL boss supervisors",
+              "summary": "أكدت CAREL رصد استغلال في نوفمبر 2026 لثغرة حرجة تتعلق بضعف بيانات اعتماد حساب ذي صلاحيات مرتفعة في أنظمة الإشراف على التبريد والتكييف boss. قد يتيح الوصول إلى واجهة الإدارة الحصول على صلاحيات إدارية دون تفويض وقراءة بيانات الإشراف وتغيير الإعدادات بما قد يعطّل الإشراف. درجة CVSS 4.0 الأساسية مع مقياس التهديد 9.3. أكد CERT-FR الاستغلال. لم يثبت وقوع أضرار مادية أو عدد الضحايا أو هوية المهاجم.",
+              "recommended_action": "ثبّت حزمة الإصلاح المناسبة أو إصداراً أحدث دون تأخير. قيّد الإدارة بالشبكات المصرح بها وVPN ولا تعرض واجهاتها للإنترنت. راجع سجلات الجهاز واحفظها قبل التحديث وبعده دون تأخير الإصلاح، وتحقق من الإصدار المثبت. عند الاشتباه باختراق احفظ الأدلة وقيّد الوصول بالتنسيق مع عمليات المنشأة ورتب الاستعادة بمساعدة المزود وإعادة ضبط الجهاز وتهيئته وتغيير كلمات المرور. لا تستبعد المراجعة السليمة للسجلات وقوع اختراق.",
+              "relevant_audience": "مسؤولو المنشآت والتقنية التشغيلية لأنظمة الإشراف على التبريد والتكييف",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* CAREL boss supervisors\n*الخطورة:* حرجة\n*CVSS:* 9.3\n*CVE:* CVE-2026-149358\n*النطاق المتأثر:* boss وboss one وboss micro قبل SP 1.15.0؛ boss mini قبل SP 1.15.0 hotfix 20260501. الإصدار 2.x غير متأثر.\n\n📅 *التسلسل الزمني*\n10 أبريل و26 مايو: إصدار حزم الإصلاح المناسبة.\nنوفمبر: رصد الاستغلال.\n21 ديسمبر 15:00 UTC: نشر التنبيه؛ تحديثه في 22 ديسمبر.\n\n🎯 *الجمهور المعني:* مسؤولو المنشآت والتقنية التشغيلية لأنظمة الإشراف على التبريد والتكييف\n\n📝 *الملخص*\nأكدت CAREL رصد استغلال في نوفمبر 2026 لثغرة حرجة تتعلق بضعف بيانات اعتماد حساب ذي صلاحيات مرتفعة في أنظمة الإشراف على التبريد والتكييف boss. قد يتيح الوصول إلى واجهة الإدارة الحصول على صلاحيات إدارية دون تفويض وقراءة بيانات الإشراف وتغيير الإعدادات بما قد يعطّل الإشراف. درجة CVSS 4.0 الأساسية مع مقياس التهديد 9.3. أكد CERT-FR الاستغلال. لم يثبت وقوع أضرار مادية أو عدد الضحايا أو هوية المهاجم.\n\n✅ *الإجراء المطلوب*\nثبّت حزمة الإصلاح المناسبة أو إصداراً أحدث دون تأخير. قيّد الإدارة بالشبكات المصرح بها وVPN ولا تعرض واجهاتها للإنترنت. راجع سجلات الجهاز واحفظها قبل التحديث وبعده دون تأخير الإصلاح، وتحقق من الإصدار المثبت. عند الاشتباه باختراق احفظ الأدلة وقيّد الوصول بالتنسيق مع عمليات المنشأة ورتب الاستعادة بمساعدة المزود وإعادة ضبط الجهاز وتهيئته وتغيير كلمات المرور. لا تستبعد المراجعة السليمة للسجلات وقوع اختراق.\n\n🔗 *المصادر*\nhttps://cmslr.carel.com/documents/d/global/202673_security_advisory\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+                "website": "العنوان: CAREL تؤكد استغلال ثغرة حرجة في أجهزة الإشراف boss (CVE-2026-149358)\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-149358\n\nنظرة عامة: أكدت CAREL رصد استغلال في نوفمبر 2026 لثغرة حرجة تتعلق بضعف بيانات اعتماد حساب ذي صلاحيات مرتفعة في أنظمة الإشراف على التبريد والتكييف boss. قد يتيح الوصول إلى واجهة الإدارة الحصول على صلاحيات إدارية دون تفويض وقراءة بيانات الإشراف وتغيير الإعدادات بما قد يعطّل الإشراف. درجة CVSS 4.0 الأساسية مع مقياس التهديد 9.3. أكد CERT-FR الاستغلال. لم يثبت وقوع أضرار مادية أو عدد الضحايا أو هوية المهاجم.\n\nالتقنيات المتأثرة: boss وboss one وboss micro قبل SP 1.15.0؛ boss mini قبل SP 1.15.0 hotfix 20260501. الإصدار 2.x غير متأثر.\n\nالتسلسل الزمني:\n10 أبريل و26 مايو: إصدار حزم الإصلاح المناسبة.\nنوفمبر: رصد الاستغلال.\n21 ديسمبر 15:00 UTC: نشر التنبيه؛ تحديثه في 22 ديسمبر.\n\nإجراءات التخفيف والإجراءات الفورية:\nثبّت حزمة الإصلاح المناسبة أو إصداراً أحدث دون تأخير. قيّد الإدارة بالشبكات المصرح بها وVPN ولا تعرض واجهاتها للإنترنت. راجع سجلات الجهاز واحفظها قبل التحديث وبعده دون تأخير الإصلاح، وتحقق من الإصدار المثبت. عند الاشتباه باختراق احفظ الأدلة وقيّد الوصول بالتنسيق مع عمليات المنشأة ورتب الاستعادة بمساعدة المزود وإعادة ضبط الجهاز وتهيئته وتغيير كلمات المرور. لا تستبعد المراجعة السليمة للسجلات وقوع اختراق.\n\nالمراجع:\nhttps://cmslr.carel.com/documents/d/global/202673_security_advisory\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+              "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+            ],
+            "checked_at": "2026-12-24T17:55:58.213Z",
+            "reason": "No verified deliberate sector targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-scripps-health-email-breach-2026-12-17",
+      "type": "news",
+      "title": "Scripps Health confirms employee mailbox breach",
+      "product": "Scripps Health",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-24T16:59:53.890Z",
+      "updated_at": "2026-12-24T16:59:53.890Z",
+      "display_identity": {
+        "product": "Scripps Health",
+        "affected_organizations": [
+          {
+            "name": "Scripps Health",
+            "domain": "scripps.org"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-scripps-health-email-breach-2026-12-17",
+          "type": "Cyber News – Data Breach or Exposure",
+          "title": "Scripps Health confirms employee mailbox breach",
+          "product": "Scripps Health",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-24T16:59:53.890Z",
+          "source_date": "2026-12-17",
+          "sources": [
+            "https://oag.ca.gov/ecrime/databreach/reports/sb24-634657",
+            "https://oag.ca.gov/system/files/Scripps%20-%20FINAL%20Adult%20No%20CM_.pdf"
+          ],
+          "summary": "Scripps Health disclosed that an unauthorized party accessed one employee mailbox and certain associated emails and files on 13–14 August 2026. It detected and secured the mailbox on 14 August. A review completed on 22 October identified personal information in the accessed material; the public notice does not specify its categories or the affected count. Electronic medical records and the MyScripps portal were not accessed. No evidence of fraud or identity theft was reported.",
+          "recommended_action": "Affected recipients should follow their individual notice, verify unusual communications through trusted channels and monitor for misuse of their information. Scripps reports that the account was secured, a forensic investigation completed and technical controls enhanced.",
+          "relevant_audience": "Scripps Health affected individuals and healthcare security teams",
+          "display_identity": {
+            "product": "Scripps Health",
+            "affected_organizations": [
+              {
+                "name": "Scripps Health",
+                "domain": "scripps.org"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "One employee email account and associated files"
+          ],
+          "timeline": [
+            "13–14 August: unauthorized access; discovered 14 August.",
+            "22 October: review completed.",
+            "17 December: breach notification."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach or Exposure\n\n*Product:* Scripps Health\n*Severity:* Not rated\n*Affected scope:* One employee email account and associated files\n\n📅 *Timeline*\n13–14 August: unauthorized access; discovered 14 August.\n22 October: review completed.\n17 December: breach notification.\n\n🎯 *Relevant audience:* Scripps Health affected individuals and healthcare security teams\n\n📝 *Summary*\nScripps Health disclosed that an unauthorized party accessed one employee mailbox and certain associated emails and files on 13–14 August 2026. It detected and secured the mailbox on 14 August. A review completed on 22 October identified personal information in the accessed material; the public notice does not specify its categories or the affected count. Electronic medical records and the MyScripps portal were not accessed. No evidence of fraud or identity theft was reported.\n\n✅ *Required action*\nAffected recipients should follow their individual notice, verify unusual communications through trusted channels and monitor for misuse of their information. Scripps reports that the account was secured, a forensic investigation completed and technical controls enhanced.\n\n🔗 *Sources*\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634657\nhttps://oag.ca.gov/system/files/Scripps%20-%20FINAL%20Adult%20No%20CM_.pdf",
+            "website": "Title: Scripps Health confirms employee mailbox breach\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not applicable\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\nCVE: Not applicable\n\nOverview: Scripps Health disclosed that an unauthorized party accessed one employee mailbox and certain associated emails and files on 13–14 August 2026. It detected and secured the mailbox on 14 August. A review completed on 22 October identified personal information in the accessed material; the public notice does not specify its categories or the affected count. Electronic medical records and the MyScripps portal were not accessed. No evidence of fraud or identity theft was reported.\n\nAffected Technologies: One employee email account and associated files\n\nTimeline:\n13–14 August: unauthorized access; discovered 14 August.\n22 October: review completed.\n17 December: breach notification.\n\nMitigation and Immediate Actions:\nAffected recipients should follow their individual notice, verify unusual communications through trusted channels and monitor for misuse of their information. Scripps reports that the account was secured, a forensic investigation completed and technical controls enhanced.\n\nReferences:\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634657\nhttps://oag.ca.gov/system/files/Scripps%20-%20FINAL%20Adult%20No%20CM_.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "Scripps Health تؤكد اختراق بريد إلكتروني لموظف",
+              "type": "خبر سيبراني: اختراق أو كشف بيانات",
+              "product": "Scripps Health",
+              "summary": "أفصحت Scripps Health عن وصول غير مصرح به إلى حساب بريد موظف واحد وبعض الرسائل والملفات المرتبطة به خلال 13–14 أغسطس 2026. اكتشفت الحادث وأمّنت الحساب في 14 أغسطس. أظهرت مراجعة اكتملت في 22 أكتوبر وجود معلومات شخصية في المحتوى المتأثر؛ لا يحدد الإشعار العام أنواعها أو عدد المتأثرين. لم يتم الوصول إلى السجلات الطبية الإلكترونية أو بوابة MyScripps، ولم يُبلغ عن دليل على الاحتيال أو سرقة الهوية.",
+              "recommended_action": "على المتأثرين اتباع الإشعار الفردي والتحقق من الاتصالات غير المعتادة عبر قنوات موثوقة ومراقبة احتمال إساءة استخدام المعلومات. أفادت المؤسسة بتأمين الحساب وإجراء تحقيق جنائي رقمي وتعزيز الضوابط التقنية.",
+              "relevant_audience": "الأفراد المتأثرون لدى Scripps Health وفرق أمن الرعاية الصحية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني: اختراق أو كشف بيانات\n\n*المنتج:* Scripps Health\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* حساب بريد إلكتروني لموظف واحد والملفات المرتبطة به\n\n📅 *التسلسل الزمني*\n13–14 أغسطس: وصول غير مصرح به؛ اكتشافه في 14 أغسطس.\n22 أكتوبر: اكتمال المراجعة.\n17 ديسمبر: إشعار الاختراق.\n\n🎯 *الجمهور المعني:* الأفراد المتأثرون لدى Scripps Health وفرق أمن الرعاية الصحية\n\n📝 *الملخص*\nأفصحت Scripps Health عن وصول غير مصرح به إلى حساب بريد موظف واحد وبعض الرسائل والملفات المرتبطة به خلال 13–14 أغسطس 2026. اكتشفت الحادث وأمّنت الحساب في 14 أغسطس. أظهرت مراجعة اكتملت في 22 أكتوبر وجود معلومات شخصية في المحتوى المتأثر؛ لا يحدد الإشعار العام أنواعها أو عدد المتأثرين. لم يتم الوصول إلى السجلات الطبية الإلكترونية أو بوابة MyScripps، ولم يُبلغ عن دليل على الاحتيال أو سرقة الهوية.\n\n✅ *الإجراء المطلوب*\nعلى المتأثرين اتباع الإشعار الفردي والتحقق من الاتصالات غير المعتادة عبر قنوات موثوقة ومراقبة احتمال إساءة استخدام المعلومات. أفادت المؤسسة بتأمين الحساب وإجراء تحقيق جنائي رقمي وتعزيز الضوابط التقنية.\n\n🔗 *المصادر*\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634657\nhttps://oag.ca.gov/system/files/Scripps%20-%20FINAL%20Adult%20No%20CM_.pdf",
+                "website": "العنوان: Scripps Health تؤكد اختراق بريد إلكتروني لموظف\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: Not applicable\nنوع التهديد: خبر سيبراني: اختراق أو كشف بيانات\nTLP: CLEAR\nCVE: Not applicable\n\nنظرة عامة: أفصحت Scripps Health عن وصول غير مصرح به إلى حساب بريد موظف واحد وبعض الرسائل والملفات المرتبطة به خلال 13–14 أغسطس 2026. اكتشفت الحادث وأمّنت الحساب في 14 أغسطس. أظهرت مراجعة اكتملت في 22 أكتوبر وجود معلومات شخصية في المحتوى المتأثر؛ لا يحدد الإشعار العام أنواعها أو عدد المتأثرين. لم يتم الوصول إلى السجلات الطبية الإلكترونية أو بوابة MyScripps، ولم يُبلغ عن دليل على الاحتيال أو سرقة الهوية.\n\nالتقنيات المتأثرة: حساب بريد إلكتروني لموظف واحد والملفات المرتبطة به\n\nالتسلسل الزمني:\n13–14 أغسطس: وصول غير مصرح به؛ اكتشافه في 14 أغسطس.\n22 أكتوبر: اكتمال المراجعة.\n17 ديسمبر: إشعار الاختراق.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المتأثرين اتباع الإشعار الفردي والتحقق من الاتصالات غير المعتادة عبر قنوات موثوقة ومراقبة احتمال إساءة استخدام المعلومات. أفادت المؤسسة بتأمين الحساب وإجراء تحقيق جنائي رقمي وتعزيز الضوابط التقنية.\n\nالمراجع:\nhttps://oag.ca.gov/ecrime/databreach/reports/sb24-634657\nhttps://oag.ca.gov/system/files/Scripps%20-%20FINAL%20Adult%20No%20CM_.pdf"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://oag.ca.gov/ecrime/databreach/reports/sb24-634657",
+              "https://oag.ca.gov/system/files/Scripps%20-%20FINAL%20Adult%20No%20CM_.pdf"
+            ],
+            "checked_at": "2026-12-24T17:55:58.213Z",
             "reason": "No verified deliberate sector targeting."
           }
         }
