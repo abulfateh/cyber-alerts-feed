@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 2126,
+    "records": 2128,
     "vulnerability": 545,
-    "news": 1581,
-    "updates": 2133
+    "news": 1583,
+    "updates": 2138
   },
   "items": [
     {
@@ -15381,12 +15381,12 @@
       "id": "news-live-2026-12-13-wantedly-incident",
       "origin": "live_chat_sync",
       "type": "news",
-      "title": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy — Cyber Incident and Service Disruption",
+      "title": "Wantedly confirms further data exposure and revised service recovery dates",
       "product": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-13T20:32:53.709Z",
-      "updated_at": "2026-12-13T20:32:53.709Z",
+      "updated_at": "2026-12-25T16:59:26.414Z",
       "events": [
         {
           "id": "evt-live-2026-12-13-wantedly-incident",
@@ -15399,8 +15399,80 @@
           "summary": "Wantedly detected unauthorized access on 13 December 2026 and suspended all five services. It is investigating the scope, including whether personal or confidential information was affected. No data theft or reopening date was confirmed in its first notice.",
           "recommended_action": "Use the vendor notice for recovery and any account-specific instructions. Keep fallbacks for time-sensitive recruitment work.",
           "product": "Wantedly, Wantedly Hire, Wantedly People, Engagement Suite and Mendy"
+        },
+        {
+          "id": "evt-live-wantedly-sixth-disclosure-2026-12-25",
+          "title": "Wantedly confirms further data exposure and revised service recovery dates",
+          "type": "Cyber News – Data Breach Update",
+          "product": "Wantedly recruitment and networking services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T16:59:26.414Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://wantedlyinc.com/notice/6.html",
+            "https://wantedlyinc.com/notice/5.html"
+          ],
+          "summary": "Wantedly's sixth incident report confirms acquisition of 6,348 name entries and 5,491 email entries for Wantedly users; it separately lists 1,263 name entries and 360 email entries for Wantedly People users. Additional fields include work details and smaller groups of birth dates, phone numbers or employment application information. For Wantedly Hire business users, 3,540 internal IDs include 2,395 email and 129 phone entries. Counts are field-specific, not an aggregate of unique people. The company found no card numbers or confirmed subsequent misuse. Hire resumed on 21 December with some features pending; web recovery is now planned for 27–28 December, mobile in early January, and other services remain pending. The company confirmed unauthorized cloud access following exploitation of a service vulnerability and theft of system credentials.",
+          "recommended_action": "Affected users should follow the vendor's account-reset instructions, change reused passwords elsewhere and verify recruiter and company communications independently. Employers should use known alternate contact routes until recovery is confirmed.",
+          "relevant_audience": "Wantedly job seekers, recruiters and corporate customers",
+          "display_identity": {
+            "product": "Wantedly recruitment and networking services",
+            "affected_organizations": [
+              {
+                "name": "Wantedly",
+                "domain": "wantedlyinc.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Wantedly recruitment and networking services"
+          ],
+          "timeline": [
+            "13 Dec: incident and service shutdown.",
+            "21 Dec: Hire resumed partially.",
+            "25 Dec: sixth disclosure; scope and planned recovery revised."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach Update\n\n*Product:* Wantedly recruitment and networking services\n*Affected organization:* Wantedly\n*Severity:* Not rated\n\n📅 *Timeline*\n13 Dec: incident and service shutdown.\n21 Dec: Hire resumed partially.\n25 Dec: sixth disclosure; scope and planned recovery revised.\nReport recorded: 2026-12-25T16:59:26.414Z\n\n🎯 *Relevant audience:* Wantedly job seekers, recruiters and corporate customers\n\n📝 *Summary*\nWantedly's sixth incident report confirms acquisition of 6,348 name entries and 5,491 email entries for Wantedly users; it separately lists 1,263 name entries and 360 email entries for Wantedly People users. Additional fields include work details and smaller groups of birth dates, phone numbers or employment application information. For Wantedly Hire business users, 3,540 internal IDs include 2,395 email and 129 phone entries. Counts are field-specific, not an aggregate of unique people. The company found no card numbers or confirmed subsequent misuse. Hire resumed on 21 December with some features pending; web recovery is now planned for 27–28 December, mobile in early January, and other services remain pending. The company confirmed unauthorized cloud access following exploitation of a service vulnerability and theft of system credentials.\n\n✅ *Required action*\nAffected users should follow the vendor's account-reset instructions, change reused passwords elsewhere and verify recruiter and company communications independently. Employers should use known alternate contact routes until recovery is confirmed.\n\n🔗 *Sources*\nhttps://wantedlyinc.com/notice/6.html\nhttps://wantedlyinc.com/notice/5.html",
+            "website": "Title: Wantedly confirms further data exposure and revised service recovery dates\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach Update\nTLP: CLEAR\n\nOverview: Wantedly's sixth incident report confirms acquisition of 6,348 name entries and 5,491 email entries for Wantedly users; it separately lists 1,263 name entries and 360 email entries for Wantedly People users. Additional fields include work details and smaller groups of birth dates, phone numbers or employment application information. For Wantedly Hire business users, 3,540 internal IDs include 2,395 email and 129 phone entries. Counts are field-specific, not an aggregate of unique people. The company found no card numbers or confirmed subsequent misuse. Hire resumed on 21 December with some features pending; web recovery is now planned for 27–28 December, mobile in early January, and other services remain pending. The company confirmed unauthorized cloud access following exploitation of a service vulnerability and theft of system credentials.\n\nAffected Technologies: Wantedly recruitment and networking services\n\nTimeline:\n13 Dec: incident and service shutdown.\n21 Dec: Hire resumed partially.\n25 Dec: sixth disclosure; scope and planned recovery revised.\n\nMitigation and Immediate Actions:\nAffected users should follow the vendor's account-reset instructions, change reused passwords elsewhere and verify recruiter and company communications independently. Employers should use known alternate contact routes until recovery is confirmed.\n\nReferences:\nhttps://wantedlyinc.com/notice/6.html\nhttps://wantedlyinc.com/notice/5.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "Wantedly تؤكد بيانات متأثرة إضافية وتحدث مواعيد الاستعادة",
+              "type": "خبر سيبراني – تحديث تسرب بيانات",
+              "product": "Wantedly recruitment and networking services",
+              "summary": "أكد التقرير السادس لشركة Wantedly الحصول على 6,348 سجلاً للأسماء و5,491 للبريد الإلكتروني لمستخدمي Wantedly، وبشكل منفصل 1,263 سجلاً للأسماء و360 للبريد لمستخدمي Wantedly People. وتشمل حقول أخرى بيانات العمل وفئات أصغر لتواريخ الميلاد والهواتف أو طلبات التوظيف. وأُدرج 3,540 معرّفاً داخلياً لمستخدمي Wantedly Hire من الشركات، منها 2,395 سجلاً للبريد و129 للهاتف. الأعداد بحسب الحقول وليست مجموع أشخاص منفردين. لم ترصد الشركة أرقام بطاقات أو إساءة استخدام لاحقة مؤكدة. استؤنفت Hire في 21 ديسمبر مع بقاء بعض الوظائف قيد الاستعادة؛ واستعادة الويب مقررة حالياً في 27–28 ديسمبر والتطبيق في مطلع يناير، وخدمات أخرى معلقة. وأكدت الشركة الوصول غير المصرح به إلى السحابة إثر استغلال ثغرة وسرقة بيانات اعتماد النظام.",
+              "recommended_action": "على المستخدمين المتأثرين اتباع تعليمات الشركة لإعادة ضبط الحساب وتغيير كلمات المرور المعاد استخدامها في خدمات أخرى والتحقق من اتصالات التوظيف والشركات بصورة مستقلة. وعلى أصحاب العمل استخدام قنوات اتصال بديلة معروفة حتى تأكد الاستعادة.",
+              "relevant_audience": "الباحثون عن عمل ومسؤولو التوظيف وعملاء Wantedly من الشركات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث تسرب بيانات\n\n*المنتج:* Wantedly recruitment and networking services\n*الجهة المتأثرة:* Wantedly\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n13 ديسمبر: الحادث وإيقاف الخدمات.\n21 ديسمبر: استعادة Hire جزئياً.\n25 ديسمبر: التقرير السادس؛ تحديث النطاق ومواعيد الاستعادة.\nتوثيق التقرير: 2026-12-25T16:59:26.414Z\n\n🎯 *الجمهور المعني:* الباحثون عن عمل ومسؤولو التوظيف وعملاء Wantedly من الشركات\n\n📝 *الملخص*\nأكد التقرير السادس لشركة Wantedly الحصول على 6,348 سجلاً للأسماء و5,491 للبريد الإلكتروني لمستخدمي Wantedly، وبشكل منفصل 1,263 سجلاً للأسماء و360 للبريد لمستخدمي Wantedly People. وتشمل حقول أخرى بيانات العمل وفئات أصغر لتواريخ الميلاد والهواتف أو طلبات التوظيف. وأُدرج 3,540 معرّفاً داخلياً لمستخدمي Wantedly Hire من الشركات، منها 2,395 سجلاً للبريد و129 للهاتف. الأعداد بحسب الحقول وليست مجموع أشخاص منفردين. لم ترصد الشركة أرقام بطاقات أو إساءة استخدام لاحقة مؤكدة. استؤنفت Hire في 21 ديسمبر مع بقاء بعض الوظائف قيد الاستعادة؛ واستعادة الويب مقررة حالياً في 27–28 ديسمبر والتطبيق في مطلع يناير، وخدمات أخرى معلقة. وأكدت الشركة الوصول غير المصرح به إلى السحابة إثر استغلال ثغرة وسرقة بيانات اعتماد النظام.\n\n✅ *الإجراء المطلوب*\nعلى المستخدمين المتأثرين اتباع تعليمات الشركة لإعادة ضبط الحساب وتغيير كلمات المرور المعاد استخدامها في خدمات أخرى والتحقق من اتصالات التوظيف والشركات بصورة مستقلة. وعلى أصحاب العمل استخدام قنوات اتصال بديلة معروفة حتى تأكد الاستعادة.\n\n🔗 *المصادر*\nhttps://wantedlyinc.com/notice/6.html\nhttps://wantedlyinc.com/notice/5.html",
+                "website": "العنوان: Wantedly تؤكد بيانات متأثرة إضافية وتحدث مواعيد الاستعادة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكد التقرير السادس لشركة Wantedly الحصول على 6,348 سجلاً للأسماء و5,491 للبريد الإلكتروني لمستخدمي Wantedly، وبشكل منفصل 1,263 سجلاً للأسماء و360 للبريد لمستخدمي Wantedly People. وتشمل حقول أخرى بيانات العمل وفئات أصغر لتواريخ الميلاد والهواتف أو طلبات التوظيف. وأُدرج 3,540 معرّفاً داخلياً لمستخدمي Wantedly Hire من الشركات، منها 2,395 سجلاً للبريد و129 للهاتف. الأعداد بحسب الحقول وليست مجموع أشخاص منفردين. لم ترصد الشركة أرقام بطاقات أو إساءة استخدام لاحقة مؤكدة. استؤنفت Hire في 21 ديسمبر مع بقاء بعض الوظائف قيد الاستعادة؛ واستعادة الويب مقررة حالياً في 27–28 ديسمبر والتطبيق في مطلع يناير، وخدمات أخرى معلقة. وأكدت الشركة الوصول غير المصرح به إلى السحابة إثر استغلال ثغرة وسرقة بيانات اعتماد النظام.\n\nالنطاق المتأثر: Wantedly recruitment and networking services\n\nالتسلسل الزمني:\n13 ديسمبر: الحادث وإيقاف الخدمات.\n21 ديسمبر: استعادة Hire جزئياً.\n25 ديسمبر: التقرير السادس؛ تحديث النطاق ومواعيد الاستعادة.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المستخدمين المتأثرين اتباع تعليمات الشركة لإعادة ضبط الحساب وتغيير كلمات المرور المعاد استخدامها في خدمات أخرى والتحقق من اتصالات التوظيف والشركات بصورة مستقلة. وعلى أصحاب العمل استخدام قنوات اتصال بديلة معروفة حتى تأكد الاستعادة.\n\nالمراجع:\nhttps://wantedlyinc.com/notice/6.html\nhttps://wantedlyinc.com/notice/5.html"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://wantedlyinc.com/notice/6.html",
+              "https://wantedlyinc.com/notice/5.html"
+            ],
+            "checked_at": "2026-12-25T16:59:26.414Z",
+            "reason": "Affected entity or service identified; intentional targeting of a sector not established."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Wantedly recruitment and networking services",
+        "affected_organizations": [
+          {
+            "name": "Wantedly",
+            "domain": "wantedlyinc.com"
+          }
+        ]
+      }
     },
     {
       "id": "news-live-2026-12-13-ladwp-billing",
@@ -69544,12 +69616,12 @@
     {
       "id": "news-14r8162",
       "type": "news",
-      "title": "Matsuya Foods ordering app and website, Japan — Data Breach and Recovery Update",
+      "title": "Matsuya Foods final investigation confirms affected data categories",
       "product": "Matsuya Foods ordering app and website, Japan",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-19T21:15:38.540Z",
-      "updated_at": "2026-11-19T21:15:38.540Z",
+      "updated_at": "2026-12-25T16:59:26.414Z",
       "events": [
         {
           "id": "evt-2026-11-19-1r483a",
@@ -69564,8 +69636,83 @@
           "summary": "Most affected records contained a customer ID and name only. Smaller groups had additional data such as contact details or delivery addresses. The original notice also lists passwords described as encrypted among the affected data types; not every record had every field. Restored ordering does not remove the risk from a reused password or a phishing message using stolen contact details.",
           "recommended_action": "1. Follow Matsuya’s official password-reset guidance. Change any password reused on another service. 2. Verify unexpected account or payment messages through the official app or website.",
           "product": "Matsuya Foods ordering app and website, Japan"
+        },
+        {
+          "id": "evt-live-matsuya-final-scope-2026-12-24",
+          "title": "Matsuya Foods final investigation confirms affected data categories",
+          "type": "Cyber News – Data Breach Update",
+          "product": "Matsuya official app and ordering services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T16:59:26.414Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://japanir.jp/wp-content/uploads/2026/12/9887-20261224-01.pdf",
+            "https://www.matsuyafoods.co.jp/_static/info/261118_info.pdf#page=1"
+          ],
+          "summary": "Matsuya Foods Holdings' 24 December final report confirms 2,000 records containing full membership information (earlier possible maximum 3,000), 109,241 records containing member ID, name, telephone and registered delivery address, and 2,234,475 member-ID and name records. The disclosure does not establish a combined unique-person count. Earlier notices described encrypted passwords among affected fields. No subsequent misuse has been confirmed. The company completed investigation and filed its final report with the privacy regulator; it migrated the app database and changed the vulnerable system.",
+          "recommended_action": "Follow account-specific notices, reset reused passwords where applicable and verify messages about deliveries or membership through the official app or website. Watch for impersonation attempts using contact and delivery details.",
+          "relevant_audience": "Matsuya app and ordering service members",
+          "display_identity": {
+            "product": "Matsuya official app and ordering services",
+            "affected_organizations": [
+              {
+                "name": "Matsuya Foods Holdings",
+                "domain": "matsuyafoods.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Matsuya official app and ordering services"
+          ],
+          "timeline": [
+            "28 Oct: intrusion detected.",
+            "30 Oct: initial disclosure.",
+            "24 Dec: final investigation results and regulator report."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach Update\n\n*Product:* Matsuya official app and ordering services\n*Affected organization:* Matsuya Foods Holdings\n*Severity:* Not rated\n\n📅 *Timeline*\n28 Oct: intrusion detected.\n30 Oct: initial disclosure.\n24 Dec: final investigation results and regulator report.\nReport recorded: 2026-12-25T16:59:26.414Z\nDelayed reporting: original disclosure predates detection; precise discovery delay cause unverified.\n\n🎯 *Relevant audience:* Matsuya app and ordering service members\n\n📝 *Summary*\nMatsuya Foods Holdings' 24 December final report confirms 2,000 records containing full membership information (earlier possible maximum 3,000), 109,241 records containing member ID, name, telephone and registered delivery address, and 2,234,475 member-ID and name records. The disclosure does not establish a combined unique-person count. Earlier notices described encrypted passwords among affected fields. No subsequent misuse has been confirmed. The company completed investigation and filed its final report with the privacy regulator; it migrated the app database and changed the vulnerable system.\n\n✅ *Required action*\nFollow account-specific notices, reset reused passwords where applicable and verify messages about deliveries or membership through the official app or website. Watch for impersonation attempts using contact and delivery details.\n\n🔗 *Sources*\nhttps://japanir.jp/wp-content/uploads/2026/12/9887-20261224-01.pdf\nhttps://www.matsuyafoods.co.jp/_static/info/261118_info.pdf#page=1",
+            "website": "Title: Matsuya Foods final investigation confirms affected data categories\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach Update\nTLP: CLEAR\n\nOverview: Matsuya Foods Holdings' 24 December final report confirms 2,000 records containing full membership information (earlier possible maximum 3,000), 109,241 records containing member ID, name, telephone and registered delivery address, and 2,234,475 member-ID and name records. The disclosure does not establish a combined unique-person count. Earlier notices described encrypted passwords among affected fields. No subsequent misuse has been confirmed. The company completed investigation and filed its final report with the privacy regulator; it migrated the app database and changed the vulnerable system.\n\nAffected Technologies: Matsuya official app and ordering services\n\nTimeline:\n28 Oct: intrusion detected.\n30 Oct: initial disclosure.\n24 Dec: final investigation results and regulator report.\nDelayed reporting: original disclosure predates detection; precise discovery delay cause unverified.\n\nMitigation and Immediate Actions:\nFollow account-specific notices, reset reused passwords where applicable and verify messages about deliveries or membership through the official app or website. Watch for impersonation attempts using contact and delivery details.\n\nReferences:\nhttps://japanir.jp/wp-content/uploads/2026/12/9887-20261224-01.pdf\nhttps://www.matsuyafoods.co.jp/_static/info/261118_info.pdf#page=1"
+          },
+          "translations": {
+            "ar": {
+              "title": "Matsuya Foods تؤكد فئات البيانات المتأثرة في التحقيق النهائي",
+              "type": "خبر سيبراني – تحديث تسرب بيانات",
+              "product": "Matsuya official app and ordering services",
+              "summary": "أكد التقرير النهائي لشركة Matsuya Foods Holdings في 24 ديسمبر تأثر 2,000 سجل تتضمن كامل معلومات العضوية (بعد حد أقصى محتمل سابق بلغ 3,000)، و109,241 سجلاً تتضمن معرّف العضو والاسم والهاتف وعنوان التوصيل المسجل، و2,234,475 سجلاً للمعرّف والاسم. لا يحدد التقرير عدداً موحداً للأشخاص دون تكرار. وصفت إخطارات سابقة كلمات مرور مشفرة ضمن الحقول المتأثرة. لم تتأكد إساءة استخدام لاحقة. أتمت الشركة التحقيق وقدمت التقرير النهائي إلى جهة حماية البيانات ونقلت قاعدة بيانات التطبيق وغيرت النظام الذي تضمن الثغرة.",
+              "recommended_action": "اتبع الإخطارات الخاصة بحسابك وغيّر كلمات المرور المعاد استخدامها عند انطباق ذلك وتحقق من رسائل التوصيل أو العضوية عبر التطبيق أو الموقع الرسمي. انتبه لمحاولات انتحال الهوية باستخدام بيانات الاتصال والتوصيل.",
+              "relevant_audience": "أعضاء تطبيق Matsuya وخدمات الطلب",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث تسرب بيانات\n\n*المنتج:* Matsuya official app and ordering services\n*الجهة المتأثرة:* Matsuya Foods Holdings\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n28 أكتوبر: اكتشاف الاختراق.\n30 أكتوبر: الإفصاح الأول.\n24 ديسمبر: نتائج التحقيق النهائي وتقرير الجهة الرقابية.\nتوثيق التقرير: 2026-12-25T16:59:26.414Z\nتقرير متأخر: الإفصاح الأصلي سابق للرصد، وسبب تأخر اكتشافه غير مؤكد.\n\n🎯 *الجمهور المعني:* أعضاء تطبيق Matsuya وخدمات الطلب\n\n📝 *الملخص*\nأكد التقرير النهائي لشركة Matsuya Foods Holdings في 24 ديسمبر تأثر 2,000 سجل تتضمن كامل معلومات العضوية (بعد حد أقصى محتمل سابق بلغ 3,000)، و109,241 سجلاً تتضمن معرّف العضو والاسم والهاتف وعنوان التوصيل المسجل، و2,234,475 سجلاً للمعرّف والاسم. لا يحدد التقرير عدداً موحداً للأشخاص دون تكرار. وصفت إخطارات سابقة كلمات مرور مشفرة ضمن الحقول المتأثرة. لم تتأكد إساءة استخدام لاحقة. أتمت الشركة التحقيق وقدمت التقرير النهائي إلى جهة حماية البيانات ونقلت قاعدة بيانات التطبيق وغيرت النظام الذي تضمن الثغرة.\n\n✅ *الإجراء المطلوب*\nاتبع الإخطارات الخاصة بحسابك وغيّر كلمات المرور المعاد استخدامها عند انطباق ذلك وتحقق من رسائل التوصيل أو العضوية عبر التطبيق أو الموقع الرسمي. انتبه لمحاولات انتحال الهوية باستخدام بيانات الاتصال والتوصيل.\n\n🔗 *المصادر*\nhttps://japanir.jp/wp-content/uploads/2026/12/9887-20261224-01.pdf\nhttps://www.matsuyafoods.co.jp/_static/info/261118_info.pdf#page=1",
+                "website": "العنوان: Matsuya Foods تؤكد فئات البيانات المتأثرة في التحقيق النهائي\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكد التقرير النهائي لشركة Matsuya Foods Holdings في 24 ديسمبر تأثر 2,000 سجل تتضمن كامل معلومات العضوية (بعد حد أقصى محتمل سابق بلغ 3,000)، و109,241 سجلاً تتضمن معرّف العضو والاسم والهاتف وعنوان التوصيل المسجل، و2,234,475 سجلاً للمعرّف والاسم. لا يحدد التقرير عدداً موحداً للأشخاص دون تكرار. وصفت إخطارات سابقة كلمات مرور مشفرة ضمن الحقول المتأثرة. لم تتأكد إساءة استخدام لاحقة. أتمت الشركة التحقيق وقدمت التقرير النهائي إلى جهة حماية البيانات ونقلت قاعدة بيانات التطبيق وغيرت النظام الذي تضمن الثغرة.\n\nالنطاق المتأثر: Matsuya official app and ordering services\n\nالتسلسل الزمني:\n28 أكتوبر: اكتشاف الاختراق.\n30 أكتوبر: الإفصاح الأول.\n24 ديسمبر: نتائج التحقيق النهائي وتقرير الجهة الرقابية.\nتقرير متأخر: الإفصاح الأصلي سابق للرصد، وسبب تأخر اكتشافه غير مؤكد.\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع الإخطارات الخاصة بحسابك وغيّر كلمات المرور المعاد استخدامها عند انطباق ذلك وتحقق من رسائل التوصيل أو العضوية عبر التطبيق أو الموقع الرسمي. انتبه لمحاولات انتحال الهوية باستخدام بيانات الاتصال والتوصيل.\n\nالمراجع:\nhttps://japanir.jp/wp-content/uploads/2026/12/9887-20261224-01.pdf\nhttps://www.matsuyafoods.co.jp/_static/info/261118_info.pdf#page=1"
+              }
+            }
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "Original qualifying disclosure predates detection by over 24 hours; precise discovery delay cause unverified."
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://japanir.jp/wp-content/uploads/2026/12/9887-20261224-01.pdf",
+              "https://www.matsuyafoods.co.jp/_static/info/261118_info.pdf#page=1"
+            ],
+            "checked_at": "2026-12-25T16:59:26.414Z",
+            "reason": "Affected entity or service identified; intentional targeting of a sector not established."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Matsuya official app and ordering services",
+        "affected_organizations": [
+          {
+            "name": "Matsuya Foods Holdings",
+            "domain": "matsuyafoods.co.jp"
+          }
+        ]
+      }
     },
     {
       "id": "news-11sg2hl",
@@ -108169,19 +108316,20 @@
     {
       "id": "news-live-fixer-cloudconfig-gaixer-2026-12-24",
       "type": "news",
-      "title": "FIXER confirms cloud.config report access and GaiXer development-data theft",
+      "title": "FIXER confirms 1,002 cloud GaiXer development user-list entries acquired",
       "product": "cloud.config / cloud GaiXer",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-25T00:56:38.590Z",
-      "updated_at": "2026-12-25T00:56:38.590Z",
+      "updated_at": "2026-12-25T16:59:26.414Z",
       "display_identity": {
         "product": "cloud.config / cloud GaiXer",
-        "company": {
-          "name": "FIXER",
-          "domain": "fixer.co.jp"
-        },
-        "affected_organizations": []
+        "affected_organizations": [
+          {
+            "name": "FIXER",
+            "domain": "fixer.co.jp"
+          }
+        ]
       },
       "events": [
         {
@@ -108243,6 +108391,68 @@
             ],
             "checked_at": "2026-12-25T00:56:38.590Z",
             "reason": "Evidence establishes affected organizations or services, not deliberate industry targeting."
+          }
+        },
+        {
+          "id": "evt-live-fixer-gaixer-development-scope-2026-12-25",
+          "title": "FIXER confirms 1,002 cloud GaiXer development user-list entries acquired",
+          "type": "Cyber News – Supply-chain Incident Update",
+          "product": "cloud.config / cloud GaiXer",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T16:59:26.414Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://japanir.jp/wp-content/uploads/2026/12/5129-20261225-01.pdf",
+            "https://fixer.co.jp/news/2026/12/2026_1224_001_information/"
+          ],
+          "summary": "FIXER's second disclosure confirms acquisition of 1,002 development user-list entries: 84 containing employee email data and 918 test entries not linked to specific individuals. Test enquiries also contained employee information and test data. No customer-data extraction or alteration has been found in reviewed non-development environments; some telephone numbers and other logs remain under review. It disabled the misused settings and account in all cloud GaiXer environments by 23 December; Sovereign GaiXer is a separate on-premises product. For cloud.config, affected customers are being notified of possible report exposure; the link between unauthorized Azure logins and the reporting-tool breach remains unresolved.",
+          "recommended_action": "Customers should review the specific reports and fields identified by FIXER, investigate unexpected authentication and activity in their Azure environments, preserve logs and rotate credentials where misuse is established. Do not assume on-premises Sovereign GaiXer was affected.",
+          "relevant_audience": "FIXER customers, cloud administrators and incident response teams",
+          "display_identity": {
+            "product": "cloud.config / cloud GaiXer",
+            "affected_organizations": [
+              {
+                "name": "FIXER",
+                "domain": "fixer.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "cloud.config / cloud GaiXer"
+          ],
+          "timeline": [
+            "24 Dec: initial disclosure.",
+            "25 Dec: second company filing with quantified development scope."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supply-chain Incident Update\n\n*Product:* cloud.config / cloud GaiXer\n*Affected organization:* FIXER\n*Severity:* Not rated\n\n📅 *Timeline*\n24 Dec: initial disclosure.\n25 Dec: second company filing with quantified development scope.\nReport recorded: 2026-12-25T16:59:26.414Z\n\n🎯 *Relevant audience:* FIXER customers, cloud administrators and incident response teams\n\n📝 *Summary*\nFIXER's second disclosure confirms acquisition of 1,002 development user-list entries: 84 containing employee email data and 918 test entries not linked to specific individuals. Test enquiries also contained employee information and test data. No customer-data extraction or alteration has been found in reviewed non-development environments; some telephone numbers and other logs remain under review. It disabled the misused settings and account in all cloud GaiXer environments by 23 December; Sovereign GaiXer is a separate on-premises product. For cloud.config, affected customers are being notified of possible report exposure; the link between unauthorized Azure logins and the reporting-tool breach remains unresolved.\n\n✅ *Required action*\nCustomers should review the specific reports and fields identified by FIXER, investigate unexpected authentication and activity in their Azure environments, preserve logs and rotate credentials where misuse is established. Do not assume on-premises Sovereign GaiXer was affected.\n\n🔗 *Sources*\nhttps://japanir.jp/wp-content/uploads/2026/12/5129-20261225-01.pdf\nhttps://fixer.co.jp/news/2026/12/2026_1224_001_information/",
+            "website": "Title: FIXER confirms 1,002 cloud GaiXer development user-list entries acquired\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply-chain Incident Update\nTLP: CLEAR\n\nOverview: FIXER's second disclosure confirms acquisition of 1,002 development user-list entries: 84 containing employee email data and 918 test entries not linked to specific individuals. Test enquiries also contained employee information and test data. No customer-data extraction or alteration has been found in reviewed non-development environments; some telephone numbers and other logs remain under review. It disabled the misused settings and account in all cloud GaiXer environments by 23 December; Sovereign GaiXer is a separate on-premises product. For cloud.config, affected customers are being notified of possible report exposure; the link between unauthorized Azure logins and the reporting-tool breach remains unresolved.\n\nAffected Technologies: cloud.config / cloud GaiXer\n\nTimeline:\n24 Dec: initial disclosure.\n25 Dec: second company filing with quantified development scope.\n\nMitigation and Immediate Actions:\nCustomers should review the specific reports and fields identified by FIXER, investigate unexpected authentication and activity in their Azure environments, preserve logs and rotate credentials where misuse is established. Do not assume on-premises Sovereign GaiXer was affected.\n\nReferences:\nhttps://japanir.jp/wp-content/uploads/2026/12/5129-20261225-01.pdf\nhttps://fixer.co.jp/news/2026/12/2026_1224_001_information/"
+          },
+          "translations": {
+            "ar": {
+              "title": "FIXER تؤكد الحصول على 1,002 سجل من قائمة مستخدمي بيئة تطوير GaiXer",
+              "type": "خبر سيبراني – تحديث حادث سلسلة توريد",
+              "product": "cloud.config / cloud GaiXer",
+              "summary": "أكد الإفصاح الثاني لشركة FIXER الحصول على 1,002 سجل من قائمة مستخدمي بيئة التطوير: 84 تتضمن بيانات بريد موظفين و918 بيانات اختبار غير مرتبطة بأشخاص محددين. تضمنت استفسارات الاختبار أيضاً معلومات موظفين وبيانات اختبار. لم يُرصد استخراج أو تعديل بيانات العملاء في البيئات غير التطويرية التي فُحصت؛ وما زالت بعض أرقام الهواتف والسجلات قيد المراجعة. عطلت الشركة الإعدادات والحساب المستخدمين في جميع بيئات GaiXer السحابية بحلول 23 ديسمبر؛ أما Sovereign GaiXer فهو منتج محلي منفصل. وتُخطر عملاء cloud.config باحتمال تعرض التقارير، ولا تزال علاقة تسجيل الدخول غير المصرح به في Azure باختراق أداة التقارير غير محسومة.",
+              "recommended_action": "على العملاء مراجعة التقارير والحقول التي تحددها FIXER والتحقيق في المصادقة والنشاط غير المتوقع في بيئات Azure وحفظ السجلات وتدوير بيانات الاعتماد عند ثبوت إساءة استخدامها. لا تفترض تأثر منتج Sovereign GaiXer المحلي.",
+              "relevant_audience": "عملاء FIXER ومسؤولو السحابة وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث حادث سلسلة توريد\n\n*المنتج:* cloud.config / cloud GaiXer\n*الجهة المتأثرة:* FIXER\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24 ديسمبر: الإفصاح الأول.\n25 ديسمبر: الإفصاح الثاني بأعداد بيئة التطوير.\nتوثيق التقرير: 2026-12-25T16:59:26.414Z\n\n🎯 *الجمهور المعني:* عملاء FIXER ومسؤولو السحابة وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأكد الإفصاح الثاني لشركة FIXER الحصول على 1,002 سجل من قائمة مستخدمي بيئة التطوير: 84 تتضمن بيانات بريد موظفين و918 بيانات اختبار غير مرتبطة بأشخاص محددين. تضمنت استفسارات الاختبار أيضاً معلومات موظفين وبيانات اختبار. لم يُرصد استخراج أو تعديل بيانات العملاء في البيئات غير التطويرية التي فُحصت؛ وما زالت بعض أرقام الهواتف والسجلات قيد المراجعة. عطلت الشركة الإعدادات والحساب المستخدمين في جميع بيئات GaiXer السحابية بحلول 23 ديسمبر؛ أما Sovereign GaiXer فهو منتج محلي منفصل. وتُخطر عملاء cloud.config باحتمال تعرض التقارير، ولا تزال علاقة تسجيل الدخول غير المصرح به في Azure باختراق أداة التقارير غير محسومة.\n\n✅ *الإجراء المطلوب*\nعلى العملاء مراجعة التقارير والحقول التي تحددها FIXER والتحقيق في المصادقة والنشاط غير المتوقع في بيئات Azure وحفظ السجلات وتدوير بيانات الاعتماد عند ثبوت إساءة استخدامها. لا تفترض تأثر منتج Sovereign GaiXer المحلي.\n\n🔗 *المصادر*\nhttps://japanir.jp/wp-content/uploads/2026/12/5129-20261225-01.pdf\nhttps://fixer.co.jp/news/2026/12/2026_1224_001_information/",
+                "website": "العنوان: FIXER تؤكد الحصول على 1,002 سجل من قائمة مستخدمي بيئة تطوير GaiXer\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث حادث سلسلة توريد\nTLP: CLEAR\n\nنظرة عامة: أكد الإفصاح الثاني لشركة FIXER الحصول على 1,002 سجل من قائمة مستخدمي بيئة التطوير: 84 تتضمن بيانات بريد موظفين و918 بيانات اختبار غير مرتبطة بأشخاص محددين. تضمنت استفسارات الاختبار أيضاً معلومات موظفين وبيانات اختبار. لم يُرصد استخراج أو تعديل بيانات العملاء في البيئات غير التطويرية التي فُحصت؛ وما زالت بعض أرقام الهواتف والسجلات قيد المراجعة. عطلت الشركة الإعدادات والحساب المستخدمين في جميع بيئات GaiXer السحابية بحلول 23 ديسمبر؛ أما Sovereign GaiXer فهو منتج محلي منفصل. وتُخطر عملاء cloud.config باحتمال تعرض التقارير، ولا تزال علاقة تسجيل الدخول غير المصرح به في Azure باختراق أداة التقارير غير محسومة.\n\nالنطاق المتأثر: cloud.config / cloud GaiXer\n\nالتسلسل الزمني:\n24 ديسمبر: الإفصاح الأول.\n25 ديسمبر: الإفصاح الثاني بأعداد بيئة التطوير.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء مراجعة التقارير والحقول التي تحددها FIXER والتحقيق في المصادقة والنشاط غير المتوقع في بيئات Azure وحفظ السجلات وتدوير بيانات الاعتماد عند ثبوت إساءة استخدامها. لا تفترض تأثر منتج Sovereign GaiXer المحلي.\n\nالمراجع:\nhttps://japanir.jp/wp-content/uploads/2026/12/5129-20261225-01.pdf\nhttps://fixer.co.jp/news/2026/12/2026_1224_001_information/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://japanir.jp/wp-content/uploads/2026/12/5129-20261225-01.pdf",
+              "https://fixer.co.jp/news/2026/12/2026_1224_001_information/"
+            ],
+            "checked_at": "2026-12-25T16:59:26.414Z",
+            "reason": "Affected entity or service identified; intentional targeting of a sector not established."
           }
         }
       ]
@@ -114582,6 +114792,176 @@
             ],
             "checked_at": "2026-12-25T15:59:21.130Z",
             "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-nexi-payment-data-2026-12-21",
+      "type": "news",
+      "title": "Nexi reports theft of payment transaction and card data",
+      "product": "Nexi payment systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T16:59:26.414Z",
+      "updated_at": "2026-12-25T16:59:26.414Z",
+      "display_identity": {
+        "product": "Nexi payment systems",
+        "affected_organizations": [
+          {
+            "name": "Nexi",
+            "domain": "nexi.it"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-nexi-payment-data-2026-12-21",
+          "title": "Nexi reports theft of payment transaction and card data",
+          "type": "Cyber News – Data Breach",
+          "product": "Nexi payment systems",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T16:59:26.414Z",
+          "source_date": "2026-12-21",
+          "cves": [],
+          "sources": [
+            "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali",
+            "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/"
+          ],
+          "summary": "Italian payment provider Nexi detected unauthorized access to one system on 10 December. Its 21 December notice reports high confidence that payment transaction and card data were taken; some cases included CVV and fewer included contact information. Affected card and person counts and confirmed fraudulent transaction totals remain undisclosed. Nexi contained the incident, strengthened fraud monitoring and notified the privacy authority and payment networks. Strong customer authentication still protects payments subject to that control, but does not eliminate all risk.",
+          "recommended_action": "Cardholders should review transactions, reject unexpected payment approvals, and report unfamiliar charges promptly through their issuer's official channels. Issuers should assess notified cards and coordinate fraud monitoring or replacement with Nexi and payment networks.",
+          "relevant_audience": "Nexi cardholders, issuing banks and payments fraud teams",
+          "display_identity": {
+            "product": "Nexi payment systems",
+            "affected_organizations": [
+              {
+                "name": "Nexi",
+                "domain": "nexi.it"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Nexi payment systems"
+          ],
+          "timeline": [
+            "10 Dec: detected and contained.",
+            "21 Dec: company disclosure.",
+            "25 Dec: Reuters corroboration."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Nexi payment systems\n*Affected organization:* Nexi\n*Severity:* Not rated\n\n📅 *Timeline*\n10 Dec: detected and contained.\n21 Dec: company disclosure.\n25 Dec: Reuters corroboration.\nReport recorded: 2026-12-25T16:59:26.414Z\nDelayed reporting: original disclosure predates detection; precise discovery delay cause unverified.\n\n🎯 *Relevant audience:* Nexi cardholders, issuing banks and payments fraud teams\n\n📝 *Summary*\nItalian payment provider Nexi detected unauthorized access to one system on 10 December. Its 21 December notice reports high confidence that payment transaction and card data were taken; some cases included CVV and fewer included contact information. Affected card and person counts and confirmed fraudulent transaction totals remain undisclosed. Nexi contained the incident, strengthened fraud monitoring and notified the privacy authority and payment networks. Strong customer authentication still protects payments subject to that control, but does not eliminate all risk.\n\n✅ *Required action*\nCardholders should review transactions, reject unexpected payment approvals, and report unfamiliar charges promptly through their issuer's official channels. Issuers should assess notified cards and coordinate fraud monitoring or replacement with Nexi and payment networks.\n\n🔗 *Sources*\nhttps://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali\nhttps://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/",
+            "website": "Title: Nexi reports theft of payment transaction and card data\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Italian payment provider Nexi detected unauthorized access to one system on 10 December. Its 21 December notice reports high confidence that payment transaction and card data were taken; some cases included CVV and fewer included contact information. Affected card and person counts and confirmed fraudulent transaction totals remain undisclosed. Nexi contained the incident, strengthened fraud monitoring and notified the privacy authority and payment networks. Strong customer authentication still protects payments subject to that control, but does not eliminate all risk.\n\nAffected Technologies: Nexi payment systems\n\nTimeline:\n10 Dec: detected and contained.\n21 Dec: company disclosure.\n25 Dec: Reuters corroboration.\nDelayed reporting: original disclosure predates detection; precise discovery delay cause unverified.\n\nMitigation and Immediate Actions:\nCardholders should review transactions, reject unexpected payment approvals, and report unfamiliar charges promptly through their issuer's official channels. Issuers should assess notified cards and coordinate fraud monitoring or replacement with Nexi and payment networks.\n\nReferences:\nhttps://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali\nhttps://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Nexi تعلن سرقة بيانات معاملات وبطاقات الدفع",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Nexi payment systems",
+              "summary": "رصد مزود المدفوعات الإيطالي Nexi وصولاً غير مصرح به إلى أحد أنظمته في 10 ديسمبر. وأعلن في 21 ديسمبر بدرجة ثقة عالية سرقة بيانات معاملات وبطاقات دفع، شملت رمز الأمان CVV في حالات محدودة وبيانات اتصال في حالات أقل. لم يُعلن عدد البطاقات أو الأشخاص المتأثرين أو المعاملات الاحتيالية المؤكدة. احتوت الشركة الحادث وعززت مراقبة الاحتيال وأخطرت هيئة حماية البيانات وشبكات الدفع. تحمي المصادقة القوية المعاملات الخاضعة لها لكنها لا تزيل جميع المخاطر.",
+              "recommended_action": "على حاملي البطاقات مراجعة المعاملات ورفض طلبات اعتماد الدفع غير المعروفة وإبلاغ جهة الإصدار فوراً عبر القنوات الرسمية عن العمليات المشبوهة. وعلى جهات الإصدار تقييم البطاقات التي تم إخطارها بها والتنسيق مع Nexi وشبكات الدفع لمراقبة الاحتيال أو الاستبدال.",
+              "relevant_audience": "حاملو بطاقات Nexi والبنوك المصدرة وفرق مكافحة احتيال المدفوعات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Nexi payment systems\n*الجهة المتأثرة:* Nexi\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n10 ديسمبر: الرصد والاحتواء.\n21 ديسمبر: إفصاح الشركة.\n25 ديسمبر: تأكيد رويترز للخبر.\nتوثيق التقرير: 2026-12-25T16:59:26.414Z\nتقرير متأخر: الإفصاح الأصلي سابق للرصد، وسبب تأخر اكتشافه غير مؤكد.\n\n🎯 *الجمهور المعني:* حاملو بطاقات Nexi والبنوك المصدرة وفرق مكافحة احتيال المدفوعات\n\n📝 *الملخص*\nرصد مزود المدفوعات الإيطالي Nexi وصولاً غير مصرح به إلى أحد أنظمته في 10 ديسمبر. وأعلن في 21 ديسمبر بدرجة ثقة عالية سرقة بيانات معاملات وبطاقات دفع، شملت رمز الأمان CVV في حالات محدودة وبيانات اتصال في حالات أقل. لم يُعلن عدد البطاقات أو الأشخاص المتأثرين أو المعاملات الاحتيالية المؤكدة. احتوت الشركة الحادث وعززت مراقبة الاحتيال وأخطرت هيئة حماية البيانات وشبكات الدفع. تحمي المصادقة القوية المعاملات الخاضعة لها لكنها لا تزيل جميع المخاطر.\n\n✅ *الإجراء المطلوب*\nعلى حاملي البطاقات مراجعة المعاملات ورفض طلبات اعتماد الدفع غير المعروفة وإبلاغ جهة الإصدار فوراً عبر القنوات الرسمية عن العمليات المشبوهة. وعلى جهات الإصدار تقييم البطاقات التي تم إخطارها بها والتنسيق مع Nexi وشبكات الدفع لمراقبة الاحتيال أو الاستبدال.\n\n🔗 *المصادر*\nhttps://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali\nhttps://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/",
+                "website": "العنوان: Nexi تعلن سرقة بيانات معاملات وبطاقات الدفع\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: رصد مزود المدفوعات الإيطالي Nexi وصولاً غير مصرح به إلى أحد أنظمته في 10 ديسمبر. وأعلن في 21 ديسمبر بدرجة ثقة عالية سرقة بيانات معاملات وبطاقات دفع، شملت رمز الأمان CVV في حالات محدودة وبيانات اتصال في حالات أقل. لم يُعلن عدد البطاقات أو الأشخاص المتأثرين أو المعاملات الاحتيالية المؤكدة. احتوت الشركة الحادث وعززت مراقبة الاحتيال وأخطرت هيئة حماية البيانات وشبكات الدفع. تحمي المصادقة القوية المعاملات الخاضعة لها لكنها لا تزيل جميع المخاطر.\n\nالنطاق المتأثر: Nexi payment systems\n\nالتسلسل الزمني:\n10 ديسمبر: الرصد والاحتواء.\n21 ديسمبر: إفصاح الشركة.\n25 ديسمبر: تأكيد رويترز للخبر.\nتقرير متأخر: الإفصاح الأصلي سابق للرصد، وسبب تأخر اكتشافه غير مؤكد.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى حاملي البطاقات مراجعة المعاملات ورفض طلبات اعتماد الدفع غير المعروفة وإبلاغ جهة الإصدار فوراً عبر القنوات الرسمية عن العمليات المشبوهة. وعلى جهات الإصدار تقييم البطاقات التي تم إخطارها بها والتنسيق مع Nexi وشبكات الدفع لمراقبة الاحتيال أو الاستبدال.\n\nالمراجع:\nhttps://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali\nhttps://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/"
+              }
+            }
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "Original qualifying disclosure predates detection by over 24 hours; precise discovery delay cause unverified."
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali",
+              "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/"
+            ],
+            "checked_at": "2026-12-25T16:59:26.414Z",
+            "reason": "Affected entity or service identified; intentional targeting of a sector not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-a2a-digital-outage-2026-12-24",
+      "type": "news",
+      "title": "A2A digital customer services disrupted after attempted cyberattack",
+      "product": "A2A website, customer portal and MyA2A",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T16:59:26.414Z",
+      "updated_at": "2026-12-25T16:59:26.414Z",
+      "display_identity": {
+        "product": "A2A website, customer portal and MyA2A",
+        "affected_organizations": [
+          {
+            "name": "A2A",
+            "domain": "a2a.it"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-a2a-digital-outage-2026-12-24",
+          "title": "A2A digital customer services disrupted after attempted cyberattack",
+          "type": "Cyber News – Service Disruption",
+          "product": "A2A website, customer portal and MyA2A",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T16:59:26.414Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.giornaledibrescia.it/economia/attacco-hacker-a2a-non-raggiungibili-sito-area-clienti-app-tjebxwfw",
+            "https://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/"
+          ],
+          "summary": "Italian electricity and gas utility A2A told users that an attempted cyberattack made its website, customer area and MyA2A app unavailable from the evening of 24 December, according to independent reports citing the company. It began security checks and recovery work. No restoration time, confirmed customer-data theft or disruption to electricity or gas supply has been established. The confirmed impact is digital customer access, not operational technology.",
+          "recommended_action": "Customers should use established official support channels for urgent service needs, verify communications independently, and follow restoration notices. Do not treat the digital outage as proof of compromise of utility supply systems.",
+          "relevant_audience": "A2A customers and energy-sector service continuity teams",
+          "display_identity": {
+            "product": "A2A website, customer portal and MyA2A",
+            "affected_organizations": [
+              {
+                "name": "A2A",
+                "domain": "a2a.it"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "A2A website, customer portal and MyA2A"
+          ],
+          "timeline": [
+            "24 Dec evening: digital outage began.",
+            "25 Dec: company statements reported by local media."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Service Disruption\n\n*Product:* A2A website, customer portal and MyA2A\n*Affected organization:* A2A\n*Severity:* Not rated\n\n📅 *Timeline*\n24 Dec evening: digital outage began.\n25 Dec: company statements reported by local media.\nReport recorded: 2026-12-25T16:59:26.414Z\n\n🎯 *Relevant audience:* A2A customers and energy-sector service continuity teams\n\n📝 *Summary*\nItalian electricity and gas utility A2A told users that an attempted cyberattack made its website, customer area and MyA2A app unavailable from the evening of 24 December, according to independent reports citing the company. It began security checks and recovery work. No restoration time, confirmed customer-data theft or disruption to electricity or gas supply has been established. The confirmed impact is digital customer access, not operational technology.\n\n✅ *Required action*\nCustomers should use established official support channels for urgent service needs, verify communications independently, and follow restoration notices. Do not treat the digital outage as proof of compromise of utility supply systems.\n\n🔗 *Sources*\nhttps://www.giornaledibrescia.it/economia/attacco-hacker-a2a-non-raggiungibili-sito-area-clienti-app-tjebxwfw\nhttps://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/",
+            "website": "Title: A2A digital customer services disrupted after attempted cyberattack\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Service Disruption\nTLP: CLEAR\n\nOverview: Italian electricity and gas utility A2A told users that an attempted cyberattack made its website, customer area and MyA2A app unavailable from the evening of 24 December, according to independent reports citing the company. It began security checks and recovery work. No restoration time, confirmed customer-data theft or disruption to electricity or gas supply has been established. The confirmed impact is digital customer access, not operational technology.\n\nAffected Technologies: A2A website, customer portal and MyA2A\n\nTimeline:\n24 Dec evening: digital outage began.\n25 Dec: company statements reported by local media.\n\nMitigation and Immediate Actions:\nCustomers should use established official support channels for urgent service needs, verify communications independently, and follow restoration notices. Do not treat the digital outage as proof of compromise of utility supply systems.\n\nReferences:\nhttps://www.giornaledibrescia.it/economia/attacco-hacker-a2a-non-raggiungibili-sito-area-clienti-app-tjebxwfw\nhttps://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/"
+          },
+          "translations": {
+            "ar": {
+              "title": "تعطل خدمات العملاء الرقمية لدى A2A بعد محاولة هجوم سيبراني",
+              "type": "خبر سيبراني – تعطل خدمات",
+              "product": "A2A website, customer portal and MyA2A",
+              "summary": "أبلغت شركة الكهرباء والغاز الإيطالية A2A المستخدمين بأن محاولة هجوم سيبراني أدت إلى تعذر الوصول إلى موقعها ومنطقة العملاء وتطبيق MyA2A منذ مساء 24 ديسمبر، وفق تقارير مستقلة تنقل عن الشركة. بدأت الشركة عمليات الفحص الأمني والاستعادة. لم يتأكد موعد الاستعادة أو سرقة بيانات العملاء أو تعطل إمدادات الكهرباء والغاز. الأثر المؤكد يقتصر على الوصول الرقمي للعملاء وليس أنظمة التشغيل الصناعية.",
+              "recommended_action": "على العملاء استخدام قنوات الدعم الرسمية المعروفة للاحتياجات العاجلة والتحقق من الاتصالات بشكل مستقل ومتابعة إشعارات الاستعادة. لا يُعد تعطل الخدمات الرقمية دليلاً على اختراق أنظمة إمداد المرافق.",
+              "relevant_audience": "عملاء A2A وفرق استمرارية الخدمات في قطاع الطاقة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تعطل خدمات\n\n*المنتج:* A2A website, customer portal and MyA2A\n*الجهة المتأثرة:* A2A\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\nمساء 24 ديسمبر: بدء تعطل الخدمات الرقمية.\n25 ديسمبر: نقل الإعلام المحلي تصريح الشركة.\nتوثيق التقرير: 2026-12-25T16:59:26.414Z\n\n🎯 *الجمهور المعني:* عملاء A2A وفرق استمرارية الخدمات في قطاع الطاقة\n\n📝 *الملخص*\nأبلغت شركة الكهرباء والغاز الإيطالية A2A المستخدمين بأن محاولة هجوم سيبراني أدت إلى تعذر الوصول إلى موقعها ومنطقة العملاء وتطبيق MyA2A منذ مساء 24 ديسمبر، وفق تقارير مستقلة تنقل عن الشركة. بدأت الشركة عمليات الفحص الأمني والاستعادة. لم يتأكد موعد الاستعادة أو سرقة بيانات العملاء أو تعطل إمدادات الكهرباء والغاز. الأثر المؤكد يقتصر على الوصول الرقمي للعملاء وليس أنظمة التشغيل الصناعية.\n\n✅ *الإجراء المطلوب*\nعلى العملاء استخدام قنوات الدعم الرسمية المعروفة للاحتياجات العاجلة والتحقق من الاتصالات بشكل مستقل ومتابعة إشعارات الاستعادة. لا يُعد تعطل الخدمات الرقمية دليلاً على اختراق أنظمة إمداد المرافق.\n\n🔗 *المصادر*\nhttps://www.giornaledibrescia.it/economia/attacco-hacker-a2a-non-raggiungibili-sito-area-clienti-app-tjebxwfw\nhttps://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/",
+                "website": "العنوان: تعطل خدمات العملاء الرقمية لدى A2A بعد محاولة هجوم سيبراني\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تعطل خدمات\nTLP: CLEAR\n\nنظرة عامة: أبلغت شركة الكهرباء والغاز الإيطالية A2A المستخدمين بأن محاولة هجوم سيبراني أدت إلى تعذر الوصول إلى موقعها ومنطقة العملاء وتطبيق MyA2A منذ مساء 24 ديسمبر، وفق تقارير مستقلة تنقل عن الشركة. بدأت الشركة عمليات الفحص الأمني والاستعادة. لم يتأكد موعد الاستعادة أو سرقة بيانات العملاء أو تعطل إمدادات الكهرباء والغاز. الأثر المؤكد يقتصر على الوصول الرقمي للعملاء وليس أنظمة التشغيل الصناعية.\n\nالنطاق المتأثر: A2A website, customer portal and MyA2A\n\nالتسلسل الزمني:\nمساء 24 ديسمبر: بدء تعطل الخدمات الرقمية.\n25 ديسمبر: نقل الإعلام المحلي تصريح الشركة.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء استخدام قنوات الدعم الرسمية المعروفة للاحتياجات العاجلة والتحقق من الاتصالات بشكل مستقل ومتابعة إشعارات الاستعادة. لا يُعد تعطل الخدمات الرقمية دليلاً على اختراق أنظمة إمداد المرافق.\n\nالمراجع:\nhttps://www.giornaledibrescia.it/economia/attacco-hacker-a2a-non-raggiungibili-sito-area-clienti-app-tjebxwfw\nhttps://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.giornaledibrescia.it/economia/attacco-hacker-a2a-non-raggiungibili-sito-area-clienti-app-tjebxwfw",
+              "https://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/"
+            ],
+            "checked_at": "2026-12-25T16:59:26.414Z",
+            "reason": "Affected entity or service identified; intentional targeting of a sector not established."
           }
         }
       ]
