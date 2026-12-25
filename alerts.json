@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-24T23:56:47.608Z",
+    "last_included_at": "2026-12-25T00:56:38.590Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2044,
+    "records": 2048,
     "vulnerability": 543,
-    "news": 1501,
+    "news": 1505,
     "updates": 2116
   },
   "items": [
@@ -99563,12 +99563,12 @@
     {
       "id": "news-live-petbarn-data-breach-2026-12-23",
       "type": "news",
-      "title": "Petbarn discloses customer database compromise",
+      "title": "Petbarn customer notice clarifies affected database and excluded payment fields",
       "product": "Petbarn customer database",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-23T04:55:57.463Z",
-      "updated_at": "2026-12-23T04:55:57.463Z",
+      "updated_at": "2026-12-25T00:56:38.590Z",
       "display_identity": {
         "product": "Petbarn customer database",
         "affected_organizations": [
@@ -99637,6 +99637,69 @@
             }
           },
           "delayed_alert": false
+        },
+        {
+          "id": "evt-live-petbarn-customer-notice-scope-2026-12-23",
+          "title": "Petbarn customer notice clarifies affected database and excluded payment fields",
+          "type": "Cyber News – Data Breach",
+          "product": "Petbarn customer database",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T00:56:38.590Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441.amp",
+            "https://www.dailytelegraph.com.au/news/nsw/retail-giant-petbarn-confirms-data-breach-as-cyber-attackers-access-customer-records/news-story/fda6acda8882410e2c48d4bcdf691724"
+          ],
+          "summary": "Reports quoting Petbarn's customer notification clarify that unauthorized activity occurred on 18–19 December and was detected on 19 December. Potential data included contact and shipping or billing information, order details, birth dates, IP addresses and certain PayPal identifiers or partial payment-card details. Full card numbers, card security codes and PayPal passwords were not stored in the database. The company blocked the access path and reports no wider impact; stores and website remain operational. The affected count and extent of copying remain unknown. These are additional notification details for the existing incident.",
+          "recommended_action": "Verify unexpected Petbarn or PayPal-related notices using the official service, watch for phishing using order details, and review payment-account activity. Contact your financial institution if suspicious activity appears.",
+          "relevant_audience": "Petbarn customers and customer-service security teams",
+          "display_identity": {
+            "product": "Petbarn customer database",
+            "affected_organizations": [
+              {
+                "name": "Petbarn",
+                "domain": "petbarn.com.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Customer contact, address, orders and partial payment-related data"
+          ],
+          "timeline": [
+            "18–19 December: unauthorized activity.",
+            "19 December: detection.",
+            "23 December: customer notification."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Affected organization:* Petbarn / Greencross\n*Severity:* Not rated\n*Affected scope:* Customer contact, address, orders and partial payment-related data\n\n📅 *Timeline*\n18–19 December: unauthorized activity.\n19 December: detection.\n23 December: customer notification.\nReport recorded: 2026-12-25T00:56:38.590Z\n\n🎯 *Relevant audience:* Petbarn customers and customer-service security teams\n\n📝 *Summary*\nReports quoting Petbarn's customer notification clarify that unauthorized activity occurred on 18–19 December and was detected on 19 December. Potential data included contact and shipping or billing information, order details, birth dates, IP addresses and certain PayPal identifiers or partial payment-card details. Full card numbers, card security codes and PayPal passwords were not stored in the database. The company blocked the access path and reports no wider impact; stores and website remain operational. The affected count and extent of copying remain unknown. These are additional notification details for the existing incident.\n\n✅ *Required action*\nVerify unexpected Petbarn or PayPal-related notices using the official service, watch for phishing using order details, and review payment-account activity. Contact your financial institution if suspicious activity appears.\n\n🔗 *Sources*\nhttps://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441.amp\nhttps://www.dailytelegraph.com.au/news/nsw/retail-giant-petbarn-confirms-data-breach-as-cyber-attackers-access-customer-records/news-story/fda6acda8882410e2c48d4bcdf691724",
+            "website": "Title: Petbarn customer notice clarifies affected database and excluded payment fields\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Reports quoting Petbarn's customer notification clarify that unauthorized activity occurred on 18–19 December and was detected on 19 December. Potential data included contact and shipping or billing information, order details, birth dates, IP addresses and certain PayPal identifiers or partial payment-card details. Full card numbers, card security codes and PayPal passwords were not stored in the database. The company blocked the access path and reports no wider impact; stores and website remain operational. The affected count and extent of copying remain unknown. These are additional notification details for the existing incident.\n\nAffected Technologies: Customer contact, address, orders and partial payment-related data\n\nTimeline:\n18–19 December: unauthorized activity.\n19 December: detection.\n23 December: customer notification.\n\nMitigation and Immediate Actions:\nVerify unexpected Petbarn or PayPal-related notices using the official service, watch for phishing using order details, and review payment-account activity. Contact your financial institution if suspicious activity appears.\n\nReferences:\nhttps://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441.amp\nhttps://www.dailytelegraph.com.au/news/nsw/retail-giant-petbarn-confirms-data-breach-as-cyber-attackers-access-customer-records/news-story/fda6acda8882410e2c48d4bcdf691724"
+          },
+          "translations": {
+            "ar": {
+              "title": "إخطار Petbarn للعملاء يوضح نطاق قاعدة البيانات وحقول الدفع المستثناة",
+              "type": "خبر سيبراني – خرق بيانات",
+              "product": "Petbarn customer database",
+              "summary": "توضح تقارير تنقل إخطار Petbarn للعملاء وقوع النشاط غير المصرح به في 18–19 ديسمبر واكتشافه في 19 ديسمبر. وقد تشمل البيانات معلومات الاتصال وعناوين الشحن أو الفوترة والطلبات وتواريخ الميلاد وعناوين IP وبعض معرفات PayPal أو بيانات بطاقات دفع جزئية. لم تُخزن أرقام البطاقات الكاملة ورموز أمانها وكلمات مرور PayPal في قاعدة البيانات. منعت الشركة مسار الوصول وأفادت بعدم تأثر أنظمة أخرى واستمرار عمل المتاجر والموقع. لا يزال العدد ومدى نسخ البيانات غير معروفين. هذه تفاصيل إضافية لإخطار الحادث القائم.",
+              "recommended_action": "تحقق من الإخطارات غير المتوقعة المنسوبة إلى Petbarn أو PayPal عبر الخدمة الرسمية، وانتبه للتصيد باستخدام بيانات الطلبات وراقب نشاط حسابات الدفع. تواصل مع مؤسستك المالية عند ظهور نشاط مشبوه.",
+              "relevant_audience": "عملاء Petbarn وفرق أمن خدمات العملاء",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – خرق بيانات\n\n*الجهة المتأثرة:* Petbarn / Greencross\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* بيانات الاتصال والعناوين والطلبات وبعض بيانات الدفع الجزئية للعملاء\n\n📅 *التسلسل الزمني*\n18–19 ديسمبر: نشاط غير مصرح به.\n19 ديسمبر: الاكتشاف.\n23 ديسمبر: إخطار العملاء.\nتوثيق التقرير: 2026-12-25T00:56:38.590Z\n\n🎯 *الجمهور المعني:* عملاء Petbarn وفرق أمن خدمات العملاء\n\n📝 *الملخص*\nتوضح تقارير تنقل إخطار Petbarn للعملاء وقوع النشاط غير المصرح به في 18–19 ديسمبر واكتشافه في 19 ديسمبر. وقد تشمل البيانات معلومات الاتصال وعناوين الشحن أو الفوترة والطلبات وتواريخ الميلاد وعناوين IP وبعض معرفات PayPal أو بيانات بطاقات دفع جزئية. لم تُخزن أرقام البطاقات الكاملة ورموز أمانها وكلمات مرور PayPal في قاعدة البيانات. منعت الشركة مسار الوصول وأفادت بعدم تأثر أنظمة أخرى واستمرار عمل المتاجر والموقع. لا يزال العدد ومدى نسخ البيانات غير معروفين. هذه تفاصيل إضافية لإخطار الحادث القائم.\n\n✅ *الإجراء المطلوب*\nتحقق من الإخطارات غير المتوقعة المنسوبة إلى Petbarn أو PayPal عبر الخدمة الرسمية، وانتبه للتصيد باستخدام بيانات الطلبات وراقب نشاط حسابات الدفع. تواصل مع مؤسستك المالية عند ظهور نشاط مشبوه.\n\n🔗 *المصادر*\nhttps://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441.amp\nhttps://www.dailytelegraph.com.au/news/nsw/retail-giant-petbarn-confirms-data-breach-as-cyber-attackers-access-customer-records/news-story/fda6acda8882410e2c48d4bcdf691724",
+                "website": "العنوان: إخطار Petbarn للعملاء يوضح نطاق قاعدة البيانات وحقول الدفع المستثناة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – خرق بيانات\nTLP: CLEAR\n\nنظرة عامة: توضح تقارير تنقل إخطار Petbarn للعملاء وقوع النشاط غير المصرح به في 18–19 ديسمبر واكتشافه في 19 ديسمبر. وقد تشمل البيانات معلومات الاتصال وعناوين الشحن أو الفوترة والطلبات وتواريخ الميلاد وعناوين IP وبعض معرفات PayPal أو بيانات بطاقات دفع جزئية. لم تُخزن أرقام البطاقات الكاملة ورموز أمانها وكلمات مرور PayPal في قاعدة البيانات. منعت الشركة مسار الوصول وأفادت بعدم تأثر أنظمة أخرى واستمرار عمل المتاجر والموقع. لا يزال العدد ومدى نسخ البيانات غير معروفين. هذه تفاصيل إضافية لإخطار الحادث القائم.\n\nالنطاق المتأثر: بيانات الاتصال والعناوين والطلبات وبعض بيانات الدفع الجزئية للعملاء\n\nالتسلسل الزمني:\n18–19 ديسمبر: نشاط غير مصرح به.\n19 ديسمبر: الاكتشاف.\n23 ديسمبر: إخطار العملاء.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الإخطارات غير المتوقعة المنسوبة إلى Petbarn أو PayPal عبر الخدمة الرسمية، وانتبه للتصيد باستخدام بيانات الطلبات وراقب نشاط حسابات الدفع. تواصل مع مؤسستك المالية عند ظهور نشاط مشبوه.\n\nالمراجع:\nhttps://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441.amp\nhttps://www.dailytelegraph.com.au/news/nsw/retail-giant-petbarn-confirms-data-breach-as-cyber-attackers-access-customer-records/news-story/fda6acda8882410e2c48d4bcdf691724"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441.amp",
+              "https://www.dailytelegraph.com.au/news/nsw/retail-giant-petbarn-confirms-data-breach-as-cyber-attackers-access-customer-records/news-story/fda6acda8882410e2c48d4bcdf691724"
+            ],
+            "checked_at": "2026-12-25T00:56:38.590Z",
+            "reason": "Evidence establishes affected organizations or services, not deliberate industry targeting."
+          }
         }
       ]
     },
@@ -102309,12 +102372,12 @@
     {
       "id": "news-live-matchworks-data-breach-2026-12-24",
       "type": "news",
-      "title": "MatchWorks confirms unauthorized download of client information",
+      "title": "MatchWorks client notice indicates medical and allowance data among compromised information",
       "product": "MatchWorks employment services",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-24T04:56:21.468Z",
-      "updated_at": "2026-12-24T04:56:21.468Z",
+      "updated_at": "2026-12-25T00:56:38.590Z",
       "display_identity": {
         "product": "MatchWorks employment services",
         "affected_organizations": [
@@ -102386,6 +102449,68 @@
             }
           },
           "delayed_alert": false
+        },
+        {
+          "id": "evt-live-matchworks-client-notice-sensitive-medical-data-2026-12-24",
+          "title": "MatchWorks client notice indicates medical and allowance data among compromised information",
+          "type": "Cyber News – Data Breach",
+          "product": "Employment service client records",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T00:56:38.590Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+            "https://www.matchworks.com.au/news/data-breach-december-2026/"
+          ],
+          "summary": "The Guardian reported on 24 December that a notification to a MatchWorks client included identity, contact, medical and allowance information among affected data. The parent company's chief executive confirmed direct notification of affected clients and coordination with government bodies. The employment department said it was assessing the incident and possible impact on service access. The company has not publicly confirmed an overall affected count or the same categories for every client. Claims about additional sensitive categories or a large file count are not independently verified.",
+          "recommended_action": "Affected participants should follow individualized verified notifications, use official employment-service channels, and report suspicious requests or impersonation. Providers and agencies should verify client-specific scope and coordinate protective assistance.",
+          "relevant_audience": "MatchWorks participants, government employment-program administrators and incident responders",
+          "display_identity": {
+            "product": "MatchWorks employment services",
+            "affected_organizations": [
+              {
+                "name": "MatchWorks",
+                "domain": "matchworks.com.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "At least one client notification reported sensitive data categories"
+          ],
+          "timeline": [
+            "23 December: initial incident disclosure.",
+            "24 December: client notification details reported; agencies coordinating."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Affected organization:* MatchWorks\n*Severity:* Not rated\n*Affected scope:* At least one client notification reported sensitive data categories\n\n📅 *Timeline*\n23 December: initial incident disclosure.\n24 December: client notification details reported; agencies coordinating.\nReport recorded: 2026-12-25T00:56:38.590Z\n\n🎯 *Relevant audience:* MatchWorks participants, government employment-program administrators and incident responders\n\n📝 *Summary*\nThe Guardian reported on 24 December that a notification to a MatchWorks client included identity, contact, medical and allowance information among affected data. The parent company's chief executive confirmed direct notification of affected clients and coordination with government bodies. The employment department said it was assessing the incident and possible impact on service access. The company has not publicly confirmed an overall affected count or the same categories for every client. Claims about additional sensitive categories or a large file count are not independently verified.\n\n✅ *Required action*\nAffected participants should follow individualized verified notifications, use official employment-service channels, and report suspicious requests or impersonation. Providers and agencies should verify client-specific scope and coordinate protective assistance.\n\n🔗 *Sources*\nhttps://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked\nhttps://www.matchworks.com.au/news/data-breach-december-2026/",
+            "website": "Title: MatchWorks client notice indicates medical and allowance data among compromised information\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: The Guardian reported on 24 December that a notification to a MatchWorks client included identity, contact, medical and allowance information among affected data. The parent company's chief executive confirmed direct notification of affected clients and coordination with government bodies. The employment department said it was assessing the incident and possible impact on service access. The company has not publicly confirmed an overall affected count or the same categories for every client. Claims about additional sensitive categories or a large file count are not independently verified.\n\nAffected Technologies: At least one client notification reported sensitive data categories\n\nTimeline:\n23 December: initial incident disclosure.\n24 December: client notification details reported; agencies coordinating.\n\nMitigation and Immediate Actions:\nAffected participants should follow individualized verified notifications, use official employment-service channels, and report suspicious requests or impersonation. Providers and agencies should verify client-specific scope and coordinate protective assistance.\n\nReferences:\nhttps://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked\nhttps://www.matchworks.com.au/news/data-breach-december-2026/"
+          },
+          "translations": {
+            "ar": {
+              "title": "إخطار لأحد عملاء MatchWorks يشير إلى تأثر معلومات طبية وبيانات إعانات",
+              "type": "خبر سيبراني – خرق بيانات",
+              "product": "Employment service client records",
+              "summary": "أفادت Guardian في 24 ديسمبر بأن إخطاراً لأحد عملاء MatchWorks شمل بيانات الهوية والاتصال والمعلومات الطبية وبيانات الإعانات ضمن البيانات المتأثرة. وأكد الرئيس التنفيذي للشركة الأم الإخطار المباشر للعملاء المتأثرين والتنسيق مع الجهات الحكومية. وأفادت إدارة التوظيف بأنها تقيّم الحادث وأثره المحتمل على الوصول للخدمات. لم تؤكد الشركة علناً إجمالي المتأثرين أو شمول جميع العملاء بالفئات نفسها. ولم تُتحقق بشكل مستقل ادعاءات الفئات الحساسة الإضافية أو أعداد الملفات الكبيرة.",
+              "recommended_action": "على المشاركين المتأثرين اتباع الإخطارات الفردية الموثوقة واستخدام قنوات خدمات التوظيف الرسمية والإبلاغ عن الطلبات المشبوهة أو انتحال الهوية. وعلى الجهات والمزودين التحقق من نطاق كل عميل وتنسيق المساعدة الوقائية.",
+              "relevant_audience": "المشاركون في MatchWorks ومسؤولو برامج التوظيف الحكومية وفرق الاستجابة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – خرق بيانات\n\n*الجهة المتأثرة:* MatchWorks\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* إخطار عميل واحد على الأقل يتضمن فئات بيانات حساسة\n\n📅 *التسلسل الزمني*\n23 ديسمبر: الإفصاح الأولي عن الحادث.\n24 ديسمبر: الإبلاغ عن تفاصيل إخطار عميل والتنسيق بين الجهات.\nتوثيق التقرير: 2026-12-25T00:56:38.590Z\n\n🎯 *الجمهور المعني:* المشاركون في MatchWorks ومسؤولو برامج التوظيف الحكومية وفرق الاستجابة\n\n📝 *الملخص*\nأفادت Guardian في 24 ديسمبر بأن إخطاراً لأحد عملاء MatchWorks شمل بيانات الهوية والاتصال والمعلومات الطبية وبيانات الإعانات ضمن البيانات المتأثرة. وأكد الرئيس التنفيذي للشركة الأم الإخطار المباشر للعملاء المتأثرين والتنسيق مع الجهات الحكومية. وأفادت إدارة التوظيف بأنها تقيّم الحادث وأثره المحتمل على الوصول للخدمات. لم تؤكد الشركة علناً إجمالي المتأثرين أو شمول جميع العملاء بالفئات نفسها. ولم تُتحقق بشكل مستقل ادعاءات الفئات الحساسة الإضافية أو أعداد الملفات الكبيرة.\n\n✅ *الإجراء المطلوب*\nعلى المشاركين المتأثرين اتباع الإخطارات الفردية الموثوقة واستخدام قنوات خدمات التوظيف الرسمية والإبلاغ عن الطلبات المشبوهة أو انتحال الهوية. وعلى الجهات والمزودين التحقق من نطاق كل عميل وتنسيق المساعدة الوقائية.\n\n🔗 *المصادر*\nhttps://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked\nhttps://www.matchworks.com.au/news/data-breach-december-2026/",
+                "website": "العنوان: إخطار لأحد عملاء MatchWorks يشير إلى تأثر معلومات طبية وبيانات إعانات\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – خرق بيانات\nTLP: CLEAR\n\nنظرة عامة: أفادت Guardian في 24 ديسمبر بأن إخطاراً لأحد عملاء MatchWorks شمل بيانات الهوية والاتصال والمعلومات الطبية وبيانات الإعانات ضمن البيانات المتأثرة. وأكد الرئيس التنفيذي للشركة الأم الإخطار المباشر للعملاء المتأثرين والتنسيق مع الجهات الحكومية. وأفادت إدارة التوظيف بأنها تقيّم الحادث وأثره المحتمل على الوصول للخدمات. لم تؤكد الشركة علناً إجمالي المتأثرين أو شمول جميع العملاء بالفئات نفسها. ولم تُتحقق بشكل مستقل ادعاءات الفئات الحساسة الإضافية أو أعداد الملفات الكبيرة.\n\nالنطاق المتأثر: إخطار عميل واحد على الأقل يتضمن فئات بيانات حساسة\n\nالتسلسل الزمني:\n23 ديسمبر: الإفصاح الأولي عن الحادث.\n24 ديسمبر: الإبلاغ عن تفاصيل إخطار عميل والتنسيق بين الجهات.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المشاركين المتأثرين اتباع الإخطارات الفردية الموثوقة واستخدام قنوات خدمات التوظيف الرسمية والإبلاغ عن الطلبات المشبوهة أو انتحال الهوية. وعلى الجهات والمزودين التحقق من نطاق كل عميل وتنسيق المساعدة الوقائية.\n\nالمراجع:\nhttps://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked\nhttps://www.matchworks.com.au/news/data-breach-december-2026/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+              "https://www.matchworks.com.au/news/data-breach-december-2026/"
+            ],
+            "checked_at": "2026-12-25T00:56:38.590Z",
+            "reason": "Evidence establishes affected organizations or services, not deliberate industry targeting."
+          }
         }
       ]
     },
@@ -106723,6 +106848,329 @@
             ],
             "checked_at": "2026-12-24T23:56:47.608Z",
             "reason": "Affected scope verified; deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-fixer-cloudconfig-gaixer-2026-12-24",
+      "type": "news",
+      "title": "FIXER confirms cloud.config report access and GaiXer development-data theft",
+      "product": "cloud.config / cloud GaiXer",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T00:56:38.590Z",
+      "updated_at": "2026-12-25T00:56:38.590Z",
+      "display_identity": {
+        "product": "cloud.config / cloud GaiXer",
+        "company": {
+          "name": "FIXER",
+          "domain": "fixer.co.jp"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-fixer-cloudconfig-gaixer-unauthorized-access-2026-12-24",
+          "title": "FIXER confirms cloud.config report access and GaiXer development-data theft",
+          "type": "Cyber News – Supply-chain Incident",
+          "product": "cloud.config / cloud GaiXer",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T00:56:38.590Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://fixer.co.jp/news/2026/12/2026_1224_001_information/"
+          ],
+          "summary": "FIXER confirmed on 24 December that external parties accessed a reporting tool used for its cloud.config managed service. Logs show reports obtained between 17 and 21 December and indications of changes to reports/projects. Reports may contain Azure configuration and connectivity information, operating status and contact email addresses; its review has not found passwords or keys in potentially obtained reports. Unauthorized use of credentials and logins was confirmed in certain Azure environments between 18 and 21 December, and attempted connections to other customer environments are under investigation. The relationship to report exposure is not established. FIXER disabled the reporting tool and its access links on 22 December. Separately, development data including employee user-list information and test enquiries was taken from cloud GaiXer; attempted access to production customer data was denied, with no production customer-data extraction confirmed. Counts remain unknown; next company update is scheduled for 25 December.",
+          "recommended_action": "Affected customers should coordinate directly with FIXER, review Azure authentication and activity logs for the stated window, investigate unexpected changes or connections, and revoke or rotate credentials where exposure or unauthorized use is established. Preserve evidence before remediation and verify any notice through known contacts. Follow the scheduled company update.",
+          "relevant_audience": "FIXER cloud.config and GaiXer customers, Azure administrators and incident responders",
+          "display_identity": {
+            "product": "cloud.config / cloud GaiXer",
+            "company": {
+              "name": "FIXER",
+              "domain": "fixer.co.jp"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Managed-service reporting tool, certain customer Azure environments and GaiXer development environment"
+          ],
+          "timeline": [
+            "11–13 December: GaiXer account activity under review.",
+            "17–21 December: cloud.config report access; unauthorized Azure logins 18–21 December.",
+            "22 December: reporting tool suspended.",
+            "24 December: official disclosure; next report 25 December."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supply-chain Incident\n\n*Affected organization:* FIXER\n*Severity:* Not rated\n*Affected scope:* Managed-service reporting tool, certain customer Azure environments and GaiXer development environment\n\n📅 *Timeline*\n11–13 December: GaiXer account activity under review.\n17–21 December: cloud.config report access; unauthorized Azure logins 18–21 December.\n22 December: reporting tool suspended.\n24 December: official disclosure; next report 25 December.\nReport recorded: 2026-12-25T00:56:38.590Z\n\n🎯 *Relevant audience:* FIXER cloud.config and GaiXer customers, Azure administrators and incident responders\n\n📝 *Summary*\nFIXER confirmed on 24 December that external parties accessed a reporting tool used for its cloud.config managed service. Logs show reports obtained between 17 and 21 December and indications of changes to reports/projects. Reports may contain Azure configuration and connectivity information, operating status and contact email addresses; its review has not found passwords or keys in potentially obtained reports. Unauthorized use of credentials and logins was confirmed in certain Azure environments between 18 and 21 December, and attempted connections to other customer environments are under investigation. The relationship to report exposure is not established. FIXER disabled the reporting tool and its access links on 22 December. Separately, development data including employee user-list information and test enquiries was taken from cloud GaiXer; attempted access to production customer data was denied, with no production customer-data extraction confirmed. Counts remain unknown; next company update is scheduled for 25 December.\n\n✅ *Required action*\nAffected customers should coordinate directly with FIXER, review Azure authentication and activity logs for the stated window, investigate unexpected changes or connections, and revoke or rotate credentials where exposure or unauthorized use is established. Preserve evidence before remediation and verify any notice through known contacts. Follow the scheduled company update.\n\n🔗 *Sources*\nhttps://fixer.co.jp/news/2026/12/2026_1224_001_information/",
+            "website": "Title: FIXER confirms cloud.config report access and GaiXer development-data theft\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply-chain Incident\nTLP: CLEAR\n\nOverview: FIXER confirmed on 24 December that external parties accessed a reporting tool used for its cloud.config managed service. Logs show reports obtained between 17 and 21 December and indications of changes to reports/projects. Reports may contain Azure configuration and connectivity information, operating status and contact email addresses; its review has not found passwords or keys in potentially obtained reports. Unauthorized use of credentials and logins was confirmed in certain Azure environments between 18 and 21 December, and attempted connections to other customer environments are under investigation. The relationship to report exposure is not established. FIXER disabled the reporting tool and its access links on 22 December. Separately, development data including employee user-list information and test enquiries was taken from cloud GaiXer; attempted access to production customer data was denied, with no production customer-data extraction confirmed. Counts remain unknown; next company update is scheduled for 25 December.\n\nAffected Technologies: Managed-service reporting tool, certain customer Azure environments and GaiXer development environment\n\nTimeline:\n11–13 December: GaiXer account activity under review.\n17–21 December: cloud.config report access; unauthorized Azure logins 18–21 December.\n22 December: reporting tool suspended.\n24 December: official disclosure; next report 25 December.\n\nMitigation and Immediate Actions:\nAffected customers should coordinate directly with FIXER, review Azure authentication and activity logs for the stated window, investigate unexpected changes or connections, and revoke or rotate credentials where exposure or unauthorized use is established. Preserve evidence before remediation and verify any notice through known contacts. Follow the scheduled company update.\n\nReferences:\nhttps://fixer.co.jp/news/2026/12/2026_1224_001_information/"
+          },
+          "translations": {
+            "ar": {
+              "title": "FIXER تؤكد الوصول إلى تقارير cloud.config وسرقة بيانات بيئة تطوير GaiXer",
+              "type": "خبر سيبراني – حادث سلسلة توريد",
+              "product": "cloud.config / cloud GaiXer",
+              "summary": "أكدت FIXER في 24 ديسمبر وصول جهات خارجية إلى أداة التقارير لخدمة cloud.config المدارة. تظهر السجلات الحصول على تقارير بين 17 و21 ديسمبر ومؤشرات على تغييرات في التقارير والمشاريع. قد تتضمن التقارير إعدادات واتصال بيئات Azure وحالتها وعناوين بريد إلكتروني للاتصال؛ ولم تجد مراجعة الشركة كلمات مرور أو مفاتيح في التقارير التي ربما تم الحصول عليها. وتأكد استخدام بيانات اعتماد وتسجيل دخول غير مصرح بهما في بعض بيئات Azure بين 18 و21 ديسمبر، ويجري التحقيق في محاولات الاتصال ببيئات عملاء أخرى. لم تتأكد العلاقة بتعرض التقارير. عطلت FIXER الأداة وروابط الوصول في 22 ديسمبر. وبشكل منفصل، تم الحصول على بيانات من بيئة تطوير GaiXer تشمل معلومات قائمة مستخدمي الموظفين وبيانات استفسارات اختبارية؛ رُفضت محاولات الوصول إلى بيانات العملاء في بيئة الإنتاج ولم يتأكد استخراجها. الأعداد غير معروفة؛ والتحديث المقبل للشركة مقرر في 25 ديسمبر.",
+              "recommended_action": "على العملاء المتأثرين التنسيق مباشرة مع FIXER ومراجعة سجلات المصادقة والنشاط في Azure للفترة المذكورة والتحقيق في أي تغييرات أو اتصالات غير متوقعة وإلغاء أو تدوير بيانات الاعتماد عند ثبوت تعرضها أو استخدامها دون تصريح. احفظ الأدلة قبل المعالجة وتحقق من الإخطارات عبر قنوات معروفة. تابع تحديث الشركة المقرر.",
+              "relevant_audience": "عملاء FIXER لخدمتي cloud.config وGaiXer ومسؤولو Azure وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حادث سلسلة توريد\n\n*الجهة المتأثرة:* FIXER\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* أداة تقارير الخدمة المدارة وبعض بيئات Azure للعملاء وبيئة تطوير GaiXer\n\n📅 *التسلسل الزمني*\n11–13 ديسمبر: مراجعة نشاط حساب GaiXer.\n17–21 ديسمبر: الوصول إلى تقارير cloud.config؛ دخول Azure غير مصرح به 18–21 ديسمبر.\n22 ديسمبر: إيقاف أداة التقارير.\n24 ديسمبر: إفصاح رسمي؛ التقرير التالي 25 ديسمبر.\nتوثيق التقرير: 2026-12-25T00:56:38.590Z\n\n🎯 *الجمهور المعني:* عملاء FIXER لخدمتي cloud.config وGaiXer ومسؤولو Azure وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأكدت FIXER في 24 ديسمبر وصول جهات خارجية إلى أداة التقارير لخدمة cloud.config المدارة. تظهر السجلات الحصول على تقارير بين 17 و21 ديسمبر ومؤشرات على تغييرات في التقارير والمشاريع. قد تتضمن التقارير إعدادات واتصال بيئات Azure وحالتها وعناوين بريد إلكتروني للاتصال؛ ولم تجد مراجعة الشركة كلمات مرور أو مفاتيح في التقارير التي ربما تم الحصول عليها. وتأكد استخدام بيانات اعتماد وتسجيل دخول غير مصرح بهما في بعض بيئات Azure بين 18 و21 ديسمبر، ويجري التحقيق في محاولات الاتصال ببيئات عملاء أخرى. لم تتأكد العلاقة بتعرض التقارير. عطلت FIXER الأداة وروابط الوصول في 22 ديسمبر. وبشكل منفصل، تم الحصول على بيانات من بيئة تطوير GaiXer تشمل معلومات قائمة مستخدمي الموظفين وبيانات استفسارات اختبارية؛ رُفضت محاولات الوصول إلى بيانات العملاء في بيئة الإنتاج ولم يتأكد استخراجها. الأعداد غير معروفة؛ والتحديث المقبل للشركة مقرر في 25 ديسمبر.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين التنسيق مباشرة مع FIXER ومراجعة سجلات المصادقة والنشاط في Azure للفترة المذكورة والتحقيق في أي تغييرات أو اتصالات غير متوقعة وإلغاء أو تدوير بيانات الاعتماد عند ثبوت تعرضها أو استخدامها دون تصريح. احفظ الأدلة قبل المعالجة وتحقق من الإخطارات عبر قنوات معروفة. تابع تحديث الشركة المقرر.\n\n🔗 *المصادر*\nhttps://fixer.co.jp/news/2026/12/2026_1224_001_information/",
+                "website": "العنوان: FIXER تؤكد الوصول إلى تقارير cloud.config وسرقة بيانات بيئة تطوير GaiXer\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سلسلة توريد\nTLP: CLEAR\n\nنظرة عامة: أكدت FIXER في 24 ديسمبر وصول جهات خارجية إلى أداة التقارير لخدمة cloud.config المدارة. تظهر السجلات الحصول على تقارير بين 17 و21 ديسمبر ومؤشرات على تغييرات في التقارير والمشاريع. قد تتضمن التقارير إعدادات واتصال بيئات Azure وحالتها وعناوين بريد إلكتروني للاتصال؛ ولم تجد مراجعة الشركة كلمات مرور أو مفاتيح في التقارير التي ربما تم الحصول عليها. وتأكد استخدام بيانات اعتماد وتسجيل دخول غير مصرح بهما في بعض بيئات Azure بين 18 و21 ديسمبر، ويجري التحقيق في محاولات الاتصال ببيئات عملاء أخرى. لم تتأكد العلاقة بتعرض التقارير. عطلت FIXER الأداة وروابط الوصول في 22 ديسمبر. وبشكل منفصل، تم الحصول على بيانات من بيئة تطوير GaiXer تشمل معلومات قائمة مستخدمي الموظفين وبيانات استفسارات اختبارية؛ رُفضت محاولات الوصول إلى بيانات العملاء في بيئة الإنتاج ولم يتأكد استخراجها. الأعداد غير معروفة؛ والتحديث المقبل للشركة مقرر في 25 ديسمبر.\n\nالنطاق المتأثر: أداة تقارير الخدمة المدارة وبعض بيئات Azure للعملاء وبيئة تطوير GaiXer\n\nالتسلسل الزمني:\n11–13 ديسمبر: مراجعة نشاط حساب GaiXer.\n17–21 ديسمبر: الوصول إلى تقارير cloud.config؛ دخول Azure غير مصرح به 18–21 ديسمبر.\n22 ديسمبر: إيقاف أداة التقارير.\n24 ديسمبر: إفصاح رسمي؛ التقرير التالي 25 ديسمبر.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء المتأثرين التنسيق مباشرة مع FIXER ومراجعة سجلات المصادقة والنشاط في Azure للفترة المذكورة والتحقيق في أي تغييرات أو اتصالات غير متوقعة وإلغاء أو تدوير بيانات الاعتماد عند ثبوت تعرضها أو استخدامها دون تصريح. احفظ الأدلة قبل المعالجة وتحقق من الإخطارات عبر قنوات معروفة. تابع تحديث الشركة المقرر.\n\nالمراجع:\nhttps://fixer.co.jp/news/2026/12/2026_1224_001_information/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://fixer.co.jp/news/2026/12/2026_1224_001_information/"
+            ],
+            "checked_at": "2026-12-25T00:56:38.590Z",
+            "reason": "Evidence establishes affected organizations or services, not deliberate industry targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-bookingcom-identity-verification-provider-2026-12-17",
+      "type": "news",
+      "title": "Booking.com confirms third-party identity verification security incident",
+      "product": "External identity verification provider",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T00:56:38.590Z",
+      "updated_at": "2026-12-25T00:56:38.590Z",
+      "display_identity": {
+        "product": "External identity verification provider",
+        "company": {
+          "name": "Booking.com",
+          "domain": "booking.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-bookingcom-identity-verification-disclosure-2026-12-18",
+          "title": "Booking.com confirms third-party identity verification security incident",
+          "type": "Cyber News – Data Breach",
+          "product": "External identity verification provider",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T00:56:38.590Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://travelweekly.co.uk/news/bookingcom-confirms-security-incident-at-external-supplier",
+            "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+          ],
+          "summary": "Booking.com directly confirmed to Travel Weekly on 18 December that an unauthorized party may have accessed data at an independent identity-verification provider. Customer notices reviewed by BleepingComputer describe personal information from identity documents, submitted verification images and verification outcomes. Booking.com says its own systems were not affected, the provider contained the incident and added safeguards, and affected individuals are being contacted. The provider's identity, dates, affected count, document mix, and exact scope remain unverified; an AU10TIX connection is not established.",
+          "recommended_action": "Verify messages through the official Booking.com site or app, avoid unsolicited requests for identity records or payment, and monitor accounts and credit activity. Follow individual notifications and report suspected fraud through trusted channels.",
+          "relevant_audience": "Booking.com users who received notices, travel partners and incident responders",
+          "display_identity": {
+            "product": "External identity verification provider",
+            "company": {
+              "name": "Booking.com",
+              "domain": "booking.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Personal details, verification images and verification outcomes potentially exposed"
+          ],
+          "timeline": [
+            "17 December: customer notifications reported.",
+            "18 December: spokesperson confirmed provider incident."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Affected organization:* Booking.com\n*Severity:* Not rated\n*Affected scope:* Personal details, verification images and verification outcomes potentially exposed\n\n📅 *Timeline*\n17 December: customer notifications reported.\n18 December: spokesperson confirmed provider incident.\nReport recorded: 2026-12-25T00:56:38.590Z\n\n🎯 *Relevant audience:* Booking.com users who received notices, travel partners and incident responders\n\n📝 *Summary*\nBooking.com directly confirmed to Travel Weekly on 18 December that an unauthorized party may have accessed data at an independent identity-verification provider. Customer notices reviewed by BleepingComputer describe personal information from identity documents, submitted verification images and verification outcomes. Booking.com says its own systems were not affected, the provider contained the incident and added safeguards, and affected individuals are being contacted. The provider's identity, dates, affected count, document mix, and exact scope remain unverified; an AU10TIX connection is not established.\n\n✅ *Required action*\nVerify messages through the official Booking.com site or app, avoid unsolicited requests for identity records or payment, and monitor accounts and credit activity. Follow individual notifications and report suspected fraud through trusted channels.\n\n🔗 *Sources*\nhttps://travelweekly.co.uk/news/bookingcom-confirms-security-incident-at-external-supplier\nhttps://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+            "website": "Title: Booking.com confirms third-party identity verification security incident\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Booking.com directly confirmed to Travel Weekly on 18 December that an unauthorized party may have accessed data at an independent identity-verification provider. Customer notices reviewed by BleepingComputer describe personal information from identity documents, submitted verification images and verification outcomes. Booking.com says its own systems were not affected, the provider contained the incident and added safeguards, and affected individuals are being contacted. The provider's identity, dates, affected count, document mix, and exact scope remain unverified; an AU10TIX connection is not established.\n\nAffected Technologies: Personal details, verification images and verification outcomes potentially exposed\n\nTimeline:\n17 December: customer notifications reported.\n18 December: spokesperson confirmed provider incident.\n\nMitigation and Immediate Actions:\nVerify messages through the official Booking.com site or app, avoid unsolicited requests for identity records or payment, and monitor accounts and credit activity. Follow individual notifications and report suspected fraud through trusted channels.\n\nReferences:\nhttps://travelweekly.co.uk/news/bookingcom-confirms-security-incident-at-external-supplier\nhttps://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Booking.com تؤكد حادثاً أمنياً لدى مزود التحقق من الهوية",
+              "type": "خبر سيبراني – خرق بيانات",
+              "product": "External identity verification provider",
+              "summary": "أكدت Booking.com مباشرة لـTravel Weekly في 18 ديسمبر أن جهة غير مصرح لها ربما وصلت إلى بيانات لدى مزود مستقل للتحقق من الهوية. وتصف إخطارات للعملاء اطلع عليها BleepingComputer معلومات شخصية من وثائق الهوية وصوراً مقدمة للتحقق ونتائج التحقق. وأفادت Booking.com بأن أنظمتها الخاصة لم تتأثر وأن المزود احتوى الحادث وأضاف إجراءات وقائية ويجري إخطار المتأثرين. لم يتأكد اسم المزود أو تواريخ الحادث أو العدد أو أنواع الوثائق أو النطاق الدقيق؛ ولم تتأكد صلة AU10TIX.",
+              "recommended_action": "تحقق من الرسائل عبر موقع أو تطبيق Booking.com الرسمي وتجنب الطلبات غير المتوقعة لوثائق الهوية أو المدفوعات وراقب الحسابات والنشاط الائتماني. اتبع الإخطارات الفردية وأبلغ عن الاشتباه بالاحتيال عبر قنوات موثوقة.",
+              "relevant_audience": "مستخدمو Booking.com الذين تلقوا إخطارات وشركاء السفر وفرق الاستجابة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – خرق بيانات\n\n*الجهة المتأثرة:* Booking.com\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* احتمال تعرض معلومات الهوية وصور التحقق ونتائجه\n\n📅 *التسلسل الزمني*\n17 ديسمبر: الإبلاغ عن إخطارات العملاء.\n18 ديسمبر: تأكيد المتحدث حادث المزود.\nتوثيق التقرير: 2026-12-25T00:56:38.590Z\n\n🎯 *الجمهور المعني:* مستخدمو Booking.com الذين تلقوا إخطارات وشركاء السفر وفرق الاستجابة\n\n📝 *الملخص*\nأكدت Booking.com مباشرة لـTravel Weekly في 18 ديسمبر أن جهة غير مصرح لها ربما وصلت إلى بيانات لدى مزود مستقل للتحقق من الهوية. وتصف إخطارات للعملاء اطلع عليها BleepingComputer معلومات شخصية من وثائق الهوية وصوراً مقدمة للتحقق ونتائج التحقق. وأفادت Booking.com بأن أنظمتها الخاصة لم تتأثر وأن المزود احتوى الحادث وأضاف إجراءات وقائية ويجري إخطار المتأثرين. لم يتأكد اسم المزود أو تواريخ الحادث أو العدد أو أنواع الوثائق أو النطاق الدقيق؛ ولم تتأكد صلة AU10TIX.\n\n✅ *الإجراء المطلوب*\nتحقق من الرسائل عبر موقع أو تطبيق Booking.com الرسمي وتجنب الطلبات غير المتوقعة لوثائق الهوية أو المدفوعات وراقب الحسابات والنشاط الائتماني. اتبع الإخطارات الفردية وأبلغ عن الاشتباه بالاحتيال عبر قنوات موثوقة.\n\n🔗 *المصادر*\nhttps://travelweekly.co.uk/news/bookingcom-confirms-security-incident-at-external-supplier\nhttps://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+                "website": "العنوان: Booking.com تؤكد حادثاً أمنياً لدى مزود التحقق من الهوية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – خرق بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت Booking.com مباشرة لـTravel Weekly في 18 ديسمبر أن جهة غير مصرح لها ربما وصلت إلى بيانات لدى مزود مستقل للتحقق من الهوية. وتصف إخطارات للعملاء اطلع عليها BleepingComputer معلومات شخصية من وثائق الهوية وصوراً مقدمة للتحقق ونتائج التحقق. وأفادت Booking.com بأن أنظمتها الخاصة لم تتأثر وأن المزود احتوى الحادث وأضاف إجراءات وقائية ويجري إخطار المتأثرين. لم يتأكد اسم المزود أو تواريخ الحادث أو العدد أو أنواع الوثائق أو النطاق الدقيق؛ ولم تتأكد صلة AU10TIX.\n\nالنطاق المتأثر: احتمال تعرض معلومات الهوية وصور التحقق ونتائجه\n\nالتسلسل الزمني:\n17 ديسمبر: الإبلاغ عن إخطارات العملاء.\n18 ديسمبر: تأكيد المتحدث حادث المزود.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الرسائل عبر موقع أو تطبيق Booking.com الرسمي وتجنب الطلبات غير المتوقعة لوثائق الهوية أو المدفوعات وراقب الحسابات والنشاط الائتماني. اتبع الإخطارات الفردية وأبلغ عن الاشتباه بالاحتيال عبر قنوات موثوقة.\n\nالمراجع:\nhttps://travelweekly.co.uk/news/bookingcom-confirms-security-incident-at-external-supplier\nhttps://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://travelweekly.co.uk/news/bookingcom-confirms-security-incident-at-external-supplier",
+              "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+            ],
+            "checked_at": "2026-12-25T00:56:38.590Z",
+            "reason": "Evidence establishes affected organizations or services, not deliberate industry targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-costco-taiwan-member-data-2026-12-24",
+      "type": "news",
+      "title": "Costco Taiwan confirms unauthorized access to 870 membership records",
+      "product": "Membership system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T00:56:38.590Z",
+      "updated_at": "2026-12-25T00:56:38.590Z",
+      "display_identity": {
+        "product": "Membership system",
+        "company": {
+          "name": "Costco Taiwan",
+          "domain": "costco.com.tw"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-costco-taiwan-870-member-records-2026-12-24",
+          "title": "Costco Taiwan confirms unauthorized access to 870 membership records",
+          "type": "Cyber News – Data Breach",
+          "product": "Membership system",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T00:56:38.590Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://focustaiwan.tw/business/202612240017",
+            "https://www.businesstoday.com.tw/article/category/183030/post/202612240040/",
+            "https://money.udn.com/money/story/5612/9960844"
+          ],
+          "summary": "Costco Taiwan said on 24 December that attackers using compromised member accounts accessed 870 records without authorization. Of these, 511 included names, email addresses, phone numbers, addresses and national identification numbers; 359 contained only membership card numbers. The company says the affected records did not contain member passwords or complete payment card information. It blocked suspicious access, applied repairs and strengthened monitoring, notified regulators and began notifying affected members. The incident dates and the source of the compromised credentials are not disclosed. The 870 figure describes records, not independently verified unique people.",
+          "recommended_action": "Members should use unique passwords, enable MFA where offered, monitor unexpected account activity and verify suspected Costco communications through official channels. Report suspected misuse to the company and relevant authorities.",
+          "relevant_audience": "Costco Taiwan members and customer-account security teams",
+          "display_identity": {
+            "product": "Membership system",
+            "company": {
+              "name": "Costco Taiwan",
+              "domain": "costco.com.tw"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "870 member records; 511 with personal information, 359 membership numbers only"
+          ],
+          "timeline": [
+            "24 December: company disclosed record scope and response."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Affected organization:* Costco Taiwan\n*Severity:* Not rated\n*Affected scope:* 870 member records; 511 with personal information, 359 membership numbers only\n\n📅 *Timeline*\n24 December: company disclosed record scope and response.\nReport recorded: 2026-12-25T00:56:38.590Z\n\n🎯 *Relevant audience:* Costco Taiwan members and customer-account security teams\n\n📝 *Summary*\nCostco Taiwan said on 24 December that attackers using compromised member accounts accessed 870 records without authorization. Of these, 511 included names, email addresses, phone numbers, addresses and national identification numbers; 359 contained only membership card numbers. The company says the affected records did not contain member passwords or complete payment card information. It blocked suspicious access, applied repairs and strengthened monitoring, notified regulators and began notifying affected members. The incident dates and the source of the compromised credentials are not disclosed. The 870 figure describes records, not independently verified unique people.\n\n✅ *Required action*\nMembers should use unique passwords, enable MFA where offered, monitor unexpected account activity and verify suspected Costco communications through official channels. Report suspected misuse to the company and relevant authorities.\n\n🔗 *Sources*\nhttps://focustaiwan.tw/business/202612240017\nhttps://www.businesstoday.com.tw/article/category/183030/post/202612240040/\nhttps://money.udn.com/money/story/5612/9960844",
+            "website": "Title: Costco Taiwan confirms unauthorized access to 870 membership records\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Costco Taiwan said on 24 December that attackers using compromised member accounts accessed 870 records without authorization. Of these, 511 included names, email addresses, phone numbers, addresses and national identification numbers; 359 contained only membership card numbers. The company says the affected records did not contain member passwords or complete payment card information. It blocked suspicious access, applied repairs and strengthened monitoring, notified regulators and began notifying affected members. The incident dates and the source of the compromised credentials are not disclosed. The 870 figure describes records, not independently verified unique people.\n\nAffected Technologies: 870 member records; 511 with personal information, 359 membership numbers only\n\nTimeline:\n24 December: company disclosed record scope and response.\n\nMitigation and Immediate Actions:\nMembers should use unique passwords, enable MFA where offered, monitor unexpected account activity and verify suspected Costco communications through official channels. Report suspected misuse to the company and relevant authorities.\n\nReferences:\nhttps://focustaiwan.tw/business/202612240017\nhttps://www.businesstoday.com.tw/article/category/183030/post/202612240040/\nhttps://money.udn.com/money/story/5612/9960844"
+          },
+          "translations": {
+            "ar": {
+              "title": "Costco Taiwan تؤكد وصولاً غير مصرح به إلى 870 سجل عضوية",
+              "type": "خبر سيبراني – خرق بيانات",
+              "product": "Membership system",
+              "summary": "أفادت Costco Taiwan في 24 ديسمبر بأن مهاجمين استخدموا حسابات أعضاء مخترقة للوصول دون تصريح إلى 870 سجلاً. تضمنت 511 منها الأسماء وعناوين البريد وأرقام الهواتف والعناوين وأرقام الهوية الوطنية، واقتصرت 359 على أرقام بطاقات العضوية. وقالت الشركة إن السجلات المتأثرة لا تحتوي كلمات مرور الأعضاء أو بيانات بطاقات الدفع الكاملة. منعت الوصول المشبوه ونفذت إصلاحات وعززت المراقبة وأخطرت الجهات الرقابية وبدأت إخطار المتأثرين. لم تُعلن تواريخ الحادث أو مصدر بيانات الاعتماد المخترقة. العدد 870 يمثل سجلات وليس عدداً مستقلاً مؤكداً لأشخاص فريدين.",
+              "recommended_action": "على الأعضاء استخدام كلمات مرور فريدة وتفعيل المصادقة متعددة العوامل حيث تتوفر ومراقبة نشاط الحسابات غير المتوقع والتحقق من المراسلات المشتبه بها عبر القنوات الرسمية. أبلغ الشركة والجهات المختصة عن الاشتباه بإساءة الاستخدام.",
+              "relevant_audience": "أعضاء Costco Taiwan وفرق أمن حسابات العملاء",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – خرق بيانات\n\n*الجهة المتأثرة:* Costco Taiwan\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* 870 سجل عضوية؛ 511 تحتوي بيانات شخصية و359 رقم عضوية فقط\n\n📅 *التسلسل الزمني*\n24 ديسمبر: إعلان الشركة نطاق السجلات وإجراءات الاستجابة.\nتوثيق التقرير: 2026-12-25T00:56:38.590Z\n\n🎯 *الجمهور المعني:* أعضاء Costco Taiwan وفرق أمن حسابات العملاء\n\n📝 *الملخص*\nأفادت Costco Taiwan في 24 ديسمبر بأن مهاجمين استخدموا حسابات أعضاء مخترقة للوصول دون تصريح إلى 870 سجلاً. تضمنت 511 منها الأسماء وعناوين البريد وأرقام الهواتف والعناوين وأرقام الهوية الوطنية، واقتصرت 359 على أرقام بطاقات العضوية. وقالت الشركة إن السجلات المتأثرة لا تحتوي كلمات مرور الأعضاء أو بيانات بطاقات الدفع الكاملة. منعت الوصول المشبوه ونفذت إصلاحات وعززت المراقبة وأخطرت الجهات الرقابية وبدأت إخطار المتأثرين. لم تُعلن تواريخ الحادث أو مصدر بيانات الاعتماد المخترقة. العدد 870 يمثل سجلات وليس عدداً مستقلاً مؤكداً لأشخاص فريدين.\n\n✅ *الإجراء المطلوب*\nعلى الأعضاء استخدام كلمات مرور فريدة وتفعيل المصادقة متعددة العوامل حيث تتوفر ومراقبة نشاط الحسابات غير المتوقع والتحقق من المراسلات المشتبه بها عبر القنوات الرسمية. أبلغ الشركة والجهات المختصة عن الاشتباه بإساءة الاستخدام.\n\n🔗 *المصادر*\nhttps://focustaiwan.tw/business/202612240017\nhttps://www.businesstoday.com.tw/article/category/183030/post/202612240040/\nhttps://money.udn.com/money/story/5612/9960844",
+                "website": "العنوان: Costco Taiwan تؤكد وصولاً غير مصرح به إلى 870 سجل عضوية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – خرق بيانات\nTLP: CLEAR\n\nنظرة عامة: أفادت Costco Taiwan في 24 ديسمبر بأن مهاجمين استخدموا حسابات أعضاء مخترقة للوصول دون تصريح إلى 870 سجلاً. تضمنت 511 منها الأسماء وعناوين البريد وأرقام الهواتف والعناوين وأرقام الهوية الوطنية، واقتصرت 359 على أرقام بطاقات العضوية. وقالت الشركة إن السجلات المتأثرة لا تحتوي كلمات مرور الأعضاء أو بيانات بطاقات الدفع الكاملة. منعت الوصول المشبوه ونفذت إصلاحات وعززت المراقبة وأخطرت الجهات الرقابية وبدأت إخطار المتأثرين. لم تُعلن تواريخ الحادث أو مصدر بيانات الاعتماد المخترقة. العدد 870 يمثل سجلات وليس عدداً مستقلاً مؤكداً لأشخاص فريدين.\n\nالنطاق المتأثر: 870 سجل عضوية؛ 511 تحتوي بيانات شخصية و359 رقم عضوية فقط\n\nالتسلسل الزمني:\n24 ديسمبر: إعلان الشركة نطاق السجلات وإجراءات الاستجابة.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الأعضاء استخدام كلمات مرور فريدة وتفعيل المصادقة متعددة العوامل حيث تتوفر ومراقبة نشاط الحسابات غير المتوقع والتحقق من المراسلات المشتبه بها عبر القنوات الرسمية. أبلغ الشركة والجهات المختصة عن الاشتباه بإساءة الاستخدام.\n\nالمراجع:\nhttps://focustaiwan.tw/business/202612240017\nhttps://www.businesstoday.com.tw/article/category/183030/post/202612240040/\nhttps://money.udn.com/money/story/5612/9960844"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://focustaiwan.tw/business/202612240017",
+              "https://www.businesstoday.com.tw/article/category/183030/post/202612240040/",
+              "https://money.udn.com/money/story/5612/9960844"
+            ],
+            "checked_at": "2026-12-25T00:56:38.590Z",
+            "reason": "Evidence establishes affected organizations or services, not deliberate industry targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-wtc-health-program-data-exposure-2026-12-01",
+      "type": "news",
+      "title": "CDC discloses potential health-data exposure in WTC Health Program dashboard",
+      "product": "WTC Health Program statistics dashboard",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T00:56:38.590Z",
+      "updated_at": "2026-12-25T00:56:38.590Z",
+      "display_identity": {
+        "product": "WTC Health Program statistics dashboard",
+        "company": {
+          "name": "CDC / NIOSH World Trade Center Health Program",
+          "domain": "cdc.gov"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-wtc-health-program-dashboard-potential-data-exposure-2026-12-01",
+          "title": "CDC discloses potential health-data exposure in WTC Health Program dashboard",
+          "type": "Cyber News – Potential Data Exposure",
+          "product": "WTC Health Program statistics dashboard",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T00:56:38.590Z",
+          "source_date": "2026-12-01",
+          "cves": [],
+          "sources": [
+            "https://www.cdc.gov/Wtc/newsDataIncident_20261201.html"
+          ],
+          "summary": "CDC and NIOSH disclosed on 1 December that the WTC Health Program statistics dashboard may have made the underlying dataset accessible, potentially including personal or protected health information of members and applicants. The information was not openly displayed on the site. The issue was reported to the agencies on 13 November; NIOSH removed the dashboard and began investigating which information and individuals were involved. No evidence of misuse or cyberattack was reported, and no affected count or confirmed theft is established. The summary remains available separately without the underlying dataset.",
+          "recommended_action": "Program members should follow official notification and support guidance and remain alert to impersonation. Healthcare dashboard administrators should verify public sharing permissions and datasets, remove unnecessary exposure and preserve access evidence for review.",
+          "relevant_audience": "WTC Health Program members, applicants and healthcare privacy and security teams",
+          "display_identity": {
+            "product": "WTC Health Program statistics dashboard",
+            "company": {
+              "name": "CDC / NIOSH World Trade Center Health Program",
+              "domain": "cdc.gov"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Potential exposure of member and applicant identity or health information in underlying dataset"
+          ],
+          "timeline": [
+            "13 November: agencies notified.",
+            "1 December: public disclosure; dashboard removed."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Potential Data Exposure\n\n*Affected organization:* CDC / NIOSH World Trade Center Health Program\n*Severity:* Not rated\n*Affected scope:* Potential exposure of member and applicant identity or health information in underlying dataset\n\n📅 *Timeline*\n13 November: agencies notified.\n1 December: public disclosure; dashboard removed.\nReport recorded: 2026-12-25T00:56:38.590Z\n\n🎯 *Relevant audience:* WTC Health Program members, applicants and healthcare privacy and security teams\n\n📝 *Summary*\nCDC and NIOSH disclosed on 1 December that the WTC Health Program statistics dashboard may have made the underlying dataset accessible, potentially including personal or protected health information of members and applicants. The information was not openly displayed on the site. The issue was reported to the agencies on 13 November; NIOSH removed the dashboard and began investigating which information and individuals were involved. No evidence of misuse or cyberattack was reported, and no affected count or confirmed theft is established. The summary remains available separately without the underlying dataset.\n\n✅ *Required action*\nProgram members should follow official notification and support guidance and remain alert to impersonation. Healthcare dashboard administrators should verify public sharing permissions and datasets, remove unnecessary exposure and preserve access evidence for review.\n\n🔗 *Sources*\nhttps://www.cdc.gov/Wtc/newsDataIncident_20261201.html",
+            "website": "Title: CDC discloses potential health-data exposure in WTC Health Program dashboard\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Potential Data Exposure\nTLP: CLEAR\n\nOverview: CDC and NIOSH disclosed on 1 December that the WTC Health Program statistics dashboard may have made the underlying dataset accessible, potentially including personal or protected health information of members and applicants. The information was not openly displayed on the site. The issue was reported to the agencies on 13 November; NIOSH removed the dashboard and began investigating which information and individuals were involved. No evidence of misuse or cyberattack was reported, and no affected count or confirmed theft is established. The summary remains available separately without the underlying dataset.\n\nAffected Technologies: Potential exposure of member and applicant identity or health information in underlying dataset\n\nTimeline:\n13 November: agencies notified.\n1 December: public disclosure; dashboard removed.\n\nMitigation and Immediate Actions:\nProgram members should follow official notification and support guidance and remain alert to impersonation. Healthcare dashboard administrators should verify public sharing permissions and datasets, remove unnecessary exposure and preserve access evidence for review.\n\nReferences:\nhttps://www.cdc.gov/Wtc/newsDataIncident_20261201.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "CDC تكشف احتمال تعرض بيانات صحية في لوحة إحصاءات WTC Health Program",
+              "type": "خبر سيبراني – احتمال تعرض بيانات",
+              "product": "WTC Health Program statistics dashboard",
+              "summary": "أعلنت CDC وNIOSH في 1 ديسمبر أن لوحة إحصاءات برنامج WTC Health ربما أتاحت الوصول إلى مجموعة البيانات الأساسية، التي قد تتضمن معلومات شخصية أو صحية محمية للأعضاء والمتقدمين. لم تكن المعلومات معروضة علناً مباشرة على الموقع. أُبلغت الجهتان بالمشكلة في 13 نوفمبر، وأزالت NIOSH اللوحة وبدأت التحقيق في المعلومات والأفراد المعنيين. لم تُبلغ عن دليل على إساءة استخدام أو هجوم سيبراني، ولم يتأكد عدد المتأثرين أو وقوع سرقة. يظل الملخص متاحاً بصورة منفصلة دون مجموعة البيانات الأساسية.",
+              "recommended_action": "على أعضاء البرنامج متابعة الإخطارات وإرشادات الدعم الرسمية والانتباه لانتحال الهوية. وعلى مسؤولي لوحات بيانات الرعاية الصحية التحقق من صلاحيات المشاركة العامة ومجموعات البيانات وإزالة التعرض غير الضروري وحفظ أدلة الوصول للمراجعة.",
+              "relevant_audience": "أعضاء ومتقدمو WTC Health Program وفرق خصوصية وأمن الرعاية الصحية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – احتمال تعرض بيانات\n\n*الجهة المتأثرة:* CDC / NIOSH World Trade Center Health Program\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* احتمال تعرض بيانات هوية أو بيانات صحية للأعضاء والمتقدمين في مجموعة البيانات الأساسية\n\n📅 *التسلسل الزمني*\n13 نوفمبر: إخطار الجهتين.\n1 ديسمبر: الإفصاح العام وإزالة لوحة الإحصاءات.\nتوثيق التقرير: 2026-12-25T00:56:38.590Z\n\n🎯 *الجمهور المعني:* أعضاء ومتقدمو WTC Health Program وفرق خصوصية وأمن الرعاية الصحية\n\n📝 *الملخص*\nأعلنت CDC وNIOSH في 1 ديسمبر أن لوحة إحصاءات برنامج WTC Health ربما أتاحت الوصول إلى مجموعة البيانات الأساسية، التي قد تتضمن معلومات شخصية أو صحية محمية للأعضاء والمتقدمين. لم تكن المعلومات معروضة علناً مباشرة على الموقع. أُبلغت الجهتان بالمشكلة في 13 نوفمبر، وأزالت NIOSH اللوحة وبدأت التحقيق في المعلومات والأفراد المعنيين. لم تُبلغ عن دليل على إساءة استخدام أو هجوم سيبراني، ولم يتأكد عدد المتأثرين أو وقوع سرقة. يظل الملخص متاحاً بصورة منفصلة دون مجموعة البيانات الأساسية.\n\n✅ *الإجراء المطلوب*\nعلى أعضاء البرنامج متابعة الإخطارات وإرشادات الدعم الرسمية والانتباه لانتحال الهوية. وعلى مسؤولي لوحات بيانات الرعاية الصحية التحقق من صلاحيات المشاركة العامة ومجموعات البيانات وإزالة التعرض غير الضروري وحفظ أدلة الوصول للمراجعة.\n\n🔗 *المصادر*\nhttps://www.cdc.gov/Wtc/newsDataIncident_20261201.html",
+                "website": "العنوان: CDC تكشف احتمال تعرض بيانات صحية في لوحة إحصاءات WTC Health Program\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – احتمال تعرض بيانات\nTLP: CLEAR\n\nنظرة عامة: أعلنت CDC وNIOSH في 1 ديسمبر أن لوحة إحصاءات برنامج WTC Health ربما أتاحت الوصول إلى مجموعة البيانات الأساسية، التي قد تتضمن معلومات شخصية أو صحية محمية للأعضاء والمتقدمين. لم تكن المعلومات معروضة علناً مباشرة على الموقع. أُبلغت الجهتان بالمشكلة في 13 نوفمبر، وأزالت NIOSH اللوحة وبدأت التحقيق في المعلومات والأفراد المعنيين. لم تُبلغ عن دليل على إساءة استخدام أو هجوم سيبراني، ولم يتأكد عدد المتأثرين أو وقوع سرقة. يظل الملخص متاحاً بصورة منفصلة دون مجموعة البيانات الأساسية.\n\nالنطاق المتأثر: احتمال تعرض بيانات هوية أو بيانات صحية للأعضاء والمتقدمين في مجموعة البيانات الأساسية\n\nالتسلسل الزمني:\n13 نوفمبر: إخطار الجهتين.\n1 ديسمبر: الإفصاح العام وإزالة لوحة الإحصاءات.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى أعضاء البرنامج متابعة الإخطارات وإرشادات الدعم الرسمية والانتباه لانتحال الهوية. وعلى مسؤولي لوحات بيانات الرعاية الصحية التحقق من صلاحيات المشاركة العامة ومجموعات البيانات وإزالة التعرض غير الضروري وحفظ أدلة الوصول للمراجعة.\n\nالمراجع:\nhttps://www.cdc.gov/Wtc/newsDataIncident_20261201.html"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cdc.gov/Wtc/newsDataIncident_20261201.html"
+            ],
+            "checked_at": "2026-12-25T00:56:38.590Z",
+            "reason": "Evidence establishes affected organizations or services, not deliberate industry targeting."
           }
         }
       ]
