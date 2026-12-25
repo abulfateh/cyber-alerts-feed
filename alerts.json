@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-25T04:58:57.295Z",
+    "last_included_at": "2026-12-25T06:57:33.594Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,495 @@
     }
   },
   "counts": {
-    "records": 2062,
-    "vulnerability": 544,
-    "news": 1518,
+    "records": 2067,
+    "vulnerability": 545,
+    "news": 1522,
     "updates": 2116
   },
   "items": [
+    {
+      "id": "vulnerability-live-anacron-2026-159651",
+      "type": "vulnerability",
+      "title": "Anacron package backdoor disclosed; affected Linux distributions should verify and remediate",
+      "product": "Anacron",
+      "cves": [
+        "CVE-2026-159651"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-25T06:57:33.594Z",
+      "updated_at": "2026-12-25T06:57:33.594Z",
+      "display_identity": {
+        "product": "Anacron"
+      },
+      "events": [
+        {
+          "id": "evt-live-anacron-backdoor-cve-2026-159651",
+          "title": "Anacron package backdoor disclosed; affected Linux distributions should verify and remediate",
+          "type": "Vulnerability Alert",
+          "product": "Anacron",
+          "severity": "High",
+          "reported_at": "2026-12-25T06:57:33.594Z",
+          "source_date": "2026-12-24",
+          "cves": [
+            "CVE-2026-159651"
+          ],
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-159651",
+            "https://www.openwall.com/lists/oss-security/2026/12/24/20",
+            "https://bugs.launchpad.net/ubuntu/+source/anacron/+bug/2194102"
+          ],
+          "summary": "Google Security researchers disclosed a backdoor introduced in Anacron in December 2025. The published CVE-2026-159651 record rates it High (CVSS 7.0) and identifies versions 2.3-46 through 2.3-53 as affected, including Ubuntu 26.10 package 2.3-50ubuntu1. It permits local execution with elevated privileges under specific conditions. Debian released 2.3-53.1 to remove the change; availability varies by distribution. No real-world exploitation or attacker attribution is verified.",
+          "recommended_action": "Inventory installed Anacron packages and update affected systems using the distribution's verified security repository. If a fixed package is not available, assess disabling or removing Anacron with the system owner and arrange an approved replacement for scheduled tasks. Review historical endpoint telemetry for unauthorized privileged activity; patching does not establish absence of prior compromise.",
+          "relevant_audience": "Linux workstation and server administrators",
+          "display_identity": {
+            "product": "Anacron"
+          },
+          "affected_technologies": [
+            "Anacron 2.3-46–2.3-53; Ubuntu 26.10 2.3-50ubuntu1; fixed upstream package 2.3-53.1"
+          ],
+          "timeline": [
+            "December 2025: affected change introduced.",
+            "24 December 2026: researcher disclosure, CVE publication and Debian correction."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Anacron\n*Severity:* High (7.0)\n*CVE:* CVE-2026-159651\n*Affected scope:* Anacron 2.3-46–2.3-53; Ubuntu 26.10 2.3-50ubuntu1; fixed upstream package 2.3-53.1\n\n📅 *Timeline*\nDecember 2025: affected change introduced.\n24 December 2026: researcher disclosure, CVE publication and Debian correction.\nReport recorded: 2026-12-25T06:57:33.594Z\n\n🎯 *Relevant audience:* Linux workstation and server administrators\n\n📝 *Summary*\nGoogle Security researchers disclosed a backdoor introduced in Anacron in December 2025. The published CVE-2026-159651 record rates it High (CVSS 7.0) and identifies versions 2.3-46 through 2.3-53 as affected, including Ubuntu 26.10 package 2.3-50ubuntu1. It permits local execution with elevated privileges under specific conditions. Debian released 2.3-53.1 to remove the change; availability varies by distribution. No real-world exploitation or attacker attribution is verified.\n\n✅ *Required action*\nInventory installed Anacron packages and update affected systems using the distribution's verified security repository. If a fixed package is not available, assess disabling or removing Anacron with the system owner and arrange an approved replacement for scheduled tasks. Review historical endpoint telemetry for unauthorized privileged activity; patching does not establish absence of prior compromise.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-159651\nhttps://www.openwall.com/lists/oss-security/2026/12/24/20\nhttps://bugs.launchpad.net/ubuntu/+source/anacron/+bug/2194102",
+            "website": "Title: Anacron package backdoor disclosed; affected Linux distributions should verify and remediate\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.0\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-159651\n\nOverview: Google Security researchers disclosed a backdoor introduced in Anacron in December 2025. The published CVE-2026-159651 record rates it High (CVSS 7.0) and identifies versions 2.3-46 through 2.3-53 as affected, including Ubuntu 26.10 package 2.3-50ubuntu1. It permits local execution with elevated privileges under specific conditions. Debian released 2.3-53.1 to remove the change; availability varies by distribution. No real-world exploitation or attacker attribution is verified.\n\nAffected Technologies: Anacron 2.3-46–2.3-53; Ubuntu 26.10 2.3-50ubuntu1; fixed upstream package 2.3-53.1\n\nTimeline:\nDecember 2025: affected change introduced.\n24 December 2026: researcher disclosure, CVE publication and Debian correction.\n\nMitigation and Immediate Actions:\nInventory installed Anacron packages and update affected systems using the distribution's verified security repository. If a fixed package is not available, assess disabling or removing Anacron with the system owner and arrange an approved replacement for scheduled tasks. Review historical endpoint telemetry for unauthorized privileged activity; patching does not establish absence of prior compromise.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-159651\nhttps://www.openwall.com/lists/oss-security/2026/12/24/20\nhttps://bugs.launchpad.net/ubuntu/+source/anacron/+bug/2194102"
+          },
+          "translations": {
+            "ar": {
+              "title": "الإفصاح عن باب خلفي في حزمة Anacron؛ ضرورة التحقق والمعالجة",
+              "type": "تنبيه ثغرة",
+              "product": "Anacron",
+              "summary": "أفصح باحثو Google Security عن باب خلفي أضيف إلى Anacron في ديسمبر 2025. يصنف سجل CVE-2026-159651 الثغرة عالية الخطورة (7.0) ويحدد الإصدارات من 2.3-46 إلى 2.3-53، بما فيها حزمة Ubuntu 26.10 رقم 2.3-50ubuntu1. تتيح تنفيذ تعليمات محلية بصلاحيات مرتفعة وفق شروط محددة. أصدرت Debian الإصدار 2.3-53.1 لإزالة التعديل؛ يختلف توفره حسب التوزيعة. لم يثبت استغلال فعلي أو هوية المهاجم.",
+              "recommended_action": "احصر حزم Anacron المثبتة وحدّث الأنظمة المتأثرة من المستودع الأمني الموثوق للتوزيعة. إذا لم تتوفر حزمة مصححة، قيّم تعطيل Anacron أو إزالتها مع مالك النظام وتوفير بديل معتمد للمهام المجدولة. راجع سجلات الأجهزة التاريخية بحثاً عن نشاط غير مصرح به بصلاحيات مرتفعة؛ لا يثبت التحديث عدم حدوث اختراق سابق.",
+              "relevant_audience": "مسؤولو محطات عمل وخوادم Linux",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Anacron\n*الخطورة:* عالية (7.0)\n*CVE:* CVE-2026-159651\n*النطاق المتأثر:* Anacron من 2.3-46 إلى 2.3-53؛ Ubuntu 26.10 2.3-50ubuntu1؛ التصحيح 2.3-53.1\n\n📅 *التسلسل الزمني*\nديسمبر 2025: إدخال التعديل المتأثر.\n24 ديسمبر 2026: إفصاح الباحث ونشر CVE وتصحيح Debian.\nتوثيق التقرير: 2026-12-25T06:57:33.594Z\n\n🎯 *الجمهور المعني:* مسؤولو محطات عمل وخوادم Linux\n\n📝 *الملخص*\nأفصح باحثو Google Security عن باب خلفي أضيف إلى Anacron في ديسمبر 2025. يصنف سجل CVE-2026-159651 الثغرة عالية الخطورة (7.0) ويحدد الإصدارات من 2.3-46 إلى 2.3-53، بما فيها حزمة Ubuntu 26.10 رقم 2.3-50ubuntu1. تتيح تنفيذ تعليمات محلية بصلاحيات مرتفعة وفق شروط محددة. أصدرت Debian الإصدار 2.3-53.1 لإزالة التعديل؛ يختلف توفره حسب التوزيعة. لم يثبت استغلال فعلي أو هوية المهاجم.\n\n✅ *الإجراء المطلوب*\nاحصر حزم Anacron المثبتة وحدّث الأنظمة المتأثرة من المستودع الأمني الموثوق للتوزيعة. إذا لم تتوفر حزمة مصححة، قيّم تعطيل Anacron أو إزالتها مع مالك النظام وتوفير بديل معتمد للمهام المجدولة. راجع سجلات الأجهزة التاريخية بحثاً عن نشاط غير مصرح به بصلاحيات مرتفعة؛ لا يثبت التحديث عدم حدوث اختراق سابق.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-159651\nhttps://www.openwall.com/lists/oss-security/2026/12/24/20\nhttps://bugs.launchpad.net/ubuntu/+source/anacron/+bug/2194102",
+                "website": "العنوان: الإفصاح عن باب خلفي في حزمة Anacron؛ ضرورة التحقق والمعالجة\nمستوى الخطورة: عالية\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 7.0\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-159651\n\nنظرة عامة: أفصح باحثو Google Security عن باب خلفي أضيف إلى Anacron في ديسمبر 2025. يصنف سجل CVE-2026-159651 الثغرة عالية الخطورة (7.0) ويحدد الإصدارات من 2.3-46 إلى 2.3-53، بما فيها حزمة Ubuntu 26.10 رقم 2.3-50ubuntu1. تتيح تنفيذ تعليمات محلية بصلاحيات مرتفعة وفق شروط محددة. أصدرت Debian الإصدار 2.3-53.1 لإزالة التعديل؛ يختلف توفره حسب التوزيعة. لم يثبت استغلال فعلي أو هوية المهاجم.\n\nالنطاق المتأثر: Anacron من 2.3-46 إلى 2.3-53؛ Ubuntu 26.10 2.3-50ubuntu1؛ التصحيح 2.3-53.1\n\nالتسلسل الزمني:\nديسمبر 2025: إدخال التعديل المتأثر.\n24 ديسمبر 2026: إفصاح الباحث ونشر CVE وتصحيح Debian.\n\nإجراءات التخفيف والإجراءات الفورية:\nاحصر حزم Anacron المثبتة وحدّث الأنظمة المتأثرة من المستودع الأمني الموثوق للتوزيعة. إذا لم تتوفر حزمة مصححة، قيّم تعطيل Anacron أو إزالتها مع مالك النظام وتوفير بديل معتمد للمهام المجدولة. راجع سجلات الأجهزة التاريخية بحثاً عن نشاط غير مصرح به بصلاحيات مرتفعة؛ لا يثبت التحديث عدم حدوث اختراق سابق.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-159651\nhttps://www.openwall.com/lists/oss-security/2026/12/24/20\nhttps://bugs.launchpad.net/ubuntu/+source/anacron/+bug/2194102"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-159651",
+              "https://www.openwall.com/lists/oss-security/2026/12/24/20",
+              "https://bugs.launchpad.net/ubuntu/+source/anacron/+bug/2194102"
+            ],
+            "checked_at": "2026-12-25T06:57:33.594Z",
+            "reason": "Deliberate sector targeting not established."
+          },
+          "cvss": 7,
+          "assessment": {
+            "vendor": "Anacron",
+            "product": "Anacron",
+            "exploitability_status": "potentially_exploitable",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-159651",
+                "https://www.openwall.com/lists/oss-security/2026/12/24/20",
+                "https://bugs.launchpad.net/ubuntu/+source/anacron/+bug/2194102"
+              ],
+              "notes": "CNA confirms local privilege escalation backdoor; no verified in-the-wild exploitation.",
+              "reviewed_at": "2026-12-25T06:57:33.594Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-159651"
+              ],
+              "notes": "CNA CVSS local attack vector; no direct Internet listener established.",
+              "reviewed_at": "2026-12-25T06:57:33.594Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-159651",
+                "product": "Anacron",
+                "cvss": 7,
+                "cvss_version": "3.1",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-159651",
+                "affected_versions": "2.3-46 through 2.3-53; Ubuntu 26.10 2.3-50ubuntu1",
+                "fixed_versions": [
+                  "2.3-53.1"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "assessment": {
+        "vendor": "Anacron",
+        "product": "Anacron",
+        "exploitability_status": "potentially_exploitable",
+        "typical_exposure": "usually_internal",
+        "exposure_detail": "usually_internal",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-159651",
+            "https://www.openwall.com/lists/oss-security/2026/12/24/20",
+            "https://bugs.launchpad.net/ubuntu/+source/anacron/+bug/2194102"
+          ],
+          "notes": "CNA confirms local privilege escalation backdoor; no verified in-the-wild exploitation.",
+          "reviewed_at": "2026-12-25T06:57:33.594Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-159651"
+          ],
+          "notes": "CNA CVSS local attack vector; no direct Internet listener established.",
+          "reviewed_at": "2026-12-25T06:57:33.594Z"
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-159651",
+            "product": "Anacron",
+            "cvss": 7,
+            "cvss_version": "3.1",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-159651",
+            "affected_versions": "2.3-46 through 2.3-53; Ubuntu 26.10 2.3-50ubuntu1",
+            "fixed_versions": [
+              "2.3-53.1"
+            ]
+          }
+        ]
+      },
+      "cvss": 7
+    },
+    {
+      "id": "news-live-adoptium-temurin-ci-2026-12-24",
+      "type": "news",
+      "title": "Researchers identify Adoptium CI secret exposure and altered Temurin marketplace listing",
+      "product": "Eclipse Temurin / Adoptium",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T06:57:33.594Z",
+      "updated_at": "2026-12-25T06:57:33.594Z",
+      "display_identity": {
+        "product": "Eclipse Temurin / Adoptium",
+        "affected_organizations": [
+          {
+            "name": "Eclipse Adoptium",
+            "domain": "adoptium.net"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-adoptium-temurin-marketplace-signing-2026-12-24",
+          "title": "Researchers identify Adoptium CI secret exposure and altered Temurin marketplace listing",
+          "type": "Cyber News – Supply-chain Incident",
+          "product": "Eclipse Temurin / Adoptium",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T06:57:33.594Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+            "https://safedep.io/blog/adoptium-ci-secrets"
+          ],
+          "summary": "StepSecurity and SafeDep documented exposure of CI credentials and a marketplace signing key through compromised Adoptium automation accounts on 24 December. Researchers independently verified a signature on an altered Linux x64 Temurin 17 marketplace download listing. The listing was reverted shortly afterward. Whether the API served the altered listing, whether anyone downloaded a malicious artifact and whether other release artifacts were altered remain unconfirmed. No broad compromise of deployed Temurin installations or official project confirmation was established in the sources checked.",
+          "recommended_action": "Identify recent Temurin downloads and builds from the affected channel. Pause unverified downloads and compare artifacts with independently trusted checksums and signatures. Review build provenance and follow official Adoptium guidance for credential or signing-key changes. Investigate inconsistencies before deploying artifacts.",
+          "relevant_audience": "Java application owners, CI/CD and software supply-chain administrators",
+          "display_identity": {
+            "product": "Eclipse Temurin / Adoptium",
+            "affected_organizations": [
+              {
+                "name": "Eclipse Adoptium",
+                "domain": "adoptium.net"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Adoptium CI and Temurin 17 Linux x64 marketplace metadata"
+          ],
+          "timeline": [
+            "24 December: researcher-observed credential exposure and altered signed listing.",
+            "25 December: reporting reviewed."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supply-chain Incident\n\n*Product:* Eclipse Temurin / Adoptium\n*Severity:* Not rated\n*Affected scope:* Adoptium CI and Temurin 17 Linux x64 marketplace metadata\n\n📅 *Timeline*\n24 December: researcher-observed credential exposure and altered signed listing.\n25 December: reporting reviewed.\nReport recorded: 2026-12-25T06:57:33.594Z\n\n🎯 *Relevant audience:* Java application owners, CI/CD and software supply-chain administrators\n\n📝 *Summary*\nStepSecurity and SafeDep documented exposure of CI credentials and a marketplace signing key through compromised Adoptium automation accounts on 24 December. Researchers independently verified a signature on an altered Linux x64 Temurin 17 marketplace download listing. The listing was reverted shortly afterward. Whether the API served the altered listing, whether anyone downloaded a malicious artifact and whether other release artifacts were altered remain unconfirmed. No broad compromise of deployed Temurin installations or official project confirmation was established in the sources checked.\n\n✅ *Required action*\nIdentify recent Temurin downloads and builds from the affected channel. Pause unverified downloads and compare artifacts with independently trusted checksums and signatures. Review build provenance and follow official Adoptium guidance for credential or signing-key changes. Investigate inconsistencies before deploying artifacts.\n\n🔗 *Sources*\nhttps://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin\nhttps://safedep.io/blog/adoptium-ci-secrets",
+            "website": "Title: Researchers identify Adoptium CI secret exposure and altered Temurin marketplace listing\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply-chain Incident\nTLP: CLEAR\n\nOverview: StepSecurity and SafeDep documented exposure of CI credentials and a marketplace signing key through compromised Adoptium automation accounts on 24 December. Researchers independently verified a signature on an altered Linux x64 Temurin 17 marketplace download listing. The listing was reverted shortly afterward. Whether the API served the altered listing, whether anyone downloaded a malicious artifact and whether other release artifacts were altered remain unconfirmed. No broad compromise of deployed Temurin installations or official project confirmation was established in the sources checked.\n\nAffected Technologies: Adoptium CI and Temurin 17 Linux x64 marketplace metadata\n\nTimeline:\n24 December: researcher-observed credential exposure and altered signed listing.\n25 December: reporting reviewed.\n\nMitigation and Immediate Actions:\nIdentify recent Temurin downloads and builds from the affected channel. Pause unverified downloads and compare artifacts with independently trusted checksums and signatures. Review build provenance and follow official Adoptium guidance for credential or signing-key changes. Investigate inconsistencies before deploying artifacts.\n\nReferences:\nhttps://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin\nhttps://safedep.io/blog/adoptium-ci-secrets"
+          },
+          "translations": {
+            "ar": {
+              "title": "باحثون يرصدون تعرض أسرار Adoptium CI وتعديل رابط Temurin في المتجر",
+              "type": "خبر سيبراني – حادث سلسلة التوريد",
+              "product": "Eclipse Temurin / Adoptium",
+              "summary": "وثقت StepSecurity وSafeDep تعرض بيانات اعتماد التكامل المستمر ومفتاح توقيع المتجر عبر حسابات أتمتة Adoptium في 24 ديسمبر. تحقق الباحثون بصورة مستقلة من توقيع رابط تنزيل معدل لإصدار Temurin 17 على Linux x64، وأعيد الرابط لاحقاً. لم يتأكد ما إذا كانت الواجهة البرمجية قد قدمت الرابط المعدل أو نزل أحد حزمة ضارة أو عُدلت إصدارات أخرى. لم يثبت اختراق واسع لتثبيتات Temurin أو صدور تأكيد رسمي من المشروع في المصادر المفحوصة.",
+              "recommended_action": "حدد تنزيلات Temurin والبناء الحديثة من القناة المعنية، وأوقف التنزيلات غير المتحقق منها وقارن الحزم ببصمات وتوقيعات من مصدر مستقل موثوق. راجع مصدر حزم البناء واتبع إرشادات Adoptium الرسمية بشأن تغيير بيانات الاعتماد أو مفاتيح التوقيع. تحقق من أي اختلاف قبل النشر.",
+              "relevant_audience": "مالكو تطبيقات Java ومسؤولو التكامل المستمر وسلسلة توريد البرمجيات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حادث سلسلة التوريد\n\n*المنتج:* Eclipse Temurin / Adoptium\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* Adoptium CI وبيانات متجر Temurin 17 لمنصة Linux x64\n\n📅 *التسلسل الزمني*\n24 ديسمبر: رصد تعرض بيانات الاعتماد وتعديل الرابط الموقع.\n25 ديسمبر: مراجعة التقارير.\nتوثيق التقرير: 2026-12-25T06:57:33.594Z\n\n🎯 *الجمهور المعني:* مالكو تطبيقات Java ومسؤولو التكامل المستمر وسلسلة توريد البرمجيات\n\n📝 *الملخص*\nوثقت StepSecurity وSafeDep تعرض بيانات اعتماد التكامل المستمر ومفتاح توقيع المتجر عبر حسابات أتمتة Adoptium في 24 ديسمبر. تحقق الباحثون بصورة مستقلة من توقيع رابط تنزيل معدل لإصدار Temurin 17 على Linux x64، وأعيد الرابط لاحقاً. لم يتأكد ما إذا كانت الواجهة البرمجية قد قدمت الرابط المعدل أو نزل أحد حزمة ضارة أو عُدلت إصدارات أخرى. لم يثبت اختراق واسع لتثبيتات Temurin أو صدور تأكيد رسمي من المشروع في المصادر المفحوصة.\n\n✅ *الإجراء المطلوب*\nحدد تنزيلات Temurin والبناء الحديثة من القناة المعنية، وأوقف التنزيلات غير المتحقق منها وقارن الحزم ببصمات وتوقيعات من مصدر مستقل موثوق. راجع مصدر حزم البناء واتبع إرشادات Adoptium الرسمية بشأن تغيير بيانات الاعتماد أو مفاتيح التوقيع. تحقق من أي اختلاف قبل النشر.\n\n🔗 *المصادر*\nhttps://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin\nhttps://safedep.io/blog/adoptium-ci-secrets",
+                "website": "العنوان: باحثون يرصدون تعرض أسرار Adoptium CI وتعديل رابط Temurin في المتجر\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سلسلة التوريد\nTLP: CLEAR\n\nنظرة عامة: وثقت StepSecurity وSafeDep تعرض بيانات اعتماد التكامل المستمر ومفتاح توقيع المتجر عبر حسابات أتمتة Adoptium في 24 ديسمبر. تحقق الباحثون بصورة مستقلة من توقيع رابط تنزيل معدل لإصدار Temurin 17 على Linux x64، وأعيد الرابط لاحقاً. لم يتأكد ما إذا كانت الواجهة البرمجية قد قدمت الرابط المعدل أو نزل أحد حزمة ضارة أو عُدلت إصدارات أخرى. لم يثبت اختراق واسع لتثبيتات Temurin أو صدور تأكيد رسمي من المشروع في المصادر المفحوصة.\n\nالنطاق المتأثر: Adoptium CI وبيانات متجر Temurin 17 لمنصة Linux x64\n\nالتسلسل الزمني:\n24 ديسمبر: رصد تعرض بيانات الاعتماد وتعديل الرابط الموقع.\n25 ديسمبر: مراجعة التقارير.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدد تنزيلات Temurin والبناء الحديثة من القناة المعنية، وأوقف التنزيلات غير المتحقق منها وقارن الحزم ببصمات وتوقيعات من مصدر مستقل موثوق. راجع مصدر حزم البناء واتبع إرشادات Adoptium الرسمية بشأن تغيير بيانات الاعتماد أو مفاتيح التوقيع. تحقق من أي اختلاف قبل النشر.\n\nالمراجع:\nhttps://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin\nhttps://safedep.io/blog/adoptium-ci-secrets"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+              "https://safedep.io/blog/adoptium-ci-secrets"
+            ],
+            "checked_at": "2026-12-25T06:57:33.594Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-southgobi-ransomware-2026-12-23",
+      "type": "news",
+      "title": "SouthGobi confirms ransomware encrypted corporate IT data",
+      "product": "SouthGobi corporate IT systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T05:58:58.082Z",
+      "updated_at": "2026-12-25T05:58:58.082Z",
+      "display_identity": {
+        "product": "SouthGobi corporate IT systems",
+        "affected_organizations": [
+          {
+            "name": "SouthGobi Resources"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-southgobi-ransomware-encrypted-production-financial-data-2026-12-23",
+          "title": "SouthGobi confirms ransomware encrypted corporate IT data",
+          "type": "Cyber News – Ransomware",
+          "product": "SouthGobi corporate IT systems",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T05:58:58.082Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.newswire.com/newsroom/en/metals-and-mining/southgobi-announces-cybersecurity-incident-1563989"
+          ],
+          "summary": "SouthGobi reported on 23 December that ransomware detected on 15 December affected certain IT systems in Hong Kong and Ulaanbaatar. Confidential data was accessed without authorization, and production-related, financial and administrative data was encrypted. Systems were isolated and recovery and investigation are ongoing. The company said its Ovoot Tolgoi mining, coal production and sales continued normally. Employee personal information may have been compromised; the extent and count are unknown. No operational technology disruption is established.",
+          "recommended_action": "Affected organizations should preserve evidence, validate backups, restore only clean systems and assess unauthorized access and employee data exposure. Follow company updates for recovery and notifications.",
+          "relevant_audience": "Mining and corporate IT security teams, affected employees",
+          "display_identity": {
+            "product": "SouthGobi corporate IT systems",
+            "affected_organizations": [
+              {
+                "name": "SouthGobi Resources"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Corporate IT; mining operations reportedly unaffected"
+          ],
+          "timeline": [
+            "15 December: ransomware detected.",
+            "23 December: company board disclosed incident."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-23. Remains relevant to affected parties; reason for earlier missed discovery is unconfirmed.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Ransomware\n\n*Product:* SouthGobi corporate IT systems\n*Severity:* Not rated\n*Affected scope:* Corporate IT; mining operations reportedly unaffected\n\n📅 *Timeline*\n15 December: ransomware detected.\n23 December: company board disclosed incident.\nReport recorded: 2026-12-25T05:58:58.082Z\n\n🎯 *Relevant audience:* Mining and corporate IT security teams, affected employees\n\n📝 *Summary*\nSouthGobi reported on 23 December that ransomware detected on 15 December affected certain IT systems in Hong Kong and Ulaanbaatar. Confidential data was accessed without authorization, and production-related, financial and administrative data was encrypted. Systems were isolated and recovery and investigation are ongoing. The company said its Ovoot Tolgoi mining, coal production and sales continued normally. Employee personal information may have been compromised; the extent and count are unknown. No operational technology disruption is established.\n\n✅ *Required action*\nAffected organizations should preserve evidence, validate backups, restore only clean systems and assess unauthorized access and employee data exposure. Follow company updates for recovery and notifications.\n\n🔗 *Sources*\nhttps://www.newswire.com/newsroom/en/metals-and-mining/southgobi-announces-cybersecurity-incident-1563989",
+            "website": "Title: SouthGobi confirms ransomware encrypted corporate IT data\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Ransomware\nTLP: CLEAR\n\nOverview: SouthGobi reported on 23 December that ransomware detected on 15 December affected certain IT systems in Hong Kong and Ulaanbaatar. Confidential data was accessed without authorization, and production-related, financial and administrative data was encrypted. Systems were isolated and recovery and investigation are ongoing. The company said its Ovoot Tolgoi mining, coal production and sales continued normally. Employee personal information may have been compromised; the extent and count are unknown. No operational technology disruption is established.\n\nAffected Technologies: Corporate IT; mining operations reportedly unaffected\n\nTimeline:\n15 December: ransomware detected.\n23 December: company board disclosed incident.\n\nMitigation and Immediate Actions:\nAffected organizations should preserve evidence, validate backups, restore only clean systems and assess unauthorized access and employee data exposure. Follow company updates for recovery and notifications.\n\nReferences:\nhttps://www.newswire.com/newsroom/en/metals-and-mining/southgobi-announces-cybersecurity-incident-1563989"
+          },
+          "translations": {
+            "ar": {
+              "title": "SouthGobi تؤكد تشفير بيانات تقنية المعلومات المؤسسية ببرمجية فدية",
+              "type": "خبر سيبراني – برمجيات فدية",
+              "product": "SouthGobi corporate IT systems",
+              "summary": "أعلنت SouthGobi في 23 ديسمبر أن برمجيات فدية رُصدت في 15 ديسمبر أثرت على بعض أنظمة تقنية المعلومات في هونغ كونغ وأولان باتور. تم الوصول دون إذن إلى بيانات سرية وتشفير بيانات تتعلق بالإنتاج والمالية والإدارة. عُزلت الأنظمة وجارٍ التحقيق والاستعادة. أفادت الشركة باستمرار عمليات المنجم وإنتاج الفحم والمبيعات بشكل طبيعي. قد تكون بيانات موظفين شخصية قد تعرضت للاختراق؛ ولم يتحدد النطاق أو العدد. لا يوجد أثر مثبت على التقنية التشغيلية.",
+              "recommended_action": "على الجهات المعنية حفظ الأدلة والتحقق من النسخ الاحتياطية واستعادة الأنظمة النظيفة فقط وتقييم الوصول غير المصرح به وتعرض بيانات الموظفين. تابع تحديثات الشركة للاستعادة والإخطارات.",
+              "relevant_audience": "فرق أمن التعدين وتقنية المعلومات المؤسسية والموظفون المعنيون",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nالإفصاح الأصلي: 2026-12-23. لا يزال مهماً للجهات المعنية؛ سبب عدم الرصد المبكر غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – برمجيات فدية\n\n*المنتج:* SouthGobi corporate IT systems\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* تقنية المعلومات المؤسسية؛ عمليات التعدين غير متأثرة بحسب الشركة\n\n📅 *التسلسل الزمني*\n15 ديسمبر: رصد برمجية الفدية.\n23 ديسمبر: إفصاح مجلس إدارة الشركة.\nتوثيق التقرير: 2026-12-25T05:58:58.082Z\n\n🎯 *الجمهور المعني:* فرق أمن التعدين وتقنية المعلومات المؤسسية والموظفون المعنيون\n\n📝 *الملخص*\nأعلنت SouthGobi في 23 ديسمبر أن برمجيات فدية رُصدت في 15 ديسمبر أثرت على بعض أنظمة تقنية المعلومات في هونغ كونغ وأولان باتور. تم الوصول دون إذن إلى بيانات سرية وتشفير بيانات تتعلق بالإنتاج والمالية والإدارة. عُزلت الأنظمة وجارٍ التحقيق والاستعادة. أفادت الشركة باستمرار عمليات المنجم وإنتاج الفحم والمبيعات بشكل طبيعي. قد تكون بيانات موظفين شخصية قد تعرضت للاختراق؛ ولم يتحدد النطاق أو العدد. لا يوجد أثر مثبت على التقنية التشغيلية.\n\n✅ *الإجراء المطلوب*\nعلى الجهات المعنية حفظ الأدلة والتحقق من النسخ الاحتياطية واستعادة الأنظمة النظيفة فقط وتقييم الوصول غير المصرح به وتعرض بيانات الموظفين. تابع تحديثات الشركة للاستعادة والإخطارات.\n\n🔗 *المصادر*\nhttps://www.newswire.com/newsroom/en/metals-and-mining/southgobi-announces-cybersecurity-incident-1563989",
+                "website": "العنوان: SouthGobi تؤكد تشفير بيانات تقنية المعلومات المؤسسية ببرمجية فدية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – برمجيات فدية\nTLP: CLEAR\n\nنظرة عامة: أعلنت SouthGobi في 23 ديسمبر أن برمجيات فدية رُصدت في 15 ديسمبر أثرت على بعض أنظمة تقنية المعلومات في هونغ كونغ وأولان باتور. تم الوصول دون إذن إلى بيانات سرية وتشفير بيانات تتعلق بالإنتاج والمالية والإدارة. عُزلت الأنظمة وجارٍ التحقيق والاستعادة. أفادت الشركة باستمرار عمليات المنجم وإنتاج الفحم والمبيعات بشكل طبيعي. قد تكون بيانات موظفين شخصية قد تعرضت للاختراق؛ ولم يتحدد النطاق أو العدد. لا يوجد أثر مثبت على التقنية التشغيلية.\n\nالنطاق المتأثر: تقنية المعلومات المؤسسية؛ عمليات التعدين غير متأثرة بحسب الشركة\n\nالتسلسل الزمني:\n15 ديسمبر: رصد برمجية الفدية.\n23 ديسمبر: إفصاح مجلس إدارة الشركة.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الجهات المعنية حفظ الأدلة والتحقق من النسخ الاحتياطية واستعادة الأنظمة النظيفة فقط وتقييم الوصول غير المصرح به وتعرض بيانات الموظفين. تابع تحديثات الشركة للاستعادة والإخطارات.\n\nالمراجع:\nhttps://www.newswire.com/newsroom/en/metals-and-mining/southgobi-announces-cybersecurity-incident-1563989"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.newswire.com/newsroom/en/metals-and-mining/southgobi-announces-cybersecurity-incident-1563989"
+            ],
+            "checked_at": "2026-12-25T06:57:33.594Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-shachihata-shop-2026-12-23",
+      "type": "news",
+      "title": "Shachihata reports possible customer data exposure in official online shop",
+      "product": "Shachihata official online shop",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T05:58:58.082Z",
+      "updated_at": "2026-12-25T05:58:58.082Z",
+      "display_identity": {
+        "product": "Shachihata official online shop",
+        "affected_organizations": [
+          {
+            "name": "Shachihata",
+            "domain": "shachihata.co.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-shachihata-online-shop-possible-customer-data-2026-12-23",
+          "title": "Shachihata reports possible customer data exposure in official online shop",
+          "type": "Cyber News – Data Exposure",
+          "product": "Shachihata official online shop",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T05:58:58.082Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.shachihata.co.jp/pressrelease/detail/?id=14078"
+          ],
+          "summary": "On 23 December Shachihata disclosed that unauthorized access detected on 19 December may have exposed some online-shop customers' contact, demographic, membership and order information. The company suspended the site and identified possible exposure on 21 December. Card numbers, security codes, bank details and passwords are excluded. The affected count and actual copying remain unknown; public disclosure or misuse has not been confirmed. A separate mail-order site notice on 18 December has no established connection.",
+          "recommended_action": "Customers should verify notices via the official company website and remain alert to impersonation and order-related phishing. Operators should complete the incident scope review and notify identified affected customers.",
+          "relevant_audience": "Affected customers and e-commerce security teams",
+          "display_identity": {
+            "product": "Shachihata official online shop",
+            "affected_organizations": [
+              {
+                "name": "Shachihata",
+                "domain": "shachihata.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Customer contact, demographic, membership and order information; no card or password information reported in scope"
+          ],
+          "timeline": [
+            "19 December: unauthorized access detected; site suspended.",
+            "21 December: potential exposure identified.",
+            "23 December: notice issued."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-23. Remains relevant to affected parties; reason for earlier missed discovery is unconfirmed.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Exposure\n\n*Product:* Shachihata official online shop\n*Severity:* Not rated\n*Affected scope:* Customer contact, demographic, membership and order information; no card or password information reported in scope\n\n📅 *Timeline*\n19 December: unauthorized access detected; site suspended.\n21 December: potential exposure identified.\n23 December: notice issued.\nReport recorded: 2026-12-25T05:58:58.082Z\n\n🎯 *Relevant audience:* Affected customers and e-commerce security teams\n\n📝 *Summary*\nOn 23 December Shachihata disclosed that unauthorized access detected on 19 December may have exposed some online-shop customers' contact, demographic, membership and order information. The company suspended the site and identified possible exposure on 21 December. Card numbers, security codes, bank details and passwords are excluded. The affected count and actual copying remain unknown; public disclosure or misuse has not been confirmed. A separate mail-order site notice on 18 December has no established connection.\n\n✅ *Required action*\nCustomers should verify notices via the official company website and remain alert to impersonation and order-related phishing. Operators should complete the incident scope review and notify identified affected customers.\n\n🔗 *Sources*\nhttps://www.shachihata.co.jp/pressrelease/detail/?id=14078",
+            "website": "Title: Shachihata reports possible customer data exposure in official online shop\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Exposure\nTLP: CLEAR\n\nOverview: On 23 December Shachihata disclosed that unauthorized access detected on 19 December may have exposed some online-shop customers' contact, demographic, membership and order information. The company suspended the site and identified possible exposure on 21 December. Card numbers, security codes, bank details and passwords are excluded. The affected count and actual copying remain unknown; public disclosure or misuse has not been confirmed. A separate mail-order site notice on 18 December has no established connection.\n\nAffected Technologies: Customer contact, demographic, membership and order information; no card or password information reported in scope\n\nTimeline:\n19 December: unauthorized access detected; site suspended.\n21 December: potential exposure identified.\n23 December: notice issued.\n\nMitigation and Immediate Actions:\nCustomers should verify notices via the official company website and remain alert to impersonation and order-related phishing. Operators should complete the incident scope review and notify identified affected customers.\n\nReferences:\nhttps://www.shachihata.co.jp/pressrelease/detail/?id=14078"
+          },
+          "translations": {
+            "ar": {
+              "title": "Shachihata تعلن احتمال تعرض بيانات عملاء متجرها الإلكتروني",
+              "type": "خبر سيبراني – تعرض بيانات",
+              "product": "Shachihata official online shop",
+              "summary": "أعلنت Shachihata في 23 ديسمبر أن وصولاً غير مصرح به رُصد في 19 ديسمبر ربما عرّض بيانات الاتصال والبيانات التعريفية والعضوية والطلبات لبعض عملاء المتجر الإلكتروني. أوقفت الشركة الموقع وتبين احتمال التعرض في 21 ديسمبر. لا تشمل البيانات أرقام البطاقات أو رموز الأمان أو الحسابات البنكية أو كلمات المرور. لم يتحدد العدد أو النسخ الفعلي ولم يثبت النشر العام أو سوء الاستخدام. لم تثبت صلة بإعلان منفصل عن موقع الطلبات البريدية في 18 ديسمبر.",
+              "recommended_action": "على العملاء التحقق من الإخطارات عبر موقع الشركة الرسمي والحذر من انتحال الهوية والتصيد المتعلق بالطلبات. على المشغلين استكمال تحديد نطاق الحادث وإخطار العملاء المتأثرين الذين تم تحديدهم.",
+              "relevant_audience": "العملاء المعنيون وفرق أمن التجارة الإلكترونية",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nالإفصاح الأصلي: 2026-12-23. لا يزال مهماً للجهات المعنية؛ سبب عدم الرصد المبكر غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تعرض بيانات\n\n*المنتج:* Shachihata official online shop\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* بيانات الاتصال والتعريف والعضوية والطلبات؛ لا تشمل معلومات البطاقات أو كلمات المرور وفق الإفصاح\n\n📅 *التسلسل الزمني*\n19 ديسمبر: رصد الوصول وإيقاف الموقع.\n21 ديسمبر: تحديد احتمال تعرض البيانات.\n23 ديسمبر: نشر الإخطار.\nتوثيق التقرير: 2026-12-25T05:58:58.082Z\n\n🎯 *الجمهور المعني:* العملاء المعنيون وفرق أمن التجارة الإلكترونية\n\n📝 *الملخص*\nأعلنت Shachihata في 23 ديسمبر أن وصولاً غير مصرح به رُصد في 19 ديسمبر ربما عرّض بيانات الاتصال والبيانات التعريفية والعضوية والطلبات لبعض عملاء المتجر الإلكتروني. أوقفت الشركة الموقع وتبين احتمال التعرض في 21 ديسمبر. لا تشمل البيانات أرقام البطاقات أو رموز الأمان أو الحسابات البنكية أو كلمات المرور. لم يتحدد العدد أو النسخ الفعلي ولم يثبت النشر العام أو سوء الاستخدام. لم تثبت صلة بإعلان منفصل عن موقع الطلبات البريدية في 18 ديسمبر.\n\n✅ *الإجراء المطلوب*\nعلى العملاء التحقق من الإخطارات عبر موقع الشركة الرسمي والحذر من انتحال الهوية والتصيد المتعلق بالطلبات. على المشغلين استكمال تحديد نطاق الحادث وإخطار العملاء المتأثرين الذين تم تحديدهم.\n\n🔗 *المصادر*\nhttps://www.shachihata.co.jp/pressrelease/detail/?id=14078",
+                "website": "العنوان: Shachihata تعلن احتمال تعرض بيانات عملاء متجرها الإلكتروني\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تعرض بيانات\nTLP: CLEAR\n\nنظرة عامة: أعلنت Shachihata في 23 ديسمبر أن وصولاً غير مصرح به رُصد في 19 ديسمبر ربما عرّض بيانات الاتصال والبيانات التعريفية والعضوية والطلبات لبعض عملاء المتجر الإلكتروني. أوقفت الشركة الموقع وتبين احتمال التعرض في 21 ديسمبر. لا تشمل البيانات أرقام البطاقات أو رموز الأمان أو الحسابات البنكية أو كلمات المرور. لم يتحدد العدد أو النسخ الفعلي ولم يثبت النشر العام أو سوء الاستخدام. لم تثبت صلة بإعلان منفصل عن موقع الطلبات البريدية في 18 ديسمبر.\n\nالنطاق المتأثر: بيانات الاتصال والتعريف والعضوية والطلبات؛ لا تشمل معلومات البطاقات أو كلمات المرور وفق الإفصاح\n\nالتسلسل الزمني:\n19 ديسمبر: رصد الوصول وإيقاف الموقع.\n21 ديسمبر: تحديد احتمال تعرض البيانات.\n23 ديسمبر: نشر الإخطار.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء التحقق من الإخطارات عبر موقع الشركة الرسمي والحذر من انتحال الهوية والتصيد المتعلق بالطلبات. على المشغلين استكمال تحديد نطاق الحادث وإخطار العملاء المتأثرين الذين تم تحديدهم.\n\nالمراجع:\nhttps://www.shachihata.co.jp/pressrelease/detail/?id=14078"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.shachihata.co.jp/pressrelease/detail/?id=14078"
+            ],
+            "checked_at": "2026-12-25T06:57:33.594Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-france-interior-hesperis-2026-12-24",
+      "type": "news",
+      "title": "French Interior Ministry suspends HESPERIS mobile management system following suspicious access",
+      "product": "HESPERIS professional mobile management",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T05:58:58.082Z",
+      "updated_at": "2026-12-25T05:58:58.082Z",
+      "display_identity": {
+        "product": "HESPERIS professional mobile management",
+        "affected_organizations": [
+          {
+            "name": "French Ministry of the Interior",
+            "domain": "interieur.gouv.fr"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-france-interior-hesperis-suspension-certificates-2026-12-24",
+          "title": "French Interior Ministry suspends HESPERIS mobile management system following suspicious access",
+          "type": "Cyber News – Cyber Incident",
+          "product": "HESPERIS professional mobile management",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T05:58:58.082Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+          ],
+          "summary": "France's Interior Ministry reported on 24 December that ANSSI detected suspicious malicious connections to its professional mobile management system, which permits email access. Devices were predominantly assigned to administrative staff; operational police and gendarmerie resources were not affected. The ministry suspended the system as a precaution, renewed security certificates for concerned accounts, notified CNIL and referred the case to prosecutors. The origin, extent, data actually accessed and restoration date remain under investigation.",
+          "recommended_action": "Affected personnel should follow ministry recovery instructions. Operators should preserve authentication and device-management logs, review unauthorized access and verify certificate replacement before restoring access.",
+          "relevant_audience": "Government mobile and identity administrators; affected ministry personnel",
+          "display_identity": {
+            "product": "HESPERIS professional mobile management",
+            "affected_organizations": [
+              {
+                "name": "French Ministry of the Interior",
+                "domain": "interieur.gouv.fr"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "HESPERIS administrative mobile management; no established impact to operational police resources"
+          ],
+          "timeline": [
+            "24 December: official disclosure, precautionary suspension and renewal of certificates."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cyber Incident\n\n*Product:* HESPERIS professional mobile management\n*Severity:* Not rated\n*Affected scope:* HESPERIS administrative mobile management; no established impact to operational police resources\n\n📅 *Timeline*\n24 December: official disclosure, precautionary suspension and renewal of certificates.\nReport recorded: 2026-12-25T05:58:58.082Z\n\n🎯 *Relevant audience:* Government mobile and identity administrators; affected ministry personnel\n\n📝 *Summary*\nFrance's Interior Ministry reported on 24 December that ANSSI detected suspicious malicious connections to its professional mobile management system, which permits email access. Devices were predominantly assigned to administrative staff; operational police and gendarmerie resources were not affected. The ministry suspended the system as a precaution, renewed security certificates for concerned accounts, notified CNIL and referred the case to prosecutors. The origin, extent, data actually accessed and restoration date remain under investigation.\n\n✅ *Required action*\nAffected personnel should follow ministry recovery instructions. Operators should preserve authentication and device-management logs, review unauthorized access and verify certificate replacement before restoring access.\n\n🔗 *Sources*\nhttps://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+            "website": "Title: French Interior Ministry suspends HESPERIS mobile management system following suspicious access\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\n\nOverview: France's Interior Ministry reported on 24 December that ANSSI detected suspicious malicious connections to its professional mobile management system, which permits email access. Devices were predominantly assigned to administrative staff; operational police and gendarmerie resources were not affected. The ministry suspended the system as a precaution, renewed security certificates for concerned accounts, notified CNIL and referred the case to prosecutors. The origin, extent, data actually accessed and restoration date remain under investigation.\n\nAffected Technologies: HESPERIS administrative mobile management; no established impact to operational police resources\n\nTimeline:\n24 December: official disclosure, precautionary suspension and renewal of certificates.\n\nMitigation and Immediate Actions:\nAffected personnel should follow ministry recovery instructions. Operators should preserve authentication and device-management logs, review unauthorized access and verify certificate replacement before restoring access.\n\nReferences:\nhttps://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+          },
+          "translations": {
+            "ar": {
+              "title": "وزارة الداخلية الفرنسية توقف نظام HESPERIS لإدارة الهواتف بعد رصد نشاط مشبوه",
+              "type": "خبر سيبراني – حادث سيبراني",
+              "product": "HESPERIS professional mobile management",
+              "summary": "أعلنت وزارة الداخلية الفرنسية في 24 ديسمبر أن ANSSI رصدت اتصالات ضارة مشبوهة بنظام إدارة الهواتف المهنية الذي يتيح الوصول للبريد الإلكتروني. معظم الأجهزة مخصصة للموظفين الإداريين؛ لم تتأثر الوسائل التشغيلية للشرطة والدرك. أوقفت الوزارة النظام احترازياً وجددت الشهادات الأمنية للحسابات المعنية وأخطرت CNIL وأحالت الواقعة للنيابة. لا يزال مصدر النشاط ونطاقه والبيانات التي تم الوصول إليها وموعد الاستعادة قيد التحقيق.",
+              "recommended_action": "على الموظفين المعنيين اتباع تعليمات الاستعادة الرسمية، وعلى المشغلين حفظ سجلات المصادقة وإدارة الأجهزة ومراجعة الوصول غير المصرح به والتحقق من استبدال الشهادات قبل إعادة الخدمة.",
+              "relevant_audience": "مسؤولو الهواتف والهوية في الجهات الحكومية والموظفون المعنيون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حادث سيبراني\n\n*المنتج:* HESPERIS professional mobile management\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* إدارة الهواتف الإدارية؛ لا أثر مثبت على الوسائل التشغيلية للشرطة\n\n📅 *التسلسل الزمني*\n24 ديسمبر: الإفصاح الرسمي والإيقاف الاحترازي وتجديد الشهادات.\nتوثيق التقرير: 2026-12-25T05:58:58.082Z\n\n🎯 *الجمهور المعني:* مسؤولو الهواتف والهوية في الجهات الحكومية والموظفون المعنيون\n\n📝 *الملخص*\nأعلنت وزارة الداخلية الفرنسية في 24 ديسمبر أن ANSSI رصدت اتصالات ضارة مشبوهة بنظام إدارة الهواتف المهنية الذي يتيح الوصول للبريد الإلكتروني. معظم الأجهزة مخصصة للموظفين الإداريين؛ لم تتأثر الوسائل التشغيلية للشرطة والدرك. أوقفت الوزارة النظام احترازياً وجددت الشهادات الأمنية للحسابات المعنية وأخطرت CNIL وأحالت الواقعة للنيابة. لا يزال مصدر النشاط ونطاقه والبيانات التي تم الوصول إليها وموعد الاستعادة قيد التحقيق.\n\n✅ *الإجراء المطلوب*\nعلى الموظفين المعنيين اتباع تعليمات الاستعادة الرسمية، وعلى المشغلين حفظ سجلات المصادقة وإدارة الأجهزة ومراجعة الوصول غير المصرح به والتحقق من استبدال الشهادات قبل إعادة الخدمة.\n\n🔗 *المصادر*\nhttps://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+                "website": "العنوان: وزارة الداخلية الفرنسية توقف نظام HESPERIS لإدارة الهواتف بعد رصد نشاط مشبوه\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سيبراني\nTLP: CLEAR\n\nنظرة عامة: أعلنت وزارة الداخلية الفرنسية في 24 ديسمبر أن ANSSI رصدت اتصالات ضارة مشبوهة بنظام إدارة الهواتف المهنية الذي يتيح الوصول للبريد الإلكتروني. معظم الأجهزة مخصصة للموظفين الإداريين؛ لم تتأثر الوسائل التشغيلية للشرطة والدرك. أوقفت الوزارة النظام احترازياً وجددت الشهادات الأمنية للحسابات المعنية وأخطرت CNIL وأحالت الواقعة للنيابة. لا يزال مصدر النشاط ونطاقه والبيانات التي تم الوصول إليها وموعد الاستعادة قيد التحقيق.\n\nالنطاق المتأثر: إدارة الهواتف الإدارية؛ لا أثر مثبت على الوسائل التشغيلية للشرطة\n\nالتسلسل الزمني:\n24 ديسمبر: الإفصاح الرسمي والإيقاف الاحترازي وتجديد الشهادات.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الموظفين المعنيين اتباع تعليمات الاستعادة الرسمية، وعلى المشغلين حفظ سجلات المصادقة وإدارة الأجهزة ومراجعة الوصول غير المصرح به والتحقق من استبدال الشهادات قبل إعادة الخدمة.\n\nالمراجع:\nhttps://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+            ],
+            "checked_at": "2026-12-25T06:57:33.594Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-intercept-signal-tipline-espionage-2026-12-21",
       "type": "news",
@@ -63185,12 +63668,12 @@
     {
       "id": "news-1g8x16t",
       "type": "news",
-      "title": "Korea Electric Power Corporation (KEPCO) — Confirmed Data Breach",
-      "product": "Korea Electric Power Corporation (KEPCO)",
+      "title": "KEPCO confirms additional document exposure in November data breach",
+      "product": "KEPCO procurement systems",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-23T03:12:50.237Z",
-      "updated_at": "2026-11-23T03:12:50.237Z",
+      "updated_at": "2026-12-25T05:58:58.082Z",
       "events": [
         {
           "id": "evt-2026-11-23-wnw3sm",
@@ -63204,8 +63687,77 @@
           "summary": "KEPCO confirmed an external attacker stole data involving 650,487 customer portal users and 869,761 procurement users. The figures are separate system counts; the number of unique people across both systems has not been established. Customer data included national ID numbers, bank account and card information, and billing records. Procurement data included names and contact or organizational details. Not every field was exposed for every person. KEPCO suspended affected services; no impact to electricity delivery has been established.",
           "recommended_action": "1. Use KEPCO ON’s official breach-check service to see what was exposed for your account. Open it directly rather than through an unsolicited message. 2. If your financial details were exposed, monitor transactions and report unfamiliar charges to your bank or card issuer.",
           "product": "Korea Electric Power Corporation (KEPCO)"
+        },
+        {
+          "id": "evt-live-kepco-procurement-documents-exposure-2026-12-24",
+          "title": "KEPCO confirms additional document exposure in November data breach",
+          "type": "Cyber News – Data Breach Update",
+          "product": "KEPCO procurement systems",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T05:58:58.082Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
+            "https://theprint.in/world/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents/3135083/"
+          ],
+          "summary": "Reuters reported on 24 December that KEPCO confirmed more than 460 documents were leaked in the November 19 breach, including a small number of restricted documents. This adds to the previously disclosed customer and procurement records. The company reported strengthening data security. The exact extent of further exposure remains under investigation; no impact to electricity delivery is established.",
+          "recommended_action": "Affected organizations should coordinate with KEPCO and relevant authorities through established channels, assess exposure of their own records and strengthen access controls and monitoring. Do not circulate leaked documents.",
+          "relevant_audience": "Affected procurement organizations and security administrators",
+          "display_identity": {
+            "product": "KEPCO procurement systems",
+            "affected_organizations": [
+              {
+                "name": "Korea Electric Power Corporation (KEPCO)"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Additional document exposure from November breach; no proven electricity disruption"
+          ],
+          "timeline": [
+            "19 November: breach occurred.",
+            "24 December: additional scope publicly reported."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach Update\n\n*Product:* KEPCO procurement systems\n*Severity:* Not rated\n*Affected scope:* Additional document exposure from November breach; no proven electricity disruption\n\n📅 *Timeline*\n19 November: breach occurred.\n24 December: additional scope publicly reported.\nReport recorded: 2026-12-25T05:58:58.082Z\n\n🎯 *Relevant audience:* Affected procurement organizations and security administrators\n\n📝 *Summary*\nReuters reported on 24 December that KEPCO confirmed more than 460 documents were leaked in the November 19 breach, including a small number of restricted documents. This adds to the previously disclosed customer and procurement records. The company reported strengthening data security. The exact extent of further exposure remains under investigation; no impact to electricity delivery is established.\n\n✅ *Required action*\nAffected organizations should coordinate with KEPCO and relevant authorities through established channels, assess exposure of their own records and strengthen access controls and monitoring. Do not circulate leaked documents.\n\n🔗 *Sources*\nhttps://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/\nhttps://theprint.in/world/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents/3135083/",
+            "website": "Title: KEPCO confirms additional document exposure in November data breach\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach Update\nTLP: CLEAR\n\nOverview: Reuters reported on 24 December that KEPCO confirmed more than 460 documents were leaked in the November 19 breach, including a small number of restricted documents. This adds to the previously disclosed customer and procurement records. The company reported strengthening data security. The exact extent of further exposure remains under investigation; no impact to electricity delivery is established.\n\nAffected Technologies: Additional document exposure from November breach; no proven electricity disruption\n\nTimeline:\n19 November: breach occurred.\n24 December: additional scope publicly reported.\n\nMitigation and Immediate Actions:\nAffected organizations should coordinate with KEPCO and relevant authorities through established channels, assess exposure of their own records and strengthen access controls and monitoring. Do not circulate leaked documents.\n\nReferences:\nhttps://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/\nhttps://theprint.in/world/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents/3135083/"
+          },
+          "translations": {
+            "ar": {
+              "title": "KEPCO تؤكد تعرض وثائق إضافية في اختراق نوفمبر",
+              "type": "خبر سيبراني – تحديث اختراق بيانات",
+              "product": "KEPCO procurement systems",
+              "summary": "أفادت Reuters في 24 ديسمبر بأن KEPCO أكدت تسرب أكثر من 460 وثيقة في اختراق 19 نوفمبر، بينها عدد محدود من الوثائق المقيدة. يضاف ذلك إلى سجلات العملاء والمشتريات المعلن عنها سابقاً. أفادت الشركة بتعزيز أمن البيانات. لا يزال نطاق التعرض الإضافي قيد التحقيق ولا يوجد أثر مثبت على توصيل الكهرباء.",
+              "recommended_action": "على الجهات المعنية التنسيق مع KEPCO والسلطات المختصة عبر القنوات المعتمدة وتقييم تعرض سجلاتها وتعزيز ضوابط الوصول والمراقبة. لا تُتداول الوثائق المسربة.",
+              "relevant_audience": "الجهات المعنية بالمشتريات ومسؤولو الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث اختراق بيانات\n\n*المنتج:* KEPCO procurement systems\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* تعرض وثائق إضافية في اختراق نوفمبر؛ لا تعطل مثبت للكهرباء\n\n📅 *التسلسل الزمني*\n19 نوفمبر: وقوع الاختراق.\n24 ديسمبر: نشر نطاق إضافي.\nتوثيق التقرير: 2026-12-25T05:58:58.082Z\n\n🎯 *الجمهور المعني:* الجهات المعنية بالمشتريات ومسؤولو الأمن\n\n📝 *الملخص*\nأفادت Reuters في 24 ديسمبر بأن KEPCO أكدت تسرب أكثر من 460 وثيقة في اختراق 19 نوفمبر، بينها عدد محدود من الوثائق المقيدة. يضاف ذلك إلى سجلات العملاء والمشتريات المعلن عنها سابقاً. أفادت الشركة بتعزيز أمن البيانات. لا يزال نطاق التعرض الإضافي قيد التحقيق ولا يوجد أثر مثبت على توصيل الكهرباء.\n\n✅ *الإجراء المطلوب*\nعلى الجهات المعنية التنسيق مع KEPCO والسلطات المختصة عبر القنوات المعتمدة وتقييم تعرض سجلاتها وتعزيز ضوابط الوصول والمراقبة. لا تُتداول الوثائق المسربة.\n\n🔗 *المصادر*\nhttps://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/\nhttps://theprint.in/world/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents/3135083/",
+                "website": "العنوان: KEPCO تؤكد تعرض وثائق إضافية في اختراق نوفمبر\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث اختراق بيانات\nTLP: CLEAR\n\nنظرة عامة: أفادت Reuters في 24 ديسمبر بأن KEPCO أكدت تسرب أكثر من 460 وثيقة في اختراق 19 نوفمبر، بينها عدد محدود من الوثائق المقيدة. يضاف ذلك إلى سجلات العملاء والمشتريات المعلن عنها سابقاً. أفادت الشركة بتعزيز أمن البيانات. لا يزال نطاق التعرض الإضافي قيد التحقيق ولا يوجد أثر مثبت على توصيل الكهرباء.\n\nالنطاق المتأثر: تعرض وثائق إضافية في اختراق نوفمبر؛ لا تعطل مثبت للكهرباء\n\nالتسلسل الزمني:\n19 نوفمبر: وقوع الاختراق.\n24 ديسمبر: نشر نطاق إضافي.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الجهات المعنية التنسيق مع KEPCO والسلطات المختصة عبر القنوات المعتمدة وتقييم تعرض سجلاتها وتعزيز ضوابط الوصول والمراقبة. لا تُتداول الوثائق المسربة.\n\nالمراجع:\nhttps://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/\nhttps://theprint.in/world/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents/3135083/"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
+              "https://theprint.in/world/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents/3135083/"
+            ],
+            "checked_at": "2026-12-25T06:57:33.594Z",
+            "reason": "Deliberate sector targeting not established."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "KEPCO procurement systems",
+        "affected_organizations": [
+          {
+            "name": "Korea Electric Power Corporation (KEPCO)"
+          }
+        ]
+      }
     },
     {
       "id": "news-otdnaq",
