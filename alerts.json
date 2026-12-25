@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-25T02:59:41.114Z",
+    "last_included_at": "2026-12-25T04:58:57.295Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2060,
-    "vulnerability": 543,
-    "news": 1517,
+    "records": 2062,
+    "vulnerability": 544,
+    "news": 1518,
     "updates": 2116
   },
   "items": [
@@ -108333,6 +108333,422 @@
             ],
             "checked_at": "2026-12-25T03:56:06.365Z",
             "reason": "Evidence establishes affected organizations and services, not deliberate industry targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-tanzu-windows-nemesiis-2026-12-15",
+      "type": "vulnerability",
+      "title": "Broadcom publishes Tanzu Windows fixes for three exploited Microsoft vulnerabilities",
+      "product": "VMware Tanzu Windows stemcells and Elastic Application Runtime Windows add-on",
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705",
+        "CVE-2026-105519"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-25T04:58:57.295Z",
+      "updated_at": "2026-12-25T04:58:57.295Z",
+      "display_identity": {
+        "product": "VMware Tanzu Windows stemcells and Elastic Application Runtime Windows add-on",
+        "company": {
+          "name": "Broadcom",
+          "domain": "broadcom.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-tanzu-windows-stemcell-add-on-142748-145705-105519-2026-12-15",
+          "title": "Broadcom publishes Tanzu Windows fixes for three exploited Microsoft vulnerabilities",
+          "type": "Vulnerability Alert",
+          "product": "VMware Tanzu Windows stemcells and Elastic Application Runtime Windows add-on",
+          "severity": "Critical",
+          "reported_at": "2026-12-25T04:58:57.295Z",
+          "source_date": "2026-12-15",
+          "cves": [
+            "CVE-2026-142748",
+            "CVE-2026-145705",
+            "CVE-2026-105519"
+          ],
+          "sources": [
+            "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976"
+          ],
+          "summary": "Broadcom's TNZ-2026-1246 advisory, updated 15 December, identifies downstream exposure to three Microsoft Windows flaws: CVE-2026-142748 (.NET Framework, 9.8 Critical), CVE-2026-145705 (HTTP.sys, 7.5 High) and CVE-2026-105519 (IIS, 8.1 High), each currently in CISA KEV. They reside in Windows rather than Tanzu software. Exposure depends on reachable affected Windows applications and configuration. The .NET Core Buildpack is unaffected. No exploitation of a Tanzu deployment specifically was established. Windows stemcells 2019.107 and 2022.11 fix all three; previous 2019.106 and 2022.10 do not include the separate 10 December IIS fix. Elastic Application Runtime Windows add-on fixes are 10.2.23, 10.4.12 and 11.0.6; HTTP.sys is fixed by updating the host stemcell rather than the add-on.",
+          "recommended_action": "Upgrade affected Windows stemcells to 2019.107 or 2022.11 and the applicable Windows add-on to 10.2.23, 10.4.12 or 11.0.6. For custom stemcells, install the 8 and 10 December Windows/.NET updates, rebuild, upload and apply to deployments; rebuild Windows containers with a patched base. Verify host and container updates independently. Restrict untrusted access until fixed; perimeter mitigations do not replace the IIS update. Review previously exposed systems for compromise and rotate potentially exposed secrets as appropriate.",
+          "relevant_audience": "VMware Tanzu administrators managing Windows workloads, security and infrastructure teams",
+          "display_identity": {
+            "product": "VMware Tanzu Windows stemcells and Elastic Application Runtime Windows add-on",
+            "company": {
+              "name": "Broadcom",
+              "domain": "broadcom.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Windows Server 2019/2022 stemcells and Tanzu Elastic Application Runtime Windows add-on; Windows workloads only where affected components are exposed"
+          ],
+          "timeline": [
+            "8 December: Microsoft Windows and .NET updates.",
+            "10 December: separate IIS update and initial Tanzu advisory.",
+            "15 December: Broadcom revised advisory, including 11.0.6."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-15. Remains relevant for unpatched or previously exposed systems; earlier discovery not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* VMware Tanzu Windows stemcells and Elastic Application Runtime Windows add-on\n*Severity:* Critical\n*CVE:* CVE-2026-142748, CVE-2026-145705, CVE-2026-105519\n*CVSS:* 9.8 (v3.1, highest)\n*Affected scope:* Windows Server 2019/2022 stemcells and Tanzu Elastic Application Runtime Windows add-on; Windows workloads only where affected components are exposed\n\n📅 *Timeline*\n8 December: Microsoft Windows and .NET updates.\n10 December: separate IIS update and initial Tanzu advisory.\n15 December: Broadcom revised advisory, including 11.0.6.\nReport recorded: 2026-12-25T04:58:57.295Z\n\n🎯 *Relevant audience:* VMware Tanzu administrators managing Windows workloads, security and infrastructure teams\n\n📝 *Summary*\nBroadcom's TNZ-2026-1246 advisory, updated 15 December, identifies downstream exposure to three Microsoft Windows flaws: CVE-2026-142748 (.NET Framework, 9.8 Critical), CVE-2026-145705 (HTTP.sys, 7.5 High) and CVE-2026-105519 (IIS, 8.1 High), each currently in CISA KEV. They reside in Windows rather than Tanzu software. Exposure depends on reachable affected Windows applications and configuration. The .NET Core Buildpack is unaffected. No exploitation of a Tanzu deployment specifically was established. Windows stemcells 2019.107 and 2022.11 fix all three; previous 2019.106 and 2022.10 do not include the separate 10 December IIS fix. Elastic Application Runtime Windows add-on fixes are 10.2.23, 10.4.12 and 11.0.6; HTTP.sys is fixed by updating the host stemcell rather than the add-on.\n\n✅ *Required action*\nUpgrade affected Windows stemcells to 2019.107 or 2022.11 and the applicable Windows add-on to 10.2.23, 10.4.12 or 11.0.6. For custom stemcells, install the 8 and 10 December Windows/.NET updates, rebuild, upload and apply to deployments; rebuild Windows containers with a patched base. Verify host and container updates independently. Restrict untrusted access until fixed; perimeter mitigations do not replace the IIS update. Review previously exposed systems for compromise and rotate potentially exposed secrets as appropriate.\n\n🔗 *Sources*\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+            "website": "Title: Broadcom publishes Tanzu Windows fixes for three exploited Microsoft vulnerabilities\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nCVE: CVE-2026-142748, CVE-2026-145705, CVE-2026-105519\nThreat Type: Vulnerability Alert\nTLP: CLEAR\n\nOverview: Broadcom's TNZ-2026-1246 advisory, updated 15 December, identifies downstream exposure to three Microsoft Windows flaws: CVE-2026-142748 (.NET Framework, 9.8 Critical), CVE-2026-145705 (HTTP.sys, 7.5 High) and CVE-2026-105519 (IIS, 8.1 High), each currently in CISA KEV. They reside in Windows rather than Tanzu software. Exposure depends on reachable affected Windows applications and configuration. The .NET Core Buildpack is unaffected. No exploitation of a Tanzu deployment specifically was established. Windows stemcells 2019.107 and 2022.11 fix all three; previous 2019.106 and 2022.10 do not include the separate 10 December IIS fix. Elastic Application Runtime Windows add-on fixes are 10.2.23, 10.4.12 and 11.0.6; HTTP.sys is fixed by updating the host stemcell rather than the add-on.\n\nAffected Technologies: Windows Server 2019/2022 stemcells and Tanzu Elastic Application Runtime Windows add-on; Windows workloads only where affected components are exposed\n\nTimeline:\n8 December: Microsoft Windows and .NET updates.\n10 December: separate IIS update and initial Tanzu advisory.\n15 December: Broadcom revised advisory, including 11.0.6.\n\nMitigation and Immediate Actions:\nUpgrade affected Windows stemcells to 2019.107 or 2022.11 and the applicable Windows add-on to 10.2.23, 10.4.12 or 11.0.6. For custom stemcells, install the 8 and 10 December Windows/.NET updates, rebuild, upload and apply to deployments; rebuild Windows containers with a patched base. Verify host and container updates independently. Restrict untrusted access until fixed; perimeter mitigations do not replace the IIS update. Review previously exposed systems for compromise and rotate potentially exposed secrets as appropriate.\n\nReferences:\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976"
+          },
+          "translations": {
+            "ar": {
+              "title": "Broadcom تنشر إصلاحات Tanzu على Windows لثلاث ثغرات مستغلة من Microsoft",
+              "type": "تنبيه ثغرة",
+              "product": "VMware Tanzu Windows stemcells and Elastic Application Runtime Windows add-on",
+              "summary": "تحدد نشرة Broadcom رقم TNZ-2026-1246 المحدثة في 15 ديسمبر نطاق التأثر بثلاث ثغرات في Windows: CVE-2026-142748 في .NET Framework بتقييم 9.8 حرجة، وCVE-2026-145705 في HTTP.sys بتقييم 7.5 عالية، وCVE-2026-105519 في IIS بتقييم 8.1 عالية. جميعها مدرجة حالياً في سجل CISA KEV. الثغرات في Windows وليست في برنامج Tanzu نفسه. يعتمد التأثر على إمكانية الوصول إلى التطبيقات المصابة وإعداداتها. لا تتأثر حزمة .NET Core Buildpack ولم يثبت استغلال في بيئة Tanzu تحديداً. تصلح stemcells للإصدار Windows 2019.107 و2022.11 الثغرات الثلاث؛ ولا تتضمن 2019.106 و2022.10 إصلاح IIS المنفصل الصادر في 10 ديسمبر. إصدارات إضافة Elastic Application Runtime Windows المصححة 10.2.23 و10.4.12 و11.0.6؛ ويُصلح HTTP.sys بتحديث نظام المضيف وليس الإضافة.",
+              "recommended_action": "حدّث Windows stemcells المتأثرة إلى 2019.107 أو 2022.11 والإضافة المناسبة إلى 10.2.23 أو 10.4.12 أو 11.0.6. للصور المخصصة ثبّت تحديثات Windows و.NET الصادرة في 8 و10 ديسمبر وأعد بناء الصور وارفعها وطبقها على البيئات؛ وأعد بناء الحاويات باستخدام صورة مصححة. تحقق من تحديث المضيف والحاوية بشكل مستقل. قيّد الوصول من الشبكات غير الموثوقة حتى الإصلاح؛ ضوابط الشبكة لا تغني عن تحديث IIS. راجع البيئات المكشوفة سابقاً بحثاً عن الاختراق وغيّر الأسرار المحتمل تعرضها عند الاقتضاء.",
+              "relevant_audience": "مسؤولو VMware Tanzu الذين يديرون أحمال Windows وفرق الأمن والبنية التحتية",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nالإفصاح الأصلي: 2026-12-15. لا يزال مهماً للأنظمة غير المحدثة أو المعرضة سابقاً؛ لم يثبت الرصد المبكر.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* VMware Tanzu Windows stemcells and Elastic Application Runtime Windows add-on\n*الخطورة:* حرجة\n*CVE:* CVE-2026-142748, CVE-2026-145705, CVE-2026-105519\n*CVSS:* 9.8 (v3.1, highest)\n*النطاق المتأثر:* Windows Server 2019 و2022 stemcells وإضافة Tanzu Elastic Application Runtime Windows بحسب المكونات المكشوفة\n\n📅 *التسلسل الزمني*\n8 ديسمبر: تحديثات Microsoft Windows و.NET.\n10 ديسمبر: تحديث IIS المنفصل ونشرة Tanzu الأولى.\n15 ديسمبر: نشرة Broadcom المحدثة المتضمنة 11.0.6.\nتوثيق التقرير: 2026-12-25T04:58:57.295Z\n\n🎯 *الجمهور المعني:* مسؤولو VMware Tanzu الذين يديرون أحمال Windows وفرق الأمن والبنية التحتية\n\n📝 *الملخص*\nتحدد نشرة Broadcom رقم TNZ-2026-1246 المحدثة في 15 ديسمبر نطاق التأثر بثلاث ثغرات في Windows: CVE-2026-142748 في .NET Framework بتقييم 9.8 حرجة، وCVE-2026-145705 في HTTP.sys بتقييم 7.5 عالية، وCVE-2026-105519 في IIS بتقييم 8.1 عالية. جميعها مدرجة حالياً في سجل CISA KEV. الثغرات في Windows وليست في برنامج Tanzu نفسه. يعتمد التأثر على إمكانية الوصول إلى التطبيقات المصابة وإعداداتها. لا تتأثر حزمة .NET Core Buildpack ولم يثبت استغلال في بيئة Tanzu تحديداً. تصلح stemcells للإصدار Windows 2019.107 و2022.11 الثغرات الثلاث؛ ولا تتضمن 2019.106 و2022.10 إصلاح IIS المنفصل الصادر في 10 ديسمبر. إصدارات إضافة Elastic Application Runtime Windows المصححة 10.2.23 و10.4.12 و11.0.6؛ ويُصلح HTTP.sys بتحديث نظام المضيف وليس الإضافة.\n\n✅ *الإجراء المطلوب*\nحدّث Windows stemcells المتأثرة إلى 2019.107 أو 2022.11 والإضافة المناسبة إلى 10.2.23 أو 10.4.12 أو 11.0.6. للصور المخصصة ثبّت تحديثات Windows و.NET الصادرة في 8 و10 ديسمبر وأعد بناء الصور وارفعها وطبقها على البيئات؛ وأعد بناء الحاويات باستخدام صورة مصححة. تحقق من تحديث المضيف والحاوية بشكل مستقل. قيّد الوصول من الشبكات غير الموثوقة حتى الإصلاح؛ ضوابط الشبكة لا تغني عن تحديث IIS. راجع البيئات المكشوفة سابقاً بحثاً عن الاختراق وغيّر الأسرار المحتمل تعرضها عند الاقتضاء.\n\n🔗 *المصادر*\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+                "website": "العنوان: Broadcom تنشر إصلاحات Tanzu على Windows لثلاث ثغرات مستغلة من Microsoft\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nCVE: CVE-2026-142748, CVE-2026-145705, CVE-2026-105519\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\n\nنظرة عامة: تحدد نشرة Broadcom رقم TNZ-2026-1246 المحدثة في 15 ديسمبر نطاق التأثر بثلاث ثغرات في Windows: CVE-2026-142748 في .NET Framework بتقييم 9.8 حرجة، وCVE-2026-145705 في HTTP.sys بتقييم 7.5 عالية، وCVE-2026-105519 في IIS بتقييم 8.1 عالية. جميعها مدرجة حالياً في سجل CISA KEV. الثغرات في Windows وليست في برنامج Tanzu نفسه. يعتمد التأثر على إمكانية الوصول إلى التطبيقات المصابة وإعداداتها. لا تتأثر حزمة .NET Core Buildpack ولم يثبت استغلال في بيئة Tanzu تحديداً. تصلح stemcells للإصدار Windows 2019.107 و2022.11 الثغرات الثلاث؛ ولا تتضمن 2019.106 و2022.10 إصلاح IIS المنفصل الصادر في 10 ديسمبر. إصدارات إضافة Elastic Application Runtime Windows المصححة 10.2.23 و10.4.12 و11.0.6؛ ويُصلح HTTP.sys بتحديث نظام المضيف وليس الإضافة.\n\nالنطاق المتأثر: Windows Server 2019 و2022 stemcells وإضافة Tanzu Elastic Application Runtime Windows بحسب المكونات المكشوفة\n\nالتسلسل الزمني:\n8 ديسمبر: تحديثات Microsoft Windows و.NET.\n10 ديسمبر: تحديث IIS المنفصل ونشرة Tanzu الأولى.\n15 ديسمبر: نشرة Broadcom المحدثة المتضمنة 11.0.6.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث Windows stemcells المتأثرة إلى 2019.107 أو 2022.11 والإضافة المناسبة إلى 10.2.23 أو 10.4.12 أو 11.0.6. للصور المخصصة ثبّت تحديثات Windows و.NET الصادرة في 8 و10 ديسمبر وأعد بناء الصور وارفعها وطبقها على البيئات؛ وأعد بناء الحاويات باستخدام صورة مصححة. تحقق من تحديث المضيف والحاوية بشكل مستقل. قيّد الوصول من الشبكات غير الموثوقة حتى الإصلاح؛ ضوابط الشبكة لا تغني عن تحديث IIS. راجع البيئات المكشوفة سابقاً بحثاً عن الاختراق وغيّر الأسرار المحتمل تعرضها عند الاقتضاء.\n\nالمراجع:\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976"
+            ],
+            "checked_at": "2026-12-25T05:56:03.848Z",
+            "reason": "Affected scope established; deliberate sector targeting not established."
+          },
+          "cvss": 9.8,
+          "post_patch": {
+            "status": "conditional",
+            "en": "For custom Windows stemcells, rebuild from patched image, upload and apply to deployment. Rebuild Windows containers from patched base. Verify applied versions.",
+            "ar": "للصور المخصصة أعد بناء الصورة المصححة وارفعها وطبقها على البيئة. أعد بناء حاويات Windows من صورة مصححة وتحقق من الإصدارات المطبقة.",
+            "source": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976"
+          },
+          "assessment": {
+            "vendor": "Broadcom",
+            "product": "VMware Tanzu Windows stemcells and Elastic Application Runtime Windows add-on",
+            "exploitability_status": "confirmed_in_the_wild",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "notes": "Underlying Windows CVEs in KEV; no Tanzu-specific exploitation verified.",
+              "reviewed_at": "2026-12-25T05:56:03.848Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976"
+              ],
+              "notes": "Vendor describes reachable Windows applications and limiting untrusted network access; actual exposure depends on deployment.",
+              "reviewed_at": "2026-12-25T05:56:03.848Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-142748",
+                "product": "Tanzu Windows stemcells and Windows add-on",
+                "cvss": 9.8,
+                "cvss_version": "3.1",
+                "source": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+                "affected_versions": "Windows stemcells before 2019.106/2022.10, Windows add-on before 10.2.23/10.4.12/11.0.6",
+                "fixed_versions": [
+                  "2019.107",
+                  "2022.11",
+                  "10.2.23",
+                  "10.4.12",
+                  "11.0.6"
+                ]
+              },
+              {
+                "cve": "CVE-2026-145705",
+                "product": "Tanzu Windows stemcells",
+                "cvss": 7.5,
+                "cvss_version": "3.1",
+                "source": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+                "affected_versions": "Windows stemcells before 2019.106/2022.10",
+                "fixed_versions": [
+                  "2019.107",
+                  "2022.11"
+                ]
+              },
+              {
+                "cve": "CVE-2026-105519",
+                "product": "Tanzu Windows stemcells and Windows add-on",
+                "cvss": 8.1,
+                "cvss_version": "3.1",
+                "source": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+                "affected_versions": "Windows stemcells before 2019.107/2022.11, add-on before 10.2.23/10.4.12/11.0.6",
+                "fixed_versions": [
+                  "2019.107",
+                  "2022.11",
+                  "10.2.23",
+                  "10.4.12",
+                  "11.0.6"
+                ]
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-145705",
+              "status": "listed",
+              "date_added": "2026-12-16",
+              "original_due_date": "2026-12-19",
+              "due_date": "2026-12-19",
+              "current_due_date": "2026-12-19",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-24T23:56:47.608Z"
+            },
+            {
+              "cve": "CVE-2026-105519",
+              "status": "listed",
+              "date_added": "2026-12-10",
+              "original_due_date": "2026-12-13",
+              "due_date": "2026-12-13",
+              "current_due_date": "2026-12-13",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-24T23:56:47.608Z"
+            },
+            {
+              "cve": "CVE-2026-142748",
+              "status": "listed",
+              "date_added": "2026-12-09",
+              "original_due_date": "2026-12-12",
+              "due_date": "2026-12-12",
+              "current_due_date": "2026-12-12",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Known",
+              "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-24T23:56:47.608Z"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "vendor": "Broadcom",
+        "product": "VMware Tanzu Windows stemcells and Elastic Application Runtime Windows add-on",
+        "exploitability_status": "confirmed_in_the_wild",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "notes": "Underlying Windows CVEs in KEV; no Tanzu-specific exploitation verified.",
+          "reviewed_at": "2026-12-25T05:56:03.848Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976"
+          ],
+          "notes": "Vendor describes reachable Windows applications and limiting untrusted network access; actual exposure depends on deployment.",
+          "reviewed_at": "2026-12-25T05:56:03.848Z"
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-142748",
+            "product": "Tanzu Windows stemcells and Windows add-on",
+            "cvss": 9.8,
+            "cvss_version": "3.1",
+            "source": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+            "affected_versions": "Windows stemcells before 2019.106/2022.10, Windows add-on before 10.2.23/10.4.12/11.0.6",
+            "fixed_versions": [
+              "2019.107",
+              "2022.11",
+              "10.2.23",
+              "10.4.12",
+              "11.0.6"
+            ]
+          },
+          {
+            "cve": "CVE-2026-145705",
+            "product": "Tanzu Windows stemcells",
+            "cvss": 7.5,
+            "cvss_version": "3.1",
+            "source": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+            "affected_versions": "Windows stemcells before 2019.106/2022.10",
+            "fixed_versions": [
+              "2019.107",
+              "2022.11"
+            ]
+          },
+          {
+            "cve": "CVE-2026-105519",
+            "product": "Tanzu Windows stemcells and Windows add-on",
+            "cvss": 8.1,
+            "cvss_version": "3.1",
+            "source": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39976",
+            "affected_versions": "Windows stemcells before 2019.107/2022.11, add-on before 10.2.23/10.4.12/11.0.6",
+            "fixed_versions": [
+              "2019.107",
+              "2022.11",
+              "10.2.23",
+              "10.4.12",
+              "11.0.6"
+            ]
+          }
+        ]
+      },
+      "cvss": 9.8,
+      "kev": [
+        {
+          "cve": "CVE-2026-145705",
+          "status": "listed",
+          "date_added": "2026-12-16",
+          "original_due_date": "2026-12-19",
+          "due_date": "2026-12-19",
+          "current_due_date": "2026-12-19",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-24T23:56:47.608Z"
+        },
+        {
+          "cve": "CVE-2026-105519",
+          "status": "listed",
+          "date_added": "2026-12-10",
+          "original_due_date": "2026-12-13",
+          "due_date": "2026-12-13",
+          "current_due_date": "2026-12-13",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Unknown",
+          "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-24T23:56:47.608Z"
+        },
+        {
+          "cve": "CVE-2026-142748",
+          "status": "listed",
+          "date_added": "2026-12-09",
+          "original_due_date": "2026-12-12",
+          "due_date": "2026-12-12",
+          "current_due_date": "2026-12-12",
+          "original_window_days": 3,
+          "current_window_days": 3,
+          "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+          "known_ransomware_campaign_use": "Known",
+          "source": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+          "verified_at": "2026-12-24T23:56:47.608Z"
+        }
+      ]
+    },
+    {
+      "id": "news-live-iverify-darksword-news-sites-2026-12-11",
+      "type": "news",
+      "title": "iVerify documents iPhone exploit delivery through global news sites including Khaleej Times and SABIS website",
+      "product": "iPhone / iPad users visiting compromised websites",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T04:58:57.295Z",
+      "updated_at": "2026-12-25T04:58:57.295Z",
+      "display_identity": {
+        "product": "iPhone / iPad users visiting compromised websites",
+        "affected_organizations": [
+          {
+            "name": "Khaleej Times",
+            "domain": "khaleejtimes.com"
+          },
+          {
+            "name": "SABIS",
+            "domain": "sabis.net"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-iverify-darksword-coruna-khaleej-times-sabis-2026-12-11",
+          "title": "iVerify documents iPhone exploit delivery through global news sites including Khaleej Times and SABIS website",
+          "type": "Cyber News – Exploitation Campaign",
+          "product": "iPhone / iPad users visiting compromised websites",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T04:58:57.295Z",
+          "source_date": "2026-12-11",
+          "cves": [],
+          "sources": [
+            "https://www.iverify.com/blog/ios-exploit-kits-global-news-sites",
+            "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html?hl=en_US"
+          ],
+          "summary": "iVerify's original 11 December report documents DarkSword and Coruna delivery through nine news sites in the UAE, Turkey, Argentina, Venezuela, Nigeria and Georgia, as well as the SABIS international school network homepage. It observed manipulated Khaleej Times CDN-served content from 28 November to 10 December and confirmed the injected content was removed on 10 December. Other sites served the kit on 2–7 December; one of the sites still served it as of 11 December. This does not establish continuing compromise today. The observed chains targeted iOS 18.7.2 or earlier and no payload was served to iOS 26 in that investigation. The researchers assessed moderate-confidence toolset overlap with the earlier Optimizely attack, not a confirmed identical operator. No victim count, successful infection of every visitor, or Bahrain-specific compromise is established. This is independently documented site delivery, beyond the later Kaspersky account-compromise report.",
+          "recommended_action": "Update iOS/iPadOS promptly to the latest supported security release. Organizations should review relevant historical mobile security and web telemetry, assess potentially affected older devices and protect accounts if compromise is suspected. Website operators should verify integrity of externally served content, audit CDN access and use appropriate script integrity and content security controls. Do not assume a visitor was infected or that a remediated site remains compromised.",
+          "relevant_audience": "iPhone and iPad users, mobile security administrators, affected media and education website operators",
+          "display_identity": {
+            "product": "iPhone / iPad users visiting compromised websites",
+            "affected_organizations": [
+              {
+                "name": "Khaleej Times",
+                "domain": "khaleejtimes.com"
+              },
+              {
+                "name": "SABIS",
+                "domain": "sabis.net"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Nine news sites in six countries and SABIS homepage; older iOS releases"
+          ],
+          "timeline": [
+            "28 November–10 December: altered Khaleej Times content observed.",
+            "10 December: remediation confirmed by researchers for that site.",
+            "11 December: research published; one other site still affected then."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-11. Remains relevant for unpatched or previously exposed systems; earlier discovery not established.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Exploitation Campaign\n\n*Product:* iPhone / iPad users visiting compromised websites\n*Severity:* Not rated\n*Affected scope:* Nine news sites in six countries and SABIS homepage; older iOS releases\n\n📅 *Timeline*\n28 November–10 December: altered Khaleej Times content observed.\n10 December: remediation confirmed by researchers for that site.\n11 December: research published; one other site still affected then.\nReport recorded: 2026-12-25T04:58:57.295Z\n\n🎯 *Relevant audience:* iPhone and iPad users, mobile security administrators, affected media and education website operators\n\n📝 *Summary*\niVerify's original 11 December report documents DarkSword and Coruna delivery through nine news sites in the UAE, Turkey, Argentina, Venezuela, Nigeria and Georgia, as well as the SABIS international school network homepage. It observed manipulated Khaleej Times CDN-served content from 28 November to 10 December and confirmed the injected content was removed on 10 December. Other sites served the kit on 2–7 December; one of the sites still served it as of 11 December. This does not establish continuing compromise today. The observed chains targeted iOS 18.7.2 or earlier and no payload was served to iOS 26 in that investigation. The researchers assessed moderate-confidence toolset overlap with the earlier Optimizely attack, not a confirmed identical operator. No victim count, successful infection of every visitor, or Bahrain-specific compromise is established. This is independently documented site delivery, beyond the later Kaspersky account-compromise report.\n\n✅ *Required action*\nUpdate iOS/iPadOS promptly to the latest supported security release. Organizations should review relevant historical mobile security and web telemetry, assess potentially affected older devices and protect accounts if compromise is suspected. Website operators should verify integrity of externally served content, audit CDN access and use appropriate script integrity and content security controls. Do not assume a visitor was infected or that a remediated site remains compromised.\n\n🔗 *Sources*\nhttps://www.iverify.com/blog/ios-exploit-kits-global-news-sites\nhttps://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html?hl=en_US",
+            "website": "Title: iVerify documents iPhone exploit delivery through global news sites including Khaleej Times and SABIS website\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Exploitation Campaign\nTLP: CLEAR\n\nOverview: iVerify's original 11 December report documents DarkSword and Coruna delivery through nine news sites in the UAE, Turkey, Argentina, Venezuela, Nigeria and Georgia, as well as the SABIS international school network homepage. It observed manipulated Khaleej Times CDN-served content from 28 November to 10 December and confirmed the injected content was removed on 10 December. Other sites served the kit on 2–7 December; one of the sites still served it as of 11 December. This does not establish continuing compromise today. The observed chains targeted iOS 18.7.2 or earlier and no payload was served to iOS 26 in that investigation. The researchers assessed moderate-confidence toolset overlap with the earlier Optimizely attack, not a confirmed identical operator. No victim count, successful infection of every visitor, or Bahrain-specific compromise is established. This is independently documented site delivery, beyond the later Kaspersky account-compromise report.\n\nAffected Technologies: Nine news sites in six countries and SABIS homepage; older iOS releases\n\nTimeline:\n28 November–10 December: altered Khaleej Times content observed.\n10 December: remediation confirmed by researchers for that site.\n11 December: research published; one other site still affected then.\n\nMitigation and Immediate Actions:\nUpdate iOS/iPadOS promptly to the latest supported security release. Organizations should review relevant historical mobile security and web telemetry, assess potentially affected older devices and protect accounts if compromise is suspected. Website operators should verify integrity of externally served content, audit CDN access and use appropriate script integrity and content security controls. Do not assume a visitor was infected or that a remediated site remains compromised.\n\nReferences:\nhttps://www.iverify.com/blog/ios-exploit-kits-global-news-sites\nhttps://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html?hl=en_US"
+          },
+          "translations": {
+            "ar": {
+              "title": "iVerify توثق توزيع استغلال iPhone عبر مواقع إخبارية عالمية بينها Khaleej Times وموقع SABIS",
+              "type": "خبر سيبراني – حملة استغلال",
+              "product": "iPhone / iPad users visiting compromised websites",
+              "summary": "توثق أبحاث iVerify الأصلية المنشورة في 11 ديسمبر توزيع DarkSword وCoruna عبر تسعة مواقع إخبارية في الإمارات وتركيا والأرجنتين وفنزويلا ونيجيريا وجورجيا، إضافة إلى الصفحة الرئيسية لشبكة مدارس SABIS الدولية. رصدت محتوى معدلاً لدى Khaleej Times عبر شبكة CDN من 28 نوفمبر إلى 10 ديسمبر وأكدت إزالة المحتوى المحقون في 10 ديسمبر. رصدت مواقع أخرى تقدم الاستغلال بين 2 و7 ديسمبر، وظل أحدها متأثراً في 11 ديسمبر. لا يثبت ذلك استمرار الاختراق اليوم. استهدفت السلاسل المرصودة إصدارات iOS حتى 18.7.2 ولم يُرسل المحتوى الضار إلى iOS 26 في التحقيق. قدّر الباحثون بدرجة ثقة متوسطة تشابه الأدوات مع هجوم Optimizely السابق، دون إثبات وحدة الجهة المهاجمة. لم يتحدد عدد الضحايا أو إصابة كل زائر أو اختراق في البحرين تحديداً. توثق هذه الدراسة مسار توزيع عبر المواقع بشكل مستقل عن تقرير Kaspersky اللاحق حول اختراق الحسابات.",
+              "recommended_action": "حدّث iOS وiPadOS فوراً لأحدث إصدار أمني مدعوم. على الجهات مراجعة السجلات التاريخية ذات الصلة وأمن الأجهزة المحمولة وتقييم الأجهزة القديمة المحتمل تأثرها وتأمين الحسابات عند الاشتباه بالاختراق. على مشغلي المواقع التأكد من سلامة المحتوى الخارجي ومراجعة صلاحيات CDN واستخدام ضوابط سلامة النصوص وسياسة أمن المحتوى المناسبة. لا تفترض إصابة كل زائر أو استمرار اختراق موقع تمت معالجته.",
+              "relevant_audience": "مستخدمو iPhone وiPad ومسؤولو أمن الأجهزة المحمولة ومشغلو المواقع الإعلامية والتعليمية المتأثرة",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nالإفصاح الأصلي: 2026-12-11. لا يزال مهماً للأنظمة غير المحدثة أو المعرضة سابقاً؛ لم يثبت الرصد المبكر.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حملة استغلال\n\n*المنتج:* iPhone / iPad users visiting compromised websites\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* تسعة مواقع إخبارية في ست دول وصفحة SABIS الرئيسية وإصدارات iOS القديمة\n\n📅 *التسلسل الزمني*\n28 نوفمبر–10 ديسمبر: رصد محتوى Khaleej Times المعدّل.\n10 ديسمبر: أكد الباحثون معالجة ذلك الموقع.\n11 ديسمبر: نشر البحث؛ كان موقع آخر لا يزال متأثراً وقتها.\nتوثيق التقرير: 2026-12-25T04:58:57.295Z\n\n🎯 *الجمهور المعني:* مستخدمو iPhone وiPad ومسؤولو أمن الأجهزة المحمولة ومشغلو المواقع الإعلامية والتعليمية المتأثرة\n\n📝 *الملخص*\nتوثق أبحاث iVerify الأصلية المنشورة في 11 ديسمبر توزيع DarkSword وCoruna عبر تسعة مواقع إخبارية في الإمارات وتركيا والأرجنتين وفنزويلا ونيجيريا وجورجيا، إضافة إلى الصفحة الرئيسية لشبكة مدارس SABIS الدولية. رصدت محتوى معدلاً لدى Khaleej Times عبر شبكة CDN من 28 نوفمبر إلى 10 ديسمبر وأكدت إزالة المحتوى المحقون في 10 ديسمبر. رصدت مواقع أخرى تقدم الاستغلال بين 2 و7 ديسمبر، وظل أحدها متأثراً في 11 ديسمبر. لا يثبت ذلك استمرار الاختراق اليوم. استهدفت السلاسل المرصودة إصدارات iOS حتى 18.7.2 ولم يُرسل المحتوى الضار إلى iOS 26 في التحقيق. قدّر الباحثون بدرجة ثقة متوسطة تشابه الأدوات مع هجوم Optimizely السابق، دون إثبات وحدة الجهة المهاجمة. لم يتحدد عدد الضحايا أو إصابة كل زائر أو اختراق في البحرين تحديداً. توثق هذه الدراسة مسار توزيع عبر المواقع بشكل مستقل عن تقرير Kaspersky اللاحق حول اختراق الحسابات.\n\n✅ *الإجراء المطلوب*\nحدّث iOS وiPadOS فوراً لأحدث إصدار أمني مدعوم. على الجهات مراجعة السجلات التاريخية ذات الصلة وأمن الأجهزة المحمولة وتقييم الأجهزة القديمة المحتمل تأثرها وتأمين الحسابات عند الاشتباه بالاختراق. على مشغلي المواقع التأكد من سلامة المحتوى الخارجي ومراجعة صلاحيات CDN واستخدام ضوابط سلامة النصوص وسياسة أمن المحتوى المناسبة. لا تفترض إصابة كل زائر أو استمرار اختراق موقع تمت معالجته.\n\n🔗 *المصادر*\nhttps://www.iverify.com/blog/ios-exploit-kits-global-news-sites\nhttps://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html?hl=en_US",
+                "website": "العنوان: iVerify توثق توزيع استغلال iPhone عبر مواقع إخبارية عالمية بينها Khaleej Times وموقع SABIS\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حملة استغلال\nTLP: CLEAR\n\nنظرة عامة: توثق أبحاث iVerify الأصلية المنشورة في 11 ديسمبر توزيع DarkSword وCoruna عبر تسعة مواقع إخبارية في الإمارات وتركيا والأرجنتين وفنزويلا ونيجيريا وجورجيا، إضافة إلى الصفحة الرئيسية لشبكة مدارس SABIS الدولية. رصدت محتوى معدلاً لدى Khaleej Times عبر شبكة CDN من 28 نوفمبر إلى 10 ديسمبر وأكدت إزالة المحتوى المحقون في 10 ديسمبر. رصدت مواقع أخرى تقدم الاستغلال بين 2 و7 ديسمبر، وظل أحدها متأثراً في 11 ديسمبر. لا يثبت ذلك استمرار الاختراق اليوم. استهدفت السلاسل المرصودة إصدارات iOS حتى 18.7.2 ولم يُرسل المحتوى الضار إلى iOS 26 في التحقيق. قدّر الباحثون بدرجة ثقة متوسطة تشابه الأدوات مع هجوم Optimizely السابق، دون إثبات وحدة الجهة المهاجمة. لم يتحدد عدد الضحايا أو إصابة كل زائر أو اختراق في البحرين تحديداً. توثق هذه الدراسة مسار توزيع عبر المواقع بشكل مستقل عن تقرير Kaspersky اللاحق حول اختراق الحسابات.\n\nالنطاق المتأثر: تسعة مواقع إخبارية في ست دول وصفحة SABIS الرئيسية وإصدارات iOS القديمة\n\nالتسلسل الزمني:\n28 نوفمبر–10 ديسمبر: رصد محتوى Khaleej Times المعدّل.\n10 ديسمبر: أكد الباحثون معالجة ذلك الموقع.\n11 ديسمبر: نشر البحث؛ كان موقع آخر لا يزال متأثراً وقتها.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث iOS وiPadOS فوراً لأحدث إصدار أمني مدعوم. على الجهات مراجعة السجلات التاريخية ذات الصلة وأمن الأجهزة المحمولة وتقييم الأجهزة القديمة المحتمل تأثرها وتأمين الحسابات عند الاشتباه بالاختراق. على مشغلي المواقع التأكد من سلامة المحتوى الخارجي ومراجعة صلاحيات CDN واستخدام ضوابط سلامة النصوص وسياسة أمن المحتوى المناسبة. لا تفترض إصابة كل زائر أو استمرار اختراق موقع تمت معالجته.\n\nالمراجع:\nhttps://www.iverify.com/blog/ios-exploit-kits-global-news-sites\nhttps://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html?hl=en_US"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.iverify.com/blog/ios-exploit-kits-global-news-sites",
+              "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html?hl=en_US"
+            ],
+            "checked_at": "2026-12-25T05:56:03.848Z",
+            "reason": "Affected scope established; deliberate sector targeting not established."
           }
         }
       ]
