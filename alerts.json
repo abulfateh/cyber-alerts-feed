@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-25T00:56:38.590Z",
+    "last_included_at": "2026-12-25T01:56:43.542Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2048,
+    "records": 2052,
     "vulnerability": 543,
-    "news": 1505,
+    "news": 1509,
     "updates": 2116
   },
   "items": [
@@ -102372,14 +102372,18 @@
     {
       "id": "news-live-matchworks-data-breach-2026-12-24",
       "type": "news",
-      "title": "MatchWorks client notice indicates medical and allowance data among compromised information",
+      "title": "MatchWorks says 25,000 affected clients have been informed",
       "product": "MatchWorks employment services",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-24T04:56:21.468Z",
-      "updated_at": "2026-12-25T00:56:38.590Z",
+      "updated_at": "2026-12-25T01:56:43.542Z",
       "display_identity": {
         "product": "MatchWorks employment services",
+        "company": {
+          "name": "MatchWorks",
+          "domain": "matchworks.com.au"
+        },
         "affected_organizations": [
           {
             "name": "MatchWorks",
@@ -102510,6 +102514,71 @@
             ],
             "checked_at": "2026-12-25T00:56:38.590Z",
             "reason": "Evidence establishes affected organizations or services, not deliberate industry targeting."
+          }
+        },
+        {
+          "id": "evt-live-matchworks-25000-client-notifications-2026-12-24",
+          "title": "MatchWorks says 25,000 affected clients have been informed",
+          "type": "Cyber News – Data Breach or Exposure",
+          "product": "MatchWorks employment services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T01:56:43.542Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.matchworks.com.au/news/data-breach-december-2026/",
+            "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+          ],
+          "summary": "ABC News attributed to MatchWorks that it had informed approximately 25,000 affected clients following its data breach; the type of information accessed varied by client. Some notices indicate sensitive disability or Centrelink-related information may have been accessed. The company confirms unauthorized file access and is assessing affected information. Services Australia is coordinating with the responsible agency and additional protections are being considered. The 25,000 figure describes notified affected clients, not the number of files or the number with each sensitive data category.",
+          "recommended_action": "Check individual notifications for the actual categories involved, verify communications via official channels, and follow advice from MatchWorks and Services Australia regarding protection of affected identity or account information.",
+          "relevant_audience": "MatchWorks clients and relevant services administrators",
+          "display_identity": {
+            "product": "MatchWorks employment services",
+            "company": {
+              "name": "MatchWorks",
+              "domain": "matchworks.com.au"
+            },
+            "affected_organizations": [
+              {
+                "name": "MatchWorks",
+                "domain": "matchworks.com.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Client records in employment services"
+          ],
+          "timeline": [
+            "23–24 December: breach notices and client scope reported."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach or Exposure\n\n*Affected organization:* MatchWorks\n*Severity:* Not rated\n*Affected scope:* Client records in employment services\n\n📅 *Timeline*\n23–24 December: breach notices and client scope reported.\nReport recorded: 2026-12-25T01:56:43.542Z\n\n🎯 *Relevant audience:* MatchWorks clients and relevant services administrators\n\n📝 *Summary*\nABC News attributed to MatchWorks that it had informed approximately 25,000 affected clients following its data breach; the type of information accessed varied by client. Some notices indicate sensitive disability or Centrelink-related information may have been accessed. The company confirms unauthorized file access and is assessing affected information. Services Australia is coordinating with the responsible agency and additional protections are being considered. The 25,000 figure describes notified affected clients, not the number of files or the number with each sensitive data category.\n\n✅ *Required action*\nCheck individual notifications for the actual categories involved, verify communications via official channels, and follow advice from MatchWorks and Services Australia regarding protection of affected identity or account information.\n\n🔗 *Sources*\nhttps://www.matchworks.com.au/news/data-breach-december-2026/\nhttps://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870",
+            "website": "Title: MatchWorks says 25,000 affected clients have been informed\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\n\nOverview: ABC News attributed to MatchWorks that it had informed approximately 25,000 affected clients following its data breach; the type of information accessed varied by client. Some notices indicate sensitive disability or Centrelink-related information may have been accessed. The company confirms unauthorized file access and is assessing affected information. Services Australia is coordinating with the responsible agency and additional protections are being considered. The 25,000 figure describes notified affected clients, not the number of files or the number with each sensitive data category.\n\nAffected Technologies: Client records in employment services\n\nTimeline:\n23–24 December: breach notices and client scope reported.\n\nMitigation and Immediate Actions:\nCheck individual notifications for the actual categories involved, verify communications via official channels, and follow advice from MatchWorks and Services Australia regarding protection of affected identity or account information.\n\nReferences:\nhttps://www.matchworks.com.au/news/data-breach-december-2026/\nhttps://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+          },
+          "translations": {
+            "ar": {
+              "title": "MatchWorks تفيد بإبلاغ 25 ألف عميل متأثر",
+              "type": "خبر سيبراني – تسرب أو تعرض بيانات",
+              "product": "MatchWorks employment services",
+              "summary": "نقلت ABC News عن MatchWorks أنها أبلغت نحو 25 ألف عميل متأثر بعد حادث تسرب البيانات، وأن نوع المعلومات التي تم الوصول إليها يختلف حسب العميل. تشير بعض الإخطارات إلى احتمال الوصول إلى معلومات حساسة عن الإعاقة أو Centrelink. تؤكد الشركة الوصول غير المصرح به إلى ملفات وتقيّم المعلومات المتأثرة. تنسق Services Australia مع الجهة المسؤولة وتدرس إجراءات حماية إضافية. يشير رقم 25 ألفاً إلى العملاء المتأثرين الذين تم إبلاغهم، وليس عدد الملفات أو عدد المتأثرين بكل فئة بيانات حساسة.",
+              "recommended_action": "راجع الإخطارات الفردية لمعرفة فئات المعلومات المتأثرة فعلياً وتحقق من المراسلات عبر القنوات الرسمية واتبع إرشادات MatchWorks وServices Australia لحماية معلومات الهوية أو الحسابات المتأثرة.",
+              "relevant_audience": "عملاء MatchWorks ومسؤولو الخدمات المعنية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب أو تعرض بيانات\n\n*الجهة المتأثرة:* MatchWorks\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* سجلات عملاء خدمات التوظيف\n\n📅 *التسلسل الزمني*\n23–24 ديسمبر: الإخطارات والإبلاغ عن نطاق العملاء.\nتوثيق التقرير: 2026-12-25T01:56:43.542Z\n\n🎯 *الجمهور المعني:* عملاء MatchWorks ومسؤولو الخدمات المعنية\n\n📝 *الملخص*\nنقلت ABC News عن MatchWorks أنها أبلغت نحو 25 ألف عميل متأثر بعد حادث تسرب البيانات، وأن نوع المعلومات التي تم الوصول إليها يختلف حسب العميل. تشير بعض الإخطارات إلى احتمال الوصول إلى معلومات حساسة عن الإعاقة أو Centrelink. تؤكد الشركة الوصول غير المصرح به إلى ملفات وتقيّم المعلومات المتأثرة. تنسق Services Australia مع الجهة المسؤولة وتدرس إجراءات حماية إضافية. يشير رقم 25 ألفاً إلى العملاء المتأثرين الذين تم إبلاغهم، وليس عدد الملفات أو عدد المتأثرين بكل فئة بيانات حساسة.\n\n✅ *الإجراء المطلوب*\nراجع الإخطارات الفردية لمعرفة فئات المعلومات المتأثرة فعلياً وتحقق من المراسلات عبر القنوات الرسمية واتبع إرشادات MatchWorks وServices Australia لحماية معلومات الهوية أو الحسابات المتأثرة.\n\n🔗 *المصادر*\nhttps://www.matchworks.com.au/news/data-breach-december-2026/\nhttps://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870",
+                "website": "العنوان: MatchWorks تفيد بإبلاغ 25 ألف عميل متأثر\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب أو تعرض بيانات\nTLP: CLEAR\n\nنظرة عامة: نقلت ABC News عن MatchWorks أنها أبلغت نحو 25 ألف عميل متأثر بعد حادث تسرب البيانات، وأن نوع المعلومات التي تم الوصول إليها يختلف حسب العميل. تشير بعض الإخطارات إلى احتمال الوصول إلى معلومات حساسة عن الإعاقة أو Centrelink. تؤكد الشركة الوصول غير المصرح به إلى ملفات وتقيّم المعلومات المتأثرة. تنسق Services Australia مع الجهة المسؤولة وتدرس إجراءات حماية إضافية. يشير رقم 25 ألفاً إلى العملاء المتأثرين الذين تم إبلاغهم، وليس عدد الملفات أو عدد المتأثرين بكل فئة بيانات حساسة.\n\nالنطاق المتأثر: سجلات عملاء خدمات التوظيف\n\nالتسلسل الزمني:\n23–24 ديسمبر: الإخطارات والإبلاغ عن نطاق العملاء.\n\nإجراءات التخفيف والإجراءات الفورية:\nراجع الإخطارات الفردية لمعرفة فئات المعلومات المتأثرة فعلياً وتحقق من المراسلات عبر القنوات الرسمية واتبع إرشادات MatchWorks وServices Australia لحماية معلومات الهوية أو الحسابات المتأثرة.\n\nالمراجع:\nhttps://www.matchworks.com.au/news/data-breach-december-2026/\nhttps://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.matchworks.com.au/news/data-breach-december-2026/",
+              "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"
+            ],
+            "checked_at": "2026-12-25T01:56:43.542Z",
+            "reason": "Evidence establishes affected organizations and services, not deliberate industry targeting."
           }
         }
       ]
@@ -107171,6 +107240,377 @@
             ],
             "checked_at": "2026-12-25T00:56:38.590Z",
             "reason": "Evidence establishes affected organizations or services, not deliberate industry targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-fujita-health-university-redcap-2026-12-24",
+      "type": "news",
+      "title": "Fujita Health University confirms data leakage affecting about 43,000 people",
+      "product": "University information systems / REDCap",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T01:00:08.983Z",
+      "updated_at": "2026-12-25T01:00:08.983Z",
+      "display_identity": {
+        "product": "University information systems / REDCap",
+        "company": {
+          "name": "Fujita Health University",
+          "domain": "fujita-hu.ac.jp"
+        },
+        "affected_organizations": [
+          {
+            "name": "Fujita Health University",
+            "domain": "fujita-hu.ac.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-fujita-health-university-redcap-43000-2026-12-24",
+          "title": "Fujita Health University confirms data leakage affecting about 43,000 people",
+          "type": "Cyber News – Data Breach or Exposure",
+          "product": "University information systems / REDCap",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T01:00:08.983Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html",
+            "https://www.fujita-hu.ac.jp/newslist/all2026.html"
+          ],
+          "summary": "Fujita Health University disclosed on 24 December that unauthorized access on 13 December affected seven information systems; unauthorized operations in REDCap were discovered on 14 December. The university reports data leakage affecting approximately 43,000 people (about 13,000 patients and 30,000 staff/faculty) and possible exposure of another approximately 20,000 students and family members. Data categories vary by person and include research-related identity details, contact details, authentication information, family identity-document images, student records and registered bank information. Affected systems were stopped or disconnected; relevant authorities were notified. The relationship to the separate 17 December disclosure remains under investigation.",
+          "recommended_action": "Follow individual university notifications, change reused passwords, monitor financial accounts where applicable, and verify unexpected communications through known university channels. Administrators should investigate scope and secure affected access before restoration.",
+          "relevant_audience": "University patients, students, faculty, staff and families",
+          "display_identity": {
+            "product": "University information systems / REDCap",
+            "company": {
+              "name": "Fujita Health University",
+              "domain": "fujita-hu.ac.jp"
+            },
+            "affected_organizations": [
+              {
+                "name": "Fujita Health University",
+                "domain": "fujita-hu.ac.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Seven university systems, including REDCap research-data management"
+          ],
+          "timeline": [
+            "13 December: unauthorized access.",
+            "14 December: REDCap activity detected.",
+            "24 December: disclosure."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach or Exposure\n\n*Affected organization:* Fujita Health University\n*Severity:* Not rated\n*Affected scope:* Seven university systems, including REDCap research-data management\n\n📅 *Timeline*\n13 December: unauthorized access.\n14 December: REDCap activity detected.\n24 December: disclosure.\nReport recorded: 2026-12-25T01:00:08.983Z\n\n🎯 *Relevant audience:* University patients, students, faculty, staff and families\n\n📝 *Summary*\nFujita Health University disclosed on 24 December that unauthorized access on 13 December affected seven information systems; unauthorized operations in REDCap were discovered on 14 December. The university reports data leakage affecting approximately 43,000 people (about 13,000 patients and 30,000 staff/faculty) and possible exposure of another approximately 20,000 students and family members. Data categories vary by person and include research-related identity details, contact details, authentication information, family identity-document images, student records and registered bank information. Affected systems were stopped or disconnected; relevant authorities were notified. The relationship to the separate 17 December disclosure remains under investigation.\n\n✅ *Required action*\nFollow individual university notifications, change reused passwords, monitor financial accounts where applicable, and verify unexpected communications through known university channels. Administrators should investigate scope and secure affected access before restoration.\n\n🔗 *Sources*\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html\nhttps://www.fujita-hu.ac.jp/newslist/all2026.html",
+            "website": "Title: Fujita Health University confirms data leakage affecting about 43,000 people\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\n\nOverview: Fujita Health University disclosed on 24 December that unauthorized access on 13 December affected seven information systems; unauthorized operations in REDCap were discovered on 14 December. The university reports data leakage affecting approximately 43,000 people (about 13,000 patients and 30,000 staff/faculty) and possible exposure of another approximately 20,000 students and family members. Data categories vary by person and include research-related identity details, contact details, authentication information, family identity-document images, student records and registered bank information. Affected systems were stopped or disconnected; relevant authorities were notified. The relationship to the separate 17 December disclosure remains under investigation.\n\nAffected Technologies: Seven university systems, including REDCap research-data management\n\nTimeline:\n13 December: unauthorized access.\n14 December: REDCap activity detected.\n24 December: disclosure.\n\nMitigation and Immediate Actions:\nFollow individual university notifications, change reused passwords, monitor financial accounts where applicable, and verify unexpected communications through known university channels. Administrators should investigate scope and secure affected access before restoration.\n\nReferences:\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html\nhttps://www.fujita-hu.ac.jp/newslist/all2026.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "جامعة فوجيتا الصحية تؤكد تسرب بيانات نحو 43 ألف شخص",
+              "type": "خبر سيبراني – تسرب أو تعرض بيانات",
+              "product": "University information systems / REDCap",
+              "summary": "أعلنت جامعة فوجيتا الصحية في 24 ديسمبر أن وصولاً غير مصرح به في 13 ديسمبر أثر على سبعة أنظمة، واكتُشفت عمليات غير مصرح بها في REDCap في 14 ديسمبر. أفادت الجامعة بتسرب بيانات نحو 43 ألف شخص (13 ألف مريض و30 ألف موظف وأكاديمي تقريباً)، واحتمال تعرض بيانات نحو 20 ألف طالب وفرد من أسرهم. تختلف البيانات حسب الشخص وتشمل معلومات الهوية المرتبطة بالأبحاث والاتصال والمصادقة وصور وثائق هوية أفراد الأسر والسجلات الطلابية والبيانات البنكية المسجلة. أوقفت الجامعة الأنظمة المتأثرة أو عزلتها وأبلغت الجهات المعنية. لا تزال العلاقة بالإفصاح المنفصل في 17 ديسمبر قيد التحقيق.",
+              "recommended_action": "تابع الإخطارات الفردية من الجامعة وغيّر كلمات المرور المعاد استخدامها وراقب الحسابات المالية عند الاقتضاء وتحقق من الرسائل المفاجئة عبر قنوات الجامعة المعروفة. على المسؤولين التحقيق في النطاق وتأمين الوصول المتأثر قبل الاستعادة.",
+              "relevant_audience": "المرضى والطلاب والهيئة الأكاديمية والموظفون وأسر الطلاب",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب أو تعرض بيانات\n\n*الجهة المتأثرة:* Fujita Health University\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* سبعة أنظمة جامعية بينها نظام REDCap لإدارة بيانات الأبحاث\n\n📅 *التسلسل الزمني*\n13 ديسمبر: وصول غير مصرح به.\n14 ديسمبر: اكتشاف نشاط في REDCap.\n24 ديسمبر: الإفصاح.\nتوثيق التقرير: 2026-12-25T01:00:08.983Z\n\n🎯 *الجمهور المعني:* المرضى والطلاب والهيئة الأكاديمية والموظفون وأسر الطلاب\n\n📝 *الملخص*\nأعلنت جامعة فوجيتا الصحية في 24 ديسمبر أن وصولاً غير مصرح به في 13 ديسمبر أثر على سبعة أنظمة، واكتُشفت عمليات غير مصرح بها في REDCap في 14 ديسمبر. أفادت الجامعة بتسرب بيانات نحو 43 ألف شخص (13 ألف مريض و30 ألف موظف وأكاديمي تقريباً)، واحتمال تعرض بيانات نحو 20 ألف طالب وفرد من أسرهم. تختلف البيانات حسب الشخص وتشمل معلومات الهوية المرتبطة بالأبحاث والاتصال والمصادقة وصور وثائق هوية أفراد الأسر والسجلات الطلابية والبيانات البنكية المسجلة. أوقفت الجامعة الأنظمة المتأثرة أو عزلتها وأبلغت الجهات المعنية. لا تزال العلاقة بالإفصاح المنفصل في 17 ديسمبر قيد التحقيق.\n\n✅ *الإجراء المطلوب*\nتابع الإخطارات الفردية من الجامعة وغيّر كلمات المرور المعاد استخدامها وراقب الحسابات المالية عند الاقتضاء وتحقق من الرسائل المفاجئة عبر قنوات الجامعة المعروفة. على المسؤولين التحقيق في النطاق وتأمين الوصول المتأثر قبل الاستعادة.\n\n🔗 *المصادر*\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html\nhttps://www.fujita-hu.ac.jp/newslist/all2026.html",
+                "website": "العنوان: جامعة فوجيتا الصحية تؤكد تسرب بيانات نحو 43 ألف شخص\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب أو تعرض بيانات\nTLP: CLEAR\n\nنظرة عامة: أعلنت جامعة فوجيتا الصحية في 24 ديسمبر أن وصولاً غير مصرح به في 13 ديسمبر أثر على سبعة أنظمة، واكتُشفت عمليات غير مصرح بها في REDCap في 14 ديسمبر. أفادت الجامعة بتسرب بيانات نحو 43 ألف شخص (13 ألف مريض و30 ألف موظف وأكاديمي تقريباً)، واحتمال تعرض بيانات نحو 20 ألف طالب وفرد من أسرهم. تختلف البيانات حسب الشخص وتشمل معلومات الهوية المرتبطة بالأبحاث والاتصال والمصادقة وصور وثائق هوية أفراد الأسر والسجلات الطلابية والبيانات البنكية المسجلة. أوقفت الجامعة الأنظمة المتأثرة أو عزلتها وأبلغت الجهات المعنية. لا تزال العلاقة بالإفصاح المنفصل في 17 ديسمبر قيد التحقيق.\n\nالنطاق المتأثر: سبعة أنظمة جامعية بينها نظام REDCap لإدارة بيانات الأبحاث\n\nالتسلسل الزمني:\n13 ديسمبر: وصول غير مصرح به.\n14 ديسمبر: اكتشاف نشاط في REDCap.\n24 ديسمبر: الإفصاح.\n\nإجراءات التخفيف والإجراءات الفورية:\nتابع الإخطارات الفردية من الجامعة وغيّر كلمات المرور المعاد استخدامها وراقب الحسابات المالية عند الاقتضاء وتحقق من الرسائل المفاجئة عبر قنوات الجامعة المعروفة. على المسؤولين التحقيق في النطاق وتأمين الوصول المتأثر قبل الاستعادة.\n\nالمراجع:\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html\nhttps://www.fujita-hu.ac.jp/newslist/all2026.html"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html",
+              "https://www.fujita-hu.ac.jp/newslist/all2026.html"
+            ],
+            "checked_at": "2026-12-25T01:56:43.542Z",
+            "reason": "Evidence establishes affected organizations and services, not deliberate industry targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-fujita-health-university-student-systems-2026-12-17",
+      "type": "news",
+      "title": "Fujita Health University discloses separate student-system incident and plaintext password risk",
+      "product": "Student information systems / parent portal",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T01:00:08.983Z",
+      "updated_at": "2026-12-25T01:00:08.983Z",
+      "display_identity": {
+        "product": "Student information systems / parent portal",
+        "company": {
+          "name": "Fujita Health University",
+          "domain": "fujita-hu.ac.jp"
+        },
+        "affected_organizations": [
+          {
+            "name": "Fujita Health University",
+            "domain": "fujita-hu.ac.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-fujita-health-university-student-systems-plaintext-passwords-2026-12-17",
+          "title": "Fujita Health University discloses separate student-system incident and plaintext password risk",
+          "type": "Cyber News – Data Breach or Exposure",
+          "product": "Student information systems / parent portal",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T01:00:08.983Z",
+          "source_date": "2026-12-17",
+          "cves": [],
+          "sources": [
+            "https://ws59.168.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html",
+            "https://info.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html",
+            "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=1",
+            "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=2"
+          ],
+          "summary": "On 17 December Fujita Health University disclosed unauthorized access to student information systems, including a parent portal, with possible exposure of applicant, student, parent and some staff information. The university confirmed parent-portal passwords had been stored in plaintext. It has notified relevant authorities and is investigating the affected scope; an exact affected count is not established. This is the earlier incident associated with November system disruption. Its relationship to the incident disclosed on 24 December is still under investigation.",
+          "recommended_action": "Change any password identical or similar to the parent-portal password on other services, use unique credentials and MFA where available, and verify university messages through official channels. Administrators should reset exposed credentials and ensure secure password storage.",
+          "relevant_audience": "Students, applicants, parents and university staff",
+          "display_identity": {
+            "product": "Student information systems / parent portal",
+            "company": {
+              "name": "Fujita Health University",
+              "domain": "fujita-hu.ac.jp"
+            },
+            "affected_organizations": [
+              {
+                "name": "Fujita Health University",
+                "domain": "fujita-hu.ac.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Admissions and student information systems including parent portal"
+          ],
+          "timeline": [
+            "24–25 November: system disruption.",
+            "17 December: public disclosure."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach or Exposure\n\n*Affected organization:* Fujita Health University\n*Severity:* Not rated\n*Affected scope:* Admissions and student information systems including parent portal\n\n📅 *Timeline*\n24–25 November: system disruption.\n17 December: public disclosure.\nReport recorded: 2026-12-25T01:00:08.983Z\n\n🎯 *Relevant audience:* Students, applicants, parents and university staff\n\n📝 *Summary*\nOn 17 December Fujita Health University disclosed unauthorized access to student information systems, including a parent portal, with possible exposure of applicant, student, parent and some staff information. The university confirmed parent-portal passwords had been stored in plaintext. It has notified relevant authorities and is investigating the affected scope; an exact affected count is not established. This is the earlier incident associated with November system disruption. Its relationship to the incident disclosed on 24 December is still under investigation.\n\n✅ *Required action*\nChange any password identical or similar to the parent-portal password on other services, use unique credentials and MFA where available, and verify university messages through official channels. Administrators should reset exposed credentials and ensure secure password storage.\n\n🔗 *Sources*\nhttps://ws59.168.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html\nhttps://info.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=1\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=2",
+            "website": "Title: Fujita Health University discloses separate student-system incident and plaintext password risk\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\n\nOverview: On 17 December Fujita Health University disclosed unauthorized access to student information systems, including a parent portal, with possible exposure of applicant, student, parent and some staff information. The university confirmed parent-portal passwords had been stored in plaintext. It has notified relevant authorities and is investigating the affected scope; an exact affected count is not established. This is the earlier incident associated with November system disruption. Its relationship to the incident disclosed on 24 December is still under investigation.\n\nAffected Technologies: Admissions and student information systems including parent portal\n\nTimeline:\n24–25 November: system disruption.\n17 December: public disclosure.\n\nMitigation and Immediate Actions:\nChange any password identical or similar to the parent-portal password on other services, use unique credentials and MFA where available, and verify university messages through official channels. Administrators should reset exposed credentials and ensure secure password storage.\n\nReferences:\nhttps://ws59.168.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html\nhttps://info.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=1\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=2"
+          },
+          "translations": {
+            "ar": {
+              "title": "جامعة فوجيتا الصحية تفصح عن حادث منفصل في أنظمة الطلاب وخطر كلمات المرور غير المشفرة",
+              "type": "خبر سيبراني – تسرب أو تعرض بيانات",
+              "product": "Student information systems / parent portal",
+              "summary": "في 17 ديسمبر أفصحت جامعة فوجيتا الصحية عن وصول غير مصرح به إلى أنظمة معلومات الطلاب ومنها بوابة أولياء الأمور، مع احتمال تعرض معلومات المتقدمين والطلاب وأولياء الأمور وبعض الموظفين. أكدت الجامعة أن كلمات مرور بوابة أولياء الأمور كانت مخزنة بنص صريح. أبلغت الجهات المعنية وتحقق في نطاق الأثر، ولم يتأكد عدد المتأثرين. هذا هو الحادث الأسبق المرتبط بتعطل الأنظمة في نوفمبر، ولا تزال علاقته بالحادث المعلن في 24 ديسمبر قيد التحقيق.",
+              "recommended_action": "غيّر أي كلمة مرور مماثلة أو مطابقة لكلمة مرور بوابة أولياء الأمور في الخدمات الأخرى واستخدم كلمات مرور فريدة ومصادقة متعددة العوامل حيث تتوفر. تحقق من رسائل الجامعة عبر قنواتها الرسمية. على المسؤولين إعادة ضبط بيانات الاعتماد المتأثرة وضمان التخزين الآمن لكلمات المرور.",
+              "relevant_audience": "الطلاب والمتقدمون وأولياء الأمور وموظفو الجامعة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب أو تعرض بيانات\n\n*الجهة المتأثرة:* Fujita Health University\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* أنظمة القبول ومعلومات الطلاب ومنها بوابة أولياء الأمور\n\n📅 *التسلسل الزمني*\n24–25 نوفمبر: تعطل الأنظمة.\n17 ديسمبر: الإفصاح العام.\nتوثيق التقرير: 2026-12-25T01:00:08.983Z\n\n🎯 *الجمهور المعني:* الطلاب والمتقدمون وأولياء الأمور وموظفو الجامعة\n\n📝 *الملخص*\nفي 17 ديسمبر أفصحت جامعة فوجيتا الصحية عن وصول غير مصرح به إلى أنظمة معلومات الطلاب ومنها بوابة أولياء الأمور، مع احتمال تعرض معلومات المتقدمين والطلاب وأولياء الأمور وبعض الموظفين. أكدت الجامعة أن كلمات مرور بوابة أولياء الأمور كانت مخزنة بنص صريح. أبلغت الجهات المعنية وتحقق في نطاق الأثر، ولم يتأكد عدد المتأثرين. هذا هو الحادث الأسبق المرتبط بتعطل الأنظمة في نوفمبر، ولا تزال علاقته بالحادث المعلن في 24 ديسمبر قيد التحقيق.\n\n✅ *الإجراء المطلوب*\nغيّر أي كلمة مرور مماثلة أو مطابقة لكلمة مرور بوابة أولياء الأمور في الخدمات الأخرى واستخدم كلمات مرور فريدة ومصادقة متعددة العوامل حيث تتوفر. تحقق من رسائل الجامعة عبر قنواتها الرسمية. على المسؤولين إعادة ضبط بيانات الاعتماد المتأثرة وضمان التخزين الآمن لكلمات المرور.\n\n🔗 *المصادر*\nhttps://ws59.168.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html\nhttps://info.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=1\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=2",
+                "website": "العنوان: جامعة فوجيتا الصحية تفصح عن حادث منفصل في أنظمة الطلاب وخطر كلمات المرور غير المشفرة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب أو تعرض بيانات\nTLP: CLEAR\n\nنظرة عامة: في 17 ديسمبر أفصحت جامعة فوجيتا الصحية عن وصول غير مصرح به إلى أنظمة معلومات الطلاب ومنها بوابة أولياء الأمور، مع احتمال تعرض معلومات المتقدمين والطلاب وأولياء الأمور وبعض الموظفين. أكدت الجامعة أن كلمات مرور بوابة أولياء الأمور كانت مخزنة بنص صريح. أبلغت الجهات المعنية وتحقق في نطاق الأثر، ولم يتأكد عدد المتأثرين. هذا هو الحادث الأسبق المرتبط بتعطل الأنظمة في نوفمبر، ولا تزال علاقته بالحادث المعلن في 24 ديسمبر قيد التحقيق.\n\nالنطاق المتأثر: أنظمة القبول ومعلومات الطلاب ومنها بوابة أولياء الأمور\n\nالتسلسل الزمني:\n24–25 نوفمبر: تعطل الأنظمة.\n17 ديسمبر: الإفصاح العام.\n\nإجراءات التخفيف والإجراءات الفورية:\nغيّر أي كلمة مرور مماثلة أو مطابقة لكلمة مرور بوابة أولياء الأمور في الخدمات الأخرى واستخدم كلمات مرور فريدة ومصادقة متعددة العوامل حيث تتوفر. تحقق من رسائل الجامعة عبر قنواتها الرسمية. على المسؤولين إعادة ضبط بيانات الاعتماد المتأثرة وضمان التخزين الآمن لكلمات المرور.\n\nالمراجع:\nhttps://ws59.168.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html\nhttps://info.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=1\nhttps://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=2"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://ws59.168.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html",
+              "https://info.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html",
+              "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=1",
+              "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=2"
+            ],
+            "checked_at": "2026-12-25T01:56:43.542Z",
+            "reason": "Evidence establishes affected organizations and services, not deliberate industry targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-science-tokyo-auth-infrastructure-2026-12-18",
+      "type": "news",
+      "title": "Science Tokyo confirms unauthorized access to information concerning about 160,000 people",
+      "product": "University authentication and information infrastructure",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T01:00:08.983Z",
+      "updated_at": "2026-12-25T01:00:08.983Z",
+      "display_identity": {
+        "product": "University authentication and information infrastructure",
+        "company": {
+          "name": "Institute of Science Tokyo",
+          "domain": "isct.ac.jp"
+        },
+        "affected_organizations": [
+          {
+            "name": "Institute of Science Tokyo",
+            "domain": "isct.ac.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-science-tokyo-auth-infrastructure-160000-2026-12-18",
+          "title": "Science Tokyo confirms unauthorized access to information concerning about 160,000 people",
+          "type": "Cyber News – Data Breach or Exposure",
+          "product": "University authentication and information infrastructure",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T01:00:08.983Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://www.isct.ac.jp/en/news/7to0ibhxkobd",
+            "https://www.isct.ac.jp/en/news/tn6qhjiw4hu2"
+          ],
+          "summary": "Science Tokyo's 18 December update confirms unauthorized access to personal information concerning an estimated 160,000 people, including current and former university members. The affected data includes authentication records with recoverable password-related information for current students and staff, historical directory information and medical/dental faculty staff records. Cohort estimates overlap and should not be summed. The institute reports no confirmed leaks of hospital patient or medical records, admissions, grades or research information, and no identified bypass of two-factor authentication or unauthorized integrated-system operations. Current student and staff passwords have been reset; authentication services resumed in stages from 1 October. Actual exfiltration of every record and misuse are not established.",
+          "recommended_action": "Change reused credentials on other services, use MFA and unique passwords, monitor suspicious login alerts and verify any university communications. Follow the institute's official guidance.",
+          "relevant_audience": "Current and former Science Tokyo students, faculty, staff and administrators",
+          "display_identity": {
+            "product": "University authentication and information infrastructure",
+            "company": {
+              "name": "Institute of Science Tokyo",
+              "domain": "isct.ac.jp"
+            },
+            "affected_organizations": [
+              {
+                "name": "Institute of Science Tokyo",
+                "domain": "isct.ac.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Authentication infrastructure and university directory and faculty records"
+          ],
+          "timeline": [
+            "7 September: initial notice.",
+            "1 October: phased authentication restoration.",
+            "18 December: material scope update."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach or Exposure\n\n*Affected organization:* Institute of Science Tokyo\n*Severity:* Not rated\n*Affected scope:* Authentication infrastructure and university directory and faculty records\n\n📅 *Timeline*\n7 September: initial notice.\n1 October: phased authentication restoration.\n18 December: material scope update.\nReport recorded: 2026-12-25T01:00:08.983Z\n\n🎯 *Relevant audience:* Current and former Science Tokyo students, faculty, staff and administrators\n\n📝 *Summary*\nScience Tokyo's 18 December update confirms unauthorized access to personal information concerning an estimated 160,000 people, including current and former university members. The affected data includes authentication records with recoverable password-related information for current students and staff, historical directory information and medical/dental faculty staff records. Cohort estimates overlap and should not be summed. The institute reports no confirmed leaks of hospital patient or medical records, admissions, grades or research information, and no identified bypass of two-factor authentication or unauthorized integrated-system operations. Current student and staff passwords have been reset; authentication services resumed in stages from 1 October. Actual exfiltration of every record and misuse are not established.\n\n✅ *Required action*\nChange reused credentials on other services, use MFA and unique passwords, monitor suspicious login alerts and verify any university communications. Follow the institute's official guidance.\n\n🔗 *Sources*\nhttps://www.isct.ac.jp/en/news/7to0ibhxkobd\nhttps://www.isct.ac.jp/en/news/tn6qhjiw4hu2",
+            "website": "Title: Science Tokyo confirms unauthorized access to information concerning about 160,000 people\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\n\nOverview: Science Tokyo's 18 December update confirms unauthorized access to personal information concerning an estimated 160,000 people, including current and former university members. The affected data includes authentication records with recoverable password-related information for current students and staff, historical directory information and medical/dental faculty staff records. Cohort estimates overlap and should not be summed. The institute reports no confirmed leaks of hospital patient or medical records, admissions, grades or research information, and no identified bypass of two-factor authentication or unauthorized integrated-system operations. Current student and staff passwords have been reset; authentication services resumed in stages from 1 October. Actual exfiltration of every record and misuse are not established.\n\nAffected Technologies: Authentication infrastructure and university directory and faculty records\n\nTimeline:\n7 September: initial notice.\n1 October: phased authentication restoration.\n18 December: material scope update.\n\nMitigation and Immediate Actions:\nChange reused credentials on other services, use MFA and unique passwords, monitor suspicious login alerts and verify any university communications. Follow the institute's official guidance.\n\nReferences:\nhttps://www.isct.ac.jp/en/news/7to0ibhxkobd\nhttps://www.isct.ac.jp/en/news/tn6qhjiw4hu2"
+          },
+          "translations": {
+            "ar": {
+              "title": "ساينس طوكيو تؤكد وصولاً غير مصرح به إلى معلومات تخص نحو 160 ألف شخص",
+              "type": "خبر سيبراني – تسرب أو تعرض بيانات",
+              "product": "University authentication and information infrastructure",
+              "summary": "أكد تحديث ساينس طوكيو في 18 ديسمبر وصولاً غير مصرح به إلى معلومات شخصية تخص نحو 160 ألف شخص بحسب التقدير، بمن فيهم منتسبون حاليون وسابقون. تشمل البيانات سجلات المصادقة ومعلومات مرتبطة بكلمات مرور قابلة للاستعادة للطلاب والموظفين الحاليين ومعلومات دليل تاريخي وسجلات موظفي كليات الطب وطب الأسنان. تتداخل تقديرات الفئات ولا ينبغي جمعها. لم يؤكد المعهد تسرب سجلات المرضى أو السجلات الطبية أو بيانات القبول والدرجات والأبحاث، ولم يرصد تجاوزاً للمصادقة الثنائية أو عمليات غير مصرح بها في الأنظمة المترابطة. أُعيد ضبط كلمات مرور الطلاب والموظفين الحاليين واستؤنفت خدمات المصادقة تدريجياً من 1 أكتوبر. لم يثبت استخراج جميع السجلات أو إساءة استخدامها.",
+              "recommended_action": "غيّر بيانات الاعتماد المعاد استخدامها في خدمات أخرى واستخدم المصادقة متعددة العوامل وكلمات مرور فريدة وراقب تنبيهات تسجيل الدخول المشبوهة وتحقق من مراسلات الجامعة. تابع إرشادات المعهد الرسمية.",
+              "relevant_audience": "الطلاب والهيئة الأكاديمية والموظفون الحاليون والسابقون ومسؤولو الأنظمة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب أو تعرض بيانات\n\n*الجهة المتأثرة:* Institute of Science Tokyo\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* بنية المصادقة وسجلات الدليل الجامعي وأعضاء الهيئة الأكاديمية\n\n📅 *التسلسل الزمني*\n7 سبتمبر: الإخطار الأول.\n1 أكتوبر: استعادة المصادقة تدريجياً.\n18 ديسمبر: تحديث جوهري لنطاق الحادث.\nتوثيق التقرير: 2026-12-25T01:00:08.983Z\n\n🎯 *الجمهور المعني:* الطلاب والهيئة الأكاديمية والموظفون الحاليون والسابقون ومسؤولو الأنظمة\n\n📝 *الملخص*\nأكد تحديث ساينس طوكيو في 18 ديسمبر وصولاً غير مصرح به إلى معلومات شخصية تخص نحو 160 ألف شخص بحسب التقدير، بمن فيهم منتسبون حاليون وسابقون. تشمل البيانات سجلات المصادقة ومعلومات مرتبطة بكلمات مرور قابلة للاستعادة للطلاب والموظفين الحاليين ومعلومات دليل تاريخي وسجلات موظفي كليات الطب وطب الأسنان. تتداخل تقديرات الفئات ولا ينبغي جمعها. لم يؤكد المعهد تسرب سجلات المرضى أو السجلات الطبية أو بيانات القبول والدرجات والأبحاث، ولم يرصد تجاوزاً للمصادقة الثنائية أو عمليات غير مصرح بها في الأنظمة المترابطة. أُعيد ضبط كلمات مرور الطلاب والموظفين الحاليين واستؤنفت خدمات المصادقة تدريجياً من 1 أكتوبر. لم يثبت استخراج جميع السجلات أو إساءة استخدامها.\n\n✅ *الإجراء المطلوب*\nغيّر بيانات الاعتماد المعاد استخدامها في خدمات أخرى واستخدم المصادقة متعددة العوامل وكلمات مرور فريدة وراقب تنبيهات تسجيل الدخول المشبوهة وتحقق من مراسلات الجامعة. تابع إرشادات المعهد الرسمية.\n\n🔗 *المصادر*\nhttps://www.isct.ac.jp/en/news/7to0ibhxkobd\nhttps://www.isct.ac.jp/en/news/tn6qhjiw4hu2",
+                "website": "العنوان: ساينس طوكيو تؤكد وصولاً غير مصرح به إلى معلومات تخص نحو 160 ألف شخص\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب أو تعرض بيانات\nTLP: CLEAR\n\nنظرة عامة: أكد تحديث ساينس طوكيو في 18 ديسمبر وصولاً غير مصرح به إلى معلومات شخصية تخص نحو 160 ألف شخص بحسب التقدير، بمن فيهم منتسبون حاليون وسابقون. تشمل البيانات سجلات المصادقة ومعلومات مرتبطة بكلمات مرور قابلة للاستعادة للطلاب والموظفين الحاليين ومعلومات دليل تاريخي وسجلات موظفي كليات الطب وطب الأسنان. تتداخل تقديرات الفئات ولا ينبغي جمعها. لم يؤكد المعهد تسرب سجلات المرضى أو السجلات الطبية أو بيانات القبول والدرجات والأبحاث، ولم يرصد تجاوزاً للمصادقة الثنائية أو عمليات غير مصرح بها في الأنظمة المترابطة. أُعيد ضبط كلمات مرور الطلاب والموظفين الحاليين واستؤنفت خدمات المصادقة تدريجياً من 1 أكتوبر. لم يثبت استخراج جميع السجلات أو إساءة استخدامها.\n\nالنطاق المتأثر: بنية المصادقة وسجلات الدليل الجامعي وأعضاء الهيئة الأكاديمية\n\nالتسلسل الزمني:\n7 سبتمبر: الإخطار الأول.\n1 أكتوبر: استعادة المصادقة تدريجياً.\n18 ديسمبر: تحديث جوهري لنطاق الحادث.\n\nإجراءات التخفيف والإجراءات الفورية:\nغيّر بيانات الاعتماد المعاد استخدامها في خدمات أخرى واستخدم المصادقة متعددة العوامل وكلمات مرور فريدة وراقب تنبيهات تسجيل الدخول المشبوهة وتحقق من مراسلات الجامعة. تابع إرشادات المعهد الرسمية.\n\nالمراجع:\nhttps://www.isct.ac.jp/en/news/7to0ibhxkobd\nhttps://www.isct.ac.jp/en/news/tn6qhjiw4hu2"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.isct.ac.jp/en/news/7to0ibhxkobd",
+              "https://www.isct.ac.jp/en/news/tn6qhjiw4hu2"
+            ],
+            "checked_at": "2026-12-25T01:56:43.542Z",
+            "reason": "Evidence establishes affected organizations and services, not deliberate industry targeting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-entertainment-rewards-cyber-incident-2026-12-24",
+      "type": "news",
+      "title": "Entertainment Rewards reports member-data incident after platform outage",
+      "product": "Entertainment membership platform",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T01:00:08.983Z",
+      "updated_at": "2026-12-25T01:00:08.983Z",
+      "display_identity": {
+        "product": "Entertainment membership platform",
+        "company": {
+          "name": "Entertainment Rewards",
+          "domain": "entertainment.com.au"
+        },
+        "affected_organizations": [
+          {
+            "name": "Entertainment Rewards",
+            "domain": "entertainment.com.au"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-entertainment-rewards-member-data-2026-12-24",
+          "title": "Entertainment Rewards reports member-data incident after platform outage",
+          "type": "Cyber News – Data Breach or Exposure",
+          "product": "Entertainment membership platform",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T01:00:08.983Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.entertainment.com.au/cyber-incident",
+            "https://ozbreach.com/incidents/entertainment-rewards-cyber-incident-december-2026",
+            "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
+          ],
+          "summary": "Entertainment Rewards' 24 December notice, as attributed by OzBreach and corroborated by Guardian reporting, links its platform outage to unauthorized activity. Reported affected information includes member contact details, membership and order information, redemption details and dates of birth where provided. The company reports no evidence that payment-card details or account passwords were affected and no known misuse of contact information. The app and website are reportedly restored and affected members are being informed. The issuer page title is available, but its full rendered notice could not be read directly; incident timing, affected count and actual copying remain unverified.",
+          "recommended_action": "Verify notifications through official channels, be cautious with unexpected membership or payment messages, and report suspicious activity. Follow the issuer's updates.",
+          "relevant_audience": "Entertainment Rewards members",
+          "display_identity": {
+            "product": "Entertainment membership platform",
+            "company": {
+              "name": "Entertainment Rewards",
+              "domain": "entertainment.com.au"
+            },
+            "affected_organizations": [
+              {
+                "name": "Entertainment Rewards",
+                "domain": "entertainment.com.au"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Membership platform and member records"
+          ],
+          "timeline": [
+            "24 December: incident scope reported; platform restored."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach or Exposure\n\n*Affected organization:* Entertainment Rewards\n*Severity:* Not rated\n*Affected scope:* Membership platform and member records\n\n📅 *Timeline*\n24 December: incident scope reported; platform restored.\nReport recorded: 2026-12-25T01:00:08.983Z\n\n🎯 *Relevant audience:* Entertainment Rewards members\n\n📝 *Summary*\nEntertainment Rewards' 24 December notice, as attributed by OzBreach and corroborated by Guardian reporting, links its platform outage to unauthorized activity. Reported affected information includes member contact details, membership and order information, redemption details and dates of birth where provided. The company reports no evidence that payment-card details or account passwords were affected and no known misuse of contact information. The app and website are reportedly restored and affected members are being informed. The issuer page title is available, but its full rendered notice could not be read directly; incident timing, affected count and actual copying remain unverified.\n\n✅ *Required action*\nVerify notifications through official channels, be cautious with unexpected membership or payment messages, and report suspicious activity. Follow the issuer's updates.\n\n🔗 *Sources*\nhttps://www.entertainment.com.au/cyber-incident\nhttps://ozbreach.com/incidents/entertainment-rewards-cyber-incident-december-2026\nhttps://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+            "website": "Title: Entertainment Rewards reports member-data incident after platform outage\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach or Exposure\nTLP: CLEAR\n\nOverview: Entertainment Rewards' 24 December notice, as attributed by OzBreach and corroborated by Guardian reporting, links its platform outage to unauthorized activity. Reported affected information includes member contact details, membership and order information, redemption details and dates of birth where provided. The company reports no evidence that payment-card details or account passwords were affected and no known misuse of contact information. The app and website are reportedly restored and affected members are being informed. The issuer page title is available, but its full rendered notice could not be read directly; incident timing, affected count and actual copying remain unverified.\n\nAffected Technologies: Membership platform and member records\n\nTimeline:\n24 December: incident scope reported; platform restored.\n\nMitigation and Immediate Actions:\nVerify notifications through official channels, be cautious with unexpected membership or payment messages, and report suspicious activity. Follow the issuer's updates.\n\nReferences:\nhttps://www.entertainment.com.au/cyber-incident\nhttps://ozbreach.com/incidents/entertainment-rewards-cyber-incident-december-2026\nhttps://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
+          },
+          "translations": {
+            "ar": {
+              "title": "Entertainment Rewards تبلغ عن حادث بيانات الأعضاء بعد تعطل المنصة",
+              "type": "خبر سيبراني – تسرب أو تعرض بيانات",
+              "product": "Entertainment membership platform",
+              "summary": "ربط إخطار Entertainment Rewards المؤرخ في 24 ديسمبر، بحسب ما نقلته OzBreach وأيدته تغطية الغارديان، تعطل المنصة بنشاط غير مصرح به. تشمل المعلومات المتأثرة وفق التقارير بيانات اتصال الأعضاء ومعلومات العضوية والطلبات والاسترداد وتواريخ الميلاد عند تقديمها. أفادت الشركة بعدم وجود دليل على تأثر بيانات بطاقات الدفع أو كلمات مرور الحسابات، وعدم علمها بإساءة استخدام بيانات الاتصال. أفادت التقارير باستعادة التطبيق والموقع وإبلاغ الأعضاء المتأثرين. عنوان صفحة الجهة متاح لكن تعذرت قراءة نصها الكامل مباشرة؛ ولم يتأكد توقيت الحادث أو عدد المتأثرين أو نسخ البيانات.",
+              "recommended_action": "تحقق من الإخطارات عبر القنوات الرسمية واحذر رسائل العضوية أو الدفع المفاجئة وبلّغ عن أي نشاط مشبوه. تابع تحديثات الجهة.",
+              "relevant_audience": "أعضاء Entertainment Rewards",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب أو تعرض بيانات\n\n*الجهة المتأثرة:* Entertainment Rewards\n*الخطورة:* غير مصنفة\n*النطاق المتأثر:* منصة العضوية وسجلات الأعضاء\n\n📅 *التسلسل الزمني*\n24 ديسمبر: الإبلاغ عن نطاق الحادث واستعادة المنصة.\nتوثيق التقرير: 2026-12-25T01:00:08.983Z\n\n🎯 *الجمهور المعني:* أعضاء Entertainment Rewards\n\n📝 *الملخص*\nربط إخطار Entertainment Rewards المؤرخ في 24 ديسمبر، بحسب ما نقلته OzBreach وأيدته تغطية الغارديان، تعطل المنصة بنشاط غير مصرح به. تشمل المعلومات المتأثرة وفق التقارير بيانات اتصال الأعضاء ومعلومات العضوية والطلبات والاسترداد وتواريخ الميلاد عند تقديمها. أفادت الشركة بعدم وجود دليل على تأثر بيانات بطاقات الدفع أو كلمات مرور الحسابات، وعدم علمها بإساءة استخدام بيانات الاتصال. أفادت التقارير باستعادة التطبيق والموقع وإبلاغ الأعضاء المتأثرين. عنوان صفحة الجهة متاح لكن تعذرت قراءة نصها الكامل مباشرة؛ ولم يتأكد توقيت الحادث أو عدد المتأثرين أو نسخ البيانات.\n\n✅ *الإجراء المطلوب*\nتحقق من الإخطارات عبر القنوات الرسمية واحذر رسائل العضوية أو الدفع المفاجئة وبلّغ عن أي نشاط مشبوه. تابع تحديثات الجهة.\n\n🔗 *المصادر*\nhttps://www.entertainment.com.au/cyber-incident\nhttps://ozbreach.com/incidents/entertainment-rewards-cyber-incident-december-2026\nhttps://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+                "website": "العنوان: Entertainment Rewards تبلغ عن حادث بيانات الأعضاء بعد تعطل المنصة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب أو تعرض بيانات\nTLP: CLEAR\n\nنظرة عامة: ربط إخطار Entertainment Rewards المؤرخ في 24 ديسمبر، بحسب ما نقلته OzBreach وأيدته تغطية الغارديان، تعطل المنصة بنشاط غير مصرح به. تشمل المعلومات المتأثرة وفق التقارير بيانات اتصال الأعضاء ومعلومات العضوية والطلبات والاسترداد وتواريخ الميلاد عند تقديمها. أفادت الشركة بعدم وجود دليل على تأثر بيانات بطاقات الدفع أو كلمات مرور الحسابات، وعدم علمها بإساءة استخدام بيانات الاتصال. أفادت التقارير باستعادة التطبيق والموقع وإبلاغ الأعضاء المتأثرين. عنوان صفحة الجهة متاح لكن تعذرت قراءة نصها الكامل مباشرة؛ ولم يتأكد توقيت الحادث أو عدد المتأثرين أو نسخ البيانات.\n\nالنطاق المتأثر: منصة العضوية وسجلات الأعضاء\n\nالتسلسل الزمني:\n24 ديسمبر: الإبلاغ عن نطاق الحادث واستعادة المنصة.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الإخطارات عبر القنوات الرسمية واحذر رسائل العضوية أو الدفع المفاجئة وبلّغ عن أي نشاط مشبوه. تابع تحديثات الجهة.\n\nالمراجع:\nhttps://www.entertainment.com.au/cyber-incident\nhttps://ozbreach.com/incidents/entertainment-rewards-cyber-incident-december-2026\nhttps://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.entertainment.com.au/cyber-incident",
+              "https://ozbreach.com/incidents/entertainment-rewards-cyber-incident-december-2026",
+              "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
+            ],
+            "checked_at": "2026-12-25T01:56:43.542Z",
+            "reason": "Evidence establishes affected organizations and services, not deliberate industry targeting."
           }
         }
       ]
