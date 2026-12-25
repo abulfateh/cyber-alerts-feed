@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-25T07:57:24.641Z",
+    "last_included_at": "2026-12-25T08:58:50.663Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2070,
+    "records": 2077,
     "vulnerability": 545,
-    "news": 1525,
+    "news": 1532,
     "updates": 2116
   },
   "items": [
@@ -14287,12 +14287,12 @@
     {
       "id": "news-live-2026-12-14-trinity-college-dublin-recovery",
       "type": "news",
-      "title": "Trinity College Dublin campus IT services, Ireland — Cyber Incident Update",
-      "product": "Trinity College Dublin campus IT services, Ireland",
+      "title": "Trinity College Dublin requires campus account password resets during recovery",
+      "product": "Trinity College Dublin IT services",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-14T11:33:34.271Z",
-      "updated_at": "2026-12-14T11:33:34.271Z",
+      "updated_at": "2026-12-25T07:59:57.117Z",
       "origin": "live_chat_sync",
       "events": [
         {
@@ -14323,8 +14323,76 @@
           "formats": {
             "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber Incident Update\n\n*Product:* Trinity College Dublin campus IT services, Ireland\n*Severity:* Not rated\n\n📅 *Timeline*\n- Incident publicly confirmed: 13 December 2026\n- Recovery update: 14 December 2026\n\n🎯 *Relevant audience:* Students and staff at Trinity College Dublin\n\n📝 *Summary: What changed*\nTrinity College Dublin contained an external cybersecurity incident by taking some systems offline. Its 14 December update confirmed restoration of exam information, the Library website and staff Wi-Fi. Exams were scheduled to proceed, with some computer-based exams switched to paper. Campus printing and access to past exam papers remained unavailable at the time of the update. The university said it had no evidence that data was compromised.\n\n✅ *Required action*\nAffected students and staff should use the university’s official incident page for current exam and service arrangements.\n\n🔗 *Sources*\nTrinity College Dublin’s incident updates:\nhttps://www.tcd.ie/news_events/top-stories/featured/update-service/"
           }
+        },
+        {
+          "id": "evt-live-trinity-college-dublin-password-reset-service-2026-12-23",
+          "title": "Trinity College Dublin requires campus account password resets during recovery",
+          "type": "Cyber News – Incident Update",
+          "product": "Trinity College Dublin IT services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T07:59:57.117Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.tcd.ie/news_events/articles/2026/update-service/"
+          ],
+          "summary": "The university's 23 December 16:00 update requires all staff and students to change their computer account passwords. Email, Microsoft 365, student Wi-Fi and Blackboard are available, while staff VPN, wired networking and several administrative systems remain unavailable. Some help desks and library functions are partial. This is a recovery update, not a new intrusion or proof of account compromise.",
+          "recommended_action": "Use the official password reset and check current service availability; staff should keep devices updated, protected and encrypted.",
+          "relevant_audience": "University staff, students and IT administrators",
+          "display_identity": {
+            "product": "Trinity College Dublin IT services",
+            "affected_organizations": [
+              {
+                "name": "Trinity College Dublin",
+                "domain": "tcd.ie"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Campus accounts and partial IT services"
+          ],
+          "timeline": [
+            "2026-12-23: public announcement or material update."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-23. The development remains actionable; the reason for delayed discovery is unconfirmed.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Incident Update\n\n*Product:* Trinity College Dublin IT services\n*Severity:* Not rated\n*Affected scope:* Campus accounts and partial IT services\n\n📅 *Timeline*\n2026-12-23: public announcement or material update.\nReport recorded: 2026-12-25T07:59:57.117Z\n\n🎯 *Relevant audience:* University staff, students and IT administrators\n\n📝 *Summary*\nThe university's 23 December 16:00 update requires all staff and students to change their computer account passwords. Email, Microsoft 365, student Wi-Fi and Blackboard are available, while staff VPN, wired networking and several administrative systems remain unavailable. Some help desks and library functions are partial. This is a recovery update, not a new intrusion or proof of account compromise.\n\n✅ *Required action*\nUse the official password reset and check current service availability; staff should keep devices updated, protected and encrypted.\n\n🔗 *Sources*\nhttps://www.tcd.ie/news_events/articles/2026/update-service/",
+            "website": "Title: Trinity College Dublin requires campus account password resets during recovery\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Incident Update\nTLP: CLEAR\n\nOverview: The university's 23 December 16:00 update requires all staff and students to change their computer account passwords. Email, Microsoft 365, student Wi-Fi and Blackboard are available, while staff VPN, wired networking and several administrative systems remain unavailable. Some help desks and library functions are partial. This is a recovery update, not a new intrusion or proof of account compromise.\n\nAffected Technologies: Campus accounts and partial IT services\n\nTimeline:\n2026-12-23: public announcement or material update.\n\nMitigation and Immediate Actions:\nUse the official password reset and check current service availability; staff should keep devices updated, protected and encrypted.\n\nReferences:\nhttps://www.tcd.ie/news_events/articles/2026/update-service/"
+          },
+          "translations": {
+            "ar": {
+              "title": "جامعة ترينيتي دبلن تُلزم بتغيير كلمات مرور الحسابات خلال التعافي",
+              "type": "خبر سيبراني – تحديث حادث",
+              "product": "Trinity College Dublin IT services",
+              "summary": "ألزم تحديث الجامعة في 23 ديسمبر الساعة 16:00 الموظفين والطلاب بتغيير كلمات مرور حساباتهم. البريد وMicrosoft 365 وشبكة الطلاب وBlackboard متاحة، فيما لا تزال شبكة الموظفين السلكية وVPN وعدة أنظمة إدارية غير متاحة. بعض خدمات الدعم والمكتبة جزئية. هذا تحديث للتعافي وليس اختراقاً جديداً أو إثباتاً لاختراق الحسابات.",
+              "recommended_action": "استخدم آلية تغيير كلمة المرور الرسمية وتحقق من توفر الخدمات. على الموظفين تحديث الأجهزة وحمايتها وتشفيرها.",
+              "relevant_audience": "موظفو وطلاب الجامعة ومسؤولو تقنية المعلومات",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nالإفصاح الأصلي: 2026-12-23. لا يزال التطور مهماً؛ سبب تأخر الرصد غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث حادث\n\n*المنتج:* Trinity College Dublin IT services\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2026-12-23: إعلان عام أو تحديث جوهري.\nتوثيق التقرير: 2026-12-25T07:59:57.117Z\n\n🎯 *الجمهور المعني:* موظفو وطلاب الجامعة ومسؤولو تقنية المعلومات\n\n📝 *الملخص*\nألزم تحديث الجامعة في 23 ديسمبر الساعة 16:00 الموظفين والطلاب بتغيير كلمات مرور حساباتهم. البريد وMicrosoft 365 وشبكة الطلاب وBlackboard متاحة، فيما لا تزال شبكة الموظفين السلكية وVPN وعدة أنظمة إدارية غير متاحة. بعض خدمات الدعم والمكتبة جزئية. هذا تحديث للتعافي وليس اختراقاً جديداً أو إثباتاً لاختراق الحسابات.\n\n✅ *الإجراء المطلوب*\nاستخدم آلية تغيير كلمة المرور الرسمية وتحقق من توفر الخدمات. على الموظفين تحديث الأجهزة وحمايتها وتشفيرها.\n\n🔗 *المصادر*\nhttps://www.tcd.ie/news_events/articles/2026/update-service/",
+                "website": "العنوان: جامعة ترينيتي دبلن تُلزم بتغيير كلمات مرور الحسابات خلال التعافي\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث حادث\nTLP: CLEAR\n\nنظرة عامة: ألزم تحديث الجامعة في 23 ديسمبر الساعة 16:00 الموظفين والطلاب بتغيير كلمات مرور حساباتهم. البريد وMicrosoft 365 وشبكة الطلاب وBlackboard متاحة، فيما لا تزال شبكة الموظفين السلكية وVPN وعدة أنظمة إدارية غير متاحة. بعض خدمات الدعم والمكتبة جزئية. هذا تحديث للتعافي وليس اختراقاً جديداً أو إثباتاً لاختراق الحسابات.\n\nالنطاق المتأثر: Trinity College Dublin IT services\n\nالتسلسل الزمني:\n2026-12-23: إعلان عام أو تحديث جوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nاستخدم آلية تغيير كلمة المرور الرسمية وتحقق من توفر الخدمات. على الموظفين تحديث الأجهزة وحمايتها وتشفيرها.\n\nالمراجع:\nhttps://www.tcd.ie/news_events/articles/2026/update-service/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.tcd.ie/news_events/articles/2026/update-service/"
+            ],
+            "checked_at": "2026-12-25T08:58:50.663Z",
+            "reason": "Deliberate sector targeting not established."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Trinity College Dublin IT services",
+        "affected_organizations": [
+          {
+            "name": "Trinity College Dublin",
+            "domain": "tcd.ie"
+          }
+        ]
+      }
     },
     {
       "id": "news-live-2026-12-14-ziggo-august-outage-forensics",
@@ -99496,18 +99564,14 @@
     {
       "id": "news-live-japan-mynaportal-unauthorized-access-2026-12-22",
       "type": "news",
-      "title": "Japan suspends Mynaportal application services after unauthorized access",
-      "product": "Mynaportal electronic application services",
+      "title": "Japan estimates approximately 300,000 people potentially affected by Mynaportal incident",
+      "product": "Mynaportal electronic application and corporate formation services",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-22T18:58:01.214Z",
-      "updated_at": "2026-12-22T18:58:01.214Z",
+      "updated_at": "2026-12-25T08:58:50.663Z",
       "display_identity": {
-        "product": "Mynaportal electronic application services",
-        "company": {
-          "name": "Japan Digital Agency",
-          "domain": "digital.go.jp"
-        },
+        "product": "Mynaportal electronic application and corporate formation services",
         "affected_organizations": [
           {
             "name": "Japan Digital Agency",
@@ -99582,6 +99646,67 @@
                 "website": "العنوان: اليابان توقف بعض خدمات التقديم عبر Mynaportal بعد رصد وصول غير مصرح به\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: لا ينطبق\nنوع التهديد: خبر سيبراني: حادث سيبراني\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت بلديات يابانية رصد وصول غير مصرح به في 19 ديسمبر إلى أنظمة التقديم الإلكتروني للبلديات وخدمة تأسيس الشركات عبر Mynaportal، فأوقفت الأنظمة المتأثرة. وحددت الوكالة الرقمية خمس مجموعات من واجهات API غير المتاحة، وأكدت وزارة الخارجية استمرار تعطل طلبات جوازات السفر الإلكترونية في 22 ديسمبر. لم يتحدد موعد الاستعادة ولم يثبت تسريب بيانات شخصية. التعطل جزئي ولا يعني توقف جميع خدمات المنصة.\n\nالتقنيات المتأثرة: خدمات التقديم الإلكتروني في Mynaportal\n\nالتسلسل الزمني:\n- 19 ديسمبر: رصد الوصول غير المصرح به وإيقاف الأنظمة المتأثرة.\n- 22 ديسمبر: أكدت جهات بلدية ووطنية استمرار التعطل.\n\nإجراءات التخفيف والإجراءات الفورية:\nراجع حالة الخدمات الرسمية قبل تقديم الطلبات. للطلبات العاجلة لجوازات السفر، استخدم التقديم الورقي في مكاتب الجوازات وفق توجيه وزارة الخارجية. تحقق من حالة الطلبات السابقة لدى الجهة المختصة قبل إعادة تقديمها.\n\nالمراجع:\nhttps://www.city.atami.lg.jp/kurashi/juminhyo/1019432.html\nhttps://developers.digital.go.jp/documents/mynaportal-api/maintenance/\nhttps://www.mofa.go.jp/mofaj/toko/passport/index.html"
               }
             }
+          }
+        },
+        {
+          "id": "evt-live-japan-mynaportal-300k-potential-2026-12-25",
+          "title": "Japan estimates approximately 300,000 people potentially affected by Mynaportal incident",
+          "type": "Cyber News – Data Breach",
+          "product": "Mynaportal electronic application and corporate formation services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T08:58:50.663Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.digital.go.jp/press/20261225_01",
+            "https://news.mixi.jp/view_news.pl?from=ranking&id=9082562&media_id=4"
+          ],
+          "summary": "Japan's Digital Agency estimates approximately 300,000 people may have had personal information exposed in the application-system incident detected on 19 December. Attributed reporting cites names and addresses for about 300,000, national ID numbers for about 9,000 and bank account numbers for about 11,000; the counts may overlap and change. The data mainly concerns interrupted municipal and corporate-formation applications. Services remain suspended with restoration targeted for early January. Actual copying and secondary misuse are unconfirmed.",
+          "recommended_action": "Use official alternative submission channels and follow individual notifications; verify unexpected identity or financial requests.",
+          "relevant_audience": "Affected government service applicants and security teams",
+          "display_identity": {
+            "product": "Mynaportal electronic application and corporate formation services",
+            "affected_organizations": [
+              {
+                "name": "Japan Digital Agency",
+                "domain": "digital.go.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "About 300,000 potentially affected; not a confirmed loss count"
+          ],
+          "timeline": [
+            "2026-12-25: public announcement or material update."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Mynaportal electronic application and corporate formation services\n*Severity:* Not rated\n*Affected scope:* About 300,000 potentially affected; not a confirmed loss count\n\n📅 *Timeline*\n2026-12-25: public announcement or material update.\nReport recorded: 2026-12-25T08:58:50.663Z\n\n🎯 *Relevant audience:* Affected government service applicants and security teams\n\n📝 *Summary*\nJapan's Digital Agency estimates approximately 300,000 people may have had personal information exposed in the application-system incident detected on 19 December. Attributed reporting cites names and addresses for about 300,000, national ID numbers for about 9,000 and bank account numbers for about 11,000; the counts may overlap and change. The data mainly concerns interrupted municipal and corporate-formation applications. Services remain suspended with restoration targeted for early January. Actual copying and secondary misuse are unconfirmed.\n\n✅ *Required action*\nUse official alternative submission channels and follow individual notifications; verify unexpected identity or financial requests.\n\n🔗 *Sources*\nhttps://www.digital.go.jp/press/20261225_01\nhttps://news.mixi.jp/view_news.pl?from=ranking&id=9082562&media_id=4",
+            "website": "Title: Japan estimates approximately 300,000 people potentially affected by Mynaportal incident\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Japan's Digital Agency estimates approximately 300,000 people may have had personal information exposed in the application-system incident detected on 19 December. Attributed reporting cites names and addresses for about 300,000, national ID numbers for about 9,000 and bank account numbers for about 11,000; the counts may overlap and change. The data mainly concerns interrupted municipal and corporate-formation applications. Services remain suspended with restoration targeted for early January. Actual copying and secondary misuse are unconfirmed.\n\nAffected Technologies: About 300,000 potentially affected; not a confirmed loss count\n\nTimeline:\n2026-12-25: public announcement or material update.\n\nMitigation and Immediate Actions:\nUse official alternative submission channels and follow individual notifications; verify unexpected identity or financial requests.\n\nReferences:\nhttps://www.digital.go.jp/press/20261225_01\nhttps://news.mixi.jp/view_news.pl?from=ranking&id=9082562&media_id=4"
+          },
+          "translations": {
+            "ar": {
+              "title": "اليابان تقدر احتمال تأثر نحو 300 ألف شخص بحادث Mynaportal",
+              "type": "خبر سيبراني – اختراق بيانات",
+              "product": "Mynaportal electronic application and corporate formation services",
+              "summary": "قدرت الوكالة الرقمية اليابانية احتمال تعرض بيانات نحو 300 ألف شخص في حادث أنظمة الطلبات المرصود في 19 ديسمبر. وتنقل التقارير عنها أسماء وعناوين لنحو 300 ألف وأرقام هوية لنحو 9 آلاف وأرقام حسابات بنكية لنحو 11 ألفاً؛ قد تتداخل الأعداد وتتغير. تتعلق البيانات أساساً بطلبات بلدية وتأسيس شركات غير مكتملة. الخدمات معلقة والاستعادة مستهدفة مطلع يناير. لم يتأكد نسخ البيانات أو إساءة استخدامها.",
+              "recommended_action": "استخدم قنوات التقديم البديلة الرسمية واتبع الإخطارات الفردية وتحقق من طلبات الهوية أو المعلومات المالية غير المتوقعة.",
+              "relevant_audience": "مستخدمو الخدمات الحكومية المعنية وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق بيانات\n\n*المنتج:* Mynaportal electronic application and corporate formation services\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2026-12-25: إعلان عام أو تحديث جوهري.\nتوثيق التقرير: 2026-12-25T08:58:50.663Z\n\n🎯 *الجمهور المعني:* مستخدمو الخدمات الحكومية المعنية وفرق الأمن\n\n📝 *الملخص*\nقدرت الوكالة الرقمية اليابانية احتمال تعرض بيانات نحو 300 ألف شخص في حادث أنظمة الطلبات المرصود في 19 ديسمبر. وتنقل التقارير عنها أسماء وعناوين لنحو 300 ألف وأرقام هوية لنحو 9 آلاف وأرقام حسابات بنكية لنحو 11 ألفاً؛ قد تتداخل الأعداد وتتغير. تتعلق البيانات أساساً بطلبات بلدية وتأسيس شركات غير مكتملة. الخدمات معلقة والاستعادة مستهدفة مطلع يناير. لم يتأكد نسخ البيانات أو إساءة استخدامها.\n\n✅ *الإجراء المطلوب*\nاستخدم قنوات التقديم البديلة الرسمية واتبع الإخطارات الفردية وتحقق من طلبات الهوية أو المعلومات المالية غير المتوقعة.\n\n🔗 *المصادر*\nhttps://www.digital.go.jp/press/20261225_01\nhttps://news.mixi.jp/view_news.pl?from=ranking&id=9082562&media_id=4",
+                "website": "العنوان: اليابان تقدر احتمال تأثر نحو 300 ألف شخص بحادث Mynaportal\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق بيانات\nTLP: CLEAR\n\nنظرة عامة: قدرت الوكالة الرقمية اليابانية احتمال تعرض بيانات نحو 300 ألف شخص في حادث أنظمة الطلبات المرصود في 19 ديسمبر. وتنقل التقارير عنها أسماء وعناوين لنحو 300 ألف وأرقام هوية لنحو 9 آلاف وأرقام حسابات بنكية لنحو 11 ألفاً؛ قد تتداخل الأعداد وتتغير. تتعلق البيانات أساساً بطلبات بلدية وتأسيس شركات غير مكتملة. الخدمات معلقة والاستعادة مستهدفة مطلع يناير. لم يتأكد نسخ البيانات أو إساءة استخدامها.\n\nالنطاق المتأثر: Mynaportal electronic application and corporate formation services\n\nالتسلسل الزمني:\n2026-12-25: إعلان عام أو تحديث جوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nاستخدم قنوات التقديم البديلة الرسمية واتبع الإخطارات الفردية وتحقق من طلبات الهوية أو المعلومات المالية غير المتوقعة.\n\nالمراجع:\nhttps://www.digital.go.jp/press/20261225_01\nhttps://news.mixi.jp/view_news.pl?from=ranking&id=9082562&media_id=4"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.digital.go.jp/press/20261225_01",
+              "https://news.mixi.jp/view_news.pl?from=ranking&id=9082562&media_id=4"
+            ],
+            "checked_at": "2026-12-25T08:58:50.663Z",
+            "reason": "Deliberate sector targeting not established."
           }
         }
       ]
@@ -109725,6 +109850,570 @@
             ],
             "checked_at": "2026-12-25T05:56:03.848Z",
             "reason": "Affected scope established; deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-salling-employee-data-2026-12-23",
+      "type": "news",
+      "title": "Salling Group confirms unauthorized access to employee data",
+      "product": "Salling Group",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T07:59:57.117Z",
+      "updated_at": "2026-12-25T07:59:57.117Z",
+      "display_identity": {
+        "product": "Salling Group",
+        "affected_organizations": [
+          {
+            "name": "Salling Group",
+            "domain": "sallinggroup.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-salling-employee-data-2026-12-23",
+          "title": "Salling Group confirms unauthorized access to employee data",
+          "type": "Cyber News – Data Breach",
+          "product": "Salling Group",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T07:59:57.117Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184"
+          ],
+          "summary": "Salling Group confirmed unauthorized access to personal information of current and former employees. Identified access was closed, police and Denmark's data protection authority notified, and affected people are being informed. Stores operate normally. The primary statement did not quantify affected people or data fields.",
+          "recommended_action": "Follow official notices; verify unexpected HR communications and review access logs.",
+          "relevant_audience": "Employees and HR security teams",
+          "display_identity": {
+            "product": "Salling Group",
+            "affected_organizations": [
+              {
+                "name": "Salling Group",
+                "domain": "sallinggroup.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Employee personal data; count unknown"
+          ],
+          "timeline": [
+            "2026-12-23: public announcement or material update."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-23. The development remains actionable; the reason for delayed discovery is unconfirmed.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Salling Group\n*Severity:* Not rated\n*Affected scope:* Employee personal data; count unknown\n\n📅 *Timeline*\n2026-12-23: public announcement or material update.\nReport recorded: 2026-12-25T07:59:57.117Z\n\n🎯 *Relevant audience:* Employees and HR security teams\n\n📝 *Summary*\nSalling Group confirmed unauthorized access to personal information of current and former employees. Identified access was closed, police and Denmark's data protection authority notified, and affected people are being informed. Stores operate normally. The primary statement did not quantify affected people or data fields.\n\n✅ *Required action*\nFollow official notices; verify unexpected HR communications and review access logs.\n\n🔗 *Sources*\nhttps://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184",
+            "website": "Title: Salling Group confirms unauthorized access to employee data\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Salling Group confirmed unauthorized access to personal information of current and former employees. Identified access was closed, police and Denmark's data protection authority notified, and affected people are being informed. Stores operate normally. The primary statement did not quantify affected people or data fields.\n\nAffected Technologies: Employee personal data; count unknown\n\nTimeline:\n2026-12-23: public announcement or material update.\n\nMitigation and Immediate Actions:\nFollow official notices; verify unexpected HR communications and review access logs.\n\nReferences:\nhttps://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184"
+          },
+          "translations": {
+            "ar": {
+              "title": "مجموعة Salling تؤكد وصولاً غير مصرح به إلى بيانات موظفين",
+              "type": "خبر سيبراني – اختراق بيانات",
+              "product": "Salling Group",
+              "summary": "أكدت مجموعة Salling وصولاً غير مصرح به إلى بيانات شخصية لموظفين حاليين وسابقين. أُغلق الوصول المحدد وأُبلغت الشرطة وهيئة حماية البيانات الدنماركية ويجري إخطار المعنيين. المتاجر تعمل بصورة طبيعية. لم يحدد الإعلان الرسمي عدد المتأثرين أو فئات البيانات.",
+              "recommended_action": "اتبع الإشعارات الرسمية وتحقق من رسائل الموارد البشرية غير المتوقعة وراجع سجلات الوصول.",
+              "relevant_audience": "الموظفون وفرق أمن الموارد البشرية",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nالإفصاح الأصلي: 2026-12-23. لا يزال التطور مهماً؛ سبب تأخر الرصد غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق بيانات\n\n*المنتج:* Salling Group\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2026-12-23: إعلان عام أو تحديث جوهري.\nتوثيق التقرير: 2026-12-25T07:59:57.117Z\n\n🎯 *الجمهور المعني:* الموظفون وفرق أمن الموارد البشرية\n\n📝 *الملخص*\nأكدت مجموعة Salling وصولاً غير مصرح به إلى بيانات شخصية لموظفين حاليين وسابقين. أُغلق الوصول المحدد وأُبلغت الشرطة وهيئة حماية البيانات الدنماركية ويجري إخطار المعنيين. المتاجر تعمل بصورة طبيعية. لم يحدد الإعلان الرسمي عدد المتأثرين أو فئات البيانات.\n\n✅ *الإجراء المطلوب*\nاتبع الإشعارات الرسمية وتحقق من رسائل الموارد البشرية غير المتوقعة وراجع سجلات الوصول.\n\n🔗 *المصادر*\nhttps://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184",
+                "website": "العنوان: مجموعة Salling تؤكد وصولاً غير مصرح به إلى بيانات موظفين\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت مجموعة Salling وصولاً غير مصرح به إلى بيانات شخصية لموظفين حاليين وسابقين. أُغلق الوصول المحدد وأُبلغت الشرطة وهيئة حماية البيانات الدنماركية ويجري إخطار المعنيين. المتاجر تعمل بصورة طبيعية. لم يحدد الإعلان الرسمي عدد المتأثرين أو فئات البيانات.\n\nالنطاق المتأثر: Salling Group\n\nالتسلسل الزمني:\n2026-12-23: إعلان عام أو تحديث جوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع الإشعارات الرسمية وتحقق من رسائل الموارد البشرية غير المتوقعة وراجع سجلات الوصول.\n\nالمراجع:\nhttps://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184"
+            ],
+            "checked_at": "2026-12-25T08:58:50.663Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-sprinting-software-salling-catering-2026-12-23",
+      "type": "news",
+      "title": "Sprinting Software exposure affects Salling catering customers",
+      "product": "Sprinting Software / Salling catering",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T07:59:57.117Z",
+      "updated_at": "2026-12-25T07:59:57.117Z",
+      "display_identity": {
+        "product": "Sprinting Software / Salling catering",
+        "affected_organizations": [
+          {
+            "name": "Sprinting Software"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-sprinting-software-salling-catering-2026-12-23",
+          "title": "Sprinting Software exposure affects Salling catering customers",
+          "type": "Cyber News – Data Breach",
+          "product": "Sprinting Software / Salling catering",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T07:59:57.117Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184"
+          ],
+          "summary": "Salling Group confirmed a separate data exposure at its external partner Sprinting Software involving email addresses and phone numbers for Føtex and Bilka Mad Ud Af Huset catering orders. Orders proceed normally. Identified access was closed, authorities notified and affected customers are being informed. No affected count was provided in the primary statement.",
+          "recommended_action": "Verify order-related requests through official channels and confirm supplier containment.",
+          "relevant_audience": "Catering customers and supplier security teams",
+          "display_identity": {
+            "product": "Sprinting Software / Salling catering",
+            "affected_organizations": [
+              {
+                "name": "Sprinting Software"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Catering customer contact information"
+          ],
+          "timeline": [
+            "2026-12-23: public announcement or material update."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-23. The development remains actionable; the reason for delayed discovery is unconfirmed.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Sprinting Software / Salling catering\n*Severity:* Not rated\n*Affected scope:* Catering customer contact information\n\n📅 *Timeline*\n2026-12-23: public announcement or material update.\nReport recorded: 2026-12-25T07:59:57.117Z\n\n🎯 *Relevant audience:* Catering customers and supplier security teams\n\n📝 *Summary*\nSalling Group confirmed a separate data exposure at its external partner Sprinting Software involving email addresses and phone numbers for Føtex and Bilka Mad Ud Af Huset catering orders. Orders proceed normally. Identified access was closed, authorities notified and affected customers are being informed. No affected count was provided in the primary statement.\n\n✅ *Required action*\nVerify order-related requests through official channels and confirm supplier containment.\n\n🔗 *Sources*\nhttps://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184",
+            "website": "Title: Sprinting Software exposure affects Salling catering customers\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Salling Group confirmed a separate data exposure at its external partner Sprinting Software involving email addresses and phone numbers for Føtex and Bilka Mad Ud Af Huset catering orders. Orders proceed normally. Identified access was closed, authorities notified and affected customers are being informed. No affected count was provided in the primary statement.\n\nAffected Technologies: Catering customer contact information\n\nTimeline:\n2026-12-23: public announcement or material update.\n\nMitigation and Immediate Actions:\nVerify order-related requests through official channels and confirm supplier containment.\n\nReferences:\nhttps://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184"
+          },
+          "translations": {
+            "ar": {
+              "title": "تعرض بيانات لدى Sprinting Software يؤثر على عملاء خدمات الطعام لدى Salling",
+              "type": "خبر سيبراني – اختراق بيانات",
+              "product": "Sprinting Software / Salling catering",
+              "summary": "أكدت مجموعة Salling تعرضاً منفصلاً للبيانات لدى شريكها Sprinting Software يشمل عناوين البريد وأرقام هواتف عملاء طلبات الطعام من Føtex وBilka Mad Ud Af Huset. الطلبات مستمرة بصورة طبيعية. أُغلق الوصول المحدد وأُبلغت السلطات ويجري إخطار المعنيين. لم يحدد الإعلان الرسمي العدد.",
+              "recommended_action": "تحقق من الطلبات المتعلقة بالحجوزات عبر القنوات الرسمية وتأكد من احتواء حادث المورد.",
+              "relevant_audience": "عملاء خدمات الطعام وفرق أمن الموردين",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nالإفصاح الأصلي: 2026-12-23. لا يزال التطور مهماً؛ سبب تأخر الرصد غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق بيانات\n\n*المنتج:* Sprinting Software / Salling catering\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2026-12-23: إعلان عام أو تحديث جوهري.\nتوثيق التقرير: 2026-12-25T07:59:57.117Z\n\n🎯 *الجمهور المعني:* عملاء خدمات الطعام وفرق أمن الموردين\n\n📝 *الملخص*\nأكدت مجموعة Salling تعرضاً منفصلاً للبيانات لدى شريكها Sprinting Software يشمل عناوين البريد وأرقام هواتف عملاء طلبات الطعام من Føtex وBilka Mad Ud Af Huset. الطلبات مستمرة بصورة طبيعية. أُغلق الوصول المحدد وأُبلغت السلطات ويجري إخطار المعنيين. لم يحدد الإعلان الرسمي العدد.\n\n✅ *الإجراء المطلوب*\nتحقق من الطلبات المتعلقة بالحجوزات عبر القنوات الرسمية وتأكد من احتواء حادث المورد.\n\n🔗 *المصادر*\nhttps://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184",
+                "website": "العنوان: تعرض بيانات لدى Sprinting Software يؤثر على عملاء خدمات الطعام لدى Salling\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت مجموعة Salling تعرضاً منفصلاً للبيانات لدى شريكها Sprinting Software يشمل عناوين البريد وأرقام هواتف عملاء طلبات الطعام من Føtex وBilka Mad Ud Af Huset. الطلبات مستمرة بصورة طبيعية. أُغلق الوصول المحدد وأُبلغت السلطات ويجري إخطار المعنيين. لم يحدد الإعلان الرسمي العدد.\n\nالنطاق المتأثر: Sprinting Software / Salling catering\n\nالتسلسل الزمني:\n2026-12-23: إعلان عام أو تحديث جوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الطلبات المتعلقة بالحجوزات عبر القنوات الرسمية وتأكد من احتواء حادث المورد.\n\nالمراجع:\nhttps://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184"
+            ],
+            "checked_at": "2026-12-25T08:58:50.663Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-convercus-loyalty-platform-2026-12-23",
+      "type": "news",
+      "title": "Convercus confirms data copying in loyalty-platform incident",
+      "product": "Convercus loyalty platform",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T07:59:57.117Z",
+      "updated_at": "2026-12-25T07:59:57.117Z",
+      "display_identity": {
+        "product": "Convercus loyalty platform",
+        "affected_organizations": [
+          {
+            "name": "Convercus",
+            "domain": "convercus.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-convercus-loyalty-platform-data-copied-2026-12-23",
+          "title": "Convercus confirms data copying in loyalty-platform incident",
+          "type": "Cyber News – Data Breach",
+          "product": "Convercus loyalty platform",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T07:59:57.117Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.convercus.com/news/aktuelle-sicherheitsinformation"
+          ],
+          "summary": "Convercus detected unauthorized access on 19 December and says investigations indicate data was copied. It blocked the platform immediately, notified affected retail clients and began gradual restoration on 23 December. Specific retailers, affected fields and counts have not been disclosed by the provider.",
+          "recommended_action": "Retailers should confirm scope and restoration with the provider; participants should verify messages through their retailer.",
+          "relevant_audience": "Retailers and loyalty-program participants",
+          "display_identity": {
+            "product": "Convercus loyalty platform",
+            "affected_organizations": [
+              {
+                "name": "Convercus",
+                "domain": "convercus.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Loyalty platform; specific datasets unknown"
+          ],
+          "timeline": [
+            "2026-12-23: public announcement or material update."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-23. The development remains actionable; the reason for delayed discovery is unconfirmed.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Convercus loyalty platform\n*Severity:* Not rated\n*Affected scope:* Loyalty platform; specific datasets unknown\n\n📅 *Timeline*\n2026-12-23: public announcement or material update.\nReport recorded: 2026-12-25T07:59:57.117Z\n\n🎯 *Relevant audience:* Retailers and loyalty-program participants\n\n📝 *Summary*\nConvercus detected unauthorized access on 19 December and says investigations indicate data was copied. It blocked the platform immediately, notified affected retail clients and began gradual restoration on 23 December. Specific retailers, affected fields and counts have not been disclosed by the provider.\n\n✅ *Required action*\nRetailers should confirm scope and restoration with the provider; participants should verify messages through their retailer.\n\n🔗 *Sources*\nhttps://www.convercus.com/news/aktuelle-sicherheitsinformation",
+            "website": "Title: Convercus confirms data copying in loyalty-platform incident\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Convercus detected unauthorized access on 19 December and says investigations indicate data was copied. It blocked the platform immediately, notified affected retail clients and began gradual restoration on 23 December. Specific retailers, affected fields and counts have not been disclosed by the provider.\n\nAffected Technologies: Loyalty platform; specific datasets unknown\n\nTimeline:\n2026-12-23: public announcement or material update.\n\nMitigation and Immediate Actions:\nRetailers should confirm scope and restoration with the provider; participants should verify messages through their retailer.\n\nReferences:\nhttps://www.convercus.com/news/aktuelle-sicherheitsinformation"
+          },
+          "translations": {
+            "ar": {
+              "title": "Convercus تؤكد نسخ بيانات في حادث منصة الولاء",
+              "type": "خبر سيبراني – اختراق بيانات",
+              "product": "Convercus loyalty platform",
+              "summary": "رصدت Convercus وصولاً غير مصرح به في 19 ديسمبر وتشير التحقيقات إلى نسخ بيانات. أوقفت المنصة فوراً وأخطرت عملاءها من متاجر التجزئة وبدأت الاستعادة تدريجياً في 23 ديسمبر. لم يحدد المزود المتاجر أو فئات البيانات أو الأعداد.",
+              "recommended_action": "على المتاجر تحديد النطاق والاستعادة مع المزود وعلى المشاركين التحقق من الرسائل عبر المتجر.",
+              "relevant_audience": "متاجر التجزئة والمشاركون في برامج الولاء",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nالإفصاح الأصلي: 2026-12-23. لا يزال التطور مهماً؛ سبب تأخر الرصد غير مؤكد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق بيانات\n\n*المنتج:* Convercus loyalty platform\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2026-12-23: إعلان عام أو تحديث جوهري.\nتوثيق التقرير: 2026-12-25T07:59:57.117Z\n\n🎯 *الجمهور المعني:* متاجر التجزئة والمشاركون في برامج الولاء\n\n📝 *الملخص*\nرصدت Convercus وصولاً غير مصرح به في 19 ديسمبر وتشير التحقيقات إلى نسخ بيانات. أوقفت المنصة فوراً وأخطرت عملاءها من متاجر التجزئة وبدأت الاستعادة تدريجياً في 23 ديسمبر. لم يحدد المزود المتاجر أو فئات البيانات أو الأعداد.\n\n✅ *الإجراء المطلوب*\nعلى المتاجر تحديد النطاق والاستعادة مع المزود وعلى المشاركين التحقق من الرسائل عبر المتجر.\n\n🔗 *المصادر*\nhttps://www.convercus.com/news/aktuelle-sicherheitsinformation",
+                "website": "العنوان: Convercus تؤكد نسخ بيانات في حادث منصة الولاء\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق بيانات\nTLP: CLEAR\n\nنظرة عامة: رصدت Convercus وصولاً غير مصرح به في 19 ديسمبر وتشير التحقيقات إلى نسخ بيانات. أوقفت المنصة فوراً وأخطرت عملاءها من متاجر التجزئة وبدأت الاستعادة تدريجياً في 23 ديسمبر. لم يحدد المزود المتاجر أو فئات البيانات أو الأعداد.\n\nالنطاق المتأثر: Convercus loyalty platform\n\nالتسلسل الزمني:\n2026-12-23: إعلان عام أو تحديث جوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المتاجر تحديد النطاق والاستعادة مع المزود وعلى المشاركين التحقق من الرسائل عبر المتجر.\n\nالمراجع:\nhttps://www.convercus.com/news/aktuelle-sicherheitsinformation"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.convercus.com/news/aktuelle-sicherheitsinformation"
+            ],
+            "checked_at": "2026-12-25T08:58:50.663Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-bon-group-ransomware-2026-12-24",
+      "type": "news",
+      "title": "Bon Group says investigation found no personal-data leakage in ransomware incident",
+      "product": "Bon Group restaurant systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T07:59:57.117Z",
+      "updated_at": "2026-12-25T07:59:57.117Z",
+      "display_identity": {
+        "product": "Bon Group restaurant systems",
+        "affected_organizations": [
+          {
+            "name": "Bon Group"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-bon-group-ransomware-no-personal-data-leak-2026-12-24",
+          "title": "Bon Group says investigation found no personal-data leakage in ransomware incident",
+          "type": "Cyber News – Ransomware",
+          "product": "Bon Group restaurant systems",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T07:59:57.117Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://biz.chosun.com/en/en-retail/2026/12/24/OJFLYZWBE5EQ3MYR7OJC32DQZU/",
+            "https://www.yna.co.kr/view/AKR20261224109900030",
+            "https://www.news1.kr/en/industry/1000022141"
+          ],
+          "summary": "Bon Group stated on 24 December that external specialists investigating the 12 December ransomware incident found no personal-data leakage involving customers or employees. This supersedes the earlier possible-exposure warning. Initial ordering, kiosks and POS disruption was reported; relevant Korean authorities were notified. Full restoration or other impacts have not been established.",
+          "recommended_action": "Follow company restoration instructions and validate restored systems.",
+          "relevant_audience": "Restaurant operators and IT teams",
+          "display_identity": {
+            "product": "Bon Group restaurant systems",
+            "affected_organizations": [
+              {
+                "name": "Bon Group"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Restaurant systems; no personal-data leakage found"
+          ],
+          "timeline": [
+            "2026-12-24: public announcement or material update."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Ransomware\n\n*Product:* Bon Group restaurant systems\n*Severity:* Not rated\n*Affected scope:* Restaurant systems; no personal-data leakage found\n\n📅 *Timeline*\n2026-12-24: public announcement or material update.\nReport recorded: 2026-12-25T07:59:57.117Z\n\n🎯 *Relevant audience:* Restaurant operators and IT teams\n\n📝 *Summary*\nBon Group stated on 24 December that external specialists investigating the 12 December ransomware incident found no personal-data leakage involving customers or employees. This supersedes the earlier possible-exposure warning. Initial ordering, kiosks and POS disruption was reported; relevant Korean authorities were notified. Full restoration or other impacts have not been established.\n\n✅ *Required action*\nFollow company restoration instructions and validate restored systems.\n\n🔗 *Sources*\nhttps://biz.chosun.com/en/en-retail/2026/12/24/OJFLYZWBE5EQ3MYR7OJC32DQZU/\nhttps://www.yna.co.kr/view/AKR20261224109900030\nhttps://www.news1.kr/en/industry/1000022141",
+            "website": "Title: Bon Group says investigation found no personal-data leakage in ransomware incident\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Ransomware\nTLP: CLEAR\n\nOverview: Bon Group stated on 24 December that external specialists investigating the 12 December ransomware incident found no personal-data leakage involving customers or employees. This supersedes the earlier possible-exposure warning. Initial ordering, kiosks and POS disruption was reported; relevant Korean authorities were notified. Full restoration or other impacts have not been established.\n\nAffected Technologies: Restaurant systems; no personal-data leakage found\n\nTimeline:\n2026-12-24: public announcement or material update.\n\nMitigation and Immediate Actions:\nFollow company restoration instructions and validate restored systems.\n\nReferences:\nhttps://biz.chosun.com/en/en-retail/2026/12/24/OJFLYZWBE5EQ3MYR7OJC32DQZU/\nhttps://www.yna.co.kr/view/AKR20261224109900030\nhttps://www.news1.kr/en/industry/1000022141"
+          },
+          "translations": {
+            "ar": {
+              "title": "Bon Group: التحقيق لم يجد تسرب بيانات شخصية في حادث الفدية",
+              "type": "خبر سيبراني – برمجيات فدية",
+              "product": "Bon Group restaurant systems",
+              "summary": "أعلنت Bon Group في 24 ديسمبر أن مختصين خارجيين حققوا في حادث الفدية بتاريخ 12 ديسمبر ولم يجدوا تسرباً للبيانات الشخصية للعملاء أو الموظفين. تحل النتيجة محل التحذير السابق من احتمال التسرب. أُبلغ عن تعطل أولي للطلبات والأكشاك ونقاط البيع وأُخطرت الجهات الكورية المعنية. لم تثبت الاستعادة الكاملة أو الآثار الأخرى.",
+              "recommended_action": "اتبع تعليمات الاستعادة الرسمية وتحقق من سلامة الأنظمة المستعادة.",
+              "relevant_audience": "مشغلو المطاعم وفرق تقنية المعلومات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – برمجيات فدية\n\n*المنتج:* Bon Group restaurant systems\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2026-12-24: إعلان عام أو تحديث جوهري.\nتوثيق التقرير: 2026-12-25T07:59:57.117Z\n\n🎯 *الجمهور المعني:* مشغلو المطاعم وفرق تقنية المعلومات\n\n📝 *الملخص*\nأعلنت Bon Group في 24 ديسمبر أن مختصين خارجيين حققوا في حادث الفدية بتاريخ 12 ديسمبر ولم يجدوا تسرباً للبيانات الشخصية للعملاء أو الموظفين. تحل النتيجة محل التحذير السابق من احتمال التسرب. أُبلغ عن تعطل أولي للطلبات والأكشاك ونقاط البيع وأُخطرت الجهات الكورية المعنية. لم تثبت الاستعادة الكاملة أو الآثار الأخرى.\n\n✅ *الإجراء المطلوب*\nاتبع تعليمات الاستعادة الرسمية وتحقق من سلامة الأنظمة المستعادة.\n\n🔗 *المصادر*\nhttps://biz.chosun.com/en/en-retail/2026/12/24/OJFLYZWBE5EQ3MYR7OJC32DQZU/\nhttps://www.yna.co.kr/view/AKR20261224109900030\nhttps://www.news1.kr/en/industry/1000022141",
+                "website": "العنوان: Bon Group: التحقيق لم يجد تسرب بيانات شخصية في حادث الفدية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – برمجيات فدية\nTLP: CLEAR\n\nنظرة عامة: أعلنت Bon Group في 24 ديسمبر أن مختصين خارجيين حققوا في حادث الفدية بتاريخ 12 ديسمبر ولم يجدوا تسرباً للبيانات الشخصية للعملاء أو الموظفين. تحل النتيجة محل التحذير السابق من احتمال التسرب. أُبلغ عن تعطل أولي للطلبات والأكشاك ونقاط البيع وأُخطرت الجهات الكورية المعنية. لم تثبت الاستعادة الكاملة أو الآثار الأخرى.\n\nالنطاق المتأثر: Bon Group restaurant systems\n\nالتسلسل الزمني:\n2026-12-24: إعلان عام أو تحديث جوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع تعليمات الاستعادة الرسمية وتحقق من سلامة الأنظمة المستعادة.\n\nالمراجع:\nhttps://biz.chosun.com/en/en-retail/2026/12/24/OJFLYZWBE5EQ3MYR7OJC32DQZU/\nhttps://www.yna.co.kr/view/AKR20261224109900030\nhttps://www.news1.kr/en/industry/1000022141"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://biz.chosun.com/en/en-retail/2026/12/24/OJFLYZWBE5EQ3MYR7OJC32DQZU/",
+              "https://www.yna.co.kr/view/AKR20261224109900030",
+              "https://www.news1.kr/en/industry/1000022141"
+            ],
+            "checked_at": "2026-12-25T08:58:50.663Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-japan-mlit-email-2026-12-25",
+      "type": "news",
+      "title": "Japan transport ministry confirms unauthorized viewing of some email",
+      "product": "Japan MLIT email system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T08:58:50.663Z",
+      "updated_at": "2026-12-25T08:58:50.663Z",
+      "display_identity": {
+        "product": "Japan MLIT email system",
+        "affected_organizations": [
+          {
+            "name": "Japan MLIT",
+            "domain": "mlit.go.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-japan-mlit-email-unauthorized-access-2026-12-25",
+          "title": "Japan transport ministry confirms unauthorized viewing of some email",
+          "type": "Cyber News – Data Breach",
+          "product": "Japan MLIT email system",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T08:58:50.663Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.mlit.go.jp/report/press/joho02_hh_000008.html"
+          ],
+          "summary": "The ministry announced that unauthorized access to its email system on 16 December resulted in third-party viewing of some messages and possible personal-information exposure. Measures to prevent further harm were taken and the system continues operating. Investigation continues; affected count, data categories and access method are unestablished.",
+          "recommended_action": "Verify unexpected messages through official channels; review access, revoke unauthorized sessions and preserve evidence.",
+          "relevant_audience": "Ministry correspondents and government email security teams",
+          "display_identity": {
+            "product": "Japan MLIT email system",
+            "affected_organizations": [
+              {
+                "name": "Japan MLIT",
+                "domain": "mlit.go.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Some messages viewed; possible personal-data exposure"
+          ],
+          "timeline": [
+            "2026-12-25: public announcement or material update."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Japan MLIT email system\n*Severity:* Not rated\n*Affected scope:* Some messages viewed; possible personal-data exposure\n\n📅 *Timeline*\n2026-12-25: public announcement or material update.\nReport recorded: 2026-12-25T08:58:50.663Z\n\n🎯 *Relevant audience:* Ministry correspondents and government email security teams\n\n📝 *Summary*\nThe ministry announced that unauthorized access to its email system on 16 December resulted in third-party viewing of some messages and possible personal-information exposure. Measures to prevent further harm were taken and the system continues operating. Investigation continues; affected count, data categories and access method are unestablished.\n\n✅ *Required action*\nVerify unexpected messages through official channels; review access, revoke unauthorized sessions and preserve evidence.\n\n🔗 *Sources*\nhttps://www.mlit.go.jp/report/press/joho02_hh_000008.html",
+            "website": "Title: Japan transport ministry confirms unauthorized viewing of some email\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: The ministry announced that unauthorized access to its email system on 16 December resulted in third-party viewing of some messages and possible personal-information exposure. Measures to prevent further harm were taken and the system continues operating. Investigation continues; affected count, data categories and access method are unestablished.\n\nAffected Technologies: Some messages viewed; possible personal-data exposure\n\nTimeline:\n2026-12-25: public announcement or material update.\n\nMitigation and Immediate Actions:\nVerify unexpected messages through official channels; review access, revoke unauthorized sessions and preserve evidence.\n\nReferences:\nhttps://www.mlit.go.jp/report/press/joho02_hh_000008.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "وزارة النقل اليابانية تؤكد الاطلاع غير المصرح به على بعض الرسائل",
+              "type": "خبر سيبراني – اختراق بيانات",
+              "product": "Japan MLIT email system",
+              "summary": "أعلنت الوزارة أن وصولاً غير مصرح به إلى البريد في 16 ديسمبر أدى إلى اطلاع طرف ثالث على بعض الرسائل واحتمال تعرض معلومات شخصية. اتخذت إجراءات لمنع امتداد الضرر ويستمر تشغيل النظام. التحقيق مستمر؛ العدد وفئات البيانات وطريقة الوصول غير مثبتة.",
+              "recommended_action": "تحقق من الرسائل غير المتوقعة عبر القنوات الرسمية وراجع الوصول وأنهِ الجلسات غير المصرح بها واحفظ الأدلة.",
+              "relevant_audience": "المراسلون مع الوزارة وفرق أمن البريد الحكومي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق بيانات\n\n*المنتج:* Japan MLIT email system\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2026-12-25: إعلان عام أو تحديث جوهري.\nتوثيق التقرير: 2026-12-25T08:58:50.663Z\n\n🎯 *الجمهور المعني:* المراسلون مع الوزارة وفرق أمن البريد الحكومي\n\n📝 *الملخص*\nأعلنت الوزارة أن وصولاً غير مصرح به إلى البريد في 16 ديسمبر أدى إلى اطلاع طرف ثالث على بعض الرسائل واحتمال تعرض معلومات شخصية. اتخذت إجراءات لمنع امتداد الضرر ويستمر تشغيل النظام. التحقيق مستمر؛ العدد وفئات البيانات وطريقة الوصول غير مثبتة.\n\n✅ *الإجراء المطلوب*\nتحقق من الرسائل غير المتوقعة عبر القنوات الرسمية وراجع الوصول وأنهِ الجلسات غير المصرح بها واحفظ الأدلة.\n\n🔗 *المصادر*\nhttps://www.mlit.go.jp/report/press/joho02_hh_000008.html",
+                "website": "العنوان: وزارة النقل اليابانية تؤكد الاطلاع غير المصرح به على بعض الرسائل\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق بيانات\nTLP: CLEAR\n\nنظرة عامة: أعلنت الوزارة أن وصولاً غير مصرح به إلى البريد في 16 ديسمبر أدى إلى اطلاع طرف ثالث على بعض الرسائل واحتمال تعرض معلومات شخصية. اتخذت إجراءات لمنع امتداد الضرر ويستمر تشغيل النظام. التحقيق مستمر؛ العدد وفئات البيانات وطريقة الوصول غير مثبتة.\n\nالنطاق المتأثر: Japan MLIT email system\n\nالتسلسل الزمني:\n2026-12-25: إعلان عام أو تحديث جوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الرسائل غير المتوقعة عبر القنوات الرسمية وراجع الوصول وأنهِ الجلسات غير المصرح بها واحفظ الأدلة.\n\nالمراجع:\nhttps://www.mlit.go.jp/report/press/joho02_hh_000008.html"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.mlit.go.jp/report/press/joho02_hh_000008.html"
+            ],
+            "checked_at": "2026-12-25T08:58:50.663Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-japan-kokusen-odk-2026-12-24",
+      "type": "news",
+      "title": "Japan consumer affairs training site reports potential exposure of up to 7,238 people",
+      "product": "Consumer Affairs Center training site / ODK Solutions",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T08:58:50.663Z",
+      "updated_at": "2026-12-25T08:58:50.663Z",
+      "display_identity": {
+        "product": "Consumer Affairs Center training site / ODK Solutions",
+        "affected_organizations": [
+          {
+            "name": "National Consumer Affairs Center of Japan",
+            "domain": "kokusen.go.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-japan-kokusen-odk-training-2026-12-24",
+          "title": "Japan consumer affairs training site reports potential exposure of up to 7,238 people",
+          "type": "Cyber News – Data Breach",
+          "product": "Consumer Affairs Center training site / ODK Solutions",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T08:58:50.663Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.kokusen.go.jp/hello/data/kk-20261224.html",
+            "https://komori.app/company/3839/disclosure/20261224502838"
+          ],
+          "summary": "The National Consumer Affairs Center confirmed unauthorized access to its training-registration and online-delivery website managed by ODK Solutions. The supplier notified the center on 23 December and the site was closed that day. Up to 7,238 individuals may be affected; exact data fields and scope remain under investigation. No relationship to other ODK incidents is established.",
+          "recommended_action": "Follow official updates and verify training or account communications; review supplier access and scope once identified.",
+          "relevant_audience": "Training registrants and supplier security teams",
+          "display_identity": {
+            "product": "Consumer Affairs Center training site / ODK Solutions",
+            "affected_organizations": [
+              {
+                "name": "National Consumer Affairs Center of Japan",
+                "domain": "kokusen.go.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Up to 7,238 potentially affected"
+          ],
+          "timeline": [
+            "2026-12-24: public announcement or material update."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Consumer Affairs Center training site / ODK Solutions\n*Severity:* Not rated\n*Affected scope:* Up to 7,238 potentially affected\n\n📅 *Timeline*\n2026-12-24: public announcement or material update.\nReport recorded: 2026-12-25T08:58:50.663Z\n\n🎯 *Relevant audience:* Training registrants and supplier security teams\n\n📝 *Summary*\nThe National Consumer Affairs Center confirmed unauthorized access to its training-registration and online-delivery website managed by ODK Solutions. The supplier notified the center on 23 December and the site was closed that day. Up to 7,238 individuals may be affected; exact data fields and scope remain under investigation. No relationship to other ODK incidents is established.\n\n✅ *Required action*\nFollow official updates and verify training or account communications; review supplier access and scope once identified.\n\n🔗 *Sources*\nhttps://www.kokusen.go.jp/hello/data/kk-20261224.html\nhttps://komori.app/company/3839/disclosure/20261224502838",
+            "website": "Title: Japan consumer affairs training site reports potential exposure of up to 7,238 people\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: The National Consumer Affairs Center confirmed unauthorized access to its training-registration and online-delivery website managed by ODK Solutions. The supplier notified the center on 23 December and the site was closed that day. Up to 7,238 individuals may be affected; exact data fields and scope remain under investigation. No relationship to other ODK incidents is established.\n\nAffected Technologies: Up to 7,238 potentially affected\n\nTimeline:\n2026-12-24: public announcement or material update.\n\nMitigation and Immediate Actions:\nFollow official updates and verify training or account communications; review supplier access and scope once identified.\n\nReferences:\nhttps://www.kokusen.go.jp/hello/data/kk-20261224.html\nhttps://komori.app/company/3839/disclosure/20261224502838"
+          },
+          "translations": {
+            "ar": {
+              "title": "موقع تدريب ياباني يعلن احتمال تعرض بيانات 7,238 شخصاً",
+              "type": "خبر سيبراني – اختراق بيانات",
+              "product": "Consumer Affairs Center training site / ODK Solutions",
+              "summary": "أكد المركز الوطني لشؤون المستهلك في اليابان وصولاً غير مصرح به إلى موقع تسجيل وتقديم الدورات الذي تديره ODK Solutions. أخطر المورد المركز في 23 ديسمبر وأُغلق الموقع في اليوم نفسه. قد يتأثر ما يصل إلى 7,238 شخصاً؛ فئات البيانات والنطاق قيد التحقيق. لم تثبت صلة بحوادث أخرى لدى المورد.",
+              "recommended_action": "تابع التحديثات الرسمية وتحقق من رسائل التدريب أو الحسابات وراجع وصول المورد والنطاق عند تحديده.",
+              "relevant_audience": "مسجلو الدورات وفرق أمن الموردين",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق بيانات\n\n*المنتج:* Consumer Affairs Center training site / ODK Solutions\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2026-12-24: إعلان عام أو تحديث جوهري.\nتوثيق التقرير: 2026-12-25T08:58:50.663Z\n\n🎯 *الجمهور المعني:* مسجلو الدورات وفرق أمن الموردين\n\n📝 *الملخص*\nأكد المركز الوطني لشؤون المستهلك في اليابان وصولاً غير مصرح به إلى موقع تسجيل وتقديم الدورات الذي تديره ODK Solutions. أخطر المورد المركز في 23 ديسمبر وأُغلق الموقع في اليوم نفسه. قد يتأثر ما يصل إلى 7,238 شخصاً؛ فئات البيانات والنطاق قيد التحقيق. لم تثبت صلة بحوادث أخرى لدى المورد.\n\n✅ *الإجراء المطلوب*\nتابع التحديثات الرسمية وتحقق من رسائل التدريب أو الحسابات وراجع وصول المورد والنطاق عند تحديده.\n\n🔗 *المصادر*\nhttps://www.kokusen.go.jp/hello/data/kk-20261224.html\nhttps://komori.app/company/3839/disclosure/20261224502838",
+                "website": "العنوان: موقع تدريب ياباني يعلن احتمال تعرض بيانات 7,238 شخصاً\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق بيانات\nTLP: CLEAR\n\nنظرة عامة: أكد المركز الوطني لشؤون المستهلك في اليابان وصولاً غير مصرح به إلى موقع تسجيل وتقديم الدورات الذي تديره ODK Solutions. أخطر المورد المركز في 23 ديسمبر وأُغلق الموقع في اليوم نفسه. قد يتأثر ما يصل إلى 7,238 شخصاً؛ فئات البيانات والنطاق قيد التحقيق. لم تثبت صلة بحوادث أخرى لدى المورد.\n\nالنطاق المتأثر: Consumer Affairs Center training site / ODK Solutions\n\nالتسلسل الزمني:\n2026-12-24: إعلان عام أو تحديث جوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nتابع التحديثات الرسمية وتحقق من رسائل التدريب أو الحسابات وراجع وصول المورد والنطاق عند تحديده.\n\nالمراجع:\nhttps://www.kokusen.go.jp/hello/data/kk-20261224.html\nhttps://komori.app/company/3839/disclosure/20261224502838"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.kokusen.go.jp/hello/data/kk-20261224.html",
+              "https://komori.app/company/3839/disclosure/20261224502838"
+            ],
+            "checked_at": "2026-12-25T08:58:50.663Z",
+            "reason": "Deliberate sector targeting not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-japan-cabinet-arara-2026-12-24",
+      "type": "news",
+      "title": "Japan Cabinet Office confirms 61,751 distinct email addresses leaked via Arara Message",
+      "product": "Japan Cabinet Office newsletters / Arara Message",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-25T08:58:50.663Z",
+      "updated_at": "2026-12-25T08:58:50.663Z",
+      "display_identity": {
+        "product": "Japan Cabinet Office newsletters / Arara Message",
+        "affected_organizations": [
+          {
+            "name": "Japan Cabinet Office",
+            "domain": "cao.go.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-japan-cabinet-arara-61751-2026-12-24",
+          "title": "Japan Cabinet Office confirms 61,751 distinct email addresses leaked via Arara Message",
+          "type": "Cyber News – Data Breach",
+          "product": "Japan Cabinet Office newsletters / Arara Message",
+          "severity": "Not rated",
+          "reported_at": "2026-12-25T08:58:50.663Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.cao.go.jp/others/csi/security/20261224notice.html",
+            "https://www.cao.go.jp/others/csi/security/20261224notice.pdf"
+          ],
+          "summary": "The Cabinet Office's customer-specific final report on the previously disclosed 29 October Arara Message incident confirms 62,863 email-address records or 61,751 distinct addresses after deduplication were leaked. Additional registration fields vary by newsletter and include names, demographic or organization information in some cases. These are addresses, not unique people, and part of the existing supplier incident. Individual notifications are underway; a more secure service is planned for resuming newsletters.",
+          "recommended_action": "Verify unexpected messages independently; migration teams should validate new service access and monitor delivery.",
+          "relevant_audience": "Newsletter subscribers and supplier security administrators",
+          "display_identity": {
+            "product": "Japan Cabinet Office newsletters / Arara Message",
+            "affected_organizations": [
+              {
+                "name": "Japan Cabinet Office",
+                "domain": "cao.go.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "61,751 distinct email addresses; additional fields depend on newsletter"
+          ],
+          "timeline": [
+            "2026-12-24: public announcement or material update."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Japan Cabinet Office newsletters / Arara Message\n*Severity:* Not rated\n*Affected scope:* 61,751 distinct email addresses; additional fields depend on newsletter\n\n📅 *Timeline*\n2026-12-24: public announcement or material update.\nReport recorded: 2026-12-25T08:58:50.663Z\n\n🎯 *Relevant audience:* Newsletter subscribers and supplier security administrators\n\n📝 *Summary*\nThe Cabinet Office's customer-specific final report on the previously disclosed 29 October Arara Message incident confirms 62,863 email-address records or 61,751 distinct addresses after deduplication were leaked. Additional registration fields vary by newsletter and include names, demographic or organization information in some cases. These are addresses, not unique people, and part of the existing supplier incident. Individual notifications are underway; a more secure service is planned for resuming newsletters.\n\n✅ *Required action*\nVerify unexpected messages independently; migration teams should validate new service access and monitor delivery.\n\n🔗 *Sources*\nhttps://www.cao.go.jp/others/csi/security/20261224notice.html\nhttps://www.cao.go.jp/others/csi/security/20261224notice.pdf",
+            "website": "Title: Japan Cabinet Office confirms 61,751 distinct email addresses leaked via Arara Message\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: The Cabinet Office's customer-specific final report on the previously disclosed 29 October Arara Message incident confirms 62,863 email-address records or 61,751 distinct addresses after deduplication were leaked. Additional registration fields vary by newsletter and include names, demographic or organization information in some cases. These are addresses, not unique people, and part of the existing supplier incident. Individual notifications are underway; a more secure service is planned for resuming newsletters.\n\nAffected Technologies: 61,751 distinct email addresses; additional fields depend on newsletter\n\nTimeline:\n2026-12-24: public announcement or material update.\n\nMitigation and Immediate Actions:\nVerify unexpected messages independently; migration teams should validate new service access and monitor delivery.\n\nReferences:\nhttps://www.cao.go.jp/others/csi/security/20261224notice.html\nhttps://www.cao.go.jp/others/csi/security/20261224notice.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "مكتب مجلس الوزراء الياباني يؤكد تسرب 61,751 عنوان بريد مختلف عبر Arara",
+              "type": "خبر سيبراني – اختراق بيانات",
+              "product": "Japan Cabinet Office newsletters / Arara Message",
+              "summary": "أكد التقرير النهائي لمكتب مجلس الوزراء الياباني بشأن حادث Arara Message المعلن سابقاً في 29 أكتوبر تسرب 62,863 سجل بريد إلكتروني أو 61,751 عنواناً مختلفاً بعد إزالة التكرار. تختلف فئات التسجيل الإضافية بين النشرات وتشمل في بعض الحالات الأسماء أو معلومات ديموغرافية أو بيانات الجهات. هذه أعداد عناوين وليست أشخاصاً فريدين وهي جزء من حادث المورد السابق. يجري الإخطار الفردي ويُخطط لخدمة أكثر أماناً لاستئناف النشرات.",
+              "recommended_action": "تحقق من الرسائل غير المتوقعة بصورة مستقلة وعلى فرق الانتقال التحقق من وصول الخدمة الجديدة ورصد الإرسال.",
+              "relevant_audience": "مشتركو النشرات ومسؤولو أمن الموردين",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق بيانات\n\n*المنتج:* Japan Cabinet Office newsletters / Arara Message\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2026-12-24: إعلان عام أو تحديث جوهري.\nتوثيق التقرير: 2026-12-25T08:58:50.663Z\n\n🎯 *الجمهور المعني:* مشتركو النشرات ومسؤولو أمن الموردين\n\n📝 *الملخص*\nأكد التقرير النهائي لمكتب مجلس الوزراء الياباني بشأن حادث Arara Message المعلن سابقاً في 29 أكتوبر تسرب 62,863 سجل بريد إلكتروني أو 61,751 عنواناً مختلفاً بعد إزالة التكرار. تختلف فئات التسجيل الإضافية بين النشرات وتشمل في بعض الحالات الأسماء أو معلومات ديموغرافية أو بيانات الجهات. هذه أعداد عناوين وليست أشخاصاً فريدين وهي جزء من حادث المورد السابق. يجري الإخطار الفردي ويُخطط لخدمة أكثر أماناً لاستئناف النشرات.\n\n✅ *الإجراء المطلوب*\nتحقق من الرسائل غير المتوقعة بصورة مستقلة وعلى فرق الانتقال التحقق من وصول الخدمة الجديدة ورصد الإرسال.\n\n🔗 *المصادر*\nhttps://www.cao.go.jp/others/csi/security/20261224notice.html\nhttps://www.cao.go.jp/others/csi/security/20261224notice.pdf",
+                "website": "العنوان: مكتب مجلس الوزراء الياباني يؤكد تسرب 61,751 عنوان بريد مختلف عبر Arara\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق بيانات\nTLP: CLEAR\n\nنظرة عامة: أكد التقرير النهائي لمكتب مجلس الوزراء الياباني بشأن حادث Arara Message المعلن سابقاً في 29 أكتوبر تسرب 62,863 سجل بريد إلكتروني أو 61,751 عنواناً مختلفاً بعد إزالة التكرار. تختلف فئات التسجيل الإضافية بين النشرات وتشمل في بعض الحالات الأسماء أو معلومات ديموغرافية أو بيانات الجهات. هذه أعداد عناوين وليست أشخاصاً فريدين وهي جزء من حادث المورد السابق. يجري الإخطار الفردي ويُخطط لخدمة أكثر أماناً لاستئناف النشرات.\n\nالنطاق المتأثر: Japan Cabinet Office newsletters / Arara Message\n\nالتسلسل الزمني:\n2026-12-24: إعلان عام أو تحديث جوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الرسائل غير المتوقعة بصورة مستقلة وعلى فرق الانتقال التحقق من وصول الخدمة الجديدة ورصد الإرسال.\n\nالمراجع:\nhttps://www.cao.go.jp/others/csi/security/20261224notice.html\nhttps://www.cao.go.jp/others/csi/security/20261224notice.pdf"
+              }
+            }
+          },
+          "delayed_alert": null,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cao.go.jp/others/csi/security/20261224notice.html",
+              "https://www.cao.go.jp/others/csi/security/20261224notice.pdf"
+            ],
+            "checked_at": "2026-12-25T08:58:50.663Z",
+            "reason": "Deliberate sector targeting not established."
           }
         }
       ]
