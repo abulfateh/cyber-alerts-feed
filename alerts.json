@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-26T20:57:28.033Z",
+    "last_included_at": "2026-12-26T23:57:48.151Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2151,
+    "records": 2152,
     "vulnerability": 548,
-    "news": 1603,
+    "news": 1604,
     "updates": 2160
   },
   "items": [
@@ -28509,12 +28509,12 @@
     {
       "id": "news-tc8oqq",
       "type": "news",
-      "title": "Pipedream Connect and Workflows — Recovery Delay",
-      "product": "Pipedream Connect and Workflows",
+      "title": "Pipedream permanently deprecates Workflows and String following security incident",
+      "product": "Pipedream Workflows and String",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-08T18:04:06.422Z",
-      "updated_at": "2026-12-08T20:56:43.463Z",
+      "updated_at": "2026-12-26T23:57:48.151Z",
       "events": [
         {
           "id": "evt-2026-12-08-2eu1hq",
@@ -28539,8 +28539,86 @@
           "summary": "Pipedream pushed back its Connect recovery estimate by three days to 12 December at 01:00 UTC (11 December, 5 p.m. PST). It will update Workflows separately and gave no revised date for that service. Pipedream previously confirmed that it can receive incoming events, but has not confirmed that delivery to webhooks or workflows has resumed.",
           "recommended_action": "1. Keep fallback processes in place. Do not treat the Connect estimate as a restart date for Workflows. 2. After recovery, verify delivery end to end and reconcile missed events before replaying them.",
           "product": "Pipedream Connect and Workflows"
+        },
+        {
+          "id": "evt-live-pipedream-workflows-deprecation-2026-12-18",
+          "title": "Pipedream permanently deprecates Workflows and String following security incident",
+          "type": "Cyber News – Supplier Compromise Update",
+          "product": "Pipedream Workflows and String",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T23:57:48.151Z",
+          "source_date": "2026-12-18",
+          "cves": [],
+          "sources": [
+            "https://status.pipedream.com/history",
+            "https://pipedream.com/docs/workflows"
+          ],
+          "summary": "Pipedream's 18 December incident update confirms that the company accelerated the retirement of Workflows after its December security incident rather than restoring workflow execution. Workflows and String were deprecated effective 17 December 2026; the export tool was restored and will remain available until 30 April 2027. Workflows data, including its connected-account credentials and OAuth tokens, is scheduled for permanent deletion on that date. Pipedream says Connect, including its API, MCP servers and API proxy, is not affected by this deprecation and remains supported. The status incident's resolution refers to the restored export tool, not the return of workflow execution.",
+          "recommended_action": "Export workflows via the official tool before 30 April 2027, migrate dependent automations and validate event delivery and recovery with replacement services. Review integrations that used Workflows and follow the previously issued credential-rotation guidance where applicable. Do not assume that an operational status means workflows are executable again.",
+          "relevant_audience": "Organizations and developers using Pipedream Workflows or String",
+          "display_identity": {
+            "product": "Pipedream Workflows and String",
+            "affected_organizations": [
+              {
+                "name": "Pipedream",
+                "domain": "pipedream.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Pipedream Workflows and String"
+          ],
+          "timeline": [
+            "4 Dec: Pipedream outage began during incident response.",
+            "10 Dec: Connect restored; Workflows recovery unresolved.",
+            "17 Dec: deprecation effective.",
+            "18 Dec: export tool restored and retirement announced on incident status.",
+            "30 Apr 2027: export deadline and scheduled Workflows data deletion.",
+            "Report recorded: 2026-12-26T23:57:48.151Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginally disclosed 18 December; still relevant because dependent automations may still require migration before the export and deletion deadline. Located by supplementary discovery; earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supplier Compromise Update\n\n*Product:* Pipedream Workflows and String\n*Affected organization:* Pipedream\n*Severity:* Not rated\n\n📅 *Timeline*\n4 Dec: Pipedream outage began during incident response.\n10 Dec: Connect restored; Workflows recovery unresolved.\n17 Dec: deprecation effective.\n18 Dec: export tool restored and retirement announced on incident status.\n30 Apr 2027: export deadline and scheduled Workflows data deletion.\nReport recorded: 2026-12-26T23:57:48.151Z\n\n🎯 *Relevant audience:* Organizations and developers using Pipedream Workflows or String\n\n📝 *Summary*\nPipedream's 18 December incident update confirms that the company accelerated the retirement of Workflows after its December security incident rather than restoring workflow execution. Workflows and String were deprecated effective 17 December 2026; the export tool was restored and will remain available until 30 April 2027. Workflows data, including its connected-account credentials and OAuth tokens, is scheduled for permanent deletion on that date. Pipedream says Connect, including its API, MCP servers and API proxy, is not affected by this deprecation and remains supported. The status incident's resolution refers to the restored export tool, not the return of workflow execution.\n\n✅ *Required action*\nExport workflows via the official tool before 30 April 2027, migrate dependent automations and validate event delivery and recovery with replacement services. Review integrations that used Workflows and follow the previously issued credential-rotation guidance where applicable. Do not assume that an operational status means workflows are executable again.\n\n🔗 *Sources*\nhttps://status.pipedream.com/history\nhttps://pipedream.com/docs/workflows",
+            "website": "Title: Pipedream permanently deprecates Workflows and String following security incident\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supplier Compromise Update\nTLP: CLEAR\n\nOverview: Pipedream's 18 December incident update confirms that the company accelerated the retirement of Workflows after its December security incident rather than restoring workflow execution. Workflows and String were deprecated effective 17 December 2026; the export tool was restored and will remain available until 30 April 2027. Workflows data, including its connected-account credentials and OAuth tokens, is scheduled for permanent deletion on that date. Pipedream says Connect, including its API, MCP servers and API proxy, is not affected by this deprecation and remains supported. The status incident's resolution refers to the restored export tool, not the return of workflow execution.\n\nAffected Technologies: Pipedream Workflows and String\n\nTimeline:\n4 Dec: Pipedream outage began during incident response.\n10 Dec: Connect restored; Workflows recovery unresolved.\n17 Dec: deprecation effective.\n18 Dec: export tool restored and retirement announced on incident status.\n30 Apr 2027: export deadline and scheduled Workflows data deletion.\nReport recorded: 2026-12-26T23:57:48.151Z\n\nImpacted Sectors: ICT Sector\n\nMitigation and Immediate Actions:\nExport workflows via the official tool before 30 April 2027, migrate dependent automations and validate event delivery and recovery with replacement services. Review integrations that used Workflows and follow the previously issued credential-rotation guidance where applicable. Do not assume that an operational status means workflows are executable again.\n\nReferences:\nhttps://status.pipedream.com/history\nhttps://pipedream.com/docs/workflows"
+          },
+          "translations": {
+            "ar": {
+              "title": "Pipedream توقف Workflows وString نهائياً عقب الحادث السيبراني",
+              "type": "خبر سيبراني – تحديث اختراق مزود خدمة",
+              "product": "Pipedream Workflows and String",
+              "summary": "أكدت Pipedream في تحديث الحادث بتاريخ 18 ديسمبر أنها عجّلت بإيقاف خدمة Workflows عقب الحادث السيبراني في ديسمبر بدلاً من استعادة تشغيل التدفقات. أوقفت Workflows وString اعتباراً من 17 ديسمبر 2026، واستعادت أداة التصدير التي ستظل متاحة حتى 30 أبريل 2027. ومن المقرر حذف بيانات Workflows نهائياً في ذلك التاريخ، بما فيها بيانات اعتماد الحسابات المرتبطة ورموز OAuth. وأوضحت الشركة أن هذا الإيقاف لا يشمل Connect، بما في ذلك واجهته البرمجية وخوادم MCP ووكيل API، ولا يزال مدعوماً. إغلاق الحادث في صفحة الحالة يشير إلى استعادة أداة التصدير وليس عودة تنفيذ التدفقات.",
+              "recommended_action": "تصدير التدفقات عبر الأداة الرسمية قبل 30 أبريل 2027، ونقل العمليات الآلية المعتمدة عليها والتحقق من تسليم الأحداث والتعافي عبر البدائل. مراجعة عمليات التكامل التي استخدمت Workflows واتباع إرشادات تدوير بيانات الاعتماد المنشورة سابقاً حسب الانطباق. عدم اعتبار حالة التشغيل دليلاً على عودة تنفيذ التدفقات.",
+              "relevant_audience": "المؤسسات والمطورون المستخدمون لخدمتي Pipedream Workflows أو String",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nأُعلن في 18 ديسمبر؛ ما زال مهماً لأن قد تتطلب العمليات الآلية المعتمدة على الخدمة النقل قبل موعد انتهاء التصدير وحذف البيانات. رُصد بالبحث التكميلي، ولم يُحدد سبب عدم رصده سابقاً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث اختراق مزود خدمة\n\n*المنتج:* Pipedream Workflows and String\n*الجهة المتأثرة:* Pipedream\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n4 ديسمبر: بدء توقف الخدمة أثناء الاستجابة للحادث.\n10 ديسمبر: استعادة Connect مع عدم حسم استعادة Workflows.\n17 ديسمبر: بدء الإيقاف النهائي.\n18 ديسمبر: استعادة أداة التصدير والإعلان عن الإيقاف في صفحة الحادث.\n30 أبريل 2027: انتهاء التصدير والموعد المقرر لحذف بيانات Workflows.\nتوثيق التقرير: 2026-12-26T23:57:48.151Z\n\n🎯 *الجمهور المعني:* المؤسسات والمطورون المستخدمون لخدمتي Pipedream Workflows أو String\n\n📝 *الملخص*\nأكدت Pipedream في تحديث الحادث بتاريخ 18 ديسمبر أنها عجّلت بإيقاف خدمة Workflows عقب الحادث السيبراني في ديسمبر بدلاً من استعادة تشغيل التدفقات. أوقفت Workflows وString اعتباراً من 17 ديسمبر 2026، واستعادت أداة التصدير التي ستظل متاحة حتى 30 أبريل 2027. ومن المقرر حذف بيانات Workflows نهائياً في ذلك التاريخ، بما فيها بيانات اعتماد الحسابات المرتبطة ورموز OAuth. وأوضحت الشركة أن هذا الإيقاف لا يشمل Connect، بما في ذلك واجهته البرمجية وخوادم MCP ووكيل API، ولا يزال مدعوماً. إغلاق الحادث في صفحة الحالة يشير إلى استعادة أداة التصدير وليس عودة تنفيذ التدفقات.\n\n✅ *الإجراء المطلوب*\nتصدير التدفقات عبر الأداة الرسمية قبل 30 أبريل 2027، ونقل العمليات الآلية المعتمدة عليها والتحقق من تسليم الأحداث والتعافي عبر البدائل. مراجعة عمليات التكامل التي استخدمت Workflows واتباع إرشادات تدوير بيانات الاعتماد المنشورة سابقاً حسب الانطباق. عدم اعتبار حالة التشغيل دليلاً على عودة تنفيذ التدفقات.\n\n🔗 *المصادر*\nhttps://status.pipedream.com/history\nhttps://pipedream.com/docs/workflows",
+                "website": "العنوان: Pipedream توقف Workflows وString نهائياً عقب الحادث السيبراني\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث اختراق مزود خدمة\nTLP: CLEAR\n\nنظرة عامة: أكدت Pipedream في تحديث الحادث بتاريخ 18 ديسمبر أنها عجّلت بإيقاف خدمة Workflows عقب الحادث السيبراني في ديسمبر بدلاً من استعادة تشغيل التدفقات. أوقفت Workflows وString اعتباراً من 17 ديسمبر 2026، واستعادت أداة التصدير التي ستظل متاحة حتى 30 أبريل 2027. ومن المقرر حذف بيانات Workflows نهائياً في ذلك التاريخ، بما فيها بيانات اعتماد الحسابات المرتبطة ورموز OAuth. وأوضحت الشركة أن هذا الإيقاف لا يشمل Connect، بما في ذلك واجهته البرمجية وخوادم MCP ووكيل API، ولا يزال مدعوماً. إغلاق الحادث في صفحة الحالة يشير إلى استعادة أداة التصدير وليس عودة تنفيذ التدفقات.\n\nالتقنيات المتأثرة: Pipedream Workflows and String\n\nالتسلسل الزمني:\n4 ديسمبر: بدء توقف الخدمة أثناء الاستجابة للحادث.\n10 ديسمبر: استعادة Connect مع عدم حسم استعادة Workflows.\n17 ديسمبر: بدء الإيقاف النهائي.\n18 ديسمبر: استعادة أداة التصدير والإعلان عن الإيقاف في صفحة الحادث.\n30 أبريل 2027: انتهاء التصدير والموعد المقرر لحذف بيانات Workflows.\nتوثيق التقرير: 2026-12-26T23:57:48.151Z\n\nالقطاعات المتأثرة: قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\nتصدير التدفقات عبر الأداة الرسمية قبل 30 أبريل 2027، ونقل العمليات الآلية المعتمدة عليها والتحقق من تسليم الأحداث والتعافي عبر البدائل. مراجعة عمليات التكامل التي استخدمت Workflows واتباع إرشادات تدوير بيانات الاعتماد المنشورة سابقاً حسب الانطباق. عدم اعتبار حالة التشغيل دليلاً على عودة تنفيذ التدفقات.\n\nالمراجع:\nhttps://status.pipedream.com/history\nhttps://pipedream.com/docs/workflows"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://status.pipedream.com/history",
+              "https://pipedream.com/docs/workflows"
+            ],
+            "checked_at": "2026-12-26T23:57:48.151Z",
+            "reason": "Intentional sector targeting not independently established."
+          },
+          "impacted_sectors": [
+            "ICT Sector"
+          ]
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Pipedream Workflows and String",
+        "affected_organizations": [
+          {
+            "name": "Pipedream",
+            "domain": "pipedream.com"
+          }
+        ]
+      }
     },
     {
       "id": "cve-2026-145650",
@@ -118145,6 +118223,94 @@
           },
           "impacted_sectors": [
             "Education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-allcity-member-account-files-2026-12-24",
+      "type": "news",
+      "title": "ALLCITY Network reports downloads of publicly exposed member files containing password hashes",
+      "product": "PHNX, CHGO and DNVR member accounts",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T23:57:48.151Z",
+      "updated_at": "2026-12-26T23:57:48.151Z",
+      "display_identity": {
+        "product": "PHNX, CHGO and DNVR member accounts",
+        "affected_organizations": [
+          {
+            "name": "ALLCITY Network, Inc.",
+            "domain": "allcitynetwork.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-allcity-member-account-files-2026-12-24",
+          "title": "ALLCITY Network reports downloads of publicly exposed member files containing password hashes",
+          "type": "Cyber News – Data Exposure",
+          "product": "PHNX, CHGO and DNVR member accounts",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T23:57:48.151Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://yonkerstimes.com/allcity-network-inc-provides-notice-of-data-security-incident-affecting-new-york-residents/",
+            "https://www.einnews.com/pr_news/964646403/allcity-network-inc-provides-notice-of-data-security-incident-affecting-maine-residents"
+          ],
+          "summary": "In its 24 December notices, ALLCITY Network confirmed that files of some PHNX, CHGO and DNVR members were publicly accessible from 29 July 2023 to 27 November 2026 and that unidentified parties downloaded some files. Data included names, email addresses and hashed passwords, not plaintext passwords. The total number of affected accounts and whether any hashes were cracked or accounts misused have not been established in the notices. ALLCITY blocked public access upon discovery and reset affected account passwords on 5 December.",
+          "recommended_action": "Change any password reused on another account immediately, use unique strong passwords and enable multifactor authentication where available. Verify suspicious messages through the services' official channels and monitor sign-in activity.",
+          "relevant_audience": "Affected PHNX, CHGO and DNVR members, particularly users of reused passwords",
+          "display_identity": {
+            "product": "PHNX, CHGO and DNVR member accounts",
+            "affected_organizations": [
+              {
+                "name": "ALLCITY Network, Inc.",
+                "domain": "allcitynetwork.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "PHNX, CHGO and DNVR member accounts"
+          ],
+          "timeline": [
+            "29 Jul 2023–27 Nov 2026: affected files were publicly accessible.",
+            "5 Dec: affected account passwords reset.",
+            "24 Dec: company notices published for affected residents.",
+            "Report recorded: 2026-12-26T23:57:48.151Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginally disclosed 24 December; still relevant because password reuse can leave affected members at risk even after the account reset. Located by supplementary discovery; earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Exposure\n\n*Product:* PHNX, CHGO and DNVR member accounts\n*Affected organization:* ALLCITY Network, Inc.\n*Severity:* Not rated\n\n📅 *Timeline*\n29 Jul 2023–27 Nov 2026: affected files were publicly accessible.\n5 Dec: affected account passwords reset.\n24 Dec: company notices published for affected residents.\nReport recorded: 2026-12-26T23:57:48.151Z\n\n🎯 *Relevant audience:* Affected PHNX, CHGO and DNVR members, particularly users of reused passwords\n\n📝 *Summary*\nIn its 24 December notices, ALLCITY Network confirmed that files of some PHNX, CHGO and DNVR members were publicly accessible from 29 July 2023 to 27 November 2026 and that unidentified parties downloaded some files. Data included names, email addresses and hashed passwords, not plaintext passwords. The total number of affected accounts and whether any hashes were cracked or accounts misused have not been established in the notices. ALLCITY blocked public access upon discovery and reset affected account passwords on 5 December.\n\n✅ *Required action*\nChange any password reused on another account immediately, use unique strong passwords and enable multifactor authentication where available. Verify suspicious messages through the services' official channels and monitor sign-in activity.\n\n🔗 *Sources*\nhttps://yonkerstimes.com/allcity-network-inc-provides-notice-of-data-security-incident-affecting-new-york-residents/\nhttps://www.einnews.com/pr_news/964646403/allcity-network-inc-provides-notice-of-data-security-incident-affecting-maine-residents",
+            "website": "Title: ALLCITY Network reports downloads of publicly exposed member files containing password hashes\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Exposure\nTLP: CLEAR\n\nOverview: In its 24 December notices, ALLCITY Network confirmed that files of some PHNX, CHGO and DNVR members were publicly accessible from 29 July 2023 to 27 November 2026 and that unidentified parties downloaded some files. Data included names, email addresses and hashed passwords, not plaintext passwords. The total number of affected accounts and whether any hashes were cracked or accounts misused have not been established in the notices. ALLCITY blocked public access upon discovery and reset affected account passwords on 5 December.\n\nAffected Technologies: PHNX, CHGO and DNVR member accounts\n\nTimeline:\n29 Jul 2023–27 Nov 2026: affected files were publicly accessible.\n5 Dec: affected account passwords reset.\n24 Dec: company notices published for affected residents.\nReport recorded: 2026-12-26T23:57:48.151Z\n\nImpacted Sectors: Media Sector\n\nMitigation and Immediate Actions:\nChange any password reused on another account immediately, use unique strong passwords and enable multifactor authentication where available. Verify suspicious messages through the services' official channels and monitor sign-in activity.\n\nReferences:\nhttps://yonkerstimes.com/allcity-network-inc-provides-notice-of-data-security-incident-affecting-new-york-residents/\nhttps://www.einnews.com/pr_news/964646403/allcity-network-inc-provides-notice-of-data-security-incident-affecting-maine-residents"
+          },
+          "translations": {
+            "ar": {
+              "title": "ALLCITY Network تعلن تنزيل ملفات عضوية مكشوفة احتوت على قيم تجزئة كلمات المرور",
+              "type": "خبر سيبراني – انكشاف بيانات",
+              "product": "PHNX, CHGO and DNVR member accounts",
+              "summary": "أكدت ALLCITY Network في إخطاراتها بتاريخ 24 ديسمبر أن ملفات تخص بعض أعضاء PHNX وCHGO وDNVR كانت متاحة للعامة من 29 يوليو 2023 إلى 27 نوفمبر 2026، وأن أطرافاً مجهولة نزّلت بعض الملفات. تضمنت البيانات أسماء وعناوين بريد إلكتروني وقيم تجزئة كلمات المرور، وليست كلمات مرور بنصها الصريح. لم تحدد الإخطارات إجمالي الحسابات المتأثرة أو ما إذا فُكّت أي قيم تجزئة أو أسيء استخدام الحسابات. أغلقت الشركة الوصول العام عند اكتشاف الانكشاف وأعادت تعيين كلمات مرور الحسابات المتأثرة في 5 ديسمبر.",
+              "recommended_action": "تغيير أي كلمة مرور أعيد استخدامها في حساب آخر فوراً، واستخدام كلمات مرور قوية وفريدة وتفعيل المصادقة متعددة العوامل عند توفرها. التحقق من الرسائل المشبوهة عبر قنوات الخدمات الرسمية ومراقبة نشاط تسجيل الدخول.",
+              "relevant_audience": "أعضاء PHNX وCHGO وDNVR المتأثرون، خصوصاً من أعادوا استخدام كلمات المرور",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nأُعلن في 24 ديسمبر؛ ما زال مهماً لأن إعادة استخدام كلمات المرور قد تبقي الأعضاء معرضين للخطر بعد إعادة التعيين. رُصد بالبحث التكميلي، ولم يُحدد سبب عدم رصده سابقاً.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – انكشاف بيانات\n\n*المنتج:* PHNX, CHGO and DNVR member accounts\n*الجهة المتأثرة:* ALLCITY Network, Inc.\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n29 يوليو 2023–27 نوفمبر 2026: الملفات المتأثرة متاحة للعامة.\n5 ديسمبر: إعادة تعيين كلمات مرور الحسابات المتأثرة.\n24 ديسمبر: نشر إخطارات الشركة للسكان المتأثرين.\nتوثيق التقرير: 2026-12-26T23:57:48.151Z\n\n🎯 *الجمهور المعني:* أعضاء PHNX وCHGO وDNVR المتأثرون، خصوصاً من أعادوا استخدام كلمات المرور\n\n📝 *الملخص*\nأكدت ALLCITY Network في إخطاراتها بتاريخ 24 ديسمبر أن ملفات تخص بعض أعضاء PHNX وCHGO وDNVR كانت متاحة للعامة من 29 يوليو 2023 إلى 27 نوفمبر 2026، وأن أطرافاً مجهولة نزّلت بعض الملفات. تضمنت البيانات أسماء وعناوين بريد إلكتروني وقيم تجزئة كلمات المرور، وليست كلمات مرور بنصها الصريح. لم تحدد الإخطارات إجمالي الحسابات المتأثرة أو ما إذا فُكّت أي قيم تجزئة أو أسيء استخدام الحسابات. أغلقت الشركة الوصول العام عند اكتشاف الانكشاف وأعادت تعيين كلمات مرور الحسابات المتأثرة في 5 ديسمبر.\n\n✅ *الإجراء المطلوب*\nتغيير أي كلمة مرور أعيد استخدامها في حساب آخر فوراً، واستخدام كلمات مرور قوية وفريدة وتفعيل المصادقة متعددة العوامل عند توفرها. التحقق من الرسائل المشبوهة عبر قنوات الخدمات الرسمية ومراقبة نشاط تسجيل الدخول.\n\n🔗 *المصادر*\nhttps://yonkerstimes.com/allcity-network-inc-provides-notice-of-data-security-incident-affecting-new-york-residents/\nhttps://www.einnews.com/pr_news/964646403/allcity-network-inc-provides-notice-of-data-security-incident-affecting-maine-residents",
+                "website": "العنوان: ALLCITY Network تعلن تنزيل ملفات عضوية مكشوفة احتوت على قيم تجزئة كلمات المرور\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – انكشاف بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت ALLCITY Network في إخطاراتها بتاريخ 24 ديسمبر أن ملفات تخص بعض أعضاء PHNX وCHGO وDNVR كانت متاحة للعامة من 29 يوليو 2023 إلى 27 نوفمبر 2026، وأن أطرافاً مجهولة نزّلت بعض الملفات. تضمنت البيانات أسماء وعناوين بريد إلكتروني وقيم تجزئة كلمات المرور، وليست كلمات مرور بنصها الصريح. لم تحدد الإخطارات إجمالي الحسابات المتأثرة أو ما إذا فُكّت أي قيم تجزئة أو أسيء استخدام الحسابات. أغلقت الشركة الوصول العام عند اكتشاف الانكشاف وأعادت تعيين كلمات مرور الحسابات المتأثرة في 5 ديسمبر.\n\nالتقنيات المتأثرة: PHNX, CHGO and DNVR member accounts\n\nالتسلسل الزمني:\n29 يوليو 2023–27 نوفمبر 2026: الملفات المتأثرة متاحة للعامة.\n5 ديسمبر: إعادة تعيين كلمات مرور الحسابات المتأثرة.\n24 ديسمبر: نشر إخطارات الشركة للسكان المتأثرين.\nتوثيق التقرير: 2026-12-26T23:57:48.151Z\n\nالقطاعات المتأثرة: قطاع الإعلام\n\nإجراءات التخفيف والإجراءات الفورية:\nتغيير أي كلمة مرور أعيد استخدامها في حساب آخر فوراً، واستخدام كلمات مرور قوية وفريدة وتفعيل المصادقة متعددة العوامل عند توفرها. التحقق من الرسائل المشبوهة عبر قنوات الخدمات الرسمية ومراقبة نشاط تسجيل الدخول.\n\nالمراجع:\nhttps://yonkerstimes.com/allcity-network-inc-provides-notice-of-data-security-incident-affecting-new-york-residents/\nhttps://www.einnews.com/pr_news/964646403/allcity-network-inc-provides-notice-of-data-security-incident-affecting-maine-residents"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://yonkerstimes.com/allcity-network-inc-provides-notice-of-data-security-incident-affecting-new-york-residents/",
+              "https://www.einnews.com/pr_news/964646403/allcity-network-inc-provides-notice-of-data-security-incident-affecting-maine-residents"
+            ],
+            "checked_at": "2026-12-26T23:57:48.151Z",
+            "reason": "Intentional sector targeting not independently established."
+          },
+          "impacted_sectors": [
+            "Media Sector"
           ]
         }
       ]
