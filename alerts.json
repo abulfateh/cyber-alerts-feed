@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 2136,
-    "vulnerability": 545,
-    "news": 1591,
-    "updates": 2150
+    "records": 2140,
+    "vulnerability": 546,
+    "news": 1594,
+    "updates": 2155
   },
   "items": [
     {
@@ -101785,19 +101785,25 @@
     {
       "id": "news-live-clickdimensions-app-secret-abuse-2026-12-21",
       "type": "news",
-      "title": "ClickDimensions suspends service after customer application credentials are abused",
-      "product": "ClickDimensions (Click) marketing automation and Microsoft Dynamics 365 integrations",
+      "title": "ClickDimensions expands credential response to additional connectors",
+      "product": "ClickDimensions (Click) marketing automation and connected services",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-23T07:58:10.856Z",
-      "updated_at": "2026-12-23T07:58:10.856Z",
+      "updated_at": "2026-12-26T04:59:22.395Z",
       "display_identity": {
-        "product": "ClickDimensions (Click) marketing automation and Microsoft Dynamics 365 integrations",
-        "company": null,
+        "product": "ClickDimensions (Click) marketing automation and connected services",
         "affected_organizations": [
           {
             "name": "ClickDimensions",
             "domain": "clickdimensions.com"
+          },
+          {
+            "name": "Association of Taxation Technicians",
+            "domain": "att.org.uk"
+          },
+          {
+            "name": "Chartered Institute of Taxation"
           }
         ]
       },
@@ -101867,6 +101873,80 @@
           },
           "delayed_alert": true,
           "delay_reason": "First identified during daily reconciliation; protective guidance remains relevant."
+        },
+        {
+          "id": "evt-live-clickdimensions-expanded-connector-scope-2026-12-23",
+          "title": "ClickDimensions expands credential response to additional connectors",
+          "type": "Cyber News – Credential Exposure",
+          "product": "ClickDimensions (Click) marketing automation and connected services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T04:59:22.395Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T18:12:00Z",
+          "cves": [],
+          "sources": [
+            "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4",
+            "https://www.att.org.uk/important-security-update"
+          ],
+          "summary": "ClickDimensions expanded its guidance on 23 December following ongoing abuse of customer application credentials. The provider says the credentials may include connections beyond Dynamics and identifies 14 connector types, including Teams, Shopify, Twilio, Webex and Zoom, for revocation or replacement at the provider. This does not establish compromise of the connector providers. UK professional bodies CIOT and ATT separately confirmed unauthorized access to their shared CRM environment on 19–20 December using ClickDimensions credentials, with contact and subscription/payment categories potentially affected; total affected people and exact accessed records remain unknown. Click confirmed on 24 December that its services were still offline and response guidance unchanged.",
+          "recommended_action": "Follow the vendor's updated connector-specific revocation or replacement instructions and its prior Dynamics guidance. Inventory integrations and review application and provider audit/access logs from 18 December onward, export logs and investigate unauthorized permissions or access. Secure affected application-owner accounts with MFA, and restore access only when the provider confirms it is safe.",
+          "relevant_audience": "ClickDimensions customers, cloud and CRM administrators, connected-service owners",
+          "display_identity": {
+            "product": "ClickDimensions (Click) marketing automation and connected services",
+            "affected_organizations": [
+              {
+                "name": "ClickDimensions",
+                "domain": "clickdimensions.com"
+              },
+              {
+                "name": "Association of Taxation Technicians",
+                "domain": "att.org.uk"
+              },
+              {
+                "name": "Chartered Institute of Taxation"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "ClickDimensions (Click) marketing automation and connected services"
+          ],
+          "timeline": [
+            "19–20 Dec: CIOT/ATT CRM unauthorized access.",
+            "23 Dec 18:12 UTC: Click broadens connector credential guidance.",
+            "24 Dec 14:56 UTC: service remains offline."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Credential Exposure\n\n*Product:* ClickDimensions (Click) marketing automation and connected services\n*Affected organization:* ClickDimensions; Association of Taxation Technicians; Chartered Institute of Taxation\n*Severity:* Not rated\n\n📅 *Timeline*\n19–20 Dec: CIOT/ATT CRM unauthorized access.\n23 Dec 18:12 UTC: Click broadens connector credential guidance.\n24 Dec 14:56 UTC: service remains offline.\nReport recorded: 2026-12-26T04:59:22.395Z\nOriginal qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified.\n\n🎯 *Relevant audience:* ClickDimensions customers, cloud and CRM administrators, connected-service owners\n\n📝 *Summary*\nClickDimensions expanded its guidance on 23 December following ongoing abuse of customer application credentials. The provider says the credentials may include connections beyond Dynamics and identifies 14 connector types, including Teams, Shopify, Twilio, Webex and Zoom, for revocation or replacement at the provider. This does not establish compromise of the connector providers. UK professional bodies CIOT and ATT separately confirmed unauthorized access to their shared CRM environment on 19–20 December using ClickDimensions credentials, with contact and subscription/payment categories potentially affected; total affected people and exact accessed records remain unknown. Click confirmed on 24 December that its services were still offline and response guidance unchanged.\n\n✅ *Required action*\nFollow the vendor's updated connector-specific revocation or replacement instructions and its prior Dynamics guidance. Inventory integrations and review application and provider audit/access logs from 18 December onward, export logs and investigate unauthorized permissions or access. Secure affected application-owner accounts with MFA, and restore access only when the provider confirms it is safe.\n\n🔗 *Sources*\nhttps://status.clickdimensions.com/incidents/ssjkfrq1f1h4\nhttps://www.att.org.uk/important-security-update",
+            "website": "Title: ClickDimensions expands credential response to additional connectors\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Credential Exposure\nTLP: CLEAR\n\nOverview: ClickDimensions expanded its guidance on 23 December following ongoing abuse of customer application credentials. The provider says the credentials may include connections beyond Dynamics and identifies 14 connector types, including Teams, Shopify, Twilio, Webex and Zoom, for revocation or replacement at the provider. This does not establish compromise of the connector providers. UK professional bodies CIOT and ATT separately confirmed unauthorized access to their shared CRM environment on 19–20 December using ClickDimensions credentials, with contact and subscription/payment categories potentially affected; total affected people and exact accessed records remain unknown. Click confirmed on 24 December that its services were still offline and response guidance unchanged.\n\nAffected Technologies: ClickDimensions (Click) marketing automation and connected services\n\nTimeline:\n19–20 Dec: CIOT/ATT CRM unauthorized access.\n23 Dec 18:12 UTC: Click broadens connector credential guidance.\n24 Dec 14:56 UTC: service remains offline.\nDelayed alert: Original qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified.\n\nMitigation and Immediate Actions:\nFollow the vendor's updated connector-specific revocation or replacement instructions and its prior Dynamics guidance. Inventory integrations and review application and provider audit/access logs from 18 December onward, export logs and investigate unauthorized permissions or access. Secure affected application-owner accounts with MFA, and restore access only when the provider confirms it is safe.\n\nReferences:\nhttps://status.clickdimensions.com/incidents/ssjkfrq1f1h4\nhttps://www.att.org.uk/important-security-update"
+          },
+          "translations": {
+            "ar": {
+              "title": "ClickDimensions توسع إجراءات حماية بيانات الاعتماد لتشمل تكاملات إضافية",
+              "type": "خبر سيبراني – كشف بيانات اعتماد",
+              "product": "ClickDimensions (Click) marketing automation and connected services",
+              "summary": "وسّعت ClickDimensions إرشاداتها في 23 ديسمبر بعد إساءة استخدام بيانات اعتماد تطبيقات العملاء. وأوضح المزود احتمال شمول بيانات الاعتماد لتكاملات خارج Dynamics وحدد 14 نوعاً منها Teams وShopify وTwilio وWebex وZoom لإلغاء بيانات اعتمادها أو استبدالها لدى مزوديها. ولا يعني ذلك اختراق تلك الخدمات نفسها. وأكدت الهيئتان المهنيتان البريطانيتان CIOT وATT وصولاً غير مصرح به إلى بيئة CRM المشتركة في 19 و20 ديسمبر باستخدام بيانات اعتماد ClickDimensions، مع احتمال تأثر فئات بيانات الاتصال والاشتراكات والمدفوعات؛ لا يزال العدد الإجمالي للأفراد والسجلات التي تم الوصول إليها غير معلوم. وأكدت Click في 24 ديسمبر استمرار توقف الخدمة وبقاء الإرشادات دون تغيير.",
+              "recommended_action": "اتبع تعليمات المزود المحدثة لإلغاء أو استبدال بيانات اعتماد كل تكامل وإرشادات Dynamics السابقة. احصر التكاملات وراجع سجلات الدخول والتدقيق لدى التطبيقات والمزودين منذ 18 ديسمبر، وصدّر السجلات وحقق في أي وصول أو صلاحيات غير مصرح بها. أمّن حسابات مالكي التطبيقات بالمصادقة متعددة العوامل ولا تستعد الصلاحيات حتى تأكيد المزود أن ذلك آمن.",
+              "relevant_audience": "عملاء ClickDimensions ومسؤولو الخدمات السحابية وCRM ومالكو التكاملات",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – كشف بيانات اعتماد\n\n*المنتج:* ClickDimensions (Click) marketing automation and connected services\n*الجهة المتأثرة:* ClickDimensions؛ Association of Taxation Technicians؛ Chartered Institute of Taxation\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n19–20 ديسمبر: وصول غير مصرح به إلى CRM لدى CIOT وATT.\n23 ديسمبر 18:12 UTC: توسيع إرشادات بيانات اعتماد التكامل.\n24 ديسمبر 14:56 UTC: استمرار توقف الخدمة.\nتوثيق التقرير: 2026-12-26T04:59:22.395Z\nتجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\n🎯 *الجمهور المعني:* عملاء ClickDimensions ومسؤولو الخدمات السحابية وCRM ومالكو التكاملات\n\n📝 *الملخص*\nوسّعت ClickDimensions إرشاداتها في 23 ديسمبر بعد إساءة استخدام بيانات اعتماد تطبيقات العملاء. وأوضح المزود احتمال شمول بيانات الاعتماد لتكاملات خارج Dynamics وحدد 14 نوعاً منها Teams وShopify وTwilio وWebex وZoom لإلغاء بيانات اعتمادها أو استبدالها لدى مزوديها. ولا يعني ذلك اختراق تلك الخدمات نفسها. وأكدت الهيئتان المهنيتان البريطانيتان CIOT وATT وصولاً غير مصرح به إلى بيئة CRM المشتركة في 19 و20 ديسمبر باستخدام بيانات اعتماد ClickDimensions، مع احتمال تأثر فئات بيانات الاتصال والاشتراكات والمدفوعات؛ لا يزال العدد الإجمالي للأفراد والسجلات التي تم الوصول إليها غير معلوم. وأكدت Click في 24 ديسمبر استمرار توقف الخدمة وبقاء الإرشادات دون تغيير.\n\n✅ *الإجراء المطلوب*\nاتبع تعليمات المزود المحدثة لإلغاء أو استبدال بيانات اعتماد كل تكامل وإرشادات Dynamics السابقة. احصر التكاملات وراجع سجلات الدخول والتدقيق لدى التطبيقات والمزودين منذ 18 ديسمبر، وصدّر السجلات وحقق في أي وصول أو صلاحيات غير مصرح بها. أمّن حسابات مالكي التطبيقات بالمصادقة متعددة العوامل ولا تستعد الصلاحيات حتى تأكيد المزود أن ذلك آمن.\n\n🔗 *المصادر*\nhttps://status.clickdimensions.com/incidents/ssjkfrq1f1h4\nhttps://www.att.org.uk/important-security-update",
+                "website": "العنوان: ClickDimensions توسع إجراءات حماية بيانات الاعتماد لتشمل تكاملات إضافية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – كشف بيانات اعتماد\nTLP: CLEAR\n\nنظرة عامة: وسّعت ClickDimensions إرشاداتها في 23 ديسمبر بعد إساءة استخدام بيانات اعتماد تطبيقات العملاء. وأوضح المزود احتمال شمول بيانات الاعتماد لتكاملات خارج Dynamics وحدد 14 نوعاً منها Teams وShopify وTwilio وWebex وZoom لإلغاء بيانات اعتمادها أو استبدالها لدى مزوديها. ولا يعني ذلك اختراق تلك الخدمات نفسها. وأكدت الهيئتان المهنيتان البريطانيتان CIOT وATT وصولاً غير مصرح به إلى بيئة CRM المشتركة في 19 و20 ديسمبر باستخدام بيانات اعتماد ClickDimensions، مع احتمال تأثر فئات بيانات الاتصال والاشتراكات والمدفوعات؛ لا يزال العدد الإجمالي للأفراد والسجلات التي تم الوصول إليها غير معلوم. وأكدت Click في 24 ديسمبر استمرار توقف الخدمة وبقاء الإرشادات دون تغيير.\n\nالتقنيات المتأثرة: ClickDimensions (Click) marketing automation and connected services\n\nالتسلسل الزمني:\n19–20 ديسمبر: وصول غير مصرح به إلى CRM لدى CIOT وATT.\n23 ديسمبر 18:12 UTC: توسيع إرشادات بيانات اعتماد التكامل.\n24 ديسمبر 14:56 UTC: استمرار توقف الخدمة.\nتنبيه متأخر: تجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع تعليمات المزود المحدثة لإلغاء أو استبدال بيانات اعتماد كل تكامل وإرشادات Dynamics السابقة. احصر التكاملات وراجع سجلات الدخول والتدقيق لدى التطبيقات والمزودين منذ 18 ديسمبر، وصدّر السجلات وحقق في أي وصول أو صلاحيات غير مصرح بها. أمّن حسابات مالكي التطبيقات بالمصادقة متعددة العوامل ولا تستعد الصلاحيات حتى تأكيد المزود أن ذلك آمن.\n\nالمراجع:\nhttps://status.clickdimensions.com/incidents/ssjkfrq1f1h4\nhttps://www.att.org.uk/important-security-update"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4",
+              "https://www.att.org.uk/important-security-update"
+            ],
+            "checked_at": "2026-12-26T04:59:22.395Z",
+            "reason": "No evidence of deliberate targeting of any particular sector."
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "Original qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified."
+          }
         }
       ]
     },
@@ -115943,6 +116023,459 @@
             ],
             "checked_at": "2026-12-25T21:57:42.226Z",
             "reason": "Affected organization identified, but intentional sector targeting has not been established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-143802",
+      "type": "vulnerability",
+      "title": "Critical authorization weakness in Vestel Smart Life cloud service",
+      "product": "Vestel Smart Life API",
+      "cves": [
+        "CVE-2026-143802"
+      ],
+      "severity": "Critical (9.3, CVSS 4.0)",
+      "first_reported_at": "2026-12-26T04:59:22.395Z",
+      "updated_at": "2026-12-26T04:59:22.395Z",
+      "display_identity": {
+        "product": "Vestel Smart Life API",
+        "affected_organizations": [
+          {
+            "name": "Vestel"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-143802-vestel-2026-12-25",
+          "title": "Critical authorization weakness in Vestel Smart Life cloud service",
+          "type": "Vulnerability Alert",
+          "product": "Vestel Smart Life API",
+          "severity": "Critical (9.3, CVSS 4.0)",
+          "reported_at": "2026-12-26T04:59:22.395Z",
+          "source_date": "2026-12-25",
+          "source_published_at": "2026-12-25T06:59:35.494Z",
+          "cves": [
+            "CVE-2026-143802"
+          ],
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-143802",
+            "https://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media",
+            "https://hol.org/blog/vestel-smart-life-143802-home-takeover"
+          ],
+          "summary": "Vestel's CNA record confirms a critical authorization flaw in its hosted Smart Life API allowing an authenticated user to take control of another customer's connected home, access household and device information, add invitations and obtain integration authorization codes. The vendor limits affected accounts to Turkey and accounts created before 15 April 2024, with API versions 0.3.19.0–0.3.49.0. A third-party report describes a completed server-side fix; the vendor's referenced PDF could not be independently retrieved, so fixed version and exact remediation status are unverified. No confirmed real-world exploitation was identified. The CVSS vector lists no privileges, while the CNA description specifies an authenticated attacker; treat that condition as uncertain rather than claim unauthenticated access.",
+          "recommended_action": "Affected users should confirm remediation with Vestel through its official support channel, review connected devices, home memberships and integrations for unexpected changes, and report suspicious activity. Do not assume an app update fixes a hosted-service flaw. No customer-side fixed version is verified.",
+          "relevant_audience": "Consumer: users of affected Vestel Smart Life accounts in Turkey",
+          "display_identity": {
+            "product": "Vestel Smart Life API",
+            "affected_organizations": [
+              {
+                "name": "Vestel"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Vestel Smart Life API"
+          ],
+          "timeline": [
+            "25 Dec 06:59 UTC: Vestel CNA publishes CVE-2026-143802."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Vestel Smart Life API\n*Affected organization:* Vestel\n*Severity:* Critical (9.3, CVSS 4.0)\n*CVE:* CVE-2026-143802\n\n📅 *Timeline*\n25 Dec 06:59 UTC: Vestel CNA publishes CVE-2026-143802.\nReport recorded: 2026-12-26T04:59:22.395Z\n\n🎯 *Relevant audience:* Consumer: users of affected Vestel Smart Life accounts in Turkey\n\n📝 *Summary*\nVestel's CNA record confirms a critical authorization flaw in its hosted Smart Life API allowing an authenticated user to take control of another customer's connected home, access household and device information, add invitations and obtain integration authorization codes. The vendor limits affected accounts to Turkey and accounts created before 15 April 2024, with API versions 0.3.19.0–0.3.49.0. A third-party report describes a completed server-side fix; the vendor's referenced PDF could not be independently retrieved, so fixed version and exact remediation status are unverified. No confirmed real-world exploitation was identified. The CVSS vector lists no privileges, while the CNA description specifies an authenticated attacker; treat that condition as uncertain rather than claim unauthenticated access.\n\n✅ *Required action*\nAffected users should confirm remediation with Vestel through its official support channel, review connected devices, home memberships and integrations for unexpected changes, and report suspicious activity. Do not assume an app update fixes a hosted-service flaw. No customer-side fixed version is verified.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-143802\nhttps://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media\nhttps://hol.org/blog/vestel-smart-life-143802-home-takeover",
+            "website": "Title: Critical authorization weakness in Vestel Smart Life cloud service\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3\nCVE: CVE-2026-143802\nThreat Type: Vulnerability Alert\nTLP: CLEAR\n\nOverview: Vestel's CNA record confirms a critical authorization flaw in its hosted Smart Life API allowing an authenticated user to take control of another customer's connected home, access household and device information, add invitations and obtain integration authorization codes. The vendor limits affected accounts to Turkey and accounts created before 15 April 2024, with API versions 0.3.19.0–0.3.49.0. A third-party report describes a completed server-side fix; the vendor's referenced PDF could not be independently retrieved, so fixed version and exact remediation status are unverified. No confirmed real-world exploitation was identified. The CVSS vector lists no privileges, while the CNA description specifies an authenticated attacker; treat that condition as uncertain rather than claim unauthenticated access.\n\nAffected Technologies: Vestel Smart Life API (API 0.3.19.0–0.3.49.0; legacy Turkish accounts created before 15 April 2024)\n\nTimeline:\n25 Dec 06:59 UTC: Vestel CNA publishes CVE-2026-143802.\n\nMitigation and Immediate Actions:\nAffected users should confirm remediation with Vestel through its official support channel, review connected devices, home memberships and integrations for unexpected changes, and report suspicious activity. Do not assume an app update fixes a hosted-service flaw. No customer-side fixed version is verified.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-143802\nhttps://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media\nhttps://hol.org/blog/vestel-smart-life-143802-home-takeover"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة حرجة في صلاحيات الوصول بخدمة Vestel Smart Life السحابية",
+              "type": "تنبيه ثغرة",
+              "product": "Vestel Smart Life API",
+              "summary": "يؤكد سجل CVE الصادر عن Vestel وجود ثغرة حرجة في صلاحيات الوصول بواجهة Smart Life السحابية تتيح لمستخدم مصادق عليه التحكم بمنزل ذكي لعميل آخر والاطلاع على معلومات المنزل والأجهزة وإضافة دعوات والحصول على رموز تفويض التكامل. حدد المزود النطاق بحسابات تركيا المنشأة قبل 15 أبريل 2024 وإصدارات API من 0.3.19.0 إلى 0.3.49.0. يشير تقرير مستقل إلى إصلاح على الخادم، لكن تعذر استرجاع نشرة المزود للتحقق من الإصدار وحالة الإصلاح. لم يثبت استغلال فعلي. يسجل متجه CVSS عدم الحاجة لصلاحيات بينما يذكر وصف المزود اشتراط المصادقة؛ لذا لا نفترض إمكانية الوصول دون مصادقة.",
+              "recommended_action": "على المستخدمين المعنيين التحقق من الإصلاح عبر قناة الدعم الرسمية لدى Vestel ومراجعة الأجهزة وأعضاء المنزل والتكاملات لرصد تغييرات غير متوقعة والإبلاغ عن النشاط المشبوه. لا يُفترض أن تحديث التطبيق يعالج ثغرة في الخدمة السحابية. لم يتم التحقق من إصدار إصلاح لدى العميل.",
+              "relevant_audience": "المستخدمون: أصحاب حسابات Vestel Smart Life المتأثرة في تركيا",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Vestel Smart Life API\n*الجهة المتأثرة:* Vestel\n*الخطورة:* حرجة (9.3، CVSS 4.0)\n*CVE:* CVE-2026-143802\n\n📅 *التسلسل الزمني*\n25 ديسمبر 06:59 UTC: نشر سجل CVE من Vestel.\nتوثيق التقرير: 2026-12-26T04:59:22.395Z\n\n🎯 *الجمهور المعني:* المستخدمون: أصحاب حسابات Vestel Smart Life المتأثرة في تركيا\n\n📝 *الملخص*\nيؤكد سجل CVE الصادر عن Vestel وجود ثغرة حرجة في صلاحيات الوصول بواجهة Smart Life السحابية تتيح لمستخدم مصادق عليه التحكم بمنزل ذكي لعميل آخر والاطلاع على معلومات المنزل والأجهزة وإضافة دعوات والحصول على رموز تفويض التكامل. حدد المزود النطاق بحسابات تركيا المنشأة قبل 15 أبريل 2024 وإصدارات API من 0.3.19.0 إلى 0.3.49.0. يشير تقرير مستقل إلى إصلاح على الخادم، لكن تعذر استرجاع نشرة المزود للتحقق من الإصدار وحالة الإصلاح. لم يثبت استغلال فعلي. يسجل متجه CVSS عدم الحاجة لصلاحيات بينما يذكر وصف المزود اشتراط المصادقة؛ لذا لا نفترض إمكانية الوصول دون مصادقة.\n\n✅ *الإجراء المطلوب*\nعلى المستخدمين المعنيين التحقق من الإصلاح عبر قناة الدعم الرسمية لدى Vestel ومراجعة الأجهزة وأعضاء المنزل والتكاملات لرصد تغييرات غير متوقعة والإبلاغ عن النشاط المشبوه. لا يُفترض أن تحديث التطبيق يعالج ثغرة في الخدمة السحابية. لم يتم التحقق من إصدار إصلاح لدى العميل.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-143802\nhttps://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media\nhttps://hol.org/blog/vestel-smart-life-143802-home-takeover",
+                "website": "العنوان: ثغرة حرجة في صلاحيات الوصول بخدمة Vestel Smart Life السحابية\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3\nCVE: CVE-2026-143802\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\n\nنظرة عامة: يؤكد سجل CVE الصادر عن Vestel وجود ثغرة حرجة في صلاحيات الوصول بواجهة Smart Life السحابية تتيح لمستخدم مصادق عليه التحكم بمنزل ذكي لعميل آخر والاطلاع على معلومات المنزل والأجهزة وإضافة دعوات والحصول على رموز تفويض التكامل. حدد المزود النطاق بحسابات تركيا المنشأة قبل 15 أبريل 2024 وإصدارات API من 0.3.19.0 إلى 0.3.49.0. يشير تقرير مستقل إلى إصلاح على الخادم، لكن تعذر استرجاع نشرة المزود للتحقق من الإصدار وحالة الإصلاح. لم يثبت استغلال فعلي. يسجل متجه CVSS عدم الحاجة لصلاحيات بينما يذكر وصف المزود اشتراط المصادقة؛ لذا لا نفترض إمكانية الوصول دون مصادقة.\n\nالتقنيات المتأثرة: Vestel Smart Life API\n\nالتسلسل الزمني:\n25 ديسمبر 06:59 UTC: نشر سجل CVE من Vestel.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المستخدمين المعنيين التحقق من الإصلاح عبر قناة الدعم الرسمية لدى Vestel ومراجعة الأجهزة وأعضاء المنزل والتكاملات لرصد تغييرات غير متوقعة والإبلاغ عن النشاط المشبوه. لا يُفترض أن تحديث التطبيق يعالج ثغرة في الخدمة السحابية. لم يتم التحقق من إصدار إصلاح لدى العميل.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-143802\nhttps://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media\nhttps://hol.org/blog/vestel-smart-life-143802-home-takeover"
+              },
+              "evidence": {
+                "exploitability_evidence": "يؤكد سجل المزود إمكانية الاستحواذ على المنزل الذكي ضمن النطاق المحدد، مع عدم إثبات استغلال فعلي وتعذر التحقق من نشرة المزود.",
+                "typical_exposure_evidence": "واجهة سحابية يستضيفها المزود لتوفير وصول العملاء إلى المنزل المتصل."
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-143802",
+              "https://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media",
+              "https://hol.org/blog/vestel-smart-life-143802-home-takeover"
+            ],
+            "checked_at": "2026-12-26T04:59:22.395Z",
+            "reason": "Vulnerability disclosure; no confirmed attack."
+          },
+          "assessment": {
+            "vendor": "Vestel",
+            "product": "Vestel Smart Life API",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "usually_internet_facing",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-143802",
+                "https://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media",
+                "https://hol.org/blog/vestel-smart-life-143802-home-takeover"
+              ],
+              "reviewed_at": "2026-12-26T04:59:22.395Z",
+              "notes": "CNA describes potential home takeover, authenticated scope, no independently verified in-the-wild exploitation. Vendor PDF unavailable."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-143802"
+              ],
+              "reviewed_at": "2026-12-26T04:59:22.395Z",
+              "notes": "Vendor-hosted connected-home cloud API for customer access; CVSS network vector."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-143802",
+                "product": "Vestel Smart Life API",
+                "affected_versions": "API 0.3.19.0–0.3.49.0; Turkish accounts created before 2024-04-15",
+                "fixed_versions": [],
+                "cvss": 9.3,
+                "cvss_version": "4.0",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-143802",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "usually_internet_facing"
+              }
+            ]
+          }
+        }
+      ],
+      "assessment": {
+        "vendor": "Vestel",
+        "product": "Vestel Smart Life API",
+        "exploitability_status": "unknown",
+        "public_exploit_status": "unknown",
+        "configuration_required": "unknown",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "usually_internet_facing",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-143802",
+            "https://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media",
+            "https://hol.org/blog/vestel-smart-life-143802-home-takeover"
+          ],
+          "reviewed_at": "2026-12-26T04:59:22.395Z",
+          "notes": "CNA describes potential home takeover, authenticated scope, no independently verified in-the-wild exploitation. Vendor PDF unavailable."
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-143802"
+          ],
+          "reviewed_at": "2026-12-26T04:59:22.395Z",
+          "notes": "Vendor-hosted connected-home cloud API for customer access; CVSS network vector."
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-143802",
+            "product": "Vestel Smart Life API",
+            "affected_versions": "API 0.3.19.0–0.3.49.0; Turkish accounts created before 2024-04-15",
+            "fixed_versions": [],
+            "cvss": 9.3,
+            "cvss_version": "4.0",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-143802",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "usually_internet_facing"
+          }
+        ]
+      },
+      "vendor": "Vestel",
+      "vendors": [
+        "Vestel"
+      ],
+      "exploitability_status": "unknown",
+      "public_exploit_status": "unknown",
+      "configuration_required": "unknown",
+      "typical_exposure": "usually_internet_facing",
+      "exposure_detail": "usually_internet_facing",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null
+    },
+    {
+      "id": "news-live-japan-golf-association-data-breach-2026-12-25",
+      "type": "news",
+      "title": "Japan Golf Association confirms theft of data of approximately 12,400 players",
+      "product": "Japan Golf Association competition management system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T04:59:22.395Z",
+      "updated_at": "2026-12-26T04:59:22.395Z",
+      "display_identity": {
+        "product": "Japan Golf Association competition management system",
+        "affected_organizations": [
+          {
+            "name": "Japan Golf Association",
+            "domain": "jga.or.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-japan-golf-association-data-breach-2026-12-25",
+          "title": "Japan Golf Association confirms theft of data of approximately 12,400 players",
+          "type": "Cyber News – Data Breach",
+          "product": "Japan Golf Association competition management system",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T04:59:22.395Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.jga.or.jp/championship/2026/13/"
+          ],
+          "summary": "The Japan Golf Association confirmed that unauthorized access to its website server led to theft of competition-system records on 1–2 December, affecting approximately 12,400 registered professional and amateur players. The data categories include identification, contact and sporting profile details, and for some players prize-payment bank account details. The association says card information and passwords were not included; it has not confirmed exposure from its separate handicap and junior member systems. Potential additional website-server data exposure remains under investigation. The website was suspended on 10 December and notifications began on 25 December.",
+          "recommended_action": "Affected players should verify unexpected communications independently, be alert for fraud and monitor relevant bank accounts where prize-payment details were held. Follow the association's official notices; avoid unexpected links or requests for personal information.",
+          "relevant_audience": "Japan Golf Association registered players and related organizations",
+          "display_identity": {
+            "product": "Japan Golf Association competition management system",
+            "affected_organizations": [
+              {
+                "name": "Japan Golf Association",
+                "domain": "jga.or.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Japan Golf Association competition management system"
+          ],
+          "timeline": [
+            "1–2 Dec: confirmed data extraction.",
+            "10 Dec: website suspended after detection.",
+            "14 Dec: privacy regulator notified.",
+            "25 Dec: public notice and individual notifications."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Japan Golf Association competition management system\n*Affected organization:* Japan Golf Association\n*Severity:* Not rated\n\n📅 *Timeline*\n1–2 Dec: confirmed data extraction.\n10 Dec: website suspended after detection.\n14 Dec: privacy regulator notified.\n25 Dec: public notice and individual notifications.\nReport recorded: 2026-12-26T04:59:22.395Z\n\n🎯 *Relevant audience:* Japan Golf Association registered players and related organizations\n\n📝 *Summary*\nThe Japan Golf Association confirmed that unauthorized access to its website server led to theft of competition-system records on 1–2 December, affecting approximately 12,400 registered professional and amateur players. The data categories include identification, contact and sporting profile details, and for some players prize-payment bank account details. The association says card information and passwords were not included; it has not confirmed exposure from its separate handicap and junior member systems. Potential additional website-server data exposure remains under investigation. The website was suspended on 10 December and notifications began on 25 December.\n\n✅ *Required action*\nAffected players should verify unexpected communications independently, be alert for fraud and monitor relevant bank accounts where prize-payment details were held. Follow the association's official notices; avoid unexpected links or requests for personal information.\n\n🔗 *Sources*\nhttps://www.jga.or.jp/championship/2026/13/",
+            "website": "Title: Japan Golf Association confirms theft of data of approximately 12,400 players\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: The Japan Golf Association confirmed that unauthorized access to its website server led to theft of competition-system records on 1–2 December, affecting approximately 12,400 registered professional and amateur players. The data categories include identification, contact and sporting profile details, and for some players prize-payment bank account details. The association says card information and passwords were not included; it has not confirmed exposure from its separate handicap and junior member systems. Potential additional website-server data exposure remains under investigation. The website was suspended on 10 December and notifications began on 25 December.\n\nAffected Technologies: Japan Golf Association competition management system\n\nTimeline:\n1–2 Dec: confirmed data extraction.\n10 Dec: website suspended after detection.\n14 Dec: privacy regulator notified.\n25 Dec: public notice and individual notifications.\n\nMitigation and Immediate Actions:\nAffected players should verify unexpected communications independently, be alert for fraud and monitor relevant bank accounts where prize-payment details were held. Follow the association's official notices; avoid unexpected links or requests for personal information.\n\nReferences:\nhttps://www.jga.or.jp/championship/2026/13/"
+          },
+          "translations": {
+            "ar": {
+              "title": "الاتحاد الياباني للغولف يؤكد تسرب بيانات نحو 12,400 لاعب",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Japan Golf Association competition management system",
+              "summary": "أكد الاتحاد الياباني للغولف أن الوصول غير المصرح به لخادم موقعه أدى إلى استخراج بيانات نظام إدارة المسابقات في 1 و2 ديسمبر، بما يؤثر على نحو 12,400 لاعب محترف وهاوٍ. تشمل فئات البيانات معلومات الهوية والتواصل والملف الرياضي، ولبعض اللاعبين بيانات حسابات تحويل الجوائز. وأوضح الاتحاد أن بيانات البطاقات وكلمات المرور ليست ضمن التسرب، ولم يؤكد تسرباً من نظام تصنيف اللاعبين أو موقع الناشئين المنفصلين. ويستمر التحقيق في احتمال تسرب بيانات إضافية من خادم الموقع. أوقف الموقع في 10 ديسمبر وبدأ الإبلاغ الفردي في 25 ديسمبر.",
+              "recommended_action": "ينبغي للاعبين المعنيين التحقق من الرسائل غير المتوقعة عبر القنوات الرسمية والانتباه للاحتيال ومراقبة الحسابات المصرفية ذات الصلة إذا كانت بياناتها محفوظة لتحويل الجوائز. تابع إفصاحات الاتحاد الرسمية وتجنب الروابط أو طلبات البيانات المشبوهة.",
+              "relevant_audience": "اللاعبون المسجلون لدى الاتحاد الياباني للغولف والجهات ذات الصلة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Japan Golf Association competition management system\n*الجهة المتأثرة:* Japan Golf Association\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n1–2 ديسمبر: استخراج البيانات المؤكد.\n10 ديسمبر: تعليق الموقع بعد اكتشاف الحادث.\n14 ديسمبر: إخطار الجهة الرقابية.\n25 ديسمبر: الإفصاح وبدء الإخطار الفردي.\nتوثيق التقرير: 2026-12-26T04:59:22.395Z\n\n🎯 *الجمهور المعني:* اللاعبون المسجلون لدى الاتحاد الياباني للغولف والجهات ذات الصلة\n\n📝 *الملخص*\nأكد الاتحاد الياباني للغولف أن الوصول غير المصرح به لخادم موقعه أدى إلى استخراج بيانات نظام إدارة المسابقات في 1 و2 ديسمبر، بما يؤثر على نحو 12,400 لاعب محترف وهاوٍ. تشمل فئات البيانات معلومات الهوية والتواصل والملف الرياضي، ولبعض اللاعبين بيانات حسابات تحويل الجوائز. وأوضح الاتحاد أن بيانات البطاقات وكلمات المرور ليست ضمن التسرب، ولم يؤكد تسرباً من نظام تصنيف اللاعبين أو موقع الناشئين المنفصلين. ويستمر التحقيق في احتمال تسرب بيانات إضافية من خادم الموقع. أوقف الموقع في 10 ديسمبر وبدأ الإبلاغ الفردي في 25 ديسمبر.\n\n✅ *الإجراء المطلوب*\nينبغي للاعبين المعنيين التحقق من الرسائل غير المتوقعة عبر القنوات الرسمية والانتباه للاحتيال ومراقبة الحسابات المصرفية ذات الصلة إذا كانت بياناتها محفوظة لتحويل الجوائز. تابع إفصاحات الاتحاد الرسمية وتجنب الروابط أو طلبات البيانات المشبوهة.\n\n🔗 *المصادر*\nhttps://www.jga.or.jp/championship/2026/13/",
+                "website": "العنوان: الاتحاد الياباني للغولف يؤكد تسرب بيانات نحو 12,400 لاعب\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكد الاتحاد الياباني للغولف أن الوصول غير المصرح به لخادم موقعه أدى إلى استخراج بيانات نظام إدارة المسابقات في 1 و2 ديسمبر، بما يؤثر على نحو 12,400 لاعب محترف وهاوٍ. تشمل فئات البيانات معلومات الهوية والتواصل والملف الرياضي، ولبعض اللاعبين بيانات حسابات تحويل الجوائز. وأوضح الاتحاد أن بيانات البطاقات وكلمات المرور ليست ضمن التسرب، ولم يؤكد تسرباً من نظام تصنيف اللاعبين أو موقع الناشئين المنفصلين. ويستمر التحقيق في احتمال تسرب بيانات إضافية من خادم الموقع. أوقف الموقع في 10 ديسمبر وبدأ الإبلاغ الفردي في 25 ديسمبر.\n\nالتقنيات المتأثرة: Japan Golf Association competition management system\n\nالتسلسل الزمني:\n1–2 ديسمبر: استخراج البيانات المؤكد.\n10 ديسمبر: تعليق الموقع بعد اكتشاف الحادث.\n14 ديسمبر: إخطار الجهة الرقابية.\n25 ديسمبر: الإفصاح وبدء الإخطار الفردي.\n\nإجراءات التخفيف والإجراءات الفورية:\nينبغي للاعبين المعنيين التحقق من الرسائل غير المتوقعة عبر القنوات الرسمية والانتباه للاحتيال ومراقبة الحسابات المصرفية ذات الصلة إذا كانت بياناتها محفوظة لتحويل الجوائز. تابع إفصاحات الاتحاد الرسمية وتجنب الروابط أو طلبات البيانات المشبوهة.\n\nالمراجع:\nhttps://www.jga.or.jp/championship/2026/13/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.jga.or.jp/championship/2026/13/"
+            ],
+            "checked_at": "2026-12-26T04:59:22.395Z",
+            "reason": "No evidence of deliberate targeting of any particular sector."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-panjo-points-provider-2026-12-24",
+      "type": "news",
+      "title": "Panjo warns of potential exposure of approximately 84,000 loyalty members",
+      "product": "Panjo Point customer management and loyalty system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T04:59:22.395Z",
+      "updated_at": "2026-12-26T04:59:22.395Z",
+      "display_identity": {
+        "product": "Panjo Point customer management and loyalty system",
+        "affected_organizations": [
+          {
+            "name": "Panjo",
+            "domain": "panjo.co.jp"
+          },
+          {
+            "name": "Japan Retail System"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-panjo-points-provider-2026-12-24",
+          "title": "Panjo warns of potential exposure of approximately 84,000 loyalty members",
+          "type": "Cyber News – Data Breach",
+          "product": "Panjo Point customer management and loyalty system",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T04:59:22.395Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.panjo.co.jp/pdf/oshirase.pdf"
+          ],
+          "summary": "Panjo reported that an unauthorized party accessed a server operated by its service provider Japan Retail System between 10 and 16 December and connected to the Panjo Point customer database. Potentially affected are approximately 84,000 members and people who withdrew from the program since 1 September 2026. Potentially exposed categories include identity/contact information, membership numbers, login passwords and loyalty balances; actual removal of records and misuse have not been confirmed. The service does not hold credit-card details. Panjo says it blocked the access route, removed unauthorized programs, restricted database access and changed connection credentials.",
+          "recommended_action": "Members should change their Panjo Point password through its official app or site and change reused passwords on other services, review point balances and report suspicious activity. Be cautious of impersonation messages.",
+          "relevant_audience": "Panjo Point members and loyalty-system administrators",
+          "display_identity": {
+            "product": "Panjo Point customer management and loyalty system",
+            "affected_organizations": [
+              {
+                "name": "Panjo",
+                "domain": "panjo.co.jp"
+              },
+              {
+                "name": "Japan Retail System"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Panjo Point customer management and loyalty system"
+          ],
+          "timeline": [
+            "10–16 Dec: unauthorized access to provider server.",
+            "16 Dec: unauthorized database connection identified.",
+            "24 Dec: public notice."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Panjo Point customer management and loyalty system\n*Affected organization:* Panjo; Japan Retail System\n*Severity:* Not rated\n\n📅 *Timeline*\n10–16 Dec: unauthorized access to provider server.\n16 Dec: unauthorized database connection identified.\n24 Dec: public notice.\nReport recorded: 2026-12-26T04:59:22.395Z\nOriginal qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified.\n\n🎯 *Relevant audience:* Panjo Point members and loyalty-system administrators\n\n📝 *Summary*\nPanjo reported that an unauthorized party accessed a server operated by its service provider Japan Retail System between 10 and 16 December and connected to the Panjo Point customer database. Potentially affected are approximately 84,000 members and people who withdrew from the program since 1 September 2026. Potentially exposed categories include identity/contact information, membership numbers, login passwords and loyalty balances; actual removal of records and misuse have not been confirmed. The service does not hold credit-card details. Panjo says it blocked the access route, removed unauthorized programs, restricted database access and changed connection credentials.\n\n✅ *Required action*\nMembers should change their Panjo Point password through its official app or site and change reused passwords on other services, review point balances and report suspicious activity. Be cautious of impersonation messages.\n\n🔗 *Sources*\nhttps://www.panjo.co.jp/pdf/oshirase.pdf",
+            "website": "Title: Panjo warns of potential exposure of approximately 84,000 loyalty members\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Panjo reported that an unauthorized party accessed a server operated by its service provider Japan Retail System between 10 and 16 December and connected to the Panjo Point customer database. Potentially affected are approximately 84,000 members and people who withdrew from the program since 1 September 2026. Potentially exposed categories include identity/contact information, membership numbers, login passwords and loyalty balances; actual removal of records and misuse have not been confirmed. The service does not hold credit-card details. Panjo says it blocked the access route, removed unauthorized programs, restricted database access and changed connection credentials.\n\nAffected Technologies: Panjo Point customer management and loyalty system\n\nTimeline:\n10–16 Dec: unauthorized access to provider server.\n16 Dec: unauthorized database connection identified.\n24 Dec: public notice.\nDelayed alert: Original qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified.\n\nMitigation and Immediate Actions:\nMembers should change their Panjo Point password through its official app or site and change reused passwords on other services, review point balances and report suspicious activity. Be cautious of impersonation messages.\n\nReferences:\nhttps://www.panjo.co.jp/pdf/oshirase.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "Panjo تحذر من احتمال تعرض بيانات نحو 84 ألف عضو في برنامج الولاء",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Panjo Point customer management and loyalty system",
+              "summary": "أفادت Panjo بأن طرفاً غير مصرح له وصل إلى خادم يديره مزودها Japan Retail System بين 10 و16 ديسمبر واتصل بقاعدة بيانات برنامج Panjo Point. قد يتأثر نحو 84 ألف عضو وشخص انسحب من البرنامج منذ 1 سبتمبر 2026. تشمل فئات البيانات المحتمل تعرضها معلومات الهوية والتواصل وأرقام العضوية وكلمات مرور الدخول وأرصدة النقاط؛ لم يتأكد استخراج السجلات أو إساءة استخدامها. لا تحتفظ الخدمة ببيانات بطاقات الائتمان. وأفادت الشركة بأنها أغلقت مسار الدخول وأزالت البرامج غير المصرح بها وقيدت الوصول إلى قاعدة البيانات وغيرت بيانات اعتماد الاتصال.",
+              "recommended_action": "على الأعضاء تغيير كلمة مرور Panjo Point عبر التطبيق أو الموقع الرسمي وكذلك كلمات المرور المعاد استخدامها في الخدمات الأخرى، ومراجعة أرصدة النقاط والإبلاغ عن النشاط المشبوه، والحذر من رسائل انتحال الهوية.",
+              "relevant_audience": "أعضاء Panjo Point ومسؤولو أنظمة الولاء",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Panjo Point customer management and loyalty system\n*الجهة المتأثرة:* Panjo؛ Japan Retail System\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n10–16 ديسمبر: وصول غير مصرح به إلى خادم المزود.\n16 ديسمبر: اكتشاف الاتصال غير المصرح به بقاعدة البيانات.\n24 ديسمبر: الإفصاح.\nتوثيق التقرير: 2026-12-26T04:59:22.395Z\nتجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\n🎯 *الجمهور المعني:* أعضاء Panjo Point ومسؤولو أنظمة الولاء\n\n📝 *الملخص*\nأفادت Panjo بأن طرفاً غير مصرح له وصل إلى خادم يديره مزودها Japan Retail System بين 10 و16 ديسمبر واتصل بقاعدة بيانات برنامج Panjo Point. قد يتأثر نحو 84 ألف عضو وشخص انسحب من البرنامج منذ 1 سبتمبر 2026. تشمل فئات البيانات المحتمل تعرضها معلومات الهوية والتواصل وأرقام العضوية وكلمات مرور الدخول وأرصدة النقاط؛ لم يتأكد استخراج السجلات أو إساءة استخدامها. لا تحتفظ الخدمة ببيانات بطاقات الائتمان. وأفادت الشركة بأنها أغلقت مسار الدخول وأزالت البرامج غير المصرح بها وقيدت الوصول إلى قاعدة البيانات وغيرت بيانات اعتماد الاتصال.\n\n✅ *الإجراء المطلوب*\nعلى الأعضاء تغيير كلمة مرور Panjo Point عبر التطبيق أو الموقع الرسمي وكذلك كلمات المرور المعاد استخدامها في الخدمات الأخرى، ومراجعة أرصدة النقاط والإبلاغ عن النشاط المشبوه، والحذر من رسائل انتحال الهوية.\n\n🔗 *المصادر*\nhttps://www.panjo.co.jp/pdf/oshirase.pdf",
+                "website": "العنوان: Panjo تحذر من احتمال تعرض بيانات نحو 84 ألف عضو في برنامج الولاء\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أفادت Panjo بأن طرفاً غير مصرح له وصل إلى خادم يديره مزودها Japan Retail System بين 10 و16 ديسمبر واتصل بقاعدة بيانات برنامج Panjo Point. قد يتأثر نحو 84 ألف عضو وشخص انسحب من البرنامج منذ 1 سبتمبر 2026. تشمل فئات البيانات المحتمل تعرضها معلومات الهوية والتواصل وأرقام العضوية وكلمات مرور الدخول وأرصدة النقاط؛ لم يتأكد استخراج السجلات أو إساءة استخدامها. لا تحتفظ الخدمة ببيانات بطاقات الائتمان. وأفادت الشركة بأنها أغلقت مسار الدخول وأزالت البرامج غير المصرح بها وقيدت الوصول إلى قاعدة البيانات وغيرت بيانات اعتماد الاتصال.\n\nالتقنيات المتأثرة: Panjo Point customer management and loyalty system\n\nالتسلسل الزمني:\n10–16 ديسمبر: وصول غير مصرح به إلى خادم المزود.\n16 ديسمبر: اكتشاف الاتصال غير المصرح به بقاعدة البيانات.\n24 ديسمبر: الإفصاح.\nتنبيه متأخر: تجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الأعضاء تغيير كلمة مرور Panjo Point عبر التطبيق أو الموقع الرسمي وكذلك كلمات المرور المعاد استخدامها في الخدمات الأخرى، ومراجعة أرصدة النقاط والإبلاغ عن النشاط المشبوه، والحذر من رسائل انتحال الهوية.\n\nالمراجع:\nhttps://www.panjo.co.jp/pdf/oshirase.pdf"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.panjo.co.jp/pdf/oshirase.pdf"
+            ],
+            "checked_at": "2026-12-26T04:59:22.395Z",
+            "reason": "No evidence of deliberate targeting of any particular sector."
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "Original qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-ferret-one-integration-credential-theft-2026-12-21",
+      "type": "news",
+      "title": "Ferret One confirms stolen integration credentials and downstream data access",
+      "product": "ferret One marketing platform and connected services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T04:59:22.395Z",
+      "updated_at": "2026-12-26T04:59:22.395Z",
+      "display_identity": {
+        "product": "ferret One marketing platform and connected services",
+        "affected_organizations": [
+          {
+            "name": "Basic Inc.",
+            "domain": "basicinc.jp"
+          },
+          {
+            "name": "Rescuenow",
+            "domain": "rescuenow.co.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-ferret-one-integration-credential-theft-2026-12-25",
+          "title": "Ferret One confirms stolen integration credentials and downstream data access",
+          "type": "Cyber News – Credential Exposure",
+          "product": "ferret One marketing platform and connected services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T04:59:22.395Z",
+          "source_date": "2026-12-21",
+          "cves": [],
+          "sources": [
+            "https://basicinc.jp/5592085",
+            "https://www.rescuenow.co.jp/release/20261225",
+            "https://cas.softbank.jp/information/261223/"
+          ],
+          "summary": "Japan's Basic Inc. disclosed that unauthorized parties acquired integration credentials associated with 106 customer sites through a flaw in ferret One between 27 November and 17 December. It confirmed unauthorized access to some customers' external services and its own Salesforce environment, where customer, prospect and employee information was read; no modification or deletion was confirmed. Salesforce suspended Basic's integration, and Basic says it blocked the abused route and deployed a fix on 18 December. Rescuenow confirmed on 25 December that its external business system was accessed on 17 December using the affected integration credentials, exposing customer and employee data categories. It revoked access on 21 December; its own offered services were not breached. Total affected individuals and customer organizations remain unknown.",
+          "recommended_action": "Affected organizations should invalidate and replace ferret One integration credentials at the connected service as instructed by Basic, review access and audit logs, preserve evidence and investigate unexpected activity. Do not reconnect affected integrations until safe restoration is confirmed. Follow direct notices from the provider.",
+          "relevant_audience": "Organizations using ferret One integrations and security administrators",
+          "display_identity": {
+            "product": "ferret One marketing platform and connected services",
+            "affected_organizations": [
+              {
+                "name": "Basic Inc.",
+                "domain": "basicinc.jp"
+              },
+              {
+                "name": "Rescuenow",
+                "domain": "rescuenow.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "ferret One marketing platform and connected services"
+          ],
+          "timeline": [
+            "27 Nov–17 Dec: credentials acquired.",
+            "17 Dec: unauthorized downstream access; Salesforce suspends integration.",
+            "18 Dec: Basic deploys fix.",
+            "21 Dec: first public notice.",
+            "25 Dec: Rescuenow confirms downstream exposure."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Credential Exposure\n\n*Product:* ferret One marketing platform and connected services\n*Affected organization:* Basic Inc.; Rescuenow\n*Severity:* Not rated\n\n📅 *Timeline*\n27 Nov–17 Dec: credentials acquired.\n17 Dec: unauthorized downstream access; Salesforce suspends integration.\n18 Dec: Basic deploys fix.\n21 Dec: first public notice.\n25 Dec: Rescuenow confirms downstream exposure.\nReport recorded: 2026-12-26T04:59:22.395Z\nOriginal qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified.\n\n🎯 *Relevant audience:* Organizations using ferret One integrations and security administrators\n\n📝 *Summary*\nJapan's Basic Inc. disclosed that unauthorized parties acquired integration credentials associated with 106 customer sites through a flaw in ferret One between 27 November and 17 December. It confirmed unauthorized access to some customers' external services and its own Salesforce environment, where customer, prospect and employee information was read; no modification or deletion was confirmed. Salesforce suspended Basic's integration, and Basic says it blocked the abused route and deployed a fix on 18 December. Rescuenow confirmed on 25 December that its external business system was accessed on 17 December using the affected integration credentials, exposing customer and employee data categories. It revoked access on 21 December; its own offered services were not breached. Total affected individuals and customer organizations remain unknown.\n\n✅ *Required action*\nAffected organizations should invalidate and replace ferret One integration credentials at the connected service as instructed by Basic, review access and audit logs, preserve evidence and investigate unexpected activity. Do not reconnect affected integrations until safe restoration is confirmed. Follow direct notices from the provider.\n\n🔗 *Sources*\nhttps://basicinc.jp/5592085\nhttps://www.rescuenow.co.jp/release/20261225\nhttps://cas.softbank.jp/information/261223/",
+            "website": "Title: Ferret One confirms stolen integration credentials and downstream data access\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Credential Exposure\nTLP: CLEAR\n\nOverview: Japan's Basic Inc. disclosed that unauthorized parties acquired integration credentials associated with 106 customer sites through a flaw in ferret One between 27 November and 17 December. It confirmed unauthorized access to some customers' external services and its own Salesforce environment, where customer, prospect and employee information was read; no modification or deletion was confirmed. Salesforce suspended Basic's integration, and Basic says it blocked the abused route and deployed a fix on 18 December. Rescuenow confirmed on 25 December that its external business system was accessed on 17 December using the affected integration credentials, exposing customer and employee data categories. It revoked access on 21 December; its own offered services were not breached. Total affected individuals and customer organizations remain unknown.\n\nAffected Technologies: ferret One marketing platform and connected services\n\nTimeline:\n27 Nov–17 Dec: credentials acquired.\n17 Dec: unauthorized downstream access; Salesforce suspends integration.\n18 Dec: Basic deploys fix.\n21 Dec: first public notice.\n25 Dec: Rescuenow confirms downstream exposure.\nDelayed alert: Original qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified.\n\nMitigation and Immediate Actions:\nAffected organizations should invalidate and replace ferret One integration credentials at the connected service as instructed by Basic, review access and audit logs, preserve evidence and investigate unexpected activity. Do not reconnect affected integrations until safe restoration is confirmed. Follow direct notices from the provider.\n\nReferences:\nhttps://basicinc.jp/5592085\nhttps://www.rescuenow.co.jp/release/20261225\nhttps://cas.softbank.jp/information/261223/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Ferret One تؤكد سرقة بيانات اعتماد التكامل والوصول إلى بيانات جهات تستخدم الخدمة",
+              "type": "خبر سيبراني – كشف بيانات اعتماد",
+              "product": "ferret One marketing platform and connected services",
+              "summary": "أعلنت Basic Inc. اليابانية أن جهات غير مصرح لها حصلت على بيانات اعتماد التكامل المرتبطة بـ106 مواقع عملاء عبر خلل في ferret One بين 27 نوفمبر و17 ديسمبر. وأكدت الوصول غير المصرح به لبعض الخدمات الخارجية للعملاء وبيئة Salesforce الخاصة بها، حيث قُرئت معلومات العملاء والعملاء المحتملين والموظفين دون تأكيد تعديلها أو حذفها. علقت Salesforce تطبيق التكامل، وأفادت Basic بأنها أغلقت المسار المستغل ونشرت إصلاحاً في 18 ديسمبر. وفي 25 ديسمبر أكدت Rescuenow وصولاً إلى نظام أعمال خارجي لديها في 17 ديسمبر باستخدام بيانات اعتماد التكامل المتأثرة، مما أدى إلى تعرض فئات من بيانات العملاء والموظفين. ألغت الوصول في 21 ديسمبر ولم تتأثر خدماتها التي تقدمها بنفسها. لا يزال إجمالي الأفراد والجهات المتأثرة غير معلوم.",
+              "recommended_action": "على الجهات المتأثرة إلغاء واستبدال بيانات اعتماد تكامل ferret One لدى الخدمات المتصلة وفق تعليمات Basic ومراجعة سجلات الوصول والتدقيق وحفظ الأدلة والتحقيق في النشاط غير المتوقع. لا تعد ربط التكاملات المتأثرة حتى تأكيد الاستعادة الآمنة. تابع إخطارات المزود.",
+              "relevant_audience": "الجهات التي تستخدم تكاملات ferret One ومسؤولو الأمن",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – كشف بيانات اعتماد\n\n*المنتج:* ferret One marketing platform and connected services\n*الجهة المتأثرة:* Basic Inc.؛ Rescuenow\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n27 نوفمبر–17 ديسمبر: الحصول على بيانات الاعتماد.\n17 ديسمبر: وصول غير مصرح به إلى الخدمات المتصلة وتعليق التكامل.\n18 ديسمبر: نشر إصلاح Basic.\n21 ديسمبر: الإفصاح الأول.\n25 ديسمبر: تأكيد تعرض بيانات Rescuenow.\nتوثيق التقرير: 2026-12-26T04:59:22.395Z\nتجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\n🎯 *الجمهور المعني:* الجهات التي تستخدم تكاملات ferret One ومسؤولو الأمن\n\n📝 *الملخص*\nأعلنت Basic Inc. اليابانية أن جهات غير مصرح لها حصلت على بيانات اعتماد التكامل المرتبطة بـ106 مواقع عملاء عبر خلل في ferret One بين 27 نوفمبر و17 ديسمبر. وأكدت الوصول غير المصرح به لبعض الخدمات الخارجية للعملاء وبيئة Salesforce الخاصة بها، حيث قُرئت معلومات العملاء والعملاء المحتملين والموظفين دون تأكيد تعديلها أو حذفها. علقت Salesforce تطبيق التكامل، وأفادت Basic بأنها أغلقت المسار المستغل ونشرت إصلاحاً في 18 ديسمبر. وفي 25 ديسمبر أكدت Rescuenow وصولاً إلى نظام أعمال خارجي لديها في 17 ديسمبر باستخدام بيانات اعتماد التكامل المتأثرة، مما أدى إلى تعرض فئات من بيانات العملاء والموظفين. ألغت الوصول في 21 ديسمبر ولم تتأثر خدماتها التي تقدمها بنفسها. لا يزال إجمالي الأفراد والجهات المتأثرة غير معلوم.\n\n✅ *الإجراء المطلوب*\nعلى الجهات المتأثرة إلغاء واستبدال بيانات اعتماد تكامل ferret One لدى الخدمات المتصلة وفق تعليمات Basic ومراجعة سجلات الوصول والتدقيق وحفظ الأدلة والتحقيق في النشاط غير المتوقع. لا تعد ربط التكاملات المتأثرة حتى تأكيد الاستعادة الآمنة. تابع إخطارات المزود.\n\n🔗 *المصادر*\nhttps://basicinc.jp/5592085\nhttps://www.rescuenow.co.jp/release/20261225\nhttps://cas.softbank.jp/information/261223/",
+                "website": "العنوان: Ferret One تؤكد سرقة بيانات اعتماد التكامل والوصول إلى بيانات جهات تستخدم الخدمة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – كشف بيانات اعتماد\nTLP: CLEAR\n\nنظرة عامة: أعلنت Basic Inc. اليابانية أن جهات غير مصرح لها حصلت على بيانات اعتماد التكامل المرتبطة بـ106 مواقع عملاء عبر خلل في ferret One بين 27 نوفمبر و17 ديسمبر. وأكدت الوصول غير المصرح به لبعض الخدمات الخارجية للعملاء وبيئة Salesforce الخاصة بها، حيث قُرئت معلومات العملاء والعملاء المحتملين والموظفين دون تأكيد تعديلها أو حذفها. علقت Salesforce تطبيق التكامل، وأفادت Basic بأنها أغلقت المسار المستغل ونشرت إصلاحاً في 18 ديسمبر. وفي 25 ديسمبر أكدت Rescuenow وصولاً إلى نظام أعمال خارجي لديها في 17 ديسمبر باستخدام بيانات اعتماد التكامل المتأثرة، مما أدى إلى تعرض فئات من بيانات العملاء والموظفين. ألغت الوصول في 21 ديسمبر ولم تتأثر خدماتها التي تقدمها بنفسها. لا يزال إجمالي الأفراد والجهات المتأثرة غير معلوم.\n\nالتقنيات المتأثرة: ferret One marketing platform and connected services\n\nالتسلسل الزمني:\n27 نوفمبر–17 ديسمبر: الحصول على بيانات الاعتماد.\n17 ديسمبر: وصول غير مصرح به إلى الخدمات المتصلة وتعليق التكامل.\n18 ديسمبر: نشر إصلاح Basic.\n21 ديسمبر: الإفصاح الأول.\n25 ديسمبر: تأكيد تعرض بيانات Rescuenow.\nتنبيه متأخر: تجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الجهات المتأثرة إلغاء واستبدال بيانات اعتماد تكامل ferret One لدى الخدمات المتصلة وفق تعليمات Basic ومراجعة سجلات الوصول والتدقيق وحفظ الأدلة والتحقيق في النشاط غير المتوقع. لا تعد ربط التكاملات المتأثرة حتى تأكيد الاستعادة الآمنة. تابع إخطارات المزود.\n\nالمراجع:\nhttps://basicinc.jp/5592085\nhttps://www.rescuenow.co.jp/release/20261225\nhttps://cas.softbank.jp/information/261223/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://basicinc.jp/5592085",
+              "https://www.rescuenow.co.jp/release/20261225",
+              "https://cas.softbank.jp/information/261223/"
+            ],
+            "checked_at": "2026-12-26T04:59:22.395Z",
+            "reason": "No evidence of deliberate targeting of any particular sector."
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "Original qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified."
           }
         }
       ]
