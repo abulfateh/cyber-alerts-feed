@@ -16,12 +16,185 @@
     }
   },
   "counts": {
-    "records": 2140,
+    "records": 2142,
     "vulnerability": 546,
-    "news": 1594,
-    "updates": 2155
+    "news": 1596,
+    "updates": 2160
   },
   "items": [
+    {
+      "id": "news-live-kyoto-shinkin-livecall-2026-12-23",
+      "type": "news",
+      "title": "Kyoto Shinkin Bank confirms customer data leakage via LiveCall supplier",
+      "product": "LiveCall online consultation and appointment services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T15:59:58.452Z",
+      "updated_at": "2026-12-26T15:59:58.452Z",
+      "display_identity": {
+        "product": "LiveCall online consultation and appointment services",
+        "affected_organizations": [
+          {
+            "name": "Kyoto Shinkin Bank",
+            "domain": "kyoto-shinkin.co.jp"
+          },
+          {
+            "name": "Spinshell"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-kyoto-shinkin-livecall-2026-12-23",
+          "title": "Kyoto Shinkin Bank confirms customer data leakage via LiveCall supplier",
+          "type": "Cyber News – Data Breach",
+          "product": "LiveCall online consultation and appointment services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T15:59:58.452Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.kyoto-shinkin.co.jp/info/pdf/info20261223-1.pdf"
+          ],
+          "summary": "Kyoto Shinkin Bank disclosed on 23 December that unauthorized access to external supplier Spinshell's LiveCall service led to confirmed leakage of customer information. The bank identified 1,434 online consultation records and 13,718 branch appointment records; these are separate record counts, not distinct people. Information includes names, contacts, branch and account-number fields and other submitted details. LiveCall did not hold core-banking credentials or transaction information and is not linked to the core systems. The supplier detected the intrusion on 16 December, notified the bank on 21 December and blocked the access route. No subsequent misuse was confirmed.",
+          "recommended_action": "Affected customers should verify unexpected banking communications through the official bank channels and monitor their accounts. Organizations using LiveCall should confirm their own exposure with the supplier and review access logs and the remediation status.",
+          "relevant_audience": "Kyoto Shinkin customers and organizations using LiveCall",
+          "display_identity": {
+            "product": "LiveCall online consultation and appointment services",
+            "affected_organizations": [
+              {
+                "name": "Kyoto Shinkin Bank",
+                "domain": "kyoto-shinkin.co.jp"
+              },
+              {
+                "name": "Spinshell"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "LiveCall online consultation and appointment services"
+          ],
+          "timeline": [
+            "16 Dec: supplier detected access.",
+            "21 Dec: supplier notified bank.",
+            "23 Dec: bank disclosed confirmed leakage."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* LiveCall online consultation and appointment services\n*Affected organization:* Kyoto Shinkin Bank; Spinshell\n*Severity:* Not rated\n\n📅 *Timeline*\n16 Dec: supplier detected access.\n21 Dec: supplier notified bank.\n23 Dec: bank disclosed confirmed leakage.\nReport recorded: 2026-12-26T15:59:58.452Z\nThe original qualifying disclosure predates detection by more than 24 hours; the precise cause of delay is unverified.\n\n🎯 *Relevant audience:* Kyoto Shinkin customers and organizations using LiveCall\n\n📝 *Summary*\nKyoto Shinkin Bank disclosed on 23 December that unauthorized access to external supplier Spinshell's LiveCall service led to confirmed leakage of customer information. The bank identified 1,434 online consultation records and 13,718 branch appointment records; these are separate record counts, not distinct people. Information includes names, contacts, branch and account-number fields and other submitted details. LiveCall did not hold core-banking credentials or transaction information and is not linked to the core systems. The supplier detected the intrusion on 16 December, notified the bank on 21 December and blocked the access route. No subsequent misuse was confirmed.\n\n✅ *Required action*\nAffected customers should verify unexpected banking communications through the official bank channels and monitor their accounts. Organizations using LiveCall should confirm their own exposure with the supplier and review access logs and the remediation status.\n\n🔗 *Sources*\nhttps://www.kyoto-shinkin.co.jp/info/pdf/info20261223-1.pdf",
+            "website": "Title: Kyoto Shinkin Bank confirms customer data leakage via LiveCall supplier\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Kyoto Shinkin Bank disclosed on 23 December that unauthorized access to external supplier Spinshell's LiveCall service led to confirmed leakage of customer information. The bank identified 1,434 online consultation records and 13,718 branch appointment records; these are separate record counts, not distinct people. Information includes names, contacts, branch and account-number fields and other submitted details. LiveCall did not hold core-banking credentials or transaction information and is not linked to the core systems. The supplier detected the intrusion on 16 December, notified the bank on 21 December and blocked the access route. No subsequent misuse was confirmed.\n\nAffected Technologies: LiveCall online consultation and appointment services\n\nTimeline:\n16 Dec: supplier detected access.\n21 Dec: supplier notified bank.\n23 Dec: bank disclosed confirmed leakage.\nDelayed alert: The original qualifying disclosure predates detection by more than 24 hours; the precise cause of delay is unverified.\n\nMitigation and Immediate Actions:\nAffected customers should verify unexpected banking communications through the official bank channels and monitor their accounts. Organizations using LiveCall should confirm their own exposure with the supplier and review access logs and the remediation status.\n\nReferences:\nhttps://www.kyoto-shinkin.co.jp/info/pdf/info20261223-1.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "بنك Kyoto Shinkin يؤكد تسرب بيانات العملاء عبر مزود LiveCall",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "LiveCall online consultation and appointment services",
+              "summary": "أعلن بنك Kyoto Shinkin في 23 ديسمبر أن وصولاً غير مصرح به إلى خدمة LiveCall لمزود خارجي Spinshell أدى إلى تسرب مؤكد لبيانات عملاء. حدد البنك 1,434 سجل استشارة إلكترونية و13,718 سجل حجز موعد بالفرع، وهي أعداد سجلات منفصلة وليست أشخاصاً فريدين. تشمل المعلومات الأسماء وبيانات الاتصال والفرع ورقم الحساب وبيانات أخرى قدمها العملاء. لا تحتفظ LiveCall ببيانات دخول الأنظمة المصرفية الأساسية أو المعاملات وليست مرتبطة بها. رصد المزود الوصول في 16 ديسمبر وأخطر البنك في 21 ديسمبر وأغلق مسار الوصول. لم تتأكد إساءة استخدام لاحقة.",
+              "recommended_action": "على العملاء المتأثرين التحقق من الاتصالات المصرفية غير المتوقعة عبر قنوات البنك الرسمية ومراقبة حساباتهم. وعلى الجهات التي تستخدم LiveCall التأكد من نطاق تعرضها لدى المزود ومراجعة سجلات الوصول وحالة المعالجة.",
+              "relevant_audience": "عملاء Kyoto Shinkin والجهات التي تستخدم LiveCall",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* LiveCall online consultation and appointment services\n*الجهة المتأثرة:* Kyoto Shinkin Bank؛ Spinshell\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n16 ديسمبر: رصد المزود الوصول.\n21 ديسمبر: إخطار البنك.\n23 ديسمبر: إعلان البنك التسرب المؤكد.\nتوثيق التقرير: 2026-12-26T15:59:58.452Z\nتجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\n🎯 *الجمهور المعني:* عملاء Kyoto Shinkin والجهات التي تستخدم LiveCall\n\n📝 *الملخص*\nأعلن بنك Kyoto Shinkin في 23 ديسمبر أن وصولاً غير مصرح به إلى خدمة LiveCall لمزود خارجي Spinshell أدى إلى تسرب مؤكد لبيانات عملاء. حدد البنك 1,434 سجل استشارة إلكترونية و13,718 سجل حجز موعد بالفرع، وهي أعداد سجلات منفصلة وليست أشخاصاً فريدين. تشمل المعلومات الأسماء وبيانات الاتصال والفرع ورقم الحساب وبيانات أخرى قدمها العملاء. لا تحتفظ LiveCall ببيانات دخول الأنظمة المصرفية الأساسية أو المعاملات وليست مرتبطة بها. رصد المزود الوصول في 16 ديسمبر وأخطر البنك في 21 ديسمبر وأغلق مسار الوصول. لم تتأكد إساءة استخدام لاحقة.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين التحقق من الاتصالات المصرفية غير المتوقعة عبر قنوات البنك الرسمية ومراقبة حساباتهم. وعلى الجهات التي تستخدم LiveCall التأكد من نطاق تعرضها لدى المزود ومراجعة سجلات الوصول وحالة المعالجة.\n\n🔗 *المصادر*\nhttps://www.kyoto-shinkin.co.jp/info/pdf/info20261223-1.pdf",
+                "website": "العنوان: بنك Kyoto Shinkin يؤكد تسرب بيانات العملاء عبر مزود LiveCall\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أعلن بنك Kyoto Shinkin في 23 ديسمبر أن وصولاً غير مصرح به إلى خدمة LiveCall لمزود خارجي Spinshell أدى إلى تسرب مؤكد لبيانات عملاء. حدد البنك 1,434 سجل استشارة إلكترونية و13,718 سجل حجز موعد بالفرع، وهي أعداد سجلات منفصلة وليست أشخاصاً فريدين. تشمل المعلومات الأسماء وبيانات الاتصال والفرع ورقم الحساب وبيانات أخرى قدمها العملاء. لا تحتفظ LiveCall ببيانات دخول الأنظمة المصرفية الأساسية أو المعاملات وليست مرتبطة بها. رصد المزود الوصول في 16 ديسمبر وأخطر البنك في 21 ديسمبر وأغلق مسار الوصول. لم تتأكد إساءة استخدام لاحقة.\n\nالتقنيات المتأثرة: LiveCall online consultation and appointment services\n\nالتسلسل الزمني:\n16 ديسمبر: رصد المزود الوصول.\n21 ديسمبر: إخطار البنك.\n23 ديسمبر: إعلان البنك التسرب المؤكد.\nتنبيه متأخر: تجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء المتأثرين التحقق من الاتصالات المصرفية غير المتوقعة عبر قنوات البنك الرسمية ومراقبة حساباتهم. وعلى الجهات التي تستخدم LiveCall التأكد من نطاق تعرضها لدى المزود ومراجعة سجلات الوصول وحالة المعالجة.\n\nالمراجع:\nhttps://www.kyoto-shinkin.co.jp/info/pdf/info20261223-1.pdf"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.kyoto-shinkin.co.jp/info/pdf/info20261223-1.pdf"
+            ],
+            "checked_at": "2026-12-26T15:59:58.452Z",
+            "reason": "No evidence of intentional targeting of a sector."
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "The original qualifying disclosure predates detection by more than 24 hours; the precise cause of delay is unverified."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-niigata-academic-express-2026-12-25",
+      "type": "news",
+      "title": "Niigata University reports unauthorized access to Academic Express 3 learning service",
+      "product": "Super English Academic Express 3",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T15:59:58.452Z",
+      "updated_at": "2026-12-26T15:59:58.452Z",
+      "display_identity": {
+        "product": "Super English Academic Express 3",
+        "affected_organizations": [
+          {
+            "name": "Niigata University",
+            "domain": "niigata-u.ac.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-niigata-academic-express-2026-12-25",
+          "title": "Niigata University reports unauthorized access to Academic Express 3 learning service",
+          "type": "Cyber News – Data Breach",
+          "product": "Super English Academic Express 3",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T15:59:58.452Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.niigata-u.ac.jp/news/2026/1312237/"
+          ],
+          "summary": "Niigata University says a vulnerability in its external English-learning service Academic Express 3 was exploited for unauthorized server access on 9–10 December. The provider suspended service on 10 December. It found no evidence of unauthorized database reads but cannot rule out leakage. The potentially affected population comprises 25,027 user accounts, including current and former students and staff; login IDs, names, email addresses and academic affiliation are potentially within scope. These are not confirmed stolen accounts. Service restoration is planned for 28 December, subject to confirmation.",
+          "recommended_action": "Users should verify messages through the university's official site, avoid unfamiliar links and attachments and report suspected phishing. Institutions using the service should check provider notices, assess their own exposure and confirm safe restoration before resuming use.",
+          "relevant_audience": "Academic Express 3 users and educational IT teams",
+          "display_identity": {
+            "product": "Super English Academic Express 3",
+            "affected_organizations": [
+              {
+                "name": "Niigata University",
+                "domain": "niigata-u.ac.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Super English Academic Express 3"
+          ],
+          "timeline": [
+            "9–10 Dec: unauthorized access.",
+            "10 Dec: service suspended.",
+            "25 Dec: university notice.",
+            "28 Dec: planned restoration, not confirmed."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Super English Academic Express 3\n*Affected organization:* Niigata University\n*Severity:* Not rated\n\n📅 *Timeline*\n9–10 Dec: unauthorized access.\n10 Dec: service suspended.\n25 Dec: university notice.\n28 Dec: planned restoration, not confirmed.\nReport recorded: 2026-12-26T15:59:58.452Z\n\n🎯 *Relevant audience:* Academic Express 3 users and educational IT teams\n\n📝 *Summary*\nNiigata University says a vulnerability in its external English-learning service Academic Express 3 was exploited for unauthorized server access on 9–10 December. The provider suspended service on 10 December. It found no evidence of unauthorized database reads but cannot rule out leakage. The potentially affected population comprises 25,027 user accounts, including current and former students and staff; login IDs, names, email addresses and academic affiliation are potentially within scope. These are not confirmed stolen accounts. Service restoration is planned for 28 December, subject to confirmation.\n\n✅ *Required action*\nUsers should verify messages through the university's official site, avoid unfamiliar links and attachments and report suspected phishing. Institutions using the service should check provider notices, assess their own exposure and confirm safe restoration before resuming use.\n\n🔗 *Sources*\nhttps://www.niigata-u.ac.jp/news/2026/1312237/",
+            "website": "Title: Niigata University reports unauthorized access to Academic Express 3 learning service\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Niigata University says a vulnerability in its external English-learning service Academic Express 3 was exploited for unauthorized server access on 9–10 December. The provider suspended service on 10 December. It found no evidence of unauthorized database reads but cannot rule out leakage. The potentially affected population comprises 25,027 user accounts, including current and former students and staff; login IDs, names, email addresses and academic affiliation are potentially within scope. These are not confirmed stolen accounts. Service restoration is planned for 28 December, subject to confirmation.\n\nAffected Technologies: Super English Academic Express 3\n\nTimeline:\n9–10 Dec: unauthorized access.\n10 Dec: service suspended.\n25 Dec: university notice.\n28 Dec: planned restoration, not confirmed.\n\nMitigation and Immediate Actions:\nUsers should verify messages through the university's official site, avoid unfamiliar links and attachments and report suspected phishing. Institutions using the service should check provider notices, assess their own exposure and confirm safe restoration before resuming use.\n\nReferences:\nhttps://www.niigata-u.ac.jp/news/2026/1312237/"
+          },
+          "translations": {
+            "ar": {
+              "title": "جامعة نيغاتا تعلن وصولاً غير مصرح به إلى خدمة Academic Express 3 التعليمية",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Super English Academic Express 3",
+              "summary": "أعلنت جامعة نيغاتا استغلال ثغرة في خدمتها الخارجية لتعلم الإنجليزية Academic Express 3 للوصول غير المصرح به إلى الخادم في 9 و10 ديسمبر. أوقف المزود الخدمة في 10 ديسمبر، ولم يجد دليلاً على قراءة قاعدة البيانات دون تصريح لكنه لا يستطيع استبعاد التسرب. يشمل النطاق المحتمل 25,027 حساب مستخدم من الطلاب والموظفين الحاليين والسابقين، وقد يتضمن معرفات تسجيل الدخول والأسماء وعناوين البريد والانتماء الأكاديمي. العدد ليس حسابات ثبتت سرقتها. ومن المقرر استئناف الخدمة في 28 ديسمبر رهناً بالتأكيد.",
+              "recommended_action": "على المستخدمين التحقق من الرسائل عبر موقع الجامعة الرسمي وتجنب الروابط والمرفقات غير المعروفة والإبلاغ عن التصيد المحتمل. وعلى المؤسسات التي تستخدم الخدمة مراجعة إخطارات المزود وتقييم نطاق تعرضها والتأكد من الاستعادة الآمنة قبل استئناف الاستخدام.",
+              "relevant_audience": "مستخدمو Academic Express 3 وفرق تقنية المعلومات التعليمية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Super English Academic Express 3\n*الجهة المتأثرة:* Niigata University\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n9–10 ديسمبر: وصول غير مصرح به.\n10 ديسمبر: تعليق الخدمة.\n25 ديسمبر: إخطار الجامعة.\n28 ديسمبر: موعد استعادة مخطط له وغير مؤكد.\nتوثيق التقرير: 2026-12-26T15:59:58.452Z\n\n🎯 *الجمهور المعني:* مستخدمو Academic Express 3 وفرق تقنية المعلومات التعليمية\n\n📝 *الملخص*\nأعلنت جامعة نيغاتا استغلال ثغرة في خدمتها الخارجية لتعلم الإنجليزية Academic Express 3 للوصول غير المصرح به إلى الخادم في 9 و10 ديسمبر. أوقف المزود الخدمة في 10 ديسمبر، ولم يجد دليلاً على قراءة قاعدة البيانات دون تصريح لكنه لا يستطيع استبعاد التسرب. يشمل النطاق المحتمل 25,027 حساب مستخدم من الطلاب والموظفين الحاليين والسابقين، وقد يتضمن معرفات تسجيل الدخول والأسماء وعناوين البريد والانتماء الأكاديمي. العدد ليس حسابات ثبتت سرقتها. ومن المقرر استئناف الخدمة في 28 ديسمبر رهناً بالتأكيد.\n\n✅ *الإجراء المطلوب*\nعلى المستخدمين التحقق من الرسائل عبر موقع الجامعة الرسمي وتجنب الروابط والمرفقات غير المعروفة والإبلاغ عن التصيد المحتمل. وعلى المؤسسات التي تستخدم الخدمة مراجعة إخطارات المزود وتقييم نطاق تعرضها والتأكد من الاستعادة الآمنة قبل استئناف الاستخدام.\n\n🔗 *المصادر*\nhttps://www.niigata-u.ac.jp/news/2026/1312237/",
+                "website": "العنوان: جامعة نيغاتا تعلن وصولاً غير مصرح به إلى خدمة Academic Express 3 التعليمية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أعلنت جامعة نيغاتا استغلال ثغرة في خدمتها الخارجية لتعلم الإنجليزية Academic Express 3 للوصول غير المصرح به إلى الخادم في 9 و10 ديسمبر. أوقف المزود الخدمة في 10 ديسمبر، ولم يجد دليلاً على قراءة قاعدة البيانات دون تصريح لكنه لا يستطيع استبعاد التسرب. يشمل النطاق المحتمل 25,027 حساب مستخدم من الطلاب والموظفين الحاليين والسابقين، وقد يتضمن معرفات تسجيل الدخول والأسماء وعناوين البريد والانتماء الأكاديمي. العدد ليس حسابات ثبتت سرقتها. ومن المقرر استئناف الخدمة في 28 ديسمبر رهناً بالتأكيد.\n\nالتقنيات المتأثرة: Super English Academic Express 3\n\nالتسلسل الزمني:\n9–10 ديسمبر: وصول غير مصرح به.\n10 ديسمبر: تعليق الخدمة.\n25 ديسمبر: إخطار الجامعة.\n28 ديسمبر: موعد استعادة مخطط له وغير مؤكد.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المستخدمين التحقق من الرسائل عبر موقع الجامعة الرسمي وتجنب الروابط والمرفقات غير المعروفة والإبلاغ عن التصيد المحتمل. وعلى المؤسسات التي تستخدم الخدمة مراجعة إخطارات المزود وتقييم نطاق تعرضها والتأكد من الاستعادة الآمنة قبل استئناف الاستخدام.\n\nالمراجع:\nhttps://www.niigata-u.ac.jp/news/2026/1312237/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.niigata-u.ac.jp/news/2026/1312237/"
+            ],
+            "checked_at": "2026-12-26T15:59:58.452Z",
+            "reason": "No evidence of intentional targeting of a sector."
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-nhk-japan-prize-registration-2026-12-24",
       "type": "news",
@@ -21558,12 +21731,12 @@
     {
       "id": "news-syo3qo",
       "type": "news",
-      "title": "Nissen Online and its mobile app (Japan) — Consumer Data and Session Token Breach",
+      "title": "Nissen confirms 10,012 affected customers and completes token invalidation",
       "product": "Nissen Online and its mobile app (Japan)",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-11T02:32:00.242Z",
-      "updated_at": "2026-12-11T02:32:00.242Z",
+      "updated_at": "2026-12-26T15:59:58.452Z",
       "events": [
         {
           "id": "evt-2026-12-11-1p7whfj",
@@ -21576,8 +21749,77 @@
           "summary": "Nissen confirmed that customer data, partial card details and some app sign-in tokens leaked. It invalidated the affected tokens it has identified so far. Abused site functionality also sent suspicious emails and push notifications on 7–8 December. The number of affected customers is still unknown.",
           "recommended_action": "1. Delete unexpected Nissen Q&A notifications without opening links or attachments. Open Nissen directly and use its official support channel if you see activity you don’t recognize.",
           "product": "Nissen Online and its mobile app (Japan)"
+        },
+        {
+          "id": "evt-live-nissen-10012-scope-2026-12-25",
+          "title": "Nissen confirms 10,012 affected customers and completes token invalidation",
+          "type": "Cyber News – Data Breach",
+          "product": "Nissen Online and its mobile app (Japan)",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T15:59:58.452Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.nissen.co.jp/oshirase/261208/"
+          ],
+          "summary": "Nissen's 25 December update confirmed leakage affecting 10,012 customers who used its online store while signed in from 26 November to 8 December. It identified 4,670 customers with authentication token exposure, 2,851 with account-page information and visitor identifiers, and 2,491 with other customer and browsing details. Partial payment-card information was included for some customers; full card numbers and security codes were not retained or leaked, and password leakage and fraudulent card orders have not been confirmed. Nissen says all affected tokens have been invalidated, affected passwords reset, the abused route blocked and notifications begun.",
+          "recommended_action": "Affected customers should follow Nissen's password reset instructions using its official site, check account and card activity, and avoid links or attachments in unexpected messages. Genuine individual notices do not contain links.",
+          "relevant_audience": "Nissen customers and retail security teams",
+          "display_identity": {
+            "product": "Nissen Online and its mobile app (Japan)",
+            "affected_organizations": [
+              {
+                "name": "Nissen",
+                "domain": "nissen.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Nissen Online and its mobile app (Japan)"
+          ],
+          "timeline": [
+            "26 Nov–8 Dec: affected signed-in browsing period.",
+            "9 Dec: initial disclosure.",
+            "25 Dec: confirmed scope, completed token invalidation and individual notices."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Nissen Online and its mobile app (Japan)\n*Affected organization:* Nissen\n*Severity:* Not rated\n\n📅 *Timeline*\n26 Nov–8 Dec: affected signed-in browsing period.\n9 Dec: initial disclosure.\n25 Dec: confirmed scope, completed token invalidation and individual notices.\nReport recorded: 2026-12-26T15:59:58.452Z\n\n🎯 *Relevant audience:* Nissen customers and retail security teams\n\n📝 *Summary*\nNissen's 25 December update confirmed leakage affecting 10,012 customers who used its online store while signed in from 26 November to 8 December. It identified 4,670 customers with authentication token exposure, 2,851 with account-page information and visitor identifiers, and 2,491 with other customer and browsing details. Partial payment-card information was included for some customers; full card numbers and security codes were not retained or leaked, and password leakage and fraudulent card orders have not been confirmed. Nissen says all affected tokens have been invalidated, affected passwords reset, the abused route blocked and notifications begun.\n\n✅ *Required action*\nAffected customers should follow Nissen's password reset instructions using its official site, check account and card activity, and avoid links or attachments in unexpected messages. Genuine individual notices do not contain links.\n\n🔗 *Sources*\nhttps://www.nissen.co.jp/oshirase/261208/",
+            "website": "Title: Nissen confirms 10,012 affected customers and completes token invalidation\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Nissen's 25 December update confirmed leakage affecting 10,012 customers who used its online store while signed in from 26 November to 8 December. It identified 4,670 customers with authentication token exposure, 2,851 with account-page information and visitor identifiers, and 2,491 with other customer and browsing details. Partial payment-card information was included for some customers; full card numbers and security codes were not retained or leaked, and password leakage and fraudulent card orders have not been confirmed. Nissen says all affected tokens have been invalidated, affected passwords reset, the abused route blocked and notifications begun.\n\nAffected Technologies: Nissen Online and its mobile app (Japan)\n\nTimeline:\n26 Nov–8 Dec: affected signed-in browsing period.\n9 Dec: initial disclosure.\n25 Dec: confirmed scope, completed token invalidation and individual notices.\n\nMitigation and Immediate Actions:\nAffected customers should follow Nissen's password reset instructions using its official site, check account and card activity, and avoid links or attachments in unexpected messages. Genuine individual notices do not contain links.\n\nReferences:\nhttps://www.nissen.co.jp/oshirase/261208/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Nissen تؤكد تأثر 10,012 عميلاً واستكمال إبطال رموز المصادقة",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Nissen Online and its mobile app (Japan)",
+              "summary": "أكد تحديث Nissen في 25 ديسمبر تسرب بيانات تخص 10,012 عميلاً استخدموا متجرها أثناء تسجيل الدخول بين 26 نوفمبر و8 ديسمبر. وحددت 4,670 عميلاً تعرضت رموز مصادقتهم، و2,851 تعرضت بيانات صفحات حساباتهم ومعرفات الزوار، و2,491 تعرضت بيانات عملاء وتصفح أخرى. شمل الحادث بيانات بطاقات جزئية لبعض العملاء، ولم تحتفظ الشركة بالأرقام الكاملة أو رموز الأمان ولم تتسرب، ولم يتأكد تسرب كلمات المرور أو وجود طلبات احتيالية بالبطاقات. أفادت بإبطال جميع الرموز المتأثرة وإعادة ضبط كلمات المرور المعنية وإغلاق المسار المستغل وبدء الإخطارات.",
+              "recommended_action": "على العملاء المتأثرين اتباع إرشادات إعادة ضبط كلمة المرور عبر موقع Nissen الرسمي ومراجعة نشاط الحساب والبطاقات وتجنب الروابط والمرفقات في الرسائل غير المتوقعة. لا تتضمن الإخطارات الفردية الرسمية روابط.",
+              "relevant_audience": "عملاء Nissen وفرق أمن متاجر التجزئة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Nissen Online and its mobile app (Japan)\n*الجهة المتأثرة:* Nissen\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26 نوفمبر–8 ديسمبر: فترة التصفح المتأثرة أثناء تسجيل الدخول.\n9 ديسمبر: الإفصاح الأول.\n25 ديسمبر: تأكيد النطاق وإبطال الرموز وبدء الإخطارات.\nتوثيق التقرير: 2026-12-26T15:59:58.452Z\n\n🎯 *الجمهور المعني:* عملاء Nissen وفرق أمن متاجر التجزئة\n\n📝 *الملخص*\nأكد تحديث Nissen في 25 ديسمبر تسرب بيانات تخص 10,012 عميلاً استخدموا متجرها أثناء تسجيل الدخول بين 26 نوفمبر و8 ديسمبر. وحددت 4,670 عميلاً تعرضت رموز مصادقتهم، و2,851 تعرضت بيانات صفحات حساباتهم ومعرفات الزوار، و2,491 تعرضت بيانات عملاء وتصفح أخرى. شمل الحادث بيانات بطاقات جزئية لبعض العملاء، ولم تحتفظ الشركة بالأرقام الكاملة أو رموز الأمان ولم تتسرب، ولم يتأكد تسرب كلمات المرور أو وجود طلبات احتيالية بالبطاقات. أفادت بإبطال جميع الرموز المتأثرة وإعادة ضبط كلمات المرور المعنية وإغلاق المسار المستغل وبدء الإخطارات.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين اتباع إرشادات إعادة ضبط كلمة المرور عبر موقع Nissen الرسمي ومراجعة نشاط الحساب والبطاقات وتجنب الروابط والمرفقات في الرسائل غير المتوقعة. لا تتضمن الإخطارات الفردية الرسمية روابط.\n\n🔗 *المصادر*\nhttps://www.nissen.co.jp/oshirase/261208/",
+                "website": "العنوان: Nissen تؤكد تأثر 10,012 عميلاً واستكمال إبطال رموز المصادقة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكد تحديث Nissen في 25 ديسمبر تسرب بيانات تخص 10,012 عميلاً استخدموا متجرها أثناء تسجيل الدخول بين 26 نوفمبر و8 ديسمبر. وحددت 4,670 عميلاً تعرضت رموز مصادقتهم، و2,851 تعرضت بيانات صفحات حساباتهم ومعرفات الزوار، و2,491 تعرضت بيانات عملاء وتصفح أخرى. شمل الحادث بيانات بطاقات جزئية لبعض العملاء، ولم تحتفظ الشركة بالأرقام الكاملة أو رموز الأمان ولم تتسرب، ولم يتأكد تسرب كلمات المرور أو وجود طلبات احتيالية بالبطاقات. أفادت بإبطال جميع الرموز المتأثرة وإعادة ضبط كلمات المرور المعنية وإغلاق المسار المستغل وبدء الإخطارات.\n\nالتقنيات المتأثرة: Nissen Online and its mobile app (Japan)\n\nالتسلسل الزمني:\n26 نوفمبر–8 ديسمبر: فترة التصفح المتأثرة أثناء تسجيل الدخول.\n9 ديسمبر: الإفصاح الأول.\n25 ديسمبر: تأكيد النطاق وإبطال الرموز وبدء الإخطارات.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء المتأثرين اتباع إرشادات إعادة ضبط كلمة المرور عبر موقع Nissen الرسمي ومراجعة نشاط الحساب والبطاقات وتجنب الروابط والمرفقات في الرسائل غير المتوقعة. لا تتضمن الإخطارات الفردية الرسمية روابط.\n\nالمراجع:\nhttps://www.nissen.co.jp/oshirase/261208/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.nissen.co.jp/oshirase/261208/"
+            ],
+            "checked_at": "2026-12-26T15:59:58.452Z",
+            "reason": "No evidence of intentional targeting of a sector."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Nissen Online and its mobile app (Japan)",
+        "affected_organizations": [
+          {
+            "name": "Nissen",
+            "domain": "nissen.co.jp"
+          }
+        ]
+      }
     },
     {
       "id": "news-1c6v8mr",
@@ -69626,12 +69868,12 @@
     {
       "id": "news-1qfv4dm",
       "type": "news",
-      "title": "Joshin electronics retail and subscription systems, Japan — Data Exposure Scope Update",
+      "title": "Joshin final forensic report confirms leakage across 14 systems",
       "product": "Joshin electronics retail and subscription systems, Japan",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-19T23:25:21.476Z",
-      "updated_at": "2026-11-19T23:25:21.476Z",
+      "updated_at": "2026-12-26T15:59:58.452Z",
       "events": [
         {
           "id": "evt-2026-11-19-wrzv69",
@@ -69644,8 +69886,81 @@
           "summary": "Joshin reported that up to 6 million membership records may have been exposed, including names, addresses, phone numbers and member IDs. Separate sets of up to 230,000 subscription records and 800 remodeling records may include more sensitive information, such as initial login passwords or identification documents. These are potential record counts, not confirmed theft or counts of people. Joshin says it does not retain payment card data. Initial passwords that remain in use can still pose a risk.",
           "recommended_action": "1. Replace any initial subscription password still in use and change it on any other service where it was reused. 2. Verify unexpected messages and any requests for documents through official Joshin channels.",
           "product": "Joshin electronics retail and subscription systems, Japan"
+        },
+        {
+          "id": "evt-live-joshin-final-forensic-scope-2026-12-24",
+          "title": "Joshin final forensic report confirms leakage across 14 systems",
+          "type": "Cyber News – Data Breach",
+          "product": "Joshin electronics retail and subscription systems, Japan",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T15:59:58.452Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.joshin.co.jp/ja/ir/news/auto_20261222500557/pdfFile.pdf"
+          ],
+          "summary": "Joshin's final 24 December report materially revises the initial potential exposure estimates. Investigators found evidence of external leakage of 25,049 membership records, 204,829 subscription records and 799 remodeling records. Eleven additional systems had evidence of leakage, including 58,495 store-pickup records and 10,435 employee file-server records containing hashed passwords. Some subscription records include initial passwords; limited identification and bank-account images were also affected. Counts are records by system, not unique people. Joshin does not retain card-payment information.",
+          "recommended_action": "Affected subscription users should replace any still-used initial passwords and reused credentials. Joshin and affected organizations should assess confirmed exposed accounts, invalidate affected sessions where appropriate and monitor for phishing and account misuse. Follow official notifications.",
+          "relevant_audience": "Joshin customers, employees and security teams",
+          "display_identity": {
+            "product": "Joshin electronics retail and subscription systems, Japan",
+            "affected_organizations": [
+              {
+                "name": "Joshin",
+                "domain": "joshin.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Joshin electronics retail and subscription systems, Japan"
+          ],
+          "timeline": [
+            "17 Oct: initial incident disclosure.",
+            "18 Dec: final forensic results received.",
+            "24 Dec: final scope published and regulator follow-up filed."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Joshin electronics retail and subscription systems, Japan\n*Affected organization:* Joshin\n*Severity:* Not rated\n\n📅 *Timeline*\n17 Oct: initial incident disclosure.\n18 Dec: final forensic results received.\n24 Dec: final scope published and regulator follow-up filed.\nReport recorded: 2026-12-26T15:59:58.452Z\nThe original qualifying disclosure predates detection by more than 24 hours; the precise cause of delay is unverified.\n\n🎯 *Relevant audience:* Joshin customers, employees and security teams\n\n📝 *Summary*\nJoshin's final 24 December report materially revises the initial potential exposure estimates. Investigators found evidence of external leakage of 25,049 membership records, 204,829 subscription records and 799 remodeling records. Eleven additional systems had evidence of leakage, including 58,495 store-pickup records and 10,435 employee file-server records containing hashed passwords. Some subscription records include initial passwords; limited identification and bank-account images were also affected. Counts are records by system, not unique people. Joshin does not retain card-payment information.\n\n✅ *Required action*\nAffected subscription users should replace any still-used initial passwords and reused credentials. Joshin and affected organizations should assess confirmed exposed accounts, invalidate affected sessions where appropriate and monitor for phishing and account misuse. Follow official notifications.\n\n🔗 *Sources*\nhttps://www.joshin.co.jp/ja/ir/news/auto_20261222500557/pdfFile.pdf",
+            "website": "Title: Joshin final forensic report confirms leakage across 14 systems\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Joshin's final 24 December report materially revises the initial potential exposure estimates. Investigators found evidence of external leakage of 25,049 membership records, 204,829 subscription records and 799 remodeling records. Eleven additional systems had evidence of leakage, including 58,495 store-pickup records and 10,435 employee file-server records containing hashed passwords. Some subscription records include initial passwords; limited identification and bank-account images were also affected. Counts are records by system, not unique people. Joshin does not retain card-payment information.\n\nAffected Technologies: Joshin electronics retail and subscription systems, Japan\n\nTimeline:\n17 Oct: initial incident disclosure.\n18 Dec: final forensic results received.\n24 Dec: final scope published and regulator follow-up filed.\nDelayed alert: The original qualifying disclosure predates detection by more than 24 hours; the precise cause of delay is unverified.\n\nMitigation and Immediate Actions:\nAffected subscription users should replace any still-used initial passwords and reused credentials. Joshin and affected organizations should assess confirmed exposed accounts, invalidate affected sessions where appropriate and monitor for phishing and account misuse. Follow official notifications.\n\nReferences:\nhttps://www.joshin.co.jp/ja/ir/news/auto_20261222500557/pdfFile.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "تقرير Joshin الجنائي النهائي يؤكد تسرب بيانات عبر 14 نظاماً",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Joshin electronics retail and subscription systems, Japan",
+              "summary": "عدّل تقرير Joshin النهائي في 24 ديسمبر تقديرات التعرض المحتمل السابقة. وجد المحققون آثار تسرب خارجي لـ25,049 سجل عضوية و204,829 سجل اشتراك و799 سجل تجديد منازل. وظهرت آثار تسرب في 11 نظاماً إضافياً، منها 58,495 سجل استلام من المتجر و10,435 سجل موظف في خادم ملفات شملت كلمات مرور مجزأة. تضم بعض سجلات الاشتراك كلمات مرور أولية، وتأثرت صور محدودة لوثائق هوية وحسابات مصرفية. الأعداد تمثل سجلات كل نظام وليست أشخاصاً فريدين. ولا تحتفظ Joshin ببيانات الدفع بالبطاقات.",
+              "recommended_action": "على مستخدمي الاشتراكات المتأثرين استبدال كلمات المرور الأولية التي ما زالت مستخدمة وأي كلمات مرور معاد استخدامها. وعلى Joshin والجهات المتأثرة تقييم الحسابات التي تأكد تسربها وإبطال الجلسات المتأثرة عند الاقتضاء ومراقبة التصيد وإساءة استخدام الحسابات واتباع الإخطارات الرسمية.",
+              "relevant_audience": "عملاء Joshin وموظفوها وفرق الأمن",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Joshin electronics retail and subscription systems, Japan\n*الجهة المتأثرة:* Joshin\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n17 أكتوبر: الإفصاح الأول عن الحادث.\n18 ديسمبر: استلام النتائج الجنائية النهائية.\n24 ديسمبر: نشر النطاق النهائي وتقديم التقرير التكميلي للجهة الرقابية.\nتوثيق التقرير: 2026-12-26T15:59:58.452Z\nتجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\n🎯 *الجمهور المعني:* عملاء Joshin وموظفوها وفرق الأمن\n\n📝 *الملخص*\nعدّل تقرير Joshin النهائي في 24 ديسمبر تقديرات التعرض المحتمل السابقة. وجد المحققون آثار تسرب خارجي لـ25,049 سجل عضوية و204,829 سجل اشتراك و799 سجل تجديد منازل. وظهرت آثار تسرب في 11 نظاماً إضافياً، منها 58,495 سجل استلام من المتجر و10,435 سجل موظف في خادم ملفات شملت كلمات مرور مجزأة. تضم بعض سجلات الاشتراك كلمات مرور أولية، وتأثرت صور محدودة لوثائق هوية وحسابات مصرفية. الأعداد تمثل سجلات كل نظام وليست أشخاصاً فريدين. ولا تحتفظ Joshin ببيانات الدفع بالبطاقات.\n\n✅ *الإجراء المطلوب*\nعلى مستخدمي الاشتراكات المتأثرين استبدال كلمات المرور الأولية التي ما زالت مستخدمة وأي كلمات مرور معاد استخدامها. وعلى Joshin والجهات المتأثرة تقييم الحسابات التي تأكد تسربها وإبطال الجلسات المتأثرة عند الاقتضاء ومراقبة التصيد وإساءة استخدام الحسابات واتباع الإخطارات الرسمية.\n\n🔗 *المصادر*\nhttps://www.joshin.co.jp/ja/ir/news/auto_20261222500557/pdfFile.pdf",
+                "website": "العنوان: تقرير Joshin الجنائي النهائي يؤكد تسرب بيانات عبر 14 نظاماً\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: عدّل تقرير Joshin النهائي في 24 ديسمبر تقديرات التعرض المحتمل السابقة. وجد المحققون آثار تسرب خارجي لـ25,049 سجل عضوية و204,829 سجل اشتراك و799 سجل تجديد منازل. وظهرت آثار تسرب في 11 نظاماً إضافياً، منها 58,495 سجل استلام من المتجر و10,435 سجل موظف في خادم ملفات شملت كلمات مرور مجزأة. تضم بعض سجلات الاشتراك كلمات مرور أولية، وتأثرت صور محدودة لوثائق هوية وحسابات مصرفية. الأعداد تمثل سجلات كل نظام وليست أشخاصاً فريدين. ولا تحتفظ Joshin ببيانات الدفع بالبطاقات.\n\nالتقنيات المتأثرة: Joshin electronics retail and subscription systems, Japan\n\nالتسلسل الزمني:\n17 أكتوبر: الإفصاح الأول عن الحادث.\n18 ديسمبر: استلام النتائج الجنائية النهائية.\n24 ديسمبر: نشر النطاق النهائي وتقديم التقرير التكميلي للجهة الرقابية.\nتنبيه متأخر: تجاوزت المدة بين الإفصاح والرصد 24 ساعة؛ سبب التأخر غير مؤكد.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى مستخدمي الاشتراكات المتأثرين استبدال كلمات المرور الأولية التي ما زالت مستخدمة وأي كلمات مرور معاد استخدامها. وعلى Joshin والجهات المتأثرة تقييم الحسابات التي تأكد تسربها وإبطال الجلسات المتأثرة عند الاقتضاء ومراقبة التصيد وإساءة استخدام الحسابات واتباع الإخطارات الرسمية.\n\nالمراجع:\nhttps://www.joshin.co.jp/ja/ir/news/auto_20261222500557/pdfFile.pdf"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.joshin.co.jp/ja/ir/news/auto_20261222500557/pdfFile.pdf"
+            ],
+            "checked_at": "2026-12-26T15:59:58.452Z",
+            "reason": "No evidence of intentional targeting of a sector."
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "The original qualifying disclosure predates detection by more than 24 hours; the precise cause of delay is unverified."
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Joshin electronics retail and subscription systems, Japan",
+        "affected_organizations": [
+          {
+            "name": "Joshin",
+            "domain": "joshin.co.jp"
+          }
+        ]
+      }
     },
     {
       "id": "news-15rdzmf",
@@ -115181,12 +115496,12 @@
     {
       "id": "news-live-nexi-payment-data-2026-12-21",
       "type": "news",
-      "title": "Nexi reports theft of payment transaction and card data",
+      "title": "Nexi clarifies card data for approximately 42,000 transactions affected",
       "product": "Nexi payment systems",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-25T16:59:26.414Z",
-      "updated_at": "2026-12-25T16:59:26.414Z",
+      "updated_at": "2026-12-26T15:59:58.452Z",
       "display_identity": {
         "product": "Nexi payment systems",
         "affected_organizations": [
@@ -115261,6 +115576,68 @@
             ],
             "checked_at": "2026-12-25T16:59:26.414Z",
             "reason": "Affected entity or service identified; intentional targeting of a sector not established."
+          }
+        },
+        {
+          "id": "evt-live-nexi-42000-transaction-scope-2026-12-25",
+          "title": "Nexi clarifies card data for approximately 42,000 transactions affected",
+          "type": "Cyber News – Data Breach",
+          "product": "Nexi payment systems",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T15:59:58.452Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf",
+            "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+          ],
+          "summary": "Nexi clarified on 25 December that the previously disclosed payment-data incident affected card data associated with approximately 42,000 transactions, about 0.0001% of its annual 42 billion transactions. This is a transaction count, not a count of distinct cards or people. The company says it has informed all affected customers and payment schemes. The earlier notice reported theft with high confidence, including security codes in a limited subset. Strong customer authentication reduces risk for payments subject to it; actual fraud losses and distinct card counts remain undisclosed.",
+          "recommended_action": "Affected cardholders should monitor statements, decline unfamiliar payment approvals and contact issuers through official channels about suspicious activity. Issuers should assess notified cards and coordinate fraud monitoring and replacement decisions with Nexi and payment networks.",
+          "relevant_audience": "Nexi customers, issuing banks and payment fraud teams",
+          "display_identity": {
+            "product": "Nexi payment systems",
+            "affected_organizations": [
+              {
+                "name": "Nexi",
+                "domain": "nexi.it"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Nexi payment systems"
+          ],
+          "timeline": [
+            "10 Dec: unauthorized access detected and contained.",
+            "21 Dec: initial company disclosure.",
+            "25 Dec: official clarification of transaction scope."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Nexi payment systems\n*Affected organization:* Nexi\n*Severity:* Not rated\n\n📅 *Timeline*\n10 Dec: unauthorized access detected and contained.\n21 Dec: initial company disclosure.\n25 Dec: official clarification of transaction scope.\nReport recorded: 2026-12-26T15:59:58.452Z\n\n🎯 *Relevant audience:* Nexi customers, issuing banks and payment fraud teams\n\n📝 *Summary*\nNexi clarified on 25 December that the previously disclosed payment-data incident affected card data associated with approximately 42,000 transactions, about 0.0001% of its annual 42 billion transactions. This is a transaction count, not a count of distinct cards or people. The company says it has informed all affected customers and payment schemes. The earlier notice reported theft with high confidence, including security codes in a limited subset. Strong customer authentication reduces risk for payments subject to it; actual fraud losses and distinct card counts remain undisclosed.\n\n✅ *Required action*\nAffected cardholders should monitor statements, decline unfamiliar payment approvals and contact issuers through official channels about suspicious activity. Issuers should assess notified cards and coordinate fraud monitoring and replacement decisions with Nexi and payment networks.\n\n🔗 *Sources*\nhttps://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf\nhttps://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali",
+            "website": "Title: Nexi clarifies card data for approximately 42,000 transactions affected\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Nexi clarified on 25 December that the previously disclosed payment-data incident affected card data associated with approximately 42,000 transactions, about 0.0001% of its annual 42 billion transactions. This is a transaction count, not a count of distinct cards or people. The company says it has informed all affected customers and payment schemes. The earlier notice reported theft with high confidence, including security codes in a limited subset. Strong customer authentication reduces risk for payments subject to it; actual fraud losses and distinct card counts remain undisclosed.\n\nAffected Technologies: Nexi payment systems\n\nTimeline:\n10 Dec: unauthorized access detected and contained.\n21 Dec: initial company disclosure.\n25 Dec: official clarification of transaction scope.\n\nMitigation and Immediate Actions:\nAffected cardholders should monitor statements, decline unfamiliar payment approvals and contact issuers through official channels about suspicious activity. Issuers should assess notified cards and coordinate fraud monitoring and replacement decisions with Nexi and payment networks.\n\nReferences:\nhttps://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf\nhttps://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+          },
+          "translations": {
+            "ar": {
+              "title": "Nexi توضح تأثر بيانات بطاقات مرتبطة بنحو 42 ألف معاملة",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Nexi payment systems",
+              "summary": "أوضحت Nexi في 25 ديسمبر أن الحادث المعلن سابقاً شمل بيانات بطاقات مرتبطة بنحو 42 ألف معاملة، أي نحو 0.0001% من 42 مليار معاملة سنوية. العدد يمثل المعاملات وليس عدد البطاقات أو الأفراد الفريدين. وأكدت إخطار جميع عملائها المتأثرين وشبكات الدفع. أفاد البيان السابق بسرقة البيانات بدرجة ثقة عالية، وشملت رموز الأمان في حالات محدودة. تقلل المصادقة القوية المخاطر للمعاملات الخاضعة لها، ولم يُعلن عدد البطاقات الفريدة أو خسائر الاحتيال الفعلية.",
+              "recommended_action": "على حاملي البطاقات المتأثرين مراقبة كشوف الحساب ورفض طلبات اعتماد الدفع غير المعروفة والتواصل مع جهات الإصدار عبر قنواتها الرسمية عند رصد نشاط مشبوه. وعلى جهات الإصدار تقييم البطاقات التي أُخطرت بشأنها وتنسيق مراقبة الاحتيال وقرارات الاستبدال مع Nexi وشبكات الدفع.",
+              "relevant_audience": "عملاء Nexi والبنوك المصدرة وفرق مكافحة احتيال المدفوعات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Nexi payment systems\n*الجهة المتأثرة:* Nexi\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n10 ديسمبر: اكتشاف الوصول غير المصرح به واحتواؤه.\n21 ديسمبر: الإفصاح الأول.\n25 ديسمبر: توضيح رسمي لنطاق المعاملات.\nتوثيق التقرير: 2026-12-26T15:59:58.452Z\n\n🎯 *الجمهور المعني:* عملاء Nexi والبنوك المصدرة وفرق مكافحة احتيال المدفوعات\n\n📝 *الملخص*\nأوضحت Nexi في 25 ديسمبر أن الحادث المعلن سابقاً شمل بيانات بطاقات مرتبطة بنحو 42 ألف معاملة، أي نحو 0.0001% من 42 مليار معاملة سنوية. العدد يمثل المعاملات وليس عدد البطاقات أو الأفراد الفريدين. وأكدت إخطار جميع عملائها المتأثرين وشبكات الدفع. أفاد البيان السابق بسرقة البيانات بدرجة ثقة عالية، وشملت رموز الأمان في حالات محدودة. تقلل المصادقة القوية المخاطر للمعاملات الخاضعة لها، ولم يُعلن عدد البطاقات الفريدة أو خسائر الاحتيال الفعلية.\n\n✅ *الإجراء المطلوب*\nعلى حاملي البطاقات المتأثرين مراقبة كشوف الحساب ورفض طلبات اعتماد الدفع غير المعروفة والتواصل مع جهات الإصدار عبر قنواتها الرسمية عند رصد نشاط مشبوه. وعلى جهات الإصدار تقييم البطاقات التي أُخطرت بشأنها وتنسيق مراقبة الاحتيال وقرارات الاستبدال مع Nexi وشبكات الدفع.\n\n🔗 *المصادر*\nhttps://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf\nhttps://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali",
+                "website": "العنوان: Nexi توضح تأثر بيانات بطاقات مرتبطة بنحو 42 ألف معاملة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أوضحت Nexi في 25 ديسمبر أن الحادث المعلن سابقاً شمل بيانات بطاقات مرتبطة بنحو 42 ألف معاملة، أي نحو 0.0001% من 42 مليار معاملة سنوية. العدد يمثل المعاملات وليس عدد البطاقات أو الأفراد الفريدين. وأكدت إخطار جميع عملائها المتأثرين وشبكات الدفع. أفاد البيان السابق بسرقة البيانات بدرجة ثقة عالية، وشملت رموز الأمان في حالات محدودة. تقلل المصادقة القوية المخاطر للمعاملات الخاضعة لها، ولم يُعلن عدد البطاقات الفريدة أو خسائر الاحتيال الفعلية.\n\nالتقنيات المتأثرة: Nexi payment systems\n\nالتسلسل الزمني:\n10 ديسمبر: اكتشاف الوصول غير المصرح به واحتواؤه.\n21 ديسمبر: الإفصاح الأول.\n25 ديسمبر: توضيح رسمي لنطاق المعاملات.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى حاملي البطاقات المتأثرين مراقبة كشوف الحساب ورفض طلبات اعتماد الدفع غير المعروفة والتواصل مع جهات الإصدار عبر قنواتها الرسمية عند رصد نشاط مشبوه. وعلى جهات الإصدار تقييم البطاقات التي أُخطرت بشأنها وتنسيق مراقبة الاحتيال وقرارات الاستبدال مع Nexi وشبكات الدفع.\n\nالمراجع:\nhttps://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf\nhttps://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf",
+              "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+            ],
+            "checked_at": "2026-12-26T15:59:58.452Z",
+            "reason": "No evidence of intentional targeting of a sector."
           }
         }
       ]
