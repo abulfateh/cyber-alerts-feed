@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-25T11:59:39.200Z",
+    "last_included_at": "2026-12-26T18:00:20.825Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,9 +16,9 @@
     }
   },
   "counts": {
-    "records": 2142,
-    "vulnerability": 546,
-    "news": 1596,
+    "records": 2148,
+    "vulnerability": 548,
+    "news": 1600,
     "updates": 2160
   },
   "items": [
@@ -4745,25 +4745,18 @@
     {
       "id": "news-live-quickfetch-website-supply-chain-2026-12-22",
       "type": "news",
-      "title": "QuickFetch-related ArrowPOS supply-chain skimmer exposes roughly 290 ordering pages",
-      "product": "DigiCert shopping cart and Barnes & Noble website scripts",
+      "title": "DigiCert confirms checkout remediation after third-party script compromise",
+      "product": "DigiCert online shopping cart",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-23T18:58:14.553Z",
-      "updated_at": "2026-12-24T14:57:23.137Z",
+      "updated_at": "2026-12-26T18:00:20.825Z",
       "display_identity": {
-        "product": "DigiCert shopping cart and Barnes & Noble website scripts",
+        "product": "DigiCert online shopping cart",
         "affected_organizations": [
           {
             "name": "DigiCert",
             "domain": "digicert.com"
-          },
-          {
-            "name": "Barnes & Noble",
-            "domain": "barnesandnoble.com"
-          },
-          {
-            "name": "ArrowPOS"
           }
         ]
       },
@@ -4907,6 +4900,72 @@
             "reason": "Deliberate sector targeting not established; affected organizations and services are separately identified."
           },
           "delay_reason": "Verified during recovery after original public disclosure."
+        },
+        {
+          "id": "evt-live-quickfetch-digicert-issuer-remediation-2026-12-23",
+          "title": "DigiCert confirms checkout remediation after third-party script compromise",
+          "type": "Cyber News – Supply Chain",
+          "product": "DigiCert online shopping cart",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T18:00:20.825Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://emailexpert.com/digicert-checkout-skimmer-onelink-sansec/",
+            "https://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/"
+          ],
+          "summary": "DigiCert's corporate communications representative told emailexpert on 23 December that an issue in a third-party translation service may have exposed card information entered at checkout. The company removed that service, says it remediated the issue, and temporarily offers the cart in English only. DigiCert says customer accounts and certificate services are secure and issued certificates remain valid. Actual card-data theft, affected count and exposure dates were not confirmed. This is a material remediation update to the previously reported QuickFetch campaign, not a certificate authority compromise.",
+          "recommended_action": "DigiCert advises customers who entered card details through its cart during the previous 30 days to monitor statements and contact their card issuer about suspicious activity. Organizations should verify the integrity of third-party checkout scripts.",
+          "relevant_audience": "DigiCert checkout customers and e-commerce security teams",
+          "display_identity": {
+            "product": "DigiCert online shopping cart",
+            "affected_organizations": [
+              {
+                "name": "DigiCert",
+                "domain": "digicert.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "DigiCert online shopping cart"
+          ],
+          "timeline": [
+            "22 Dec: researchers identified skimmer.",
+            "23 Dec: DigiCert confirmed removal of affected translation service and issued advice.",
+            "Report recorded: 2026-12-26T18:00:20.825Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supply Chain\n\n*Product:* DigiCert online shopping cart\n*Affected organization:* DigiCert\n*Severity:* Not rated\n\n📅 *Timeline*\n22 Dec: researchers identified skimmer.\n23 Dec: DigiCert confirmed removal of affected translation service and issued advice.\nReport recorded: 2026-12-26T18:00:20.825Z\nThe qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice.\n\n🎯 *Relevant audience:* DigiCert checkout customers and e-commerce security teams\n\n📝 *Summary*\nDigiCert's corporate communications representative told emailexpert on 23 December that an issue in a third-party translation service may have exposed card information entered at checkout. The company removed that service, says it remediated the issue, and temporarily offers the cart in English only. DigiCert says customer accounts and certificate services are secure and issued certificates remain valid. Actual card-data theft, affected count and exposure dates were not confirmed. This is a material remediation update to the previously reported QuickFetch campaign, not a certificate authority compromise.\n\n✅ *Required action*\nDigiCert advises customers who entered card details through its cart during the previous 30 days to monitor statements and contact their card issuer about suspicious activity. Organizations should verify the integrity of third-party checkout scripts.\n\n🔗 *Sources*\nhttps://emailexpert.com/digicert-checkout-skimmer-onelink-sansec/\nhttps://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/",
+            "website": "Title: DigiCert confirms checkout remediation after third-party script compromise\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply Chain\nTLP: CLEAR\n\nOverview: DigiCert's corporate communications representative told emailexpert on 23 December that an issue in a third-party translation service may have exposed card information entered at checkout. The company removed that service, says it remediated the issue, and temporarily offers the cart in English only. DigiCert says customer accounts and certificate services are secure and issued certificates remain valid. Actual card-data theft, affected count and exposure dates were not confirmed. This is a material remediation update to the previously reported QuickFetch campaign, not a certificate authority compromise.\n\nAffected Technologies: DigiCert online shopping cart\n\nTimeline:\n22 Dec: researchers identified skimmer.\n23 Dec: DigiCert confirmed removal of affected translation service and issued advice.\nReport recorded: 2026-12-26T18:00:20.825Z\nDelayed alert: The qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice.\n\nMitigation and Immediate Actions:\nDigiCert advises customers who entered card details through its cart during the previous 30 days to monitor statements and contact their card issuer about suspicious activity. Organizations should verify the integrity of third-party checkout scripts.\n\nReferences:\nhttps://emailexpert.com/digicert-checkout-skimmer-onelink-sansec/\nhttps://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/"
+          },
+          "translations": {
+            "ar": {
+              "title": "DigiCert تؤكد معالجة خلل في صفحة الدفع بعد اختراق خدمة خارجية",
+              "type": "خبر سيبراني – سلسلة التوريد",
+              "product": "DigiCert online shopping cart",
+              "summary": "أكد ممثل الاتصالات المؤسسية لدى DigiCert في تصريح لموقع emailexpert بتاريخ 23 ديسمبر أن خللاً في خدمة ترجمة خارجية ربما عرّض معلومات البطاقات المدخلة في صفحة الدفع. أزالت الشركة الخدمة وأفادت بمعالجة الخلل، وأتاحت صفحة الدفع مؤقتاً باللغة الإنجليزية فقط. وأكدت أن حسابات العملاء وخدمات الشهادات آمنة وأن الشهادات الصادرة لا تزال صالحة. لم تتأكد سرقة البيانات الفعلية أو عدد المتأثرين أو مدة التعرض. وهذا تطور في معالجة حملة QuickFetch السابقة، وليس اختراقاً لسلطة إصدار الشهادات.",
+              "recommended_action": "توصي DigiCert العملاء الذين أدخلوا بيانات بطاقاتهم عبر صفحة الدفع خلال الثلاثين يوماً السابقة بمراقبة الكشوف والتواصل مع مصدر البطاقة عند الاشتباه بنشاط غير معتاد. وعلى الجهات التحقق من سلامة النصوص البرمجية الخارجية لصفحات الدفع.",
+              "relevant_audience": "عملاء صفحة الدفع لدى DigiCert وفرق أمن التجارة الإلكترونية",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – سلسلة التوريد\n\n*المنتج:* DigiCert online shopping cart\n*الجهة المتأثرة:* DigiCert\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n22 ديسمبر: رصد باحثون برمجية سرقة بيانات الدفع.\n23 ديسمبر: أكدت DigiCert إزالة خدمة الترجمة المتأثرة وقدمت إرشادات.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\nتجاوزت المدة بين الإفصاح المؤهل وأول محاولة نشر موثقة 24 ساعة؛ سبب التأخير غير مؤكد. اتبع الإرشادات الحالية.\n\n🎯 *الجمهور المعني:* عملاء صفحة الدفع لدى DigiCert وفرق أمن التجارة الإلكترونية\n\n📝 *الملخص*\nأكد ممثل الاتصالات المؤسسية لدى DigiCert في تصريح لموقع emailexpert بتاريخ 23 ديسمبر أن خللاً في خدمة ترجمة خارجية ربما عرّض معلومات البطاقات المدخلة في صفحة الدفع. أزالت الشركة الخدمة وأفادت بمعالجة الخلل، وأتاحت صفحة الدفع مؤقتاً باللغة الإنجليزية فقط. وأكدت أن حسابات العملاء وخدمات الشهادات آمنة وأن الشهادات الصادرة لا تزال صالحة. لم تتأكد سرقة البيانات الفعلية أو عدد المتأثرين أو مدة التعرض. وهذا تطور في معالجة حملة QuickFetch السابقة، وليس اختراقاً لسلطة إصدار الشهادات.\n\n✅ *الإجراء المطلوب*\nتوصي DigiCert العملاء الذين أدخلوا بيانات بطاقاتهم عبر صفحة الدفع خلال الثلاثين يوماً السابقة بمراقبة الكشوف والتواصل مع مصدر البطاقة عند الاشتباه بنشاط غير معتاد. وعلى الجهات التحقق من سلامة النصوص البرمجية الخارجية لصفحات الدفع.\n\n🔗 *المصادر*\nhttps://emailexpert.com/digicert-checkout-skimmer-onelink-sansec/\nhttps://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/",
+                "website": "العنوان: DigiCert تؤكد معالجة خلل في صفحة الدفع بعد اختراق خدمة خارجية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – سلسلة التوريد\nTLP: CLEAR\n\nنظرة عامة: أكد ممثل الاتصالات المؤسسية لدى DigiCert في تصريح لموقع emailexpert بتاريخ 23 ديسمبر أن خللاً في خدمة ترجمة خارجية ربما عرّض معلومات البطاقات المدخلة في صفحة الدفع. أزالت الشركة الخدمة وأفادت بمعالجة الخلل، وأتاحت صفحة الدفع مؤقتاً باللغة الإنجليزية فقط. وأكدت أن حسابات العملاء وخدمات الشهادات آمنة وأن الشهادات الصادرة لا تزال صالحة. لم تتأكد سرقة البيانات الفعلية أو عدد المتأثرين أو مدة التعرض. وهذا تطور في معالجة حملة QuickFetch السابقة، وليس اختراقاً لسلطة إصدار الشهادات.\n\nالتقنيات المتأثرة: DigiCert online shopping cart\n\nالتسلسل الزمني:\n22 ديسمبر: رصد باحثون برمجية سرقة بيانات الدفع.\n23 ديسمبر: أكدت DigiCert إزالة خدمة الترجمة المتأثرة وقدمت إرشادات.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\nتنبيه متأخر: تجاوزت المدة بين الإفصاح المؤهل وأول محاولة نشر موثقة 24 ساعة؛ سبب التأخير غير مؤكد. اتبع الإرشادات الحالية.\n\nإجراءات التخفيف والإجراءات الفورية:\nتوصي DigiCert العملاء الذين أدخلوا بيانات بطاقاتهم عبر صفحة الدفع خلال الثلاثين يوماً السابقة بمراقبة الكشوف والتواصل مع مصدر البطاقة عند الاشتباه بنشاط غير معتاد. وعلى الجهات التحقق من سلامة النصوص البرمجية الخارجية لصفحات الدفع.\n\nالمراجع:\nhttps://emailexpert.com/digicert-checkout-skimmer-onelink-sansec/\nhttps://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://emailexpert.com/digicert-checkout-skimmer-onelink-sansec/",
+              "https://socradar.io/blog/digicert-breach-quickfetch-card-skimmer/"
+            ],
+            "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "The qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice."
+          }
         }
       ]
     },
@@ -6149,14 +6208,14 @@
     {
       "id": "news-live-orlando-health-cyber-event-2026-12-21",
       "type": "news",
-      "title": "Orlando Health cyber event disrupts electronic systems and imaging workflows",
-      "product": "Orlando Health electronic systems and imaging services",
+      "title": "Orlando Health reports containment progress and planned clinical-system recovery",
+      "product": "Orlando Health electronic systems",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-23T15:02:23.804Z",
-      "updated_at": "2026-12-23T15:02:23.804Z",
+      "updated_at": "2026-12-26T18:00:20.825Z",
       "display_identity": {
-        "product": "Orlando Health electronic systems and imaging services",
+        "product": "Orlando Health electronic systems",
         "affected_organizations": [
           {
             "name": "Orlando Health",
@@ -6232,6 +6291,70 @@
             "checked_at": "2026-12-23T15:58:26.493Z",
             "reason": "Service interruption is confirmed; deliberate sector targeting is not established."
           }
+        },
+        {
+          "id": "evt-live-orlando-health-artex-containment-2026-12-26",
+          "title": "Orlando Health reports containment progress and planned clinical-system recovery",
+          "type": "Cyber News – Cyber Incident",
+          "product": "Orlando Health electronic systems",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T18:00:20.825Z",
+          "source_date": "2026-12-26",
+          "cves": [],
+          "sources": [
+            "https://www.orlandohealth.com/updates"
+          ],
+          "summary": "Orlando Health confirmed that it took selected technology systems offline on 20 December in response to a cyberattack involving Artex, described by the hospital as an AI-enabled hacking tool. Its 26 December notice says the investigation indicates containment, with independent validation still pending before recovery planning with application vendors including Epic. Some patient portal functions are available, but full restoration is not confirmed. Emergency departments in Florida remain open. Data theft and a ransomware attribution are not confirmed.",
+          "recommended_action": "Follow the hospital's official service and recovery notices; healthcare organizations should maintain verified downtime procedures and check recovery readiness before restoring systems.",
+          "relevant_audience": "Healthcare organizations and Orlando Health patients",
+          "display_identity": {
+            "product": "Orlando Health electronic systems",
+            "affected_organizations": [
+              {
+                "name": "Orlando Health",
+                "domain": "orlandohealth.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Orlando Health electronic systems"
+          ],
+          "timeline": [
+            "20 Dec: selected systems taken offline.",
+            "24 Dec: cyberattack and Artex identified by hospital.",
+            "26 Dec: hospital believes incident contained; independent validation pending.",
+            "Report recorded: 2026-12-26T18:00:20.825Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cyber Incident\n\n*Product:* Orlando Health electronic systems\n*Affected organization:* Orlando Health\n*Severity:* Not rated\n\n📅 *Timeline*\n20 Dec: selected systems taken offline.\n24 Dec: cyberattack and Artex identified by hospital.\n26 Dec: hospital believes incident contained; independent validation pending.\nReport recorded: 2026-12-26T18:00:20.825Z\n\n🎯 *Relevant audience:* Healthcare organizations and Orlando Health patients\n\n📝 *Summary*\nOrlando Health confirmed that it took selected technology systems offline on 20 December in response to a cyberattack involving Artex, described by the hospital as an AI-enabled hacking tool. Its 26 December notice says the investigation indicates containment, with independent validation still pending before recovery planning with application vendors including Epic. Some patient portal functions are available, but full restoration is not confirmed. Emergency departments in Florida remain open. Data theft and a ransomware attribution are not confirmed.\n\n✅ *Required action*\nFollow the hospital's official service and recovery notices; healthcare organizations should maintain verified downtime procedures and check recovery readiness before restoring systems.\n\n🔗 *Sources*\nhttps://www.orlandohealth.com/updates",
+            "website": "Title: Orlando Health reports containment progress and planned clinical-system recovery\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\n\nOverview: Orlando Health confirmed that it took selected technology systems offline on 20 December in response to a cyberattack involving Artex, described by the hospital as an AI-enabled hacking tool. Its 26 December notice says the investigation indicates containment, with independent validation still pending before recovery planning with application vendors including Epic. Some patient portal functions are available, but full restoration is not confirmed. Emergency departments in Florida remain open. Data theft and a ransomware attribution are not confirmed.\n\nAffected Technologies: Orlando Health electronic systems\n\nTimeline:\n20 Dec: selected systems taken offline.\n24 Dec: cyberattack and Artex identified by hospital.\n26 Dec: hospital believes incident contained; independent validation pending.\nReport recorded: 2026-12-26T18:00:20.825Z\n\nImpacted Sectors: Healthcare Sector\n\nMitigation and Immediate Actions:\nFollow the hospital's official service and recovery notices; healthcare organizations should maintain verified downtime procedures and check recovery readiness before restoring systems.\n\nReferences:\nhttps://www.orlandohealth.com/updates"
+          },
+          "translations": {
+            "ar": {
+              "title": "Orlando Health تعلن تقدم احتواء الهجوم والاستعداد لاستعادة الأنظمة",
+              "type": "خبر سيبراني – حادث سيبراني",
+              "product": "Orlando Health electronic systems",
+              "summary": "أكدت Orlando Health أنها أوقفت أنظمة تقنية محددة في 20 ديسمبر استجابة لهجوم سيبراني تضمن أداة Artex التي تصفها بالمدعومة بالذكاء الاصطناعي. وأفادت في 26 ديسمبر بأن نتائج التحقيق تشير إلى الاحتواء، مع انتظار تحقق مستقل قبل التخطيط للاستعادة مع مزودي التطبيقات ومنهم Epic. عادت بعض وظائف بوابة المرضى، ولم يتأكد الاسترجاع الكامل. أقسام الطوارئ في فلوريدا مفتوحة. لم تتأكد سرقة البيانات أو نسبة الحادث إلى برمجيات فدية.",
+              "recommended_action": "اتبع إشعارات المستشفى الرسمية بشأن الخدمات والاستعادة؛ وعلى المؤسسات الصحية المحافظة على إجراءات العمل أثناء التعطل والتحقق من جاهزية الاستعادة قبل إعادة تشغيل الأنظمة.",
+              "relevant_audience": "المؤسسات الصحية ومرضى Orlando Health",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حادث سيبراني\n\n*المنتج:* Orlando Health electronic systems\n*الجهة المتأثرة:* Orlando Health\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n20 ديسمبر: تعطيل أنظمة محددة احترازياً.\n24 ديسمبر: المستشفى يؤكد الهجوم ويحدد Artex.\n26 ديسمبر: تعتقد الجهة احتواء الحادث؛ التحقق المستقل جارٍ.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\n🎯 *الجمهور المعني:* المؤسسات الصحية ومرضى Orlando Health\n\n📝 *الملخص*\nأكدت Orlando Health أنها أوقفت أنظمة تقنية محددة في 20 ديسمبر استجابة لهجوم سيبراني تضمن أداة Artex التي تصفها بالمدعومة بالذكاء الاصطناعي. وأفادت في 26 ديسمبر بأن نتائج التحقيق تشير إلى الاحتواء، مع انتظار تحقق مستقل قبل التخطيط للاستعادة مع مزودي التطبيقات ومنهم Epic. عادت بعض وظائف بوابة المرضى، ولم يتأكد الاسترجاع الكامل. أقسام الطوارئ في فلوريدا مفتوحة. لم تتأكد سرقة البيانات أو نسبة الحادث إلى برمجيات فدية.\n\n✅ *الإجراء المطلوب*\nاتبع إشعارات المستشفى الرسمية بشأن الخدمات والاستعادة؛ وعلى المؤسسات الصحية المحافظة على إجراءات العمل أثناء التعطل والتحقق من جاهزية الاستعادة قبل إعادة تشغيل الأنظمة.\n\n🔗 *المصادر*\nhttps://www.orlandohealth.com/updates",
+                "website": "العنوان: Orlando Health تعلن تقدم احتواء الهجوم والاستعداد لاستعادة الأنظمة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سيبراني\nTLP: CLEAR\n\nنظرة عامة: أكدت Orlando Health أنها أوقفت أنظمة تقنية محددة في 20 ديسمبر استجابة لهجوم سيبراني تضمن أداة Artex التي تصفها بالمدعومة بالذكاء الاصطناعي. وأفادت في 26 ديسمبر بأن نتائج التحقيق تشير إلى الاحتواء، مع انتظار تحقق مستقل قبل التخطيط للاستعادة مع مزودي التطبيقات ومنهم Epic. عادت بعض وظائف بوابة المرضى، ولم يتأكد الاسترجاع الكامل. أقسام الطوارئ في فلوريدا مفتوحة. لم تتأكد سرقة البيانات أو نسبة الحادث إلى برمجيات فدية.\n\nالتقنيات المتأثرة: Orlando Health electronic systems\n\nالتسلسل الزمني:\n20 ديسمبر: تعطيل أنظمة محددة احترازياً.\n24 ديسمبر: المستشفى يؤكد الهجوم ويحدد Artex.\n26 ديسمبر: تعتقد الجهة احتواء الحادث؛ التحقق المستقل جارٍ.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\nالقطاعات المتأثرة: القطاع الصحي\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع إشعارات المستشفى الرسمية بشأن الخدمات والاستعادة؛ وعلى المؤسسات الصحية المحافظة على إجراءات العمل أثناء التعطل والتحقق من جاهزية الاستعادة قبل إعادة تشغيل الأنظمة.\n\nالمراجع:\nhttps://www.orlandohealth.com/updates"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.orlandohealth.com/updates"
+            ],
+            "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "impacted_sectors": [
+            "Healthcare Sector"
+          ]
         }
       ]
     },
@@ -115250,15 +115373,23 @@
     {
       "id": "news-live-tokyo-gas-network-mit-2026-12-25",
       "type": "news",
-      "title": "Tokyo Gas Network investigates possible data exposure in outsourced support service",
-      "product": "TGFS outsourced support / MIT System Research cloud service",
+      "title": "Tokyo Gas Facility Service estimates 655,000 records potentially exposed via MIT cloud",
+      "product": "MIT System Research Institute contact-center cloud service",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-25T15:59:21.130Z",
-      "updated_at": "2026-12-25T15:59:21.130Z",
+      "updated_at": "2026-12-26T18:00:20.825Z",
       "display_identity": {
-        "product": "TGFS outsourced support / MIT System Research cloud service",
+        "product": "MIT System Research Institute contact-center cloud service",
         "affected_organizations": [
+          {
+            "name": "Tokyo Gas Facility Service",
+            "domain": "tgfs.co.jp"
+          },
+          {
+            "name": "MIT System Research Institute",
+            "domain": "mitsys.co.jp"
+          },
           {
             "name": "Tokyo Gas Network",
             "domain": "tokyo-gas.co.jp"
@@ -115323,6 +115454,83 @@
             ],
             "checked_at": "2026-12-25T15:59:21.130Z",
             "reason": "Deliberate sector targeting not established."
+          }
+        },
+        {
+          "id": "evt-live-tgfs-mit-655000-scope-2026-12-25",
+          "title": "Tokyo Gas Facility Service estimates 655,000 records potentially exposed via MIT cloud",
+          "type": "Cyber News – Supply Chain",
+          "product": "MIT System Research Institute contact-center cloud service",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T18:00:20.825Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.tgfs.co.jp/assets/images/news/20261225.pdf",
+            "https://www.mitsys.co.jp/",
+            "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html"
+          ],
+          "summary": "Tokyo Gas Facility Service disclosed that a ransomware attack affected part of MIT System Research Institute's contact-center cloud infrastructure. About 650,000 customer records and 5,000 records relating to client-company staff may have been exposed: approximately 655,000 records, not verified unique people or confirmed theft. Email-history scope is still under investigation. The notice excludes household Tokyo Gas contract information and bank/card data. The supplier confirmed unauthorized access; the customer has not confirmed misuse. This expands the existing supplier incident, not the separate Miletos breach.",
+          "recommended_action": "Organizations using the affected contact-center cloud should confirm their scope with the supplier, review access and containment, and notify affected parties as appropriate. Recipients should verify unexpected contacts via known channels.",
+          "relevant_audience": "MIT cloud customers, affected businesses and their customers",
+          "display_identity": {
+            "product": "MIT System Research Institute contact-center cloud service",
+            "affected_organizations": [
+              {
+                "name": "Tokyo Gas Facility Service",
+                "domain": "tgfs.co.jp"
+              },
+              {
+                "name": "MIT System Research Institute",
+                "domain": "mitsys.co.jp"
+              },
+              {
+                "name": "Tokyo Gas Network",
+                "domain": "tokyo-gas.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "MIT System Research Institute contact-center cloud service"
+          ],
+          "timeline": [
+            "12 Dec: service failure detected.",
+            "13 Dec: supplier reported possible ransomware.",
+            "25 Dec: TGFS disclosed potential scope.",
+            "Report recorded: 2026-12-26T18:00:20.825Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supply Chain\n\n*Product:* MIT System Research Institute contact-center cloud service\n*Affected organization:* Tokyo Gas Facility Service; MIT System Research Institute; Tokyo Gas Network\n*Severity:* Not rated\n\n📅 *Timeline*\n12 Dec: service failure detected.\n13 Dec: supplier reported possible ransomware.\n25 Dec: TGFS disclosed potential scope.\nReport recorded: 2026-12-26T18:00:20.825Z\nThe qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice.\n\n🎯 *Relevant audience:* MIT cloud customers, affected businesses and their customers\n\n📝 *Summary*\nTokyo Gas Facility Service disclosed that a ransomware attack affected part of MIT System Research Institute's contact-center cloud infrastructure. About 650,000 customer records and 5,000 records relating to client-company staff may have been exposed: approximately 655,000 records, not verified unique people or confirmed theft. Email-history scope is still under investigation. The notice excludes household Tokyo Gas contract information and bank/card data. The supplier confirmed unauthorized access; the customer has not confirmed misuse. This expands the existing supplier incident, not the separate Miletos breach.\n\n✅ *Required action*\nOrganizations using the affected contact-center cloud should confirm their scope with the supplier, review access and containment, and notify affected parties as appropriate. Recipients should verify unexpected contacts via known channels.\n\n🔗 *Sources*\nhttps://www.tgfs.co.jp/assets/images/news/20261225.pdf\nhttps://www.mitsys.co.jp/\nhttps://www.tokyo-gas.co.jp/network/news/press/20261225-02.html",
+            "website": "Title: Tokyo Gas Facility Service estimates 655,000 records potentially exposed via MIT cloud\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply Chain\nTLP: CLEAR\n\nOverview: Tokyo Gas Facility Service disclosed that a ransomware attack affected part of MIT System Research Institute's contact-center cloud infrastructure. About 650,000 customer records and 5,000 records relating to client-company staff may have been exposed: approximately 655,000 records, not verified unique people or confirmed theft. Email-history scope is still under investigation. The notice excludes household Tokyo Gas contract information and bank/card data. The supplier confirmed unauthorized access; the customer has not confirmed misuse. This expands the existing supplier incident, not the separate Miletos breach.\n\nAffected Technologies: MIT System Research Institute contact-center cloud service\n\nTimeline:\n12 Dec: service failure detected.\n13 Dec: supplier reported possible ransomware.\n25 Dec: TGFS disclosed potential scope.\nReport recorded: 2026-12-26T18:00:20.825Z\nDelayed alert: The qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice.\n\nMitigation and Immediate Actions:\nOrganizations using the affected contact-center cloud should confirm their scope with the supplier, review access and containment, and notify affected parties as appropriate. Recipients should verify unexpected contacts via known channels.\n\nReferences:\nhttps://www.tgfs.co.jp/assets/images/news/20261225.pdf\nhttps://www.mitsys.co.jp/\nhttps://www.tokyo-gas.co.jp/network/news/press/20261225-02.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "Tokyo Gas Facility Service تقدر تعرض نحو 655 ألف سجل عبر خدمة MIT السحابية",
+              "type": "خبر سيبراني – سلسلة التوريد",
+              "product": "MIT System Research Institute contact-center cloud service",
+              "summary": "أعلنت Tokyo Gas Facility Service أن هجوم فدية أصاب جزءاً من البنية السحابية لخدمات مراكز الاتصال لدى MIT System Research Institute. وتشير التقديرات إلى احتمال تعرض نحو 650 ألف سجل عملاء وخمسة آلاف سجل يتعلق بموظفي الشركات المتعاقدة، أي نحو 655 ألف سجل وليس أشخاصاً فريدين أو سرقة مؤكدة. ولا يزال نطاق مراسلات البريد قيد التحقيق. يستثني الإفصاح معلومات عقود Tokyo Gas المنزلية والمعلومات المصرفية والبطاقات. أكد المزود الوصول غير المصرح به ولم تؤكد الجهة المتأثرة إساءة الاستخدام. وهذا توسع في نطاق حادث المزود القائم ولا يتعلق بحادث Miletos المنفصل.",
+              "recommended_action": "على الجهات المستخدمة للخدمة السحابية المتأثرة التحقق من نطاقها لدى المزود ومراجعة الوصول والاحتواء وإخطار الأطراف المتأثرة حسب الاقتضاء. وينبغي التحقق من الاتصالات غير المتوقعة عبر قنوات معروفة.",
+              "relevant_audience": "عملاء خدمة MIT السحابية والجهات والعملاء المتأثرون",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – سلسلة التوريد\n\n*المنتج:* MIT System Research Institute contact-center cloud service\n*الجهة المتأثرة:* Tokyo Gas Facility Service؛ MIT System Research Institute؛ Tokyo Gas Network\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n12 ديسمبر: رصد تعطل الخدمة.\n13 ديسمبر: أبلغ المزود عن احتمال هجوم فدية.\n25 ديسمبر: إعلان TGFS نطاق التعرض المحتمل.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\nتجاوزت المدة بين الإفصاح المؤهل وأول محاولة نشر موثقة 24 ساعة؛ سبب التأخير غير مؤكد. اتبع الإرشادات الحالية.\n\n🎯 *الجمهور المعني:* عملاء خدمة MIT السحابية والجهات والعملاء المتأثرون\n\n📝 *الملخص*\nأعلنت Tokyo Gas Facility Service أن هجوم فدية أصاب جزءاً من البنية السحابية لخدمات مراكز الاتصال لدى MIT System Research Institute. وتشير التقديرات إلى احتمال تعرض نحو 650 ألف سجل عملاء وخمسة آلاف سجل يتعلق بموظفي الشركات المتعاقدة، أي نحو 655 ألف سجل وليس أشخاصاً فريدين أو سرقة مؤكدة. ولا يزال نطاق مراسلات البريد قيد التحقيق. يستثني الإفصاح معلومات عقود Tokyo Gas المنزلية والمعلومات المصرفية والبطاقات. أكد المزود الوصول غير المصرح به ولم تؤكد الجهة المتأثرة إساءة الاستخدام. وهذا توسع في نطاق حادث المزود القائم ولا يتعلق بحادث Miletos المنفصل.\n\n✅ *الإجراء المطلوب*\nعلى الجهات المستخدمة للخدمة السحابية المتأثرة التحقق من نطاقها لدى المزود ومراجعة الوصول والاحتواء وإخطار الأطراف المتأثرة حسب الاقتضاء. وينبغي التحقق من الاتصالات غير المتوقعة عبر قنوات معروفة.\n\n🔗 *المصادر*\nhttps://www.tgfs.co.jp/assets/images/news/20261225.pdf\nhttps://www.mitsys.co.jp/\nhttps://www.tokyo-gas.co.jp/network/news/press/20261225-02.html",
+                "website": "العنوان: Tokyo Gas Facility Service تقدر تعرض نحو 655 ألف سجل عبر خدمة MIT السحابية\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – سلسلة التوريد\nTLP: CLEAR\n\nنظرة عامة: أعلنت Tokyo Gas Facility Service أن هجوم فدية أصاب جزءاً من البنية السحابية لخدمات مراكز الاتصال لدى MIT System Research Institute. وتشير التقديرات إلى احتمال تعرض نحو 650 ألف سجل عملاء وخمسة آلاف سجل يتعلق بموظفي الشركات المتعاقدة، أي نحو 655 ألف سجل وليس أشخاصاً فريدين أو سرقة مؤكدة. ولا يزال نطاق مراسلات البريد قيد التحقيق. يستثني الإفصاح معلومات عقود Tokyo Gas المنزلية والمعلومات المصرفية والبطاقات. أكد المزود الوصول غير المصرح به ولم تؤكد الجهة المتأثرة إساءة الاستخدام. وهذا توسع في نطاق حادث المزود القائم ولا يتعلق بحادث Miletos المنفصل.\n\nالتقنيات المتأثرة: MIT System Research Institute contact-center cloud service\n\nالتسلسل الزمني:\n12 ديسمبر: رصد تعطل الخدمة.\n13 ديسمبر: أبلغ المزود عن احتمال هجوم فدية.\n25 ديسمبر: إعلان TGFS نطاق التعرض المحتمل.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\nتنبيه متأخر: تجاوزت المدة بين الإفصاح المؤهل وأول محاولة نشر موثقة 24 ساعة؛ سبب التأخير غير مؤكد. اتبع الإرشادات الحالية.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الجهات المستخدمة للخدمة السحابية المتأثرة التحقق من نطاقها لدى المزود ومراجعة الوصول والاحتواء وإخطار الأطراف المتأثرة حسب الاقتضاء. وينبغي التحقق من الاتصالات غير المتوقعة عبر قنوات معروفة.\n\nالمراجع:\nhttps://www.tgfs.co.jp/assets/images/news/20261225.pdf\nhttps://www.mitsys.co.jp/\nhttps://www.tokyo-gas.co.jp/network/news/press/20261225-02.html"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.tgfs.co.jp/assets/images/news/20261225.pdf",
+              "https://www.mitsys.co.jp/",
+              "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html"
+            ],
+            "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "The qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice."
           }
         }
       ]
@@ -116854,6 +117062,614 @@
             "status": "delayed",
             "reason": "Original qualifying disclosure predates detection by more than 24 hours; precise cause of late discovery is not verified."
           }
+        }
+      ]
+    },
+    {
+      "id": "news-live-blackboard-lms-security-2026-12-26",
+      "type": "news",
+      "title": "Blackboard takes global LMS service offline during security investigation",
+      "product": "Blackboard LMS",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T18:00:20.825Z",
+      "updated_at": "2026-12-26T18:00:20.825Z",
+      "display_identity": {
+        "product": "Blackboard LMS",
+        "affected_organizations": [
+          {
+            "name": "Blackboard",
+            "domain": "blackboard.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-blackboard-lms-global-interruption-2026-12-26",
+          "title": "Blackboard takes global LMS service offline during security investigation",
+          "type": "Cyber News – Cyber Incident",
+          "product": "Blackboard LMS",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T18:00:20.825Z",
+          "source_date": "2026-12-26",
+          "cves": [],
+          "sources": [
+            "https://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq"
+          ],
+          "summary": "Blackboard's official incident page reports that it deliberately took its global SaaS learning management service offline while investigating a security incident on 26 December. Its 16:59 UTC update reports progress in investigation and remediation, but does not confirm restoration. The provider acknowledges disruption to teaching and learning. No data theft, attack method or affected institution count has been confirmed.",
+          "recommended_action": "Education institutions should follow the official incident page, communicate alternate learning arrangements, and verify service restoration before resuming normal workflows.",
+          "relevant_audience": "Institutions using Blackboard LMS",
+          "display_identity": {
+            "product": "Blackboard LMS",
+            "affected_organizations": [
+              {
+                "name": "Blackboard",
+                "domain": "blackboard.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Blackboard LMS"
+          ],
+          "timeline": [
+            "26 Dec 09:47 UTC: provider announced global LMS precautionary shutdown.",
+            "26 Dec 16:59 UTC: provider reported remediation progress; investigation ongoing.",
+            "Report recorded: 2026-12-26T18:00:20.825Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cyber Incident\n\n*Product:* Blackboard LMS\n*Affected organization:* Blackboard\n*Severity:* Not rated\n\n📅 *Timeline*\n26 Dec 09:47 UTC: provider announced global LMS precautionary shutdown.\n26 Dec 16:59 UTC: provider reported remediation progress; investigation ongoing.\nReport recorded: 2026-12-26T18:00:20.825Z\n\n🎯 *Relevant audience:* Institutions using Blackboard LMS\n\n📝 *Summary*\nBlackboard's official incident page reports that it deliberately took its global SaaS learning management service offline while investigating a security incident on 26 December. Its 16:59 UTC update reports progress in investigation and remediation, but does not confirm restoration. The provider acknowledges disruption to teaching and learning. No data theft, attack method or affected institution count has been confirmed.\n\n✅ *Required action*\nEducation institutions should follow the official incident page, communicate alternate learning arrangements, and verify service restoration before resuming normal workflows.\n\n🔗 *Sources*\nhttps://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq",
+            "website": "Title: Blackboard takes global LMS service offline during security investigation\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\n\nOverview: Blackboard's official incident page reports that it deliberately took its global SaaS learning management service offline while investigating a security incident on 26 December. Its 16:59 UTC update reports progress in investigation and remediation, but does not confirm restoration. The provider acknowledges disruption to teaching and learning. No data theft, attack method or affected institution count has been confirmed.\n\nAffected Technologies: Blackboard LMS\n\nTimeline:\n26 Dec 09:47 UTC: provider announced global LMS precautionary shutdown.\n26 Dec 16:59 UTC: provider reported remediation progress; investigation ongoing.\nReport recorded: 2026-12-26T18:00:20.825Z\n\nImpacted Sectors: Education Sector\n\nMitigation and Immediate Actions:\nEducation institutions should follow the official incident page, communicate alternate learning arrangements, and verify service restoration before resuming normal workflows.\n\nReferences:\nhttps://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq"
+          },
+          "translations": {
+            "ar": {
+              "title": "Blackboard توقف خدمة نظام إدارة التعلم عالمياً للتحقيق في حادث أمني",
+              "type": "خبر سيبراني – حادث سيبراني",
+              "product": "Blackboard LMS",
+              "summary": "أفادت صفحة الحالة الرسمية لـBlackboard بأنها أوقفت خدمة إدارة التعلم السحابية العالمية احترازياً للتحقيق في حادث أمني في 26 ديسمبر. وأشار تحديث الساعة 16:59 UTC إلى تقدم التحقيق والمعالجة، دون تأكيد الاستعادة. وأقرت الشركة بتعطل التعليم والتعلم. لم تتأكد سرقة البيانات أو طريقة الهجوم أو عدد المؤسسات المتأثرة.",
+              "recommended_action": "على المؤسسات التعليمية متابعة صفحة الحادث الرسمية، وإبلاغ المستفيدين بترتيبات التعلم البديلة، والتحقق من استعادة الخدمة قبل العودة إلى إجراءات العمل المعتادة.",
+              "relevant_audience": "المؤسسات المستخدمة لنظام Blackboard LMS",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حادث سيبراني\n\n*المنتج:* Blackboard LMS\n*الجهة المتأثرة:* Blackboard\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26 ديسمبر 09:47 UTC: إعلان توقف الخدمة العالمية احترازياً.\n26 ديسمبر 16:59 UTC: إعلان تقدم المعالجة واستمرار التحقيق.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\n🎯 *الجمهور المعني:* المؤسسات المستخدمة لنظام Blackboard LMS\n\n📝 *الملخص*\nأفادت صفحة الحالة الرسمية لـBlackboard بأنها أوقفت خدمة إدارة التعلم السحابية العالمية احترازياً للتحقيق في حادث أمني في 26 ديسمبر. وأشار تحديث الساعة 16:59 UTC إلى تقدم التحقيق والمعالجة، دون تأكيد الاستعادة. وأقرت الشركة بتعطل التعليم والتعلم. لم تتأكد سرقة البيانات أو طريقة الهجوم أو عدد المؤسسات المتأثرة.\n\n✅ *الإجراء المطلوب*\nعلى المؤسسات التعليمية متابعة صفحة الحادث الرسمية، وإبلاغ المستفيدين بترتيبات التعلم البديلة، والتحقق من استعادة الخدمة قبل العودة إلى إجراءات العمل المعتادة.\n\n🔗 *المصادر*\nhttps://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq",
+                "website": "العنوان: Blackboard توقف خدمة نظام إدارة التعلم عالمياً للتحقيق في حادث أمني\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سيبراني\nTLP: CLEAR\n\nنظرة عامة: أفادت صفحة الحالة الرسمية لـBlackboard بأنها أوقفت خدمة إدارة التعلم السحابية العالمية احترازياً للتحقيق في حادث أمني في 26 ديسمبر. وأشار تحديث الساعة 16:59 UTC إلى تقدم التحقيق والمعالجة، دون تأكيد الاستعادة. وأقرت الشركة بتعطل التعليم والتعلم. لم تتأكد سرقة البيانات أو طريقة الهجوم أو عدد المؤسسات المتأثرة.\n\nالتقنيات المتأثرة: Blackboard LMS\n\nالتسلسل الزمني:\n26 ديسمبر 09:47 UTC: إعلان توقف الخدمة العالمية احترازياً.\n26 ديسمبر 16:59 UTC: إعلان تقدم المعالجة واستمرار التحقيق.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\nالقطاعات المتأثرة: قطاع التعليم\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المؤسسات التعليمية متابعة صفحة الحادث الرسمية، وإبلاغ المستفيدين بترتيبات التعلم البديلة، والتحقق من استعادة الخدمة قبل العودة إلى إجراءات العمل المعتادة.\n\nالمراجع:\nhttps://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq"
+            ],
+            "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "impacted_sectors": [
+            "Education Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-eksi-sozluk-data-2026-12-25",
+      "type": "news",
+      "title": "Ekşi Sözlük confirms unauthorized access to some user records",
+      "product": "Ekşi Sözlük online platform",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T18:00:20.825Z",
+      "updated_at": "2026-12-26T18:00:20.825Z",
+      "display_identity": {
+        "product": "Ekşi Sözlük online platform",
+        "affected_organizations": [
+          {
+            "name": "Ekşi Sözlük"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-eksi-sozluk-data-breach-2026-12-25",
+          "title": "Ekşi Sözlük confirms unauthorized access to some user records",
+          "type": "Cyber News – Data Breach",
+          "product": "Ekşi Sözlük online platform",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T18:00:20.825Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.diken.com.tr/eksi-sozluk-sisteminde-veri-ihlali/",
+            "https://www.haberturk.com/ekonomi/eksi-sozluk-e-siber-saldiri-3937809"
+          ],
+          "summary": "Turkish media published the platform's user notification confirming that unauthorized access affected some accounts and support records, including certain reported private messages. The platform says protected passwords and payment or subscription information were not accessed. It closed the security gap, ended unauthorized access, reset privileged-account passwords and began notifying affected users. The number affected is not established; the platform described AI assistance as suspected.",
+          "recommended_action": "Affected users should verify notifications through the platform's official channels and remain alert to phishing. Operators should validate access revocation and follow the platform's subsequent notices.",
+          "relevant_audience": "Ekşi Sözlük users and online-service security teams",
+          "display_identity": {
+            "product": "Ekşi Sözlük online platform",
+            "affected_organizations": [
+              {
+                "name": "Ekşi Sözlük"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Ekşi Sözlük online platform"
+          ],
+          "timeline": [
+            "21 Dec: incident occurred according to platform.",
+            "22 Dec: unauthorized access detected and blocked.",
+            "25 Dec: user notice reported.",
+            "Report recorded: 2026-12-26T18:00:20.825Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Ekşi Sözlük online platform\n*Affected organization:* Ekşi Sözlük\n*Severity:* Not rated\n\n📅 *Timeline*\n21 Dec: incident occurred according to platform.\n22 Dec: unauthorized access detected and blocked.\n25 Dec: user notice reported.\nReport recorded: 2026-12-26T18:00:20.825Z\n\n🎯 *Relevant audience:* Ekşi Sözlük users and online-service security teams\n\n📝 *Summary*\nTurkish media published the platform's user notification confirming that unauthorized access affected some accounts and support records, including certain reported private messages. The platform says protected passwords and payment or subscription information were not accessed. It closed the security gap, ended unauthorized access, reset privileged-account passwords and began notifying affected users. The number affected is not established; the platform described AI assistance as suspected.\n\n✅ *Required action*\nAffected users should verify notifications through the platform's official channels and remain alert to phishing. Operators should validate access revocation and follow the platform's subsequent notices.\n\n🔗 *Sources*\nhttps://www.diken.com.tr/eksi-sozluk-sisteminde-veri-ihlali/\nhttps://www.haberturk.com/ekonomi/eksi-sozluk-e-siber-saldiri-3937809",
+            "website": "Title: Ekşi Sözlük confirms unauthorized access to some user records\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Turkish media published the platform's user notification confirming that unauthorized access affected some accounts and support records, including certain reported private messages. The platform says protected passwords and payment or subscription information were not accessed. It closed the security gap, ended unauthorized access, reset privileged-account passwords and began notifying affected users. The number affected is not established; the platform described AI assistance as suspected.\n\nAffected Technologies: Ekşi Sözlük online platform\n\nTimeline:\n21 Dec: incident occurred according to platform.\n22 Dec: unauthorized access detected and blocked.\n25 Dec: user notice reported.\nReport recorded: 2026-12-26T18:00:20.825Z\n\nMitigation and Immediate Actions:\nAffected users should verify notifications through the platform's official channels and remain alert to phishing. Operators should validate access revocation and follow the platform's subsequent notices.\n\nReferences:\nhttps://www.diken.com.tr/eksi-sozluk-sisteminde-veri-ihlali/\nhttps://www.haberturk.com/ekonomi/eksi-sozluk-e-siber-saldiri-3937809"
+          },
+          "translations": {
+            "ar": {
+              "title": "Ekşi Sözlük تؤكد وصولاً غير مصرح به إلى بعض سجلات المستخدمين",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Ekşi Sözlük online platform",
+              "summary": "نشرت وسائل إعلام تركية إشعار المنصة للمستخدمين الذي يؤكد تأثر بعض الحسابات وسجلات الدعم بوصول غير مصرح به، بما فيها بعض الرسائل الخاصة المبلغ عنها. وأفادت المنصة بأن كلمات المرور المحمية ومعلومات الدفع أو الاشتراكات لم تتأثر. وأغلقت الثغرة وأوقفت الوصول غير المصرح به وغيّرت كلمات مرور الحسابات ذات الصلاحيات وبدأت إخطار المتأثرين. العدد غير مؤكد؛ ووصفت احتمال استخدام الذكاء الاصطناعي بأنه مشتبه به.",
+              "recommended_action": "على المتأثرين التحقق من الإشعارات عبر القنوات الرسمية للمنصة والحذر من التصيد. وعلى المشغلين التحقق من إلغاء الوصول غير المصرح به ومتابعة الإعلانات اللاحقة.",
+              "relevant_audience": "مستخدمو Ekşi Sözlük وفرق أمن الخدمات الإلكترونية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Ekşi Sözlük online platform\n*الجهة المتأثرة:* Ekşi Sözlük\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n21 ديسمبر: وقوع الحادث وفق المنصة.\n22 ديسمبر: اكتشاف الوصول غير المصرح به وإيقافه.\n25 ديسمبر: تداول إشعار المستخدمين.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\n🎯 *الجمهور المعني:* مستخدمو Ekşi Sözlük وفرق أمن الخدمات الإلكترونية\n\n📝 *الملخص*\nنشرت وسائل إعلام تركية إشعار المنصة للمستخدمين الذي يؤكد تأثر بعض الحسابات وسجلات الدعم بوصول غير مصرح به، بما فيها بعض الرسائل الخاصة المبلغ عنها. وأفادت المنصة بأن كلمات المرور المحمية ومعلومات الدفع أو الاشتراكات لم تتأثر. وأغلقت الثغرة وأوقفت الوصول غير المصرح به وغيّرت كلمات مرور الحسابات ذات الصلاحيات وبدأت إخطار المتأثرين. العدد غير مؤكد؛ ووصفت احتمال استخدام الذكاء الاصطناعي بأنه مشتبه به.\n\n✅ *الإجراء المطلوب*\nعلى المتأثرين التحقق من الإشعارات عبر القنوات الرسمية للمنصة والحذر من التصيد. وعلى المشغلين التحقق من إلغاء الوصول غير المصرح به ومتابعة الإعلانات اللاحقة.\n\n🔗 *المصادر*\nhttps://www.diken.com.tr/eksi-sozluk-sisteminde-veri-ihlali/\nhttps://www.haberturk.com/ekonomi/eksi-sozluk-e-siber-saldiri-3937809",
+                "website": "العنوان: Ekşi Sözlük تؤكد وصولاً غير مصرح به إلى بعض سجلات المستخدمين\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: نشرت وسائل إعلام تركية إشعار المنصة للمستخدمين الذي يؤكد تأثر بعض الحسابات وسجلات الدعم بوصول غير مصرح به، بما فيها بعض الرسائل الخاصة المبلغ عنها. وأفادت المنصة بأن كلمات المرور المحمية ومعلومات الدفع أو الاشتراكات لم تتأثر. وأغلقت الثغرة وأوقفت الوصول غير المصرح به وغيّرت كلمات مرور الحسابات ذات الصلاحيات وبدأت إخطار المتأثرين. العدد غير مؤكد؛ ووصفت احتمال استخدام الذكاء الاصطناعي بأنه مشتبه به.\n\nالتقنيات المتأثرة: Ekşi Sözlük online platform\n\nالتسلسل الزمني:\n21 ديسمبر: وقوع الحادث وفق المنصة.\n22 ديسمبر: اكتشاف الوصول غير المصرح به وإيقافه.\n25 ديسمبر: تداول إشعار المستخدمين.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المتأثرين التحقق من الإشعارات عبر القنوات الرسمية للمنصة والحذر من التصيد. وعلى المشغلين التحقق من إلغاء الوصول غير المصرح به ومتابعة الإعلانات اللاحقة.\n\nالمراجع:\nhttps://www.diken.com.tr/eksi-sozluk-sisteminde-veri-ihlali/\nhttps://www.haberturk.com/ekonomi/eksi-sozluk-e-siber-saldiri-3937809"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.diken.com.tr/eksi-sozluk-sisteminde-veri-ihlali/",
+              "https://www.haberturk.com/ekonomi/eksi-sozluk-e-siber-saldiri-3937809"
+            ],
+            "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-usael-triphoo-2026-12-25",
+      "type": "news",
+      "title": "USAEL reports possible large-scale exposure through TRIPHOO travel system",
+      "product": "TRIPHOO travel reservation platform",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T18:00:20.825Z",
+      "updated_at": "2026-12-26T18:00:20.825Z",
+      "display_identity": {
+        "product": "TRIPHOO travel reservation platform",
+        "affected_organizations": [
+          {
+            "name": "USAEL",
+            "domain": "usael.co.jp"
+          },
+          {
+            "name": "Nippon Travel Agency Corporate Solutions",
+            "domain": "nta-ncs.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-usael-triphoo-data-2026-12-25",
+          "title": "USAEL reports possible large-scale exposure through TRIPHOO travel system",
+          "type": "Cyber News – Supply Chain",
+          "product": "TRIPHOO travel reservation platform",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T18:00:20.825Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.usael.co.jp/news/incident-202612/",
+            "https://www.nta-ncs.com/hubfs/pdf/importantnotice1223.pdf"
+          ],
+          "summary": "USAEL confirmed unauthorized access to its TRIPHOO travel platform. Around 1.7 million booking records, 650,000 customer registration records and records relating to 780 travel agency staff may have been exposed. These figures are distinct categories, not unique people, and external transfer remains unconfirmed. Agency integration credentials may also be affected; payment-card data is not stored in TRIPHOO. The provider patched the vulnerability, secured servers and resumed booking on 11 December. No misuse is confirmed.",
+          "recommended_action": "Travel agencies should follow USAEL's instructions to rotate TRIPHOO and associated external-service credentials, verify server access and monitor suspicious activity. Travelers should contact their booking agency through trusted channels.",
+          "relevant_audience": "TRIPHOO travel agencies and potentially affected travelers",
+          "display_identity": {
+            "product": "TRIPHOO travel reservation platform",
+            "affected_organizations": [
+              {
+                "name": "USAEL",
+                "domain": "usael.co.jp"
+              },
+              {
+                "name": "Nippon Travel Agency Corporate Solutions",
+                "domain": "nta-ncs.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "TRIPHOO travel reservation platform"
+          ],
+          "timeline": [
+            "2 Dec: earliest suspicious activity.",
+            "6 Dec: unauthorized access detected.",
+            "7–11 Dec: booking function suspended and restored after security checks.",
+            "25 Dec: provider public scope notice.",
+            "Report recorded: 2026-12-26T18:00:20.825Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supply Chain\n\n*Product:* TRIPHOO travel reservation platform\n*Affected organization:* USAEL; Nippon Travel Agency Corporate Solutions\n*Severity:* Not rated\n\n📅 *Timeline*\n2 Dec: earliest suspicious activity.\n6 Dec: unauthorized access detected.\n7–11 Dec: booking function suspended and restored after security checks.\n25 Dec: provider public scope notice.\nReport recorded: 2026-12-26T18:00:20.825Z\nThe qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice.\n\n🎯 *Relevant audience:* TRIPHOO travel agencies and potentially affected travelers\n\n📝 *Summary*\nUSAEL confirmed unauthorized access to its TRIPHOO travel platform. Around 1.7 million booking records, 650,000 customer registration records and records relating to 780 travel agency staff may have been exposed. These figures are distinct categories, not unique people, and external transfer remains unconfirmed. Agency integration credentials may also be affected; payment-card data is not stored in TRIPHOO. The provider patched the vulnerability, secured servers and resumed booking on 11 December. No misuse is confirmed.\n\n✅ *Required action*\nTravel agencies should follow USAEL's instructions to rotate TRIPHOO and associated external-service credentials, verify server access and monitor suspicious activity. Travelers should contact their booking agency through trusted channels.\n\n🔗 *Sources*\nhttps://www.usael.co.jp/news/incident-202612/\nhttps://www.nta-ncs.com/hubfs/pdf/importantnotice1223.pdf",
+            "website": "Title: USAEL reports possible large-scale exposure through TRIPHOO travel system\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply Chain\nTLP: CLEAR\n\nOverview: USAEL confirmed unauthorized access to its TRIPHOO travel platform. Around 1.7 million booking records, 650,000 customer registration records and records relating to 780 travel agency staff may have been exposed. These figures are distinct categories, not unique people, and external transfer remains unconfirmed. Agency integration credentials may also be affected; payment-card data is not stored in TRIPHOO. The provider patched the vulnerability, secured servers and resumed booking on 11 December. No misuse is confirmed.\n\nAffected Technologies: TRIPHOO travel reservation platform\n\nTimeline:\n2 Dec: earliest suspicious activity.\n6 Dec: unauthorized access detected.\n7–11 Dec: booking function suspended and restored after security checks.\n25 Dec: provider public scope notice.\nReport recorded: 2026-12-26T18:00:20.825Z\nDelayed alert: The qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice.\n\nMitigation and Immediate Actions:\nTravel agencies should follow USAEL's instructions to rotate TRIPHOO and associated external-service credentials, verify server access and monitor suspicious activity. Travelers should contact their booking agency through trusted channels.\n\nReferences:\nhttps://www.usael.co.jp/news/incident-202612/\nhttps://www.nta-ncs.com/hubfs/pdf/importantnotice1223.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "USAEL تعلن احتمال تسرب واسع عبر نظام السفر TRIPHOO",
+              "type": "خبر سيبراني – سلسلة التوريد",
+              "product": "TRIPHOO travel reservation platform",
+              "summary": "أكدت USAEL وصولاً غير مصرح به إلى منصة السفر TRIPHOO. وقد يكون نحو 1.7 مليون سجل حجز و650 ألف سجل تسجيل عملاء وسجلات تخص 780 موظفاً بوكالات السفر تعرضت للتسرب. تمثل الأرقام فئات مختلفة وليست أشخاصاً فريدين، ولم يتأكد نقل البيانات إلى الخارج. وقد تتأثر بيانات اعتماد التكامل الخاصة بالوكالات؛ ولا تحتفظ المنصة ببيانات بطاقات الدفع. أصلح المزود الثغرة وأمّن الخوادم واستأنف الحجز في 11 ديسمبر. لم تتأكد إساءة الاستخدام.",
+              "recommended_action": "على وكالات السفر اتباع تعليمات USAEL لتغيير بيانات اعتماد TRIPHOO والخدمات الخارجية المرتبطة والتحقق من الوصول للخوادم ومراقبة النشاط المشبوه. وعلى المسافرين التواصل مع وكالة الحجز عبر قنوات موثوقة.",
+              "relevant_audience": "وكالات السفر المستخدمة لـTRIPHOO والمسافرون المحتمل تأثرهم",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – سلسلة التوريد\n\n*المنتج:* TRIPHOO travel reservation platform\n*الجهة المتأثرة:* USAEL؛ Nippon Travel Agency Corporate Solutions\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n2 ديسمبر: أقدم نشاط مشبوه.\n6 ديسمبر: رصد الوصول غير المصرح به.\n7–11 ديسمبر: تعليق الحجز ثم استعادته بعد فحوص أمنية.\n25 ديسمبر: إفصاح المزود عن النطاق.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\nتجاوزت المدة بين الإفصاح المؤهل وأول محاولة نشر موثقة 24 ساعة؛ سبب التأخير غير مؤكد. اتبع الإرشادات الحالية.\n\n🎯 *الجمهور المعني:* وكالات السفر المستخدمة لـTRIPHOO والمسافرون المحتمل تأثرهم\n\n📝 *الملخص*\nأكدت USAEL وصولاً غير مصرح به إلى منصة السفر TRIPHOO. وقد يكون نحو 1.7 مليون سجل حجز و650 ألف سجل تسجيل عملاء وسجلات تخص 780 موظفاً بوكالات السفر تعرضت للتسرب. تمثل الأرقام فئات مختلفة وليست أشخاصاً فريدين، ولم يتأكد نقل البيانات إلى الخارج. وقد تتأثر بيانات اعتماد التكامل الخاصة بالوكالات؛ ولا تحتفظ المنصة ببيانات بطاقات الدفع. أصلح المزود الثغرة وأمّن الخوادم واستأنف الحجز في 11 ديسمبر. لم تتأكد إساءة الاستخدام.\n\n✅ *الإجراء المطلوب*\nعلى وكالات السفر اتباع تعليمات USAEL لتغيير بيانات اعتماد TRIPHOO والخدمات الخارجية المرتبطة والتحقق من الوصول للخوادم ومراقبة النشاط المشبوه. وعلى المسافرين التواصل مع وكالة الحجز عبر قنوات موثوقة.\n\n🔗 *المصادر*\nhttps://www.usael.co.jp/news/incident-202612/\nhttps://www.nta-ncs.com/hubfs/pdf/importantnotice1223.pdf",
+                "website": "العنوان: USAEL تعلن احتمال تسرب واسع عبر نظام السفر TRIPHOO\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – سلسلة التوريد\nTLP: CLEAR\n\nنظرة عامة: أكدت USAEL وصولاً غير مصرح به إلى منصة السفر TRIPHOO. وقد يكون نحو 1.7 مليون سجل حجز و650 ألف سجل تسجيل عملاء وسجلات تخص 780 موظفاً بوكالات السفر تعرضت للتسرب. تمثل الأرقام فئات مختلفة وليست أشخاصاً فريدين، ولم يتأكد نقل البيانات إلى الخارج. وقد تتأثر بيانات اعتماد التكامل الخاصة بالوكالات؛ ولا تحتفظ المنصة ببيانات بطاقات الدفع. أصلح المزود الثغرة وأمّن الخوادم واستأنف الحجز في 11 ديسمبر. لم تتأكد إساءة الاستخدام.\n\nالتقنيات المتأثرة: TRIPHOO travel reservation platform\n\nالتسلسل الزمني:\n2 ديسمبر: أقدم نشاط مشبوه.\n6 ديسمبر: رصد الوصول غير المصرح به.\n7–11 ديسمبر: تعليق الحجز ثم استعادته بعد فحوص أمنية.\n25 ديسمبر: إفصاح المزود عن النطاق.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\nتنبيه متأخر: تجاوزت المدة بين الإفصاح المؤهل وأول محاولة نشر موثقة 24 ساعة؛ سبب التأخير غير مؤكد. اتبع الإرشادات الحالية.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى وكالات السفر اتباع تعليمات USAEL لتغيير بيانات اعتماد TRIPHOO والخدمات الخارجية المرتبطة والتحقق من الوصول للخوادم ومراقبة النشاط المشبوه. وعلى المسافرين التواصل مع وكالة الحجز عبر قنوات موثوقة.\n\nالمراجع:\nhttps://www.usael.co.jp/news/incident-202612/\nhttps://www.nta-ncs.com/hubfs/pdf/importantnotice1223.pdf"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.usael.co.jp/news/incident-202612/",
+              "https://www.nta-ncs.com/hubfs/pdf/importantnotice1223.pdf"
+            ],
+            "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "The qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-mylaurel-analytics-2026-12-23",
+      "type": "news",
+      "title": "myLaurel notifies patients of third-party analytics security incident",
+      "product": "Third-party patient-data analytics application",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-26T18:00:20.825Z",
+      "updated_at": "2026-12-26T18:00:20.825Z",
+      "display_identity": {
+        "product": "Third-party patient-data analytics application",
+        "affected_organizations": [
+          {
+            "name": "myLaurel",
+            "domain": "mylaurelhealth.com"
+          },
+          {
+            "name": "CenterLight Health System"
+          },
+          {
+            "name": "EmblemHealth Services Company"
+          },
+          {
+            "name": "Houston Methodist Hospital"
+          },
+          {
+            "name": "Ochsner Clinical Foundation"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-mylaurel-analytics-2026-12-23",
+          "title": "myLaurel notifies patients of third-party analytics security incident",
+          "type": "Cyber News – Data Breach",
+          "product": "Third-party patient-data analytics application",
+          "severity": "Not rated",
+          "reported_at": "2026-12-26T18:00:20.825Z",
+          "source_date": "2026-12-23",
+          "cves": [],
+          "sources": [
+            "https://www.prnewswire.com/news-releases/notice-of-data-security-incident-302974604.html"
+          ],
+          "summary": "Nobis LLC, doing business as myLaurel, issued a 23 December notice on behalf of itself, its affiliated groups and four named healthcare partners. An investigation of unauthorized access to a third-party analytics application found evidence that patient and insurance information may have been taken. The issuer excludes financial and government identification numbers from the affected data. Access was revoked and administrative credentials changed. The number of affected individuals and the analytics provider's identity remain unconfirmed.",
+          "recommended_action": "Patients should follow the issuer's official notification and review health insurance statements for unauthorized activity. Healthcare organizations using the affected application should confirm their scope and verify remediation.",
+          "relevant_audience": "Affected patients and healthcare partners",
+          "display_identity": {
+            "product": "Third-party patient-data analytics application",
+            "affected_organizations": [
+              {
+                "name": "myLaurel",
+                "domain": "mylaurelhealth.com"
+              },
+              {
+                "name": "CenterLight Health System"
+              },
+              {
+                "name": "EmblemHealth Services Company"
+              },
+              {
+                "name": "Houston Methodist Hospital"
+              },
+              {
+                "name": "Ochsner Clinical Foundation"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Third-party patient-data analytics application"
+          ],
+          "timeline": [
+            "6 Sep: unauthorized access identified.",
+            "23 Dec: notices mailed and substitute notice issued.",
+            "Report recorded: 2026-12-26T18:00:20.825Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Third-party patient-data analytics application\n*Affected organization:* myLaurel; CenterLight Health System; EmblemHealth Services Company; Houston Methodist Hospital; Ochsner Clinical Foundation\n*Severity:* Not rated\n\n📅 *Timeline*\n6 Sep: unauthorized access identified.\n23 Dec: notices mailed and substitute notice issued.\nReport recorded: 2026-12-26T18:00:20.825Z\nThe qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice.\n\n🎯 *Relevant audience:* Affected patients and healthcare partners\n\n📝 *Summary*\nNobis LLC, doing business as myLaurel, issued a 23 December notice on behalf of itself, its affiliated groups and four named healthcare partners. An investigation of unauthorized access to a third-party analytics application found evidence that patient and insurance information may have been taken. The issuer excludes financial and government identification numbers from the affected data. Access was revoked and administrative credentials changed. The number of affected individuals and the analytics provider's identity remain unconfirmed.\n\n✅ *Required action*\nPatients should follow the issuer's official notification and review health insurance statements for unauthorized activity. Healthcare organizations using the affected application should confirm their scope and verify remediation.\n\n🔗 *Sources*\nhttps://www.prnewswire.com/news-releases/notice-of-data-security-incident-302974604.html",
+            "website": "Title: myLaurel notifies patients of third-party analytics security incident\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Nobis LLC, doing business as myLaurel, issued a 23 December notice on behalf of itself, its affiliated groups and four named healthcare partners. An investigation of unauthorized access to a third-party analytics application found evidence that patient and insurance information may have been taken. The issuer excludes financial and government identification numbers from the affected data. Access was revoked and administrative credentials changed. The number of affected individuals and the analytics provider's identity remain unconfirmed.\n\nAffected Technologies: Third-party patient-data analytics application\n\nTimeline:\n6 Sep: unauthorized access identified.\n23 Dec: notices mailed and substitute notice issued.\nReport recorded: 2026-12-26T18:00:20.825Z\nDelayed alert: The qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice.\n\nImpacted Sectors: Healthcare Sector\n\nMitigation and Immediate Actions:\nPatients should follow the issuer's official notification and review health insurance statements for unauthorized activity. Healthcare organizations using the affected application should confirm their scope and verify remediation.\n\nReferences:\nhttps://www.prnewswire.com/news-releases/notice-of-data-security-incident-302974604.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "myLaurel تخطر المرضى بحادث أمني في تطبيق تحليلات خارجي",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Third-party patient-data analytics application",
+              "summary": "أصدرت Nobis LLC التي تعمل باسم myLaurel إشعاراً في 23 ديسمبر نيابة عنها وعن مجموعاتها التابعة وأربع جهات صحية شريكة. ووجد التحقيق في الوصول غير المصرح به إلى تطبيق تحليلات خارجي قرائن على احتمال نقل معلومات مرضى وتأمين صحي. واستثنت الجهة المعلومات المالية وأرقام الهوية الحكومية من البيانات المتأثرة. وألغت الوصول وغيرت بيانات الاعتماد الإدارية. لا يزال عدد المتأثرين وهوية مزود التحليلات غير مؤكدين.",
+              "recommended_action": "على المرضى اتباع إشعار الجهة الرسمي ومراجعة كشوف التأمين الصحي بحثاً عن نشاط غير مصرح به. وعلى المؤسسات الصحية المستخدمة للتطبيق المتأثر التحقق من نطاقها ومن المعالجة.",
+              "relevant_audience": "المرضى والجهات الصحية الشريكة المتأثرة",
+              "formats": {
+                "chat": "*تنبيه متأخر*\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Third-party patient-data analytics application\n*الجهة المتأثرة:* myLaurel؛ CenterLight Health System؛ EmblemHealth Services Company؛ Houston Methodist Hospital؛ Ochsner Clinical Foundation\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n6 سبتمبر: اكتشاف الوصول غير المصرح به.\n23 ديسمبر: إرسال الإخطارات وإصدار الإفصاح العام.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\nتجاوزت المدة بين الإفصاح المؤهل وأول محاولة نشر موثقة 24 ساعة؛ سبب التأخير غير مؤكد. اتبع الإرشادات الحالية.\n\n🎯 *الجمهور المعني:* المرضى والجهات الصحية الشريكة المتأثرة\n\n📝 *الملخص*\nأصدرت Nobis LLC التي تعمل باسم myLaurel إشعاراً في 23 ديسمبر نيابة عنها وعن مجموعاتها التابعة وأربع جهات صحية شريكة. ووجد التحقيق في الوصول غير المصرح به إلى تطبيق تحليلات خارجي قرائن على احتمال نقل معلومات مرضى وتأمين صحي. واستثنت الجهة المعلومات المالية وأرقام الهوية الحكومية من البيانات المتأثرة. وألغت الوصول وغيرت بيانات الاعتماد الإدارية. لا يزال عدد المتأثرين وهوية مزود التحليلات غير مؤكدين.\n\n✅ *الإجراء المطلوب*\nعلى المرضى اتباع إشعار الجهة الرسمي ومراجعة كشوف التأمين الصحي بحثاً عن نشاط غير مصرح به. وعلى المؤسسات الصحية المستخدمة للتطبيق المتأثر التحقق من نطاقها ومن المعالجة.\n\n🔗 *المصادر*\nhttps://www.prnewswire.com/news-releases/notice-of-data-security-incident-302974604.html",
+                "website": "العنوان: myLaurel تخطر المرضى بحادث أمني في تطبيق تحليلات خارجي\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أصدرت Nobis LLC التي تعمل باسم myLaurel إشعاراً في 23 ديسمبر نيابة عنها وعن مجموعاتها التابعة وأربع جهات صحية شريكة. ووجد التحقيق في الوصول غير المصرح به إلى تطبيق تحليلات خارجي قرائن على احتمال نقل معلومات مرضى وتأمين صحي. واستثنت الجهة المعلومات المالية وأرقام الهوية الحكومية من البيانات المتأثرة. وألغت الوصول وغيرت بيانات الاعتماد الإدارية. لا يزال عدد المتأثرين وهوية مزود التحليلات غير مؤكدين.\n\nالتقنيات المتأثرة: Third-party patient-data analytics application\n\nالتسلسل الزمني:\n6 سبتمبر: اكتشاف الوصول غير المصرح به.\n23 ديسمبر: إرسال الإخطارات وإصدار الإفصاح العام.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\nتنبيه متأخر: تجاوزت المدة بين الإفصاح المؤهل وأول محاولة نشر موثقة 24 ساعة؛ سبب التأخير غير مؤكد. اتبع الإرشادات الحالية.\n\nالقطاعات المتأثرة: القطاع الصحي\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المرضى اتباع إشعار الجهة الرسمي ومراجعة كشوف التأمين الصحي بحثاً عن نشاط غير مصرح به. وعلى المؤسسات الصحية المستخدمة للتطبيق المتأثر التحقق من نطاقها ومن المعالجة.\n\nالمراجع:\nhttps://www.prnewswire.com/news-releases/notice-of-data-security-incident-302974604.html"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.prnewswire.com/news-releases/notice-of-data-security-incident-302974604.html"
+            ],
+            "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "impacted_sectors": [
+            "Healthcare Sector"
+          ],
+          "delayed_alert": {
+            "status": "delayed",
+            "reason": "The qualifying source predates this first verified feed attempt by more than 24 hours; exact cause of the delay is unverified. Follow current advice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vulnerability-adminer-ghsa-ppcf-545x-q33p",
+      "type": "vulnerability",
+      "title": "Adminer patches critical unauthenticated code execution vulnerability",
+      "product": "Adminer",
+      "cves": [],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-26T18:00:20.825Z",
+      "updated_at": "2026-12-26T18:00:20.825Z",
+      "display_identity": {
+        "product": "Adminer",
+        "affected_organizations": [],
+        "company": {
+          "name": "Adminer",
+          "domain": "adminer.org"
+        }
+      },
+      "assessment": {
+        "vendor": "Adminer",
+        "product": "Adminer",
+        "exploitability_status": "unknown",
+        "public_exploit_status": "public_poc",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "typical_exposure_evidence": "Maintainer confirms unauthenticated access via web login page; externally reachable deployments are affected.",
+        "configuration_required": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "configuration_required_evidence": "Maintainer lists PDO PostgreSQL and supporting prerequisites.",
+        "exploitability_evidence": "No confirmed exploitation of this specific issue in the sources reviewed.",
+        "public_exploit_evidence": "Maintainer reports practical testing and public proof of concept; no exploit code or procedural details are reproduced.",
+        "social_trend_evidence": "No comparative baseline verified."
+      },
+      "cvss": 9.8,
+      "events": [
+        {
+          "id": "evt-live-adminer-ghsa-ppcf-545x-q33p-2026-12-25",
+          "title": "Adminer patches critical unauthenticated code execution vulnerability",
+          "type": "Vulnerability Alert",
+          "product": "Adminer",
+          "severity": "Critical",
+          "reported_at": "2026-12-26T18:00:20.825Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p",
+            "https://www.adminer.org/en/"
+          ],
+          "summary": "Adminer's maintainer published GHSA-ppcf-545x-q33p (CVSS 9.8), a critical vulnerability affecting Adminer 6.3.3 and earlier in deployments using the PostgreSQL PDO driver. An unauthenticated visitor able to reach the affected login service can execute code under the web-server account when the advisory's prerequisites are met. The maintainer confirms affected official container images and documented testing; real-world exploitation is not established. A CVE identifier is not verified. Version 6.3.4 is fixed. Actual exposure depends on the configured deployment.",
+          "recommended_action": "Upgrade to 6.3.4 or later and verify the deployed package or running container version rather than relying on a tag. Restrict access to Adminer pending patching; review relevant access logs and investigate suspected compromise.",
+          "relevant_audience": "Administrators using Adminer, particularly deployments with PostgreSQL PDO",
+          "display_identity": {
+            "product": "Adminer",
+            "affected_organizations": [],
+            "company": {
+              "name": "Adminer",
+              "domain": "adminer.org"
+            }
+          },
+          "affected_technologies": [
+            "Adminer"
+          ],
+          "timeline": [
+            "25 Dec: maintainer advisory published; version 6.3.4 released.",
+            "Report recorded: 2026-12-26T18:00:20.825Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Adminer\n*Severity:* Critical\n\n📅 *Timeline*\n25 Dec: maintainer advisory published; version 6.3.4 released.\nReport recorded: 2026-12-26T18:00:20.825Z\n\n🎯 *Relevant audience:* Administrators using Adminer, particularly deployments with PostgreSQL PDO\n\n📝 *Summary*\nAdminer's maintainer published GHSA-ppcf-545x-q33p (CVSS 9.8), a critical vulnerability affecting Adminer 6.3.3 and earlier in deployments using the PostgreSQL PDO driver. An unauthenticated visitor able to reach the affected login service can execute code under the web-server account when the advisory's prerequisites are met. The maintainer confirms affected official container images and documented testing; real-world exploitation is not established. A CVE identifier is not verified. Version 6.3.4 is fixed. Actual exposure depends on the configured deployment.\n\n✅ *Required action*\nUpgrade to 6.3.4 or later and verify the deployed package or running container version rather than relying on a tag. Restrict access to Adminer pending patching; review relevant access logs and investigate suspected compromise.\n\n🔗 *Sources*\nhttps://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p\nhttps://www.adminer.org/en/",
+            "website": "Title: Adminer patches critical unauthenticated code execution vulnerability\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\n\nOverview: Adminer's maintainer published GHSA-ppcf-545x-q33p (CVSS 9.8), a critical vulnerability affecting Adminer 6.3.3 and earlier in deployments using the PostgreSQL PDO driver. An unauthenticated visitor able to reach the affected login service can execute code under the web-server account when the advisory's prerequisites are met. The maintainer confirms affected official container images and documented testing; real-world exploitation is not established. A CVE identifier is not verified. Version 6.3.4 is fixed. Actual exposure depends on the configured deployment.\n\nAffected Technologies: Adminer\n\nTimeline:\n25 Dec: maintainer advisory published; version 6.3.4 released.\nReport recorded: 2026-12-26T18:00:20.825Z\n\nMitigation and Immediate Actions:\nUpgrade to 6.3.4 or later and verify the deployed package or running container version rather than relying on a tag. Restrict access to Adminer pending patching; review relevant access logs and investigate suspected compromise.\n\nReferences:\nhttps://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p\nhttps://www.adminer.org/en/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Adminer تعالج ثغرة حرجة لتنفيذ تعليمات برمجية دون مصادقة",
+              "type": "تنبيه ثغرات أمنية",
+              "product": "Adminer",
+              "summary": "نشر مطور Adminer النشرة GHSA-ppcf-545x-q33p بتقييم 9.8، وهي ثغرة حرجة تؤثر في Adminer 6.3.3 والإصدارات الأقدم في البيئات التي تستخدم برنامج تشغيل PostgreSQL PDO. وقد تتيح تنفيذ تعليمات برمجية دون مصادقة بصلاحيات خادم الويب عند توفر شروط النشرة. أكد المطور تأثر صور الحاويات الرسمية والاختبار العملي؛ ولم يتأكد الاستغلال الفعلي. لا يوجد معرف CVE مؤكد. الإصدار 6.3.4 معالج، ويتوقف التعرض الفعلي على إعدادات البيئة.",
+              "recommended_action": "حدّث إلى 6.3.4 أو أحدث وتحقق من الإصدار الفعلي للحزمة أو الحاوية العاملة بدلاً من الاعتماد على الوسم. قيّد الوصول إلى Adminer لحين التحديث، وراجع سجلات الوصول ذات الصلة وحقق في أي اشتباه باختراق.",
+              "relevant_audience": "مسؤولو Adminer، خصوصاً البيئات المستخدمة لـPostgreSQL PDO",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرات أمنية\n\n*المنتج:* Adminer\n*الخطورة:* حرجة\n\n📅 *التسلسل الزمني*\n25 ديسمبر: إصدار التنبيه الرسمي والإصدار 6.3.4.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\n🎯 *الجمهور المعني:* مسؤولو Adminer، خصوصاً البيئات المستخدمة لـPostgreSQL PDO\n\n📝 *الملخص*\nنشر مطور Adminer النشرة GHSA-ppcf-545x-q33p بتقييم 9.8، وهي ثغرة حرجة تؤثر في Adminer 6.3.3 والإصدارات الأقدم في البيئات التي تستخدم برنامج تشغيل PostgreSQL PDO. وقد تتيح تنفيذ تعليمات برمجية دون مصادقة بصلاحيات خادم الويب عند توفر شروط النشرة. أكد المطور تأثر صور الحاويات الرسمية والاختبار العملي؛ ولم يتأكد الاستغلال الفعلي. لا يوجد معرف CVE مؤكد. الإصدار 6.3.4 معالج، ويتوقف التعرض الفعلي على إعدادات البيئة.\n\n✅ *الإجراء المطلوب*\nحدّث إلى 6.3.4 أو أحدث وتحقق من الإصدار الفعلي للحزمة أو الحاوية العاملة بدلاً من الاعتماد على الوسم. قيّد الوصول إلى Adminer لحين التحديث، وراجع سجلات الوصول ذات الصلة وحقق في أي اشتباه باختراق.\n\n🔗 *المصادر*\nhttps://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p\nhttps://www.adminer.org/en/",
+                "website": "العنوان: Adminer تعالج ثغرة حرجة لتنفيذ تعليمات برمجية دون مصادقة\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرات أمنية\nTLP: CLEAR\n\nنظرة عامة: نشر مطور Adminer النشرة GHSA-ppcf-545x-q33p بتقييم 9.8، وهي ثغرة حرجة تؤثر في Adminer 6.3.3 والإصدارات الأقدم في البيئات التي تستخدم برنامج تشغيل PostgreSQL PDO. وقد تتيح تنفيذ تعليمات برمجية دون مصادقة بصلاحيات خادم الويب عند توفر شروط النشرة. أكد المطور تأثر صور الحاويات الرسمية والاختبار العملي؛ ولم يتأكد الاستغلال الفعلي. لا يوجد معرف CVE مؤكد. الإصدار 6.3.4 معالج، ويتوقف التعرض الفعلي على إعدادات البيئة.\n\nالتقنيات المتأثرة: Adminer\n\nالتسلسل الزمني:\n25 ديسمبر: إصدار التنبيه الرسمي والإصدار 6.3.4.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث إلى 6.3.4 أو أحدث وتحقق من الإصدار الفعلي للحزمة أو الحاوية العاملة بدلاً من الاعتماد على الوسم. قيّد الوصول إلى Adminer لحين التحديث، وراجع سجلات الوصول ذات الصلة وحقق في أي اشتباه باختراق.\n\nالمراجع:\nhttps://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p\nhttps://www.adminer.org/en/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p",
+              "https://www.adminer.org/en/"
+            ],
+            "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "assessment": {
+            "vendor": "Adminer",
+            "product": "Adminer",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "public_poc",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": "Maintainer confirms unauthenticated access via web login page; externally reachable deployments are affected.",
+            "configuration_required": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "configuration_required_evidence": "Maintainer lists PDO PostgreSQL and supporting prerequisites.",
+            "exploitability_evidence": "No confirmed exploitation of this specific issue in the sources reviewed.",
+            "public_exploit_evidence": "Maintainer reports practical testing and public proof of concept; no exploit code or procedural details are reproduced.",
+            "social_trend_evidence": "No comparative baseline verified."
+          },
+          "cvss": 9.8
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-103052",
+      "type": "vulnerability",
+      "title": "RSA Authentication Manager critical CT-KIP vulnerability assigned CVE-2026-103052",
+      "product": "RSA Authentication Manager Web Tier CT-KIP",
+      "cves": [
+        "CVE-2026-103052"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-26T18:00:20.825Z",
+      "updated_at": "2026-12-26T18:00:20.825Z",
+      "display_identity": {
+        "product": "RSA Authentication Manager Web Tier CT-KIP",
+        "affected_organizations": [],
+        "company": {
+          "name": "RSA",
+          "domain": "rsa.com"
+        }
+      },
+      "assessment": {
+        "vendor": "RSA",
+        "product": "RSA Authentication Manager Web Tier CT-KIP",
+        "exploitability_status": "unknown",
+        "public_exploit_status": "unknown",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "usually_internet_facing",
+        "typical_exposure_evidence": "CNA states CT-KIP web service is designed to face untrusted networks; vendor documents Web Tier.",
+        "configuration_required": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "configuration_required_evidence": "Affected Web Tier service in vendor advisory.",
+        "exploitability_evidence": "No confirmed exploitation of this specific issue in the sources reviewed.",
+        "public_exploit_evidence": "No verified public working demonstration found.",
+        "social_trend_evidence": "No comparative baseline verified."
+      },
+      "cvss": 9.8,
+      "events": [
+        {
+          "id": "evt-live-rsa-am-cve-2026-103052-2026-12-25",
+          "title": "RSA Authentication Manager critical CT-KIP vulnerability assigned CVE-2026-103052",
+          "type": "Vulnerability Alert",
+          "product": "RSA Authentication Manager Web Tier CT-KIP",
+          "severity": "Critical",
+          "reported_at": "2026-12-26T18:00:20.825Z",
+          "source_date": "2026-12-25",
+          "cves": [
+            "CVE-2026-103052"
+          ],
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-103052",
+            "https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager"
+          ],
+          "summary": "The CNA published CVE-2026-103052 on 25 December, associated with RSA's 16 November critical CT-KIP advisory. RSA states that unauthenticated remote code execution is possible in affected Web Tiers. CNA rates it 9.8; fixed branches are 8.9 P4, 8.8 P5 and 8.7 SP2 P8. The affected service is designed to face untrusted networks. The issue relates to Apache Axis CVE-2026-90436, but exploitation of that upstream issue does not establish exploitation of this RSA-specific CVE. No confirmed RSA-specific exploitation was found.",
+          "recommended_action": "Upgrade all primary, replica and Web Tier instances to the applicable fixed version. If immediate upgrade is unavailable, follow RSA's temporary validated WAF/reverse-proxy request filtering or disable CT-KIP and use the documented alternative token provisioning. Verify deployed patch levels.",
+          "relevant_audience": "RSA Authentication Manager administrators",
+          "display_identity": {
+            "product": "RSA Authentication Manager Web Tier CT-KIP",
+            "affected_organizations": [],
+            "company": {
+              "name": "RSA",
+              "domain": "rsa.com"
+            }
+          },
+          "affected_technologies": [
+            "RSA Authentication Manager Web Tier CT-KIP"
+          ],
+          "timeline": [
+            "16 Nov: RSA advisory last modified; fixed branches already identified.",
+            "25 Dec 23:59 UTC: RSA-specific CVE record published.",
+            "Report recorded: 2026-12-26T18:00:20.825Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* RSA Authentication Manager Web Tier CT-KIP\n*Severity:* Critical\n*CVE:* CVE-2026-103052\n\n📅 *Timeline*\n16 Nov: RSA advisory last modified; fixed branches already identified.\n25 Dec 23:59 UTC: RSA-specific CVE record published.\nReport recorded: 2026-12-26T18:00:20.825Z\n\n🎯 *Relevant audience:* RSA Authentication Manager administrators\n\n📝 *Summary*\nThe CNA published CVE-2026-103052 on 25 December, associated with RSA's 16 November critical CT-KIP advisory. RSA states that unauthenticated remote code execution is possible in affected Web Tiers. CNA rates it 9.8; fixed branches are 8.9 P4, 8.8 P5 and 8.7 SP2 P8. The affected service is designed to face untrusted networks. The issue relates to Apache Axis CVE-2026-90436, but exploitation of that upstream issue does not establish exploitation of this RSA-specific CVE. No confirmed RSA-specific exploitation was found.\n\n✅ *Required action*\nUpgrade all primary, replica and Web Tier instances to the applicable fixed version. If immediate upgrade is unavailable, follow RSA's temporary validated WAF/reverse-proxy request filtering or disable CT-KIP and use the documented alternative token provisioning. Verify deployed patch levels.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-103052\nhttps://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager",
+            "website": "Title: RSA Authentication Manager critical CT-KIP vulnerability assigned CVE-2026-103052\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-103052\n\nOverview: The CNA published CVE-2026-103052 on 25 December, associated with RSA's 16 November critical CT-KIP advisory. RSA states that unauthenticated remote code execution is possible in affected Web Tiers. CNA rates it 9.8; fixed branches are 8.9 P4, 8.8 P5 and 8.7 SP2 P8. The affected service is designed to face untrusted networks. The issue relates to Apache Axis CVE-2026-90436, but exploitation of that upstream issue does not establish exploitation of this RSA-specific CVE. No confirmed RSA-specific exploitation was found.\n\nAffected Technologies: RSA Authentication Manager Web Tier CT-KIP\n\nTimeline:\n16 Nov: RSA advisory last modified; fixed branches already identified.\n25 Dec 23:59 UTC: RSA-specific CVE record published.\nReport recorded: 2026-12-26T18:00:20.825Z\n\nMitigation and Immediate Actions:\nUpgrade all primary, replica and Web Tier instances to the applicable fixed version. If immediate upgrade is unavailable, follow RSA's temporary validated WAF/reverse-proxy request filtering or disable CT-KIP and use the documented alternative token provisioning. Verify deployed patch levels.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-103052\nhttps://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager"
+          },
+          "translations": {
+            "ar": {
+              "title": "تخصيص CVE-2026-103052 لثغرة حرجة في RSA Authentication Manager",
+              "type": "تنبيه ثغرات أمنية",
+              "product": "RSA Authentication Manager Web Tier CT-KIP",
+              "summary": "نشرت الجهة المخصصة للمعرف CVE-2026-103052 في 25 ديسمبر، المرتبط بنشرة RSA الحرجة لخدمة CT-KIP المحدثة في 16 نوفمبر. وتؤكد RSA إمكانية تنفيذ تعليمات برمجية عن بعد دون مصادقة في طبقات الويب المتأثرة. التقييم 9.8، والإصدارات المعالجة 8.9 P4 و8.8 P5 و8.7 SP2 P8. صممت الخدمة للتعامل مع شبكات غير موثوقة. وترتبط المشكلة بثغرة Apache Axis CVE-2026-90436، لكن استغلال الثغرة الأصلية لا يثبت استغلال الثغرة الخاصة بمنتج RSA. لم يُعثر على تأكيد لاستغلالها.",
+              "recommended_action": "حدّث جميع الأنظمة الأساسية والنسخ المتماثلة وطبقات الويب إلى الإصدار المعالج المناسب. إن تعذر التحديث الفوري، فاتبع تدابير RSA المؤقتة للتحقق من الطلبات بالجدار الناري أو الوكيل العكسي، أو عطّل CT-KIP واستخدم أسلوب توزيع الرموز البديل الموثق. تحقق من مستويات التحديث الفعلية.",
+              "relevant_audience": "مسؤولو RSA Authentication Manager",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرات أمنية\n\n*المنتج:* RSA Authentication Manager Web Tier CT-KIP\n*الخطورة:* حرجة\n*CVE:* CVE-2026-103052\n\n📅 *التسلسل الزمني*\n16 نوفمبر: آخر تعديل للنشرة الرسمية وتحديد الإصدارات المعالجة.\n25 ديسمبر 23:59 UTC: نشر سجل CVE الخاص بمنتج RSA.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\n🎯 *الجمهور المعني:* مسؤولو RSA Authentication Manager\n\n📝 *الملخص*\nنشرت الجهة المخصصة للمعرف CVE-2026-103052 في 25 ديسمبر، المرتبط بنشرة RSA الحرجة لخدمة CT-KIP المحدثة في 16 نوفمبر. وتؤكد RSA إمكانية تنفيذ تعليمات برمجية عن بعد دون مصادقة في طبقات الويب المتأثرة. التقييم 9.8، والإصدارات المعالجة 8.9 P4 و8.8 P5 و8.7 SP2 P8. صممت الخدمة للتعامل مع شبكات غير موثوقة. وترتبط المشكلة بثغرة Apache Axis CVE-2026-90436، لكن استغلال الثغرة الأصلية لا يثبت استغلال الثغرة الخاصة بمنتج RSA. لم يُعثر على تأكيد لاستغلالها.\n\n✅ *الإجراء المطلوب*\nحدّث جميع الأنظمة الأساسية والنسخ المتماثلة وطبقات الويب إلى الإصدار المعالج المناسب. إن تعذر التحديث الفوري، فاتبع تدابير RSA المؤقتة للتحقق من الطلبات بالجدار الناري أو الوكيل العكسي، أو عطّل CT-KIP واستخدم أسلوب توزيع الرموز البديل الموثق. تحقق من مستويات التحديث الفعلية.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-103052\nhttps://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager",
+                "website": "العنوان: تخصيص CVE-2026-103052 لثغرة حرجة في RSA Authentication Manager\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرات أمنية\nTLP: CLEAR\nCVE: CVE-2026-103052\n\nنظرة عامة: نشرت الجهة المخصصة للمعرف CVE-2026-103052 في 25 ديسمبر، المرتبط بنشرة RSA الحرجة لخدمة CT-KIP المحدثة في 16 نوفمبر. وتؤكد RSA إمكانية تنفيذ تعليمات برمجية عن بعد دون مصادقة في طبقات الويب المتأثرة. التقييم 9.8، والإصدارات المعالجة 8.9 P4 و8.8 P5 و8.7 SP2 P8. صممت الخدمة للتعامل مع شبكات غير موثوقة. وترتبط المشكلة بثغرة Apache Axis CVE-2026-90436، لكن استغلال الثغرة الأصلية لا يثبت استغلال الثغرة الخاصة بمنتج RSA. لم يُعثر على تأكيد لاستغلالها.\n\nالتقنيات المتأثرة: RSA Authentication Manager Web Tier CT-KIP\n\nالتسلسل الزمني:\n16 نوفمبر: آخر تعديل للنشرة الرسمية وتحديد الإصدارات المعالجة.\n25 ديسمبر 23:59 UTC: نشر سجل CVE الخاص بمنتج RSA.\nتوثيق التقرير: 2026-12-26T18:00:20.825Z\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث جميع الأنظمة الأساسية والنسخ المتماثلة وطبقات الويب إلى الإصدار المعالج المناسب. إن تعذر التحديث الفوري، فاتبع تدابير RSA المؤقتة للتحقق من الطلبات بالجدار الناري أو الوكيل العكسي، أو عطّل CT-KIP واستخدم أسلوب توزيع الرموز البديل الموثق. تحقق من مستويات التحديث الفعلية.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-103052\nhttps://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-103052",
+              "https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager"
+            ],
+            "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "assessment": {
+            "vendor": "RSA",
+            "product": "RSA Authentication Manager Web Tier CT-KIP",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "usually_internet_facing",
+            "typical_exposure_evidence": "CNA states CT-KIP web service is designed to face untrusted networks; vendor documents Web Tier.",
+            "configuration_required": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "configuration_required_evidence": "Affected Web Tier service in vendor advisory.",
+            "exploitability_evidence": "No confirmed exploitation of this specific issue in the sources reviewed.",
+            "public_exploit_evidence": "No verified public working demonstration found.",
+            "social_trend_evidence": "No comparative baseline verified."
+          },
+          "cvss": 9.8
         }
       ]
     }
