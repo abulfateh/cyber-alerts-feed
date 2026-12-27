@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-27T04:58:00.713Z",
+    "last_included_at": "2026-12-27T09:00:08.076Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,932 @@
     }
   },
   "counts": {
-    "records": 2156,
-    "vulnerability": 550,
-    "news": 1606,
+    "records": 2160,
+    "vulnerability": 553,
+    "news": 1607,
     "updates": 2160
   },
   "items": [
+    {
+      "id": "cve-group-live-totolink-six-critical-2026-12-23",
+      "type": "vulnerability",
+      "title": "Six critical TOTOLINK router vulnerabilities have public exploit disclosures",
+      "product": "TOTOLINK N350RT, N300RT and A950RG routers",
+      "cves": [
+        "CVE-2026-158533",
+        "CVE-2026-158534",
+        "CVE-2026-158535",
+        "CVE-2026-158536",
+        "CVE-2026-158544",
+        "CVE-2026-158545"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-27T09:00:08.076Z",
+      "updated_at": "2026-12-27T09:00:08.076Z",
+      "display_identity": {
+        "affected_organizations": [],
+        "product": "TOTOLINK N350RT, N300RT and A950RG routers",
+        "company": {
+          "name": "TOTOLINK",
+          "domain": "totolink.net"
+        }
+      },
+      "assessment": {
+        "vendor": "TOTOLINK",
+        "product": "TOTOLINK N350RT, N300RT and A950RG routers",
+        "exploitability_status": "unknown",
+        "public_exploit_status": "unknown",
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json",
+            "https://m.totolink.net/portal/article/index/id/445/cid/6.html",
+            "https://m.totolink.net/portal/article/index/id/126/cid/38.html"
+          ],
+          "reviewed_at": "2026-12-27T09:00:08.076Z",
+          "notes": "CNA public exploit disclosure for all six; four CISA ADP PoC assessments. No verified production exploitation. N350RT optional remote access documented."
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json",
+            "https://m.totolink.net/portal/article/index/id/445/cid/6.html",
+            "https://m.totolink.net/portal/article/index/id/126/cid/38.html"
+          ],
+          "reviewed_at": "2026-12-27T09:00:08.076Z",
+          "notes": "N350RT management is normally local; optional remote admin documented by vendor. The N300RT and A950RG exact affected service's usual public placement is unverified; the group cannot safely share an exposure classification."
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-158533",
+            "product": "TOTOLINK N350RT",
+            "affected_versions": "9.3.5u.6466_B20250825",
+            "fixed_versions": [],
+            "cvss": 9.4,
+            "cvss_version": "4.0",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "public_exploit_status": "unknown",
+            "exploitability_status": "unknown"
+          },
+          {
+            "cve": "CVE-2026-158534",
+            "product": "TOTOLINK N350RT",
+            "affected_versions": "9.3.5u.6466_B20250825",
+            "fixed_versions": [],
+            "cvss": 9.4,
+            "cvss_version": "4.0",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "public_exploit_status": "unknown",
+            "exploitability_status": "unknown"
+          },
+          {
+            "cve": "CVE-2026-158535",
+            "product": "TOTOLINK N350RT",
+            "affected_versions": "9.3.5u.6466_B20250825; 9.3.5u.6468_84ad6c0_B20250827",
+            "fixed_versions": [],
+            "cvss": 10,
+            "cvss_version": "4.0",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "public_exploit_status": "unknown",
+            "exploitability_status": "unknown"
+          },
+          {
+            "cve": "CVE-2026-158536",
+            "product": "TOTOLINK N300RT",
+            "affected_versions": "V3.4.0-B20201026.2033; V3.4.0-B20250430.1049",
+            "fixed_versions": [],
+            "cvss": 9.4,
+            "cvss_version": "4.0",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "public_exploit_status": "unknown",
+            "exploitability_status": "unknown"
+          },
+          {
+            "cve": "CVE-2026-158544",
+            "product": "TOTOLINK A950RG",
+            "affected_versions": "4.1.2cu.5268_B20221104",
+            "fixed_versions": [],
+            "cvss": 9.4,
+            "cvss_version": "4.0",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "public_exploit_status": "unknown",
+            "exploitability_status": "unknown"
+          },
+          {
+            "cve": "CVE-2026-158545",
+            "product": "TOTOLINK A950RG",
+            "affected_versions": "4.1.2cu.5268_B20221104",
+            "fixed_versions": [],
+            "cvss": 9.4,
+            "cvss_version": "4.0",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "public_exploit_status": "unknown",
+            "exploitability_status": "unknown"
+          }
+        ]
+      },
+      "vendor": "TOTOLINK",
+      "vendors": [
+        "TOTOLINK"
+      ],
+      "exploitability_status": "unknown",
+      "public_exploit_status": "unknown",
+      "configuration_required": "unknown",
+      "typical_exposure": "unknown",
+      "exposure_detail": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "cvss": 10,
+      "events": [
+        {
+          "id": "evt-live-totolink-2026-12-23-six-critical-router-flaws",
+          "title": "Six critical TOTOLINK router vulnerabilities have public exploit disclosures",
+          "type": "Vulnerability Alert",
+          "product": "TOTOLINK N350RT, N300RT and A950RG routers",
+          "severity": "Critical",
+          "reported_at": "2026-12-27T09:00:08.076Z",
+          "source_date": "2026-12-23",
+          "source_published_at": "2026-12-23T12:30:26.081Z",
+          "cves": [
+            "CVE-2026-158533",
+            "CVE-2026-158534",
+            "CVE-2026-158535",
+            "CVE-2026-158536",
+            "CVE-2026-158544",
+            "CVE-2026-158545"
+          ],
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json",
+            "https://m.totolink.net/portal/article/index/id/445/cid/6.html",
+            "https://m.totolink.net/portal/article/index/id/126/cid/38.html"
+          ],
+          "summary": "VulDB CNA records confirm six distinct critical vulnerabilities in three router models. CVE-2026-158535 is a 10.0 missing-authentication flaw in N350RT management software; three other critical flaws require low-privilege access, CVE-2026-158544 requires administrator access and CVE-2026-158545 requires user interaction. The CNA reports public exploit disclosures for all six; CISA ADP classifies four as PoC, not active exploitation. No confirmed exploitation in production or verified fixed firmware for these CVEs was found. Router administration is generally local; the manufacturer documents optional internet remote management for N350RT. No Bahrain exposure or sector targeting is established.",
+          "recommended_action": "Check each model and firmware against the CNA records. Disable internet-facing remote administration and restrict management to trusted local devices. Seek firmware explicitly resolving the applicable CVEs from the vendor; if a fix is unavailable and exposure cannot be contained, consider replacing the affected router. Review unexpected administrative, DNS and configuration changes. No verified fixed build is asserted.",
+          "relevant_audience": "Owners and administrators of affected TOTOLINK routers",
+          "display_identity": {
+            "affected_organizations": [],
+            "product": "TOTOLINK N350RT, N300RT and A950RG routers",
+            "company": {
+              "name": "TOTOLINK",
+              "domain": "totolink.net"
+            }
+          },
+          "affected_technologies": [
+            "N350RT 9.3.5u.6466_B20250825; for CVE-2026-158535 also 9.3.5u.6468_84ad6c0_B20250827; N300RT V3.4.0-B20201026.2033 and V3.4.0-B20250430.1049; A950RG 4.1.2cu.5268_B20221104 (CNA describes up to this version for CVE-2026-158545)."
+          ],
+          "timeline": [
+            "23 Dec 2026: six CNA disclosures; public exploit disclosures reported.",
+            "27 Dec 2026: supplementary review confirms six critical CVEs, four CISA ADP PoC assessments."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — original disclosure 2026-12-23; remains actionable. Identified late in supplementary source review.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* TOTOLINK N350RT, N300RT and A950RG routers\n*Severity:* Critical\n*CVSS:* 10\n*CVE:* CVE-2026-158533, CVE-2026-158534, CVE-2026-158535, CVE-2026-158536, CVE-2026-158544, CVE-2026-158545\n*Affected versions:* N350RT 9.3.5u.6466_B20250825; for CVE-2026-158535 also 9.3.5u.6468_84ad6c0_B20250827; N300RT V3.4.0-B20201026.2033 and V3.4.0-B20250430.1049; A950RG 4.1.2cu.5268_B20221104 (CNA describes up to this version for CVE-2026-158545).\n\n📅 *Timeline*\n23 Dec 2026: six CNA disclosures; public exploit disclosures reported.\n27 Dec 2026: supplementary review confirms six critical CVEs, four CISA ADP PoC assessments.\nReport recorded: 2026-12-27T09:00:08.076Z\n\n🎯 *Relevant audience:* Owners and administrators of affected TOTOLINK routers\n\n📝 *Summary*\nVulDB CNA records confirm six distinct critical vulnerabilities in three router models. CVE-2026-158535 is a 10.0 missing-authentication flaw in N350RT management software; three other critical flaws require low-privilege access, CVE-2026-158544 requires administrator access and CVE-2026-158545 requires user interaction. The CNA reports public exploit disclosures for all six; CISA ADP classifies four as PoC, not active exploitation. No confirmed exploitation in production or verified fixed firmware for these CVEs was found. Router administration is generally local; the manufacturer documents optional internet remote management for N350RT. No Bahrain exposure or sector targeting is established.\n\n✅ *Required action*\nCheck each model and firmware against the CNA records. Disable internet-facing remote administration and restrict management to trusted local devices. Seek firmware explicitly resolving the applicable CVEs from the vendor; if a fix is unavailable and exposure cannot be contained, consider replacing the affected router. Review unexpected administrative, DNS and configuration changes. No verified fixed build is asserted.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json\nhttps://m.totolink.net/portal/article/index/id/445/cid/6.html\nhttps://m.totolink.net/portal/article/index/id/126/cid/38.html",
+            "website": "Title: Six critical TOTOLINK router vulnerabilities have public exploit disclosures\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 10, 9.4\nCVE: CVE-2026-158533, CVE-2026-158534, CVE-2026-158535, CVE-2026-158536, CVE-2026-158544, CVE-2026-158545\nThreat Type: Vulnerability Alert\nTLP: CLEAR\n\nOverview: VulDB CNA records confirm six distinct critical vulnerabilities in three router models. CVE-2026-158535 is a missing-authentication flaw in N350RT management software; three other critical flaws require low-privilege access, CVE-2026-158544 requires administrator access and CVE-2026-158545 requires user interaction. The CNA reports public exploit disclosures for all six; four records carry public proof-of-concept assessments, not active exploitation. An independently verified working exploit was not established. No confirmed exploitation in production or verified fixed firmware for these CVEs was found. Router administration is generally local; the manufacturer documents optional internet remote management for N350RT. No Bahrain exposure or sector targeting is established.\n\nAffected Technologies: N350RT 9.3.5u.6466_B20250825; for CVE-2026-158535 also 9.3.5u.6468_84ad6c0_B20250827; N300RT V3.4.0-B20201026.2033 and V3.4.0-B20250430.1049; A950RG 4.1.2cu.5268_B20221104 (CNA describes up to this version for CVE-2026-158545).\n\nTimeline:\n23 Dec 2026: six CNA disclosures; public exploit disclosures reported.\n27 Dec 2026: supplementary review confirms six critical CVEs, four public proof-of-concept assessments.\n\nMitigation and Immediate Actions:\nCheck each model and firmware against the CNA records. Disable internet-facing remote administration and restrict management to trusted local devices. Seek firmware explicitly resolving the applicable CVEs from the vendor; if a fix is unavailable and exposure cannot be contained, consider replacing the affected router. Review unexpected administrative, DNS and configuration changes. No verified fixed build is asserted.\n\nReferences:\nCVE-2026-158535: CVSS 4.0 score 10. The other five listed CVEs: CVSS 4.0 score 9.4 (CNA).\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json\nhttps://m.totolink.net/portal/article/index/id/445/cid/6.html\nhttps://m.totolink.net/portal/article/index/id/126/cid/38.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "ست ثغرات حرجة في أجهزة توجيه TOTOLINK مع إفصاحات عن استغلالات علنية",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "TOTOLINK N350RT, N300RT and A950RG routers",
+              "summary": "تؤكد سجلات CVE الصادرة عن VulDB ست ثغرات حرجة مستقلة في ثلاثة طرازات. تبلغ خطورة CVE-2026-158535 في برنامج إدارة N350RT عشر نقاط وتتيح تجاوز المصادقة؛ وتشترط ثلاث ثغرات أخرى صلاحيات منخفضة، بينما تشترط CVE-2026-158544 صلاحيات مسؤول وCVE-2026-158545 تفاعل المستخدم. تفيد الجهة المخصصة للمعرفات بنشر استغلالات علنية للست ثغرات، وتصنف CISA أربعًا منها كإثبات مفهوم لا كاستغلال فعلي. لم يثبت استغلال في الإنتاج أو إصدار برنامج ثابت يعالج هذه الثغرات. تتم إدارة أجهزة التوجيه عادة عبر الشبكة المحلية، ويوثق المزود الإدارة الاختيارية عن بعد لطراز N350RT. لا يوجد دليل على انكشاف في البحرين أو استهداف قطاع بعينه.",
+              "recommended_action": "تحقق من الطراز وإصدار البرنامج الثابت مقابل سجلات CVE. عطّل الإدارة المكشوفة للإنترنت واقصرها على أجهزة وشبكات محلية موثوقة. اطلب من المزود إصدارًا يعالج المعرفات المعنية؛ وإن تعذر الإصلاح والحد من الانكشاف، فادرس استبدال الجهاز. راجع أي تغييرات غير متوقعة في إعدادات الإدارة وDNS. لا يوجد إصدار إصلاح مؤكد.",
+              "relevant_audience": "مالكو ومسؤولو أجهزة توجيه TOTOLINK المتأثرة",
+              "formats": {
+                "chat": "*تنبيه متأخر*، الإفصاح الأصلي 2026-12-23؛ لا يزال الإجراء مطلوبًا. رُصد خلال مراجعة مصادر إضافية.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* TOTOLINK N350RT, N300RT and A950RG routers\n*الخطورة:* حرجة\n*CVSS:* 10\n*CVE:* CVE-2026-158533, CVE-2026-158534, CVE-2026-158535, CVE-2026-158536, CVE-2026-158544, CVE-2026-158545\n*الإصدارات المتأثرة:* N350RT 9.3.5u.6466_B20250825; for CVE-2026-158535 also 9.3.5u.6468_84ad6c0_B20250827; N300RT V3.4.0-B20201026.2033 and V3.4.0-B20250430.1049; A950RG 4.1.2cu.5268_B20221104 (CNA describes up to this version for CVE-2026-158545).\n\n📅 *التسلسل الزمني*\n23 ديسمبر 2026: نشر سجلات الثغرات الست والإشارة إلى استغلالات علنية.\n27 ديسمبر 2026: مراجعة إضافية تؤكد الثغرات الحرجة الست وأربعة تصنيفات لإثبات مفهوم.\nتوثيق التقرير: 2026-12-27T09:00:08.076Z\n\n🎯 *الجمهور المعني:* مالكو ومسؤولو أجهزة توجيه TOTOLINK المتأثرة\n\n📝 *الملخص*\nتؤكد سجلات CVE الصادرة عن VulDB ست ثغرات حرجة مستقلة في ثلاثة طرازات. تبلغ خطورة CVE-2026-158535 في برنامج إدارة N350RT عشر نقاط وتتيح تجاوز المصادقة؛ وتشترط ثلاث ثغرات أخرى صلاحيات منخفضة، بينما تشترط CVE-2026-158544 صلاحيات مسؤول وCVE-2026-158545 تفاعل المستخدم. تفيد الجهة المخصصة للمعرفات بنشر استغلالات علنية للست ثغرات، وتصنف CISA أربعًا منها كإثبات مفهوم لا كاستغلال فعلي. لم يثبت استغلال في الإنتاج أو إصدار برنامج ثابت يعالج هذه الثغرات. تتم إدارة أجهزة التوجيه عادة عبر الشبكة المحلية، ويوثق المزود الإدارة الاختيارية عن بعد لطراز N350RT. لا يوجد دليل على انكشاف في البحرين أو استهداف قطاع بعينه.\n\n✅ *الإجراء المطلوب*\nتحقق من الطراز وإصدار البرنامج الثابت مقابل سجلات CVE. عطّل الإدارة المكشوفة للإنترنت واقصرها على أجهزة وشبكات محلية موثوقة. اطلب من المزود إصدارًا يعالج المعرفات المعنية؛ وإن تعذر الإصلاح والحد من الانكشاف، فادرس استبدال الجهاز. راجع أي تغييرات غير متوقعة في إعدادات الإدارة وDNS. لا يوجد إصدار إصلاح مؤكد.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json\nhttps://m.totolink.net/portal/article/index/id/445/cid/6.html\nhttps://m.totolink.net/portal/article/index/id/126/cid/38.html",
+                "website": "العنوان: ست ثغرات حرجة في أجهزة توجيه TOTOLINK مع إفصاحات عن استغلالات علنية\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 10، 9.4\nCVE: CVE-2026-158533, CVE-2026-158534, CVE-2026-158535, CVE-2026-158536, CVE-2026-158544, CVE-2026-158545\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\n\nنظرة عامة: تؤكد سجلات CVE الصادرة عن VulDB ست ثغرات حرجة مستقلة في ثلاثة طرازات. تتيح CVE-2026-158535 في برنامج إدارة N350RT تجاوز المصادقة؛ وتشترط ثلاث ثغرات أخرى صلاحيات منخفضة، بينما تشترط CVE-2026-158544 صلاحيات مسؤول وCVE-2026-158545 تفاعل المستخدم. تفيد الجهة المخصصة للمعرفات بنشر استغلالات علنية للست ثغرات، وتتضمن أربع سجلات تصنيفًا لإثبات مفهوم لا للاستغلال الفعلي، دون تحقق مستقل من عمل الاستغلال. لم يثبت استغلال في الإنتاج أو إصدار برنامج ثابت يعالج هذه الثغرات. تتم إدارة أجهزة التوجيه عادة عبر الشبكة المحلية، ويوثق المزود الإدارة الاختيارية عن بعد لطراز N350RT. لا يوجد دليل على انكشاف في البحرين أو استهداف قطاع بعينه.\n\nالتقنيات المتأثرة: N350RT 9.3.5u.6466_B20250825; for CVE-2026-158535 also 9.3.5u.6468_84ad6c0_B20250827; N300RT V3.4.0-B20201026.2033 and V3.4.0-B20250430.1049; A950RG 4.1.2cu.5268_B20221104 (CNA describes up to this version for CVE-2026-158545).\n\nالتسلسل الزمني:\n23 ديسمبر 2026: نشر سجلات الثغرات الست والإشارة إلى استغلالات علنية.\n27 ديسمبر 2026: مراجعة إضافية تؤكد الثغرات الحرجة الست وأربعة تصنيفات لإثبات مفهوم.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من الطراز وإصدار البرنامج الثابت مقابل سجلات CVE. عطّل الإدارة المكشوفة للإنترنت واقصرها على أجهزة وشبكات محلية موثوقة. اطلب من المزود إصدارًا يعالج المعرفات المعنية؛ وإن تعذر الإصلاح والحد من الانكشاف، فادرس استبدال الجهاز. راجع أي تغييرات غير متوقعة في إعدادات الإدارة وDNS. لا يوجد إصدار إصلاح مؤكد.\n\nالمراجع:\nCVE-2026-158535: التقييم 10، والتقييم 9.4 لبقية المعرفات الخمسة وفق CVSS 4.0 من الجهة المخصصة.\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json\nhttps://m.totolink.net/portal/article/index/id/445/cid/6.html\nhttps://m.totolink.net/portal/article/index/id/126/cid/38.html"
+              },
+              "evidence": {
+                "exploitability_evidence": "سجلات الجهة المخصصة تشير إلى نشر استغلالات علنية للست ثغرات وتصنيف أربع منها كإثبات مفهوم؛ لم يتحقق استغلال عملي عامل مستقل أو استغلال في الإنتاج.",
+                "typical_exposure_evidence": "يوثق المزود الإدارة المحلية والاختيارية عبر الإنترنت لطراز N350RT؛ وطبيعة انكشاف واجهات الطرازين الآخرين غير متحققة، لذا التصنيف الإجمالي غير معروف."
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json",
+              "https://m.totolink.net/portal/article/index/id/445/cid/6.html",
+              "https://m.totolink.net/portal/article/index/id/126/cid/38.html"
+            ],
+            "checked_at": "2026-12-27T09:00:08.076Z",
+            "reason": "Vulnerability disclosure; no confirmed sector-specific targeting."
+          },
+          "assessment": {
+            "vendor": "TOTOLINK",
+            "product": "TOTOLINK N350RT, N300RT and A950RG routers",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json",
+                "https://m.totolink.net/portal/article/index/id/445/cid/6.html",
+                "https://m.totolink.net/portal/article/index/id/126/cid/38.html"
+              ],
+              "reviewed_at": "2026-12-27T09:00:08.076Z",
+              "notes": "CNA public exploit disclosure for all six; four CISA ADP PoC assessments. No verified production exploitation. N350RT optional remote access documented."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json",
+                "https://m.totolink.net/portal/article/index/id/445/cid/6.html",
+                "https://m.totolink.net/portal/article/index/id/126/cid/38.html"
+              ],
+              "reviewed_at": "2026-12-27T09:00:08.076Z",
+              "notes": "N350RT management is normally local; optional remote admin documented by vendor. The N300RT and A950RG exact affected service's usual public placement is unverified; the group cannot safely share an exposure classification."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-158533",
+                "product": "TOTOLINK N350RT",
+                "affected_versions": "9.3.5u.6466_B20250825",
+                "fixed_versions": [],
+                "cvss": 9.4,
+                "cvss_version": "4.0",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158533.json",
+                "typical_exposure": "usually_internal",
+                "exposure_detail": "usually_internal",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              },
+              {
+                "cve": "CVE-2026-158534",
+                "product": "TOTOLINK N350RT",
+                "affected_versions": "9.3.5u.6466_B20250825",
+                "fixed_versions": [],
+                "cvss": 9.4,
+                "cvss_version": "4.0",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158534.json",
+                "typical_exposure": "usually_internal",
+                "exposure_detail": "usually_internal",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              },
+              {
+                "cve": "CVE-2026-158535",
+                "product": "TOTOLINK N350RT",
+                "affected_versions": "9.3.5u.6466_B20250825; 9.3.5u.6468_84ad6c0_B20250827",
+                "fixed_versions": [],
+                "cvss": 10,
+                "cvss_version": "4.0",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158535.json",
+                "typical_exposure": "usually_internal",
+                "exposure_detail": "usually_internal",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              },
+              {
+                "cve": "CVE-2026-158536",
+                "product": "TOTOLINK N300RT",
+                "affected_versions": "V3.4.0-B20201026.2033; V3.4.0-B20250430.1049",
+                "fixed_versions": [],
+                "cvss": 9.4,
+                "cvss_version": "4.0",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158536.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              },
+              {
+                "cve": "CVE-2026-158544",
+                "product": "TOTOLINK A950RG",
+                "affected_versions": "4.1.2cu.5268_B20221104",
+                "fixed_versions": [],
+                "cvss": 9.4,
+                "cvss_version": "4.0",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158544.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              },
+              {
+                "cve": "CVE-2026-158545",
+                "product": "TOTOLINK A950RG",
+                "affected_versions": "4.1.2cu.5268_B20221104",
+                "fixed_versions": [],
+                "cvss": 9.4,
+                "cvss_version": "4.0",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/158xxx/CVE-2026-158545.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              }
+            ]
+          },
+          "cvss": 10
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-146670",
+      "type": "vulnerability",
+      "title": "Critical Evidian Web Access Manager flaw could allow unauthenticated account takeover",
+      "product": "Evidian Web Access Manager (WAM)",
+      "cves": [
+        "CVE-2026-146670"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-27T09:00:08.076Z",
+      "updated_at": "2026-12-27T09:00:08.076Z",
+      "display_identity": {
+        "affected_organizations": [],
+        "product": "Evidian Web Access Manager (WAM)",
+        "company": {
+          "name": "Evidian",
+          "domain": "evidian.com"
+        }
+      },
+      "assessment": {
+        "vendor": "Evidian",
+        "product": "Evidian Web Access Manager (WAM)",
+        "exploitability_status": "unknown",
+        "public_exploit_status": "unknown",
+        "configuration_required": "unknown",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+            "https://customercare.evidian.com/page/q009697",
+            "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+          ],
+          "reviewed_at": "2026-12-27T09:00:08.076Z",
+          "notes": "CNA confirms reachable remote registration weakness; vendor WAM docs describe remote web portal; actual endpoint exposure depends on deployment. No confirmed exploitation or working public PoC."
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+            "https://customercare.evidian.com/page/q009697",
+            "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+          ],
+          "reviewed_at": "2026-12-27T09:00:08.076Z",
+          "notes": "Exposure described in product-specific references; no inference of deployed exposure from network CVSS alone."
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-146670",
+            "product": "Evidian Web Access Manager (WAM)",
+            "affected_versions": "9.0.7.5–9.0.9.10; SaaS through 2026-12-14",
+            "fixed_versions": [
+              "9.0.10.8 HF2",
+              "9.0.10.9 PL1 HF4",
+              "9.0.10.12 PL2 HF8",
+              "9.0.10.14 PL3 HF6",
+              "9.0.10.15 PL4 HF2"
+            ],
+            "cvss": 9.8,
+            "cvss_version": "3.1",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing"
+          }
+        ]
+      },
+      "vendor": "Evidian",
+      "vendors": [
+        "Evidian"
+      ],
+      "exploitability_status": "unknown",
+      "public_exploit_status": "unknown",
+      "configuration_required": "unknown",
+      "typical_exposure": "usually_internet_facing",
+      "exposure_detail": "potentially_internet_facing",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "cvss": 9.8,
+      "events": [
+        {
+          "id": "evt-live-cve-2026-146670-evidian-wam-2026-12-22",
+          "title": "Critical Evidian Web Access Manager flaw could allow unauthenticated account takeover",
+          "type": "Vulnerability Alert",
+          "product": "Evidian Web Access Manager (WAM)",
+          "severity": "Critical",
+          "reported_at": "2026-12-27T09:00:08.076Z",
+          "source_date": "2026-12-22",
+          "source_published_at": "2026-12-22T21:20:04.106Z",
+          "cves": [
+            "CVE-2026-146670"
+          ],
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+            "https://customercare.evidian.com/page/q009697",
+            "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+          ],
+          "summary": "The CNA confirms a critical missing-authentication weakness in WebAuthn/FIDO2 functionality of Evidian WAM on-premises and SaaS. An unauthenticated remote actor could enroll a credential for another account and potentially authenticate as that user. CNA CVSS 3.1 is 9.8 (4.0: 9.3). The vendor describes WAM as a portal for remote access to enterprise/cloud applications. CISA ADP assessed exploitation as none on 23 December; no verified actual exploitation or working public proof of concept was found. Exact SaaS remediation and exposure of individual deployments are not verified. No sector-specific targeting established.",
+          "recommended_action": "Apply the applicable CNA-listed Evolution 10 hotfix: 9.0.10.8 HF2, 9.0.10.9 PL1 HF4, 9.0.10.12 PL2 HF8, 9.0.10.14 PL3 HF6 or 9.0.10.15 PL4 HF2. Until installed, follow the CNA advisory to restrict WebAuthn API access on every authentication server and lock registration; this temporarily disables WebAuthn, necessitating alternative authentication. Audit and revoke unauthorized FIDO2 credentials. SaaS tenants should verify remediation with their provider.",
+          "relevant_audience": "Evidian WAM and identity/access management administrators",
+          "display_identity": {
+            "affected_organizations": [],
+            "product": "Evidian Web Access Manager (WAM)",
+            "company": {
+              "name": "Evidian",
+              "domain": "evidian.com"
+            }
+          },
+          "affected_technologies": [
+            "WAM 9.0.7.5 through 9.0.9.10; WAM SaaS deployments through 14 Dec 2026"
+          ],
+          "timeline": [
+            "22 Dec 2026 21:20 UTC: CNA record published with fixed versions and immediate workarounds.",
+            "23 Dec 2026: CISA ADP records exploitation: none."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — original disclosure 2026-12-22; remains actionable. Identified late in supplementary source review.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Evidian Web Access Manager (WAM)\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-146670\n*Affected versions:* WAM 9.0.7.5 through 9.0.9.10; WAM SaaS deployments through 14 Dec 2026\n\n📅 *Timeline*\n22 Dec 2026 21:20 UTC: CNA record published with fixed versions and immediate workarounds.\n23 Dec 2026: CISA ADP records exploitation: none.\nReport recorded: 2026-12-27T09:00:08.076Z\n\n🎯 *Relevant audience:* Evidian WAM and identity/access management administrators\n\n📝 *Summary*\nThe CNA confirms a critical missing-authentication weakness in WebAuthn/FIDO2 functionality of Evidian WAM on-premises and SaaS. An unauthenticated remote actor could enroll a credential for another account and potentially authenticate as that user. CNA CVSS 3.1 is 9.8 (4.0: 9.3). The vendor describes WAM as a portal for remote access to enterprise/cloud applications. CISA ADP assessed exploitation as none on 23 December; no verified actual exploitation or working public proof of concept was found. Exact SaaS remediation and exposure of individual deployments are not verified. No sector-specific targeting established.\n\n✅ *Required action*\nApply the applicable CNA-listed Evolution 10 hotfix: 9.0.10.8 HF2, 9.0.10.9 PL1 HF4, 9.0.10.12 PL2 HF8, 9.0.10.14 PL3 HF6 or 9.0.10.15 PL4 HF2. Until installed, follow the CNA advisory to restrict WebAuthn API access on every authentication server and lock registration; this temporarily disables WebAuthn, necessitating alternative authentication. Audit and revoke unauthorized FIDO2 credentials. SaaS tenants should verify remediation with their provider.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json\nhttps://customercare.evidian.com/page/q009697\nhttps://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/",
+            "website": "Title: Critical Evidian Web Access Manager flaw could allow unauthenticated account takeover\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nCVE: CVE-2026-146670\nThreat Type: Vulnerability Alert\nTLP: CLEAR\n\nOverview: The CNA confirms a critical missing-authentication weakness in WebAuthn/FIDO2 functionality of Evidian WAM on-premises and SaaS. An unauthenticated remote actor could enroll a credential for another account and potentially authenticate as that user. The vendor describes WAM as a portal for remote access to enterprise/cloud applications. The 23 December exploitation assessment records none; no verified actual exploitation or working public proof of concept was found. Exact SaaS remediation and exposure of individual deployments are not verified. No sector-specific targeting established.\n\nAffected Technologies: WAM 9.0.7.5 through 9.0.9.10; WAM SaaS deployments through 14 Dec 2026\n\nTimeline:\n22 Dec 2026 21:20 UTC: CNA record published with fixed versions and immediate workarounds.\n23 Dec 2026: Exploitation assessment records none.\n\nMitigation and Immediate Actions:\nApply the applicable CNA-listed Evolution 10 hotfix: 9.0.10.8 HF2, 9.0.10.9 PL1 HF4, 9.0.10.12 PL2 HF8, 9.0.10.14 PL3 HF6 or 9.0.10.15 PL4 HF2. Until installed, follow the CNA advisory to restrict WebAuthn API access on every authentication server and lock registration; this temporarily disables WebAuthn, necessitating alternative authentication. Audit and revoke unauthorized FIDO2 credentials. SaaS tenants should verify remediation with their provider.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json\nhttps://customercare.evidian.com/page/q009697\nhttps://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة حرجة في Evidian Web Access Manager قد تتيح الاستحواذ على الحسابات دون مصادقة",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Evidian Web Access Manager (WAM)",
+              "summary": "تؤكد الجهة المخصصة لمعرف CVE خللًا حرجًا في المصادقة بوظائف WebAuthn/FIDO2 في Evidian WAM محليًا وسحابيًا. قد يتيح لمهاجم عن بعد دون مصادقة تسجيل وسيلة مصادقة لحساب آخر ثم الدخول بصفته. التقييم 9.8 وفق CVSS 3.1 و9.3 وفق 4.0. يصف المزود WAM كبوابة وصول عن بعد للتطبيقات المؤسسية والسحابية. صنفت CISA الاستغلال بأنه غير مثبت في 23 ديسمبر؛ ولم يثبت استغلال فعلي أو إثبات مفهوم عامل علني. لم يتم التحقق من معالجة SaaS أو انكشاف كل تركيب. لا دليل على استهداف قطاع معين.",
+              "recommended_action": "طبق الإصلاح العاجل الملائم المبين في سجل CVE: 9.0.10.8 HF2 أو 9.0.10.9 PL1 HF4 أو 9.0.10.12 PL2 HF8 أو 9.0.10.14 PL3 HF6 أو 9.0.10.15 PL4 HF2. حتى التحديث اتبع إرشادات الجهة المخصصة لتقييد الوصول إلى واجهة WebAuthn على كل خوادم المصادقة وقفل التسجيل؛ مما يعطل WebAuthn مؤقتًا ويستلزم بديلًا للمصادقة. راجع وألغِ وسائل FIDO2 غير المصرح بها. على عملاء SaaS التحقق من الإصلاح لدى المزود.",
+              "relevant_audience": "مسؤولو Evidian WAM وإدارة الهوية والوصول",
+              "formats": {
+                "chat": "*تنبيه متأخر*، الإفصاح الأصلي 2026-12-22؛ لا يزال الإجراء مطلوبًا. رُصد خلال مراجعة مصادر إضافية.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Evidian Web Access Manager (WAM)\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-146670\n*الإصدارات المتأثرة:* WAM 9.0.7.5 through 9.0.9.10; WAM SaaS deployments through 14 Dec 2026\n\n📅 *التسلسل الزمني*\n22 ديسمبر 2026 الساعة 21:20 UTC: نشر سجل CVE بالإصدارات المعالجة والتدابير الفورية.\n23 ديسمبر 2026: تصنيف CISA بعدم ثبوت الاستغلال.\nتوثيق التقرير: 2026-12-27T09:00:08.076Z\n\n🎯 *الجمهور المعني:* مسؤولو Evidian WAM وإدارة الهوية والوصول\n\n📝 *الملخص*\nتؤكد الجهة المخصصة لمعرف CVE خللًا حرجًا في المصادقة بوظائف WebAuthn/FIDO2 في Evidian WAM محليًا وسحابيًا. قد يتيح لمهاجم عن بعد دون مصادقة تسجيل وسيلة مصادقة لحساب آخر ثم الدخول بصفته. التقييم 9.8 وفق CVSS 3.1 و9.3 وفق 4.0. يصف المزود WAM كبوابة وصول عن بعد للتطبيقات المؤسسية والسحابية. صنفت CISA الاستغلال بأنه غير مثبت في 23 ديسمبر؛ ولم يثبت استغلال فعلي أو إثبات مفهوم عامل علني. لم يتم التحقق من معالجة SaaS أو انكشاف كل تركيب. لا دليل على استهداف قطاع معين.\n\n✅ *الإجراء المطلوب*\nطبق الإصلاح العاجل الملائم المبين في سجل CVE: 9.0.10.8 HF2 أو 9.0.10.9 PL1 HF4 أو 9.0.10.12 PL2 HF8 أو 9.0.10.14 PL3 HF6 أو 9.0.10.15 PL4 HF2. حتى التحديث اتبع إرشادات الجهة المخصصة لتقييد الوصول إلى واجهة WebAuthn على كل خوادم المصادقة وقفل التسجيل؛ مما يعطل WebAuthn مؤقتًا ويستلزم بديلًا للمصادقة. راجع وألغِ وسائل FIDO2 غير المصرح بها. على عملاء SaaS التحقق من الإصلاح لدى المزود.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json\nhttps://customercare.evidian.com/page/q009697\nhttps://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/",
+                "website": "العنوان: ثغرة حرجة في Evidian Web Access Manager قد تتيح الاستحواذ على الحسابات دون مصادقة\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nCVE: CVE-2026-146670\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\n\nنظرة عامة: تؤكد الجهة المخصصة لمعرف CVE خللًا حرجًا في المصادقة بوظائف WebAuthn/FIDO2 في Evidian WAM محليًا وسحابيًا. قد يتيح لمهاجم عن بعد دون مصادقة تسجيل وسيلة مصادقة لحساب آخر ثم الدخول بصفته. يصف المزود WAM كبوابة وصول عن بعد للتطبيقات المؤسسية والسحابية. يشير تقييم 23 ديسمبر إلى عدم ثبوت الاستغلال؛ ولم يثبت استغلال فعلي أو إثبات مفهوم عامل علني. لم يتم التحقق من معالجة SaaS أو انكشاف كل تركيب. لا دليل على استهداف قطاع معين.\n\nالتقنيات المتأثرة: WAM 9.0.7.5 through 9.0.9.10; WAM SaaS deployments through 14 Dec 2026\n\nالتسلسل الزمني:\n22 ديسمبر 2026 الساعة 21:20 UTC: نشر سجل CVE بالإصدارات المعالجة والتدابير الفورية.\n23 ديسمبر 2026: تصنيف بعدم ثبوت الاستغلال.\n\nإجراءات التخفيف والإجراءات الفورية:\nطبق الإصلاح العاجل الملائم المبين في سجل CVE: 9.0.10.8 HF2 أو 9.0.10.9 PL1 HF4 أو 9.0.10.12 PL2 HF8 أو 9.0.10.14 PL3 HF6 أو 9.0.10.15 PL4 HF2. حتى التحديث اتبع إرشادات الجهة المخصصة لتقييد الوصول إلى واجهة WebAuthn على كل خوادم المصادقة وقفل التسجيل؛ مما يعطل WebAuthn مؤقتًا ويستلزم بديلًا للمصادقة. راجع وألغِ وسائل FIDO2 غير المصرح بها. على عملاء SaaS التحقق من الإصلاح لدى المزود.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json\nhttps://customercare.evidian.com/page/q009697\nhttps://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+              },
+              "evidence": {
+                "exploitability_evidence": "يؤكد سجل CVE ضعف المصادقة عن بعد وإمكانية الاستحواذ على الحساب؛ لم يثبت استغلال فعلي أو إثبات مفهوم عامل علني.",
+                "typical_exposure_evidence": "يوثق المزود بوابة الوصول عن بعد عبر الويب، ويؤكد سجل CVE الخلل في واجهة تسجيل وسائل المصادقة؛ يعتمد انكشافها الفعلي على التركيب."
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+              "https://customercare.evidian.com/page/q009697",
+              "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+            ],
+            "checked_at": "2026-12-27T09:00:08.076Z",
+            "reason": "Vulnerability disclosure; no confirmed sector-specific targeting."
+          },
+          "assessment": {
+            "vendor": "Evidian",
+            "product": "Evidian Web Access Manager (WAM)",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+                "https://customercare.evidian.com/page/q009697",
+                "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+              ],
+              "reviewed_at": "2026-12-27T09:00:08.076Z",
+              "notes": "CNA confirms reachable remote registration weakness; vendor WAM docs describe remote web portal; actual endpoint exposure depends on deployment. No confirmed exploitation or working public PoC."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+                "https://customercare.evidian.com/page/q009697",
+                "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+              ],
+              "reviewed_at": "2026-12-27T09:00:08.076Z",
+              "notes": "Exposure described in product-specific references; no inference of deployed exposure from network CVSS alone."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-146670",
+                "product": "Evidian Web Access Manager (WAM)",
+                "affected_versions": "9.0.7.5–9.0.9.10; SaaS through 2026-12-14",
+                "fixed_versions": [
+                  "9.0.10.8 HF2",
+                  "9.0.10.9 PL1 HF4",
+                  "9.0.10.12 PL2 HF8",
+                  "9.0.10.14 PL3 HF6",
+                  "9.0.10.15 PL4 HF2"
+                ],
+                "cvss": 9.8,
+                "cvss_version": "3.1",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing"
+              }
+            ]
+          },
+          "cvss": 9.8
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-146900",
+      "type": "vulnerability",
+      "title": "CVE assigned to critical Solace Event Broker web transport memory flaw",
+      "product": "Solace PubSub+ Event Broker",
+      "cves": [
+        "CVE-2026-146900"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-27T09:00:08.076Z",
+      "updated_at": "2026-12-27T09:00:08.076Z",
+      "display_identity": {
+        "affected_organizations": [],
+        "product": "Solace PubSub+ Event Broker",
+        "company": {
+          "name": "Solace",
+          "domain": "solace.com"
+        }
+      },
+      "assessment": {
+        "vendor": "Solace",
+        "product": "Solace PubSub+ Event Broker",
+        "exploitability_status": "unknown",
+        "public_exploit_status": "unknown",
+        "configuration_required": "non_default_required",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json",
+            "https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/",
+            "https://solace.com/products/event-broker/"
+          ],
+          "reviewed_at": "2026-12-27T09:00:08.076Z",
+          "notes": "Vendor confirms remote unauthenticated restart when web transport is enabled; disabled by default on self-managed enterprise product. Public placement not established."
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json",
+            "https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/",
+            "https://solace.com/products/event-broker/"
+          ],
+          "reviewed_at": "2026-12-27T09:00:08.076Z",
+          "notes": "Exposure described in product-specific references; no inference of deployed exposure from network CVSS alone."
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-146900",
+            "product": "Solace PubSub+ Event Broker",
+            "affected_versions": "Before respective fixed branch",
+            "fixed_versions": [
+              "10.8.1.638",
+              "10.25.0.435",
+              "10.26.0.9280",
+              "10.26.11.15216"
+            ],
+            "cvss": 9.9,
+            "cvss_version": "4.0",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown"
+          }
+        ]
+      },
+      "vendor": "Solace",
+      "vendors": [
+        "Solace"
+      ],
+      "exploitability_status": "unknown",
+      "public_exploit_status": "unknown",
+      "configuration_required": "non_default_required",
+      "typical_exposure": "unknown",
+      "exposure_detail": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "cvss": 9.9,
+      "events": [
+        {
+          "id": "evt-live-cve-2026-146900-solace-event-broker-2026-12-26",
+          "title": "CVE assigned to critical Solace Event Broker web transport memory flaw",
+          "type": "Vulnerability Alert",
+          "product": "Solace PubSub+ Event Broker",
+          "severity": "Critical",
+          "reported_at": "2026-12-27T09:00:08.076Z",
+          "source_date": "2026-12-26",
+          "source_published_at": "2026-12-26T02:44:04.682Z",
+          "cves": [
+            "CVE-2026-146900"
+          ],
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json",
+            "https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/",
+            "https://solace.com/products/event-broker/"
+          ],
+          "summary": "The CNA published CVE-2026-146900 on 26 December, linked to Solace's advisory last updated 14 December. Solace confirms an unauthenticated remote request to an enabled HTTP/WebSocket transport can cause a broker restart. The CNA rates it 9.9 (CVSS 4.0) and leaves other potential impact unspecified; the vendor does not confirm code execution. The affected enterprise messaging product is deployed as software, appliance and cloud. Web transport is off by default in self-managed enterprise brokers. No confirmed exploitation, KEV listing or sector-specific targeting was identified.",
+          "recommended_action": "Upgrade the applicable broker branch to 10.8.1.638, 10.25.0.435, 10.26.0.9280 or 10.26.11.15216 or a later vendor-supported fix. If upgrade cannot be immediate, disable web transport on every broker node following vendor guidance; this disables JavaScript and Web Messaging API connections. Verify the installed build and whether web transport is needed. Cloud tenants should confirm remediation with Solace.",
+          "relevant_audience": "Solace Event Broker infrastructure and application owners",
+          "display_identity": {
+            "affected_organizations": [],
+            "product": "Solace PubSub+ Event Broker",
+            "company": {
+              "name": "Solace",
+              "domain": "solace.com"
+            }
+          },
+          "affected_technologies": [
+            "Broker releases before branch fixes 10.8.1.638; 10.25.0.435; 10.26.0.9280; 10.26.11.15216"
+          ],
+          "timeline": [
+            "24 Nov 2026: vendor releases fixes.",
+            "14 Dec 2026: vendor advisory last updated.",
+            "26 Dec 2026 02:44 UTC: CNA publishes CVE."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — original disclosure 2026-12-26; remains actionable. Identified late in supplementary source review.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Solace PubSub+ Event Broker\n*Severity:* Critical\n*CVSS:* 9.9\n*CVE:* CVE-2026-146900\n*Affected versions:* Broker releases before branch fixes 10.8.1.638; 10.25.0.435; 10.26.0.9280; 10.26.11.15216\n\n📅 *Timeline*\n24 Nov 2026: vendor releases fixes.\n14 Dec 2026: vendor advisory last updated.\n26 Dec 2026 02:44 UTC: CNA publishes CVE.\nReport recorded: 2026-12-27T09:00:08.076Z\n\n🎯 *Relevant audience:* Solace Event Broker infrastructure and application owners\n\n📝 *Summary*\nThe CNA published CVE-2026-146900 on 26 December, linked to Solace's advisory last updated 14 December. Solace confirms an unauthenticated remote request to an enabled HTTP/WebSocket transport can cause a broker restart. The CNA rates it 9.9 (CVSS 4.0) and leaves other potential impact unspecified; the vendor does not confirm code execution. The affected enterprise messaging product is deployed as software, appliance and cloud. Web transport is off by default in self-managed enterprise brokers. No confirmed exploitation, KEV listing or sector-specific targeting was identified.\n\n✅ *Required action*\nUpgrade the applicable broker branch to 10.8.1.638, 10.25.0.435, 10.26.0.9280 or 10.26.11.15216 or a later vendor-supported fix. If upgrade cannot be immediate, disable web transport on every broker node following vendor guidance; this disables JavaScript and Web Messaging API connections. Verify the installed build and whether web transport is needed. Cloud tenants should confirm remediation with Solace.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json\nhttps://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/\nhttps://solace.com/products/event-broker/",
+            "website": "Title: CVE assigned to critical Solace Event Broker web transport memory flaw\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.9\nCVE: CVE-2026-146900\nThreat Type: Vulnerability Alert\nTLP: CLEAR\n\nOverview: The CNA published CVE-2026-146900 on 26 December, linked to Solace's advisory last updated 14 December. Solace confirms an unauthenticated remote request to an enabled HTTP/WebSocket transport can cause a broker restart. The CNA leaves other potential impact unspecified; the vendor does not confirm code execution. The affected enterprise messaging product is deployed as software, appliance and cloud. Web transport is off by default in self-managed enterprise brokers. No confirmed exploitation, KEV listing or sector-specific targeting was identified.\n\nAffected Technologies: Broker releases before branch fixes 10.8.1.638; 10.25.0.435; 10.26.0.9280; 10.26.11.15216\n\nTimeline:\n24 Nov 2026: vendor releases fixes.\n14 Dec 2026: vendor advisory last updated.\n26 Dec 2026 02:44 UTC: CNA publishes CVE.\n\nMitigation and Immediate Actions:\nUpgrade the applicable broker branch to 10.8.1.638, 10.25.0.435, 10.26.0.9280 or 10.26.11.15216 or a later vendor-supported fix. If upgrade cannot be immediate, disable web transport on every broker node following vendor guidance; this disables JavaScript and Web Messaging API connections. Verify the installed build and whether web transport is needed. Cloud tenants should confirm remediation with Solace.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json\nhttps://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/\nhttps://solace.com/products/event-broker/"
+          },
+          "translations": {
+            "ar": {
+              "title": "تخصيص معرف CVE لثغرة حرجة في خدمة نقل الويب بـ Solace Event Broker",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Solace PubSub+ Event Broker",
+              "summary": "نشرت الجهة المخصصة CVE-2026-146900 في 26 ديسمبر، مرتبطًا بنشرة Solace المحدثة في 14 ديسمبر. تؤكد Solace أن طلبًا عن بعد دون مصادقة لخدمة HTTP/WebSocket المفعلة قد يتسبب بإعادة تشغيل وسيط الرسائل. التقييم 9.9 وفق CVSS 4.0، ويذكر سجل CVE احتمالات تأثير أخرى دون تحديدها؛ ولا يؤكد المزود تنفيذ تعليمات برمجية. يتوفر منتج الرسائل المؤسسية كبرنامج وجهاز وخدمة سحابية. خدمة النقل عبر الويب معطلة افتراضيًا في الوسطاء المؤسسيين المدارين ذاتيًا. لم يثبت استغلال فعلي أو إدراج KEV أو استهداف قطاع بعينه.",
+              "recommended_action": "حدّث الفرع المناسب إلى 10.8.1.638 أو 10.25.0.435 أو 10.26.0.9280 أو 10.26.11.15216 أو إصدار أحدث معالج ومدعوم. إن تعذر التحديث الفوري، فعطّل خدمة نقل الويب على جميع عقد الوسيط وفق إرشادات المزود؛ مما يعطل اتصالات JavaScript وواجهات Web Messaging. تحقق من الإصدار المثبت والحاجة إلى الخدمة. على العملاء السحابيين التحقق من المعالجة لدى Solace.",
+              "relevant_audience": "مسؤولو البنية التحتية والتطبيقات المستخدمة لـ Solace Event Broker",
+              "formats": {
+                "chat": "*تنبيه متأخر*، الإفصاح الأصلي 2026-12-26؛ لا يزال الإجراء مطلوبًا. رُصد خلال مراجعة مصادر إضافية.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Solace PubSub+ Event Broker\n*الخطورة:* حرجة\n*CVSS:* 9.9\n*CVE:* CVE-2026-146900\n*الإصدارات المتأثرة:* Broker releases before branch fixes 10.8.1.638; 10.25.0.435; 10.26.0.9280; 10.26.11.15216\n\n📅 *التسلسل الزمني*\n24 نوفمبر 2026: إصدار الإصلاحات من المزود.\n14 ديسمبر 2026: آخر تحديث لنشرة المزود.\n26 ديسمبر 2026 الساعة 02:44 UTC: نشر سجل CVE.\nتوثيق التقرير: 2026-12-27T09:00:08.076Z\n\n🎯 *الجمهور المعني:* مسؤولو البنية التحتية والتطبيقات المستخدمة لـ Solace Event Broker\n\n📝 *الملخص*\nنشرت الجهة المخصصة CVE-2026-146900 في 26 ديسمبر، مرتبطًا بنشرة Solace المحدثة في 14 ديسمبر. تؤكد Solace أن طلبًا عن بعد دون مصادقة لخدمة HTTP/WebSocket المفعلة قد يتسبب بإعادة تشغيل وسيط الرسائل. التقييم 9.9 وفق CVSS 4.0، ويذكر سجل CVE احتمالات تأثير أخرى دون تحديدها؛ ولا يؤكد المزود تنفيذ تعليمات برمجية. يتوفر منتج الرسائل المؤسسية كبرنامج وجهاز وخدمة سحابية. خدمة النقل عبر الويب معطلة افتراضيًا في الوسطاء المؤسسيين المدارين ذاتيًا. لم يثبت استغلال فعلي أو إدراج KEV أو استهداف قطاع بعينه.\n\n✅ *الإجراء المطلوب*\nحدّث الفرع المناسب إلى 10.8.1.638 أو 10.25.0.435 أو 10.26.0.9280 أو 10.26.11.15216 أو إصدار أحدث معالج ومدعوم. إن تعذر التحديث الفوري، فعطّل خدمة نقل الويب على جميع عقد الوسيط وفق إرشادات المزود؛ مما يعطل اتصالات JavaScript وواجهات Web Messaging. تحقق من الإصدار المثبت والحاجة إلى الخدمة. على العملاء السحابيين التحقق من المعالجة لدى Solace.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json\nhttps://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/\nhttps://solace.com/products/event-broker/",
+                "website": "العنوان: تخصيص معرف CVE لثغرة حرجة في خدمة نقل الويب بـ Solace Event Broker\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.9\nCVE: CVE-2026-146900\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\n\nنظرة عامة: نشرت الجهة المخصصة CVE-2026-146900 في 26 ديسمبر، مرتبطًا بنشرة Solace المحدثة في 14 ديسمبر. تؤكد Solace أن طلبًا عن بعد دون مصادقة لخدمة HTTP/WebSocket المفعلة قد يتسبب بإعادة تشغيل وسيط الرسائل. يذكر سجل CVE احتمالات تأثير أخرى دون تحديدها؛ ولا يؤكد المزود تنفيذ تعليمات برمجية. يتوفر منتج الرسائل المؤسسية كبرنامج وجهاز وخدمة سحابية. خدمة النقل عبر الويب معطلة افتراضيًا في الوسطاء المؤسسيين المدارين ذاتيًا. لم يثبت استغلال فعلي أو إدراج KEV أو استهداف قطاع بعينه.\n\nالتقنيات المتأثرة: Broker releases before branch fixes 10.8.1.638; 10.25.0.435; 10.26.0.9280; 10.26.11.15216\n\nالتسلسل الزمني:\n24 نوفمبر 2026: إصدار الإصلاحات من المزود.\n14 ديسمبر 2026: آخر تحديث لنشرة المزود.\n26 ديسمبر 2026 الساعة 02:44 UTC: نشر سجل CVE.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث الفرع المناسب إلى 10.8.1.638 أو 10.25.0.435 أو 10.26.0.9280 أو 10.26.11.15216 أو إصدار أحدث معالج ومدعوم. إن تعذر التحديث الفوري، فعطّل خدمة نقل الويب على جميع عقد الوسيط وفق إرشادات المزود؛ مما يعطل اتصالات JavaScript وواجهات Web Messaging. تحقق من الإصدار المثبت والحاجة إلى الخدمة. على العملاء السحابيين التحقق من المعالجة لدى Solace.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json\nhttps://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/\nhttps://solace.com/products/event-broker/"
+              },
+              "evidence": {
+                "exploitability_evidence": "يؤكد المزود إمكانية إعادة تشغيل وسيط الرسائل عند تفعيل خدمة النقل عبر الويب؛ لا يوجد دليل على استغلال فعلي أو تنفيذ تعليمات برمجية.",
+                "typical_exposure_evidence": "خدمة نقل الويب معطلة افتراضيًا في المنتج المدار ذاتيًا، ولم يتحقق موضع انكشافها العام."
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json",
+              "https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/",
+              "https://solace.com/products/event-broker/"
+            ],
+            "checked_at": "2026-12-27T09:00:08.076Z",
+            "reason": "Vulnerability disclosure; no confirmed sector-specific targeting."
+          },
+          "assessment": {
+            "vendor": "Solace",
+            "product": "Solace PubSub+ Event Broker",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "non_default_required",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json",
+                "https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/",
+                "https://solace.com/products/event-broker/"
+              ],
+              "reviewed_at": "2026-12-27T09:00:08.076Z",
+              "notes": "Vendor confirms remote unauthenticated restart when web transport is enabled; disabled by default on self-managed enterprise product. Public placement not established."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json",
+                "https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/",
+                "https://solace.com/products/event-broker/"
+              ],
+              "reviewed_at": "2026-12-27T09:00:08.076Z",
+              "notes": "Exposure described in product-specific references; no inference of deployed exposure from network CVSS alone."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-146900",
+                "product": "Solace PubSub+ Event Broker",
+                "affected_versions": "Before respective fixed branch",
+                "fixed_versions": [
+                  "10.8.1.638",
+                  "10.25.0.435",
+                  "10.26.0.9280",
+                  "10.26.11.15216"
+                ],
+                "cvss": 9.9,
+                "cvss_version": "4.0",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146900.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown"
+              }
+            ]
+          },
+          "cvss": 9.9
+        }
+      ]
+    },
+    {
+      "id": "news-live-nix-japan-municipal-cloud-breach-2026-12-25",
+      "type": "news",
+      "title": "NiX JAPAN expands password resets and confirms regulator report",
+      "product": "NiX JAPAN municipal cloud services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-27T07:05:41.776Z",
+      "updated_at": "2026-12-27T09:00:08.076Z",
+      "display_identity": {
+        "affected_organizations": [
+          {
+            "name": "NiX JAPAN",
+            "domain": "nix-japan.co.jp"
+          },
+          {
+            "name": "Toyama Prefecture",
+            "domain": "pref.toyama.jp"
+          }
+        ],
+        "product": "NiX JAPAN municipal cloud services"
+      },
+      "events": [
+        {
+          "id": "evt-live-nix-japan-municipal-cloud-breach-2026-12-25",
+          "title": "NiX JAPAN confirms municipal cloud login-data theft",
+          "type": "Cyber News – Data Breach",
+          "product": "NiX JAPAN municipal cloud services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-27T07:05:41.776Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://nix-japan.co.jp/news/20261225",
+            "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+          ],
+          "summary": "NiX JAPAN confirms unauthorized access to a test environment on 22 December extended to a production backup and resulted in theft of 1,973 cloud-user account records including test and duplicate records. Data included names, usernames, email addresses, organization, role and hashed passwords. Toyama Prefecture separately confirms 1,006 potentially affected road-maintenance cloud entries, including duplicates, and suspended the cloud service pending safety verification. Do not add these counts. No evidence of general resident data theft or misuse of the leaked information was confirmed. The initial intrusion technique and attacker identity remain under investigation.",
+          "recommended_action": "Follow NiX JAPAN or the relevant municipality's official reset instructions; change reused passwords on other services and watch for impersonation. Municipal administrators should verify resets, restrict backup access, review suspicious account activity and coordinate service restoration after security checks.",
+          "relevant_audience": "Users of affected municipal cloud services and municipal IT administrators",
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "NiX JAPAN",
+                "domain": "nix-japan.co.jp"
+              },
+              {
+                "name": "Toyama Prefecture",
+                "domain": "pref.toyama.jp"
+              }
+            ],
+            "product": "NiX JAPAN municipal cloud services"
+          },
+          "affected_technologies": [
+            "Municipal cloud login database backups and Toyama road-maintenance cloud service"
+          ],
+          "timeline": [
+            "22 Dec: unauthorized access detected and test environment stopped.",
+            "24 Dec: data leakage confirmed after cloud provider notification.",
+            "25 Dec: public notices and individual contact begin."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — original disclosure 2026-12-25; remains actionable. Identified late in supplementary source review.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* NiX JAPAN municipal cloud services\n*Severity:* Not rated\n\n📅 *Timeline*\n22 Dec: unauthorized access detected and test environment stopped.\n24 Dec: data leakage confirmed after cloud provider notification.\n25 Dec: public notices and individual contact begin.\nReport recorded: 2026-12-27T07:05:41.776Z\n\n🎯 *Relevant audience:* Users of affected municipal cloud services and municipal IT administrators\n\n📝 *Summary*\nNiX JAPAN confirms unauthorized access to a test environment on 22 December extended to a production backup and resulted in theft of 1,973 cloud-user account records including test and duplicate records. Data included names, usernames, email addresses, organization, role and hashed passwords. Toyama Prefecture separately confirms 1,006 potentially affected road-maintenance cloud entries, including duplicates, and suspended the cloud service pending safety verification. Do not add these counts. No evidence of general resident data theft or misuse of the leaked information was confirmed. The initial intrusion technique and attacker identity remain under investigation.\n\n✅ *Required action*\nFollow NiX JAPAN or the relevant municipality's official reset instructions; change reused passwords on other services and watch for impersonation. Municipal administrators should verify resets, restrict backup access, review suspicious account activity and coordinate service restoration after security checks.\n\n🔗 *Sources*\nhttps://nix-japan.co.jp/news/20261225\nhttps://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+            "website": "Title: NiX JAPAN confirms municipal cloud login-data theft\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nCVE: N/A\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: NiX JAPAN confirms unauthorized access to a test environment on 22 December extended to a production backup and resulted in theft of 1,973 cloud-user account records including test and duplicate records. Data included names, usernames, email addresses, organization, role and hashed passwords. Toyama Prefecture separately confirms 1,006 potentially affected road-maintenance cloud entries, including duplicates, and suspended the cloud service pending safety verification. Do not add these counts. No evidence of general resident data theft or misuse of the leaked information was confirmed. The initial intrusion technique and attacker identity remain under investigation.\n\nAffected Technologies: Municipal cloud login database backups and Toyama road-maintenance cloud service\n\nTimeline:\n22 Dec: unauthorized access detected and test environment stopped.\n24 Dec: data leakage confirmed after cloud provider notification.\n25 Dec: public notices and individual contact begin.\n\nMitigation and Immediate Actions:\nFollow NiX JAPAN or the relevant municipality's official reset instructions; change reused passwords on other services and watch for impersonation. Municipal administrators should verify resets, restrict backup access, review suspicious account activity and coordinate service restoration after security checks.\n\nReferences:\nhttps://nix-japan.co.jp/news/20261225\nhttps://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "NiX JAPAN تؤكد تسرب بيانات الدخول إلى خدمات سحابية للبلديات",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "NiX JAPAN municipal cloud services",
+              "summary": "أكدت NiX JAPAN أن وصولًا غير مصرح به إلى بيئة اختبار في 22 ديسمبر امتد إلى نسخة احتياطية للإنتاج وأدى إلى تسرب 1,973 سجل حساب مستخدم لخدمات سحابية، تشمل سجلات اختبار وتكرارات. تضمنت البيانات أسماء وأسماء مستخدمين وعناوين بريد إلكتروني وجهات عمل ومناصب وكلمات مرور مجزأة. وأكدت محافظة توياما بصورة منفصلة 1,006 سجلات محتملة التأثر لخدمة صيانة الطرق السحابية تشمل تكرارات، وأوقفت الخدمة حتى التحقق من سلامتها. لا يجوز جمع الرقمين. لم يثبت تسرب بيانات السكان عمومًا أو إساءة استخدام المعلومات المسربة. ما زال التحقيق في أسلوب الدخول وهوية المهاجم جاريًا.",
+              "recommended_action": "اتبع تعليمات إعادة تعيين كلمات المرور الرسمية من NiX JAPAN أو البلدية المعنية، وغيّر كلمات المرور المعاد استخدامها واحذر رسائل الانتحال. على مسؤولي البلديات التحقق من إعادة التعيين وتقييد الوصول للنسخ الاحتياطية ومراجعة النشاط المشبوه وتنسيق استعادة الخدمة بعد التحقق الأمني.",
+              "relevant_audience": "مستخدمو الخدمات السحابية البلدية المتأثرة ومسؤولو تقنية المعلومات في البلديات",
+              "formats": {
+                "chat": "*تنبيه متأخر*، الإفصاح الأصلي 2026-12-25؛ لا يزال الإجراء مطلوبًا. رُصد خلال مراجعة مصادر إضافية.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* NiX JAPAN municipal cloud services\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n22 ديسمبر: كشف الدخول غير المصرح به وإيقاف بيئة الاختبار.\n24 ديسمبر: تأكيد التسرب عقب إشعار مزود السحابة.\n25 ديسمبر: نشر الإفصاحات وبدء التواصل مع المتأثرين.\nتوثيق التقرير: 2026-12-27T07:05:41.776Z\n\n🎯 *الجمهور المعني:* مستخدمو الخدمات السحابية البلدية المتأثرة ومسؤولو تقنية المعلومات في البلديات\n\n📝 *الملخص*\nأكدت NiX JAPAN أن وصولًا غير مصرح به إلى بيئة اختبار في 22 ديسمبر امتد إلى نسخة احتياطية للإنتاج وأدى إلى تسرب 1,973 سجل حساب مستخدم لخدمات سحابية، تشمل سجلات اختبار وتكرارات. تضمنت البيانات أسماء وأسماء مستخدمين وعناوين بريد إلكتروني وجهات عمل ومناصب وكلمات مرور مجزأة. وأكدت محافظة توياما بصورة منفصلة 1,006 سجلات محتملة التأثر لخدمة صيانة الطرق السحابية تشمل تكرارات، وأوقفت الخدمة حتى التحقق من سلامتها. لا يجوز جمع الرقمين. لم يثبت تسرب بيانات السكان عمومًا أو إساءة استخدام المعلومات المسربة. ما زال التحقيق في أسلوب الدخول وهوية المهاجم جاريًا.\n\n✅ *الإجراء المطلوب*\nاتبع تعليمات إعادة تعيين كلمات المرور الرسمية من NiX JAPAN أو البلدية المعنية، وغيّر كلمات المرور المعاد استخدامها واحذر رسائل الانتحال. على مسؤولي البلديات التحقق من إعادة التعيين وتقييد الوصول للنسخ الاحتياطية ومراجعة النشاط المشبوه وتنسيق استعادة الخدمة بعد التحقق الأمني.\n\n🔗 *المصادر*\nhttps://nix-japan.co.jp/news/20261225\nhttps://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+                "website": "العنوان: NiX JAPAN تؤكد تسرب بيانات الدخول إلى خدمات سحابية للبلديات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nCVE: لا ينطبق\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت NiX JAPAN أن وصولًا غير مصرح به إلى بيئة اختبار في 22 ديسمبر امتد إلى نسخة احتياطية للإنتاج وأدى إلى تسرب 1,973 سجل حساب مستخدم لخدمات سحابية، تشمل سجلات اختبار وتكرارات. تضمنت البيانات أسماء وأسماء مستخدمين وعناوين بريد إلكتروني وجهات عمل ومناصب وكلمات مرور مجزأة. وأكدت محافظة توياما بصورة منفصلة 1,006 سجلات محتملة التأثر لخدمة صيانة الطرق السحابية تشمل تكرارات، وأوقفت الخدمة حتى التحقق من سلامتها. لا يجوز جمع الرقمين. لم يثبت تسرب بيانات السكان عمومًا أو إساءة استخدام المعلومات المسربة. ما زال التحقيق في أسلوب الدخول وهوية المهاجم جاريًا.\n\nالتقنيات المتأثرة: النسخ الاحتياطية لقاعدة بيانات الدخول السحابية وخدمة صيانة الطرق في توياما\n\nالتسلسل الزمني:\n22 ديسمبر: كشف الدخول غير المصرح به وإيقاف بيئة الاختبار.\n24 ديسمبر: تأكيد التسرب عقب إشعار مزود السحابة.\n25 ديسمبر: نشر الإفصاحات وبدء التواصل مع المتأثرين.\n\nإجراءات التخفيف والإجراءات الفورية:\nاتبع تعليمات إعادة تعيين كلمات المرور الرسمية من NiX JAPAN أو البلدية المعنية، وغيّر كلمات المرور المعاد استخدامها واحذر رسائل الانتحال. على مسؤولي البلديات التحقق من إعادة التعيين وتقييد الوصول للنسخ الاحتياطية ومراجعة النشاط المشبوه وتنسيق استعادة الخدمة بعد التحقق الأمني.\n\nالمراجع:\nhttps://nix-japan.co.jp/news/20261225\nhttps://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://nix-japan.co.jp/news/20261225",
+              "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+            ],
+            "checked_at": "2026-12-27T09:00:08.076Z",
+            "reason": "Confirmed victim scope does not establish attacker sector targeting."
+          }
+        },
+        {
+          "id": "evt-live-nix-japan-municipal-cloud-remediation-update-2026-12-27",
+          "title": "NiX JAPAN expands password resets and confirms regulator report",
+          "type": "Cyber News – Data Breach",
+          "product": "NiX JAPAN municipal cloud services",
+          "severity": "Not rated",
+          "reported_at": "2026-12-27T09:00:08.076Z",
+          "source_date": "2026-12-27",
+          "cves": [],
+          "sources": [
+            "https://nix-japan.co.jp/news/20261225",
+            "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+            "https://nix-japan.co.jp/news/20261227"
+          ],
+          "summary": "NiX JAPAN's 27 December follow-up confirms the previously disclosed scope remains 1,973 account records, including tests and duplicates. The company states it reported to Japan's Personal Information Protection Commission on 25 December and reset passwords at major municipalities that day; further municipalities and other users' passwords were changed on 27 December. It also confirmed stolen access credentials were used in recorded operations on 23–24 December during the incident. This does not establish misuse of the leaked customer login records: the provider still reports no confirmed misuse or general resident data theft. Toyama's 25 December notice described 1,006 potentially affected entries (duplicates included) and a suspended road-maintenance cloud service; restoration is unverified. No attributable attacker identity established.",
+          "recommended_action": "Complete password resets via official account-recovery routes. Change reused passwords elsewhere. Municipal/cloud administrators should verify affected-user notification and resets, revoke suspicious credentials and sessions, review logs and confirm backup-access restrictions and security validation before reinstating suspended services.",
+          "relevant_audience": "Users of affected municipal cloud services and municipal IT administrators",
+          "display_identity": {
+            "affected_organizations": [
+              {
+                "name": "NiX JAPAN",
+                "domain": "nix-japan.co.jp"
+              },
+              {
+                "name": "Toyama Prefecture",
+                "domain": "pref.toyama.jp"
+              }
+            ],
+            "product": "NiX JAPAN municipal cloud services"
+          },
+          "affected_technologies": [
+            "Municipal cloud user records and road-maintenance cloud service"
+          ],
+          "timeline": [
+            "22–24 Dec: intrusion, backup theft and detection/confirmation.",
+            "25 Dec: initial disclosures, regulator report and major municipality resets.",
+            "27 Dec: follow-up confirms expanded password resets and recorded credential operations."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* NiX JAPAN municipal cloud services\n*Severity:* Not rated\n\n📅 *Timeline*\n22–24 Dec: intrusion, backup theft and detection/confirmation.\n25 Dec: initial disclosures, regulator report and major municipality resets.\n27 Dec: follow-up confirms expanded password resets and recorded credential operations.\nReport recorded: 2026-12-27T09:00:08.076Z\n\n🎯 *Relevant audience:* Users of affected municipal cloud services and municipal IT administrators\n\n📝 *Summary*\nNiX JAPAN's 27 December follow-up confirms the previously disclosed scope remains 1,973 account records, including tests and duplicates. The company states it reported to Japan's Personal Information Protection Commission on 25 December and reset passwords at major municipalities that day; further municipalities and other users' passwords were changed on 27 December. It also confirmed stolen access credentials were used in recorded operations on 23–24 December during the incident. This does not establish misuse of the leaked customer login records: the provider still reports no confirmed misuse or general resident data theft. Toyama's 25 December notice described 1,006 potentially affected entries (duplicates included) and a suspended road-maintenance cloud service; restoration is unverified. No attributable attacker identity established.\n\n✅ *Required action*\nComplete password resets via official account-recovery routes. Change reused passwords elsewhere. Municipal/cloud administrators should verify affected-user notification and resets, revoke suspicious credentials and sessions, review logs and confirm backup-access restrictions and security validation before reinstating suspended services.\n\n🔗 *Sources*\nhttps://nix-japan.co.jp/news/20261225\nhttps://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html\nhttps://nix-japan.co.jp/news/20261227",
+            "website": "Title: NiX JAPAN expands password resets and confirms regulator report\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nCVE: N/A\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: NiX JAPAN's 27 December follow-up confirms the previously disclosed scope remains 1,973 account records, including tests and duplicates. The company states it reported to Japan's Personal Information Protection Commission on 25 December and reset passwords at major municipalities that day; further municipalities and other users' passwords were changed on 27 December. It also confirmed stolen access credentials were used in recorded operations on 23–24 December during the incident. This does not establish misuse of the leaked customer login records: the provider still reports no confirmed misuse or general resident data theft. Toyama's 25 December notice described 1,006 potentially affected entries (duplicates included) and a suspended road-maintenance cloud service; restoration is unverified. No attributable attacker identity established.\n\nAffected Technologies: Municipal cloud user records and road-maintenance cloud service\n\nTimeline:\n22–24 Dec: intrusion, backup theft and detection/confirmation.\n25 Dec: initial disclosures, regulator report and major municipality resets.\n27 Dec: follow-up confirms expanded password resets and recorded credential operations.\n\nMitigation and Immediate Actions:\nComplete password resets via official account-recovery routes. Change reused passwords elsewhere. Municipal/cloud administrators should verify affected-user notification and resets, revoke suspicious credentials and sessions, review logs and confirm backup-access restrictions and security validation before reinstating suspended services.\n\nReferences:\nhttps://nix-japan.co.jp/news/20261225\nhttps://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html\nhttps://nix-japan.co.jp/news/20261227"
+          },
+          "translations": {
+            "ar": {
+              "title": "NiX JAPAN توسّع إعادة تعيين كلمات المرور وتؤكد إبلاغ الجهة الرقابية",
+              "type": "خبر سيبراني – تحديث تسرب بيانات",
+              "product": "NiX JAPAN municipal cloud services",
+              "summary": "أكدت متابعة NiX JAPAN في 27 ديسمبر بقاء النطاق المعلن 1,973 سجل حساب، تشمل الاختبار والتكرارات. وأفادت بإبلاغ لجنة حماية المعلومات الشخصية اليابانية يوم 25 ديسمبر وتغيير كلمات مرور مستخدمي البلديات الرئيسية في ذلك اليوم، وتوسيع التغيير إلى بقية البلديات ومستخدمين آخرين في 27 ديسمبر. كما أكدت تسجيل عمليات باستخدام بيانات اعتماد وصول مسروقة خلال الحادث في 23 و24 ديسمبر. ولا يعني ذلك ثبوت إساءة استخدام سجلات دخول العملاء المسربة؛ لا يزال المزود يفيد بعدم ثبوت إساءة الاستخدام أو تسرب بيانات السكان عمومًا. أشار إفصاح توياما في 25 ديسمبر إلى 1,006 سجلات محتملة التأثر مع تكرارات وإيقاف خدمة صيانة الطرق السحابية؛ لم يتم التحقق من استعادتها. لم تحدد هوية المهاجم.",
+              "recommended_action": "أكمل إعادة تعيين كلمات المرور عبر قنوات استعادة الحساب الرسمية وغيّر كلمات المرور المعاد استخدامها. على مسؤولي البلديات والسحابة التحقق من إشعار المستخدمين وإعادة التعيين وإبطال بيانات الاعتماد والجلسات المشبوهة ومراجعة السجلات والتحقق من تقييد الوصول إلى النسخ الاحتياطية وسلامة الخدمات قبل استعادتها.",
+              "relevant_audience": "مستخدمو الخدمات السحابية البلدية المتأثرة ومسؤولو تقنية المعلومات في البلديات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث تسرب بيانات\n\n*المنتج:* NiX JAPAN municipal cloud services\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n22–24 ديسمبر: الاختراق وسرقة النسخة الاحتياطية والكشف والتأكيد.\n25 ديسمبر: الإفصاحات الأولية وإبلاغ الجهة الرقابية وتغيير كلمات المرور في البلديات الرئيسية.\n27 ديسمبر: متابعة تؤكد توسيع إعادة التعيين وتسجيل عمليات ببيانات الاعتماد.\nتوثيق التقرير: 2026-12-27T09:00:08.076Z\n\n🎯 *الجمهور المعني:* مستخدمو الخدمات السحابية البلدية المتأثرة ومسؤولو تقنية المعلومات في البلديات\n\n📝 *الملخص*\nأكدت متابعة NiX JAPAN في 27 ديسمبر بقاء النطاق المعلن 1,973 سجل حساب، تشمل الاختبار والتكرارات. وأفادت بإبلاغ لجنة حماية المعلومات الشخصية اليابانية يوم 25 ديسمبر وتغيير كلمات مرور مستخدمي البلديات الرئيسية في ذلك اليوم، وتوسيع التغيير إلى بقية البلديات ومستخدمين آخرين في 27 ديسمبر. كما أكدت تسجيل عمليات باستخدام بيانات اعتماد وصول مسروقة خلال الحادث في 23 و24 ديسمبر. ولا يعني ذلك ثبوت إساءة استخدام سجلات دخول العملاء المسربة؛ لا يزال المزود يفيد بعدم ثبوت إساءة الاستخدام أو تسرب بيانات السكان عمومًا. أشار إفصاح توياما في 25 ديسمبر إلى 1,006 سجلات محتملة التأثر مع تكرارات وإيقاف خدمة صيانة الطرق السحابية؛ لم يتم التحقق من استعادتها. لم تحدد هوية المهاجم.\n\n✅ *الإجراء المطلوب*\nأكمل إعادة تعيين كلمات المرور عبر قنوات استعادة الحساب الرسمية وغيّر كلمات المرور المعاد استخدامها. على مسؤولي البلديات والسحابة التحقق من إشعار المستخدمين وإعادة التعيين وإبطال بيانات الاعتماد والجلسات المشبوهة ومراجعة السجلات والتحقق من تقييد الوصول إلى النسخ الاحتياطية وسلامة الخدمات قبل استعادتها.\n\n🔗 *المصادر*\nhttps://nix-japan.co.jp/news/20261225\nhttps://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html\nhttps://nix-japan.co.jp/news/20261227",
+                "website": "العنوان: NiX JAPAN توسّع إعادة تعيين كلمات المرور وتؤكد إبلاغ الجهة الرقابية\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nCVE: لا ينطبق\nنوع التهديد: خبر سيبراني – تحديث تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت متابعة NiX JAPAN في 27 ديسمبر بقاء النطاق المعلن 1,973 سجل حساب، تشمل الاختبار والتكرارات. وأفادت بإبلاغ لجنة حماية المعلومات الشخصية اليابانية يوم 25 ديسمبر وتغيير كلمات مرور مستخدمي البلديات الرئيسية في ذلك اليوم، وتوسيع التغيير إلى بقية البلديات ومستخدمين آخرين في 27 ديسمبر. كما أكدت تسجيل عمليات باستخدام بيانات اعتماد وصول مسروقة خلال الحادث في 23 و24 ديسمبر. ولا يعني ذلك ثبوت إساءة استخدام سجلات دخول العملاء المسربة؛ لا يزال المزود يفيد بعدم ثبوت إساءة الاستخدام أو تسرب بيانات السكان عمومًا. أشار إفصاح توياما في 25 ديسمبر إلى 1,006 سجلات محتملة التأثر مع تكرارات وإيقاف خدمة صيانة الطرق السحابية؛ لم يتم التحقق من استعادتها. لم تحدد هوية المهاجم.\n\nالتقنيات المتأثرة: سجلات المستخدمين للخدمات السحابية البلدية وخدمة صيانة الطرق\n\nالتسلسل الزمني:\n22–24 ديسمبر: الاختراق وسرقة النسخة الاحتياطية والكشف والتأكيد.\n25 ديسمبر: الإفصاحات الأولية وإبلاغ الجهة الرقابية وتغيير كلمات المرور في البلديات الرئيسية.\n27 ديسمبر: متابعة تؤكد توسيع إعادة التعيين وتسجيل عمليات ببيانات الاعتماد.\n\nإجراءات التخفيف والإجراءات الفورية:\nأكمل إعادة تعيين كلمات المرور عبر قنوات استعادة الحساب الرسمية وغيّر كلمات المرور المعاد استخدامها. على مسؤولي البلديات والسحابة التحقق من إشعار المستخدمين وإعادة التعيين وإبطال بيانات الاعتماد والجلسات المشبوهة ومراجعة السجلات والتحقق من تقييد الوصول إلى النسخ الاحتياطية وسلامة الخدمات قبل استعادتها.\n\nالمراجع:\nhttps://nix-japan.co.jp/news/20261225\nhttps://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html\nhttps://nix-japan.co.jp/news/20261227"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://nix-japan.co.jp/news/20261225",
+              "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+              "https://nix-japan.co.jp/news/20261227"
+            ],
+            "checked_at": "2026-12-27T09:00:08.076Z",
+            "reason": "Confirmed victim scope does not establish attacker sector targeting."
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-springer-nature-publishing-disruption-2026-12-25",
       "type": "news",
