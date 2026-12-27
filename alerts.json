@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-27T09:00:08.076Z",
+    "last_included_at": "2026-12-27T09:09:13.761Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -387,14 +387,14 @@
     {
       "id": "cve-2026-146670",
       "type": "vulnerability",
-      "title": "Critical Evidian Web Access Manager flaw could allow unauthenticated account takeover",
+      "title": "CERT-FR confirms exploitation of critical Evidian Web Access Manager vulnerability",
       "product": "Evidian Web Access Manager (WAM)",
       "cves": [
         "CVE-2026-146670"
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-27T09:00:08.076Z",
-      "updated_at": "2026-12-27T09:00:08.076Z",
+      "updated_at": "2026-12-27T09:09:13.761Z",
       "display_identity": {
         "affected_organizations": [],
         "product": "Evidian Web Access Manager (WAM)",
@@ -406,7 +406,7 @@
       "assessment": {
         "vendor": "Evidian",
         "product": "Evidian Web Access Manager (WAM)",
-        "exploitability_status": "unknown",
+        "exploitability_status": "confirmed_exploitation",
         "public_exploit_status": "unknown",
         "configuration_required": "unknown",
         "typical_exposure": "usually_internet_facing",
@@ -415,12 +415,13 @@
         "social_trend_checked_at": null,
         "exploitability_evidence": {
           "sources": [
+            "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
             "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
             "https://customercare.evidian.com/page/q009697",
             "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
           ],
-          "reviewed_at": "2026-12-27T09:00:08.076Z",
-          "notes": "CNA confirms reachable remote registration weakness; vendor WAM docs describe remote web portal; actual endpoint exposure depends on deployment. No confirmed exploitation or working public PoC."
+          "reviewed_at": "2026-12-27T09:09:13.761Z",
+          "notes": "CERT-FR advisory CERTFR-2026-AVI-1751 (23 Dec) records validated knowledge of exploitation dated 5 Dec. CISA ADP on 23 Dec assessed exploitation none; distinct source assessments. No extent or public PoC verified."
         },
         "typical_exposure_evidence": {
           "sources": [
@@ -455,7 +456,7 @@
       "vendors": [
         "Evidian"
       ],
-      "exploitability_status": "unknown",
+      "exploitability_status": "confirmed_exploitation",
       "public_exploit_status": "unknown",
       "configuration_required": "unknown",
       "typical_exposure": "usually_internet_facing",
@@ -550,6 +551,126 @@
               ],
               "reviewed_at": "2026-12-27T09:00:08.076Z",
               "notes": "CNA confirms reachable remote registration weakness; vendor WAM docs describe remote web portal; actual endpoint exposure depends on deployment. No confirmed exploitation or working public PoC."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+                "https://customercare.evidian.com/page/q009697",
+                "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+              ],
+              "reviewed_at": "2026-12-27T09:00:08.076Z",
+              "notes": "Exposure described in product-specific references; no inference of deployed exposure from network CVSS alone."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-146670",
+                "product": "Evidian Web Access Manager (WAM)",
+                "affected_versions": "9.0.7.5–9.0.9.10; SaaS through 2026-12-14",
+                "fixed_versions": [
+                  "9.0.10.8 HF2",
+                  "9.0.10.9 PL1 HF4",
+                  "9.0.10.12 PL2 HF8",
+                  "9.0.10.14 PL3 HF6",
+                  "9.0.10.15 PL4 HF2"
+                ],
+                "cvss": 9.8,
+                "cvss_version": "3.1",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing"
+              }
+            ]
+          },
+          "cvss": 9.8
+        },
+        {
+          "id": "evt-live-cve-2026-146670-evidian-wam-certfr-exploitation-2026-12-23",
+          "title": "CERT-FR confirms exploitation of critical Evidian Web Access Manager vulnerability",
+          "type": "Exploitation Update",
+          "product": "Evidian Web Access Manager (WAM)",
+          "severity": "Critical",
+          "reported_at": "2026-12-27T09:09:13.761Z",
+          "source_date": "2026-12-23",
+          "cves": [
+            "CVE-2026-146670"
+          ],
+          "sources": [
+            "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+            "https://customercare.evidian.com/page/q009697",
+            "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+          ],
+          "summary": "CERT-FR's 23 December advisory confirms knowledge of exploitation of CVE-2026-146670, dated 5 December 2026, with validated confidence. This updates the initial disclosure of a critical authentication weakness that can allow unauthorized account takeover via WebAuthn/FIDO2. The 23 December CISA ADP assessment recorded no exploitation; CERT-FR independently confirms exploitation. No campaign, affected organization, targeted sector, extent, or working public PoC has been verified. Actual endpoint exposure depends on deployment.",
+          "recommended_action": "1. Urgently apply the applicable CNA-listed Evolution 10 hotfix: 9.0.10.8 HF2, 9.0.10.9 PL1 HF4, 9.0.10.12 PL2 HF8, 9.0.10.14 PL3 HF6 or 9.0.10.15 PL4 HF2. Confirm the running version. SaaS tenants should confirm remediation with their provider.\n2. If immediate patching is not possible, follow the CNA guidance to restrict WebAuthn API access on every authentication server and lock registration. This temporarily disables WebAuthn and requires alternative authentication.\n3. Assess possible prior compromise: review authentication logs and FIDO2 registration changes, revoke unauthorized credentials and secure affected accounts and sessions. Preserve evidence and initiate incident response if suspicious activity is found, without delaying remediation. Patching alone does not remove existing compromise; absence of indicators does not rule it out.",
+          "relevant_audience": "Evidian WAM and identity/access management administrators",
+          "display_identity": {
+            "affected_organizations": [],
+            "product": "Evidian Web Access Manager (WAM)",
+            "company": {
+              "name": "Evidian",
+              "domain": "evidian.com"
+            }
+          },
+          "affected_technologies": [
+            "WAM 9.0.7.5 through 9.0.9.10; WAM SaaS deployments through 14 Dec 2026"
+          ],
+          "timeline": [
+            "5 Dec 2026: exploitation date recorded by CERT-FR (validated).",
+            "22 Dec 2026: original vendor disclosure and CNA record.",
+            "23 Dec 2026: CERT-FR publicly confirms knowledge of exploitation.",
+            "27 Dec 2026: confirmation identified in supplemental re-check."
+          ],
+          "formats": {
+            "chat": "*Delayed alert* — 23 Dec 2026 exploitation confirmation; remains actionable. Identified during supplementary re-check on 27 Dec; earlier alert had not identified this evidence.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Exploitation Update\n\n*Product:* Evidian Web Access Manager (WAM)\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-146670\n*Affected versions:* WAM 9.0.7.5 through 9.0.9.10; WAM SaaS deployments through 14 Dec 2026\n\n📅 *Timeline*\n- 5 Dec 2026: exploitation date recorded by CERT-FR (validated).\n- 22 Dec 2026: original vendor disclosure and CNA record.\n- 23 Dec 2026: CERT-FR publicly confirms knowledge of exploitation.\n- 27 Dec 2026: confirmation identified in supplemental re-check.\nReport recorded: 2026-12-27T09:09:13.761Z\n\n🎯 *Relevant audience:* Evidian WAM and identity/access management administrators\n\n📝 *Summary*\nCERT-FR's 23 December advisory confirms knowledge of exploitation of CVE-2026-146670, dated 5 December 2026, with validated confidence. This updates the initial disclosure of a critical authentication weakness that can allow unauthorized account takeover via WebAuthn/FIDO2. The 23 December CISA ADP assessment recorded no exploitation; CERT-FR independently confirms exploitation. No campaign, affected organization, targeted sector, extent, or working public PoC has been verified. Actual endpoint exposure depends on deployment.\n\n✅ *Required action*\n1. Urgently apply the applicable CNA-listed Evolution 10 hotfix: 9.0.10.8 HF2, 9.0.10.9 PL1 HF4, 9.0.10.12 PL2 HF8, 9.0.10.14 PL3 HF6 or 9.0.10.15 PL4 HF2. Confirm the running version. SaaS tenants should confirm remediation with their provider.\n2. If immediate patching is not possible, follow the CNA guidance to restrict WebAuthn API access on every authentication server and lock registration. This temporarily disables WebAuthn and requires alternative authentication.\n3. Assess possible prior compromise: review authentication logs and FIDO2 registration changes, revoke unauthorized credentials and secure affected accounts and sessions. Preserve evidence and initiate incident response if suspicious activity is found, without delaying remediation. Patching alone does not remove existing compromise; absence of indicators does not rule it out.\n\n🔗 *Sources*\nCERT-FR:\nhttps://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/\n\nCVE record:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json\n\nEvidian:\nhttps://customercare.evidian.com/page/q009697\nhttps://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/",
+            "website": "Title: CERT-FR confirms exploitation of critical Evidian Web Access Manager vulnerability\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Exploitation Update\nTLP: CLEAR\nCVE: CVE-2026-146670\n\nOverview: CERT-FR's 23 December advisory confirms knowledge of exploitation dated 5 December 2026 with validated confidence. The initial disclosure concerned a critical authentication weakness that can allow unauthorized account takeover via WebAuthn/FIDO2. An earlier exploitation assessment did not establish exploitation; CERT-FR independently confirms it. No affected organization, targeted sector, extent, campaign or working public proof of concept has been verified. Actual endpoint exposure depends on deployment.\n\nAffected Technologies: WAM 9.0.7.5 through 9.0.9.10; WAM SaaS deployments through 14 Dec 2026\n\nTimeline:\n- 5 Dec 2026: exploitation date recorded by CERT-FR (validated).\n- 22 Dec 2026: original vendor disclosure and CNA record.\n- 23 Dec 2026: CERT-FR publicly confirms knowledge of exploitation.\n- 27 Dec 2026: confirmation identified in supplemental re-check.\n\nMitigation and Immediate Actions:\n1. Urgently apply the applicable CNA-listed Evolution 10 hotfix: 9.0.10.8 HF2, 9.0.10.9 PL1 HF4, 9.0.10.12 PL2 HF8, 9.0.10.14 PL3 HF6 or 9.0.10.15 PL4 HF2. Confirm the running version. SaaS tenants should confirm remediation with their provider.\n2. If immediate patching is not possible, follow the CNA guidance to restrict WebAuthn API access on every authentication server and lock registration. This temporarily disables WebAuthn and requires alternative authentication.\n3. Assess possible prior compromise: review authentication logs and FIDO2 registration changes, revoke unauthorized credentials and secure affected accounts and sessions. Preserve evidence and initiate incident response if suspicious activity is found, without delaying remediation. Patching alone does not remove existing compromise; absence of indicators does not rule it out.\n\nReferences:\nCERT-FR:\nhttps://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/\n\nCVE record:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json\n\nEvidian:\nhttps://customercare.evidian.com/page/q009697\nhttps://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+          },
+          "translations": {
+            "ar": {
+              "title": "CERT-FR يؤكد استغلال ثغرة حرجة في Evidian Web Access Manager",
+              "type": "تحديث بشأن الاستغلال",
+              "product": "Evidian Web Access Manager (WAM)",
+              "summary": "أكد CERT-FR في تنبيهه الصادر في 23 ديسمبر معرفته باستغلال CVE-2026-146670 بتاريخ 5 ديسمبر 2026 بدرجة ثقة مؤكدة. يحدّث ذلك الإفصاح الأول عن خلل حرج في المصادقة قد يتيح الاستحواذ غير المصرح به على الحسابات عبر WebAuthn/FIDO2. سجل تقييم CISA ADP في 23 ديسمبر عدم ثبوت الاستغلال، بينما أكد CERT-FR الاستغلال بشكل مستقل. لم يتم التحقق من حملة أو جهة متأثرة أو قطاع مستهدف أو نطاق الاستغلال أو إثبات مفهوم عامل علني. يعتمد انكشاف الواجهة فعليًا على طريقة النشر.",
+              "recommended_action": "1. طبق عاجلًا الإصلاح المناسب المدرج في سجل CVE: 9.0.10.8 HF2 أو 9.0.10.9 PL1 HF4 أو 9.0.10.12 PL2 HF8 أو 9.0.10.14 PL3 HF6 أو 9.0.10.15 PL4 HF2. تحقق من الإصدار المشغل. على عملاء SaaS تأكيد المعالجة لدى المزود.\n2. إذا تعذر التحديث الفوري، اتبع إرشادات سجل CVE لتقييد الوصول إلى واجهة WebAuthn على كل خوادم المصادقة وقفل التسجيل. يعطل ذلك WebAuthn مؤقتًا ويستلزم وسيلة مصادقة بديلة.\n3. قيّم احتمال الاختراق السابق: راجع سجلات المصادقة وتغييرات تسجيل FIDO2 وألغِ بيانات الاعتماد غير المصرح بها وأمّن الحسابات والجلسات المتأثرة. احفظ الأدلة وابدأ الاستجابة للحوادث إذا رُصد نشاط مشبوه دون تأخير المعالجة. لا يزيل التحديث وحده الاختراق القائم، ولا ينفي غياب المؤشرات حدوثه.",
+              "relevant_audience": "مسؤولو Evidian WAM وإدارة الهوية والوصول",
+              "evidence": {
+                "exploitability_evidence": "يؤكد تنبيه CERT-FR رقم CERTFR-2026-AVI-1751 بتاريخ 23 ديسمبر وجود استغلال بتاريخ 5 ديسمبر بدرجة ثقة مؤكدة. تقييم CISA ADP في 23 ديسمبر لم يثبت الاستغلال؛ وهما تقييمان منفصلان. لم يُثبت نطاق الاستغلال أو وجود إثبات مفهوم عامل علني.",
+                "typical_exposure_evidence": "يوثق المزود بوابة الوصول عن بعد عبر الويب، ويؤكد سجل CVE الخلل في واجهة تسجيل وسائل المصادقة؛ يعتمد انكشافها الفعلي على التركيب."
+              },
+              "formats": {
+                "chat": "*تنبيه متأخر*، تأكيد الاستغلال بتاريخ 23 ديسمبر 2026؛ لا يزال الإجراء مطلوبًا. رُصد خلال مراجعة إضافية في 27 ديسمبر؛ ولم يرصد التنبيه السابق هذا الدليل.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث بشأن الاستغلال\n\n*المنتج:* Evidian Web Access Manager (WAM)\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-146670\n*الإصدارات المتأثرة:* WAM من 9.0.7.5 إلى 9.0.9.10؛ إصدارات WAM SaaS حتى 14 ديسمبر 2026\n\n📅 *التسلسل الزمني*\n- 5 ديسمبر 2026: تاريخ الاستغلال المؤكد لدى CERT-FR.\n- 22 ديسمبر 2026: الإفصاح الأصلي للمزود وسجل CVE.\n- 23 ديسمبر 2026: تأكيد CERT-FR معرفته بالاستغلال.\n- 27 ديسمبر 2026: رُصد التأكيد خلال مراجعة إضافية.\nتوثيق التقرير: 2026-12-27T09:09:13.761Z\n\n🎯 *الجمهور المعني:* مسؤولو Evidian WAM وإدارة الهوية والوصول\n\n📝 *الملخص*\nأكد CERT-FR في تنبيهه الصادر في 23 ديسمبر معرفته باستغلال CVE-2026-146670 بتاريخ 5 ديسمبر 2026 بدرجة ثقة مؤكدة. يحدّث ذلك الإفصاح الأول عن خلل حرج في المصادقة قد يتيح الاستحواذ غير المصرح به على الحسابات عبر WebAuthn/FIDO2. سجل تقييم CISA ADP في 23 ديسمبر عدم ثبوت الاستغلال، بينما أكد CERT-FR الاستغلال بشكل مستقل. لم يتم التحقق من حملة أو جهة متأثرة أو قطاع مستهدف أو نطاق الاستغلال أو إثبات مفهوم عامل علني. يعتمد انكشاف الواجهة فعليًا على طريقة النشر.\n\n✅ *الإجراء المطلوب*\n1. طبق عاجلًا الإصلاح المناسب المدرج في سجل CVE: 9.0.10.8 HF2 أو 9.0.10.9 PL1 HF4 أو 9.0.10.12 PL2 HF8 أو 9.0.10.14 PL3 HF6 أو 9.0.10.15 PL4 HF2. تحقق من الإصدار المشغل. على عملاء SaaS تأكيد المعالجة لدى المزود.\n2. إذا تعذر التحديث الفوري، اتبع إرشادات سجل CVE لتقييد الوصول إلى واجهة WebAuthn على كل خوادم المصادقة وقفل التسجيل. يعطل ذلك WebAuthn مؤقتًا ويستلزم وسيلة مصادقة بديلة.\n3. قيّم احتمال الاختراق السابق: راجع سجلات المصادقة وتغييرات تسجيل FIDO2 وألغِ بيانات الاعتماد غير المصرح بها وأمّن الحسابات والجلسات المتأثرة. احفظ الأدلة وابدأ الاستجابة للحوادث إذا رُصد نشاط مشبوه دون تأخير المعالجة. لا يزيل التحديث وحده الاختراق القائم، ولا ينفي غياب المؤشرات حدوثه.\n\n🔗 *المصادر*\nCERT-FR:\nhttps://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/\n\nCVE record:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json\n\nEvidian:\nhttps://customercare.evidian.com/page/q009697\nhttps://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/",
+                "website": "العنوان: CERT-FR يؤكد استغلال ثغرة حرجة في Evidian Web Access Manager\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تحديث بشأن الاستغلال\nTLP: CLEAR\nCVE: CVE-2026-146670\n\nنظرة عامة: أكد CERT-FR في تنبيه 23 ديسمبر معرفته باستغلال الثغرة بتاريخ 5 ديسمبر 2026 بدرجة ثقة مؤكدة. تناول الإفصاح الأول خللًا حرجًا في المصادقة قد يتيح الاستحواذ غير المصرح به على الحسابات عبر WebAuthn/FIDO2. لم يثبت تقييم سابق الاستغلال؛ بينما أكد CERT-FR الاستغلال بشكل مستقل. لم يتم التحقق من جهة متأثرة أو قطاع مستهدف أو نطاق الاستغلال أو حملة أو إثبات مفهوم عامل علني. يعتمد انكشاف الواجهة فعليًا على طريقة النشر.\n\nالتقنيات المتأثرة: WAM من 9.0.7.5 إلى 9.0.9.10؛ إصدارات WAM SaaS حتى 14 ديسمبر 2026\n\nالتسلسل الزمني:\n- 5 ديسمبر 2026: تاريخ الاستغلال المؤكد لدى CERT-FR.\n- 22 ديسمبر 2026: الإفصاح الأصلي للمزود وسجل CVE.\n- 23 ديسمبر 2026: تأكيد CERT-FR معرفته بالاستغلال.\n- 27 ديسمبر 2026: رُصد التأكيد خلال مراجعة إضافية.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. طبق عاجلًا الإصلاح المناسب المدرج في سجل CVE: 9.0.10.8 HF2 أو 9.0.10.9 PL1 HF4 أو 9.0.10.12 PL2 HF8 أو 9.0.10.14 PL3 HF6 أو 9.0.10.15 PL4 HF2. تحقق من الإصدار المشغل. على عملاء SaaS تأكيد المعالجة لدى المزود.\n2. إذا تعذر التحديث الفوري، اتبع إرشادات سجل CVE لتقييد الوصول إلى واجهة WebAuthn على كل خوادم المصادقة وقفل التسجيل. يعطل ذلك WebAuthn مؤقتًا ويستلزم وسيلة مصادقة بديلة.\n3. قيّم احتمال الاختراق السابق: راجع سجلات المصادقة وتغييرات تسجيل FIDO2 وألغِ بيانات الاعتماد غير المصرح بها وأمّن الحسابات والجلسات المتأثرة. احفظ الأدلة وابدأ الاستجابة للحوادث إذا رُصد نشاط مشبوه دون تأخير المعالجة. لا يزيل التحديث وحده الاختراق القائم، ولا ينفي غياب المؤشرات حدوثه.\n\nالمراجع:\nCERT-FR:\nhttps://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/\n\nCVE record:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json\n\nEvidian:\nhttps://customercare.evidian.com/page/q009697\nhttps://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json"
+            ],
+            "checked_at": "2026-12-27T09:09:13.761Z",
+            "reason": "CERT-FR confirms exploitation but specifies no victim or targeted sector."
+          },
+          "assessment": {
+            "vendor": "Evidian",
+            "product": "Evidian Web Access Manager (WAM)",
+            "exploitability_status": "confirmed_exploitation",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/146xxx/CVE-2026-146670.json",
+                "https://customercare.evidian.com/page/q009697",
+                "https://www.evidian.com/products/web-sso/evidian-web-access-management-portal-security-web-single-sign-on/"
+              ],
+              "reviewed_at": "2026-12-27T09:09:13.761Z",
+              "notes": "CERT-FR advisory CERTFR-2026-AVI-1751 (23 Dec) records validated knowledge of exploitation dated 5 Dec. CISA ADP on 23 Dec assessed exploitation none; distinct source assessments. No extent or public PoC verified."
             },
             "typical_exposure_evidence": {
               "sources": [
@@ -1385,7 +1506,8 @@
             "domain": "kyoto-shinkin.co.jp"
           },
           {
-            "name": "Spinshell"
+            "name": "Spinshell",
+            "domain": "spinshell.com"
           }
         ]
       },
@@ -112760,7 +112882,8 @@
         "product": "Sprinting Software / Salling catering",
         "affected_organizations": [
           {
-            "name": "Sprinting Software"
+            "name": "Sprinting Software",
+            "domain": "sprintingsoftware.com"
           }
         ]
       },
@@ -112918,7 +113041,8 @@
         "product": "Bon Group restaurant systems",
         "affected_organizations": [
           {
-            "name": "Bon Group"
+            "name": "Bon Group",
+            "domain": "bongroup.co.kr"
           }
         ]
       },
@@ -114060,7 +114184,8 @@
         "product": "DZR, ABZ and AÄA dental and medical billing services",
         "affected_organizations": [
           {
-            "name": "Dr.-Güldener-Gruppe"
+            "name": "Dr.-Güldener-Gruppe",
+            "domain": "drgueldener.de"
           }
         ]
       },
@@ -115670,7 +115795,8 @@
         "product": "KC business systems",
         "affected_organizations": [
           {
-            "name": "KC"
+            "name": "KC",
+            "domain": "kct.co.kr"
           }
         ]
       },
@@ -118132,7 +118258,8 @@
         "product": "Sunny Bank digital banking (Taiwan)",
         "affected_organizations": [
           {
-            "name": "Sunny Bank"
+            "name": "Sunny Bank",
+            "domain": "sunnybank.com.tw"
           }
         ]
       },
@@ -118392,9 +118519,14 @@
         "product": "Vestel Smart Life API",
         "affected_organizations": [
           {
-            "name": "Vestel"
+            "name": "Vestel",
+            "domain": "vestelinternational.com"
           }
-        ]
+        ],
+        "company": {
+          "name": "Vestel",
+          "domain": "vestelinternational.com"
+        }
       },
       "events": [
         {
@@ -118657,7 +118789,8 @@
             "domain": "panjo.co.jp"
           },
           {
-            "name": "Japan Retail System"
+            "name": "Japan Retail System",
+            "domain": "alljrs.co.jp"
           }
         ]
       },
@@ -118927,7 +119060,8 @@
         "product": "Ekşi Sözlük online platform",
         "affected_organizations": [
           {
-            "name": "Ekşi Sözlük"
+            "name": "Ekşi Sözlük",
+            "domain": "eksisozluk.com"
           }
         ]
       },
@@ -119110,16 +119244,20 @@
             "domain": "mylaurelhealth.com"
           },
           {
-            "name": "CenterLight Health System"
+            "name": "CenterLight Health System",
+            "domain": "centerlighthealthcare.org"
           },
           {
-            "name": "EmblemHealth Services Company"
+            "name": "EmblemHealth Services Company",
+            "domain": "emblemhealth.com"
           },
           {
-            "name": "Houston Methodist Hospital"
+            "name": "Houston Methodist Hospital",
+            "domain": "houstonmethodist.org"
           },
           {
-            "name": "Ochsner Clinical Foundation"
+            "name": "Ochsner Clinical Foundation",
+            "domain": "ochsner.org"
           }
         ]
       },
