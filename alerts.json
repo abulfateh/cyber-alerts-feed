@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-27T11:58:04.437Z",
+    "last_included_at": "2026-12-27T13:58:26.471Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -2154,7 +2154,8 @@
       "first_reported_at": "2026-12-25T06:57:33.594Z",
       "updated_at": "2026-12-25T06:57:33.594Z",
       "display_identity": {
-        "product": "Anacron"
+        "product": "Anacron",
+        "affected_organizations": []
       },
       "events": [
         {
@@ -2397,7 +2398,8 @@
         "product": "SouthGobi corporate IT systems",
         "affected_organizations": [
           {
-            "name": "SouthGobi Resources"
+            "name": "SouthGobi Resources",
+            "domain": "southgobi.com"
           }
         ]
       },
@@ -3166,7 +3168,8 @@
         "product": "Ipsos Behaviour & Attitudes research systems",
         "affected_organizations": [
           {
-            "name": "Ipsos Behaviour & Attitudes"
+            "name": "Ipsos Behaviour & Attitudes",
+            "domain": "ipsos.com"
           },
           {
             "name": "Department of Enterprise, Tourism and Employment",
@@ -3341,7 +3344,8 @@
             "domain": "tokyo-gas.co.jp"
           },
           {
-            "name": "Tokyo Gas Network"
+            "name": "Tokyo Gas Network",
+            "domain": "tokyo-gas.co.jp"
           },
           {
             "name": "Miletos",
@@ -3439,13 +3443,16 @@
             "domain": "sej.co.jp"
           },
           {
-            "name": "Seven Dream dot-com"
+            "name": "Seven Dream dot-com",
+            "domain": "7dream.com"
           },
           {
-            "name": "Seven Net Shopping"
+            "name": "Seven Net Shopping",
+            "domain": "7netshopping.jp"
           },
           {
-            "name": "ChatPlus"
+            "name": "ChatPlus",
+            "domain": "chatplus.jp"
           }
         ]
       },
@@ -3857,7 +3864,8 @@
             "domain": "city.kobe.lg.jp"
           },
           {
-            "name": "S-Pool Glocal"
+            "name": "S-Pool Glocal",
+            "domain": "glocal.spool.co.jp"
           }
         ]
       },
@@ -5301,7 +5309,8 @@
             "domain": "daitogas.co.jp"
           },
           {
-            "name": "Ryomo Systems"
+            "name": "Ryomo Systems",
+            "domain": "ryomo.co.jp"
           }
         ]
       },
@@ -23920,12 +23929,12 @@
     {
       "id": "news-1fjrlyp",
       "type": "news",
-      "title": "Queensland Department of Justice, Australia — Government Cyber Incident",
+      "title": "Queensland Justice confirms more than 11,000 departmental documents accessed after phishing",
       "product": "Queensland Department of Justice, Australia",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-11T01:31:56.796Z",
-      "updated_at": "2026-12-11T01:31:56.796Z",
+      "updated_at": "2026-12-27T13:18:57.543Z",
       "events": [
         {
           "id": "evt-2026-12-11-uvrjq",
@@ -23939,8 +23948,82 @@
           "summary": "Queensland confirmed a cyber incident at its Department of Justice. The minister said the initial investigation points to phishing rather than a direct breach of a system. The government is assessing what information may have been obtained. It has not established the data categories, affected population or a service outage.",
           "recommended_action": "1. Verify unexpected requests for payment, documents or account details through the department’s official contact channels.",
           "product": "Queensland Department of Justice, Australia"
+        },
+        {
+          "id": "evt-live-queensland-justice-document-scope-2026-12-24",
+          "title": "Queensland Justice confirms more than 11,000 departmental documents accessed after phishing",
+          "type": "Cyber News – Data Breach Update",
+          "product": "Queensland Department of Justice departmental sites",
+          "severity": "Not rated",
+          "reported_at": "2026-12-27T13:18:57.543Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.justice.qld.gov.au/about-us/privacy/cyber-security-incident",
+            "https://www.cdsb.qld.gov.au/news/cyber-response",
+            "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
+          ],
+          "summary": "Queensland's Department of Justice confirmed that an external party accessed more than 11,000 departmental documents in the 9 December phishing incident. Its 24 December notice says court records involved criminal matters at Beenleigh Magistrates Court, including some records containing additional personal information; liquor and gaming administrative documents may also be affected. The Attorney-General told ABC on 18 December that confidential information concerning 199 victims of crime had been accessed. The department reports containment and is notifying affected people directly where sensitive information is identified. Some online services are temporarily unavailable for precautionary security maintenance. No evidence of access to several other customer databases or compromise of payroll was reported. Publication or misuse of the data is unconfirmed; deliberate targeting beyond the department is unknown.",
+          "recommended_action": "Affected individuals should follow the department's direct notification and official advice, independently verify unexpected requests for personal or financial information, and report suspected misuse. Government security teams should verify containment and recovery, review the scope of document access and coordinate targeted notifications; preserve evidence and reinforce phishing-resistant authentication.",
+          "relevant_audience": "Affected Queensland residents and businesses, government cybersecurity and identity teams",
+          "affected_technologies": [
+            "Queensland Department of Justice departmental document sites and affected online services"
+          ],
+          "timeline": [
+            "9 Dec 2026: phishing incident and unauthorized access.",
+            "18 Dec 2026: Attorney-General reported confidential information of 199 victims of crime accessed.",
+            "24 Dec 2026: department confirmed scope of more than 11,000 accessed documents, containment and continued direct notification.",
+            "27 Dec 2026: material scope verified during monitoring."
+          ],
+          "display_identity": {
+            "product": "Queensland Department of Justice departmental sites",
+            "affected_organizations": [
+              {
+                "name": "Queensland Department of Justice",
+                "domain": "justice.qld.gov.au"
+              }
+            ]
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.justice.qld.gov.au/about-us/privacy/cyber-security-incident",
+              "https://www.cdsb.qld.gov.au/news/cyber-response",
+              "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
+            ],
+            "checked_at": "2026-12-27T13:18:57.543Z",
+            "reason": "The government department is the confirmed victim; no wider sector targeting established."
+          },
+          "formats": {
+            "chat": "*Delayed alert* — material scope disclosed 24 Dec 2026; remains actionable.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach Update\n\n*Product:* Queensland Department of Justice departmental sites\n*Severity:* Not rated\n\n📅 *Timeline*\n- 9 Dec 2026: phishing incident and unauthorized access.\n- 18 Dec 2026: Attorney-General reported confidential information of 199 victims of crime accessed.\n- 24 Dec 2026: department confirmed scope of more than 11,000 accessed documents, containment and continued direct notification.\n- 27 Dec 2026: material scope verified during monitoring.\nReport recorded: 2026-12-27T13:18:57.543Z\n\n🎯 *Relevant audience:* Affected Queensland residents and businesses, government cybersecurity and identity teams\n\n📝 *Summary*\nQueensland's Department of Justice confirmed that an external party accessed more than 11,000 departmental documents in the 9 December phishing incident. Its 24 December notice says court records involved criminal matters at Beenleigh Magistrates Court, including some records containing additional personal information; liquor and gaming administrative documents may also be affected. The Attorney-General told ABC on 18 December that confidential information concerning 199 victims of crime had been accessed. The department reports containment and is notifying affected people directly where sensitive information is identified. Some online services are temporarily unavailable for precautionary security maintenance. No evidence of access to several other customer databases or compromise of payroll was reported. Publication or misuse of the data is unconfirmed; deliberate targeting beyond the department is unknown.\n\n✅ *Required action*\nAffected individuals should follow the department's direct notification and official advice, independently verify unexpected requests for personal or financial information, and report suspected misuse. Government security teams should verify containment and recovery, review the scope of document access and coordinate targeted notifications; preserve evidence and reinforce phishing-resistant authentication.\n\n🔗 *Sources*\nhttps://www.justice.qld.gov.au/about-us/privacy/cyber-security-incident\nhttps://www.cdsb.qld.gov.au/news/cyber-response\nhttps://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980",
+            "website": "Title: Queensland Justice confirms more than 11,000 departmental documents accessed after phishing\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Data Breach Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Queensland's Department of Justice confirmed that an external party accessed more than 11,000 departmental documents in the 9 December phishing incident. Its 24 December notice says court records involved criminal matters at Beenleigh Magistrates Court, including some records containing additional personal information; liquor and gaming administrative documents may also be affected. The Attorney-General told ABC on 18 December that confidential information concerning 199 victims of crime had been accessed. The department reports containment and is notifying affected people directly where sensitive information is identified. Some online services are temporarily unavailable for precautionary security maintenance. No evidence of access to several other customer databases or compromise of payroll was reported. Publication or misuse of the data is unconfirmed; deliberate targeting beyond the department is unknown.\n\nAffected Technologies: Queensland Department of Justice departmental document sites and affected online services\n\nImpacted Sectors: Government\n\nTimeline:\n9 Dec 2026: phishing incident and unauthorized access.\n18 Dec 2026: Attorney-General reported confidential information of 199 victims of crime accessed.\n24 Dec 2026: department confirmed scope of more than 11,000 accessed documents, containment and continued direct notification.\n27 Dec 2026: material scope verified during monitoring.\n\nMitigation and Immediate Actions:\nAffected individuals should follow the department's direct notification and official advice, independently verify unexpected requests for personal or financial information, and report suspected misuse. Government security teams should verify containment and recovery, review the scope of document access and coordinate targeted notifications; preserve evidence and reinforce phishing-resistant authentication.\n\nReferences:\nhttps://www.justice.qld.gov.au/about-us/privacy/cyber-security-incident\nhttps://www.cdsb.qld.gov.au/news/cyber-response\nhttps://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
+          },
+          "translations": {
+            "ar": {
+              "title": "وزارة العدل في كوينزلاند تؤكد الوصول إلى أكثر من 11 ألف مستند بعد حادث تصيد",
+              "type": "خبر سيبراني – تحديث اختراق بيانات",
+              "product": "مواقع مستندات وزارة العدل في كوينزلاند",
+              "summary": "أكدت وزارة العدل في ولاية كوينزلاند وصول طرف خارجي دون تصريح إلى أكثر من 11,000 مستند حكومي في حادث تصيد بتاريخ 9 ديسمبر. وأوضح إشعارها في 24 ديسمبر أن سجلات المحكمة تخص قضايا جنائية في محكمة Beenleigh، وتضمنت بعض السجلات معلومات شخصية إضافية؛ وقد تتأثر أيضًا مستندات إدارية لتراخيص المشروبات والألعاب. وصرح النائب العام لهيئة ABC في 18 ديسمبر بالوصول إلى معلومات سرية تخص 199 من ضحايا الجرائم. أفادت الوزارة باحتواء الحادث وإشعار المتأثرين مباشرة عند تحديد معلومات حساسة. بعض الخدمات الإلكترونية متوقفة مؤقتًا لإجراءات صيانة أمنية احترازية. لم تذكر الوزارة وجود دليل على الوصول إلى قواعد بيانات عملاء أخرى محددة أو اختراق نظام الرواتب. لم يثبت نشر البيانات أو إساءة استخدامها أو استهداف قطاع أوسع من الوزارة.",
+              "recommended_action": "على المتأثرين اتباع الإشعارات المباشرة والإرشادات الرسمية للوزارة والتحقق المستقل من أي طلب غير متوقع لمعلومات شخصية أو مالية والإبلاغ عن الاشتباه بإساءة الاستخدام. على فرق الأمن الحكومية التحقق من الاحتواء والاستعادة ومراجعة نطاق الوصول إلى المستندات وتنسيق الإشعارات وحفظ الأدلة وتعزيز المصادقة المقاومة للتصيد.",
+              "relevant_audience": "السكان والجهات المتأثرة في كوينزلاند وفرق الأمن السيبراني والهوية الحكومية",
+              "formats": {
+                "chat": "*تنبيه متأخر*، الإفصاح عن النطاق في 24 ديسمبر 2026؛ لا يزال الإجراء مطلوبًا.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تحديث اختراق بيانات\n\n*المنتج:* مواقع مستندات وزارة العدل في كوينزلاند\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n- 9 ديسمبر 2026: حادث تصيد ووصول غير مصرح به.\n- 18 ديسمبر 2026: أعلن النائب العام الوصول إلى معلومات سرية تخص 199 من ضحايا الجرائم.\n- 24 ديسمبر 2026: أكدت الوزارة الوصول إلى أكثر من 11 ألف مستند واحتواء الحادث واستمرار الإشعارات المباشرة.\n- 27 ديسمبر 2026: تحقق الرصد من التطور الجوهري.\nتوثيق التقرير: 2026-12-27T13:18:57.543Z\n\n🎯 *الجمهور المعني:* السكان والجهات المتأثرة في كوينزلاند وفرق الأمن السيبراني والهوية الحكومية\n\n📝 *الملخص*\nأكدت وزارة العدل في ولاية كوينزلاند وصول طرف خارجي دون تصريح إلى أكثر من 11,000 مستند حكومي في حادث تصيد بتاريخ 9 ديسمبر. وأوضح إشعارها في 24 ديسمبر أن سجلات المحكمة تخص قضايا جنائية في محكمة Beenleigh، وتضمنت بعض السجلات معلومات شخصية إضافية؛ وقد تتأثر أيضًا مستندات إدارية لتراخيص المشروبات والألعاب. وصرح النائب العام لهيئة ABC في 18 ديسمبر بالوصول إلى معلومات سرية تخص 199 من ضحايا الجرائم. أفادت الوزارة باحتواء الحادث وإشعار المتأثرين مباشرة عند تحديد معلومات حساسة. بعض الخدمات الإلكترونية متوقفة مؤقتًا لإجراءات صيانة أمنية احترازية. لم تذكر الوزارة وجود دليل على الوصول إلى قواعد بيانات عملاء أخرى محددة أو اختراق نظام الرواتب. لم يثبت نشر البيانات أو إساءة استخدامها أو استهداف قطاع أوسع من الوزارة.\n\n✅ *الإجراء المطلوب*\nعلى المتأثرين اتباع الإشعارات المباشرة والإرشادات الرسمية للوزارة والتحقق المستقل من أي طلب غير متوقع لمعلومات شخصية أو مالية والإبلاغ عن الاشتباه بإساءة الاستخدام. على فرق الأمن الحكومية التحقق من الاحتواء والاستعادة ومراجعة نطاق الوصول إلى المستندات وتنسيق الإشعارات وحفظ الأدلة وتعزيز المصادقة المقاومة للتصيد.\n\n🔗 *المصادر*\nhttps://www.justice.qld.gov.au/about-us/privacy/cyber-security-incident\nhttps://www.cdsb.qld.gov.au/news/cyber-response\nhttps://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980",
+                "website": "العنوان: وزارة العدل في كوينزلاند تؤكد الوصول إلى أكثر من 11 ألف مستند بعد حادث تصيد\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – تحديث اختراق بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكدت وزارة العدل في ولاية كوينزلاند وصول طرف خارجي دون تصريح إلى أكثر من 11,000 مستند حكومي في حادث تصيد بتاريخ 9 ديسمبر. وأوضح إشعارها في 24 ديسمبر أن سجلات المحكمة تخص قضايا جنائية في محكمة Beenleigh، وتضمنت بعض السجلات معلومات شخصية إضافية؛ وقد تتأثر أيضًا مستندات إدارية لتراخيص المشروبات والألعاب. وصرح النائب العام لهيئة ABC في 18 ديسمبر بالوصول إلى معلومات سرية تخص 199 من ضحايا الجرائم. أفادت الوزارة باحتواء الحادث وإشعار المتأثرين مباشرة عند تحديد معلومات حساسة. بعض الخدمات الإلكترونية متوقفة مؤقتًا لإجراءات صيانة أمنية احترازية. لم تذكر الوزارة وجود دليل على الوصول إلى قواعد بيانات عملاء أخرى محددة أو اختراق نظام الرواتب. لم يثبت نشر البيانات أو إساءة استخدامها أو استهداف قطاع أوسع من الوزارة.\n\nالتقنيات المتأثرة: مواقع المستندات والخدمات الإلكترونية التابعة لوزارة العدل في كوينزلاند\n\nالقطاعات المتأثرة: القطاع الحكومي\n\nالتسلسل الزمني:\n9 ديسمبر 2026: حادث تصيد ووصول غير مصرح به.\n18 ديسمبر 2026: أعلن النائب العام الوصول إلى معلومات سرية تخص 199 من ضحايا الجرائم.\n24 ديسمبر 2026: أكدت الوزارة الوصول إلى أكثر من 11 ألف مستند واحتواء الحادث واستمرار الإشعارات المباشرة.\n27 ديسمبر 2026: تحقق الرصد من التطور الجوهري.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المتأثرين اتباع الإشعارات المباشرة والإرشادات الرسمية للوزارة والتحقق المستقل من أي طلب غير متوقع لمعلومات شخصية أو مالية والإبلاغ عن الاشتباه بإساءة الاستخدام. على فرق الأمن الحكومية التحقق من الاحتواء والاستعادة ومراجعة نطاق الوصول إلى المستندات وتنسيق الإشعارات وحفظ الأدلة وتعزيز المصادقة المقاومة للتصيد.\n\nالمراجع:\nhttps://www.justice.qld.gov.au/about-us/privacy/cyber-security-incident\nhttps://www.cdsb.qld.gov.au/news/cyber-response\nhttps://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
+              }
+            }
+          }
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "Queensland Department of Justice departmental sites",
+        "affected_organizations": [
+          {
+            "name": "Queensland Department of Justice",
+            "domain": "justice.qld.gov.au"
+          }
+        ]
+      }
     },
     {
       "id": "news-1vxfkgm",
@@ -104085,7 +104168,8 @@
             "domain": "att.org.uk"
           },
           {
-            "name": "Chartered Institute of Taxation"
+            "name": "Chartered Institute of Taxation",
+            "domain": "tax.org.uk"
           }
         ]
       },
@@ -106282,7 +106366,8 @@
         "product": "Centro poliklinika information systems",
         "affected_organizations": [
           {
-            "name": "Centro poliklinika"
+            "name": "Centro poliklinika",
+            "domain": "centropol.lt"
           }
         ]
       },
@@ -107386,7 +107471,8 @@
         "product": "Korea Federation of Banks loan broker lookup system",
         "affected_organizations": [
           {
-            "name": "Korea Federation of Banks"
+            "name": "Korea Federation of Banks",
+            "domain": "kfb.or.kr"
           }
         ]
       },
@@ -119202,12 +119288,12 @@
     {
       "id": "news-live-blackboard-lms-security-2026-12-26",
       "type": "news",
-      "title": "Blackboard takes global LMS service offline during security investigation",
+      "title": "Blackboard expects at least another 24 hours of LMS outage and identifies regional impact",
       "product": "Blackboard LMS",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-26T18:00:20.825Z",
-      "updated_at": "2026-12-26T18:00:20.825Z",
+      "updated_at": "2026-12-27T13:58:26.471Z",
       "display_identity": {
         "product": "Blackboard LMS",
         "affected_organizations": [
@@ -119275,6 +119361,72 @@
               "https://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq"
             ],
             "checked_at": "2026-12-26T18:00:20.825Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "impacted_sectors": [
+            "Education Sector"
+          ]
+        },
+        {
+          "id": "evt-live-blackboard-lms-recovery-estimate-2026-12-26",
+          "title": "Blackboard expects at least another 24 hours of LMS outage and identifies regional impact",
+          "type": "Cyber News – Cyber Incident Update",
+          "product": "Blackboard LMS",
+          "severity": "Not rated",
+          "reported_at": "2026-12-27T13:58:26.471Z",
+          "source_date": "2026-12-26",
+          "cves": [],
+          "sources": [
+            "https://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq",
+            "https://status.blackboard.com/"
+          ],
+          "summary": "Blackboard's 26 December 21:24 UTC update says it expects safe restoration to require at least another 24 hours, making 27 December 21:24 UTC an earliest estimate, not a committed restoration time. The LMS remains unavailable. The company believes the customers directly impacted by the security incident constitute a limited subset of its LMS customers, but identification continues. At 21:48 UTC it clarified that regional SaaS components, including Saudi Arabia, Europe, the Americas, Africa and Asia Pacific, had been unavailable from the outset, not a new expansion of the outage. No data theft or attack method is confirmed.",
+          "recommended_action": "Institutions should continue alternate learning arrangements, monitor the official incident page and direct customer notices, and verify service restoration before resuming normal workflows. Do not rely on the earliest estimate as a guaranteed recovery time.",
+          "relevant_audience": "Institutions using Blackboard LMS, including those in the GCC",
+          "display_identity": {
+            "product": "Blackboard LMS",
+            "affected_organizations": [
+              {
+                "name": "Blackboard",
+                "domain": "blackboard.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Blackboard LMS"
+          ],
+          "timeline": [
+            "26 Dec 09:47 UTC: precautionary global LMS shutdown.",
+            "26 Dec 21:24 UTC: provider estimated at least another 24 hours for safe recovery; impacted customer identification ongoing.",
+            "26 Dec 21:48 UTC: regional component outage scope clarified; not an expanded outage.",
+            "Report recorded: 2026-12-27T13:58:26.471Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident Update\n\n*Product:* Blackboard LMS\n*Affected organization:* Blackboard\n*Severity:* Not rated\n\n📅 *Timeline*\n26 Dec 09:47 UTC: precautionary global LMS shutdown.\n26 Dec 21:24 UTC: provider estimated at least another 24 hours for safe recovery; impacted customer identification ongoing.\n26 Dec 21:48 UTC: regional component outage scope clarified; not an expanded outage.\nReport recorded: 2026-12-27T13:58:26.471Z\n\n🎯 *Relevant audience:* Institutions using Blackboard LMS, including those in the GCC\n\n📝 *Summary*\nBlackboard's 26 December 21:24 UTC update says it expects safe restoration to require at least another 24 hours, making 27 December 21:24 UTC an earliest estimate, not a committed restoration time. The LMS remains unavailable. The company believes the customers directly impacted by the security incident constitute a limited subset of its LMS customers, but identification continues. At 21:48 UTC it clarified that regional SaaS components, including Saudi Arabia, Europe, the Americas, Africa and Asia Pacific, had been unavailable from the outset, not a new expansion of the outage. No data theft or attack method is confirmed.\n\n✅ *Required action*\nInstitutions should continue alternate learning arrangements, monitor the official incident page and direct customer notices, and verify service restoration before resuming normal workflows. Do not rely on the earliest estimate as a guaranteed recovery time.\n\n🔗 *Sources*\nhttps://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq\nhttps://status.blackboard.com/",
+            "website": "Title: Blackboard expects at least another 24 hours of LMS outage and identifies regional impact\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident Update\nTLP: CLEAR\n\nOverview: Blackboard's 26 December 21:24 UTC update says it expects safe restoration to require at least another 24 hours, making 27 December 21:24 UTC an earliest estimate, not a committed restoration time. The LMS remains unavailable. The company believes the customers directly impacted by the security incident constitute a limited subset of its LMS customers, but identification continues. At 21:48 UTC it clarified that regional SaaS components, including Saudi Arabia, Europe, the Americas, Africa and Asia Pacific, had been unavailable from the outset, not a new expansion of the outage. No data theft or attack method is confirmed.\n\nAffected Technologies: Blackboard LMS\n\nTimeline:\n26 Dec 09:47 UTC: precautionary global LMS shutdown.\n26 Dec 21:24 UTC: provider estimated at least another 24 hours for safe recovery; impacted customer identification ongoing.\n26 Dec 21:48 UTC: regional component outage scope clarified; not an expanded outage.\nReport recorded: 2026-12-27T13:58:26.471Z\n\nImpacted Sectors: Education\n\nMitigation and Immediate Actions:\nInstitutions should continue alternate learning arrangements, monitor the official incident page and direct customer notices, and verify service restoration before resuming normal workflows. Do not rely on the earliest estimate as a guaranteed recovery time.\n\nReferences:\nhttps://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq\nhttps://status.blackboard.com/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Blackboard تتوقع استمرار توقف نظام إدارة التعلم 24 ساعة إضافية على الأقل وتوضح النطاق الإقليمي",
+              "type": "خبر سيبراني – تحديث حادث سيبراني",
+              "product": "Blackboard LMS",
+              "summary": "أفاد تحديث Blackboard في 26 ديسمبر الساعة 21:24 UTC بأن استعادة الخدمة بأمان ستتطلب 24 ساعة إضافية على الأقل، أي أن 27 ديسمبر الساعة 21:24 UTC هو أقرب تقدير وليس موعدًا مضمونًا للاستعادة. لا يزال نظام إدارة التعلم متوقفًا. وترجح الشركة أن العملاء المتأثرين مباشرة بالحادث الأمني يمثلون مجموعة محدودة من عملاء النظام، مع استمرار تحديدهم. وفي الساعة 21:48 UTC أوضحت أن مكونات الخدمة السحابية الإقليمية، بما فيها السعودية وأوروبا والأمريكتان وأفريقيا وآسيا والمحيط الهادئ، كانت متوقفة منذ البداية، وليس نتيجة توسع جديد. لم تتأكد سرقة بيانات أو طريقة الهجوم.",
+              "recommended_action": "على المؤسسات مواصلة ترتيبات التعلم البديلة ومتابعة صفحة الحادث الرسمية والإشعارات المباشرة والتحقق من استعادة الخدمة قبل استئناف العمل المعتاد. لا يُعد أقرب موعد تقديري ضمانًا للاستعادة.",
+              "relevant_audience": "المؤسسات المستخدمة لنظام Blackboard LMS، بما فيها مؤسسات دول مجلس التعاون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تحديث حادث سيبراني\n\n*المنتج:* Blackboard LMS\n*الجهة المتأثرة:* Blackboard\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26 ديسمبر 09:47 UTC: توقف الخدمة العالمية احترازياً.\n26 ديسمبر 21:24 UTC: تقدير 24 ساعة إضافية على الأقل للاستعادة الآمنة واستمرار تحديد العملاء المتأثرين.\n26 ديسمبر 21:48 UTC: توضيح نطاق التوقف الإقليمي دون توسع جديد.\nتوثيق التقرير: 2026-12-27T13:58:26.471Z\n\n🎯 *الجمهور المعني:* المؤسسات المستخدمة لنظام Blackboard LMS، بما فيها مؤسسات دول مجلس التعاون\n\n📝 *الملخص*\nأفاد تحديث Blackboard في 26 ديسمبر الساعة 21:24 UTC بأن استعادة الخدمة بأمان ستتطلب 24 ساعة إضافية على الأقل، أي أن 27 ديسمبر الساعة 21:24 UTC هو أقرب تقدير وليس موعدًا مضمونًا للاستعادة. لا يزال نظام إدارة التعلم متوقفًا. وترجح الشركة أن العملاء المتأثرين مباشرة بالحادث الأمني يمثلون مجموعة محدودة من عملاء النظام، مع استمرار تحديدهم. وفي الساعة 21:48 UTC أوضحت أن مكونات الخدمة السحابية الإقليمية، بما فيها السعودية وأوروبا والأمريكتان وأفريقيا وآسيا والمحيط الهادئ، كانت متوقفة منذ البداية، وليس نتيجة توسع جديد. لم تتأكد سرقة بيانات أو طريقة الهجوم.\n\n✅ *الإجراء المطلوب*\nعلى المؤسسات مواصلة ترتيبات التعلم البديلة ومتابعة صفحة الحادث الرسمية والإشعارات المباشرة والتحقق من استعادة الخدمة قبل استئناف العمل المعتاد. لا يُعد أقرب موعد تقديري ضمانًا للاستعادة.\n\n🔗 *المصادر*\nhttps://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq\nhttps://status.blackboard.com/",
+                "website": "العنوان: Blackboard تتوقع استمرار توقف نظام إدارة التعلم 24 ساعة إضافية على الأقل وتوضح النطاق الإقليمي\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث حادث سيبراني\nTLP: CLEAR\n\nنظرة عامة: أفاد تحديث Blackboard في 26 ديسمبر الساعة 21:24 UTC بأن استعادة الخدمة بأمان ستتطلب 24 ساعة إضافية على الأقل، أي أن 27 ديسمبر الساعة 21:24 UTC هو أقرب تقدير وليس موعدًا مضمونًا للاستعادة. لا يزال نظام إدارة التعلم متوقفًا. وترجح الشركة أن العملاء المتأثرين مباشرة بالحادث الأمني يمثلون مجموعة محدودة من عملاء النظام، مع استمرار تحديدهم. وفي الساعة 21:48 UTC أوضحت أن مكونات الخدمة السحابية الإقليمية، بما فيها السعودية وأوروبا والأمريكتان وأفريقيا وآسيا والمحيط الهادئ، كانت متوقفة منذ البداية، وليس نتيجة توسع جديد. لم تتأكد سرقة بيانات أو طريقة الهجوم.\n\nالتقنيات المتأثرة: Blackboard LMS\n\nالتسلسل الزمني:\n26 ديسمبر 09:47 UTC: توقف الخدمة العالمية احترازياً.\n26 ديسمبر 21:24 UTC: تقدير 24 ساعة إضافية على الأقل للاستعادة الآمنة واستمرار تحديد العملاء المتأثرين.\n26 ديسمبر 21:48 UTC: توضيح نطاق التوقف الإقليمي دون توسع جديد.\nتوثيق التقرير: 2026-12-27T13:58:26.471Z\n\nالقطاعات المتأثرة: قطاع التعليم\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المؤسسات مواصلة ترتيبات التعلم البديلة ومتابعة صفحة الحادث الرسمية والإشعارات المباشرة والتحقق من استعادة الخدمة قبل استئناف العمل المعتاد. لا يُعد أقرب موعد تقديري ضمانًا للاستعادة.\n\nالمراجع:\nhttps://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq\nhttps://status.blackboard.com/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://blackboardinc.statuspage.io/incidents/c35ypdd8l8zq",
+              "https://status.blackboard.com/"
+            ],
+            "checked_at": "2026-12-27T13:58:26.471Z",
             "reason": "No deliberate sector targeting established."
           },
           "impacted_sectors": [
