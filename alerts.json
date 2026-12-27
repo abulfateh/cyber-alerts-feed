@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-27T14:57:34.767Z",
+    "last_included_at": "2026-12-27T16:57:33.849Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,101 @@
     }
   },
   "counts": {
-    "records": 2162,
+    "records": 2163,
     "vulnerability": 553,
-    "news": 1609,
-    "updates": 2161
+    "news": 1610,
+    "updates": 2162
   },
   "items": [
+    {
+      "id": "news-live-toss-external-security-provider-data-breach-2026-12-27",
+      "type": "news",
+      "title": "Toss confirms employee data breach following compromise of external security provider",
+      "product": "Toss corporate workplace systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-27T16:57:33.849Z",
+      "updated_at": "2026-12-27T16:57:33.849Z",
+      "display_identity": {
+        "product": "Toss corporate workplace systems",
+        "affected_organizations": [
+          {
+            "name": "Toss (Viva Republica)",
+            "domain": "toss.im"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-toss-external-security-provider-data-breach-2026-12-27",
+          "title": "Toss confirms employee data breach following compromise of external security provider",
+          "type": "Cyber News – Supply Chain Incident",
+          "product": "Toss corporate workplace systems",
+          "severity": "Not rated",
+          "reported_at": "2026-12-27T16:57:33.849Z",
+          "source_date": "2026-12-27",
+          "cves": [],
+          "sources": [
+            "https://toss.im/notices/26426",
+            "https://www.etnews.com/20261227000138",
+            "https://www.hankyung.com/article/202612273869i"
+          ],
+          "summary": "South Korean fintech platform Toss confirmed on 27 December that a compromise at its external security provider exposed an access key used to access internal workplace tools on 24 December. Data belonging to affiliate and partner employees was exposed, including names, company names, work email addresses, profile photos and internal or account identifiers. Korean media identified the provider as Nightfall and reported 4,507 affected employees; the official public notice does not specify the provider's name or total count. Toss revoked the key, disconnected the security integration, blocked suspected attacker addresses and notified Korean authorities. The company reported no indications that its consumer app or financial service systems were compromised; other customer impact and the provider's full incident scope remain unverified.",
+          "recommended_action": "Affected staff should follow Toss's official notice and verify suspicious communications independently; do not disclose passwords or verification codes. Organizations using external security integrations should verify the scope and status of their access credentials with the provider, review integration audit logs for anomalous activity, revoke or rotate exposed credentials where indicated, and restrict privileges to business need.",
+          "relevant_audience": "Financial services, security integration owners, incident response teams and affected Toss affiliate or partner staff",
+          "display_identity": {
+            "product": "Toss corporate workplace systems",
+            "affected_organizations": [
+              {
+                "name": "Toss (Viva Republica)",
+                "domain": "toss.im"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Toss corporate workplace systems"
+          ],
+          "timeline": [
+            "24 Dec 2026: unauthorized access to workplace tools; Toss learned of the external provider incident and began containment.",
+            "27 Dec 2026: Toss published its employee data breach notice.",
+            "Report recorded: 2026-12-27T16:57:33.849Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supply Chain Incident\n\n*Product:* Toss corporate workplace systems\n*Affected organization:* Toss (Viva Republica)\n*Severity:* Not rated\n\n📅 *Timeline*\n24 Dec 2026: unauthorized access to workplace tools; Toss learned of the external provider incident and began containment.\n27 Dec 2026: Toss published its employee data breach notice.\nReport recorded: 2026-12-27T16:57:33.849Z\n\n🎯 *Relevant audience:* Financial services, security integration owners, incident response teams and affected Toss affiliate or partner staff\n\n📝 *Summary*\nSouth Korean fintech platform Toss confirmed on 27 December that a compromise at its external security provider exposed an access key used to access internal workplace tools on 24 December. Data belonging to affiliate and partner employees was exposed, including names, company names, work email addresses, profile photos and internal or account identifiers. Korean media identified the provider as Nightfall and reported 4,507 affected employees; the official public notice does not specify the provider's name or total count. Toss revoked the key, disconnected the security integration, blocked suspected attacker addresses and notified Korean authorities. The company reported no indications that its consumer app or financial service systems were compromised; other customer impact and the provider's full incident scope remain unverified.\n\n✅ *Required action*\nAffected staff should follow Toss's official notice and verify suspicious communications independently; do not disclose passwords or verification codes. Organizations using external security integrations should verify the scope and status of their access credentials with the provider, review integration audit logs for anomalous activity, revoke or rotate exposed credentials where indicated, and restrict privileges to business need.\n\n🔗 *Sources*\nhttps://toss.im/notices/26426\nhttps://www.etnews.com/20261227000138\nhttps://www.hankyung.com/article/202612273869i",
+            "website": "Title: Toss confirms employee data breach following compromise of external security provider\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply Chain Incident\nTLP: CLEAR\n\nOverview: South Korean fintech platform Toss confirmed on 27 December that a compromise at its external security provider exposed an access key used to access internal workplace tools on 24 December. Data belonging to affiliate and partner employees was exposed, including names, company names, work email addresses, profile photos and internal or account identifiers. Korean media identified the provider as Nightfall and reported 4,507 affected employees; the official public notice does not specify the provider's name or total count. Toss revoked the key, disconnected the security integration, blocked suspected attacker addresses and notified Korean authorities. The company reported no indications that its consumer app or financial service systems were compromised; other customer impact and the provider's full incident scope remain unverified.\n\nAffected Technologies: Toss corporate workplace systems\n\nTimeline:\n24 Dec 2026: unauthorized access to workplace tools; Toss learned of the external provider incident and began containment.\n27 Dec 2026: Toss published its employee data breach notice.\nReport recorded: 2026-12-27T16:57:33.849Z\n\nImpacted Sectors: Financial Services\n\nMitigation and Immediate Actions:\nAffected staff should follow Toss's official notice and verify suspicious communications independently; do not disclose passwords or verification codes. Organizations using external security integrations should verify the scope and status of their access credentials with the provider, review integration audit logs for anomalous activity, revoke or rotate exposed credentials where indicated, and restrict privileges to business need.\n\nReferences:\nhttps://toss.im/notices/26426\nhttps://www.etnews.com/20261227000138\nhttps://www.hankyung.com/article/202612273869i"
+          },
+          "translations": {
+            "ar": {
+              "title": "Toss تؤكد تسريب بيانات موظفين إثر اختراق مزود أمني خارجي",
+              "type": "خبر سيبراني – حادث سلسلة توريد",
+              "product": "أنظمة العمل الداخلية لدى Toss",
+              "summary": "أكدت منصة التقنية المالية الكورية الجنوبية Toss في 27 ديسمبر أن اختراق مزودها الأمني الخارجي أدى إلى كشف مفتاح وصول استُخدم للدخول إلى أدوات العمل الداخلية في 24 ديسمبر. تعرّضت بيانات موظفي الشركات التابعة والشركاء للكشف، ومنها الأسماء وأسماء الشركات وعناوين البريد الإلكتروني الوظيفي والصور التعريفية والمعرفات الداخلية أو معرفات الحسابات. ذكرت وسائل إعلام كورية أن المزود هو Nightfall وأن عدد المتأثرين 4,507 موظفين؛ ولم يحدد الإشعار الرسمي العام اسم المزود أو العدد الإجمالي. ألغت Toss المفتاح وفصلت التكامل الأمني وحجبت العناوين المشتبه بها وأبلغت السلطات الكورية. وأفادت بعدم وجود مؤشرات على اختراق تطبيق المستهلكين أو أنظمة الخدمات المالية؛ ولم يتأكد أثر آخر على العملاء أو النطاق الكامل لحادث المزود.",
+              "recommended_action": "على الموظفين المتأثرين متابعة إشعار Toss الرسمي والتحقق من الرسائل المشبوهة عبر قنوات مستقلة، وعدم مشاركة كلمات المرور أو رموز التحقق. وعلى الجهات التي تستخدم تكاملات أمنية خارجية التحقق من نطاق وصلاحية مفاتيح الوصول مع المزود ومراجعة سجلات التدقيق لرصد النشاط غير المعتاد، وإلغاء أو تدوير المفاتيح المكشوفة عند الحاجة، وقصر الصلاحيات على متطلبات العمل.",
+              "relevant_audience": "القطاع المالي ومسؤولو التكاملات الأمنية وفرق الاستجابة للحوادث والموظفون المتأثرون لدى Toss والشركاء",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حادث سلسلة توريد\n\n*المنتج:* أنظمة العمل الداخلية لدى Toss\n*الجهة المتأثرة:* Toss (Viva Republica)\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24 ديسمبر 2026: وصول غير مصرح به إلى أدوات العمل؛ علمت Toss بحادث المزود وبدأت الاحتواء.\n27 ديسمبر 2026: نشرت Toss إشعار تسريب بيانات الموظفين.\nتوثيق التقرير: 2026-12-27T16:57:33.849Z\n\n🎯 *الجمهور المعني:* القطاع المالي ومسؤولو التكاملات الأمنية وفرق الاستجابة للحوادث والموظفون المتأثرون لدى Toss والشركاء\n\n📝 *الملخص*\nأكدت منصة التقنية المالية الكورية الجنوبية Toss في 27 ديسمبر أن اختراق مزودها الأمني الخارجي أدى إلى كشف مفتاح وصول استُخدم للدخول إلى أدوات العمل الداخلية في 24 ديسمبر. تعرّضت بيانات موظفي الشركات التابعة والشركاء للكشف، ومنها الأسماء وأسماء الشركات وعناوين البريد الإلكتروني الوظيفي والصور التعريفية والمعرفات الداخلية أو معرفات الحسابات. ذكرت وسائل إعلام كورية أن المزود هو Nightfall وأن عدد المتأثرين 4,507 موظفين؛ ولم يحدد الإشعار الرسمي العام اسم المزود أو العدد الإجمالي. ألغت Toss المفتاح وفصلت التكامل الأمني وحجبت العناوين المشتبه بها وأبلغت السلطات الكورية. وأفادت بعدم وجود مؤشرات على اختراق تطبيق المستهلكين أو أنظمة الخدمات المالية؛ ولم يتأكد أثر آخر على العملاء أو النطاق الكامل لحادث المزود.\n\n✅ *الإجراء المطلوب*\nعلى الموظفين المتأثرين متابعة إشعار Toss الرسمي والتحقق من الرسائل المشبوهة عبر قنوات مستقلة، وعدم مشاركة كلمات المرور أو رموز التحقق. وعلى الجهات التي تستخدم تكاملات أمنية خارجية التحقق من نطاق وصلاحية مفاتيح الوصول مع المزود ومراجعة سجلات التدقيق لرصد النشاط غير المعتاد، وإلغاء أو تدوير المفاتيح المكشوفة عند الحاجة، وقصر الصلاحيات على متطلبات العمل.\n\n🔗 *المصادر*\nhttps://toss.im/notices/26426\nhttps://www.etnews.com/20261227000138\nhttps://www.hankyung.com/article/202612273869i",
+                "website": "العنوان: Toss تؤكد تسريب بيانات موظفين إثر اختراق مزود أمني خارجي\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سلسلة توريد\nTLP: CLEAR\n\nنظرة عامة: أكدت منصة التقنية المالية الكورية الجنوبية Toss في 27 ديسمبر أن اختراق مزودها الأمني الخارجي أدى إلى كشف مفتاح وصول استُخدم للدخول إلى أدوات العمل الداخلية في 24 ديسمبر. تعرّضت بيانات موظفي الشركات التابعة والشركاء للكشف، ومنها الأسماء وأسماء الشركات وعناوين البريد الإلكتروني الوظيفي والصور التعريفية والمعرفات الداخلية أو معرفات الحسابات. ذكرت وسائل إعلام كورية أن المزود هو Nightfall وأن عدد المتأثرين 4,507 موظفين؛ ولم يحدد الإشعار الرسمي العام اسم المزود أو العدد الإجمالي. ألغت Toss المفتاح وفصلت التكامل الأمني وحجبت العناوين المشتبه بها وأبلغت السلطات الكورية. وأفادت بعدم وجود مؤشرات على اختراق تطبيق المستهلكين أو أنظمة الخدمات المالية؛ ولم يتأكد أثر آخر على العملاء أو النطاق الكامل لحادث المزود.\n\nالتقنيات المتأثرة: أنظمة العمل الداخلية لدى Toss\n\nالتسلسل الزمني:\n24 ديسمبر 2026: وصول غير مصرح به إلى أدوات العمل؛ علمت Toss بحادث المزود وبدأت الاحتواء.\n27 ديسمبر 2026: نشرت Toss إشعار تسريب بيانات الموظفين.\nتوثيق التقرير: 2026-12-27T16:57:33.849Z\n\nالقطاعات المتأثرة: القطاع المالي\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الموظفين المتأثرين متابعة إشعار Toss الرسمي والتحقق من الرسائل المشبوهة عبر قنوات مستقلة، وعدم مشاركة كلمات المرور أو رموز التحقق. وعلى الجهات التي تستخدم تكاملات أمنية خارجية التحقق من نطاق وصلاحية مفاتيح الوصول مع المزود ومراجعة سجلات التدقيق لرصد النشاط غير المعتاد، وإلغاء أو تدوير المفاتيح المكشوفة عند الحاجة، وقصر الصلاحيات على متطلبات العمل.\n\nالمراجع:\nhttps://toss.im/notices/26426\nhttps://www.etnews.com/20261227000138\nhttps://www.hankyung.com/article/202612273869i"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://toss.im/notices/26426",
+              "https://www.etnews.com/20261227000138",
+              "https://www.hankyung.com/article/202612273869i"
+            ],
+            "checked_at": "2026-12-27T16:57:33.849Z",
+            "reason": "Confirmed supply-chain incident; deliberate financial sector targeting is not established."
+          },
+          "impacted_sectors": [
+            "Financial Services"
+          ],
+          "delayed_alert": false
+        }
+      ]
+    },
     {
       "id": "news-live-vodafone-uk-customer-data-2026-12-27",
       "type": "news",
