@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-28T08:58:37.563Z",
+    "last_included_at": "2026-12-28T09:58:51.374Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,223 @@
     }
   },
   "counts": {
-    "records": 2190,
-    "vulnerability": 559,
+    "records": 2191,
+    "vulnerability": 560,
     "news": 1631,
-    "updates": 2197
+    "updates": 2198
   },
   "items": [
+    {
+      "id": "vuln-live-pexip-infinity-2026-12-28",
+      "type": "vulnerability",
+      "title": "Pexip Infinity critical remote code execution and conferencing vulnerabilities",
+      "product": "Pexip Infinity",
+      "cves": [
+        "CVE-2026-138599",
+        "CVE-2026-156884",
+        "CVE-2026-138585",
+        "CVE-2026-138584",
+        "CVE-2026-145753"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-28T09:58:51.374Z",
+      "updated_at": "2026-12-28T09:58:51.374Z",
+      "display_identity": {
+        "product": "Pexip Infinity",
+        "affected_organizations": [],
+        "company": {
+          "name": "Pexip",
+          "domain": "pexip.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-pexip-infinity-critical-advisory-2026-12-28",
+          "type": "Vulnerability Alert",
+          "title": "Pexip Infinity critical remote code execution and conferencing vulnerabilities",
+          "product": "Pexip Infinity",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-138599",
+            "CVE-2026-156884",
+            "CVE-2026-138585",
+            "CVE-2026-138584",
+            "CVE-2026-145753"
+          ],
+          "reported_at": "2026-12-28T09:58:51.374Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://docs.pexip.com/admin/security_bulletins.htm",
+            "https://www.cve.org/CVERecord?id=CVE-2026-138599",
+            "https://www.cve.org/CVERecord?id=CVE-2026-145753",
+            "https://docs.pexip.com/files/v37/Pexip_Infinity_Administrator_Guide_v37.a.pdf#page=55"
+          ],
+          "summary": "Pexip's November and December 2026 security bulletins identify three Critical remote unauthenticated input-validation vulnerabilities in Infinity Conferencing Nodes: CVE-2026-138599 (9.8, remote code execution), CVE-2026-156884 (9.8) and CVE-2026-138585 (9.0), the latter two causing denial of service and potentially code execution. Pexip also lists CVE-2026-138584 (8.6, signaling denial of service) and CVE-2026-145753 (8.3, malicious meeting participant code execution in another participant's browser when using legacy Webapp2 with chat enabled). MITRE published the records for CVE-2026-138599 and CVE-2026-145753 on 28 December; separate CNA records for the other three were not retrieved, but the vendor bulletin identifies them. No active exploitation or verified working public exploit was established. Pexip's deployment guide supports internet-reachable conferencing nodes; internal-only deployments also need remediation.",
+          "recommended_action": "Inventory all Pexip Infinity releases and prioritize Internet-reachable Conferencing Nodes. Upgrade to 42.2, or the vendor-supported 41.3 branch for the three critical vulnerabilities; the 42.2 release also addresses the listed signaling failure and legacy Webapp2 vulnerability. Verify upgrade paths and deployed versions with Pexip support, including any remaining 41.x-specific gaps. Pexip lists no mitigation for the two December Critical flaws; restrict unnecessary external access while coordinating the upgrade. Disable legacy Webapp2 chat or migrate to Webapp3 if the chat fix cannot yet be applied. Review unexpected conferencing service aborts and unusual activity; verify service health after the upgrade.",
+          "relevant_audience": "Pexip Infinity administrators and enterprise video-conferencing service owners",
+          "display_identity": {
+            "product": "Pexip Infinity",
+            "affected_organizations": [],
+            "company": {
+              "name": "Pexip",
+              "domain": "pexip.com"
+            }
+          },
+          "affected_technologies": [
+            "CVE-2026-138599: before 41.2 and 42.0; fixed in 41.2/42.1",
+            "CVE-2026-156884 and CVE-2026-138585: before 41.3 and 42.0–42.1; fixed in 41.3/42.2",
+            "CVE-2026-138584: before 42.2; fixed in 42.2",
+            "CVE-2026-145753: before 42.1, legacy Webapp2 with chat; fixed in 42.1"
+          ],
+          "timeline": [
+            "November–December 2026: vendor bulletins list affected and fixed releases (exact initial publication days not established).",
+            "28 Dec 02:00–02:02 UTC: MITRE publishes CVE-2026-145753 and CVE-2026-138599.",
+            "Report recorded: 2026-12-28T09:58:51.374Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nVendor bulletins listed earlier fixes in November/December; exact initial publication dates and reason for earlier omission are unknown. Two CNA records were newly published on 28 December.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Pexip Infinity\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-138599, CVE-2026-156884, CVE-2026-138585, CVE-2026-138584, CVE-2026-145753\n*Affected versions:* CVE-2026-138599: before 41.2 and 42.0; fixed in 41.2/42.1; CVE-2026-156884 and CVE-2026-138585: before 41.3 and 42.0–42.1; fixed in 41.3/42.2; CVE-2026-138584: before 42.2; fixed in 42.2; CVE-2026-145753: before 42.1, legacy Webapp2 with chat; fixed in 42.1\n\n📅 *Timeline*\nNovember–December 2026: vendor bulletins list affected and fixed releases (exact initial publication days not established).\n28 Dec 02:00–02:02 UTC: MITRE publishes CVE-2026-145753 and CVE-2026-138599.\nReport recorded: 2026-12-28T09:58:51.374Z\n\n🎯 *Relevant audience:* Pexip Infinity administrators and enterprise video-conferencing service owners\n\n📝 *Summary*\nPexip's November and December 2026 security bulletins identify three Critical remote unauthenticated input-validation vulnerabilities in Infinity Conferencing Nodes: CVE-2026-138599 (9.8, remote code execution), CVE-2026-156884 (9.8) and CVE-2026-138585 (9.0), the latter two causing denial of service and potentially code execution. Pexip also lists CVE-2026-138584 (8.6, signaling denial of service) and CVE-2026-145753 (8.3, malicious meeting participant code execution in another participant's browser when using legacy Webapp2 with chat enabled). MITRE published the records for CVE-2026-138599 and CVE-2026-145753 on 28 December; separate CNA records for the other three were not retrieved, but the vendor bulletin identifies them. No active exploitation or verified working public exploit was established. Pexip's deployment guide supports internet-reachable conferencing nodes; internal-only deployments also need remediation.\n\n✅ *Required action*\nInventory all Pexip Infinity releases and prioritize Internet-reachable Conferencing Nodes. Upgrade to 42.2, or the vendor-supported 41.3 branch for the three critical vulnerabilities; the 42.2 release also addresses the listed signaling failure and legacy Webapp2 vulnerability. Verify upgrade paths and deployed versions with Pexip support, including any remaining 41.x-specific gaps. Pexip lists no mitigation for the two December Critical flaws; restrict unnecessary external access while coordinating the upgrade. Disable legacy Webapp2 chat or migrate to Webapp3 if the chat fix cannot yet be applied. Review unexpected conferencing service aborts and unusual activity; verify service health after the upgrade.\n\n🔗 *Sources*\nhttps://docs.pexip.com/admin/security_bulletins.htm\nhttps://www.cve.org/CVERecord?id=CVE-2026-138599\nhttps://www.cve.org/CVERecord?id=CVE-2026-145753\nhttps://docs.pexip.com/files/v37/Pexip_Infinity_Administrator_Guide_v37.a.pdf#page=55",
+            "website": "Title: Pexip Infinity critical remote code execution and conferencing vulnerabilities\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-138599, CVE-2026-156884, CVE-2026-138585, CVE-2026-138584, CVE-2026-145753\n\nOverview: Pexip's November and December 2026 security bulletins identify three Critical remote unauthenticated input-validation vulnerabilities in Infinity Conferencing Nodes: CVE-2026-138599 (9.8, remote code execution), CVE-2026-156884 (9.8) and CVE-2026-138585 (9.0), the latter two causing denial of service and potentially code execution. Pexip also lists CVE-2026-138584 (8.6, signaling denial of service) and CVE-2026-145753 (8.3, malicious meeting participant code execution in another participant's browser when using legacy Webapp2 with chat enabled). MITRE published the records for CVE-2026-138599 and CVE-2026-145753 on 28 December; separate CNA records for the other three were not retrieved, but the vendor bulletin identifies them. No active exploitation or verified working public exploit was established. Pexip's deployment guide supports internet-reachable conferencing nodes; internal-only deployments also need remediation.\n\nAffected Technologies: CVE-2026-138599: before 41.2 and 42.0; fixed in 41.2/42.1; CVE-2026-156884 and CVE-2026-138585: before 41.3 and 42.0–42.1; fixed in 41.3/42.2; CVE-2026-138584: before 42.2; fixed in 42.2; CVE-2026-145753: before 42.1, legacy Webapp2 with chat; fixed in 42.1\n\nTimeline:\nNovember–December 2026: vendor bulletins list affected and fixed releases (exact initial publication days not established).\n28 Dec 02:00–02:02 UTC: MITRE publishes CVE-2026-145753 and CVE-2026-138599.\nReport recorded: 2026-12-28T09:58:51.374Z\n\nMitigation and Immediate Actions:\nInventory all Pexip Infinity releases and prioritize Internet-reachable Conferencing Nodes. Upgrade to 42.2, or the vendor-supported 41.3 branch for the three critical vulnerabilities; the 42.2 release also addresses the listed signaling failure and legacy Webapp2 vulnerability. Verify upgrade paths and deployed versions with Pexip support, including any remaining 41.x-specific gaps. Pexip lists no mitigation for the two December Critical flaws; restrict unnecessary external access while coordinating the upgrade. Disable legacy Webapp2 chat or migrate to Webapp3 if the chat fix cannot yet be applied. Review unexpected conferencing service aborts and unusual activity; verify service health after the upgrade.\n\nReferences:\nhttps://docs.pexip.com/admin/security_bulletins.htm\nhttps://www.cve.org/CVERecord?id=CVE-2026-138599\nhttps://www.cve.org/CVERecord?id=CVE-2026-145753\nhttps://docs.pexip.com/files/v37/Pexip_Infinity_Administrator_Guide_v37.a.pdf#page=55",
+            "translations": {
+              "ar": {
+                "title": "ثغرات حرجة لتنفيذ التعليمات البرمجية عن بُعد في Pexip Infinity",
+                "type": "تنبيه ثغرة أمنية",
+                "product": "Pexip Infinity",
+                "summary": "تحدد نشرات Pexip الأمنية لشهري نوفمبر وديسمبر 2026 ثلاث ثغرات حرجة في التحقق من المدخلات في عقد المؤتمرات في Infinity دون مصادقة: CVE-2026-138599 (9.8، تنفيذ تعليمات برمجية عن بُعد)، وCVE-2026-156884 (9.8) وCVE-2026-138585 (9.0) اللتان قد تتسببان بحجب الخدمة وإمكانية تنفيذ تعليمات برمجية. كما تذكر Pexip الثغرتين CVE-2026-138584 (8.6، حجب خدمة الإشارات) وCVE-2026-145753 (8.3، تنفيذ تعليمات برمجية في متصفح مشارك آخر عند استخدام Webapp2 القديم مع تفعيل المحادثة). نشرت MITRE سجلَّي CVE-2026-138599 وCVE-2026-145753 في 28 ديسمبر؛ لم تُسترجع سجلات CNA الثلاثة الأخرى ولكن نشرة المزود تحددها. لم يتأكد استغلال فعلي أو استغلال علني عملي. تدعم وثائق المنتج عقد مؤتمرات متاحة عبر الإنترنت؛ وتحتاج الأنظمة الداخلية أيضاً إلى المعالجة.",
+                "recommended_action": "احصر إصدارات Pexip Infinity وأعط الأولوية لعقد المؤتمرات المتاحة عبر الإنترنت. رقِّ إلى 42.2 أو الفرع المدعوم 41.3 لمعالجة الثغرات الحرجة الثلاث؛ ويعالج 42.2 أيضاً ثغرتي الإشارات وWebapp2 المذكورتين. تحقق من مسار الترقية والإصدارات مع دعم Pexip وأي ثغرات متبقية في فرع 41.x. لا يذكر المزود إجراء تخفيف للثغرتين الحرجتين في ديسمبر؛ اقصر الوصول الخارجي غير الضروري حتى الترقية. عطّل محادثات Webapp2 القديم أو انتقل إلى Webapp3 إذا تعذر تطبيق إصلاح المحادثة. راجع حالات توقف خدمة المؤتمرات والنشاط غير المعتاد وتحقق من سلامة الخدمة بعد الترقية.",
+                "relevant_audience": "مسؤولو Pexip Infinity وخدمات المؤتمرات المرئية المؤسسية",
+                "formats": {
+                  "chat": "*تنبيه متأخر*\nذكرت نشرات المزود إصلاحات سابقة في نوفمبر وديسمبر؛ تاريخ النشر الأول وسبب عدم الرصد سابقاً غير مؤكدين. نُشر سجلّا CNA في 28 ديسمبر.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Pexip Infinity\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-138599, CVE-2026-156884, CVE-2026-138585, CVE-2026-138584, CVE-2026-145753\n*الإصدارات المتأثرة:* CVE-2026-138599: before 41.2 and 42.0; fixed in 41.2/42.1; CVE-2026-156884 and CVE-2026-138585: before 41.3 and 42.0–42.1; fixed in 41.3/42.2; CVE-2026-138584: before 42.2; fixed in 42.2; CVE-2026-145753: before 42.1, legacy Webapp2 with chat; fixed in 42.1\n\n📅 *التسلسل الزمني*\nنوفمبر–ديسمبر 2026: نشرات المزود تحدد الإصدارات المتأثرة والمصححة؛ تاريخ النشر الأول المحدد غير مؤكد.\n28 ديسمبر، 02:00–02:02 UTC: نشرت MITRE سجلَّي CVE-2026-145753 وCVE-2026-138599.\nتوثيق التقرير: 2026-12-28T09:58:51.374Z\n\n🎯 *الجمهور المعني:* مسؤولو Pexip Infinity وخدمات المؤتمرات المرئية المؤسسية\n\n📝 *الملخص*\nتحدد نشرات Pexip الأمنية لشهري نوفمبر وديسمبر 2026 ثلاث ثغرات حرجة في التحقق من المدخلات في عقد المؤتمرات في Infinity دون مصادقة: CVE-2026-138599 (9.8، تنفيذ تعليمات برمجية عن بُعد)، وCVE-2026-156884 (9.8) وCVE-2026-138585 (9.0) اللتان قد تتسببان بحجب الخدمة وإمكانية تنفيذ تعليمات برمجية. كما تذكر Pexip الثغرتين CVE-2026-138584 (8.6، حجب خدمة الإشارات) وCVE-2026-145753 (8.3، تنفيذ تعليمات برمجية في متصفح مشارك آخر عند استخدام Webapp2 القديم مع تفعيل المحادثة). نشرت MITRE سجلَّي CVE-2026-138599 وCVE-2026-145753 في 28 ديسمبر؛ لم تُسترجع سجلات CNA الثلاثة الأخرى ولكن نشرة المزود تحددها. لم يتأكد استغلال فعلي أو استغلال علني عملي. تدعم وثائق المنتج عقد مؤتمرات متاحة عبر الإنترنت؛ وتحتاج الأنظمة الداخلية أيضاً إلى المعالجة.\n\n✅ *الإجراء المطلوب*\nاحصر إصدارات Pexip Infinity وأعط الأولوية لعقد المؤتمرات المتاحة عبر الإنترنت. رقِّ إلى 42.2 أو الفرع المدعوم 41.3 لمعالجة الثغرات الحرجة الثلاث؛ ويعالج 42.2 أيضاً ثغرتي الإشارات وWebapp2 المذكورتين. تحقق من مسار الترقية والإصدارات مع دعم Pexip وأي ثغرات متبقية في فرع 41.x. لا يذكر المزود إجراء تخفيف للثغرتين الحرجتين في ديسمبر؛ اقصر الوصول الخارجي غير الضروري حتى الترقية. عطّل محادثات Webapp2 القديم أو انتقل إلى Webapp3 إذا تعذر تطبيق إصلاح المحادثة. راجع حالات توقف خدمة المؤتمرات والنشاط غير المعتاد وتحقق من سلامة الخدمة بعد الترقية.\n\n🔗 *المصادر*\nhttps://docs.pexip.com/admin/security_bulletins.htm\nhttps://www.cve.org/CVERecord?id=CVE-2026-138599\nhttps://www.cve.org/CVERecord?id=CVE-2026-145753\nhttps://docs.pexip.com/files/v37/Pexip_Infinity_Administrator_Guide_v37.a.pdf#page=55",
+                  "website": "العنوان: ثغرات حرجة لتنفيذ التعليمات البرمجية عن بُعد في Pexip Infinity\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-138599, CVE-2026-156884, CVE-2026-138585, CVE-2026-138584, CVE-2026-145753\n\nنظرة عامة: تحدد نشرات Pexip الأمنية لشهري نوفمبر وديسمبر 2026 ثلاث ثغرات حرجة في التحقق من المدخلات في عقد المؤتمرات في Infinity دون مصادقة: CVE-2026-138599 (9.8، تنفيذ تعليمات برمجية عن بُعد)، وCVE-2026-156884 (9.8) وCVE-2026-138585 (9.0) اللتان قد تتسببان بحجب الخدمة وإمكانية تنفيذ تعليمات برمجية. كما تذكر Pexip الثغرتين CVE-2026-138584 (8.6، حجب خدمة الإشارات) وCVE-2026-145753 (8.3، تنفيذ تعليمات برمجية في متصفح مشارك آخر عند استخدام Webapp2 القديم مع تفعيل المحادثة). نشرت MITRE سجلَّي CVE-2026-138599 وCVE-2026-145753 في 28 ديسمبر؛ لم تُسترجع سجلات CNA الثلاثة الأخرى ولكن نشرة المزود تحددها. لم يتأكد استغلال فعلي أو استغلال علني عملي. تدعم وثائق المنتج عقد مؤتمرات متاحة عبر الإنترنت؛ وتحتاج الأنظمة الداخلية أيضاً إلى المعالجة.\n\nالتقنيات المتأثرة: CVE-2026-138599: before 41.2 and 42.0; fixed in 41.2/42.1; CVE-2026-156884 and CVE-2026-138585: before 41.3 and 42.0–42.1; fixed in 41.3/42.2; CVE-2026-138584: before 42.2; fixed in 42.2; CVE-2026-145753: before 42.1, legacy Webapp2 with chat; fixed in 42.1\n\nالتسلسل الزمني:\nنوفمبر–ديسمبر 2026: نشرات المزود تحدد الإصدارات المتأثرة والمصححة؛ تاريخ النشر الأول المحدد غير مؤكد.\n28 ديسمبر، 02:00–02:02 UTC: نشرت MITRE سجلَّي CVE-2026-145753 وCVE-2026-138599.\nتوثيق التقرير: 2026-12-28T09:58:51.374Z\n\nإجراءات التخفيف والإجراءات الفورية:\nاحصر إصدارات Pexip Infinity وأعط الأولوية لعقد المؤتمرات المتاحة عبر الإنترنت. رقِّ إلى 42.2 أو الفرع المدعوم 41.3 لمعالجة الثغرات الحرجة الثلاث؛ ويعالج 42.2 أيضاً ثغرتي الإشارات وWebapp2 المذكورتين. تحقق من مسار الترقية والإصدارات مع دعم Pexip وأي ثغرات متبقية في فرع 41.x. لا يذكر المزود إجراء تخفيف للثغرتين الحرجتين في ديسمبر؛ اقصر الوصول الخارجي غير الضروري حتى الترقية. عطّل محادثات Webapp2 القديم أو انتقل إلى Webapp3 إذا تعذر تطبيق إصلاح المحادثة. راجع حالات توقف خدمة المؤتمرات والنشاط غير المعتاد وتحقق من سلامة الخدمة بعد الترقية.\n\nالمراجع:\nhttps://docs.pexip.com/admin/security_bulletins.htm\nhttps://www.cve.org/CVERecord?id=CVE-2026-138599\nhttps://www.cve.org/CVERecord?id=CVE-2026-145753\nhttps://docs.pexip.com/files/v37/Pexip_Infinity_Administrator_Guide_v37.a.pdf#page=55"
+                }
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://docs.pexip.com/admin/security_bulletins.htm",
+              "https://www.cve.org/CVERecord?id=CVE-2026-138599",
+              "https://www.cve.org/CVERecord?id=CVE-2026-145753",
+              "https://docs.pexip.com/files/v37/Pexip_Infinity_Administrator_Guide_v37.a.pdf#page=55"
+            ],
+            "checked_at": "2026-12-28T09:58:51.374Z",
+            "reason": "Vendor technical advisory; no targeting evidence."
+          },
+          "delayed_alert": true,
+          "cvss": 9.8,
+          "assessment": {
+            "vendor": "Pexip",
+            "product": "Pexip Infinity",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://docs.pexip.com/admin/security_bulletins.htm",
+                "https://www.cve.org/CVERecord?id=CVE-2026-138599",
+                "https://www.cve.org/CVERecord?id=CVE-2026-145753",
+                "https://docs.pexip.com/files/v37/Pexip_Infinity_Administrator_Guide_v37.a.pdf#page=55"
+              ],
+              "reviewed_at": "2026-12-28T09:58:51.374Z",
+              "notes": "Vendor bulletin confirms three Critical CVEs and two High issues; MITRE records for two retrieved. No established live exploitation."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://docs.pexip.com/files/v37/Pexip_Infinity_Administrator_Guide_v37.a.pdf#page=55",
+                "https://docs.pexip.com/admin/security_bulletins.htm"
+              ],
+              "reviewed_at": "2026-12-28T09:58:51.374Z",
+              "notes": "Vendor documents public DMZ conferencing nodes with direct external endpoints. Public reachability depends on deployment, exact input path unspecified."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-138599",
+                "product": "Pexip Infinity",
+                "affected_versions": "CVE-2026-138599: before 41.2 and 42.0; fixed in 41.2/42.1",
+                "fixed_versions": [
+                  "41.2",
+                  "42.1"
+                ],
+                "cvss": 9.8,
+                "cvss_version": "3.1",
+                "source": "https://docs.pexip.com/admin/security_bulletins.htm",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              },
+              {
+                "cve": "CVE-2026-156884",
+                "product": "Pexip Infinity",
+                "affected_versions": "CVE-2026-156884 and CVE-2026-138585: before 41.3 and 42.0–42.1; fixed in 41.3/42.2",
+                "fixed_versions": [
+                  "41.3",
+                  "42.2"
+                ],
+                "cvss": 9.8,
+                "cvss_version": "3.1",
+                "source": "https://docs.pexip.com/admin/security_bulletins.htm",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              },
+              {
+                "cve": "CVE-2026-138585",
+                "product": "Pexip Infinity",
+                "affected_versions": "CVE-2026-156884 and CVE-2026-138585: before 41.3 and 42.0–42.1; fixed in 41.3/42.2",
+                "fixed_versions": [
+                  "41.3",
+                  "42.2"
+                ],
+                "cvss": 9,
+                "cvss_version": "3.1",
+                "source": "https://docs.pexip.com/admin/security_bulletins.htm",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              },
+              {
+                "cve": "CVE-2026-138584",
+                "product": "Pexip Infinity",
+                "affected_versions": "CVE-2026-138584: before 42.2; fixed in 42.2",
+                "fixed_versions": [
+                  "42.2"
+                ],
+                "cvss": 8.6,
+                "cvss_version": "3.1",
+                "source": "https://docs.pexip.com/admin/security_bulletins.htm",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              },
+              {
+                "cve": "CVE-2026-145753",
+                "product": "Pexip Infinity",
+                "affected_versions": "CVE-2026-145753: before 42.1, legacy Webapp2 with chat; fixed in 42.1",
+                "fixed_versions": [
+                  "42.1"
+                ],
+                "cvss": 8.3,
+                "cvss_version": "3.1",
+                "source": "https://docs.pexip.com/admin/security_bulletins.htm",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              }
+            ]
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-kyobo-securities-data-2026-12-28",
       "type": "news",
