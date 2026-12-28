@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-28T02:57:06.354Z",
+    "last_included_at": "2026-12-28T04:58:47.127Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,480 @@
     }
   },
   "counts": {
-    "records": 2177,
-    "vulnerability": 554,
-    "news": 1623,
-    "updates": 2184
+    "records": 2182,
+    "vulnerability": 555,
+    "news": 1627,
+    "updates": 2189
   },
   "items": [
+    {
+      "id": "cve-2026-160591",
+      "type": "vulnerability",
+      "title": "Vim fixes high-severity command execution flaw in handling file modelines",
+      "product": "Vim",
+      "cves": [
+        "CVE-2026-160591"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-28T04:58:47.127Z",
+      "updated_at": "2026-12-28T04:58:47.127Z",
+      "display_identity": {
+        "product": "Vim",
+        "affected_organizations": [],
+        "company": {
+          "name": "Vim",
+          "domain": "vim.org"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-vim-modeline-cve-2026-160591",
+          "type": "Vulnerability Alert",
+          "title": "Vim fixes high-severity command execution flaw in handling file modelines",
+          "product": "Vim",
+          "severity": "High",
+          "cves": [
+            "CVE-2026-160591"
+          ],
+          "reported_at": "2026-12-28T04:58:47.127Z",
+          "source_date": "2026-12-27",
+          "sources": [
+            "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+            "https://www.cve.org/CVERecord?id=CVE-2026-160591"
+          ],
+          "summary": "The Vim project disclosed CVE-2026-160591, rated High at CVSS 4.0 8.5. Opening a specially crafted file in an affected Vim version can result in command execution with the user's privileges despite strict modeline checks. The CNA classifies the vector as local with passive user interaction, not a network-facing service flaw. Versions before 9.2.1608 are affected; patch v9.2.1608 fixes the issue. No confirmed real-world exploitation was identified.",
+          "recommended_action": "Update Vim to v9.2.1608 or a distributor-confirmed fixed build. Until updated, avoid opening untrusted files in affected Vim versions and review relevant endpoint alerts if suspicious files were opened.",
+          "relevant_audience": "Vim users, developers and Linux/Unix endpoint administrators",
+          "display_identity": {
+            "product": "Vim",
+            "affected_organizations": [],
+            "company": {
+              "name": "Vim",
+              "domain": "vim.org"
+            }
+          },
+          "affected_technologies": [
+            "Vim versions before 9.2.1608"
+          ],
+          "timeline": [
+            "27 December: vendor advisory, CVE publication and patch."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Vim\n*Severity:* High\n*CVSS:* 8.5\n*CVE:* CVE-2026-160591\n*Affected versions:* Vim versions before 9.2.1608\n\n📅 *Timeline*\n27 December: vendor advisory, CVE publication and patch.\nReport recorded: 2026-12-28T04:58:47.127Z\n\n🎯 *Relevant audience:* Vim users, developers and Linux/Unix endpoint administrators\n\n📝 *Summary*\nThe Vim project disclosed CVE-2026-160591, rated High at CVSS 4.0 8.5. Opening a specially crafted file in an affected Vim version can result in command execution with the user's privileges despite strict modeline checks. The CNA classifies the vector as local with passive user interaction, not a network-facing service flaw. Versions before 9.2.1608 are affected; patch v9.2.1608 fixes the issue. No confirmed real-world exploitation was identified.\n\n✅ *Required action*\nUpdate Vim to v9.2.1608 or a distributor-confirmed fixed build. Until updated, avoid opening untrusted files in affected Vim versions and review relevant endpoint alerts if suspicious files were opened.\n\n🔗 *Sources*\nhttps://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh\nhttps://www.cve.org/CVERecord?id=CVE-2026-160591",
+            "website": "Title: Vim fixes high-severity command execution flaw in handling file modelines\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 8.5\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-160591\n\nOverview: The Vim project disclosed CVE-2026-160591, rated High at CVSS 4.0 8.5. Opening a specially crafted file in an affected Vim version can result in command execution with the user's privileges despite strict modeline checks. The CNA classifies the vector as local with passive user interaction, not a network-facing service flaw. Versions before 9.2.1608 are affected; patch v9.2.1608 fixes the issue. No confirmed real-world exploitation was identified.\n\nAffected Technologies: Vim versions before 9.2.1608\n\nTimeline:\n27 December: vendor advisory, CVE publication and patch.\n\nMitigation and Immediate Actions:\nUpdate Vim to v9.2.1608 or a distributor-confirmed fixed build. Until updated, avoid opening untrusted files in affected Vim versions and review relevant endpoint alerts if suspicious files were opened.\n\nReferences:\nhttps://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh\nhttps://www.cve.org/CVERecord?id=CVE-2026-160591"
+          },
+          "translations": {
+            "ar": {
+              "title": "Vim يصلح ثغرة عالية الخطورة لتنفيذ الأوامر عند معالجة إعدادات الملفات",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Vim",
+              "summary": "أعلن مشروع Vim عن CVE-2026-160591، المصنفة عالية الخطورة بتقييم CVSS 4.0 يبلغ 8.5. قد يؤدي فتح ملف مصمم خصيصاً في إصدار متأثر إلى تنفيذ أوامر بصلاحيات المستخدم رغم ضوابط modeline الصارمة. تصنف الجهة المخصصة مسار الاستغلال محلياً مع تفاعل المستخدم، وليس ثغرة خدمة مكشوفة للشبكة. تتأثر الإصدارات السابقة لـ9.2.1608، ويعالج الإصدار 9.2.1608 المشكلة. لم يُثبت استغلال فعلي.",
+              "recommended_action": "حدّث Vim إلى v9.2.1608 أو إصدار يؤكد الموزع إصلاحه. إلى حين التحديث، تجنب فتح الملفات غير الموثوقة في الإصدارات المتأثرة وراجع تنبيهات حماية الأجهزة إذا فُتحت ملفات مشبوهة.",
+              "relevant_audience": "مستخدمو Vim والمطورون ومسؤولو أجهزة Linux/Unix",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Vim\n*الخطورة:* عالية\n*CVSS:* 8.5\n*CVE:* CVE-2026-160591\n*الإصدارات المتأثرة:* إصدارات Vim قبل 9.2.1608\n\n📅 *التسلسل الزمني*\n27 ديسمبر: نشر تنبيه المطور ومعرف CVE والإصلاح.\nتوثيق التقرير: 2026-12-28T04:58:47.127Z\n\n🎯 *الجمهور المعني:* مستخدمو Vim والمطورون ومسؤولو أجهزة Linux/Unix\n\n📝 *الملخص*\nأعلن مشروع Vim عن CVE-2026-160591، المصنفة عالية الخطورة بتقييم CVSS 4.0 يبلغ 8.5. قد يؤدي فتح ملف مصمم خصيصاً في إصدار متأثر إلى تنفيذ أوامر بصلاحيات المستخدم رغم ضوابط modeline الصارمة. تصنف الجهة المخصصة مسار الاستغلال محلياً مع تفاعل المستخدم، وليس ثغرة خدمة مكشوفة للشبكة. تتأثر الإصدارات السابقة لـ9.2.1608، ويعالج الإصدار 9.2.1608 المشكلة. لم يُثبت استغلال فعلي.\n\n✅ *الإجراء المطلوب*\nحدّث Vim إلى v9.2.1608 أو إصدار يؤكد الموزع إصلاحه. إلى حين التحديث، تجنب فتح الملفات غير الموثوقة في الإصدارات المتأثرة وراجع تنبيهات حماية الأجهزة إذا فُتحت ملفات مشبوهة.\n\n🔗 *المصادر*\nhttps://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh\nhttps://www.cve.org/CVERecord?id=CVE-2026-160591",
+                "website": "العنوان: Vim يصلح ثغرة عالية الخطورة لتنفيذ الأوامر عند معالجة إعدادات الملفات\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 8.5\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-160591\n\nنظرة عامة: أعلن مشروع Vim عن CVE-2026-160591، المصنفة عالية الخطورة بتقييم CVSS 4.0 يبلغ 8.5. قد يؤدي فتح ملف مصمم خصيصاً في إصدار متأثر إلى تنفيذ أوامر بصلاحيات المستخدم رغم ضوابط modeline الصارمة. تصنف الجهة المخصصة مسار الاستغلال محلياً مع تفاعل المستخدم، وليس ثغرة خدمة مكشوفة للشبكة. تتأثر الإصدارات السابقة لـ9.2.1608، ويعالج الإصدار 9.2.1608 المشكلة. لم يُثبت استغلال فعلي.\n\nالتقنيات المتأثرة: إصدارات Vim قبل 9.2.1608\n\nالتسلسل الزمني:\n27 ديسمبر: نشر تنبيه المطور ومعرف CVE والإصلاح.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث Vim إلى v9.2.1608 أو إصدار يؤكد الموزع إصلاحه. إلى حين التحديث، تجنب فتح الملفات غير الموثوقة في الإصدارات المتأثرة وراجع تنبيهات حماية الأجهزة إذا فُتحت ملفات مشبوهة.\n\nالمراجع:\nhttps://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh\nhttps://www.cve.org/CVERecord?id=CVE-2026-160591"
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+              "https://www.cve.org/CVERecord?id=CVE-2026-160591"
+            ],
+            "checked_at": "2026-12-28T04:59:13.441Z",
+            "reason": "Sources establish the scope or technical impact, not sector-specific targeting."
+          },
+          "delayed_alert": false,
+          "cvss": 8.5,
+          "source_published_at": "2026-12-27T20:00:28.518Z",
+          "assessment": {
+            "vendor": "Vim",
+            "product": "Vim",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160591"
+              ],
+              "reviewed_at": "2026-12-28T04:59:13.441Z",
+              "notes": "CNA confirms vulnerability with local vector, passive user interaction; no confirmed real-world exploitation."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160591"
+              ],
+              "reviewed_at": "2026-12-28T04:59:13.441Z",
+              "notes": "Local editor handling opened files, no network listener or internet-facing process evidenced."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-160591",
+                "product": "Vim",
+                "affected_versions": "<9.2.1608",
+                "fixed_versions": [
+                  "9.2.1608"
+                ],
+                "cvss": 8.5,
+                "cvss_version": "4.0",
+                "source": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+                "typical_exposure": "usually_internal",
+                "exposure_detail": "usually_internal",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-artex-infostealer-credential-testing-2026-12-25",
+      "type": "news",
+      "title": "Researchers confirm large-scale ARTEX-assisted abuse of stolen credentials",
+      "product": "ARTEX-assisted credential abuse",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T04:01:40.153Z",
+      "updated_at": "2026-12-28T04:01:40.153Z",
+      "display_identity": {
+        "product": "ARTEX-assisted credential abuse",
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-artex-infostealer-credential-testing-2026-12-25",
+          "type": "Cyber News – Credential Abuse",
+          "title": "Researchers confirm large-scale ARTEX-assisted abuse of stolen credentials",
+          "product": "ARTEX-assisted credential abuse",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-28T04:01:40.153Z",
+          "source_date": "2026-12-25",
+          "sources": [
+            "https://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks"
+          ],
+          "summary": "Hudson Rock linked two archived ARTEX operator servers to infostealer records. One operator's input lists contained 181,899 distinct credential pairs; recorded successful SMTP authentication spanned 344 distinct email domains excluding common providers, including academic/research and public-sector domains. This is not a count of victim organizations or accounts, and does not establish mailbox access or message delivery. A second operator categorized nearly 250,000 financial-service records; how many were tested or successfully used is unknown. No individual credentials are reproduced.",
+          "recommended_action": "Reset exposed credentials, revoke relevant sessions, review authentication logs across supported protocols, prioritize accounts without MFA, and assess infected endpoints. Require evidence before attributing any individual incident to ARTEX.",
+          "relevant_audience": "Security operations, identity administrators and financial service providers",
+          "display_identity": {
+            "product": "ARTEX-assisted credential abuse",
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Email authentication and financial-service credential exposure"
+          ],
+          "timeline": [
+            "25 December: Hudson Rock published its findings."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-25. Remains relevant; identified in a later public-source review.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Credential Abuse\n\n*Product:* ARTEX-assisted credential abuse\n*Severity:* Not rated\n\n📅 *Timeline*\n25 December: Hudson Rock published its findings.\nReport recorded: 2026-12-28T04:01:40.153Z\n\n🎯 *Relevant audience:* Security operations, identity administrators and financial service providers\n\n📝 *Summary*\nHudson Rock linked two archived ARTEX operator servers to infostealer records. One operator's input lists contained 181,899 distinct credential pairs; recorded successful SMTP authentication spanned 344 distinct email domains excluding common providers, including academic/research and public-sector domains. This is not a count of victim organizations or accounts, and does not establish mailbox access or message delivery. A second operator categorized nearly 250,000 financial-service records; how many were tested or successfully used is unknown. No individual credentials are reproduced.\n\n✅ *Required action*\nReset exposed credentials, revoke relevant sessions, review authentication logs across supported protocols, prioritize accounts without MFA, and assess infected endpoints. Require evidence before attributing any individual incident to ARTEX.\n\n🔗 *Sources*\nhttps://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks",
+            "website": "Title: Researchers confirm large-scale ARTEX-assisted abuse of stolen credentials\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Credential Abuse\nTLP: CLEAR\nCVE: N/A\n\nOverview: Hudson Rock linked two archived ARTEX operator servers to infostealer records. One operator's input lists contained 181,899 distinct credential pairs; recorded successful SMTP authentication spanned 344 distinct email domains excluding common providers, including academic/research and public-sector domains. This is not a count of victim organizations or accounts, and does not establish mailbox access or message delivery. A second operator categorized nearly 250,000 financial-service records; how many were tested or successfully used is unknown. No individual credentials are reproduced.\n\nAffected Technologies: Email authentication and financial-service credential exposure\n\nTimeline:\n25 December: Hudson Rock published its findings.\n\nMitigation and Immediate Actions:\nReset exposed credentials, revoke relevant sessions, review authentication logs across supported protocols, prioritize accounts without MFA, and assess infected endpoints. Require evidence before attributing any individual incident to ARTEX.\n\nReferences:\nhttps://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks"
+          },
+          "translations": {
+            "ar": {
+              "title": "باحثون يؤكدون إساءة استخدام بيانات اعتماد مسروقة على نطاق واسع بأداة ARTEX",
+              "type": "خبر سيبراني – إساءة استخدام بيانات الاعتماد",
+              "product": "ARTEX-assisted credential abuse",
+              "summary": "ربطت Hudson Rock خادمين مؤرشفين لمشغلي ARTEX بسجلات برمجيات سرقة المعلومات. احتوت قوائم الإدخال لدى المشغل الأول على 181,899 زوجاً مختلفاً من بيانات الاعتماد، وسُجل نجاح مصادقة SMTP عبر 344 نطاق بريد إلكتروني مختلفاً باستثناء المزودين الشائعين، بينها نطاقات أكاديمية وبحثية وحكومية. لا يمثل الرقم عدد الجهات أو الحسابات المتضررة ولا يثبت الوصول لصناديق البريد أو إرسال الرسائل. صنف مشغل ثانٍ نحو 250 ألف سجل لخدمات مالية دون أن يثبت عدد ما اختُبر أو استُخدم بنجاح.",
+              "recommended_action": "غيّر بيانات الاعتماد المكشوفة وألغِ الجلسات ذات الصلة وراجع سجلات المصادقة عبر البروتوكولات المدعومة، وأعطِ الأولوية للحسابات دون مصادقة متعددة العوامل وافحص الأجهزة المصابة. لا تنسب حادثة بعينها إلى ARTEX دون دليل.",
+              "relevant_audience": "فرق العمليات الأمنية ومسؤولو الهوية ومقدمو الخدمات المالية",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح: 2026-12-25. لا يزال ذا أهمية؛ رُصد خلال مراجعة لاحقة.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – إساءة استخدام بيانات الاعتماد\n\n*المنتج:* ARTEX-assisted credential abuse\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n25 ديسمبر: نشر Hudson Rock النتائج.\nتوثيق التقرير: 2026-12-28T04:01:40.153Z\n\n🎯 *الجمهور المعني:* فرق العمليات الأمنية ومسؤولو الهوية ومقدمو الخدمات المالية\n\n📝 *الملخص*\nربطت Hudson Rock خادمين مؤرشفين لمشغلي ARTEX بسجلات برمجيات سرقة المعلومات. احتوت قوائم الإدخال لدى المشغل الأول على 181,899 زوجاً مختلفاً من بيانات الاعتماد، وسُجل نجاح مصادقة SMTP عبر 344 نطاق بريد إلكتروني مختلفاً باستثناء المزودين الشائعين، بينها نطاقات أكاديمية وبحثية وحكومية. لا يمثل الرقم عدد الجهات أو الحسابات المتضررة ولا يثبت الوصول لصناديق البريد أو إرسال الرسائل. صنف مشغل ثانٍ نحو 250 ألف سجل لخدمات مالية دون أن يثبت عدد ما اختُبر أو استُخدم بنجاح.\n\n✅ *الإجراء المطلوب*\nغيّر بيانات الاعتماد المكشوفة وألغِ الجلسات ذات الصلة وراجع سجلات المصادقة عبر البروتوكولات المدعومة، وأعطِ الأولوية للحسابات دون مصادقة متعددة العوامل وافحص الأجهزة المصابة. لا تنسب حادثة بعينها إلى ARTEX دون دليل.\n\n🔗 *المصادر*\nhttps://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks",
+                "website": "العنوان: باحثون يؤكدون إساءة استخدام بيانات اعتماد مسروقة على نطاق واسع بأداة ARTEX\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – إساءة استخدام بيانات الاعتماد\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: ربطت Hudson Rock خادمين مؤرشفين لمشغلي ARTEX بسجلات برمجيات سرقة المعلومات. احتوت قوائم الإدخال لدى المشغل الأول على 181,899 زوجاً مختلفاً من بيانات الاعتماد، وسُجل نجاح مصادقة SMTP عبر 344 نطاق بريد إلكتروني مختلفاً باستثناء المزودين الشائعين، بينها نطاقات أكاديمية وبحثية وحكومية. لا يمثل الرقم عدد الجهات أو الحسابات المتضررة ولا يثبت الوصول لصناديق البريد أو إرسال الرسائل. صنف مشغل ثانٍ نحو 250 ألف سجل لخدمات مالية دون أن يثبت عدد ما اختُبر أو استُخدم بنجاح.\n\nالتقنيات المتأثرة: مصادقة البريد الإلكتروني وبيانات اعتماد الخدمات المالية\n\nالتسلسل الزمني:\n25 ديسمبر: نشر Hudson Rock النتائج.\n\nإجراءات التخفيف والإجراءات الفورية:\nغيّر بيانات الاعتماد المكشوفة وألغِ الجلسات ذات الصلة وراجع سجلات المصادقة عبر البروتوكولات المدعومة، وأعطِ الأولوية للحسابات دون مصادقة متعددة العوامل وافحص الأجهزة المصابة. لا تنسب حادثة بعينها إلى ARTEX دون دليل.\n\nالمراجع:\nhttps://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.hudsonrock.com/blog/how-infostealer-credentials-fuel-artex-attacks"
+            ],
+            "checked_at": "2026-12-28T04:59:13.441Z",
+            "reason": "Sources establish the scope or technical impact, not sector-specific targeting."
+          },
+          "delayed_alert": true,
+          "delay_reason": "Identified during later public-source review; prior delay cause unverified."
+        }
+      ]
+    },
+    {
+      "id": "news-live-typica-agileware-customer-data-2026-12-22",
+      "type": "news",
+      "title": "TYPICA confirms 2,101 customer record instances leaked via former supplier Agileware",
+      "product": "TYPICA legacy platform",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T04:01:40.153Z",
+      "updated_at": "2026-12-28T04:01:40.153Z",
+      "display_identity": {
+        "product": "TYPICA legacy platform",
+        "affected_organizations": [
+          {
+            "name": "TYPICA",
+            "domain": "typica.coffee"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-typica-agileware-customer-data-2026-12-22",
+          "type": "Cyber News – Supplier Data Breach",
+          "title": "TYPICA confirms 2,101 customer record instances leaked via former supplier Agileware",
+          "product": "TYPICA legacy platform",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-28T04:01:40.153Z",
+          "source_date": "2026-12-22",
+          "sources": [
+            "https://typica.coffee/ko/news/20261222/",
+            "https://agileware.jp/news/info/2026_1118/"
+          ],
+          "summary": "TYPICA disclosed extraction of 2,101 customer record instances from its former supplier Agileware after the latter's November 14 intrusion. TYPICA terminated its contract and requested data deletion in July 2026, but some historical records remained. The affected legacy-platform period was March 2021–September 2023; records include business contact and invoice/tax information. The company says passwords and credit-card information were not included. Counts refer to records, not necessarily unique individuals.",
+          "recommended_action": "Affected customers should verify payment or invoice changes through established contacts and follow TYPICA's notice. Organizations should verify that former processors have actually deleted retained data and assess downstream notification obligations.",
+          "relevant_audience": "TYPICA customers and supplier-risk teams",
+          "display_identity": {
+            "product": "TYPICA legacy platform",
+            "affected_organizations": [
+              {
+                "name": "TYPICA",
+                "domain": "typica.coffee"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "TYPICA legacy trading platform records retained by Agileware"
+          ],
+          "timeline": [
+            "14 November: supplier intrusion and extraction.",
+            "3 December: TYPICA notified; 10 December: potential scope supplied.",
+            "21 December: extraction of TYPICA data confirmed.",
+            "22 December: TYPICA disclosure."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-22. Remains relevant; identified in a later public-source review.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supplier Data Breach\n\n*Product:* TYPICA legacy platform\n*Severity:* Not rated\n\n📅 *Timeline*\n14 November: supplier intrusion and extraction.\n3 December: TYPICA notified; 10 December: potential scope supplied.\n21 December: extraction of TYPICA data confirmed.\n22 December: TYPICA disclosure.\nReport recorded: 2026-12-28T04:01:40.153Z\n\n🎯 *Relevant audience:* TYPICA customers and supplier-risk teams\n\n📝 *Summary*\nTYPICA disclosed extraction of 2,101 customer record instances from its former supplier Agileware after the latter's November 14 intrusion. TYPICA terminated its contract and requested data deletion in July 2026, but some historical records remained. The affected legacy-platform period was March 2021–September 2023; records include business contact and invoice/tax information. The company says passwords and credit-card information were not included. Counts refer to records, not necessarily unique individuals.\n\n✅ *Required action*\nAffected customers should verify payment or invoice changes through established contacts and follow TYPICA's notice. Organizations should verify that former processors have actually deleted retained data and assess downstream notification obligations.\n\n🔗 *Sources*\nhttps://typica.coffee/ko/news/20261222/\nhttps://agileware.jp/news/info/2026_1118/",
+            "website": "Title: TYPICA confirms 2,101 customer record instances leaked via former supplier Agileware\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Supplier Data Breach\nTLP: CLEAR\nCVE: N/A\n\nOverview: TYPICA disclosed extraction of 2,101 customer record instances from its former supplier Agileware after the latter's November 14 intrusion. TYPICA terminated its contract and requested data deletion in July 2026, but some historical records remained. The affected legacy-platform period was March 2021–September 2023; records include business contact and invoice/tax information. The company says passwords and credit-card information were not included. Counts refer to records, not necessarily unique individuals.\n\nAffected Technologies: TYPICA legacy trading platform records retained by Agileware\n\nImpacted Sectors: Retail and Commerce Sector\n\nTimeline:\n14 November: supplier intrusion and extraction.\n3 December: TYPICA notified; 10 December: potential scope supplied.\n21 December: extraction of TYPICA data confirmed.\n22 December: TYPICA disclosure.\n\nMitigation and Immediate Actions:\nAffected customers should verify payment or invoice changes through established contacts and follow TYPICA's notice. Organizations should verify that former processors have actually deleted retained data and assess downstream notification obligations.\n\nReferences:\nhttps://typica.coffee/ko/news/20261222/\nhttps://agileware.jp/news/info/2026_1118/"
+          },
+          "translations": {
+            "ar": {
+              "title": "TYPICA تؤكد تسرب 2,101 سجل عميل عبر مزود سابق",
+              "type": "خبر سيبراني – تسرب بيانات لدى مزود",
+              "product": "TYPICA legacy platform",
+              "summary": "أعلنت TYPICA استخراج 2,101 سجل عميل من مزودها السابق Agileware بعد اختراقه في 14 نوفمبر. أنهت الشركة العقد وطلبت حذف البيانات في يوليو 2026، لكن بعض السجلات القديمة بقيت. تعود البيانات إلى المنصة السابقة بين مارس 2021 وسبتمبر 2023 وتشمل بيانات اتصال تجارية وفواتير ومعلومات ضريبية. قالت الشركة إنها لا تشمل كلمات المرور أو بيانات البطاقات. الرقم للسجلات وليس بالضرورة لأشخاص مختلفين.",
+              "recommended_action": "على العملاء المتأثرين التحقق من تغييرات الدفع والفواتير عبر قنوات الاتصال المعتمدة واتباع إخطار TYPICA. وعلى الجهات التحقق من حذف بياناتها فعلياً لدى المعالجين السابقين وتقييم التزامات الإخطار.",
+              "relevant_audience": "عملاء TYPICA وفرق مخاطر الموردين",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح: 2026-12-22. لا يزال ذا أهمية؛ رُصد خلال مراجعة لاحقة.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات لدى مزود\n\n*المنتج:* TYPICA legacy platform\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n14 نوفمبر: اختراق المزود واستخراج البيانات.\n3 ديسمبر: إخطار TYPICA؛ 10 ديسمبر: تحديد النطاق المحتمل.\n21 ديسمبر: تأكيد استخراج بيانات TYPICA.\n22 ديسمبر: إفصاح الشركة.\nتوثيق التقرير: 2026-12-28T04:01:40.153Z\n\n🎯 *الجمهور المعني:* عملاء TYPICA وفرق مخاطر الموردين\n\n📝 *الملخص*\nأعلنت TYPICA استخراج 2,101 سجل عميل من مزودها السابق Agileware بعد اختراقه في 14 نوفمبر. أنهت الشركة العقد وطلبت حذف البيانات في يوليو 2026، لكن بعض السجلات القديمة بقيت. تعود البيانات إلى المنصة السابقة بين مارس 2021 وسبتمبر 2023 وتشمل بيانات اتصال تجارية وفواتير ومعلومات ضريبية. قالت الشركة إنها لا تشمل كلمات المرور أو بيانات البطاقات. الرقم للسجلات وليس بالضرورة لأشخاص مختلفين.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين التحقق من تغييرات الدفع والفواتير عبر قنوات الاتصال المعتمدة واتباع إخطار TYPICA. وعلى الجهات التحقق من حذف بياناتها فعلياً لدى المعالجين السابقين وتقييم التزامات الإخطار.\n\n🔗 *المصادر*\nhttps://typica.coffee/ko/news/20261222/\nhttps://agileware.jp/news/info/2026_1118/",
+                "website": "العنوان: TYPICA تؤكد تسرب 2,101 سجل عميل عبر مزود سابق\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – تسرب بيانات لدى مزود\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أعلنت TYPICA استخراج 2,101 سجل عميل من مزودها السابق Agileware بعد اختراقه في 14 نوفمبر. أنهت الشركة العقد وطلبت حذف البيانات في يوليو 2026، لكن بعض السجلات القديمة بقيت. تعود البيانات إلى المنصة السابقة بين مارس 2021 وسبتمبر 2023 وتشمل بيانات اتصال تجارية وفواتير ومعلومات ضريبية. قالت الشركة إنها لا تشمل كلمات المرور أو بيانات البطاقات. الرقم للسجلات وليس بالضرورة لأشخاص مختلفين.\n\nالتقنيات المتأثرة: سجلات منصة TYPICA السابقة المحتفظ بها لدى Agileware\n\nالقطاعات المتأثرة: قطاع التجزئة والتجارة\n\nالتسلسل الزمني:\n14 نوفمبر: اختراق المزود واستخراج البيانات.\n3 ديسمبر: إخطار TYPICA؛ 10 ديسمبر: تحديد النطاق المحتمل.\n21 ديسمبر: تأكيد استخراج بيانات TYPICA.\n22 ديسمبر: إفصاح الشركة.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء المتأثرين التحقق من تغييرات الدفع والفواتير عبر قنوات الاتصال المعتمدة واتباع إخطار TYPICA. وعلى الجهات التحقق من حذف بياناتها فعلياً لدى المعالجين السابقين وتقييم التزامات الإخطار.\n\nالمراجع:\nhttps://typica.coffee/ko/news/20261222/\nhttps://agileware.jp/news/info/2026_1118/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://typica.coffee/ko/news/20261222/",
+              "https://agileware.jp/news/info/2026_1118/"
+            ],
+            "checked_at": "2026-12-28T04:59:13.441Z",
+            "reason": "Sources establish the scope or technical impact, not sector-specific targeting."
+          },
+          "delayed_alert": true,
+          "delay_reason": "Identified during later public-source review; prior delay cause unverified.",
+          "impacted_sectors": [
+            "Retail and Commerce Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-fleetune-foodcare-delivery-data-2026-12-24",
+      "type": "news",
+      "title": "Fleetune breach exposes delivery and customer information including building access information",
+      "product": "Fleetune transportation management system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T04:01:40.153Z",
+      "updated_at": "2026-12-28T04:01:40.153Z",
+      "display_identity": {
+        "product": "Fleetune transportation management system",
+        "affected_organizations": [
+          {
+            "name": "Fleetune",
+            "domain": "fleetune.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-fleetune-foodcare-delivery-data-2026-12-24",
+          "type": "Cyber News – Supplier Data Breach",
+          "title": "Fleetune breach exposes delivery and customer information including building access information",
+          "product": "Fleetune transportation management system",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-28T04:01:40.153Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://www.nbntv.co.kr/news/articleView.html?idxno=4029750",
+            "https://www.cnbnews.com/news/articleView.html?idxno=1030339",
+            "https://www.fleetune.com/",
+            "https://insight.tmcnet.com/insight/delivery-app-breach-exposes-foodcare-building-entry-details-288cbf"
+          ],
+          "summary": "Fleetune reported unauthorized extraction on 24 December of member, payment-history and inquiry information and some driver and recipient delivery data, including addresses and building-entry information. Customer Foodcare Cle disclosed on 26 December that affected delivery-error records covered February 2025 to August 2026. No victim totals or misuse are established; Fleetune states passwords were not exposed and it does not collect card numbers. Foodcare's affected records have a narrower scope. Fleetune blocked access, patched the weakness and reported to authorities.",
+          "recommended_action": "Affected organizations should identify impacted recipients and coordinate updates to exposed building access arrangements with building managers. Review log retention, remove unnecessary sensitive delivery information and monitor impersonation attempts.",
+          "relevant_audience": "Fleetune customers, logistics providers and affected delivery recipients",
+          "display_identity": {
+            "product": "Fleetune transportation management system",
+            "affected_organizations": [
+              {
+                "name": "Fleetune",
+                "domain": "fleetune.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Fleetune TMS and Foodcare Cle delivery-error logs"
+          ],
+          "timeline": [
+            "24 December: intrusion, data downloaded and supplier notification.",
+            "26 December: Foodcare Cle customer disclosure."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-24. Remains relevant; identified in a later public-source review.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supplier Data Breach\n\n*Product:* Fleetune transportation management system\n*Severity:* Not rated\n\n📅 *Timeline*\n24 December: intrusion, data downloaded and supplier notification.\n26 December: Foodcare Cle customer disclosure.\nReport recorded: 2026-12-28T04:01:40.153Z\n\n🎯 *Relevant audience:* Fleetune customers, logistics providers and affected delivery recipients\n\n📝 *Summary*\nFleetune reported unauthorized extraction on 24 December of member, payment-history and inquiry information and some driver and recipient delivery data, including addresses and building-entry information. Customer Foodcare Cle disclosed on 26 December that affected delivery-error records covered February 2025 to August 2026. No victim totals or misuse are established; Fleetune states passwords were not exposed and it does not collect card numbers. Foodcare's affected records have a narrower scope. Fleetune blocked access, patched the weakness and reported to authorities.\n\n✅ *Required action*\nAffected organizations should identify impacted recipients and coordinate updates to exposed building access arrangements with building managers. Review log retention, remove unnecessary sensitive delivery information and monitor impersonation attempts.\n\n🔗 *Sources*\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029750\nhttps://www.cnbnews.com/news/articleView.html?idxno=1030339\nhttps://www.fleetune.com/\nhttps://insight.tmcnet.com/insight/delivery-app-breach-exposes-foodcare-building-entry-details-288cbf",
+            "website": "Title: Fleetune breach exposes delivery and customer information including building access information\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Supplier Data Breach\nTLP: CLEAR\nCVE: N/A\n\nOverview: Fleetune reported unauthorized extraction on 24 December of member, payment-history and inquiry information and some driver and recipient delivery data, including addresses and building-entry information. Customer Foodcare Cle disclosed on 26 December that affected delivery-error records covered February 2025 to August 2026. No victim totals or misuse are established; Fleetune states passwords were not exposed and it does not collect card numbers. Foodcare's affected records have a narrower scope. Fleetune blocked access, patched the weakness and reported to authorities.\n\nAffected Technologies: Fleetune TMS and Foodcare Cle delivery-error logs\n\nImpacted Sectors: Transport and Logistics Sector, Retail and Commerce Sector\n\nTimeline:\n24 December: intrusion, data downloaded and supplier notification.\n26 December: Foodcare Cle customer disclosure.\n\nMitigation and Immediate Actions:\nAffected organizations should identify impacted recipients and coordinate updates to exposed building access arrangements with building managers. Review log retention, remove unnecessary sensitive delivery information and monitor impersonation attempts.\n\nReferences:\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029750\nhttps://www.cnbnews.com/news/articleView.html?idxno=1030339\nhttps://www.fleetune.com/\nhttps://insight.tmcnet.com/insight/delivery-app-breach-exposes-foodcare-building-entry-details-288cbf"
+          },
+          "translations": {
+            "ar": {
+              "title": "اختراق Fleetune يكشف معلومات توصيل وعملاء منها بيانات دخول مبانٍ",
+              "type": "خبر سيبراني – تسرب بيانات لدى مزود",
+              "product": "Fleetune transportation management system",
+              "summary": "أفادت Fleetune باستخراج غير مصرح به في 24 ديسمبر لبيانات بعض الأعضاء وسجلات الدفع والاستفسارات وبيانات توصيل تخص بعض السائقين والمستلمين، منها عناوين ومعلومات دخول المباني. وأعلنت Foodcare Cle في 26 ديسمبر أن سجلات أخطاء التوصيل المتأثرة تعود إلى فبراير 2025 حتى أغسطس 2026. عدد المتضررين وإساءة الاستخدام غير مؤكدين؛ قالت Fleetune إن كلمات المرور لم تتسرب ولا تجمع أرقام البطاقات. نطاق سجلات Foodcare المتأثرة أضيق. حجبت Fleetune الوصول وعالجت الثغرة وأبلغت السلطات.",
+              "recommended_action": "على الجهات المتأثرة تحديد المستلمين المتضررين والتنسيق مع مسؤولي المباني لتحديث ترتيبات الدخول المكشوفة. راجع الاحتفاظ بالسجلات وأزل معلومات التوصيل الحساسة غير اللازمة وراقب محاولات الانتحال.",
+              "relevant_audience": "عملاء Fleetune ومقدمو الخدمات اللوجستية ومستلمو الطلبات المتأثرون",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح: 2026-12-24. لا يزال ذا أهمية؛ رُصد خلال مراجعة لاحقة.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات لدى مزود\n\n*المنتج:* Fleetune transportation management system\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24 ديسمبر: الاختراق وتنزيل البيانات وإخطار العميل.\n26 ديسمبر: إفصاح Foodcare Cle للعملاء.\nتوثيق التقرير: 2026-12-28T04:01:40.153Z\n\n🎯 *الجمهور المعني:* عملاء Fleetune ومقدمو الخدمات اللوجستية ومستلمو الطلبات المتأثرون\n\n📝 *الملخص*\nأفادت Fleetune باستخراج غير مصرح به في 24 ديسمبر لبيانات بعض الأعضاء وسجلات الدفع والاستفسارات وبيانات توصيل تخص بعض السائقين والمستلمين، منها عناوين ومعلومات دخول المباني. وأعلنت Foodcare Cle في 26 ديسمبر أن سجلات أخطاء التوصيل المتأثرة تعود إلى فبراير 2025 حتى أغسطس 2026. عدد المتضررين وإساءة الاستخدام غير مؤكدين؛ قالت Fleetune إن كلمات المرور لم تتسرب ولا تجمع أرقام البطاقات. نطاق سجلات Foodcare المتأثرة أضيق. حجبت Fleetune الوصول وعالجت الثغرة وأبلغت السلطات.\n\n✅ *الإجراء المطلوب*\nعلى الجهات المتأثرة تحديد المستلمين المتضررين والتنسيق مع مسؤولي المباني لتحديث ترتيبات الدخول المكشوفة. راجع الاحتفاظ بالسجلات وأزل معلومات التوصيل الحساسة غير اللازمة وراقب محاولات الانتحال.\n\n🔗 *المصادر*\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029750\nhttps://www.cnbnews.com/news/articleView.html?idxno=1030339\nhttps://www.fleetune.com/\nhttps://insight.tmcnet.com/insight/delivery-app-breach-exposes-foodcare-building-entry-details-288cbf",
+                "website": "العنوان: اختراق Fleetune يكشف معلومات توصيل وعملاء منها بيانات دخول مبانٍ\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – تسرب بيانات لدى مزود\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أفادت Fleetune باستخراج غير مصرح به في 24 ديسمبر لبيانات بعض الأعضاء وسجلات الدفع والاستفسارات وبيانات توصيل تخص بعض السائقين والمستلمين، منها عناوين ومعلومات دخول المباني. وأعلنت Foodcare Cle في 26 ديسمبر أن سجلات أخطاء التوصيل المتأثرة تعود إلى فبراير 2025 حتى أغسطس 2026. عدد المتضررين وإساءة الاستخدام غير مؤكدين؛ قالت Fleetune إن كلمات المرور لم تتسرب ولا تجمع أرقام البطاقات. نطاق سجلات Foodcare المتأثرة أضيق. حجبت Fleetune الوصول وعالجت الثغرة وأبلغت السلطات.\n\nالتقنيات المتأثرة: نظام Fleetune وسجلات أخطاء التوصيل لدى Foodcare Cle\n\nالقطاعات المتأثرة: قطاع النقل والخدمات اللوجستية، قطاع التجزئة والتجارة\n\nالتسلسل الزمني:\n24 ديسمبر: الاختراق وتنزيل البيانات وإخطار العميل.\n26 ديسمبر: إفصاح Foodcare Cle للعملاء.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الجهات المتأثرة تحديد المستلمين المتضررين والتنسيق مع مسؤولي المباني لتحديث ترتيبات الدخول المكشوفة. راجع الاحتفاظ بالسجلات وأزل معلومات التوصيل الحساسة غير اللازمة وراقب محاولات الانتحال.\n\nالمراجع:\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029750\nhttps://www.cnbnews.com/news/articleView.html?idxno=1030339\nhttps://www.fleetune.com/\nhttps://insight.tmcnet.com/insight/delivery-app-breach-exposes-foodcare-building-entry-details-288cbf"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.nbntv.co.kr/news/articleView.html?idxno=4029750",
+              "https://www.cnbnews.com/news/articleView.html?idxno=1030339",
+              "https://www.fleetune.com/",
+              "https://insight.tmcnet.com/insight/delivery-app-breach-exposes-foodcare-building-entry-details-288cbf"
+            ],
+            "checked_at": "2026-12-28T04:59:13.441Z",
+            "reason": "Sources establish the scope or technical impact, not sector-specific targeting."
+          },
+          "delayed_alert": true,
+          "delay_reason": "Identified during later public-source review; prior delay cause unverified.",
+          "impacted_sectors": [
+            "Transport and Logistics Sector",
+            "Retail and Commerce Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-skylabs-patient-reports-2026-12-23",
+      "type": "news",
+      "title": "Sky Labs intrusion exposes 343 patient reports; patient count remains unknown",
+      "product": "Sky Labs patient report systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T04:01:40.153Z",
+      "updated_at": "2026-12-28T04:01:40.153Z",
+      "display_identity": {
+        "product": "Sky Labs patient report systems",
+        "affected_organizations": [
+          {
+            "name": "Sky Labs",
+            "domain": "skylabs.io"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-skylabs-patient-reports-2026-12-23",
+          "type": "Cyber News – Medical Data Exposure",
+          "title": "Sky Labs intrusion exposes 343 patient reports; patient count remains unknown",
+          "product": "Sky Labs patient report systems",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-28T04:01:40.153Z",
+          "source_date": "2026-12-27",
+          "sources": [
+            "https://www.dailysecu.com/news/articleView.html?idxno=210525",
+            "https://www.skylabs.io/"
+          ],
+          "summary": "Daily Secu reported Sky Labs' incident notice on 27 December: abnormal external access was detected on 23 December and 343 patient reports were exposed. The company says the reports do not contain patient names and cannot alone identify individuals or medical institutions. Exact report fields, number of patients and risk of linkage are not established. The company blocked access, patched the vulnerability, reported to KISA and is investigating.",
+          "recommended_action": "Healthcare customers should request the affected report scope from Sky Labs through official channels, assess reidentification risk and preserve relevant records. Do not infer compromise of medical devices or additional clinical systems.",
+          "relevant_audience": "Sky Labs healthcare customers and privacy/security teams",
+          "display_identity": {
+            "product": "Sky Labs patient report systems",
+            "affected_organizations": [
+              {
+                "name": "Sky Labs",
+                "domain": "skylabs.io"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Sky Labs patient reports"
+          ],
+          "timeline": [
+            "23 December: abnormal access detected.",
+            "27 December: company notice reported by Daily Secu."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Medical Data Exposure\n\n*Product:* Sky Labs patient report systems\n*Severity:* Not rated\n\n📅 *Timeline*\n23 December: abnormal access detected.\n27 December: company notice reported by Daily Secu.\nReport recorded: 2026-12-28T04:01:40.153Z\n\n🎯 *Relevant audience:* Sky Labs healthcare customers and privacy/security teams\n\n📝 *Summary*\nDaily Secu reported Sky Labs' incident notice on 27 December: abnormal external access was detected on 23 December and 343 patient reports were exposed. The company says the reports do not contain patient names and cannot alone identify individuals or medical institutions. Exact report fields, number of patients and risk of linkage are not established. The company blocked access, patched the vulnerability, reported to KISA and is investigating.\n\n✅ *Required action*\nHealthcare customers should request the affected report scope from Sky Labs through official channels, assess reidentification risk and preserve relevant records. Do not infer compromise of medical devices or additional clinical systems.\n\n🔗 *Sources*\nhttps://www.dailysecu.com/news/articleView.html?idxno=210525\nhttps://www.skylabs.io/",
+            "website": "Title: Sky Labs intrusion exposes 343 patient reports; patient count remains unknown\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Medical Data Exposure\nTLP: CLEAR\nCVE: N/A\n\nOverview: Daily Secu reported Sky Labs' incident notice on 27 December: abnormal external access was detected on 23 December and 343 patient reports were exposed. The company says the reports do not contain patient names and cannot alone identify individuals or medical institutions. Exact report fields, number of patients and risk of linkage are not established. The company blocked access, patched the vulnerability, reported to KISA and is investigating.\n\nAffected Technologies: Sky Labs patient reports\n\nImpacted Sectors: Healthcare Sector\n\nTimeline:\n23 December: abnormal access detected.\n27 December: company notice reported by Daily Secu.\n\nMitigation and Immediate Actions:\nHealthcare customers should request the affected report scope from Sky Labs through official channels, assess reidentification risk and preserve relevant records. Do not infer compromise of medical devices or additional clinical systems.\n\nReferences:\nhttps://www.dailysecu.com/news/articleView.html?idxno=210525\nhttps://www.skylabs.io/"
+          },
+          "translations": {
+            "ar": {
+              "title": "اختراق Sky Labs يكشف 343 تقريراً للمرضى؛ عدد المرضى غير مؤكد",
+              "type": "خبر سيبراني – انكشاف بيانات طبية",
+              "product": "Sky Labs patient report systems",
+              "summary": "نقلت Daily Secu إخطار Sky Labs في 27 ديسمبر: رُصد وصول خارجي غير طبيعي في 23 ديسمبر وتسرب 343 تقريراً للمرضى. تقول الشركة إن التقارير لا تتضمن أسماء المرضى ولا تكفي منفردة لتحديد الأفراد أو المؤسسات الطبية. حقول التقارير وعدد المرضى واحتمال الربط ببيانات أخرى غير مؤكدة. حجبت الشركة الوصول وعالجت الثغرة وأبلغت KISA وتواصل التحقيق.",
+              "recommended_action": "على الجهات الصحية طلب نطاق التقارير المتأثرة من Sky Labs عبر قنواتها الرسمية وتقييم مخاطر إعادة تحديد الهوية وحفظ السجلات ذات الصلة. لا تفترض اختراق الأجهزة الطبية أو الأنظمة السريرية الأخرى.",
+              "relevant_audience": "عملاء Sky Labs من الجهات الصحية وفرق الخصوصية والأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – انكشاف بيانات طبية\n\n*المنتج:* Sky Labs patient report systems\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n23 ديسمبر: رصد الوصول غير الطبيعي.\n27 ديسمبر: نشرت Daily Secu تفاصيل إخطار الشركة.\nتوثيق التقرير: 2026-12-28T04:01:40.153Z\n\n🎯 *الجمهور المعني:* عملاء Sky Labs من الجهات الصحية وفرق الخصوصية والأمن\n\n📝 *الملخص*\nنقلت Daily Secu إخطار Sky Labs في 27 ديسمبر: رُصد وصول خارجي غير طبيعي في 23 ديسمبر وتسرب 343 تقريراً للمرضى. تقول الشركة إن التقارير لا تتضمن أسماء المرضى ولا تكفي منفردة لتحديد الأفراد أو المؤسسات الطبية. حقول التقارير وعدد المرضى واحتمال الربط ببيانات أخرى غير مؤكدة. حجبت الشركة الوصول وعالجت الثغرة وأبلغت KISA وتواصل التحقيق.\n\n✅ *الإجراء المطلوب*\nعلى الجهات الصحية طلب نطاق التقارير المتأثرة من Sky Labs عبر قنواتها الرسمية وتقييم مخاطر إعادة تحديد الهوية وحفظ السجلات ذات الصلة. لا تفترض اختراق الأجهزة الطبية أو الأنظمة السريرية الأخرى.\n\n🔗 *المصادر*\nhttps://www.dailysecu.com/news/articleView.html?idxno=210525\nhttps://www.skylabs.io/",
+                "website": "العنوان: اختراق Sky Labs يكشف 343 تقريراً للمرضى؛ عدد المرضى غير مؤكد\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – انكشاف بيانات طبية\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: نقلت Daily Secu إخطار Sky Labs في 27 ديسمبر: رُصد وصول خارجي غير طبيعي في 23 ديسمبر وتسرب 343 تقريراً للمرضى. تقول الشركة إن التقارير لا تتضمن أسماء المرضى ولا تكفي منفردة لتحديد الأفراد أو المؤسسات الطبية. حقول التقارير وعدد المرضى واحتمال الربط ببيانات أخرى غير مؤكدة. حجبت الشركة الوصول وعالجت الثغرة وأبلغت KISA وتواصل التحقيق.\n\nالتقنيات المتأثرة: تقارير المرضى لدى Sky Labs\n\nالقطاعات المتأثرة: القطاع الصحي\n\nالتسلسل الزمني:\n23 ديسمبر: رصد الوصول غير الطبيعي.\n27 ديسمبر: نشرت Daily Secu تفاصيل إخطار الشركة.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الجهات الصحية طلب نطاق التقارير المتأثرة من Sky Labs عبر قنواتها الرسمية وتقييم مخاطر إعادة تحديد الهوية وحفظ السجلات ذات الصلة. لا تفترض اختراق الأجهزة الطبية أو الأنظمة السريرية الأخرى.\n\nالمراجع:\nhttps://www.dailysecu.com/news/articleView.html?idxno=210525\nhttps://www.skylabs.io/"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.dailysecu.com/news/articleView.html?idxno=210525",
+              "https://www.skylabs.io/"
+            ],
+            "checked_at": "2026-12-28T04:59:13.441Z",
+            "reason": "Sources establish the scope or technical impact, not sector-specific targeting."
+          },
+          "delayed_alert": false,
+          "impacted_sectors": [
+            "Healthcare Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-university-tokyo-mdx-i-data-2026-12-25",
       "type": "news",
