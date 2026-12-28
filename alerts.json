@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-28T04:58:47.127Z",
+    "last_included_at": "2026-12-28T06:05:11.550Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,493 @@
     }
   },
   "counts": {
-    "records": 2182,
-    "vulnerability": 555,
-    "news": 1627,
-    "updates": 2189
+    "records": 2186,
+    "vulnerability": 558,
+    "news": 1628,
+    "updates": 2193
   },
   "items": [
+    {
+      "id": "vulnerability-live-halopsa-zero-day-2026-12-27",
+      "type": "vulnerability",
+      "title": "Halo takes hosted instances offline to patch confirmed critical security vulnerabilities",
+      "product": "HaloPSA and HaloITSM",
+      "cves": [],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-28T06:05:11.550Z",
+      "updated_at": "2026-12-28T06:05:11.550Z",
+      "display_identity": {
+        "product": "HaloPSA and HaloITSM",
+        "affected_organizations": [],
+        "company": {
+          "name": "Halo Service Solutions",
+          "domain": "haloservicesolutions.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-halopsa-zero-day-hosted-suspension-2026-12-27",
+          "type": "Vulnerability Alert",
+          "title": "Halo takes hosted instances offline to patch confirmed critical security vulnerabilities",
+          "product": "HaloPSA and HaloITSM",
+          "severity": "Critical",
+          "cves": [],
+          "reported_at": "2026-12-28T06:05:11.550Z",
+          "source_date": "2026-12-27",
+          "sources": [
+            "https://status.haloservicesolutions.com/",
+            "https://www.huntress.com/blog/halo2shell-halopsa"
+          ],
+          "summary": "Halo confirmed a security flaw in its service management platform and took hosted instances offline on 27 December as a precaution. Huntress reports publicly disclosed unauthenticated remote code execution; Halo validated the initial fix and confirmed further vulnerabilities. On 28 December patching worldwide had begun, with stable instances targeted for 06:30 UTC completion; restoration and exact fixed versions are not confirmed. Halo reported no evidence of breach in its WAF logs, which does not rule out compromise. No production exploitation is confirmed.",
+          "recommended_action": "For self-hosted deployments, follow Halo's instructions to restrict access or take instances offline until a vendor-confirmed fixed build is deployed. Hosted customers should follow official status updates. Review suspicious administrative or integration activity and rotate exposed secrets if compromise is confirmed or reasonably suspected.",
+          "relevant_audience": "HaloPSA/HaloITSM administrators, managed service providers and their customers",
+          "display_identity": {
+            "product": "HaloPSA and HaloITSM",
+            "affected_organizations": [],
+            "company": {
+              "name": "Halo Service Solutions",
+              "domain": "haloservicesolutions.com"
+            }
+          },
+          "affected_technologies": [
+            "Halo hosted and self-hosted service-management instances; precise affected/fixed releases not published at verification"
+          ],
+          "timeline": [
+            "27 December: vendor confirmed vulnerability and paused hosted instances.",
+            "28 December: initial fix validated; additional fixes under rollout, stable target 06:30 UTC."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* HaloPSA and HaloITSM\n*Severity:* Critical\n*CVSS:* Not available\n*CVE:* Not assigned\n*Affected versions:* Halo hosted and self-hosted service-management instances; precise affected/fixed releases not published at verification\n\n📅 *Timeline*\n27 December: vendor confirmed vulnerability and paused hosted instances.\n28 December: initial fix validated; additional fixes under rollout, stable target 06:30 UTC.\nReport recorded: 2026-12-28T06:05:11.550Z\n\n🎯 *Relevant audience:* HaloPSA/HaloITSM administrators, managed service providers and their customers\n\n📝 *Summary*\nHalo confirmed a security flaw in its service management platform and took hosted instances offline on 27 December as a precaution. Huntress reports publicly disclosed unauthenticated remote code execution; Halo validated the initial fix and confirmed further vulnerabilities. On 28 December patching worldwide had begun, with stable instances targeted for 06:30 UTC completion; restoration and exact fixed versions are not confirmed. Halo reported no evidence of breach in its WAF logs, which does not rule out compromise. No production exploitation is confirmed.\n\n✅ *Required action*\nFor self-hosted deployments, follow Halo's instructions to restrict access or take instances offline until a vendor-confirmed fixed build is deployed. Hosted customers should follow official status updates. Review suspicious administrative or integration activity and rotate exposed secrets if compromise is confirmed or reasonably suspected.\n\n🔗 *Sources*\nhttps://status.haloservicesolutions.com/\nhttps://www.huntress.com/blog/halo2shell-halopsa",
+            "website": "Title: Halo takes hosted instances offline to patch confirmed critical security vulnerabilities\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: Not assigned\n\nOverview: Halo confirmed a security flaw in its service management platform and took hosted instances offline on 27 December as a precaution. Huntress reports publicly disclosed unauthenticated remote code execution; Halo validated the initial fix and confirmed further vulnerabilities. On 28 December patching worldwide had begun, with stable instances targeted for 06:30 UTC completion; restoration and exact fixed versions are not confirmed. Halo reported no evidence of breach in its WAF logs, which does not rule out compromise. No production exploitation is confirmed.\n\nAffected Technologies: Halo hosted and self-hosted service-management instances; precise affected/fixed releases not published at verification\n\nImpacted Sectors: IT Services Sector\n\nTimeline:\n27 December: vendor confirmed vulnerability and paused hosted instances.\n28 December: initial fix validated; additional fixes under rollout, stable target 06:30 UTC.\n\nMitigation and Immediate Actions:\nFor self-hosted deployments, follow Halo's instructions to restrict access or take instances offline until a vendor-confirmed fixed build is deployed. Hosted customers should follow official status updates. Review suspicious administrative or integration activity and rotate exposed secrets if compromise is confirmed or reasonably suspected.\n\nReferences:\nhttps://status.haloservicesolutions.com/\nhttps://www.huntress.com/blog/halo2shell-halopsa"
+          },
+          "translations": {
+            "ar": {
+              "title": "Halo توقف خدماتها المستضافة احترازياً لإصلاح ثغرات أمنية حرجة مؤكدة",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "HaloPSA and HaloITSM",
+              "summary": "أكدت Halo ثغرة أمنية في منصة إدارة الخدمات وأوقفت النسخ المستضافة احترازياً في 27 ديسمبر. أفادت Huntress بالإفصاح العلني عن ثغرة لتنفيذ أوامر عن بعد دون مصادقة؛ تحققت Halo من الإصلاح الأولي وأكدت ثغرات إضافية. وفي 28 ديسمبر بدأ نشر الإصلاحات عالمياً مع استهداف إكمال الإصدارات المستقرة عند 06:30 UTC؛ لم تتأكد استعادة الخدمة أو أرقام الإصدارات المعالجة. قالت Halo إن سجلات WAF لم تظهر دليلاً على اختراق، ولا ينفي ذلك وقوعه. لم يثبت استغلال في الإنتاج.",
+              "recommended_action": "على مسؤولي النسخ المستضافة ذاتياً اتباع تعليمات Halo لتقييد الوصول أو إيقاف النسخ إلى حين نشر إصدار يؤكد المزود إصلاحه. على عملاء الاستضافة متابعة حالة الخدمة الرسمية. راجع النشاط الإداري والتكاملات المشبوهة وغيّر الأسرار المكشوفة إذا ثبت الاختراق أو وجد اشتباه مبرر.",
+              "relevant_audience": "مسؤولو HaloPSA وHaloITSM ومقدمو الخدمات المدارة وعملاؤهم",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* HaloPSA and HaloITSM\n*الخطورة:* حرجة\n*CVSS:* غير متاح\n*CVE:* غير متاح\n*الإصدارات المتأثرة:* منصات Halo لإدارة الخدمات المستضافة وذاتية الاستضافة؛ الإصدارات المتأثرة والمعالجة غير محددة عند التحقق\n\n📅 *التسلسل الزمني*\n27 ديسمبر: تأكيد الثغرة وإيقاف النسخ المستضافة.\n28 ديسمبر: التحقق من الإصلاح الأولي ونشر إصلاحات إضافية؛ الوقت المستهدف 06:30 UTC.\nتوثيق التقرير: 2026-12-28T06:05:11.550Z\n\n🎯 *الجمهور المعني:* مسؤولو HaloPSA وHaloITSM ومقدمو الخدمات المدارة وعملاؤهم\n\n📝 *الملخص*\nأكدت Halo ثغرة أمنية في منصة إدارة الخدمات وأوقفت النسخ المستضافة احترازياً في 27 ديسمبر. أفادت Huntress بالإفصاح العلني عن ثغرة لتنفيذ أوامر عن بعد دون مصادقة؛ تحققت Halo من الإصلاح الأولي وأكدت ثغرات إضافية. وفي 28 ديسمبر بدأ نشر الإصلاحات عالمياً مع استهداف إكمال الإصدارات المستقرة عند 06:30 UTC؛ لم تتأكد استعادة الخدمة أو أرقام الإصدارات المعالجة. قالت Halo إن سجلات WAF لم تظهر دليلاً على اختراق، ولا ينفي ذلك وقوعه. لم يثبت استغلال في الإنتاج.\n\n✅ *الإجراء المطلوب*\nعلى مسؤولي النسخ المستضافة ذاتياً اتباع تعليمات Halo لتقييد الوصول أو إيقاف النسخ إلى حين نشر إصدار يؤكد المزود إصلاحه. على عملاء الاستضافة متابعة حالة الخدمة الرسمية. راجع النشاط الإداري والتكاملات المشبوهة وغيّر الأسرار المكشوفة إذا ثبت الاختراق أو وجد اشتباه مبرر.\n\n🔗 *المصادر*\nhttps://status.haloservicesolutions.com/\nhttps://www.huntress.com/blog/halo2shell-halopsa",
+                "website": "العنوان: Halo توقف خدماتها المستضافة احترازياً لإصلاح ثغرات أمنية حرجة مؤكدة\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: غير متاح\n\nنظرة عامة: أكدت Halo ثغرة أمنية في منصة إدارة الخدمات وأوقفت النسخ المستضافة احترازياً في 27 ديسمبر. أفادت Huntress بالإفصاح العلني عن ثغرة لتنفيذ أوامر عن بعد دون مصادقة؛ تحققت Halo من الإصلاح الأولي وأكدت ثغرات إضافية. وفي 28 ديسمبر بدأ نشر الإصلاحات عالمياً مع استهداف إكمال الإصدارات المستقرة عند 06:30 UTC؛ لم تتأكد استعادة الخدمة أو أرقام الإصدارات المعالجة. قالت Halo إن سجلات WAF لم تظهر دليلاً على اختراق، ولا ينفي ذلك وقوعه. لم يثبت استغلال في الإنتاج.\n\nالتقنيات المتأثرة: منصات Halo لإدارة الخدمات المستضافة وذاتية الاستضافة؛ الإصدارات المتأثرة والمعالجة غير محددة عند التحقق\n\nالقطاعات المتأثرة: قطاع خدمات تقنية المعلومات\n\nالتسلسل الزمني:\n27 ديسمبر: تأكيد الثغرة وإيقاف النسخ المستضافة.\n28 ديسمبر: التحقق من الإصلاح الأولي ونشر إصلاحات إضافية؛ الوقت المستهدف 06:30 UTC.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى مسؤولي النسخ المستضافة ذاتياً اتباع تعليمات Halo لتقييد الوصول أو إيقاف النسخ إلى حين نشر إصدار يؤكد المزود إصلاحه. على عملاء الاستضافة متابعة حالة الخدمة الرسمية. راجع النشاط الإداري والتكاملات المشبوهة وغيّر الأسرار المكشوفة إذا ثبت الاختراق أو وجد اشتباه مبرر.\n\nالمراجع:\nhttps://status.haloservicesolutions.com/\nhttps://www.huntress.com/blog/halo2shell-halopsa"
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://status.haloservicesolutions.com/",
+              "https://www.huntress.com/blog/halo2shell-halopsa"
+            ],
+            "checked_at": "2026-12-28T06:05:11.550Z",
+            "reason": "Sources establish technical scope or impact, not sector-specific targeting."
+          },
+          "delayed_alert": false,
+          "impacted_sectors": [
+            "IT Services Sector"
+          ],
+          "assessment": {
+            "vendor": "Halo Service Solutions",
+            "product": "HaloPSA and HaloITSM",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://status.haloservicesolutions.com/",
+                "https://www.huntress.com/blog/halo2shell-halopsa"
+              ],
+              "reviewed_at": "2026-12-28T06:05:11.550Z",
+              "notes": "Halo confirmed a security flaw in its service management platform and took hosted instances offline on 27 December as a precaution. Huntress reports publicly disclosed unauthenticated remote code execution; Halo validated the initial fix and confirmed further vulnerabilities. On 28 December patching worldwide had begun, with stable instances targeted for 06:30 UTC completion; restoration and exact fixed versions are not confirmed. Halo reported no evidence of breach in its WAF logs, which does not rule out compromise. No production exploitation is confirmed."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://status.haloservicesolutions.com/",
+                "https://www.huntress.com/blog/halo2shell-halopsa"
+              ],
+              "reviewed_at": "2026-12-28T06:05:11.550Z",
+              "notes": "Vendor describes public hosted web platform WAF controls and advises self-hosted users to restrict exposed service or take it down; individual deployment exposure varies."
+            },
+            "components": [
+              {
+                "cve": null,
+                "product": "HaloPSA and HaloITSM",
+                "affected_versions": "Halo hosted and self-hosted service-management instances; precise affected/fixed releases not published at verification",
+                "fixed_versions": [],
+                "cvss": null,
+                "cvss_version": null,
+                "source": "https://status.haloservicesolutions.com/",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-149118",
+      "type": "vulnerability",
+      "title": "Apache ActiveMQ fixes critical pre-authentication code execution flaw in enabled WebSocket connectors",
+      "product": "Apache ActiveMQ Classic",
+      "cves": [
+        "CVE-2026-149118"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-28T06:05:11.550Z",
+      "updated_at": "2026-12-28T06:05:11.550Z",
+      "display_identity": {
+        "product": "Apache ActiveMQ Classic",
+        "affected_organizations": [],
+        "company": {
+          "name": "Apache Software Foundation",
+          "domain": "apache.org"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-apache-activemq-cve-2026-149118",
+          "type": "Vulnerability Alert",
+          "title": "Apache ActiveMQ fixes critical pre-authentication code execution flaw in enabled WebSocket connectors",
+          "product": "Apache ActiveMQ Classic",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-149118"
+          ],
+          "reported_at": "2026-12-28T06:05:11.550Z",
+          "source_date": "2026-12-27",
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-149118",
+            "https://activemq.apache.org/components/classic/download/",
+            "https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
+          ],
+          "summary": "The Apache CNA rated CVE-2026-149118 Critical. A remote unauthenticated party may execute code as the broker process if a WebSocket connector is enabled and reachable; processing occurs before broker authentication. WebSocket is disabled in the standard current configuration. Affected versions are 5.14.0 to before 5.19.13 and 6.0.0 to before 6.4.1; Apache lists both fixed versions as released on 25 December. No confirmed real-world exploitation or working public exploit was identified. No numerical CVSS score is published by the CNA.",
+          "recommended_action": "Upgrade affected ActiveMQ Classic installations to 5.19.13 or 6.4.1. Until patched, disable unnecessary WebSocket connectors or restrict them to trusted clients, and verify the intended configuration and version. Review relevant broker logs for unexplained activity.",
+          "relevant_audience": "Apache ActiveMQ Classic administrators and application owners",
+          "display_identity": {
+            "product": "Apache ActiveMQ Classic",
+            "affected_organizations": [],
+            "company": {
+              "name": "Apache Software Foundation",
+              "domain": "apache.org"
+            }
+          },
+          "affected_technologies": [
+            "Apache ActiveMQ 5.14.0–<5.19.13 and 6.0.0–<6.4.1 with enabled reachable WS/WSS connector"
+          ],
+          "timeline": [
+            "25 December: fixed releases listed by Apache.",
+            "27 December: CNA published CVE."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Apache ActiveMQ Classic\n*Severity:* Critical\n*CVSS:* Not available\n*CVE:* CVE-2026-149118\n*Affected versions:* Apache ActiveMQ 5.14.0–<5.19.13 and 6.0.0–<6.4.1 with enabled reachable WS/WSS connector\n\n📅 *Timeline*\n25 December: fixed releases listed by Apache.\n27 December: CNA published CVE.\nReport recorded: 2026-12-28T06:05:11.550Z\n\n🎯 *Relevant audience:* Apache ActiveMQ Classic administrators and application owners\n\n📝 *Summary*\nThe Apache CNA rated CVE-2026-149118 Critical. A remote unauthenticated party may execute code as the broker process if a WebSocket connector is enabled and reachable; processing occurs before broker authentication. WebSocket is disabled in the standard current configuration. Affected versions are 5.14.0 to before 5.19.13 and 6.0.0 to before 6.4.1; Apache lists both fixed versions as released on 25 December. No confirmed real-world exploitation or working public exploit was identified. No numerical CVSS score is published by the CNA.\n\n✅ *Required action*\nUpgrade affected ActiveMQ Classic installations to 5.19.13 or 6.4.1. Until patched, disable unnecessary WebSocket connectors or restrict them to trusted clients, and verify the intended configuration and version. Review relevant broker logs for unexplained activity.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-149118\nhttps://activemq.apache.org/components/classic/download/\nhttps://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq",
+            "website": "Title: Apache ActiveMQ fixes critical pre-authentication code execution flaw in enabled WebSocket connectors\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-149118\n\nOverview: The Apache CNA rated CVE-2026-149118 Critical. A remote unauthenticated party may execute code as the broker process if a WebSocket connector is enabled and reachable; processing occurs before broker authentication. WebSocket is disabled in the standard current configuration. Affected versions are 5.14.0 to before 5.19.13 and 6.0.0 to before 6.4.1; Apache lists both fixed versions as released on 25 December. No confirmed real-world exploitation or working public exploit was identified. No numerical CVSS score is published by the CNA.\n\nAffected Technologies: Apache ActiveMQ 5.14.0–<5.19.13 and 6.0.0–<6.4.1 with enabled reachable WS/WSS connector\n\nTimeline:\n25 December: fixed releases listed by Apache.\n27 December: CNA published CVE.\n\nMitigation and Immediate Actions:\nUpgrade affected ActiveMQ Classic installations to 5.19.13 or 6.4.1. Until patched, disable unnecessary WebSocket connectors or restrict them to trusted clients, and verify the intended configuration and version. Review relevant broker logs for unexplained activity.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-149118\nhttps://activemq.apache.org/components/classic/download/\nhttps://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
+          },
+          "translations": {
+            "ar": {
+              "title": "إصلاح ثغرة حرجة في Apache ActiveMQ لتنفيذ أوامر قبل المصادقة عند تفعيل WebSocket",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Apache ActiveMQ Classic",
+              "summary": "صنفت Apache الثغرة CVE-2026-149118 حرجة. قد ينفذ طرف بعيد غير مصادق عليه أوامر بصلاحيات عملية الوسيط إذا كان موصل WebSocket مفعلًا ويمكن الوصول إليه؛ تحدث المعالجة قبل مصادقة الوسيط. الموصل معطل في الإعداد القياسي الحالي. تشمل الإصدارات المتأثرة 5.14.0 إلى ما قبل 5.19.13 و6.0.0 إلى ما قبل 6.4.1؛ ظهر الإصداران المعالجان في قائمة Apache في 25 ديسمبر. لم يثبت استغلال فعلي أو استغلال علني عامل. لم تنشر الجهة المخصصة درجة CVSS رقمية.",
+              "recommended_action": "حدّث نسخ ActiveMQ Classic المتأثرة إلى 5.19.13 أو 6.4.1. إلى حين التحديث عطّل موصلات WebSocket غير اللازمة أو اقصرها على العملاء الموثوقين، وتحقق من الإعداد والإصدار. راجع سجلات الوسيط للنشاط غير المبرر.",
+              "relevant_audience": "مسؤولو Apache ActiveMQ Classic ومالكو التطبيقات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Apache ActiveMQ Classic\n*الخطورة:* حرجة\n*CVSS:* غير متاح\n*CVE:* CVE-2026-149118\n*الإصدارات المتأثرة:* Apache ActiveMQ 5.14.0 إلى ما قبل 5.19.13 و6.0.0 إلى ما قبل 6.4.1 مع موصل WS/WSS مفعل ويمكن الوصول إليه\n\n📅 *التسلسل الزمني*\n25 ديسمبر: أدرجت Apache الإصدارين المعالجين.\n27 ديسمبر: نشر سجل CVE.\nتوثيق التقرير: 2026-12-28T06:05:11.550Z\n\n🎯 *الجمهور المعني:* مسؤولو Apache ActiveMQ Classic ومالكو التطبيقات\n\n📝 *الملخص*\nصنفت Apache الثغرة CVE-2026-149118 حرجة. قد ينفذ طرف بعيد غير مصادق عليه أوامر بصلاحيات عملية الوسيط إذا كان موصل WebSocket مفعلًا ويمكن الوصول إليه؛ تحدث المعالجة قبل مصادقة الوسيط. الموصل معطل في الإعداد القياسي الحالي. تشمل الإصدارات المتأثرة 5.14.0 إلى ما قبل 5.19.13 و6.0.0 إلى ما قبل 6.4.1؛ ظهر الإصداران المعالجان في قائمة Apache في 25 ديسمبر. لم يثبت استغلال فعلي أو استغلال علني عامل. لم تنشر الجهة المخصصة درجة CVSS رقمية.\n\n✅ *الإجراء المطلوب*\nحدّث نسخ ActiveMQ Classic المتأثرة إلى 5.19.13 أو 6.4.1. إلى حين التحديث عطّل موصلات WebSocket غير اللازمة أو اقصرها على العملاء الموثوقين، وتحقق من الإعداد والإصدار. راجع سجلات الوسيط للنشاط غير المبرر.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-149118\nhttps://activemq.apache.org/components/classic/download/\nhttps://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq",
+                "website": "العنوان: إصلاح ثغرة حرجة في Apache ActiveMQ لتنفيذ أوامر قبل المصادقة عند تفعيل WebSocket\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-149118\n\nنظرة عامة: صنفت Apache الثغرة CVE-2026-149118 حرجة. قد ينفذ طرف بعيد غير مصادق عليه أوامر بصلاحيات عملية الوسيط إذا كان موصل WebSocket مفعلًا ويمكن الوصول إليه؛ تحدث المعالجة قبل مصادقة الوسيط. الموصل معطل في الإعداد القياسي الحالي. تشمل الإصدارات المتأثرة 5.14.0 إلى ما قبل 5.19.13 و6.0.0 إلى ما قبل 6.4.1؛ ظهر الإصداران المعالجان في قائمة Apache في 25 ديسمبر. لم يثبت استغلال فعلي أو استغلال علني عامل. لم تنشر الجهة المخصصة درجة CVSS رقمية.\n\nالتقنيات المتأثرة: Apache ActiveMQ 5.14.0 إلى ما قبل 5.19.13 و6.0.0 إلى ما قبل 6.4.1 مع موصل WS/WSS مفعل ويمكن الوصول إليه\n\nالتسلسل الزمني:\n25 ديسمبر: أدرجت Apache الإصدارين المعالجين.\n27 ديسمبر: نشر سجل CVE.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث نسخ ActiveMQ Classic المتأثرة إلى 5.19.13 أو 6.4.1. إلى حين التحديث عطّل موصلات WebSocket غير اللازمة أو اقصرها على العملاء الموثوقين، وتحقق من الإعداد والإصدار. راجع سجلات الوسيط للنشاط غير المبرر.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-149118\nhttps://activemq.apache.org/components/classic/download/\nhttps://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-149118",
+              "https://activemq.apache.org/components/classic/download/",
+              "https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
+            ],
+            "checked_at": "2026-12-28T06:05:11.550Z",
+            "reason": "Sources establish technical scope or impact, not sector-specific targeting."
+          },
+          "delayed_alert": false,
+          "assessment": {
+            "vendor": "Apache Software Foundation",
+            "product": "Apache ActiveMQ Classic",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "yes",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-149118",
+                "https://activemq.apache.org/components/classic/download/",
+                "https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
+              ],
+              "reviewed_at": "2026-12-28T06:05:11.550Z",
+              "notes": "The Apache CNA rated CVE-2026-149118 Critical. A remote unauthenticated party may execute code as the broker process if a WebSocket connector is enabled and reachable; processing occurs before broker authentication. WebSocket is disabled in the standard current configuration. Affected versions are 5.14.0 to before 5.19.13 and 6.0.0 to before 6.4.1; Apache lists both fixed versions as released on 25 December. No confirmed real-world exploitation or working public exploit was identified. No numerical CVSS score is published by the CNA."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-149118",
+                "https://activemq.apache.org/components/classic/download/",
+                "https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq"
+              ],
+              "reviewed_at": "2026-12-28T06:05:11.550Z",
+              "notes": "Apache CNA documents an enabled reachable WebSocket connector; project describes use with web applications over WebSockets. Public accessibility depends on deployment, not default."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-149118",
+                "product": "Apache ActiveMQ Classic",
+                "affected_versions": "Apache ActiveMQ 5.14.0–<5.19.13 and 6.0.0–<6.4.1 with enabled reachable WS/WSS connector",
+                "fixed_versions": [
+                  "5.19.13",
+                  "6.4.1"
+                ],
+                "cvss": null,
+                "cvss_version": null,
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-149118",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-160176",
+      "type": "vulnerability",
+      "title": "Critical D-Link camera vulnerability reported with public exploit disclosure",
+      "product": "D-Link DCS-6501LH camera",
+      "cves": [
+        "CVE-2026-160176"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-28T06:05:11.550Z",
+      "updated_at": "2026-12-28T06:05:11.550Z",
+      "display_identity": {
+        "product": "D-Link DCS-6501LH camera",
+        "affected_organizations": [],
+        "company": {
+          "name": "D-Link",
+          "domain": "dlink.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-dlink-dcs-6501lh-cve-2026-160176",
+          "type": "Vulnerability Alert",
+          "title": "Critical D-Link camera vulnerability reported with public exploit disclosure",
+          "product": "D-Link DCS-6501LH camera",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-160176"
+          ],
+          "reported_at": "2026-12-28T06:05:11.550Z",
+          "source_date": "2026-12-27",
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-160176",
+            "https://support.dlink.com/resource/products/DCS-6501LH/REVC1/FIRMWARE/",
+            "https://support.dlink.com/productinfo.aspx?m=DCS-6501LH"
+          ],
+          "summary": "VulDB CNA published CVE-2026-160176 rated 10.0 Critical in DCS-6501LH firmware 3.03.02. The record describes remotely reachable OS command injection without authentication or user interaction and reports a public exploit disclosure. Independent working exploit verification and real-world exploitation are not established. D-Link's support listing includes the affected version, but a fixed build for this CVE was not verified. The usual public placement of the affected process is unknown.",
+          "recommended_action": "Check exact camera model, hardware revision and firmware with D-Link. Restrict access to trusted networks and remove unnecessary external exposure. Obtain a vendor-confirmed fixed build; if no fix is available and risk cannot be contained, consider replacement. Review unexpected configuration or device activity.",
+          "relevant_audience": "Owners and administrators of D-Link DCS-6501LH cameras",
+          "display_identity": {
+            "product": "D-Link DCS-6501LH camera",
+            "affected_organizations": [],
+            "company": {
+              "name": "D-Link",
+              "domain": "dlink.com"
+            }
+          },
+          "affected_technologies": [
+            "DCS-6501LH firmware 3.03.02"
+          ],
+          "timeline": [
+            "27 December: vulnerable firmware and public exploit disclosure recorded by CNA."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* D-Link DCS-6501LH camera\n*Severity:* Critical\n*CVSS:* 10\n*CVE:* CVE-2026-160176\n*Affected versions:* DCS-6501LH firmware 3.03.02\n\n📅 *Timeline*\n27 December: vulnerable firmware and public exploit disclosure recorded by CNA.\nReport recorded: 2026-12-28T06:05:11.550Z\n\n🎯 *Relevant audience:* Owners and administrators of D-Link DCS-6501LH cameras\n\n📝 *Summary*\nVulDB CNA published CVE-2026-160176 rated 10.0 Critical in DCS-6501LH firmware 3.03.02. The record describes remotely reachable OS command injection without authentication or user interaction and reports a public exploit disclosure. Independent working exploit verification and real-world exploitation are not established. D-Link's support listing includes the affected version, but a fixed build for this CVE was not verified. The usual public placement of the affected process is unknown.\n\n✅ *Required action*\nCheck exact camera model, hardware revision and firmware with D-Link. Restrict access to trusted networks and remove unnecessary external exposure. Obtain a vendor-confirmed fixed build; if no fix is available and risk cannot be contained, consider replacement. Review unexpected configuration or device activity.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-160176\nhttps://support.dlink.com/resource/products/DCS-6501LH/REVC1/FIRMWARE/\nhttps://support.dlink.com/productinfo.aspx?m=DCS-6501LH",
+            "website": "Title: Critical D-Link camera vulnerability reported with public exploit disclosure\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 10\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-160176\n\nOverview: VulDB CNA published CVE-2026-160176 rated 10.0 Critical in DCS-6501LH firmware 3.03.02. The record describes remotely reachable OS command injection without authentication or user interaction and reports a public exploit disclosure. Independent working exploit verification and real-world exploitation are not established. D-Link's support listing includes the affected version, but a fixed build for this CVE was not verified. The usual public placement of the affected process is unknown.\n\nAffected Technologies: DCS-6501LH firmware 3.03.02\n\nTimeline:\n27 December: vulnerable firmware and public exploit disclosure recorded by CNA.\n\nMitigation and Immediate Actions:\nCheck exact camera model, hardware revision and firmware with D-Link. Restrict access to trusted networks and remove unnecessary external exposure. Obtain a vendor-confirmed fixed build; if no fix is available and risk cannot be contained, consider replacement. Review unexpected configuration or device activity.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-160176\nhttps://support.dlink.com/resource/products/DCS-6501LH/REVC1/FIRMWARE/\nhttps://support.dlink.com/productinfo.aspx?m=DCS-6501LH"
+          },
+          "translations": {
+            "ar": {
+              "title": "الإبلاغ عن ثغرة حرجة في كاميرا D-Link مع إفصاح عن استغلال علني",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "D-Link DCS-6501LH camera",
+              "summary": "نشرت VulDB الثغرة CVE-2026-160176 بتقييم 10.0 حرجة في البرنامج الثابت 3.03.02 لطراز DCS-6501LH. يصف سجلها حقن أوامر يمكن الوصول إليه عن بعد دون مصادقة أو تفاعل مستخدم ويشير إلى إفصاح عن استغلال علني. لم يثبت بشكل مستقل عمل الاستغلال أو استخدامه فعلياً. تتضمن قائمة دعم D-Link الإصدار المتأثر، دون تحقق من إصدار يصلح هذه الثغرة. لم يتحدد الانكشاف المعتاد للعملية المتأثرة للعامة.",
+              "recommended_action": "تحقق من طراز الكاميرا وإصدار العتاد والبرنامج الثابت مع D-Link. اقصر الوصول على الشبكات الموثوقة وأزل الانكشاف الخارجي غير اللازم. اطلب إصداراً يؤكد المزود إصلاحه؛ إذا لم يتوفر وتعذر الحد من المخاطر فادرس الاستبدال. راجع أي تغييرات أو نشاط غير متوقع.",
+              "relevant_audience": "مالكو ومسؤولو كاميرات D-Link DCS-6501LH",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* D-Link DCS-6501LH camera\n*الخطورة:* حرجة\n*CVSS:* 10\n*CVE:* CVE-2026-160176\n*الإصدارات المتأثرة:* البرنامج الثابت 3.03.02 لطراز DCS-6501LH\n\n📅 *التسلسل الزمني*\n27 ديسمبر: سجلت الجهة المخصصة البرنامج الثابت المتأثر والإفصاح عن استغلال علني.\nتوثيق التقرير: 2026-12-28T06:05:11.550Z\n\n🎯 *الجمهور المعني:* مالكو ومسؤولو كاميرات D-Link DCS-6501LH\n\n📝 *الملخص*\nنشرت VulDB الثغرة CVE-2026-160176 بتقييم 10.0 حرجة في البرنامج الثابت 3.03.02 لطراز DCS-6501LH. يصف سجلها حقن أوامر يمكن الوصول إليه عن بعد دون مصادقة أو تفاعل مستخدم ويشير إلى إفصاح عن استغلال علني. لم يثبت بشكل مستقل عمل الاستغلال أو استخدامه فعلياً. تتضمن قائمة دعم D-Link الإصدار المتأثر، دون تحقق من إصدار يصلح هذه الثغرة. لم يتحدد الانكشاف المعتاد للعملية المتأثرة للعامة.\n\n✅ *الإجراء المطلوب*\nتحقق من طراز الكاميرا وإصدار العتاد والبرنامج الثابت مع D-Link. اقصر الوصول على الشبكات الموثوقة وأزل الانكشاف الخارجي غير اللازم. اطلب إصداراً يؤكد المزود إصلاحه؛ إذا لم يتوفر وتعذر الحد من المخاطر فادرس الاستبدال. راجع أي تغييرات أو نشاط غير متوقع.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-160176\nhttps://support.dlink.com/resource/products/DCS-6501LH/REVC1/FIRMWARE/\nhttps://support.dlink.com/productinfo.aspx?m=DCS-6501LH",
+                "website": "العنوان: الإبلاغ عن ثغرة حرجة في كاميرا D-Link مع إفصاح عن استغلال علني\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 10\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-160176\n\nنظرة عامة: نشرت VulDB الثغرة CVE-2026-160176 بتقييم 10.0 حرجة في البرنامج الثابت 3.03.02 لطراز DCS-6501LH. يصف سجلها حقن أوامر يمكن الوصول إليه عن بعد دون مصادقة أو تفاعل مستخدم ويشير إلى إفصاح عن استغلال علني. لم يثبت بشكل مستقل عمل الاستغلال أو استخدامه فعلياً. تتضمن قائمة دعم D-Link الإصدار المتأثر، دون تحقق من إصدار يصلح هذه الثغرة. لم يتحدد الانكشاف المعتاد للعملية المتأثرة للعامة.\n\nالتقنيات المتأثرة: البرنامج الثابت 3.03.02 لطراز DCS-6501LH\n\nالتسلسل الزمني:\n27 ديسمبر: سجلت الجهة المخصصة البرنامج الثابت المتأثر والإفصاح عن استغلال علني.\n\nإجراءات التخفيف والإجراءات الفورية:\nتحقق من طراز الكاميرا وإصدار العتاد والبرنامج الثابت مع D-Link. اقصر الوصول على الشبكات الموثوقة وأزل الانكشاف الخارجي غير اللازم. اطلب إصداراً يؤكد المزود إصلاحه؛ إذا لم يتوفر وتعذر الحد من المخاطر فادرس الاستبدال. راجع أي تغييرات أو نشاط غير متوقع.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-160176\nhttps://support.dlink.com/resource/products/DCS-6501LH/REVC1/FIRMWARE/\nhttps://support.dlink.com/productinfo.aspx?m=DCS-6501LH"
+              }
+            }
+          },
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-160176",
+              "https://support.dlink.com/resource/products/DCS-6501LH/REVC1/FIRMWARE/",
+              "https://support.dlink.com/productinfo.aspx?m=DCS-6501LH"
+            ],
+            "checked_at": "2026-12-28T06:05:11.550Z",
+            "reason": "Sources establish technical scope or impact, not sector-specific targeting."
+          },
+          "delayed_alert": false,
+          "cvss": 10,
+          "assessment": {
+            "vendor": "D-Link",
+            "product": "D-Link DCS-6501LH camera",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-160176",
+                "https://support.dlink.com/resource/products/DCS-6501LH/REVC1/FIRMWARE/",
+                "https://support.dlink.com/productinfo.aspx?m=DCS-6501LH"
+              ],
+              "reviewed_at": "2026-12-28T06:05:11.550Z",
+              "notes": "VulDB CNA published CVE-2026-160176 rated 10.0 Critical in DCS-6501LH firmware 3.03.02. The record describes remotely reachable OS command injection without authentication or user interaction and reports a public exploit disclosure. Independent working exploit verification and real-world exploitation are not established. D-Link's support listing includes the affected version, but a fixed build for this CVE was not verified. The usual public placement of the affected process is unknown."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-160176",
+                "https://support.dlink.com/resource/products/DCS-6501LH/REVC1/FIRMWARE/",
+                "https://support.dlink.com/productinfo.aspx?m=DCS-6501LH"
+              ],
+              "reviewed_at": "2026-12-28T06:05:11.550Z",
+              "notes": "CNA documents remote vector; vendor documents Wi-Fi smart camera, but no verified evidence of ordinary public exposure for affected process."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-160176",
+                "product": "D-Link DCS-6501LH camera",
+                "affected_versions": "DCS-6501LH firmware 3.03.02",
+                "fixed_versions": [],
+                "cvss": 10,
+                "cvss_version": "4.0",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-160176",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-globalfm-insurance-data-2026-12-09",
+      "type": "news",
+      "title": "South Korean insurance intermediary Global Financial Sales reports unauthorized access and possible sensitive-data exposure",
+      "product": "Global Financial Sales sales support system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T05:01:26.893Z",
+      "updated_at": "2026-12-28T05:01:26.893Z",
+      "display_identity": {
+        "product": "Global Financial Sales sales support system",
+        "affected_organizations": [
+          {
+            "name": "Global Financial Sales",
+            "domain": "globalfm.kr"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-globalfm-insurance-data-2026-12-09",
+          "type": "Cyber News – Potential Data Exposure",
+          "title": "South Korean insurance intermediary Global Financial Sales reports unauthorized access and possible sensitive-data exposure",
+          "product": "Global Financial Sales sales support system",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-28T05:01:26.893Z",
+          "source_date": "2026-12-11",
+          "sources": [
+            "https://www.globalfm.kr/page/home",
+            "https://www.dailysecu.com/news/articleView.html?idxno=210192",
+            "https://dazabi.com/news/?category=iz-insurance-news&story=iz-wire-20261212-globalfm-privacy-notice"
+          ],
+          "summary": "The company's indexed notice confirms unauthorized access to its internal sales support system on 8 December, detected 9 December. An API weakness was exploited and a partner account used to query some customer and staff data. Potentially exposed categories include insurance contract and contact information, employee and agent identifiers and bank account information. Exact records extracted, victim count and any direct insurer-system compromise are unconfirmed. The company blocked the affected account, patched the issue on 9 December and preserved logs; reporting of its notice dates publication to 11 December.",
+          "recommended_action": "Coordinate affected-policy review with Global Financial Sales, review partner-account access and unusual queries, preserve evidence and caution affected customers and staff about impersonation and fraudulent payment or claims requests.",
+          "relevant_audience": "Global Financial Sales customers, insurance partners and staff",
+          "display_identity": {
+            "product": "Global Financial Sales sales support system",
+            "affected_organizations": [
+              {
+                "name": "Global Financial Sales",
+                "domain": "globalfm.kr"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Global Financial Sales internal sales support system"
+          ],
+          "timeline": [
+            "8 December: unauthorized access and data queries.",
+            "9 December: detected, blocked and patched.",
+            "11 December: notice published according to insurance-sector reporting."
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal disclosure: 2026-12-11. Remains actionable; identified in a later public-source review.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Potential Data Exposure\n\n*Product:* Global Financial Sales sales support system\n*Severity:* Not rated\n\n📅 *Timeline*\n8 December: unauthorized access and data queries.\n9 December: detected, blocked and patched.\n11 December: notice published according to insurance-sector reporting.\nReport recorded: 2026-12-28T05:01:26.893Z\n\n🎯 *Relevant audience:* Global Financial Sales customers, insurance partners and staff\n\n📝 *Summary*\nThe company's indexed notice confirms unauthorized access to its internal sales support system on 8 December, detected 9 December. An API weakness was exploited and a partner account used to query some customer and staff data. Potentially exposed categories include insurance contract and contact information, employee and agent identifiers and bank account information. Exact records extracted, victim count and any direct insurer-system compromise are unconfirmed. The company blocked the affected account, patched the issue on 9 December and preserved logs; reporting of its notice dates publication to 11 December.\n\n✅ *Required action*\nCoordinate affected-policy review with Global Financial Sales, review partner-account access and unusual queries, preserve evidence and caution affected customers and staff about impersonation and fraudulent payment or claims requests.\n\n🔗 *Sources*\nhttps://www.globalfm.kr/page/home\nhttps://www.dailysecu.com/news/articleView.html?idxno=210192\nhttps://dazabi.com/news/?category=iz-insurance-news&story=iz-wire-20261212-globalfm-privacy-notice",
+            "website": "Title: South Korean insurance intermediary Global Financial Sales reports unauthorized access and possible sensitive-data exposure\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Potential Data Exposure\nTLP: CLEAR\nCVE: N/A\n\nOverview: The company's indexed notice confirms unauthorized access to its internal sales support system on 8 December, detected 9 December. An API weakness was exploited and a partner account used to query some customer and staff data. Potentially exposed categories include insurance contract and contact information, employee and agent identifiers and bank account information. Exact records extracted, victim count and any direct insurer-system compromise are unconfirmed. The company blocked the affected account, patched the issue on 9 December and preserved logs; reporting of its notice dates publication to 11 December.\n\nAffected Technologies: Global Financial Sales internal sales support system\n\nImpacted Sectors: Financial Sector\n\nTimeline:\n8 December: unauthorized access and data queries.\n9 December: detected, blocked and patched.\n11 December: notice published according to insurance-sector reporting.\n\nMitigation and Immediate Actions:\nCoordinate affected-policy review with Global Financial Sales, review partner-account access and unusual queries, preserve evidence and caution affected customers and staff about impersonation and fraudulent payment or claims requests.\n\nReferences:\nhttps://www.globalfm.kr/page/home\nhttps://www.dailysecu.com/news/articleView.html?idxno=210192\nhttps://dazabi.com/news/?category=iz-insurance-news&story=iz-wire-20261212-globalfm-privacy-notice"
+          },
+          "translations": {
+            "ar": {
+              "title": "وسيط التأمين الكوري Global Financial Sales يبلغ عن وصول غير مصرح به واحتمال انكشاف بيانات حساسة",
+              "type": "خبر سيبراني – احتمال انكشاف بيانات",
+              "product": "Global Financial Sales sales support system",
+              "summary": "يؤكد إخطار الشركة المفهرس وصولاً غير مصرح به إلى نظام دعم المبيعات الداخلي في 8 ديسمبر رُصد في 9 ديسمبر. استُغلت ثغرة API واستُخدم حساب شريك للاستعلام عن بعض بيانات العملاء والعاملين. تشمل الفئات المحتمل انكشافها معلومات عقود التأمين والاتصال ومعرفات الموظفين والوكلاء ومعلومات الحسابات المصرفية. السجلات المستخرجة وعدد المتضررين واختراق أنظمة شركات التأمين مباشرة غير مؤكدة. حجبت الشركة الحساب المتأثر وعالجت الثغرة في 9 ديسمبر وحفظت السجلات؛ وتؤرخ تغطية الإخطار نشره في 11 ديسمبر.",
+              "recommended_action": "نسّق مراجعة وثائق التأمين المتأثرة مع الشركة وراجع وصول حسابات الشركاء والاستعلامات غير المعتادة واحفظ الأدلة وحذّر العملاء والعاملين من انتحال الهوية وطلبات المدفوعات أو المطالبات الاحتيالية.",
+              "relevant_audience": "عملاء Global Financial Sales وشركاؤها من شركات التأمين والعاملون",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح: 2026-12-11. لا يزال ذا أهمية؛ رُصد خلال مراجعة لاحقة.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – احتمال انكشاف بيانات\n\n*المنتج:* Global Financial Sales sales support system\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n8 ديسمبر: وصول واستعلامات غير مصرح بها.\n9 ديسمبر: الرصد والحجب والإصلاح.\n11 ديسمبر: نشر الإخطار وفقاً لتغطية قطاع التأمين.\nتوثيق التقرير: 2026-12-28T05:01:26.893Z\n\n🎯 *الجمهور المعني:* عملاء Global Financial Sales وشركاؤها من شركات التأمين والعاملون\n\n📝 *الملخص*\nيؤكد إخطار الشركة المفهرس وصولاً غير مصرح به إلى نظام دعم المبيعات الداخلي في 8 ديسمبر رُصد في 9 ديسمبر. استُغلت ثغرة API واستُخدم حساب شريك للاستعلام عن بعض بيانات العملاء والعاملين. تشمل الفئات المحتمل انكشافها معلومات عقود التأمين والاتصال ومعرفات الموظفين والوكلاء ومعلومات الحسابات المصرفية. السجلات المستخرجة وعدد المتضررين واختراق أنظمة شركات التأمين مباشرة غير مؤكدة. حجبت الشركة الحساب المتأثر وعالجت الثغرة في 9 ديسمبر وحفظت السجلات؛ وتؤرخ تغطية الإخطار نشره في 11 ديسمبر.\n\n✅ *الإجراء المطلوب*\nنسّق مراجعة وثائق التأمين المتأثرة مع الشركة وراجع وصول حسابات الشركاء والاستعلامات غير المعتادة واحفظ الأدلة وحذّر العملاء والعاملين من انتحال الهوية وطلبات المدفوعات أو المطالبات الاحتيالية.\n\n🔗 *المصادر*\nhttps://www.globalfm.kr/page/home\nhttps://www.dailysecu.com/news/articleView.html?idxno=210192\nhttps://dazabi.com/news/?category=iz-insurance-news&story=iz-wire-20261212-globalfm-privacy-notice",
+                "website": "العنوان: وسيط التأمين الكوري Global Financial Sales يبلغ عن وصول غير مصرح به واحتمال انكشاف بيانات حساسة\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – احتمال انكشاف بيانات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: يؤكد إخطار الشركة المفهرس وصولاً غير مصرح به إلى نظام دعم المبيعات الداخلي في 8 ديسمبر رُصد في 9 ديسمبر. استُغلت ثغرة API واستُخدم حساب شريك للاستعلام عن بعض بيانات العملاء والعاملين. تشمل الفئات المحتمل انكشافها معلومات عقود التأمين والاتصال ومعرفات الموظفين والوكلاء ومعلومات الحسابات المصرفية. السجلات المستخرجة وعدد المتضررين واختراق أنظمة شركات التأمين مباشرة غير مؤكدة. حجبت الشركة الحساب المتأثر وعالجت الثغرة في 9 ديسمبر وحفظت السجلات؛ وتؤرخ تغطية الإخطار نشره في 11 ديسمبر.\n\nالتقنيات المتأثرة: نظام دعم المبيعات الداخلي لدى Global Financial Sales\n\nالقطاعات المتأثرة: القطاع المالي\n\nالتسلسل الزمني:\n8 ديسمبر: وصول واستعلامات غير مصرح بها.\n9 ديسمبر: الرصد والحجب والإصلاح.\n11 ديسمبر: نشر الإخطار وفقاً لتغطية قطاع التأمين.\n\nإجراءات التخفيف والإجراءات الفورية:\nنسّق مراجعة وثائق التأمين المتأثرة مع الشركة وراجع وصول حسابات الشركاء والاستعلامات غير المعتادة واحفظ الأدلة وحذّر العملاء والعاملين من انتحال الهوية وطلبات المدفوعات أو المطالبات الاحتيالية.\n\nالمراجع:\nhttps://www.globalfm.kr/page/home\nhttps://www.dailysecu.com/news/articleView.html?idxno=210192\nhttps://dazabi.com/news/?category=iz-insurance-news&story=iz-wire-20261212-globalfm-privacy-notice"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.globalfm.kr/page/home",
+              "https://www.dailysecu.com/news/articleView.html?idxno=210192",
+              "https://dazabi.com/news/?category=iz-insurance-news&story=iz-wire-20261212-globalfm-privacy-notice"
+            ],
+            "checked_at": "2026-12-28T05:01:26.893Z",
+            "reason": "Sources establish technical scope or impact, not sector-specific targeting."
+          },
+          "delayed_alert": true,
+          "delay_reason": "Identified during later public-source review; prior delay cause unverified.",
+          "impacted_sectors": [
+            "Financial Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "cve-2026-160591",
       "type": "vulnerability",
