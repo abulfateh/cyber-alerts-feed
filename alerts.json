@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-28T19:58:50.225Z",
+    "last_included_at": "2026-12-28T20:57:01.987Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,416 @@
     }
   },
   "counts": {
-    "records": 2220,
-    "vulnerability": 561,
-    "news": 1659,
-    "updates": 2228
+    "records": 2224,
+    "vulnerability": 562,
+    "news": 1662,
+    "updates": 2236
   },
   "items": [
+    {
+      "id": "cve-2026-155261",
+      "type": "vulnerability",
+      "title": "CISA announces KEV inclusion of Rocket Terminal Emulator Web Edition CVE-2026-155261",
+      "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+      "cves": [
+        "CVE-2026-155261"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-28T20:57:01.987Z",
+      "updated_at": "2026-12-28T20:57:01.987Z",
+      "display_identity": {
+        "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+        "company": {
+          "name": "Rocket Software",
+          "domain": "rocketsoftware.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-155261-kev-added-2026-12-28",
+          "type": "CISA KEV Addition",
+          "title": "CISA announces KEV inclusion of Rocket Terminal Emulator Web Edition CVE-2026-155261",
+          "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+          "severity": "High",
+          "cvss": 7.2,
+          "cves": [
+            "CVE-2026-155261"
+          ],
+          "reported_at": "2026-12-28T20:57:01.987Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+            "https://www.cve.org/CVERecord?id=CVE-2026-155261",
+            "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+          ],
+          "summary": "CISA's official 28 December alert names the missing-authentication vulnerability as added to KEV based on exploitation. The CNA describes unauthorized access through the web application to otherwise unreachable network resources. Rocket's 22 December update provides release 10.3.1.5 and acknowledges reported exploitation. The official catalog mirror remains on its 23 December version, so the federal due date and other catalog fields are unconfirmed.",
+          "recommended_action": "Upgrade RTE Web to 10.3.1.5; follow Rocket's advisory for WDM-managed deployments. Restrict access, review access and network logs, and rotate mainframe credentials stored in affected sessions as advised by Rocket. Assess prior compromise.",
+          "relevant_audience": "Rocket RTE Web administrators and incident responders",
+          "display_identity": {
+            "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+            "company": {
+              "name": "Rocket Software",
+              "domain": "rocketsoftware.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "RTE Web 10.x; vendor fixed release 10.3.1.5. See vendor guidance for WDM-managed deployments."
+          ],
+          "timeline": [
+            "28 Dec: CISA official alert announces inclusion based on exploitation; catalog entry fields awaiting mirror update.",
+            "Report recorded: 2026-12-28T20:57:01.987Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Rocket Terminal Emulator Web Edition (RTE Web)\n*Severity:* High\n*CVSS:* 7.2\n*CVE:* CVE-2026-155261\n*Affected scope:* RTE Web 10.x; vendor fixed release 10.3.1.5. See vendor guidance for WDM-managed deployments.\n\n📅 *Timeline*\n28 Dec: CISA official alert announces inclusion based on exploitation; catalog entry fields awaiting mirror update.\nReport recorded: 2026-12-28T20:57:01.987Z\n\n🎯 *Relevant audience:* Rocket RTE Web administrators and incident responders\n\n📝 *Summary*\nCISA's official 28 December alert names the missing-authentication vulnerability as added to KEV based on exploitation. The CNA describes unauthorized access through the web application to otherwise unreachable network resources. Rocket's 22 December update provides release 10.3.1.5 and acknowledges reported exploitation. The official catalog mirror remains on its 23 December version, so the federal due date and other catalog fields are unconfirmed.\n\n✅ *Required action*\nUpgrade RTE Web to 10.3.1.5; follow Rocket's advisory for WDM-managed deployments. Restrict access, review access and network logs, and rotate mainframe credentials stored in affected sessions as advised by Rocket. Assess prior compromise.\n\n🔗 *Sources*\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\nhttps://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712",
+            "website": "Title: CISA announces KEV inclusion of Rocket Terminal Emulator Web Edition CVE-2026-155261\nSeverity Level: High\nReference No.: CVE-2026-155261\nDate: 2026-12-28\nCVSS: 7.2\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-155261\n\nOverview: CISA's official 28 December alert names the missing-authentication vulnerability as added to KEV based on exploitation. The CNA describes unauthorized access through the web application to otherwise unreachable network resources. Rocket's 22 December update provides release 10.3.1.5 and acknowledges reported exploitation. The official catalog mirror remains on its 23 December version, so the federal due date and other catalog fields are unconfirmed.\n\nAffected Technologies: RTE Web 10.x; vendor fixed release 10.3.1.5. See vendor guidance for WDM-managed deployments.\n\nTimeline:\n28 Dec: CISA official alert announces inclusion based on exploitation; catalog entry fields awaiting mirror update.\nReport recorded: 2026-12-28T20:57:01.987Z\n\nImpacted Sectors: ICT Sector\n\nMitigation and Immediate Actions:\n1. Upgrade RTE Web to 10.3.1.5; follow Rocket's advisory for WDM-managed deployments. Restrict access, review access and network logs, and rotate mainframe credentials stored in affected sessions as advised by Rocket. Assess prior compromise.\n\nReferences:\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\nhttps://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تعلن إدراج ثغرة Rocket RTE Web CVE-2026-155261 ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+              "summary": "أعلن تنبيه CISA الرسمي في 28 ديسمبر إدراج ثغرة غياب المصادقة ضمن KEV بناءً على استغلال فعلي. تصف جهة ترقيم الثغرة إمكانية وصول غير مصرح به عبر التطبيق إلى موارد شبكية لا يمكن الوصول إليها عادة. أتاح مزوّد Rocket الإصدار المعالج 10.3.1.5 في 22 ديسمبر وأشار إلى تقارير استغلال. لا تزال النسخة الرسمية المرآة للقائمة بإصدار 23 ديسمبر؛ لم يتأكد موعد المعالجة الفدرالي وبقية حقول القائمة.",
+              "recommended_action": "حدّث RTE Web إلى 10.3.1.5 واتبع إرشادات Rocket للبيئات المدارة عبر WDM. قيّد الوصول وراجع سجلات الشبكة والوصول وغيّر بيانات اعتماد الأنظمة الرئيسية المحفوظة في الجلسات المتأثرة وفق الإرشادات. تحقق من الاختراق السابق.",
+              "relevant_audience": "مسؤولو Rocket RTE Web وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Rocket Terminal Emulator Web Edition (RTE Web)\n*الخطورة:* عالية\n*CVSS:* 7.2\n*CVE:* CVE-2026-155261\n*النطاق المتأثر:* RTE Web 10.x; vendor fixed release 10.3.1.5. See vendor guidance for WDM-managed deployments.\n\n📅 *التسلسل الزمني*\n28 ديسمبر: إعلان CISA الرسمي الإدراج بناءً على استغلال فعلي؛ حقول القائمة بانتظار تحديث النسخة المرآة.\nتوثيق التقرير: 2026-12-28T20:57:01.987Z\n\n🎯 *الجمهور المعني:* مسؤولو Rocket RTE Web وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأعلن تنبيه CISA الرسمي في 28 ديسمبر إدراج ثغرة غياب المصادقة ضمن KEV بناءً على استغلال فعلي. تصف جهة ترقيم الثغرة إمكانية وصول غير مصرح به عبر التطبيق إلى موارد شبكية لا يمكن الوصول إليها عادة. أتاح مزوّد Rocket الإصدار المعالج 10.3.1.5 في 22 ديسمبر وأشار إلى تقارير استغلال. لا تزال النسخة الرسمية المرآة للقائمة بإصدار 23 ديسمبر؛ لم يتأكد موعد المعالجة الفدرالي وبقية حقول القائمة.\n\n✅ *الإجراء المطلوب*\nحدّث RTE Web إلى 10.3.1.5 واتبع إرشادات Rocket للبيئات المدارة عبر WDM. قيّد الوصول وراجع سجلات الشبكة والوصول وغيّر بيانات اعتماد الأنظمة الرئيسية المحفوظة في الجلسات المتأثرة وفق الإرشادات. تحقق من الاختراق السابق.\n\n🔗 *المصادر*\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\nhttps://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712",
+                "website": "العنوان: CISA تعلن إدراج ثغرة Rocket RTE Web CVE-2026-155261 ضمن KEV\nمستوى الخطورة: عالية\nالرقم المرجعي: CVE-2026-155261\nالتاريخ: 2026-12-28\nCVSS: 7.2\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-155261\n\nنظرة عامة: أعلن تنبيه CISA الرسمي في 28 ديسمبر إدراج ثغرة غياب المصادقة ضمن KEV بناءً على استغلال فعلي. تصف جهة ترقيم الثغرة إمكانية وصول غير مصرح به عبر التطبيق إلى موارد شبكية لا يمكن الوصول إليها عادة. أتاح مزوّد Rocket الإصدار المعالج 10.3.1.5 في 22 ديسمبر وأشار إلى تقارير استغلال. لا تزال النسخة الرسمية المرآة للقائمة بإصدار 23 ديسمبر؛ لم يتأكد موعد المعالجة الفدرالي وبقية حقول القائمة.\n\nالتقنيات المتأثرة: RTE Web 10.x; vendor fixed release 10.3.1.5. See vendor guidance for WDM-managed deployments.\n\nالتسلسل الزمني:\n28 ديسمبر: إعلان CISA الرسمي الإدراج بناءً على استغلال فعلي؛ حقول القائمة بانتظار تحديث النسخة المرآة.\nتوثيق التقرير: 2026-12-28T20:57:01.987Z\n\nالقطاعات المتأثرة: قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث RTE Web إلى 10.3.1.5 واتبع إرشادات Rocket للبيئات المدارة عبر WDM. قيّد الوصول وراجع سجلات الشبكة والوصول وغيّر بيانات اعتماد الأنظمة الرئيسية المحفوظة في الجلسات المتأثرة وفق الإرشادات. تحقق من الاختراق السابق.\n\nالمراجع:\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-155261\nhttps://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+              "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+              "https://www.cve.org/CVERecord?id=CVE-2026-155261",
+              "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+            ],
+            "checked_at": "2026-12-28T20:57:01.987Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "High",
+          "impacted_sectors": [
+            "ICT Sector"
+          ],
+          "assessment": {
+            "vendor": "Rocket Software",
+            "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+                "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+                "https://www.cve.org/CVERecord?id=CVE-2026-155261",
+                "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+              ],
+              "notes": "Official CISA alert explicitly names the CVE; CISA ADP active exploitation confirmed. Catalog mirror pending.",
+              "reviewed_at": "2026-12-28T20:57:01.987Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+                "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+                "https://www.cve.org/CVERecord?id=CVE-2026-155261",
+                "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+              ],
+              "notes": "Vendor and CNA establish a web application and network reachability; typical public exposure is not established.",
+              "reviewed_at": "2026-12-28T20:57:01.987Z"
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-155261",
+              "status": "listed",
+              "date_added": "2026-12-28",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": null,
+              "source": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+              "verified_at": "2026-12-28T20:57:01.987Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-spark-nz-customer-data-2026-12-28",
+      "type": "news",
+      "title": "Spark confirms unauthorized access to approximately 85,000 customer records",
+      "product": "Spark and Skinny websites",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T20:03:00.779Z",
+      "updated_at": "2026-12-28T20:03:00.779Z",
+      "display_identity": {
+        "product": "Spark and Skinny websites",
+        "affected_organizations": [
+          {
+            "name": "Spark New Zealand",
+            "domain": "spark.co.nz"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-spark-nz-customer-data-2026-12-28",
+          "type": "Cyber News – Data Breach",
+          "title": "Spark confirms unauthorized access to approximately 85,000 customer records",
+          "product": "Spark and Skinny websites",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-28T20:03:00.779Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/",
+            "https://whatsoninvers.nz/spark-cyber-attack-hits-85-000-customers/"
+          ],
+          "summary": "Spark said on 28 December that information of around 85,000 customers was accessed without authorization. Names, phone numbers, email addresses and account numbers were involved, and approximately 2,000 customers also had physical addresses accessed. Spark and Skinny websites were temporarily taken offline on 26 December after suspicious activity and restored the same evening. Spark said its core systems were not compromised and payment or banking details, passwords and identification documents were not accessed. The company notified the privacy commissioner and is contacting affected customers. The attack method and actual exfiltration are not established.",
+          "recommended_action": "Follow Spark's direct notification and verify unexpected communications through trusted channels. Do not share passwords or verification codes. Security teams should assess affected service access and validate containment.",
+          "relevant_audience": "Spark customers and telecom security teams",
+          "display_identity": {
+            "product": "Spark and Skinny websites",
+            "affected_organizations": [
+              {
+                "name": "Spark New Zealand",
+                "domain": "spark.co.nz"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Spark and Skinny websites"
+          ],
+          "timeline": [
+            "26 Dec: suspicious activity; sites temporarily suspended and restored that evening.",
+            "28 Dec: Spark confirms customer information accessed.",
+            "Report recorded: 2026-12-28T20:03:00.779Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach\n\n*Product:* Spark and Skinny websites\n*Affected organization:* Spark New Zealand\n*Severity:* Not rated\n\n📅 *Timeline*\n26 Dec: suspicious activity; sites temporarily suspended and restored that evening.\n28 Dec: Spark confirms customer information accessed.\nReport recorded: 2026-12-28T20:03:00.779Z\n\n🎯 *Relevant audience:* Spark customers and telecom security teams\n\n📝 *Summary*\nSpark said on 28 December that information of around 85,000 customers was accessed without authorization. Names, phone numbers, email addresses and account numbers were involved, and approximately 2,000 customers also had physical addresses accessed. Spark and Skinny websites were temporarily taken offline on 26 December after suspicious activity and restored the same evening. Spark said its core systems were not compromised and payment or banking details, passwords and identification documents were not accessed. The company notified the privacy commissioner and is contacting affected customers. The attack method and actual exfiltration are not established.\n\n✅ *Required action*\nFollow Spark's direct notification and verify unexpected communications through trusted channels. Do not share passwords or verification codes. Security teams should assess affected service access and validate containment.\n\n🔗 *Sources*\nhttps://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/\nhttps://whatsoninvers.nz/spark-cyber-attack-hits-85-000-customers/",
+            "website": "Title: Spark confirms unauthorized access to approximately 85,000 customer records\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: Spark said on 28 December that information of around 85,000 customers was accessed without authorization. Names, phone numbers, email addresses and account numbers were involved, and approximately 2,000 customers also had physical addresses accessed. Spark and Skinny websites were temporarily taken offline on 26 December after suspicious activity and restored the same evening. Spark said its core systems were not compromised and payment or banking details, passwords and identification documents were not accessed. The company notified the privacy commissioner and is contacting affected customers. The attack method and actual exfiltration are not established.\n\nAffected Technologies: Spark and Skinny websites\n\nTimeline:\n26 Dec: suspicious activity; sites temporarily suspended and restored that evening.\n28 Dec: Spark confirms customer information accessed.\nReport recorded: 2026-12-28T20:03:00.779Z\n\nImpacted Sectors: ICT Sector\n\nMitigation and Immediate Actions:\n1. Follow Spark's direct notification and verify unexpected communications through trusted channels. Do not share passwords or verification codes. Security teams should assess affected service access and validate containment.\n\nReferences:\nhttps://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/\nhttps://whatsoninvers.nz/spark-cyber-attack-hits-85-000-customers/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Spark تؤكد وصولاً غير مصرح به إلى بيانات نحو 85,000 عميل",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Spark and Skinny websites",
+              "summary": "أكدت Spark في 28 ديسمبر الوصول غير المصرح به إلى بيانات نحو 85,000 عميل، تشمل الأسماء وأرقام الهواتف والبريد الإلكتروني وأرقام الحسابات، ولحوالي 2,000 منهم العناوين. أوقفت مواقع Spark وSkinny احترازياً في 26 ديسمبر بعد رصد نشاط مشبوه وأعادتها في اليوم نفسه. قالت الشركة إن أنظمتها الرئيسية لم تُخترق ولم يتم الوصول إلى البيانات البنكية أو بيانات الدفع أو كلمات المرور أو وثائق الهوية. أبلغت مفوض الخصوصية وبدأت التواصل مع المتأثرين. لم تتأكد آلية الاختراق أو استخراج البيانات.",
+              "recommended_action": "تابع إشعارات Spark وتحقق من الاتصالات غير المتوقعة عبر قنوات موثوقة ولا تشارك كلمات المرور أو رموز التحقق. على فرق الأمن التحقق من الاحتواء ومراجعة الوصول.",
+              "relevant_audience": "عملاء Spark وفرق أمن الاتصالات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Spark and Skinny websites\n*الجهة المتأثرة:* Spark New Zealand\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26 ديسمبر: نشاط مشبوه وإيقاف المواقع مؤقتاً ثم استعادتها في اليوم نفسه.\n28 ديسمبر: تأكيد الوصول إلى بيانات العملاء.\nتوثيق التقرير: 2026-12-28T20:03:00.779Z\n\n🎯 *الجمهور المعني:* عملاء Spark وفرق أمن الاتصالات\n\n📝 *الملخص*\nأكدت Spark في 28 ديسمبر الوصول غير المصرح به إلى بيانات نحو 85,000 عميل، تشمل الأسماء وأرقام الهواتف والبريد الإلكتروني وأرقام الحسابات، ولحوالي 2,000 منهم العناوين. أوقفت مواقع Spark وSkinny احترازياً في 26 ديسمبر بعد رصد نشاط مشبوه وأعادتها في اليوم نفسه. قالت الشركة إن أنظمتها الرئيسية لم تُخترق ولم يتم الوصول إلى البيانات البنكية أو بيانات الدفع أو كلمات المرور أو وثائق الهوية. أبلغت مفوض الخصوصية وبدأت التواصل مع المتأثرين. لم تتأكد آلية الاختراق أو استخراج البيانات.\n\n✅ *الإجراء المطلوب*\nتابع إشعارات Spark وتحقق من الاتصالات غير المتوقعة عبر قنوات موثوقة ولا تشارك كلمات المرور أو رموز التحقق. على فرق الأمن التحقق من الاحتواء ومراجعة الوصول.\n\n🔗 *المصادر*\nhttps://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/\nhttps://whatsoninvers.nz/spark-cyber-attack-hits-85-000-customers/",
+                "website": "العنوان: Spark تؤكد وصولاً غير مصرح به إلى بيانات نحو 85,000 عميل\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت Spark في 28 ديسمبر الوصول غير المصرح به إلى بيانات نحو 85,000 عميل، تشمل الأسماء وأرقام الهواتف والبريد الإلكتروني وأرقام الحسابات، ولحوالي 2,000 منهم العناوين. أوقفت مواقع Spark وSkinny احترازياً في 26 ديسمبر بعد رصد نشاط مشبوه وأعادتها في اليوم نفسه. قالت الشركة إن أنظمتها الرئيسية لم تُخترق ولم يتم الوصول إلى البيانات البنكية أو بيانات الدفع أو كلمات المرور أو وثائق الهوية. أبلغت مفوض الخصوصية وبدأت التواصل مع المتأثرين. لم تتأكد آلية الاختراق أو استخراج البيانات.\n\nالتقنيات المتأثرة: Spark and Skinny websites\n\nالتسلسل الزمني:\n26 ديسمبر: نشاط مشبوه وإيقاف المواقع مؤقتاً ثم استعادتها في اليوم نفسه.\n28 ديسمبر: تأكيد الوصول إلى بيانات العملاء.\nتوثيق التقرير: 2026-12-28T20:03:00.779Z\n\nالقطاعات المتأثرة: قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تابع إشعارات Spark وتحقق من الاتصالات غير المتوقعة عبر قنوات موثوقة ولا تشارك كلمات المرور أو رموز التحقق. على فرق الأمن التحقق من الاحتواء ومراجعة الوصول.\n\nالمراجع:\nhttps://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/\nhttps://whatsoninvers.nz/spark-cyber-attack-hits-85-000-customers/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/",
+              "https://whatsoninvers.nz/spark-cyber-attack-hits-85-000-customers/"
+            ],
+            "checked_at": "2026-12-28T20:57:01.987Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-booster-kiwisaver-historical-data-2026-12-28",
+      "type": "news",
+      "title": "Booster confirms unauthorized access to historical customer information",
+      "product": "Booster customer-information systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T20:03:00.779Z",
+      "updated_at": "2026-12-28T20:03:00.779Z",
+      "display_identity": {
+        "product": "Booster customer-information systems",
+        "affected_organizations": [
+          {
+            "name": "Booster Investment Management",
+            "domain": "booster.co.nz"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-booster-kiwisaver-historical-data-2026-12-28",
+          "type": "Cyber News – Data Breach",
+          "title": "Booster confirms unauthorized access to historical customer information",
+          "product": "Booster customer-information systems",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-28T20:03:00.779Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/",
+            "https://insight.tmcnet.com/insight/kiwisaver-provider-booster-reports-breach-of-customer-data-d8a0fe"
+          ],
+          "summary": "New Zealand investment provider Booster confirmed in its 28 December statement to 1News that historical customer information stored in its own systems was accessed without authorization. It said this did not involve access to individual customer accounts and no funds were accessed or affected. Booster reported containment, customer notification and engagement with authorities and specialists. The affected count, exact data fields and intrusion method remain unconfirmed in the retrieved company statement.",
+          "recommended_action": "Follow the provider's official communications, enable multi-factor authentication if available, and independently verify unexpected messages or transaction requests. Security teams should assess affected records and verify containment.",
+          "relevant_audience": "Booster customers and financial-sector security teams",
+          "display_identity": {
+            "product": "Booster customer-information systems",
+            "affected_organizations": [
+              {
+                "name": "Booster Investment Management",
+                "domain": "booster.co.nz"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Booster customer-information systems"
+          ],
+          "timeline": [
+            "28 Dec: provider confirms unauthorized access to historical information and containment.",
+            "Report recorded: 2026-12-28T20:03:00.779Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach\n\n*Product:* Booster customer-information systems\n*Affected organization:* Booster Investment Management\n*Severity:* Not rated\n\n📅 *Timeline*\n28 Dec: provider confirms unauthorized access to historical information and containment.\nReport recorded: 2026-12-28T20:03:00.779Z\n\n🎯 *Relevant audience:* Booster customers and financial-sector security teams\n\n📝 *Summary*\nNew Zealand investment provider Booster confirmed in its 28 December statement to 1News that historical customer information stored in its own systems was accessed without authorization. It said this did not involve access to individual customer accounts and no funds were accessed or affected. Booster reported containment, customer notification and engagement with authorities and specialists. The affected count, exact data fields and intrusion method remain unconfirmed in the retrieved company statement.\n\n✅ *Required action*\nFollow the provider's official communications, enable multi-factor authentication if available, and independently verify unexpected messages or transaction requests. Security teams should assess affected records and verify containment.\n\n🔗 *Sources*\nhttps://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/\nhttps://insight.tmcnet.com/insight/kiwisaver-provider-booster-reports-breach-of-customer-data-d8a0fe",
+            "website": "Title: Booster confirms unauthorized access to historical customer information\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: New Zealand investment provider Booster confirmed in its 28 December statement to 1News that historical customer information stored in its own systems was accessed without authorization. It said this did not involve access to individual customer accounts and no funds were accessed or affected. Booster reported containment, customer notification and engagement with authorities and specialists. The affected count, exact data fields and intrusion method remain unconfirmed in the retrieved company statement.\n\nAffected Technologies: Booster customer-information systems\n\nTimeline:\n28 Dec: provider confirms unauthorized access to historical information and containment.\nReport recorded: 2026-12-28T20:03:00.779Z\n\nImpacted Sectors: Financial Sector\n\nMitigation and Immediate Actions:\n1. Follow the provider's official communications, enable multi-factor authentication if available, and independently verify unexpected messages or transaction requests. Security teams should assess affected records and verify containment.\n\nReferences:\nhttps://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/\nhttps://insight.tmcnet.com/insight/kiwisaver-provider-booster-reports-breach-of-customer-data-d8a0fe"
+          },
+          "translations": {
+            "ar": {
+              "title": "Booster تؤكد وصولاً غير مصرح به إلى معلومات تاريخية للعملاء",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Booster customer-information systems",
+              "summary": "أكدت شركة الاستثمار النيوزيلندية Booster في تصريح لـ1News يوم 28 ديسمبر وصولاً غير مصرح به إلى معلومات تاريخية للعملاء مخزنة في أنظمتها. قالت الشركة إن الحادث لا يشمل الوصول إلى حسابات العملاء الفردية وإن الأموال لم تتأثر. أفادت باحتواء الحادث وإبلاغ العملاء والتواصل مع الجهات المعنية والخبراء. لم يتأكد عدد المتأثرين أو حقول البيانات الدقيقة أو طريقة الاختراق في التصريح المسترجع.",
+              "recommended_action": "تابع إشعارات المزوّد الرسمية وفعّل المصادقة متعددة العوامل عند توفرها وتحقق من الرسائل أو طلبات المعاملات غير المتوقعة بشكل مستقل. على فرق الأمن تقييم السجلات المتأثرة والتحقق من الاحتواء.",
+              "relevant_audience": "عملاء Booster وفرق أمن القطاع المالي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Booster customer-information systems\n*الجهة المتأثرة:* Booster Investment Management\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n28 ديسمبر: تأكيد الوصول غير المصرح به للمعلومات التاريخية واحتواء الحادث.\nتوثيق التقرير: 2026-12-28T20:03:00.779Z\n\n🎯 *الجمهور المعني:* عملاء Booster وفرق أمن القطاع المالي\n\n📝 *الملخص*\nأكدت شركة الاستثمار النيوزيلندية Booster في تصريح لـ1News يوم 28 ديسمبر وصولاً غير مصرح به إلى معلومات تاريخية للعملاء مخزنة في أنظمتها. قالت الشركة إن الحادث لا يشمل الوصول إلى حسابات العملاء الفردية وإن الأموال لم تتأثر. أفادت باحتواء الحادث وإبلاغ العملاء والتواصل مع الجهات المعنية والخبراء. لم يتأكد عدد المتأثرين أو حقول البيانات الدقيقة أو طريقة الاختراق في التصريح المسترجع.\n\n✅ *الإجراء المطلوب*\nتابع إشعارات المزوّد الرسمية وفعّل المصادقة متعددة العوامل عند توفرها وتحقق من الرسائل أو طلبات المعاملات غير المتوقعة بشكل مستقل. على فرق الأمن تقييم السجلات المتأثرة والتحقق من الاحتواء.\n\n🔗 *المصادر*\nhttps://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/\nhttps://insight.tmcnet.com/insight/kiwisaver-provider-booster-reports-breach-of-customer-data-d8a0fe",
+                "website": "العنوان: Booster تؤكد وصولاً غير مصرح به إلى معلومات تاريخية للعملاء\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت شركة الاستثمار النيوزيلندية Booster في تصريح لـ1News يوم 28 ديسمبر وصولاً غير مصرح به إلى معلومات تاريخية للعملاء مخزنة في أنظمتها. قالت الشركة إن الحادث لا يشمل الوصول إلى حسابات العملاء الفردية وإن الأموال لم تتأثر. أفادت باحتواء الحادث وإبلاغ العملاء والتواصل مع الجهات المعنية والخبراء. لم يتأكد عدد المتأثرين أو حقول البيانات الدقيقة أو طريقة الاختراق في التصريح المسترجع.\n\nالتقنيات المتأثرة: Booster customer-information systems\n\nالتسلسل الزمني:\n28 ديسمبر: تأكيد الوصول غير المصرح به للمعلومات التاريخية واحتواء الحادث.\nتوثيق التقرير: 2026-12-28T20:03:00.779Z\n\nالقطاعات المتأثرة: القطاع المالي\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تابع إشعارات المزوّد الرسمية وفعّل المصادقة متعددة العوامل عند توفرها وتحقق من الرسائل أو طلبات المعاملات غير المتوقعة بشكل مستقل. على فرق الأمن تقييم السجلات المتأثرة والتحقق من الاحتواء.\n\nالمراجع:\nhttps://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/\nhttps://insight.tmcnet.com/insight/kiwisaver-provider-booster-reports-breach-of-customer-data-d8a0fe"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://tvnz-1-news-prod.cdn.arcpublishing.com/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/",
+              "https://insight.tmcnet.com/insight/kiwisaver-provider-booster-reports-breach-of-customer-data-d8a0fe"
+            ],
+            "checked_at": "2026-12-28T20:57:01.987Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-darrois-law-firm-cyber-incident-2026-12-26",
+      "type": "news",
+      "title": "French law firm Darrois confirms cybersecurity incident",
+      "product": "Darrois law firm information systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T20:03:00.779Z",
+      "updated_at": "2026-12-28T20:03:00.779Z",
+      "display_identity": {
+        "product": "Darrois law firm information systems",
+        "affected_organizations": [
+          {
+            "name": "Darrois Villey Maillot Brochier",
+            "domain": "darrois.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-darrois-law-firm-cyber-incident-2026-12-26",
+          "type": "Cyber News – Cyber Incident",
+          "title": "French law firm Darrois confirms cybersecurity incident",
+          "product": "Darrois law firm information systems",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-28T20:03:00.779Z",
+          "source_date": "2026-12-26",
+          "sources": [
+            "https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226",
+            "https://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html"
+          ],
+          "summary": "Darrois Villey Maillot Brochier confirmed a cybersecurity incident to AFP on 26 December. The firm said it took response measures, filed a complaint, was investigating and was contacting clients directly. Criminal claims of confidential-data theft have not been independently confirmed by the firm. The affected systems, actual data exposure and perpetrator remain unconfirmed.",
+          "recommended_action": "Clients should verify unexpected communications or payment requests through established channels and follow direct firm notifications. Security teams should preserve evidence and assess potential impact on confidential client information.",
+          "relevant_audience": "Darrois clients and legal-sector security teams",
+          "display_identity": {
+            "product": "Darrois law firm information systems",
+            "affected_organizations": [
+              {
+                "name": "Darrois Villey Maillot Brochier",
+                "domain": "darrois.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Darrois law firm information systems"
+          ],
+          "timeline": [
+            "26 Dec: firm confirms incident and investigation to AFP.",
+            "Report recorded: 2026-12-28T20:03:00.779Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert:* Earlier disclosure recovered during supplementary discovery.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident\n\n*Product:* Darrois law firm information systems\n*Affected organization:* Darrois Villey Maillot Brochier\n*Severity:* Not rated\n\n📅 *Timeline*\n26 Dec: firm confirms incident and investigation to AFP.\nReport recorded: 2026-12-28T20:03:00.779Z\n\n🎯 *Relevant audience:* Darrois clients and legal-sector security teams\n\n📝 *Summary*\nDarrois Villey Maillot Brochier confirmed a cybersecurity incident to AFP on 26 December. The firm said it took response measures, filed a complaint, was investigating and was contacting clients directly. Criminal claims of confidential-data theft have not been independently confirmed by the firm. The affected systems, actual data exposure and perpetrator remain unconfirmed.\n\n✅ *Required action*\nClients should verify unexpected communications or payment requests through established channels and follow direct firm notifications. Security teams should preserve evidence and assess potential impact on confidential client information.\n\n🔗 *Sources*\nhttps://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226\nhttps://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html",
+            "website": "Title: French law firm Darrois confirms cybersecurity incident\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\n\nOverview: Darrois Villey Maillot Brochier confirmed a cybersecurity incident to AFP on 26 December. The firm said it took response measures, filed a complaint, was investigating and was contacting clients directly. Criminal claims of confidential-data theft have not been independently confirmed by the firm. The affected systems, actual data exposure and perpetrator remain unconfirmed.\n\nAffected Technologies: Darrois law firm information systems\n\nTimeline:\n26 Dec: firm confirms incident and investigation to AFP.\nReport recorded: 2026-12-28T20:03:00.779Z\n\nImpacted Sectors: Commercial and Tourism Sector\n\nMitigation and Immediate Actions:\n1. Clients should verify unexpected communications or payment requests through established channels and follow direct firm notifications. Security teams should preserve evidence and assess potential impact on confidential client information.\n\nReferences:\nhttps://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226\nhttps://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "مكتب المحاماة الفرنسي Darrois يؤكد حادثاً سيبرانياً",
+              "type": "خبر سيبراني – حادث سيبراني",
+              "product": "Darrois law firm information systems",
+              "summary": "أكد مكتب Darrois Villey Maillot Brochier حادثاً سيبرانياً لوكالة AFP في 26 ديسمبر، وأفاد باتخاذ إجراءات الاستجابة وتقديم شكوى وبدء التحقيق والتواصل المباشر مع العملاء. لم يؤكد المكتب ادعاءات سرقة البيانات السرية بصورة مستقلة. لم تتأكد الأنظمة المتأثرة أو البيانات التي تعرضت فعلياً أو الجهة المسؤولة.",
+              "recommended_action": "على العملاء التحقق من الرسائل وطلبات الدفع غير المتوقعة عبر قنوات معتمدة ومتابعة إشعارات المكتب. على فرق الأمن حفظ الأدلة وتقييم التأثير المحتمل على البيانات السرية للعملاء.",
+              "relevant_audience": "عملاء Darrois وفرق الأمن في القطاع القانوني",
+              "formats": {
+                "chat": "*تنبيه متأخر:* استُعيد إفصاح سابق أثناء البحث التكميلي.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – حادث سيبراني\n\n*المنتج:* Darrois law firm information systems\n*الجهة المتأثرة:* Darrois Villey Maillot Brochier\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26 ديسمبر: أكد المكتب الحادث والتحقيق لوكالة AFP.\nتوثيق التقرير: 2026-12-28T20:03:00.779Z\n\n🎯 *الجمهور المعني:* عملاء Darrois وفرق الأمن في القطاع القانوني\n\n📝 *الملخص*\nأكد مكتب Darrois Villey Maillot Brochier حادثاً سيبرانياً لوكالة AFP في 26 ديسمبر، وأفاد باتخاذ إجراءات الاستجابة وتقديم شكوى وبدء التحقيق والتواصل المباشر مع العملاء. لم يؤكد المكتب ادعاءات سرقة البيانات السرية بصورة مستقلة. لم تتأكد الأنظمة المتأثرة أو البيانات التي تعرضت فعلياً أو الجهة المسؤولة.\n\n✅ *الإجراء المطلوب*\nعلى العملاء التحقق من الرسائل وطلبات الدفع غير المتوقعة عبر قنوات معتمدة ومتابعة إشعارات المكتب. على فرق الأمن حفظ الأدلة وتقييم التأثير المحتمل على البيانات السرية للعملاء.\n\n🔗 *المصادر*\nhttps://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226\nhttps://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html",
+                "website": "العنوان: مكتب المحاماة الفرنسي Darrois يؤكد حادثاً سيبرانياً\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سيبراني\nTLP: CLEAR\n\nنظرة عامة: أكد مكتب Darrois Villey Maillot Brochier حادثاً سيبرانياً لوكالة AFP في 26 ديسمبر، وأفاد باتخاذ إجراءات الاستجابة وتقديم شكوى وبدء التحقيق والتواصل المباشر مع العملاء. لم يؤكد المكتب ادعاءات سرقة البيانات السرية بصورة مستقلة. لم تتأكد الأنظمة المتأثرة أو البيانات التي تعرضت فعلياً أو الجهة المسؤولة.\n\nالتقنيات المتأثرة: Darrois law firm information systems\n\nالتسلسل الزمني:\n26 ديسمبر: أكد المكتب الحادث والتحقيق لوكالة AFP.\nتوثيق التقرير: 2026-12-28T20:03:00.779Z\n\nالقطاعات المتأثرة: القطاع التجاري والسياحي\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على العملاء التحقق من الرسائل وطلبات الدفع غير المتوقعة عبر قنوات معتمدة ومتابعة إشعارات المكتب. على فرق الأمن حفظ الأدلة وتقييم التأثير المحتمل على البيانات السرية للعملاء.\n\nالمراجع:\nhttps://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226\nhttps://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226",
+              "https://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html"
+            ],
+            "checked_at": "2026-12-28T20:57:01.987Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Commercial and Tourism Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-wallonia-brussels-federation-cyber-incident-2026-12-27",
       "type": "news",
@@ -3310,12 +3714,12 @@
     {
       "id": "vulnerability-live-halopsa-zero-day-2026-12-27",
       "type": "vulnerability",
-      "title": "Halo takes hosted instances offline to patch confirmed critical security vulnerabilities",
+      "title": "Halo confirms active exploitation of critical zero-day in unpatched self-hosted instances",
       "product": "HaloPSA and HaloITSM",
       "cves": [],
       "severity": "Critical",
       "first_reported_at": "2026-12-28T06:05:11.550Z",
-      "updated_at": "2026-12-28T06:05:11.550Z",
+      "updated_at": "2026-12-28T20:57:01.987Z",
       "display_identity": {
         "product": "HaloPSA and HaloITSM",
         "affected_organizations": [],
@@ -3429,6 +3833,104 @@
                 "exploitability_status": "unknown"
               }
             ]
+          }
+        },
+        {
+          "id": "evt-live-halopsa-zero-day-active-exploitation-2026-12-28",
+          "type": "Vulnerability Alert",
+          "title": "Halo confirms active exploitation of critical zero-day in unpatched self-hosted instances",
+          "product": "HaloPSA and HaloITSM",
+          "severity": "Critical",
+          "cvss": null,
+          "cves": [],
+          "reported_at": "2026-12-28T20:57:01.987Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://status.haloservicesolutions.com/",
+            "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+            "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+          ],
+          "summary": "Halo's 15:58 UTC update on 28 December confirms observed exploitation in unpatched self-hosted instances. At 18:50 UTC it published compromise-assessment guidance and said systems publicly accessible while unpatched beyond 08:00 UTC should remain offline until patched and checked. Hosted instances remain patched with no evidence of compromise found by the vendor to date. Patching does not remove existing compromise. Exact victim count and complete affected version range are not established.",
+          "recommended_action": "Take affected unpatched self-hosted instances offline, preserve logs and take a database backup before upgrading, install the vendor-provided fix, and perform Halo's compromise assessment even if already patched. Isolate suspected compromised servers, preserve evidence and contact Halo support. Review integration credentials and permissions.",
+          "relevant_audience": "HaloPSA/HaloITSM administrators and managed service providers",
+          "display_identity": {
+            "product": "HaloPSA and HaloITSM",
+            "company": {
+              "name": "Halo Service Solutions",
+              "domain": "haloservicesolutions.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Unpatched self-hosted Halo instances; full version range and exact fixed build numbers not independently verified"
+          ],
+          "timeline": [
+            "28 Dec 15:58 UTC: Halo confirms observed exploitation of unpatched self-hosted instances.",
+            "28 Dec 18:50 UTC: vendor issues updated compromise-assessment guidance.",
+            "Report recorded: 2026-12-28T20:57:01.987Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* HaloPSA and HaloITSM\n*Severity:* Critical\n*CVSS:* Not available\n*CVE:* Not assigned\n*Affected scope:* Unpatched self-hosted Halo instances; full version range and exact fixed build numbers not independently verified\n\n📅 *Timeline*\n28 Dec 15:58 UTC: Halo confirms observed exploitation of unpatched self-hosted instances.\n28 Dec 18:50 UTC: vendor issues updated compromise-assessment guidance.\nReport recorded: 2026-12-28T20:57:01.987Z\n\n🎯 *Relevant audience:* HaloPSA/HaloITSM administrators and managed service providers\n\n📝 *Summary*\nHalo's 15:58 UTC update on 28 December confirms observed exploitation in unpatched self-hosted instances. At 18:50 UTC it published compromise-assessment guidance and said systems publicly accessible while unpatched beyond 08:00 UTC should remain offline until patched and checked. Hosted instances remain patched with no evidence of compromise found by the vendor to date. Patching does not remove existing compromise. Exact victim count and complete affected version range are not established.\n\n✅ *Required action*\nTake affected unpatched self-hosted instances offline, preserve logs and take a database backup before upgrading, install the vendor-provided fix, and perform Halo's compromise assessment even if already patched. Isolate suspected compromised servers, preserve evidence and contact Halo support. Review integration credentials and permissions.\n\n🔗 *Sources*\nhttps://status.haloservicesolutions.com/\nhttps://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/\nhttps://www.usehalo.com/checking-for-a-halo2shell-exploit",
+            "website": "Title: Halo confirms active exploitation of critical zero-day in unpatched self-hosted instances\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: 2026-12-28\nCVSS: Not available\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: Not assigned\n\nOverview: Halo's 15:58 UTC update on 28 December confirms observed exploitation in unpatched self-hosted instances. At 18:50 UTC it published compromise-assessment guidance and said systems publicly accessible while unpatched beyond 08:00 UTC should remain offline until patched and checked. Hosted instances remain patched with no evidence of compromise found by the vendor to date. Patching does not remove existing compromise. Exact victim count and complete affected version range are not established.\n\nAffected Technologies: Unpatched self-hosted Halo instances; full version range and exact fixed build numbers not independently verified\n\nTimeline:\n28 Dec 15:58 UTC: Halo confirms observed exploitation of unpatched self-hosted instances.\n28 Dec 18:50 UTC: vendor issues updated compromise-assessment guidance.\nReport recorded: 2026-12-28T20:57:01.987Z\n\nImpacted Sectors: ICT Sector\n\nMitigation and Immediate Actions:\n1. Take affected unpatched self-hosted instances offline, preserve logs and take a database backup before upgrading, install the vendor-provided fix, and perform Halo's compromise assessment even if already patched. Isolate suspected compromised servers, preserve evidence and contact Halo support. Review integration credentials and permissions.\n\nReferences:\nhttps://status.haloservicesolutions.com/\nhttps://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/\nhttps://www.usehalo.com/checking-for-a-halo2shell-exploit"
+          },
+          "translations": {
+            "ar": {
+              "title": "Halo تؤكد الاستغلال الفعلي للثغرة الحرجة في النسخ ذاتية الاستضافة غير المحدثة",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "HaloPSA and HaloITSM",
+              "summary": "أكدت Halo في تحديث 28 ديسمبر عند 15:58 UTC رصد الاستغلال في نسخ ذاتية الاستضافة لم تُحدّث. وفي 18:50 UTC نشرت إرشادات التحقق من الاختراق وأوصت بإبقاء الأنظمة التي كانت متاحة عبر الإنترنت دون تحديث بعد 08:00 UTC خارج الخدمة حتى تحديثها وفحصها. النسخ المستضافة لدى المزوّد محدثة ولم يجد المزوّد حتى الآن دليلاً على اختراقها. التحديث لا يزيل اختراقاً سابقاً. لم يتأكد عدد الضحايا أو نطاق الإصدارات المتأثرة الكامل.",
+              "recommended_action": "أوقف النسخ ذاتية الاستضافة غير المحدثة واحفظ السجلات وخذ نسخة احتياطية لقاعدة البيانات قبل التحديث. طبّق الإصلاح وافحص النظام وفق إرشادات Halo حتى لو تم تحديثه. اعزل الأنظمة المشتبه باختراقها واحفظ الأدلة وتواصل مع الدعم، وراجع بيانات اعتماد التكاملات وصلاحياتها.",
+              "relevant_audience": "مسؤولو HaloPSA وHaloITSM ومقدمو الخدمات المدارة",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* HaloPSA and HaloITSM\n*الخطورة:* حرجة\n*CVSS:* غير متاح\n*CVE:* غير متاح\n*النطاق المتأثر:* Unpatched self-hosted Halo instances; full version range and exact fixed build numbers not independently verified\n\n📅 *التسلسل الزمني*\n28 ديسمبر 15:58 UTC: تأكيد الاستغلال الفعلي في نسخ ذاتية الاستضافة غير محدثة.\n28 ديسمبر 18:50 UTC: نشر إرشادات محدثة للتحقق من الاختراق.\nتوثيق التقرير: 2026-12-28T20:57:01.987Z\n\n🎯 *الجمهور المعني:* مسؤولو HaloPSA وHaloITSM ومقدمو الخدمات المدارة\n\n📝 *الملخص*\nأكدت Halo في تحديث 28 ديسمبر عند 15:58 UTC رصد الاستغلال في نسخ ذاتية الاستضافة لم تُحدّث. وفي 18:50 UTC نشرت إرشادات التحقق من الاختراق وأوصت بإبقاء الأنظمة التي كانت متاحة عبر الإنترنت دون تحديث بعد 08:00 UTC خارج الخدمة حتى تحديثها وفحصها. النسخ المستضافة لدى المزوّد محدثة ولم يجد المزوّد حتى الآن دليلاً على اختراقها. التحديث لا يزيل اختراقاً سابقاً. لم يتأكد عدد الضحايا أو نطاق الإصدارات المتأثرة الكامل.\n\n✅ *الإجراء المطلوب*\nأوقف النسخ ذاتية الاستضافة غير المحدثة واحفظ السجلات وخذ نسخة احتياطية لقاعدة البيانات قبل التحديث. طبّق الإصلاح وافحص النظام وفق إرشادات Halo حتى لو تم تحديثه. اعزل الأنظمة المشتبه باختراقها واحفظ الأدلة وتواصل مع الدعم، وراجع بيانات اعتماد التكاملات وصلاحياتها.\n\n🔗 *المصادر*\nhttps://status.haloservicesolutions.com/\nhttps://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/\nhttps://www.usehalo.com/checking-for-a-halo2shell-exploit",
+                "website": "العنوان: Halo تؤكد الاستغلال الفعلي للثغرة الحرجة في النسخ ذاتية الاستضافة غير المحدثة\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: 2026-12-28\nCVSS: غير متاح\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: غير متاح\n\nنظرة عامة: أكدت Halo في تحديث 28 ديسمبر عند 15:58 UTC رصد الاستغلال في نسخ ذاتية الاستضافة لم تُحدّث. وفي 18:50 UTC نشرت إرشادات التحقق من الاختراق وأوصت بإبقاء الأنظمة التي كانت متاحة عبر الإنترنت دون تحديث بعد 08:00 UTC خارج الخدمة حتى تحديثها وفحصها. النسخ المستضافة لدى المزوّد محدثة ولم يجد المزوّد حتى الآن دليلاً على اختراقها. التحديث لا يزيل اختراقاً سابقاً. لم يتأكد عدد الضحايا أو نطاق الإصدارات المتأثرة الكامل.\n\nالتقنيات المتأثرة: Unpatched self-hosted Halo instances; full version range and exact fixed build numbers not independently verified\n\nالتسلسل الزمني:\n28 ديسمبر 15:58 UTC: تأكيد الاستغلال الفعلي في نسخ ذاتية الاستضافة غير محدثة.\n28 ديسمبر 18:50 UTC: نشر إرشادات محدثة للتحقق من الاختراق.\nتوثيق التقرير: 2026-12-28T20:57:01.987Z\n\nالقطاعات المتأثرة: قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. أوقف النسخ ذاتية الاستضافة غير المحدثة واحفظ السجلات وخذ نسخة احتياطية لقاعدة البيانات قبل التحديث. طبّق الإصلاح وافحص النظام وفق إرشادات Halo حتى لو تم تحديثه. اعزل الأنظمة المشتبه باختراقها واحفظ الأدلة وتواصل مع الدعم، وراجع بيانات اعتماد التكاملات وصلاحياتها.\n\nالمراجع:\nhttps://status.haloservicesolutions.com/\nhttps://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/\nhttps://www.usehalo.com/checking-for-a-halo2shell-exploit"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://status.haloservicesolutions.com/",
+              "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+              "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+            ],
+            "checked_at": "2026-12-28T20:57:01.987Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Critical",
+          "impacted_sectors": [
+            "ICT Sector"
+          ],
+          "assessment": {
+            "vendor": "Halo Service Solutions",
+            "product": "HaloPSA and HaloITSM",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://status.haloservicesolutions.com/",
+                "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+                "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+              ],
+              "notes": "Vendor 15:58 UTC and 18:50 UTC status updates confirm observed exploitation and guidance.",
+              "reviewed_at": "2026-12-28T20:57:01.987Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://status.haloservicesolutions.com/",
+                "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+                "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+              ],
+              "notes": "Vendor and CNA scope describes affected web or management service; exposure varies by deployment.",
+              "reviewed_at": "2026-12-28T20:57:01.987Z"
+            }
           }
         }
       ]
@@ -9484,14 +9986,14 @@
     {
       "id": "cve-2026-139968",
       "type": "vulnerability",
-      "title": "Six Apart confirms active exploitation of critical Movable Type RCE (CVE-2026-139968)",
+      "title": "CISA announces KEV inclusion of Movable Type CVE-2026-139968",
       "product": "Six Apart Movable Type",
       "cves": [
         "CVE-2026-139968"
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-24T12:57:19.225Z",
-      "updated_at": "2026-12-24T12:57:19.225Z",
+      "updated_at": "2026-12-28T20:57:01.987Z",
       "display_identity": {
         "product": "Six Apart Movable Type",
         "company": {
@@ -9632,6 +10134,126 @@
             "checked_at": "2026-12-24T12:57:19.225Z",
             "reason": "No verified deliberate sector targeting."
           }
+        },
+        {
+          "id": "evt-live-cve-2026-139968-kev-added-2026-12-28",
+          "type": "CISA KEV Addition",
+          "title": "CISA announces KEV inclusion of Movable Type CVE-2026-139968",
+          "product": "Six Apart Movable Type",
+          "severity": "Critical",
+          "cvss": 9.8,
+          "cves": [
+            "CVE-2026-139968"
+          ],
+          "reported_at": "2026-12-28T20:57:01.987Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+            "https://www.cve.org/CVERecord?id=CVE-2026-139968",
+            "https://movabletype.org/news/2026/12/mt-933-released.html"
+          ],
+          "summary": "CISA's official 28 December alert names this code-injection vulnerability as added to KEV based on active exploitation; CISA ADP also marks exploitation active. The public-facing management or Data API component may permit unauthenticated remote code execution. Six Apart has released fixed builds. The official catalog mirror remains on its 23 December version at verification, so the entry's federal deadline and other catalog fields are not yet confirmed.",
+          "recommended_action": "Upgrade to the applicable fixed release 9.3.3, 9.0.13 or 8.8.9. If immediate upgrading is impossible, restrict management and Data API access to trusted networks and disable the Data API if not needed. Review logs and assess prior compromise.",
+          "relevant_audience": "Movable Type administrators and security teams",
+          "display_identity": {
+            "product": "Six Apart Movable Type",
+            "company": {
+              "name": "Six Apart",
+              "domain": "sixapart.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Movable Type 5.1 and later; fixed releases 9.3.3, 9.0.13 and 8.8.9; see vendor for editions"
+          ],
+          "timeline": [
+            "28 Dec: CISA official alert announces inclusion based on exploitation; catalog entry fields awaiting mirror update.",
+            "Report recorded: 2026-12-28T20:57:01.987Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* Six Apart Movable Type\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-139968\n*Affected scope:* Movable Type 5.1 and later; fixed releases 9.3.3, 9.0.13 and 8.8.9; see vendor for editions\n\n📅 *Timeline*\n28 Dec: CISA official alert announces inclusion based on exploitation; catalog entry fields awaiting mirror update.\nReport recorded: 2026-12-28T20:57:01.987Z\n\n🎯 *Relevant audience:* Movable Type administrators and security teams\n\n📝 *Summary*\nCISA's official 28 December alert names this code-injection vulnerability as added to KEV based on active exploitation; CISA ADP also marks exploitation active. The public-facing management or Data API component may permit unauthenticated remote code execution. Six Apart has released fixed builds. The official catalog mirror remains on its 23 December version at verification, so the entry's federal deadline and other catalog fields are not yet confirmed.\n\n✅ *Required action*\nUpgrade to the applicable fixed release 9.3.3, 9.0.13 or 8.8.9. If immediate upgrading is impossible, restrict management and Data API access to trusted networks and disable the Data API if not needed. Review logs and assess prior compromise.\n\n🔗 *Sources*\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-139968\nhttps://movabletype.org/news/2026/12/mt-933-released.html",
+            "website": "Title: CISA announces KEV inclusion of Movable Type CVE-2026-139968\nSeverity Level: Critical\nReference No.: CVE-2026-139968\nDate: 2026-12-28\nCVSS: 9.8\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-139968\n\nOverview: CISA's official 28 December alert names this code-injection vulnerability as added to KEV based on active exploitation; CISA ADP also marks exploitation active. The public-facing management or Data API component may permit unauthenticated remote code execution. Six Apart has released fixed builds. The official catalog mirror remains on its 23 December version at verification, so the entry's federal deadline and other catalog fields are not yet confirmed.\n\nAffected Technologies: Movable Type 5.1 and later; fixed releases 9.3.3, 9.0.13 and 8.8.9; see vendor for editions\n\nTimeline:\n28 Dec: CISA official alert announces inclusion based on exploitation; catalog entry fields awaiting mirror update.\nReport recorded: 2026-12-28T20:57:01.987Z\n\nImpacted Sectors: ICT Sector\n\nMitigation and Immediate Actions:\n1. Upgrade to the applicable fixed release 9.3.3, 9.0.13 or 8.8.9. If immediate upgrading is impossible, restrict management and Data API access to trusted networks and disable the Data API if not needed. Review logs and assess prior compromise.\n\nReferences:\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-139968\nhttps://movabletype.org/news/2026/12/mt-933-released.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تعلن إدراج ثغرة Movable Type CVE-2026-139968 ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "product": "Six Apart Movable Type",
+              "summary": "أعلن تنبيه CISA الرسمي في 28 ديسمبر إدراج ثغرة حقن الكود ضمن KEV بناءً على استغلال فعلي، كما تؤكد بيانات CISA ADP الاستغلال. قد تتيح الثغرة تنفيذ كود عن بُعد دون مصادقة عند تعرض مكونات الإدارة أو Data API للإنترنت. أصدرت Six Apart تحديثات معالجة. لا تزال النسخة الرسمية المرآة من القائمة بإصدار 23 ديسمبر عند التحقق، لذا لم يتأكد موعد المعالجة الفدرالي وبقية حقول القائمة.",
+              "recommended_action": "حدّث إلى الإصدار المعالج المناسب 9.3.3 أو 9.0.13 أو 8.8.9. عند تعذر التحديث فوراً، قيّد الوصول إلى الإدارة وData API بالشبكات الموثوقة وعطّل API إذا لم يكن مطلوباً. راجع السجلات وتحقق من أي اختراق سابق.",
+              "relevant_audience": "مسؤولو Movable Type وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Six Apart Movable Type\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-139968\n*النطاق المتأثر:* Movable Type 5.1 and later; fixed releases 9.3.3, 9.0.13 and 8.8.9; see vendor for editions\n\n📅 *التسلسل الزمني*\n28 ديسمبر: إعلان CISA الرسمي الإدراج بناءً على استغلال فعلي؛ حقول القائمة بانتظار تحديث النسخة المرآة.\nتوثيق التقرير: 2026-12-28T20:57:01.987Z\n\n🎯 *الجمهور المعني:* مسؤولو Movable Type وفرق الأمن\n\n📝 *الملخص*\nأعلن تنبيه CISA الرسمي في 28 ديسمبر إدراج ثغرة حقن الكود ضمن KEV بناءً على استغلال فعلي، كما تؤكد بيانات CISA ADP الاستغلال. قد تتيح الثغرة تنفيذ كود عن بُعد دون مصادقة عند تعرض مكونات الإدارة أو Data API للإنترنت. أصدرت Six Apart تحديثات معالجة. لا تزال النسخة الرسمية المرآة من القائمة بإصدار 23 ديسمبر عند التحقق، لذا لم يتأكد موعد المعالجة الفدرالي وبقية حقول القائمة.\n\n✅ *الإجراء المطلوب*\nحدّث إلى الإصدار المعالج المناسب 9.3.3 أو 9.0.13 أو 8.8.9. عند تعذر التحديث فوراً، قيّد الوصول إلى الإدارة وData API بالشبكات الموثوقة وعطّل API إذا لم يكن مطلوباً. راجع السجلات وتحقق من أي اختراق سابق.\n\n🔗 *المصادر*\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-139968\nhttps://movabletype.org/news/2026/12/mt-933-released.html",
+                "website": "العنوان: CISA تعلن إدراج ثغرة Movable Type CVE-2026-139968 ضمن KEV\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-139968\nالتاريخ: 2026-12-28\nCVSS: 9.8\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-139968\n\nنظرة عامة: أعلن تنبيه CISA الرسمي في 28 ديسمبر إدراج ثغرة حقن الكود ضمن KEV بناءً على استغلال فعلي، كما تؤكد بيانات CISA ADP الاستغلال. قد تتيح الثغرة تنفيذ كود عن بُعد دون مصادقة عند تعرض مكونات الإدارة أو Data API للإنترنت. أصدرت Six Apart تحديثات معالجة. لا تزال النسخة الرسمية المرآة من القائمة بإصدار 23 ديسمبر عند التحقق، لذا لم يتأكد موعد المعالجة الفدرالي وبقية حقول القائمة.\n\nالتقنيات المتأثرة: Movable Type 5.1 and later; fixed releases 9.3.3, 9.0.13 and 8.8.9; see vendor for editions\n\nالتسلسل الزمني:\n28 ديسمبر: إعلان CISA الرسمي الإدراج بناءً على استغلال فعلي؛ حقول القائمة بانتظار تحديث النسخة المرآة.\nتوثيق التقرير: 2026-12-28T20:57:01.987Z\n\nالقطاعات المتأثرة: قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث إلى الإصدار المعالج المناسب 9.3.3 أو 9.0.13 أو 8.8.9. عند تعذر التحديث فوراً، قيّد الوصول إلى الإدارة وData API بالشبكات الموثوقة وعطّل API إذا لم يكن مطلوباً. راجع السجلات وتحقق من أي اختراق سابق.\n\nالمراجع:\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-139968\nhttps://movabletype.org/news/2026/12/mt-933-released.html"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+              "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+              "https://www.cve.org/CVERecord?id=CVE-2026-139968",
+              "https://movabletype.org/news/2026/12/mt-933-released.html"
+            ],
+            "checked_at": "2026-12-28T20:57:01.987Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Critical",
+          "impacted_sectors": [
+            "ICT Sector"
+          ],
+          "assessment": {
+            "vendor": "Six Apart",
+            "product": "Six Apart Movable Type",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+                "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+                "https://www.cve.org/CVERecord?id=CVE-2026-139968",
+                "https://movabletype.org/news/2026/12/mt-933-released.html"
+              ],
+              "notes": "Official CISA alert explicitly names the CVE; CISA ADP active exploitation confirmed. Catalog mirror pending.",
+              "reviewed_at": "2026-12-28T20:57:01.987Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+                "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+                "https://www.cve.org/CVERecord?id=CVE-2026-139968",
+                "https://movabletype.org/news/2026/12/mt-933-released.html"
+              ],
+              "notes": "Vendor and CNA scope describes affected web or management service; exposure varies by deployment.",
+              "reviewed_at": "2026-12-28T20:57:01.987Z"
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-139968",
+              "status": "listed",
+              "date_added": "2026-12-28",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": null,
+              "source": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+              "verified_at": "2026-12-28T20:57:01.987Z"
+            }
+          ]
         }
       ]
     },
@@ -16491,7 +17113,7 @@
     {
       "id": "cve-2026-152654",
       "type": "vulnerability",
-      "title": "SonicWall urges action on a critical SMA 1000 management flaw",
+      "title": "CISA announces KEV inclusion of SonicWall SMA 1000 CVE-2026-152654",
       "product": "SonicWall SMA 1000 Series",
       "vendor": "SonicWall",
       "severity": "Critical",
@@ -16499,7 +17121,7 @@
         "CVE-2026-152654"
       ],
       "first_reported_at": "2026-12-18T15:33:06.205Z",
-      "updated_at": "2026-12-18T15:33:06.205Z",
+      "updated_at": "2026-12-28T20:57:01.987Z",
       "display_identity": {
         "product": "SonicWall SMA 1000 Series",
         "company": {
@@ -16579,6 +17201,126 @@
               }
             }
           }
+        },
+        {
+          "id": "evt-live-cve-2026-152654-kev-added-2026-12-28",
+          "type": "CISA KEV Addition",
+          "title": "CISA announces KEV inclusion of SonicWall SMA 1000 CVE-2026-152654",
+          "product": "SonicWall SMA 1000 Series",
+          "severity": "Critical",
+          "cvss": 9.8,
+          "cves": [
+            "CVE-2026-152654"
+          ],
+          "reported_at": "2026-12-28T20:57:01.987Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+            "https://www.cve.org/CVERecord?id=CVE-2026-152654",
+            "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+          ],
+          "summary": "CISA's official 28 December alert names this management API authentication bypass as added to KEV based on exploitation; CISA ADP marks exploitation active. An unauthenticated attacker reaching the management interface may read configuration and change security-relevant settings. The affected component is management, not the user-facing VPN listener. The official catalog mirror remains on its 23 December version, so the federal due date and other catalog fields are unconfirmed.",
+          "recommended_action": "Apply SonicWall firmware 12.4.3-04052 or a later supported fixed update. Restrict management access to trusted administrative networks and limit SSH. Review administrative and authentication logs, preserve evidence and assess prior compromise.",
+          "relevant_audience": "SonicWall SMA 1000 administrators and incident responders",
+          "display_identity": {
+            "product": "SonicWall SMA 1000 Series",
+            "company": {
+              "name": "SonicWall",
+              "domain": "sonicwall.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "SMA 1000 models 6210, 7210 and 8200v: 12.4.3-03670 and older affected; 12.4.3-04052 fixed; 12.5.0 unaffected"
+          ],
+          "timeline": [
+            "28 Dec: CISA official alert announces inclusion based on exploitation; catalog entry fields awaiting mirror update.",
+            "Report recorded: 2026-12-28T20:57:01.987Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* CISA KEV Addition\n\n*Product:* SonicWall SMA 1000 Series\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-152654\n*Affected scope:* SMA 1000 models 6210, 7210 and 8200v: 12.4.3-03670 and older affected; 12.4.3-04052 fixed; 12.5.0 unaffected\n\n📅 *Timeline*\n28 Dec: CISA official alert announces inclusion based on exploitation; catalog entry fields awaiting mirror update.\nReport recorded: 2026-12-28T20:57:01.987Z\n\n🎯 *Relevant audience:* SonicWall SMA 1000 administrators and incident responders\n\n📝 *Summary*\nCISA's official 28 December alert names this management API authentication bypass as added to KEV based on exploitation; CISA ADP marks exploitation active. An unauthenticated attacker reaching the management interface may read configuration and change security-relevant settings. The affected component is management, not the user-facing VPN listener. The official catalog mirror remains on its 23 December version, so the federal due date and other catalog fields are unconfirmed.\n\n✅ *Required action*\nApply SonicWall firmware 12.4.3-04052 or a later supported fixed update. Restrict management access to trusted administrative networks and limit SSH. Review administrative and authentication logs, preserve evidence and assess prior compromise.\n\n🔗 *Sources*\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-152654\nhttps://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE",
+            "website": "Title: CISA announces KEV inclusion of SonicWall SMA 1000 CVE-2026-152654\nSeverity Level: Critical\nReference No.: CVE-2026-152654\nDate: 2026-12-28\nCVSS: 9.8\nThreat Type: CISA KEV Addition\nTLP: CLEAR\nCVE: CVE-2026-152654\n\nOverview: CISA's official 28 December alert names this management API authentication bypass as added to KEV based on exploitation; CISA ADP marks exploitation active. An unauthenticated attacker reaching the management interface may read configuration and change security-relevant settings. The affected component is management, not the user-facing VPN listener. The official catalog mirror remains on its 23 December version, so the federal due date and other catalog fields are unconfirmed.\n\nAffected Technologies: SMA 1000 models 6210, 7210 and 8200v: 12.4.3-03670 and older affected; 12.4.3-04052 fixed; 12.5.0 unaffected\n\nTimeline:\n28 Dec: CISA official alert announces inclusion based on exploitation; catalog entry fields awaiting mirror update.\nReport recorded: 2026-12-28T20:57:01.987Z\n\nImpacted Sectors: ICT Sector\n\nMitigation and Immediate Actions:\n1. Apply SonicWall firmware 12.4.3-04052 or a later supported fixed update. Restrict management access to trusted administrative networks and limit SSH. Review administrative and authentication logs, preserve evidence and assess prior compromise.\n\nReferences:\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-152654\nhttps://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+          },
+          "translations": {
+            "ar": {
+              "title": "CISA تعلن إدراج ثغرة SonicWall SMA 1000 CVE-2026-152654 ضمن KEV",
+              "type": "إدراج في CISA KEV",
+              "product": "SonicWall SMA 1000 Series",
+              "summary": "أعلن تنبيه CISA الرسمي في 28 ديسمبر إدراج ثغرة تجاوز مصادقة واجهة الإدارة ضمن KEV بناءً على استغلال فعلي، وتؤكد بيانات CISA ADP الاستغلال. قد يتمكن مهاجم يصل لواجهة الإدارة دون مصادقة من قراءة الإعدادات وتغيير ضوابط أمنية. المكون المتأثر هو واجهة الإدارة وليس واجهة VPN للمستخدمين. لا تزال النسخة الرسمية المرآة للقائمة بإصدار 23 ديسمبر، لذا لم يتأكد موعد المعالجة الفدرالي وبقية حقول القائمة.",
+              "recommended_action": "طبّق الإصدار 12.4.3-04052 أو تحديثاً مدعوماً أحدث يتضمن الإصلاح. قيّد الوصول الإداري بالشبكات الموثوقة وحدّ من SSH. راجع سجلات الإدارة والمصادقة واحفظ الأدلة وتحقق من الاختراق السابق.",
+              "relevant_audience": "مسؤولو SonicWall SMA 1000 وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* SonicWall SMA 1000 Series\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-152654\n*النطاق المتأثر:* SMA 1000 models 6210, 7210 and 8200v: 12.4.3-03670 and older affected; 12.4.3-04052 fixed; 12.5.0 unaffected\n\n📅 *التسلسل الزمني*\n28 ديسمبر: إعلان CISA الرسمي الإدراج بناءً على استغلال فعلي؛ حقول القائمة بانتظار تحديث النسخة المرآة.\nتوثيق التقرير: 2026-12-28T20:57:01.987Z\n\n🎯 *الجمهور المعني:* مسؤولو SonicWall SMA 1000 وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأعلن تنبيه CISA الرسمي في 28 ديسمبر إدراج ثغرة تجاوز مصادقة واجهة الإدارة ضمن KEV بناءً على استغلال فعلي، وتؤكد بيانات CISA ADP الاستغلال. قد يتمكن مهاجم يصل لواجهة الإدارة دون مصادقة من قراءة الإعدادات وتغيير ضوابط أمنية. المكون المتأثر هو واجهة الإدارة وليس واجهة VPN للمستخدمين. لا تزال النسخة الرسمية المرآة للقائمة بإصدار 23 ديسمبر، لذا لم يتأكد موعد المعالجة الفدرالي وبقية حقول القائمة.\n\n✅ *الإجراء المطلوب*\nطبّق الإصدار 12.4.3-04052 أو تحديثاً مدعوماً أحدث يتضمن الإصلاح. قيّد الوصول الإداري بالشبكات الموثوقة وحدّ من SSH. راجع سجلات الإدارة والمصادقة واحفظ الأدلة وتحقق من الاختراق السابق.\n\n🔗 *المصادر*\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-152654\nhttps://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE",
+                "website": "العنوان: CISA تعلن إدراج ثغرة SonicWall SMA 1000 CVE-2026-152654 ضمن KEV\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-152654\nالتاريخ: 2026-12-28\nCVSS: 9.8\nنوع التهديد: إدراج في CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-152654\n\nنظرة عامة: أعلن تنبيه CISA الرسمي في 28 ديسمبر إدراج ثغرة تجاوز مصادقة واجهة الإدارة ضمن KEV بناءً على استغلال فعلي، وتؤكد بيانات CISA ADP الاستغلال. قد يتمكن مهاجم يصل لواجهة الإدارة دون مصادقة من قراءة الإعدادات وتغيير ضوابط أمنية. المكون المتأثر هو واجهة الإدارة وليس واجهة VPN للمستخدمين. لا تزال النسخة الرسمية المرآة للقائمة بإصدار 23 ديسمبر، لذا لم يتأكد موعد المعالجة الفدرالي وبقية حقول القائمة.\n\nالتقنيات المتأثرة: SMA 1000 models 6210, 7210 and 8200v: 12.4.3-03670 and older affected; 12.4.3-04052 fixed; 12.5.0 unaffected\n\nالتسلسل الزمني:\n28 ديسمبر: إعلان CISA الرسمي الإدراج بناءً على استغلال فعلي؛ حقول القائمة بانتظار تحديث النسخة المرآة.\nتوثيق التقرير: 2026-12-28T20:57:01.987Z\n\nالقطاعات المتأثرة: قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. طبّق الإصدار 12.4.3-04052 أو تحديثاً مدعوماً أحدث يتضمن الإصلاح. قيّد الوصول الإداري بالشبكات الموثوقة وحدّ من SSH. راجع سجلات الإدارة والمصادقة واحفظ الأدلة وتحقق من الاختراق السابق.\n\nالمراجع:\nhttps://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/cybersecurity-advisories/alerts.xml\nhttps://www.cve.org/CVERecord?id=CVE-2026-152654\nhttps://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+              "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+              "https://www.cve.org/CVERecord?id=CVE-2026-152654",
+              "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+            ],
+            "checked_at": "2026-12-28T20:57:01.987Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Critical",
+          "impacted_sectors": [
+            "ICT Sector"
+          ],
+          "assessment": {
+            "vendor": "SonicWall",
+            "product": "SonicWall SMA 1000 Series",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+                "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+                "https://www.cve.org/CVERecord?id=CVE-2026-152654",
+                "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+              ],
+              "notes": "Official CISA alert explicitly names the CVE; CISA ADP active exploitation confirmed. Catalog mirror pending.",
+              "reviewed_at": "2026-12-28T20:57:01.987Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+                "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+                "https://www.cve.org/CVERecord?id=CVE-2026-152654",
+                "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+              ],
+              "notes": "Vendor and CNA scope describes affected web or management service; exposure varies by deployment.",
+              "reviewed_at": "2026-12-28T20:57:01.987Z"
+            }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-152654",
+              "status": "listed",
+              "date_added": "2026-12-28",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": null,
+              "source": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+              "verified_at": "2026-12-28T20:57:01.987Z"
+            }
+          ]
         }
       ]
     },
@@ -114810,12 +115552,12 @@
     {
       "id": "news-live-basware-ramirent-invoice-platform-2026-12-22",
       "type": "news",
-      "title": "GEODIS reports data theft at Basware invoicing supplier",
+      "title": "Europabank reports potential exposure of about 20,000 customers via Basware",
       "product": "Basware invoice processing platform",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-24T18:58:40.053Z",
-      "updated_at": "2026-12-28T19:02:59.788Z",
+      "updated_at": "2026-12-28T20:03:00.779Z",
       "display_identity": {
         "product": "Basware invoice processing platform",
         "company": {
@@ -114838,6 +115580,10 @@
           {
             "name": "GEODIS",
             "domain": "geodis.com"
+          },
+          {
+            "name": "Europabank",
+            "domain": "europabank.be"
           }
         ]
       },
@@ -115101,6 +115847,73 @@
           "impacted_sectors": [
             "Transportation Sector",
             "Commercial and Tourism Sector"
+          ]
+        },
+        {
+          "id": "evt-live-basware-europabank-2026-12-24",
+          "type": "Cyber News – Data Breach",
+          "title": "Europabank reports potential exposure of about 20,000 customers via Basware",
+          "product": "Basware invoice processing platform",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-28T20:03:00.779Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://kiosknews.app/article/db2bb3ca343d49ba",
+            "https://insight.tmcnet.com/insight/data-breach-at-basware-triggers-invoice-fraud-warnings-f56420"
+          ],
+          "summary": "According to reports quoting Europabank's 24 December statement, its external invoicing provider Basware notified the bank that the environment processing its information was affected. Information relating to about 20,000 customers who previously received invoices may have been viewed. The bank says its own systems and customer accounts were not affected. It warned about fraudulent invoice or payment-account-change requests. The precise data and actual access scope are unconfirmed; the original bank-hosted statement was not retrieved.",
+          "recommended_action": "Independently verify unusual invoices and bank-account changes using trusted contacts; follow bank notifications. Financial-sector security teams should review supplier dependencies and payment verification controls.",
+          "relevant_audience": "Europabank customers, finance teams and security teams",
+          "display_identity": {
+            "product": "Basware invoice processing platform",
+            "affected_organizations": [
+              {
+                "name": "Europabank",
+                "domain": "europabank.be"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Basware invoice processing platform"
+          ],
+          "timeline": [
+            "23 Dec: bank reportedly notified its supplier environment was affected.",
+            "24 Dec: bank reports potential exposure and warns of invoice fraud.",
+            "Report recorded: 2026-12-28T20:03:00.779Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert:* Earlier disclosure recovered during supplementary discovery.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Breach\n\n*Product:* Basware invoice processing platform\n*Affected organization:* Europabank\n*Severity:* Not rated\n\n📅 *Timeline*\n23 Dec: bank reportedly notified its supplier environment was affected.\n24 Dec: bank reports potential exposure and warns of invoice fraud.\nReport recorded: 2026-12-28T20:03:00.779Z\n\n🎯 *Relevant audience:* Europabank customers, finance teams and security teams\n\n📝 *Summary*\nAccording to reports quoting Europabank's 24 December statement, its external invoicing provider Basware notified the bank that the environment processing its information was affected. Information relating to about 20,000 customers who previously received invoices may have been viewed. The bank says its own systems and customer accounts were not affected. It warned about fraudulent invoice or payment-account-change requests. The precise data and actual access scope are unconfirmed; the original bank-hosted statement was not retrieved.\n\n✅ *Required action*\nIndependently verify unusual invoices and bank-account changes using trusted contacts; follow bank notifications. Financial-sector security teams should review supplier dependencies and payment verification controls.\n\n🔗 *Sources*\nhttps://kiosknews.app/article/db2bb3ca343d49ba\nhttps://insight.tmcnet.com/insight/data-breach-at-basware-triggers-invoice-fraud-warnings-f56420",
+            "website": "Title: Europabank reports potential exposure of about 20,000 customers via Basware\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nOverview: According to reports quoting Europabank's 24 December statement, its external invoicing provider Basware notified the bank that the environment processing its information was affected. Information relating to about 20,000 customers who previously received invoices may have been viewed. The bank says its own systems and customer accounts were not affected. It warned about fraudulent invoice or payment-account-change requests. The precise data and actual access scope are unconfirmed; the original bank-hosted statement was not retrieved.\n\nAffected Technologies: Basware invoice processing platform\n\nTimeline:\n23 Dec: bank reportedly notified its supplier environment was affected.\n24 Dec: bank reports potential exposure and warns of invoice fraud.\nReport recorded: 2026-12-28T20:03:00.779Z\n\nImpacted Sectors: Financial Sector\n\nMitigation and Immediate Actions:\n1. Independently verify unusual invoices and bank-account changes using trusted contacts; follow bank notifications. Financial-sector security teams should review supplier dependencies and payment verification controls.\n\nReferences:\nhttps://kiosknews.app/article/db2bb3ca343d49ba\nhttps://insight.tmcnet.com/insight/data-breach-at-basware-triggers-invoice-fraud-warnings-f56420"
+          },
+          "translations": {
+            "ar": {
+              "title": "Europabank تفيد باحتمال تأثر بيانات نحو 20,000 عميل عبر Basware",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Basware invoice processing platform",
+              "summary": "بحسب تقارير نقلت تصريح Europabank في 24 ديسمبر، أبلغ مزوّد الفوترة الخارجي Basware البنك بتأثر بيئة معالجة بياناته. قد يكون تم الاطلاع على معلومات نحو 20,000 عميل سبق أن تلقوا فواتير. قال البنك إن أنظمته وحسابات العملاء لم تتأثر، وحذّر من الفواتير الاحتيالية وطلبات تغيير حساب الدفع. لم يتأكد نطاق الوصول وحقول البيانات الدقيقة، ولم يتم استرجاع التصريح الأصلي من موقع البنك.",
+              "recommended_action": "تحقق من الفواتير غير المعتادة وتغييرات الحسابات البنكية بصورة مستقلة عبر قنوات موثوقة واتبع تنبيهات البنك. على فرق الأمن مراجعة اعتماديات الموردين وضوابط التحقق من الدفع.",
+              "relevant_audience": "عملاء Europabank وفرق المالية والأمن",
+              "formats": {
+                "chat": "*تنبيه متأخر:* استُعيد إفصاح سابق أثناء البحث التكميلي.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Basware invoice processing platform\n*الجهة المتأثرة:* Europabank\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n23 ديسمبر: أفادت التقارير بإبلاغ البنك بتأثر بيئة المورد.\n24 ديسمبر: أعلن البنك التأثر المحتمل وحذر من احتيال الفواتير.\nتوثيق التقرير: 2026-12-28T20:03:00.779Z\n\n🎯 *الجمهور المعني:* عملاء Europabank وفرق المالية والأمن\n\n📝 *الملخص*\nبحسب تقارير نقلت تصريح Europabank في 24 ديسمبر، أبلغ مزوّد الفوترة الخارجي Basware البنك بتأثر بيئة معالجة بياناته. قد يكون تم الاطلاع على معلومات نحو 20,000 عميل سبق أن تلقوا فواتير. قال البنك إن أنظمته وحسابات العملاء لم تتأثر، وحذّر من الفواتير الاحتيالية وطلبات تغيير حساب الدفع. لم يتأكد نطاق الوصول وحقول البيانات الدقيقة، ولم يتم استرجاع التصريح الأصلي من موقع البنك.\n\n✅ *الإجراء المطلوب*\nتحقق من الفواتير غير المعتادة وتغييرات الحسابات البنكية بصورة مستقلة عبر قنوات موثوقة واتبع تنبيهات البنك. على فرق الأمن مراجعة اعتماديات الموردين وضوابط التحقق من الدفع.\n\n🔗 *المصادر*\nhttps://kiosknews.app/article/db2bb3ca343d49ba\nhttps://insight.tmcnet.com/insight/data-breach-at-basware-triggers-invoice-fraud-warnings-f56420",
+                "website": "العنوان: Europabank تفيد باحتمال تأثر بيانات نحو 20,000 عميل عبر Basware\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: بحسب تقارير نقلت تصريح Europabank في 24 ديسمبر، أبلغ مزوّد الفوترة الخارجي Basware البنك بتأثر بيئة معالجة بياناته. قد يكون تم الاطلاع على معلومات نحو 20,000 عميل سبق أن تلقوا فواتير. قال البنك إن أنظمته وحسابات العملاء لم تتأثر، وحذّر من الفواتير الاحتيالية وطلبات تغيير حساب الدفع. لم يتأكد نطاق الوصول وحقول البيانات الدقيقة، ولم يتم استرجاع التصريح الأصلي من موقع البنك.\n\nالتقنيات المتأثرة: Basware invoice processing platform\n\nالتسلسل الزمني:\n23 ديسمبر: أفادت التقارير بإبلاغ البنك بتأثر بيئة المورد.\n24 ديسمبر: أعلن البنك التأثر المحتمل وحذر من احتيال الفواتير.\nتوثيق التقرير: 2026-12-28T20:03:00.779Z\n\nالقطاعات المتأثرة: القطاع المالي\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من الفواتير غير المعتادة وتغييرات الحسابات البنكية بصورة مستقلة عبر قنوات موثوقة واتبع تنبيهات البنك. على فرق الأمن مراجعة اعتماديات الموردين وضوابط التحقق من الدفع.\n\nالمراجع:\nhttps://kiosknews.app/article/db2bb3ca343d49ba\nhttps://insight.tmcnet.com/insight/data-breach-at-basware-triggers-invoice-fraud-warnings-f56420"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://kiosknews.app/article/db2bb3ca343d49ba",
+              "https://insight.tmcnet.com/insight/data-breach-at-basware-triggers-invoice-fraud-warnings-f56420"
+            ],
+            "checked_at": "2026-12-28T20:57:01.987Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector"
           ]
         }
       ]
