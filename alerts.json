@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-28T11:01:21.993Z",
+    "last_included_at": "2026-12-28T12:58:03.004Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,367 @@
     }
   },
   "counts": {
-    "records": 2200,
+    "records": 2204,
     "vulnerability": 560,
-    "news": 1640,
-    "updates": 2207
+    "news": 1644,
+    "updates": 2211
   },
   "items": [
+    {
+      "id": "news-live-ksnet-webedi-card-data-2026-12-28",
+      "type": "news",
+      "title": "KSNET discloses exposure of 3,066 payment-card records",
+      "product": "WEBEDI merchant payment service",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T12:58:03.004Z",
+      "updated_at": "2026-12-28T12:58:03.004Z",
+      "display_identity": {
+        "product": "WEBEDI merchant payment service",
+        "affected_organizations": [
+          {
+            "name": "KSNET",
+            "domain": "ksnet.kr"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-ksnet-webedi-card-data-2026-12-28",
+          "title": "KSNET discloses exposure of 3,066 payment-card records",
+          "type": "Cyber News – Data Leak",
+          "product": "WEBEDI merchant payment service",
+          "severity": "Not rated",
+          "reported_at": "2026-12-28T12:58:03.004Z",
+          "source_date": "2026-12-24",
+          "cves": [],
+          "sources": [
+            "https://www.ksnet.kr/support/notice",
+            "https://www.nbntv.co.kr/news/articleView.html?idxno=4029734"
+          ],
+          "summary": "South Korean payment provider KSNET lists a breach notice dated 24 December. Reporting quoting the company says unauthorized access to its WEBEDI merchant service exploited an authentication weakness, exposing 3,066 deduplicated card-number and expiration-date records during 22–24 November. KSNET detected the incident on 22 December and says it restricted access, changed key account passwords, addressed the authentication weakness and reported to financial, privacy and cybersecurity authorities. The full scope and any subsequent misuse remain under investigation. This count is records, not confirmed unique individuals.",
+          "recommended_action": "Review card transactions and contact the issuer through official channels if affected or if unauthorized activity appears. Merchants and payment providers should coordinate with KSNET to validate exposure, remediation and monitoring.",
+          "relevant_audience": "KSNET merchants, affected cardholders, payment providers and financial security teams",
+          "display_identity": {
+            "product": "WEBEDI merchant payment service",
+            "affected_organizations": [
+              {
+                "name": "KSNET",
+                "domain": "ksnet.kr"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "WEBEDI merchant payment service"
+          ],
+          "timeline": [
+            "22–24 Nov: estimated exposure period.",
+            "22 Dec: detection.",
+            "24 Dec: company lists breach notice.",
+            "28 Dec: detailed media reporting.",
+            "Report recorded: 2026-12-28T12:58:03.004Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* WEBEDI merchant payment service\n*Affected organization:* KSNET\n*Severity:* Not rated\n*Delayed alert:* Original disclosure more than 24 hours earlier.\n\n📅 *Timeline*\n22–24 Nov: estimated exposure period.\n22 Dec: detection.\n24 Dec: company lists breach notice.\n28 Dec: detailed media reporting.\nReport recorded: 2026-12-28T12:58:03.004Z\n\n🎯 *Relevant audience:* KSNET merchants, affected cardholders, payment providers and financial security teams\n\n📝 *Summary*\nSouth Korean payment provider KSNET lists a breach notice dated 24 December. Reporting quoting the company says unauthorized access to its WEBEDI merchant service exploited an authentication weakness, exposing 3,066 deduplicated card-number and expiration-date records during 22–24 November. KSNET detected the incident on 22 December and says it restricted access, changed key account passwords, addressed the authentication weakness and reported to financial, privacy and cybersecurity authorities. The full scope and any subsequent misuse remain under investigation. This count is records, not confirmed unique individuals.\n\n✅ *Required action*\nReview card transactions and contact the issuer through official channels if affected or if unauthorized activity appears. Merchants and payment providers should coordinate with KSNET to validate exposure, remediation and monitoring.\n\n🔗 *Sources*\nhttps://www.ksnet.kr/support/notice\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029734",
+            "website": "Title: KSNET discloses exposure of 3,066 payment-card records\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: South Korean payment provider KSNET lists a breach notice dated 24 December. Reporting quoting the company says unauthorized access to its WEBEDI merchant service exploited an authentication weakness, exposing 3,066 deduplicated card-number and expiration-date records during 22–24 November. KSNET detected the incident on 22 December and says it restricted access, changed key account passwords, addressed the authentication weakness and reported to financial, privacy and cybersecurity authorities. The full scope and any subsequent misuse remain under investigation. This count is records, not confirmed unique individuals.\n\nAffected Technologies: WEBEDI merchant payment service\n\nTimeline:\n22–24 Nov: estimated exposure period.\n22 Dec: detection.\n24 Dec: company lists breach notice.\n28 Dec: detailed media reporting.\nReport recorded: 2026-12-28T12:58:03.004Z\n\nImpacted Sectors: Financial Sector\n\nMitigation and Immediate Actions:\nReview card transactions and contact the issuer through official channels if affected or if unauthorized activity appears. Merchants and payment providers should coordinate with KSNET to validate exposure, remediation and monitoring.\n\nReferences:\nhttps://www.ksnet.kr/support/notice\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029734"
+          },
+          "translations": {
+            "ar": {
+              "title": "KSNET تفصح عن تسرب 3,066 سجل بطاقة دفع",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "WEBEDI merchant payment service",
+              "summary": "أدرج مزود المدفوعات الكوري KSNET إشعار تسرب بتاريخ 24 ديسمبر. وأفادت تقارير تنقل عن الشركة بأن وصولاً غير مصرح به إلى خدمة WEBEDI للتجار استغل ضعفاً في المصادقة، ما أدى إلى تسرب 3,066 سجل رقم بطاقة وتاريخ انتهاء بعد إزالة التكرار خلال 22–24 نوفمبر. اكتشفت الشركة الحادث في 22 ديسمبر وتقول إنها قيّدت الوصول وغيرت كلمات مرور الحسابات الرئيسية وعالجت ضعف المصادقة وأبلغت الجهات المالية والخصوصية والسيبرانية. لا يزال النطاق الكامل وأي إساءة استخدام لاحقة قيد التحقيق. الرقم يخص السجلات وليس عدد الأشخاص الفريدين المؤكدين.",
+              "recommended_action": "مراجعة معاملات البطاقة والتواصل مع الجهة المصدرة عبر القنوات الرسمية عند التأثر أو ظهور نشاط غير مصرح به. على التجار ومزودي المدفوعات التنسيق مع KSNET للتحقق من نطاق التسرب والمعالجة والمراقبة.",
+              "relevant_audience": "تجار KSNET وحاملو البطاقات المتأثرون ومزودو المدفوعات وفرق الأمن المالي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* WEBEDI merchant payment service\n*الجهة المتأثرة:* KSNET\n*الخطورة:* غير مصنفة\n*تنبيه متأخر:* مضى أكثر من 24 ساعة على الإفصاح الأول.\n\n📅 *التسلسل الزمني*\n22–24 نوفمبر: الفترة المقدرة للتسرب.\n22 ديسمبر: اكتشاف الحادث.\n24 ديسمبر: إدراج إشعار الشركة.\n28 ديسمبر: نشر التفاصيل إعلامياً.\nتوثيق التقرير: 2026-12-28T12:58:03.004Z\n\n🎯 *الجمهور المعني:* تجار KSNET وحاملو البطاقات المتأثرون ومزودو المدفوعات وفرق الأمن المالي\n\n📝 *الملخص*\nأدرج مزود المدفوعات الكوري KSNET إشعار تسرب بتاريخ 24 ديسمبر. وأفادت تقارير تنقل عن الشركة بأن وصولاً غير مصرح به إلى خدمة WEBEDI للتجار استغل ضعفاً في المصادقة، ما أدى إلى تسرب 3,066 سجل رقم بطاقة وتاريخ انتهاء بعد إزالة التكرار خلال 22–24 نوفمبر. اكتشفت الشركة الحادث في 22 ديسمبر وتقول إنها قيّدت الوصول وغيرت كلمات مرور الحسابات الرئيسية وعالجت ضعف المصادقة وأبلغت الجهات المالية والخصوصية والسيبرانية. لا يزال النطاق الكامل وأي إساءة استخدام لاحقة قيد التحقيق. الرقم يخص السجلات وليس عدد الأشخاص الفريدين المؤكدين.\n\n✅ *الإجراء المطلوب*\nمراجعة معاملات البطاقة والتواصل مع الجهة المصدرة عبر القنوات الرسمية عند التأثر أو ظهور نشاط غير مصرح به. على التجار ومزودي المدفوعات التنسيق مع KSNET للتحقق من نطاق التسرب والمعالجة والمراقبة.\n\n🔗 *المصادر*\nhttps://www.ksnet.kr/support/notice\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029734",
+                "website": "العنوان: KSNET تفصح عن تسرب 3,066 سجل بطاقة دفع\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أدرج مزود المدفوعات الكوري KSNET إشعار تسرب بتاريخ 24 ديسمبر. وأفادت تقارير تنقل عن الشركة بأن وصولاً غير مصرح به إلى خدمة WEBEDI للتجار استغل ضعفاً في المصادقة، ما أدى إلى تسرب 3,066 سجل رقم بطاقة وتاريخ انتهاء بعد إزالة التكرار خلال 22–24 نوفمبر. اكتشفت الشركة الحادث في 22 ديسمبر وتقول إنها قيّدت الوصول وغيرت كلمات مرور الحسابات الرئيسية وعالجت ضعف المصادقة وأبلغت الجهات المالية والخصوصية والسيبرانية. لا يزال النطاق الكامل وأي إساءة استخدام لاحقة قيد التحقيق. الرقم يخص السجلات وليس عدد الأشخاص الفريدين المؤكدين.\n\nالتقنيات المتأثرة: WEBEDI merchant payment service\n\nالتسلسل الزمني:\n22–24 نوفمبر: الفترة المقدرة للتسرب.\n22 ديسمبر: اكتشاف الحادث.\n24 ديسمبر: إدراج إشعار الشركة.\n28 ديسمبر: نشر التفاصيل إعلامياً.\nتوثيق التقرير: 2026-12-28T12:58:03.004Z\n\nالقطاعات المتأثرة: القطاع المالي\n\nإجراءات التخفيف والإجراءات الفورية:\nمراجعة معاملات البطاقة والتواصل مع الجهة المصدرة عبر القنوات الرسمية عند التأثر أو ظهور نشاط غير مصرح به. على التجار ومزودي المدفوعات التنسيق مع KSNET للتحقق من نطاق التسرب والمعالجة والمراقبة.\n\nالمراجع:\nhttps://www.ksnet.kr/support/notice\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029734"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.ksnet.kr/support/notice",
+              "https://www.nbntv.co.kr/news/articleView.html?idxno=4029734"
+            ],
+            "checked_at": "2026-12-28T12:58:03.004Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "impacted_sectors": [
+            "Financial Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-friendliai-suite-december-2026-12-28",
+      "type": "news",
+      "title": "FriendliAI confirms customer data exposure following open-source software compromise",
+      "product": "Friendli Suite",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T12:04:35.222Z",
+      "updated_at": "2026-12-28T12:04:35.222Z",
+      "display_identity": {
+        "product": "Friendli Suite",
+        "affected_organizations": [
+          {
+            "name": "FriendliAI",
+            "domain": "friendli.ai"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-friendliai-suite-december-2026-12-28",
+          "title": "FriendliAI confirms customer data exposure following open-source software compromise",
+          "type": "Cyber News – Data Leak",
+          "product": "Friendli Suite",
+          "severity": "Not rated",
+          "reported_at": "2026-12-28T12:04:35.222Z",
+          "source_date": "2026-12-28",
+          "cves": [],
+          "sources": [
+            "https://www.aitimes.com/news/articleView.html?idxno=218923",
+            "https://friendli.ai/"
+          ],
+          "summary": "FriendliAI confirmed to AI Times that it detected an intrusion on 22 December after an unnamed open-source software vulnerability was exploited on 17 December. Customer names, email addresses, API-key creation timestamps, AI token usage and GPU rental start timestamps were copied. The company says actual API keys, passwords and uploaded models were not exposed, and it does not store payment details or inference request and response content. It blocked access and notified customers and the privacy authority. The affected population is unknown.",
+          "recommended_action": "Review provider notifications and platform audit and billing records, verify unusual activity, and be alert to targeted phishing. Coordinate with the provider on any needed account or credential protection measures.",
+          "relevant_audience": "Friendli Suite customers and AI platform administrators",
+          "display_identity": {
+            "product": "Friendli Suite",
+            "affected_organizations": [
+              {
+                "name": "FriendliAI",
+                "domain": "friendli.ai"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Friendli Suite"
+          ],
+          "timeline": [
+            "17 Dec: reported intrusion.",
+            "22 Dec: company detects incident.",
+            "28 Dec: company confirmation reported.",
+            "Report recorded: 2026-12-28T12:04:35.222Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Friendli Suite\n*Affected organization:* FriendliAI\n*Severity:* Not rated\n\n📅 *Timeline*\n17 Dec: reported intrusion.\n22 Dec: company detects incident.\n28 Dec: company confirmation reported.\nReport recorded: 2026-12-28T12:04:35.222Z\n\n🎯 *Relevant audience:* Friendli Suite customers and AI platform administrators\n\n📝 *Summary*\nFriendliAI confirmed to AI Times that it detected an intrusion on 22 December after an unnamed open-source software vulnerability was exploited on 17 December. Customer names, email addresses, API-key creation timestamps, AI token usage and GPU rental start timestamps were copied. The company says actual API keys, passwords and uploaded models were not exposed, and it does not store payment details or inference request and response content. It blocked access and notified customers and the privacy authority. The affected population is unknown.\n\n✅ *Required action*\nReview provider notifications and platform audit and billing records, verify unusual activity, and be alert to targeted phishing. Coordinate with the provider on any needed account or credential protection measures.\n\n🔗 *Sources*\nhttps://www.aitimes.com/news/articleView.html?idxno=218923\nhttps://friendli.ai/",
+            "website": "Title: FriendliAI confirms customer data exposure following open-source software compromise\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: FriendliAI confirmed to AI Times that it detected an intrusion on 22 December after an unnamed open-source software vulnerability was exploited on 17 December. Customer names, email addresses, API-key creation timestamps, AI token usage and GPU rental start timestamps were copied. The company says actual API keys, passwords and uploaded models were not exposed, and it does not store payment details or inference request and response content. It blocked access and notified customers and the privacy authority. The affected population is unknown.\n\nAffected Technologies: Friendli Suite\n\nTimeline:\n17 Dec: reported intrusion.\n22 Dec: company detects incident.\n28 Dec: company confirmation reported.\nReport recorded: 2026-12-28T12:04:35.222Z\n\nImpacted Sectors: Commercial Sector\n\nMitigation and Immediate Actions:\nReview provider notifications and platform audit and billing records, verify unusual activity, and be alert to targeted phishing. Coordinate with the provider on any needed account or credential protection measures.\n\nReferences:\nhttps://www.aitimes.com/news/articleView.html?idxno=218923\nhttps://friendli.ai/"
+          },
+          "translations": {
+            "ar": {
+              "title": "FriendliAI تؤكد تسرب بيانات عملاء بعد استغلال ثغرة في برمجيات مفتوحة المصدر",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Friendli Suite",
+              "summary": "أكدت FriendliAI لوسيلة AI Times اكتشاف اختراق في 22 ديسمبر بعد استغلال ثغرة غير مسماة في برمجيات مفتوحة المصدر في 17 ديسمبر. نُسخت أسماء العملاء وعناوين البريد الإلكتروني وأوقات إنشاء مفاتيح API وبيانات استخدام وحدات الذكاء الاصطناعي وأوقات بدء استئجار وحدات GPU. وتقول الشركة إن مفاتيح API الفعلية وكلمات المرور والنماذج المرفوعة لم تتسرب وإنها لا تخزن بيانات الدفع أو محتوى طلبات الاستدلال وردودها. حجبت الوصول وأبلغت العملاء والجهة المعنية بالخصوصية. عدد المتأثرين غير معروف.",
+              "recommended_action": "مراجعة إشعارات المزود وسجلات التدقيق والفوترة والتحقق من الأنشطة غير المعتادة والحذر من التصيد الموجّه. التنسيق مع المزود بشأن أي إجراءات لازمة لحماية الحسابات أو بيانات الاعتماد.",
+              "relevant_audience": "عملاء Friendli Suite ومسؤولو منصات الذكاء الاصطناعي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Friendli Suite\n*الجهة المتأثرة:* FriendliAI\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n17 ديسمبر: الاختراق المبلغ عنه.\n22 ديسمبر: اكتشاف الحادث.\n28 ديسمبر: نشر تأكيد الشركة.\nتوثيق التقرير: 2026-12-28T12:04:35.222Z\n\n🎯 *الجمهور المعني:* عملاء Friendli Suite ومسؤولو منصات الذكاء الاصطناعي\n\n📝 *الملخص*\nأكدت FriendliAI لوسيلة AI Times اكتشاف اختراق في 22 ديسمبر بعد استغلال ثغرة غير مسماة في برمجيات مفتوحة المصدر في 17 ديسمبر. نُسخت أسماء العملاء وعناوين البريد الإلكتروني وأوقات إنشاء مفاتيح API وبيانات استخدام وحدات الذكاء الاصطناعي وأوقات بدء استئجار وحدات GPU. وتقول الشركة إن مفاتيح API الفعلية وكلمات المرور والنماذج المرفوعة لم تتسرب وإنها لا تخزن بيانات الدفع أو محتوى طلبات الاستدلال وردودها. حجبت الوصول وأبلغت العملاء والجهة المعنية بالخصوصية. عدد المتأثرين غير معروف.\n\n✅ *الإجراء المطلوب*\nمراجعة إشعارات المزود وسجلات التدقيق والفوترة والتحقق من الأنشطة غير المعتادة والحذر من التصيد الموجّه. التنسيق مع المزود بشأن أي إجراءات لازمة لحماية الحسابات أو بيانات الاعتماد.\n\n🔗 *المصادر*\nhttps://www.aitimes.com/news/articleView.html?idxno=218923\nhttps://friendli.ai/",
+                "website": "العنوان: FriendliAI تؤكد تسرب بيانات عملاء بعد استغلال ثغرة في برمجيات مفتوحة المصدر\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت FriendliAI لوسيلة AI Times اكتشاف اختراق في 22 ديسمبر بعد استغلال ثغرة غير مسماة في برمجيات مفتوحة المصدر في 17 ديسمبر. نُسخت أسماء العملاء وعناوين البريد الإلكتروني وأوقات إنشاء مفاتيح API وبيانات استخدام وحدات الذكاء الاصطناعي وأوقات بدء استئجار وحدات GPU. وتقول الشركة إن مفاتيح API الفعلية وكلمات المرور والنماذج المرفوعة لم تتسرب وإنها لا تخزن بيانات الدفع أو محتوى طلبات الاستدلال وردودها. حجبت الوصول وأبلغت العملاء والجهة المعنية بالخصوصية. عدد المتأثرين غير معروف.\n\nالتقنيات المتأثرة: Friendli Suite\n\nالتسلسل الزمني:\n17 ديسمبر: الاختراق المبلغ عنه.\n22 ديسمبر: اكتشاف الحادث.\n28 ديسمبر: نشر تأكيد الشركة.\nتوثيق التقرير: 2026-12-28T12:04:35.222Z\n\nالقطاعات المتأثرة: القطاع التجاري\n\nإجراءات التخفيف والإجراءات الفورية:\nمراجعة إشعارات المزود وسجلات التدقيق والفوترة والتحقق من الأنشطة غير المعتادة والحذر من التصيد الموجّه. التنسيق مع المزود بشأن أي إجراءات لازمة لحماية الحسابات أو بيانات الاعتماد.\n\nالمراجع:\nhttps://www.aitimes.com/news/articleView.html?idxno=218923\nhttps://friendli.ai/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.aitimes.com/news/articleView.html?idxno=218923",
+              "https://friendli.ai/"
+            ],
+            "checked_at": "2026-12-28T12:04:35.222Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "impacted_sectors": [
+            "Commercial Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-liveklass-futureschole-december-2026-12-25",
+      "type": "news",
+      "title": "Liveklass confirms second member data breach after September incident",
+      "product": "Liveklass",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T12:04:35.222Z",
+      "updated_at": "2026-12-28T12:04:35.222Z",
+      "display_identity": {
+        "product": "Liveklass",
+        "affected_organizations": [
+          {
+            "name": "Liveklass (Futureschole)",
+            "domain": "liveklass.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-liveklass-futureschole-december-2026-12-25",
+          "title": "Liveklass confirms second member data breach after September incident",
+          "type": "Cyber News – Data Leak",
+          "product": "Liveklass",
+          "severity": "Not rated",
+          "reported_at": "2026-12-28T12:04:35.222Z",
+          "source_date": "2026-12-25",
+          "cves": [],
+          "sources": [
+            "https://www.liveklass.com/",
+            "https://www.nbntv.co.kr/news/articleView.html?idxno=4029730",
+            "https://www.globale.co.kr/news/articleView.html?idxno=42494"
+          ],
+          "summary": "Liveklass operator Futureschole confirmed unauthorized access to an internal operational function on 23 December. The 25 December notice described exposure of names or nicknames, email addresses, phone numbers, profile image URLs and internal service identifiers. Passwords, card numbers and bank account numbers were not included in the confirmed exposure, according to the company. It blocked the access, suspended affected accounts, strengthened MFA and access restrictions, and notified KISA. The affected count is undisclosed; the company distinguishes this from the September incident.",
+          "recommended_action": "Follow provider notifications; verify unsolicited messages through official channels and review administrative access and account activity. Operators should confirm the scope of affected accounts with the provider.",
+          "relevant_audience": "Liveklass members and training-site operators",
+          "display_identity": {
+            "product": "Liveklass",
+            "affected_organizations": [
+              {
+                "name": "Liveklass (Futureschole)",
+                "domain": "liveklass.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Liveklass"
+          ],
+          "timeline": [
+            "23 Dec: unauthorized access detected and blocked.",
+            "25 Dec: company disclosure.",
+            "28 Dec: media provides details.",
+            "Report recorded: 2026-12-28T12:04:35.222Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Liveklass\n*Affected organization:* Liveklass (Futureschole)\n*Severity:* Not rated\n*Delayed alert:* Original disclosure more than 24 hours earlier.\n\n📅 *Timeline*\n23 Dec: unauthorized access detected and blocked.\n25 Dec: company disclosure.\n28 Dec: media provides details.\nReport recorded: 2026-12-28T12:04:35.222Z\n\n🎯 *Relevant audience:* Liveklass members and training-site operators\n\n📝 *Summary*\nLiveklass operator Futureschole confirmed unauthorized access to an internal operational function on 23 December. The 25 December notice described exposure of names or nicknames, email addresses, phone numbers, profile image URLs and internal service identifiers. Passwords, card numbers and bank account numbers were not included in the confirmed exposure, according to the company. It blocked the access, suspended affected accounts, strengthened MFA and access restrictions, and notified KISA. The affected count is undisclosed; the company distinguishes this from the September incident.\n\n✅ *Required action*\nFollow provider notifications; verify unsolicited messages through official channels and review administrative access and account activity. Operators should confirm the scope of affected accounts with the provider.\n\n🔗 *Sources*\nhttps://www.liveklass.com/\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029730\nhttps://www.globale.co.kr/news/articleView.html?idxno=42494",
+            "website": "Title: Liveklass confirms second member data breach after September incident\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Liveklass operator Futureschole confirmed unauthorized access to an internal operational function on 23 December. The 25 December notice described exposure of names or nicknames, email addresses, phone numbers, profile image URLs and internal service identifiers. Passwords, card numbers and bank account numbers were not included in the confirmed exposure, according to the company. It blocked the access, suspended affected accounts, strengthened MFA and access restrictions, and notified KISA. The affected count is undisclosed; the company distinguishes this from the September incident.\n\nAffected Technologies: Liveklass\n\nTimeline:\n23 Dec: unauthorized access detected and blocked.\n25 Dec: company disclosure.\n28 Dec: media provides details.\nReport recorded: 2026-12-28T12:04:35.222Z\n\nImpacted Sectors: Education Sector\n\nMitigation and Immediate Actions:\nFollow provider notifications; verify unsolicited messages through official channels and review administrative access and account activity. Operators should confirm the scope of affected accounts with the provider.\n\nReferences:\nhttps://www.liveklass.com/\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029730\nhttps://www.globale.co.kr/news/articleView.html?idxno=42494"
+          },
+          "translations": {
+            "ar": {
+              "title": "Liveklass تؤكد تسرب بيانات أعضاء جديد بعد حادث سبتمبر",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Liveklass",
+              "summary": "أكدت Futureschole، مشغلة Liveklass، وصولاً غير مصرح به إلى وظيفة تشغيل داخلية في 23 ديسمبر. أوضح إشعار 25 ديسمبر تسرب أسماء أو أسماء مستعارة وعناوين بريد وأرقام هواتف وروابط صور ملفات شخصية ومعرفات داخلية. وبحسب الشركة لم تتضمن البيانات المؤكدة كلمات مرور أو أرقام بطاقات أو حسابات مصرفية. حجبت الوصول وعلقت الحسابات المعنية وعززت المصادقة متعددة العوامل وقيود الوصول وأبلغت KISA. عدد المتأثرين غير معلن، والحادث منفصل عن حادث سبتمبر.",
+              "recommended_action": "متابعة إشعارات المزود والتحقق من الرسائل غير المتوقعة عبر القنوات الرسمية ومراجعة الوصول الإداري ونشاط الحسابات. على المشغلين تأكيد نطاق الحسابات المتأثرة مع المزود.",
+              "relevant_audience": "أعضاء Liveklass ومشغلو مواقع التدريب",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Liveklass\n*الجهة المتأثرة:* Liveklass (Futureschole)\n*الخطورة:* غير مصنفة\n*تنبيه متأخر:* مضى أكثر من 24 ساعة على الإفصاح الأول.\n\n📅 *التسلسل الزمني*\n23 ديسمبر: اكتشاف الوصول غير المصرح به وحجبه.\n25 ديسمبر: إفصاح الشركة.\n28 ديسمبر: نشر التفاصيل إعلامياً.\nتوثيق التقرير: 2026-12-28T12:04:35.222Z\n\n🎯 *الجمهور المعني:* أعضاء Liveklass ومشغلو مواقع التدريب\n\n📝 *الملخص*\nأكدت Futureschole، مشغلة Liveklass، وصولاً غير مصرح به إلى وظيفة تشغيل داخلية في 23 ديسمبر. أوضح إشعار 25 ديسمبر تسرب أسماء أو أسماء مستعارة وعناوين بريد وأرقام هواتف وروابط صور ملفات شخصية ومعرفات داخلية. وبحسب الشركة لم تتضمن البيانات المؤكدة كلمات مرور أو أرقام بطاقات أو حسابات مصرفية. حجبت الوصول وعلقت الحسابات المعنية وعززت المصادقة متعددة العوامل وقيود الوصول وأبلغت KISA. عدد المتأثرين غير معلن، والحادث منفصل عن حادث سبتمبر.\n\n✅ *الإجراء المطلوب*\nمتابعة إشعارات المزود والتحقق من الرسائل غير المتوقعة عبر القنوات الرسمية ومراجعة الوصول الإداري ونشاط الحسابات. على المشغلين تأكيد نطاق الحسابات المتأثرة مع المزود.\n\n🔗 *المصادر*\nhttps://www.liveklass.com/\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029730\nhttps://www.globale.co.kr/news/articleView.html?idxno=42494",
+                "website": "العنوان: Liveklass تؤكد تسرب بيانات أعضاء جديد بعد حادث سبتمبر\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت Futureschole، مشغلة Liveklass، وصولاً غير مصرح به إلى وظيفة تشغيل داخلية في 23 ديسمبر. أوضح إشعار 25 ديسمبر تسرب أسماء أو أسماء مستعارة وعناوين بريد وأرقام هواتف وروابط صور ملفات شخصية ومعرفات داخلية. وبحسب الشركة لم تتضمن البيانات المؤكدة كلمات مرور أو أرقام بطاقات أو حسابات مصرفية. حجبت الوصول وعلقت الحسابات المعنية وعززت المصادقة متعددة العوامل وقيود الوصول وأبلغت KISA. عدد المتأثرين غير معلن، والحادث منفصل عن حادث سبتمبر.\n\nالتقنيات المتأثرة: Liveklass\n\nالتسلسل الزمني:\n23 ديسمبر: اكتشاف الوصول غير المصرح به وحجبه.\n25 ديسمبر: إفصاح الشركة.\n28 ديسمبر: نشر التفاصيل إعلامياً.\nتوثيق التقرير: 2026-12-28T12:04:35.222Z\n\nالقطاعات المتأثرة: قطاع التعليم\n\nإجراءات التخفيف والإجراءات الفورية:\nمتابعة إشعارات المزود والتحقق من الرسائل غير المتوقعة عبر القنوات الرسمية ومراجعة الوصول الإداري ونشاط الحسابات. على المشغلين تأكيد نطاق الحسابات المتأثرة مع المزود.\n\nالمراجع:\nhttps://www.liveklass.com/\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029730\nhttps://www.globale.co.kr/news/articleView.html?idxno=42494"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.liveklass.com/",
+              "https://www.nbntv.co.kr/news/articleView.html?idxno=4029730",
+              "https://www.globale.co.kr/news/articleView.html?idxno=42494"
+            ],
+            "checked_at": "2026-12-28T12:04:35.222Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "impacted_sectors": [
+            "Education Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-zikida-privacy-service-2026-12-23",
+      "type": "news",
+      "title": "ZIKIDA confirms cloud-system data breach and service suspension",
+      "product": "ZIKIDA privacy protection service",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T12:04:35.222Z",
+      "updated_at": "2026-12-28T12:04:35.222Z",
+      "display_identity": {
+        "product": "ZIKIDA privacy protection service",
+        "affected_organizations": [
+          {
+            "name": "ZIKIDA",
+            "domain": "zikida.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-zikida-privacy-service-2026-12-23",
+          "title": "ZIKIDA confirms cloud-system data breach and service suspension",
+          "type": "Cyber News – Data Leak",
+          "product": "ZIKIDA privacy protection service",
+          "severity": "Not rated",
+          "reported_at": "2026-12-28T12:04:35.222Z",
+          "source_date": "2026-12-28",
+          "cves": [],
+          "sources": [
+            "https://www.zikida.com/index2.html",
+            "https://www.dailysecu.com/news/articleView.html?idxno=210527"
+          ],
+          "summary": "ZIKIDA's official notice confirms unauthorized access to a cloud-operated system on 23 December, detected later the same day. Names, email addresses and mobile phone numbers were exposed; the notice does not disclose the number of people affected. The service provider shut down the affected system, blocked the access path, preserved logs, reviewed vulnerabilities and access permissions, and reported the incident to relevant authorities. The site displays a maintenance notice. Exposure of customer-managed records has not been established.",
+          "recommended_action": "Monitor official restoration and incident notices, be alert to impersonation and phishing, and coordinate with the provider regarding scope and any required protective measures.",
+          "relevant_audience": "ZIKIDA service users and customer security teams",
+          "display_identity": {
+            "product": "ZIKIDA privacy protection service",
+            "affected_organizations": [
+              {
+                "name": "ZIKIDA",
+                "domain": "zikida.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "ZIKIDA privacy protection service"
+          ],
+          "timeline": [
+            "23 Dec: incident and detection.",
+            "Official notice: undated.",
+            "28 Dec: media reporting.",
+            "Report recorded: 2026-12-28T12:04:35.222Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* ZIKIDA privacy protection service\n*Affected organization:* ZIKIDA\n*Severity:* Not rated\n\n📅 *Timeline*\n23 Dec: incident and detection.\nOfficial notice: undated.\n28 Dec: media reporting.\nReport recorded: 2026-12-28T12:04:35.222Z\n\n🎯 *Relevant audience:* ZIKIDA service users and customer security teams\n\n📝 *Summary*\nZIKIDA's official notice confirms unauthorized access to a cloud-operated system on 23 December, detected later the same day. Names, email addresses and mobile phone numbers were exposed; the notice does not disclose the number of people affected. The service provider shut down the affected system, blocked the access path, preserved logs, reviewed vulnerabilities and access permissions, and reported the incident to relevant authorities. The site displays a maintenance notice. Exposure of customer-managed records has not been established.\n\n✅ *Required action*\nMonitor official restoration and incident notices, be alert to impersonation and phishing, and coordinate with the provider regarding scope and any required protective measures.\n\n🔗 *Sources*\nhttps://www.zikida.com/index2.html\nhttps://www.dailysecu.com/news/articleView.html?idxno=210527",
+            "website": "Title: ZIKIDA confirms cloud-system data breach and service suspension\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: ZIKIDA's official notice confirms unauthorized access to a cloud-operated system on 23 December, detected later the same day. Names, email addresses and mobile phone numbers were exposed; the notice does not disclose the number of people affected. The service provider shut down the affected system, blocked the access path, preserved logs, reviewed vulnerabilities and access permissions, and reported the incident to relevant authorities. The site displays a maintenance notice. Exposure of customer-managed records has not been established.\n\nAffected Technologies: ZIKIDA privacy protection service\n\nTimeline:\n23 Dec: incident and detection.\nOfficial notice: undated.\n28 Dec: media reporting.\nReport recorded: 2026-12-28T12:04:35.222Z\n\nImpacted Sectors: Commercial Sector\n\nMitigation and Immediate Actions:\nMonitor official restoration and incident notices, be alert to impersonation and phishing, and coordinate with the provider regarding scope and any required protective measures.\n\nReferences:\nhttps://www.zikida.com/index2.html\nhttps://www.dailysecu.com/news/articleView.html?idxno=210527"
+          },
+          "translations": {
+            "ar": {
+              "title": "ZIKIDA تؤكد تسرب بيانات من نظام سحابي وتعليق الخدمة",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "ZIKIDA privacy protection service",
+              "summary": "يؤكد الإشعار الرسمي لـ ZIKIDA وصولاً غير مصرح به إلى نظام يعمل في بيئة سحابية في 23 ديسمبر واكتشافه لاحقاً في اليوم نفسه. تسربت أسماء وعناوين بريد إلكتروني وأرقام هواتف محمولة، دون إعلان عدد المتأثرين. أوقف المزود النظام المعني وحجب مسار الوصول وحفظ السجلات وراجع الثغرات والصلاحيات وأبلغ الجهات المعنية. يعرض الموقع إشعار صيانة. لم يتأكد تسرب سجلات يديرها العملاء.",
+              "recommended_action": "متابعة الإشعارات الرسمية بشأن استعادة الخدمة والحادث والحذر من انتحال الهوية والتصيد والتنسيق مع المزود بشأن نطاق الحادث والإجراءات الوقائية اللازمة.",
+              "relevant_audience": "مستخدمو خدمة ZIKIDA وفرق أمن العملاء",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* ZIKIDA privacy protection service\n*الجهة المتأثرة:* ZIKIDA\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n23 ديسمبر: وقوع الحادث واكتشافه.\nالإشعار الرسمي: غير مؤرخ.\n28 ديسمبر: نشر التقرير الإعلامي.\nتوثيق التقرير: 2026-12-28T12:04:35.222Z\n\n🎯 *الجمهور المعني:* مستخدمو خدمة ZIKIDA وفرق أمن العملاء\n\n📝 *الملخص*\nيؤكد الإشعار الرسمي لـ ZIKIDA وصولاً غير مصرح به إلى نظام يعمل في بيئة سحابية في 23 ديسمبر واكتشافه لاحقاً في اليوم نفسه. تسربت أسماء وعناوين بريد إلكتروني وأرقام هواتف محمولة، دون إعلان عدد المتأثرين. أوقف المزود النظام المعني وحجب مسار الوصول وحفظ السجلات وراجع الثغرات والصلاحيات وأبلغ الجهات المعنية. يعرض الموقع إشعار صيانة. لم يتأكد تسرب سجلات يديرها العملاء.\n\n✅ *الإجراء المطلوب*\nمتابعة الإشعارات الرسمية بشأن استعادة الخدمة والحادث والحذر من انتحال الهوية والتصيد والتنسيق مع المزود بشأن نطاق الحادث والإجراءات الوقائية اللازمة.\n\n🔗 *المصادر*\nhttps://www.zikida.com/index2.html\nhttps://www.dailysecu.com/news/articleView.html?idxno=210527",
+                "website": "العنوان: ZIKIDA تؤكد تسرب بيانات من نظام سحابي وتعليق الخدمة\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: يؤكد الإشعار الرسمي لـ ZIKIDA وصولاً غير مصرح به إلى نظام يعمل في بيئة سحابية في 23 ديسمبر واكتشافه لاحقاً في اليوم نفسه. تسربت أسماء وعناوين بريد إلكتروني وأرقام هواتف محمولة، دون إعلان عدد المتأثرين. أوقف المزود النظام المعني وحجب مسار الوصول وحفظ السجلات وراجع الثغرات والصلاحيات وأبلغ الجهات المعنية. يعرض الموقع إشعار صيانة. لم يتأكد تسرب سجلات يديرها العملاء.\n\nالتقنيات المتأثرة: ZIKIDA privacy protection service\n\nالتسلسل الزمني:\n23 ديسمبر: وقوع الحادث واكتشافه.\nالإشعار الرسمي: غير مؤرخ.\n28 ديسمبر: نشر التقرير الإعلامي.\nتوثيق التقرير: 2026-12-28T12:04:35.222Z\n\nالقطاعات المتأثرة: القطاع التجاري\n\nإجراءات التخفيف والإجراءات الفورية:\nمتابعة الإشعارات الرسمية بشأن استعادة الخدمة والحادث والحذر من انتحال الهوية والتصيد والتنسيق مع المزود بشأن نطاق الحادث والإجراءات الوقائية اللازمة.\n\nالمراجع:\nhttps://www.zikida.com/index2.html\nhttps://www.dailysecu.com/news/articleView.html?idxno=210527"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.zikida.com/index2.html",
+              "https://www.dailysecu.com/news/articleView.html?idxno=210527"
+            ],
+            "checked_at": "2026-12-28T12:04:35.222Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "impacted_sectors": [
+            "Commercial Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-bgf-retail-cu-school-supplier-2026-12-28",
       "type": "news",
