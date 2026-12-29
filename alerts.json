@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-29T00:59:13.467Z",
+    "last_included_at": "2026-12-29T01:57:09.794Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,112 @@
     }
   },
   "counts": {
-    "records": 2240,
+    "records": 2241,
     "vulnerability": 563,
-    "news": 1677,
-    "updates": 2257
+    "news": 1678,
+    "updates": 2259
   },
   "items": [
+    {
+      "id": "news-live-shizuoka-bulky-waste-booking-data-2026-12-24",
+      "type": "news",
+      "title": "Shizuoka confirms credential and personal data leak from municipal waste booking system",
+      "product": "Shizuoka bulky-waste collection booking system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T01:01:55.860Z",
+      "updated_at": "2026-12-29T01:01:55.860Z",
+      "display_identity": {
+        "product": "Shizuoka bulky-waste collection booking system",
+        "affected_organizations": [
+          {
+            "name": "Shizuoka City",
+            "domain": "city.shizuoka.lg.jp"
+          },
+          {
+            "name": "ING Dotcom",
+            "domain": "ingjp.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-shizuoka-bulky-waste-booking-data-2026-12-24",
+          "type": "Cyber News – Data Leak",
+          "title": "Shizuoka confirms credential and personal data leak from municipal waste booking system",
+          "product": "Shizuoka bulky-waste collection booking system",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T01:01:55.860Z",
+          "source_date": "2026-12-24",
+          "sources": [
+            "https://www.city.shizuoka.lg.jp/gomi/s000679.html",
+            "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf",
+            "https://www.ingjp.com/company/"
+          ],
+          "summary": "Shizuoka City confirms external unauthorized access to its outsourced bulky-waste booking system, operated by ING Dotcom. The city identifies 884 users whose names, addresses, contact information and login credentials leaked, and 76 call-centre or municipal staff whose names and login credentials leaked (960 affected records in total). Password storage format and subsequent misuse are not established. Online bookings are suspended while telephone bookings continue; no restoration date has been announced. The city will not send confirmation emails until the system is normalized. No wider compromise of other supplier customers is established.",
+          "recommended_action": "Affected users should change any reused passwords and follow city restoration and account reset guidance. Ignore unexpected booking confirmation emails until the city announces normalization, and verify suspicious requests via official channels. Operators should revoke affected credentials, review logs and validate recovery.",
+          "relevant_audience": "Shizuoka residents and municipal service operators",
+          "display_identity": {
+            "product": "Shizuoka bulky-waste collection booking system",
+            "affected_organizations": [
+              {
+                "name": "Shizuoka City",
+                "domain": "city.shizuoka.lg.jp"
+              },
+              {
+                "name": "ING Dotcom",
+                "domain": "ingjp.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Shizuoka bulky-waste collection booking system"
+          ],
+          "timeline": [
+            "23 December: incident identified.",
+            "24 December: city discloses confirmed data leak and online booking suspension.",
+            "Report recorded: 2026-12-29T01:01:55.860Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal publication: 2026-12-24\nRecovered from the previous pass's post-write verification of the 24 December municipal disclosure.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Shizuoka bulky-waste collection booking system\n*Affected organization:* Shizuoka City, ING Dotcom\n*Severity:* Not rated\n\n📅 *Timeline*\n23 December: incident identified.\n24 December: city discloses confirmed data leak and online booking suspension.\nReport recorded: 2026-12-29T01:01:55.860Z\n\n🎯 *Relevant audience:* Shizuoka residents and municipal service operators\n\n📝 *Summary*\nShizuoka City confirms external unauthorized access to its outsourced bulky-waste booking system, operated by ING Dotcom. The city identifies 884 users whose names, addresses, contact information and login credentials leaked, and 76 call-centre or municipal staff whose names and login credentials leaked (960 affected records in total). Password storage format and subsequent misuse are not established. Online bookings are suspended while telephone bookings continue; no restoration date has been announced. The city will not send confirmation emails until the system is normalized. No wider compromise of other supplier customers is established.\n\n✅ *Required action*\nAffected users should change any reused passwords and follow city restoration and account reset guidance. Ignore unexpected booking confirmation emails until the city announces normalization, and verify suspicious requests via official channels. Operators should revoke affected credentials, review logs and validate recovery.\n\n🔗 *Sources*\nhttps://www.city.shizuoka.lg.jp/gomi/s000679.html\nhttps://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf\nhttps://www.ingjp.com/company/",
+            "website": "Title: Shizuoka confirms credential and personal data leak from municipal waste booking system\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Shizuoka City confirms external unauthorized access to its outsourced bulky-waste booking system, operated by ING Dotcom. The city identifies 884 users whose names, addresses, contact information and login credentials leaked, and 76 call-centre or municipal staff whose names and login credentials leaked (960 affected records in total). Password storage format and subsequent misuse are not established. Online bookings are suspended while telephone bookings continue; no restoration date has been announced. The city will not send confirmation emails until the system is normalized. No wider compromise of other supplier customers is established.\n\nAffected Technologies: Shizuoka bulky-waste collection booking system\n\nTimeline:\n23 December: incident identified.\n24 December: city discloses confirmed data leak and online booking suspension.\nReport recorded: 2026-12-29T01:01:55.860Z\nDelayed alert: Recovered from the previous pass's post-write verification of the 24 December municipal disclosure.\n\nImpacted Sectors: Government Sector, ICT Sector\n\nMitigation and Immediate Actions:\n1. Affected users should change any reused passwords and follow city restoration and account reset guidance. Ignore unexpected booking confirmation emails until the city announces normalization, and verify suspicious requests via official channels. Operators should revoke affected credentials, review logs and validate recovery.\n\nReferences:\nhttps://www.city.shizuoka.lg.jp/gomi/s000679.html\nhttps://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf\nhttps://www.ingjp.com/company/"
+          },
+          "translations": {
+            "ar": {
+              "title": "شيزوكا تؤكد تسرب بيانات اعتماد وبيانات شخصية من نظام حجز جمع النفايات",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Shizuoka bulky-waste collection booking system",
+              "summary": "أكدت بلدية شيزوكا وصولاً خارجياً غير مصرح به إلى نظام حجز جمع النفايات الكبيرة الذي تشغله شركة ING Dotcom. وحددت البلدية 884 مستخدماً تسربت أسماؤهم وعناوينهم وبيانات التواصل والدخول الخاصة بهم، و76 من موظفي مركز الاتصال أو البلدية تسربت أسماؤهم وبيانات دخولهم (960 سجلاً متأثراً إجمالاً). ولم تتحدد طريقة تخزين كلمات المرور أو إساءة استخدامها لاحقاً. أوقفت الحجوزات الإلكترونية مع استمرار الحجز الهاتفي، ولم يُعلن موعد الاستعادة. ولن ترسل البلدية رسائل تأكيد الحجز حتى استعادة النظام. ولم يتأكد تأثر عملاء آخرين للمزود.",
+              "recommended_action": "على المتأثرين تغيير كلمات المرور المعاد استخدامها واتباع إرشادات البلدية للاستعادة وإعادة تعيين الحسابات. تجاهل رسائل تأكيد الحجز غير المتوقعة حتى إعلان استعادة النظام، وتحقق من الطلبات المشبوهة عبر القنوات الرسمية. وعلى المشغلين إلغاء بيانات الاعتماد المتأثرة ومراجعة السجلات والتحقق من الاستعادة.",
+              "relevant_audience": "سكان شيزوكا ومشغلو الخدمات البلدية",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ النشر الأصلي: 2026-12-24\nتم استرداد الخبر بعد التحقق منه في الدورة السابقة بعد حفظها.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Shizuoka bulky-waste collection booking system\n*الجهة المتأثرة:* Shizuoka City, ING Dotcom\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n23 ديسمبر: اكتشاف الحادث.\n24 ديسمبر: البلدية تفصح عن تسرب البيانات المؤكد ووقف الحجز الإلكتروني.\nتوثيق التقرير: 2026-12-29T01:01:55.860Z\n\n🎯 *الجمهور المعني:* سكان شيزوكا ومشغلو الخدمات البلدية\n\n📝 *الملخص*\nأكدت بلدية شيزوكا وصولاً خارجياً غير مصرح به إلى نظام حجز جمع النفايات الكبيرة الذي تشغله شركة ING Dotcom. وحددت البلدية 884 مستخدماً تسربت أسماؤهم وعناوينهم وبيانات التواصل والدخول الخاصة بهم، و76 من موظفي مركز الاتصال أو البلدية تسربت أسماؤهم وبيانات دخولهم (960 سجلاً متأثراً إجمالاً). ولم تتحدد طريقة تخزين كلمات المرور أو إساءة استخدامها لاحقاً. أوقفت الحجوزات الإلكترونية مع استمرار الحجز الهاتفي، ولم يُعلن موعد الاستعادة. ولن ترسل البلدية رسائل تأكيد الحجز حتى استعادة النظام. ولم يتأكد تأثر عملاء آخرين للمزود.\n\n✅ *الإجراء المطلوب*\nعلى المتأثرين تغيير كلمات المرور المعاد استخدامها واتباع إرشادات البلدية للاستعادة وإعادة تعيين الحسابات. تجاهل رسائل تأكيد الحجز غير المتوقعة حتى إعلان استعادة النظام، وتحقق من الطلبات المشبوهة عبر القنوات الرسمية. وعلى المشغلين إلغاء بيانات الاعتماد المتأثرة ومراجعة السجلات والتحقق من الاستعادة.\n\n🔗 *المصادر*\nhttps://www.city.shizuoka.lg.jp/gomi/s000679.html\nhttps://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf\nhttps://www.ingjp.com/company/",
+                "website": "العنوان: شيزوكا تؤكد تسرب بيانات اعتماد وبيانات شخصية من نظام حجز جمع النفايات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت بلدية شيزوكا وصولاً خارجياً غير مصرح به إلى نظام حجز جمع النفايات الكبيرة الذي تشغله شركة ING Dotcom. وحددت البلدية 884 مستخدماً تسربت أسماؤهم وعناوينهم وبيانات التواصل والدخول الخاصة بهم، و76 من موظفي مركز الاتصال أو البلدية تسربت أسماؤهم وبيانات دخولهم (960 سجلاً متأثراً إجمالاً). ولم تتحدد طريقة تخزين كلمات المرور أو إساءة استخدامها لاحقاً. أوقفت الحجوزات الإلكترونية مع استمرار الحجز الهاتفي، ولم يُعلن موعد الاستعادة. ولن ترسل البلدية رسائل تأكيد الحجز حتى استعادة النظام. ولم يتأكد تأثر عملاء آخرين للمزود.\n\nالتقنيات المتأثرة: Shizuoka bulky-waste collection booking system\n\nالتسلسل الزمني:\n23 ديسمبر: اكتشاف الحادث.\n24 ديسمبر: البلدية تفصح عن تسرب البيانات المؤكد ووقف الحجز الإلكتروني.\nتوثيق التقرير: 2026-12-29T01:01:55.860Z\nتنبيه متأخر: تم استرداد الخبر بعد التحقق منه في الدورة السابقة.\n\nالقطاعات المتأثرة: القطاع الحكومي، قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على المتأثرين تغيير كلمات المرور المعاد استخدامها واتباع إرشادات البلدية للاستعادة وإعادة تعيين الحسابات. تجاهل رسائل تأكيد الحجز غير المتوقعة حتى إعلان استعادة النظام، وتحقق من الطلبات المشبوهة عبر القنوات الرسمية. وعلى المشغلين إلغاء بيانات الاعتماد المتأثرة ومراجعة السجلات والتحقق من الاستعادة.\n\nالمراجع:\nhttps://www.city.shizuoka.lg.jp/gomi/s000679.html\nhttps://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf\nhttps://www.ingjp.com/company/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.city.shizuoka.lg.jp/gomi/s000679.html",
+              "https://www.city.shizuoka.lg.jp/documents/59843/20261224005.pdf",
+              "https://www.ingjp.com/company/"
+            ],
+            "checked_at": "2026-12-29T01:57:09.794Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector",
+            "ICT Sector"
+          ],
+          "delay_reason": "Recovered from the previous pass's post-write verification of the 24 December municipal disclosure."
+        }
+      ]
+    },
     {
       "id": "cve-2026-160180",
       "type": "vulnerability",
@@ -161,18 +261,22 @@
     {
       "id": "news-live-tenchijin-knowaterleak-cyber-incident-2026-12-25",
       "type": "news",
-      "title": "Tenchijin confirms potentially exposed water service files include personal data",
+      "title": "Japanese municipalities quantify potential exposure in Tenchijin water analytics incident",
       "product": "KnoWaterleak",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-29T00:58:50.157Z",
-      "updated_at": "2026-12-29T00:58:50.157Z",
+      "updated_at": "2026-12-29T01:01:55.860Z",
       "display_identity": {
-        "product": "KnoWaterleak",
+        "product": "KnoWaterleak and related water analytics services",
         "affected_organizations": [
           {
             "name": "Tenchijin",
             "domain": "tenchijin.co.jp"
+          },
+          {
+            "name": "Morgenrot",
+            "domain": "morgenrot.net"
           }
         ]
       },
@@ -305,6 +409,86 @@
               "https://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/"
             ],
             "checked_at": "2026-12-29T00:59:13.467Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector",
+            "Energy and Critical Manufacturing Sector",
+            "ICT Sector"
+          ]
+        },
+        {
+          "id": "evt-live-tenchijin-fukushima-municipal-scope-2026-12-28",
+          "type": "Cyber News – Data Exposure Update",
+          "title": "Japanese municipalities quantify potential exposure in Tenchijin water analytics incident",
+          "product": "KnoWaterleak and related water analytics services",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T01:01:55.860Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html",
+            "https://www.pref.shiga.lg.jp/dd00/press-release/36162.html",
+            "https://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf",
+            "https://www.city.shimonoseki.lg.jp/site/kisya/167901.html",
+            "https://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/"
+          ],
+          "summary": "Fukushima's water authority estimates up to 129,055 potentially exposed records, not unique individuals: up to 128,758 water-user names and addresses, 216 contractor names and 81 city staff names; water-bill bank-transfer information is not included. Shiga reports potential exposure of names, addresses and phone numbers in Hikone and Higashiomi. Shizuoka separately identifies 7,717 leak-location records, 1,094 surname records, 12,590 cumulative business-site records and 563 repair-response records. Shimonoseki identifies Morgenrot as the upstream server provider. The notices do not establish actual acquisition of municipal data, and no water supply interruption is reported.",
+          "recommended_action": "Coordinate individual notifications with the provider and review affected cloud access and data retention. Verify unexpected water-service communications through official channels; monitor for phishing and rotate potentially exposed credentials.",
+          "relevant_audience": "Water utilities, municipal authorities and affected service users",
+          "display_identity": {
+            "product": "KnoWaterleak and related water analytics services",
+            "affected_organizations": [
+              {
+                "name": "Tenchijin",
+                "domain": "tenchijin.co.jp"
+              },
+              {
+                "name": "Morgenrot",
+                "domain": "morgenrot.net"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "KnoWaterleak and related water analytics services"
+          ],
+          "timeline": [
+            "9–11 December: unauthorized access to cloud data was possible.",
+            "24 December: Shimonoseki discloses supplier involvement.",
+            "28 December: Fukushima, Shiga and Shizuoka publish quantified or expanded scope.",
+            "Report recorded: 2026-12-29T01:01:55.860Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Exposure Update\n\n*Product:* KnoWaterleak and related water analytics services\n*Affected organization:* Tenchijin, Morgenrot\n*Severity:* Not rated\n\n📅 *Timeline*\n9–11 December: unauthorized access to cloud data was possible.\n24 December: Shimonoseki discloses supplier involvement.\n28 December: Fukushima, Shiga and Shizuoka publish quantified or expanded scope.\nReport recorded: 2026-12-29T01:01:55.860Z\n\n🎯 *Relevant audience:* Water utilities, municipal authorities and affected service users\n\n📝 *Summary*\nFukushima's water authority estimates up to 129,055 potentially exposed records, not unique individuals: up to 128,758 water-user names and addresses, 216 contractor names and 81 city staff names; water-bill bank-transfer information is not included. Shiga reports potential exposure of names, addresses and phone numbers in Hikone and Higashiomi. Shizuoka separately identifies 7,717 leak-location records, 1,094 surname records, 12,590 cumulative business-site records and 563 repair-response records. Shimonoseki identifies Morgenrot as the upstream server provider. The notices do not establish actual acquisition of municipal data, and no water supply interruption is reported.\n\n✅ *Required action*\nCoordinate individual notifications with the provider and review affected cloud access and data retention. Verify unexpected water-service communications through official channels; monitor for phishing and rotate potentially exposed credentials.\n\n🔗 *Sources*\nhttps://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html\nhttps://www.pref.shiga.lg.jp/dd00/press-release/36162.html\nhttps://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf\nhttps://www.city.shimonoseki.lg.jp/site/kisya/167901.html\nhttps://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/",
+            "website": "Title: Japanese municipalities quantify potential exposure in Tenchijin water analytics incident\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Exposure Update\nTLP: CLEAR\n\nOverview: Fukushima's water authority estimates up to 129,055 potentially exposed records, not unique individuals: up to 128,758 water-user names and addresses, 216 contractor names and 81 city staff names; water-bill bank-transfer information is not included. Shiga reports potential exposure of names, addresses and phone numbers in Hikone and Higashiomi. Shizuoka separately identifies 7,717 leak-location records, 1,094 surname records, 12,590 cumulative business-site records and 563 repair-response records. Shimonoseki identifies Morgenrot as the upstream server provider. The notices do not establish actual acquisition of municipal data, and no water supply interruption is reported.\n\nAffected Technologies: KnoWaterleak and related water analytics services\n\nTimeline:\n9–11 December: unauthorized access to cloud data was possible.\n24 December: Shimonoseki discloses supplier involvement.\n28 December: Fukushima, Shiga and Shizuoka publish quantified or expanded scope.\nReport recorded: 2026-12-29T01:01:55.860Z\n\nImpacted Sectors: Government Sector, Energy and Critical Manufacturing Sector, ICT Sector\n\nMitigation and Immediate Actions:\n1. Coordinate individual notifications with the provider and review affected cloud access and data retention. Verify unexpected water-service communications through official channels; monitor for phishing and rotate potentially exposed credentials.\n\nReferences:\nhttps://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html\nhttps://www.pref.shiga.lg.jp/dd00/press-release/36162.html\nhttps://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf\nhttps://www.city.shimonoseki.lg.jp/site/kisya/167901.html\nhttps://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/"
+          },
+          "translations": {
+            "ar": {
+              "title": "بلديات يابانية تحدد نطاق التعرض المحتمل للبيانات في حادث Tenchijin لتحليل المياه",
+              "type": "خبر سيبراني – تحديث تعرض بيانات",
+              "product": "KnoWaterleak and related water analytics services",
+              "summary": "قدرت هيئة المياه في فوكوشيما أن ما يصل إلى 129,055 سجلاً وليس أفراداً فريدين قد تعرض للخطر: حتى 128,758 اسماً وعنواناً لمستخدمي المياه، و216 اسماً لممثلي المقاولين، و81 اسماً لموظفي البلدية؛ ولا تشمل بيانات التحويل البنكي لفواتير المياه. وأبلغت شيغا عن احتمال تعرض أسماء وعناوين وأرقام هواتف مستخدمي المياه في هيكوني وهيغاشيومي. وحددت شيزوكا 7,717 سجلاً لمواقع التسرب و1,094 سجلاً للألقاب و12,590 سجلاً تراكمياً لمواقع أعمال و563 سجلاً لاستجابات الإصلاح. وسمت شيمونوسيكي شركة Morgenrot مزوداً للخادم. ولا تثبت الإشعارات الحصول الفعلي على بيانات البلديات، ولم يُبلغ عن انقطاع إمدادات المياه.",
+              "recommended_action": "نسّق الإشعارات الفردية مع المزود وراجع الوصول السحابي والاحتفاظ بالبيانات المتأثرة. تحقق من اتصالات خدمات المياه غير المتوقعة عبر القنوات الرسمية، وراقب التصيد وغيّر بيانات الاعتماد المحتمل تعرضها.",
+              "relevant_audience": "مرافق المياه والسلطات المحلية ومستخدمو الخدمات المتأثرون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تحديث تعرض بيانات\n\n*المنتج:* KnoWaterleak and related water analytics services\n*الجهة المتأثرة:* Tenchijin, Morgenrot\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n9–11 ديسمبر: إمكانية الوصول غير المصرح به للبيانات السحابية.\n24 ديسمبر: شيمونوسيكي تفصح عن مشاركة المزود.\n28 ديسمبر: فوكوشيما وشيغا وشيزوكا تنشر تفاصيل النطاق.\nتوثيق التقرير: 2026-12-29T01:01:55.860Z\n\n🎯 *الجمهور المعني:* مرافق المياه والسلطات المحلية ومستخدمو الخدمات المتأثرون\n\n📝 *الملخص*\nقدرت هيئة المياه في فوكوشيما أن ما يصل إلى 129,055 سجلاً وليس أفراداً فريدين قد تعرض للخطر: حتى 128,758 اسماً وعنواناً لمستخدمي المياه، و216 اسماً لممثلي المقاولين، و81 اسماً لموظفي البلدية؛ ولا تشمل بيانات التحويل البنكي لفواتير المياه. وأبلغت شيغا عن احتمال تعرض أسماء وعناوين وأرقام هواتف مستخدمي المياه في هيكوني وهيغاشيومي. وحددت شيزوكا 7,717 سجلاً لمواقع التسرب و1,094 سجلاً للألقاب و12,590 سجلاً تراكمياً لمواقع أعمال و563 سجلاً لاستجابات الإصلاح. وسمت شيمونوسيكي شركة Morgenrot مزوداً للخادم. ولا تثبت الإشعارات الحصول الفعلي على بيانات البلديات، ولم يُبلغ عن انقطاع إمدادات المياه.\n\n✅ *الإجراء المطلوب*\nنسّق الإشعارات الفردية مع المزود وراجع الوصول السحابي والاحتفاظ بالبيانات المتأثرة. تحقق من اتصالات خدمات المياه غير المتوقعة عبر القنوات الرسمية، وراقب التصيد وغيّر بيانات الاعتماد المحتمل تعرضها.\n\n🔗 *المصادر*\nhttps://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html\nhttps://www.pref.shiga.lg.jp/dd00/press-release/36162.html\nhttps://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf\nhttps://www.city.shimonoseki.lg.jp/site/kisya/167901.html\nhttps://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/",
+                "website": "العنوان: بلديات يابانية تحدد نطاق التعرض المحتمل للبيانات في حادث Tenchijin لتحليل المياه\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث تعرض بيانات\nTLP: CLEAR\n\nنظرة عامة: قدرت هيئة المياه في فوكوشيما أن ما يصل إلى 129,055 سجلاً وليس أفراداً فريدين قد تعرض للخطر: حتى 128,758 اسماً وعنواناً لمستخدمي المياه، و216 اسماً لممثلي المقاولين، و81 اسماً لموظفي البلدية؛ ولا تشمل بيانات التحويل البنكي لفواتير المياه. وأبلغت شيغا عن احتمال تعرض أسماء وعناوين وأرقام هواتف مستخدمي المياه في هيكوني وهيغاشيومي. وحددت شيزوكا 7,717 سجلاً لمواقع التسرب و1,094 سجلاً للألقاب و12,590 سجلاً تراكمياً لمواقع أعمال و563 سجلاً لاستجابات الإصلاح. وسمت شيمونوسيكي شركة Morgenrot مزوداً للخادم. ولا تثبت الإشعارات الحصول الفعلي على بيانات البلديات، ولم يُبلغ عن انقطاع إمدادات المياه.\n\nالتقنيات المتأثرة: KnoWaterleak and related water analytics services\n\nالتسلسل الزمني:\n9–11 ديسمبر: إمكانية الوصول غير المصرح به للبيانات السحابية.\n24 ديسمبر: شيمونوسيكي تفصح عن مشاركة المزود.\n28 ديسمبر: فوكوشيما وشيغا وشيزوكا تنشر تفاصيل النطاق.\nتوثيق التقرير: 2026-12-29T01:01:55.860Z\n\nالقطاعات المتأثرة: القطاع الحكومي، قطاع الطاقة والصناعة الحيوية، قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. نسّق الإشعارات الفردية مع المزود وراجع الوصول السحابي والاحتفاظ بالبيانات المتأثرة. تحقق من اتصالات خدمات المياه غير المتوقعة عبر القنوات الرسمية، وراقب التصيد وغيّر بيانات الاعتماد المحتمل تعرضها.\n\nالمراجع:\nhttps://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html\nhttps://www.pref.shiga.lg.jp/dd00/press-release/36162.html\nhttps://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf\nhttps://www.city.shimonoseki.lg.jp/site/kisya/167901.html\nhttps://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html",
+              "https://www.pref.shiga.lg.jp/dd00/press-release/36162.html",
+              "https://www.city.shizuoka.lg.jp/documents/59843/20261228004.pdf",
+              "https://www.city.shimonoseki.lg.jp/site/kisya/167901.html",
+              "https://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/"
+            ],
+            "checked_at": "2026-12-29T01:57:09.794Z",
             "reason": "No deliberate sector targeting established."
           },
           "website_severity": "Pending assessment",
