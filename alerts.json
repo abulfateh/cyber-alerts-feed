@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-29T02:56:51.009Z",
+    "last_included_at": "2026-12-29T08:57:40.336Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,246 @@
     }
   },
   "counts": {
-    "records": 2244,
-    "vulnerability": 565,
-    "news": 1679,
-    "updates": 2263
+    "records": 2246,
+    "vulnerability": 566,
+    "news": 1680,
+    "updates": 2265
   },
   "items": [
+    {
+      "id": "cve-2026-81735",
+      "type": "vulnerability",
+      "title": "UI-TARS MCP server vulnerability exploited; npm fix remains unavailable",
+      "product": "ByteDance UI-TARS-desktop",
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-29T08:57:40.336Z",
+      "updated_at": "2026-12-29T08:57:40.336Z",
+      "display_identity": {
+        "product": "ByteDance UI-TARS-desktop",
+        "company": {
+          "name": "ByteDance",
+          "domain": "bytedance.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-ui-tars-cve-2026-81735-exploitation-2026-12-28",
+          "type": "Vulnerability Alert",
+          "title": "UI-TARS MCP server vulnerability exploited; npm fix remains unavailable",
+          "product": "ByteDance UI-TARS-desktop",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-81735"
+          ],
+          "reported_at": "2026-12-29T08:57:40.336Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://pluto.security/blog/cvss-10-in-bytedance/",
+            "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+            "https://www.cve.org/CVERecord?id=CVE-2026-81735"
+          ],
+          "summary": "Pluto Security reported observed exploitation of CVE-2026-81735, a critical missing-authentication flaw in UI-TARS MCP tool servers. VulnCheck lists it in its own exploited-vulnerability catalog (not CISA KEV); the report cites canary observations, not a confirmed count of compromised production organizations. The CNA rates it CVSS 10.0. The July source fix was not published to npm, and the archived project has no published fixed package. A separate browser-related flaw remains unpatched; exploitation of that flaw is not confirmed.",
+          "recommended_action": "Remove or isolate affected network-facing MCP deployments; prefer a non-network transport where feasible and verify installed code rather than relying on package version alone. Review past exposure and investigate suspicious activity; rotate potentially exposed credentials where warranted. Do not wait for an npm release.",
+          "relevant_audience": "DevOps, AI platform, application development and security teams",
+          "display_identity": {
+            "product": "ByteDance UI-TARS-desktop",
+            "company": {
+              "name": "ByteDance",
+              "domain": "bytedance.com"
+            }
+          },
+          "affected_technologies": [
+            "mcp-http-server npm 1.2.0–1.2.4",
+            "@agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem npm 1.2.0–1.2.29 (HTTP deployments)"
+          ],
+          "timeline": [
+            "1 July 2026: source fix merged; no corresponding npm release.",
+            "27 August: CVE published.",
+            "26 December: VulnCheck KEV listing reported.",
+            "28 December: Pluto Security reports exploitation and unpatched packages.",
+            "Report recorded: 2026-12-29T08:57:40.336Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* ByteDance UI-TARS-desktop\n*Severity:* Critical\n*CVE:* CVE-2026-81735\n*CVSS:* 10.0\n*Affected technologies:* mcp-http-server npm 1.2.0–1.2.4; @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem npm 1.2.0–1.2.29 (HTTP deployments)\n\n📅 *Timeline*\n1 July 2026: source fix merged; no corresponding npm release.\n27 August: CVE published.\n26 December: VulnCheck KEV listing reported.\n28 December: Pluto Security reports exploitation and unpatched packages.\nReport recorded: 2026-12-29T08:57:40.336Z\n\n🎯 *Relevant audience:* DevOps, AI platform, application development and security teams\n\n📝 *Summary*\nPluto Security reported observed exploitation of CVE-2026-81735, a critical missing-authentication flaw in UI-TARS MCP tool servers. VulnCheck lists it in its own exploited-vulnerability catalog (not CISA KEV); the report cites canary observations, not a confirmed count of compromised production organizations. The CNA rates it CVSS 10.0. The July source fix was not published to npm, and the archived project has no published fixed package. A separate browser-related flaw remains unpatched; exploitation of that flaw is not confirmed.\n\n✅ *Required action*\nRemove or isolate affected network-facing MCP deployments; prefer a non-network transport where feasible and verify installed code rather than relying on package version alone. Review past exposure and investigate suspicious activity; rotate potentially exposed credentials where warranted. Do not wait for an npm release.\n\n🔗 *Sources*\nhttps://pluto.security/blog/cvss-10-in-bytedance/\nhttps://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution\nhttps://www.cve.org/CVERecord?id=CVE-2026-81735",
+            "website": "Title: UI-TARS MCP server vulnerability exploited; npm fix remains unavailable\nSeverity Level: Critical\nReference No.: CVE-2026-81735\nDate: Pending publication approval\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-81735\n\nOverview: Pluto Security reported observed exploitation of CVE-2026-81735, a critical missing-authentication flaw in UI-TARS MCP tool servers. VulnCheck lists it in its own exploited-vulnerability catalog (not CISA KEV); the report cites canary observations, not a confirmed count of compromised production organizations. The CNA rates it CVSS 10.0. The July source fix was not published to npm, and the archived project has no published fixed package. A separate browser-related flaw remains unpatched; exploitation of that flaw is not confirmed.\n\nAffected Technologies: mcp-http-server npm 1.2.0–1.2.4; @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem npm 1.2.0–1.2.29 (HTTP deployments)\n\nTimeline:\n1 July 2026: source fix merged; no corresponding npm release.\n27 August: CVE published.\n26 December: VulnCheck KEV listing reported.\n28 December: Pluto Security reports exploitation and unpatched packages.\nReport recorded: 2026-12-29T08:57:40.336Z\n\nMitigation and Immediate Actions:\n1. Remove or isolate affected network-facing MCP deployments; prefer a non-network transport where feasible and verify installed code rather than relying on package version alone. Review past exposure and investigate suspicious activity; rotate potentially exposed credentials where warranted. Do not wait for an npm release.\n\nReferences:\nhttps://pluto.security/blog/cvss-10-in-bytedance/\nhttps://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution\nhttps://www.cve.org/CVERecord?id=CVE-2026-81735"
+          },
+          "translations": {
+            "ar": {
+              "title": "استغلال ثغرة حرجة في خوادم UI-TARS MCP مع عدم توفر إصلاح عبر npm",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "ByteDance UI-TARS-desktop",
+              "summary": "أفادت Pluto Security برصد استغلال الثغرة الحرجة CVE-2026-81735 الناتجة عن غياب المصادقة في خوادم أدوات UI-TARS MCP. أدرجتها VulnCheck في قائمتها الخاصة بالثغرات المستغلة، وليس في قائمة CISA KEV. يستند التقرير إلى رصد في أنظمة مراقبة مخصصة؛ ولم يحدد عدد المؤسسات التي تعرضت للاختراق الفعلي. صنفت الجهة المسؤولة عن تسجيل الثغرة خطورتها بدرجة 10.0. لم يُنشر إصلاح الكود الصادر في يوليو عبر npm، ولا توجد حزمة مصححة منشورة للمشروع المؤرشف. وهناك ثغرة أخرى مرتبطة بالمتصفح لم تُصلح بعد، ولم يتأكد استغلالها.",
+              "recommended_action": "أزل أو اعزل خوادم MCP المتأثرة والمتاحة عبر الشبكة، واستخدم آلية اتصال لا تستمع للشبكة متى أمكن. تحقّق من الكود المثبت بدلاً من الاعتماد على رقم الإصدار وحده. راجع الانكشاف السابق وتحقق من الأنشطة المشبوهة وغيّر بيانات الاعتماد المحتمل تعرضها عند الحاجة. لا تنتظر إصداراً عبر npm.",
+              "relevant_audience": "فرق تطوير التطبيقات وDevOps ومنصات الذكاء الاصطناعي والأمن السيبراني",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* ByteDance UI-TARS-desktop\n*الخطورة:* حرجة\n*CVE:* CVE-2026-81735\n*CVSS:* 10.0\n*التقنيات المتأثرة:* حزمة mcp-http-server عبر npm من 1.2.0 إلى 1.2.4؛ حزمتا @agent-infra/mcp-server-commands و@agent-infra/mcp-server-filesystem من 1.2.0 إلى 1.2.29 في بيئات HTTP\n\n📅 *التسلسل الزمني*\n1 يوليو 2026: دمج إصلاح الكود دون نشر حزمة npm مقابلة.\n27 أغسطس: نشر رقم الثغرة.\n26 ديسمبر: الإبلاغ عن إدراجها في قائمة VulnCheck KEV.\n28 ديسمبر: Pluto Security تبلغ عن الاستغلال وبقاء الحزم دون إصلاح.\nتوثيق التقرير: 2026-12-29T08:57:40.336Z\n\n🎯 *الفئة المعنية:* فرق تطوير التطبيقات وDevOps ومنصات الذكاء الاصطناعي والأمن السيبراني\n\n📝 *الملخص*\nأفادت Pluto Security برصد استغلال الثغرة الحرجة CVE-2026-81735 الناتجة عن غياب المصادقة في خوادم أدوات UI-TARS MCP. أدرجتها VulnCheck في قائمتها الخاصة بالثغرات المستغلة، وليس في قائمة CISA KEV. يستند التقرير إلى رصد في أنظمة مراقبة مخصصة؛ ولم يحدد عدد المؤسسات التي تعرضت للاختراق الفعلي. صنفت الجهة المسؤولة عن تسجيل الثغرة خطورتها بدرجة 10.0. لم يُنشر إصلاح الكود الصادر في يوليو عبر npm، ولا توجد حزمة مصححة منشورة للمشروع المؤرشف. وهناك ثغرة أخرى مرتبطة بالمتصفح لم تُصلح بعد، ولم يتأكد استغلالها.\n\n✅ *الإجراء المطلوب*\nأزل أو اعزل خوادم MCP المتأثرة والمتاحة عبر الشبكة، واستخدم آلية اتصال لا تستمع للشبكة متى أمكن. تحقّق من الكود المثبت بدلاً من الاعتماد على رقم الإصدار وحده. راجع الانكشاف السابق وتحقق من الأنشطة المشبوهة وغيّر بيانات الاعتماد المحتمل تعرضها عند الحاجة. لا تنتظر إصداراً عبر npm.\n\n🔗 *المصادر*\nhttps://pluto.security/blog/cvss-10-in-bytedance/\nhttps://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution\nhttps://www.cve.org/CVERecord?id=CVE-2026-81735",
+                "website": "العنوان: استغلال ثغرة حرجة في خوادم UI-TARS MCP مع عدم توفر إصلاح عبر npm\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-81735\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-81735\n\nنظرة عامة: أفادت Pluto Security برصد استغلال الثغرة الحرجة CVE-2026-81735 الناتجة عن غياب المصادقة في خوادم أدوات UI-TARS MCP. أدرجتها VulnCheck في قائمتها الخاصة بالثغرات المستغلة، وليس في قائمة CISA KEV. يستند التقرير إلى رصد في أنظمة مراقبة مخصصة؛ ولم يحدد عدد المؤسسات التي تعرضت للاختراق الفعلي. صنفت الجهة المسؤولة عن تسجيل الثغرة خطورتها بدرجة 10.0. لم يُنشر إصلاح الكود الصادر في يوليو عبر npm، ولا توجد حزمة مصححة منشورة للمشروع المؤرشف. وهناك ثغرة أخرى مرتبطة بالمتصفح لم تُصلح بعد، ولم يتأكد استغلالها.\n\nالتقنيات المتأثرة: حزمة mcp-http-server عبر npm من 1.2.0 إلى 1.2.4؛ حزمتا @agent-infra/mcp-server-commands و@agent-infra/mcp-server-filesystem من 1.2.0 إلى 1.2.29 في بيئات HTTP\n\nالتسلسل الزمني:\n1 يوليو 2026: دمج إصلاح الكود دون نشر حزمة npm مقابلة.\n27 أغسطس: نشر رقم الثغرة.\n26 ديسمبر: الإبلاغ عن إدراجها في قائمة VulnCheck KEV.\n28 ديسمبر: Pluto Security تبلغ عن الاستغلال وبقاء الحزم دون إصلاح.\nتوثيق التقرير: 2026-12-29T08:57:40.336Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. أزل أو اعزل خوادم MCP المتأثرة والمتاحة عبر الشبكة، واستخدم آلية اتصال لا تستمع للشبكة متى أمكن. تحقّق من الكود المثبت بدلاً من الاعتماد على رقم الإصدار وحده. راجع الانكشاف السابق وتحقق من الأنشطة المشبوهة وغيّر بيانات الاعتماد المحتمل تعرضها عند الحاجة. لا تنتظر إصداراً عبر npm.\n\nالمراجع:\nhttps://pluto.security/blog/cvss-10-in-bytedance/\nhttps://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution\nhttps://www.cve.org/CVERecord?id=CVE-2026-81735"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://pluto.security/blog/cvss-10-in-bytedance/",
+              "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+              "https://www.cve.org/CVERecord?id=CVE-2026-81735"
+            ],
+            "checked_at": "2026-12-29T08:57:40.336Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Critical",
+          "impacted_sectors": [],
+          "assessment": {
+            "vendor": "ByteDance",
+            "product": "ByteDance UI-TARS-desktop",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "configuration_required": "yes",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": "2026-12-29T08:57:40.336Z",
+            "exploitability_evidence": {
+              "sources": [
+                "https://pluto.security/blog/cvss-10-in-bytedance/",
+                "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+                "https://www.cve.org/CVERecord?id=CVE-2026-81735"
+              ],
+              "notes": "Researcher reports exploitation and cites canary observations; CNA advisory confirms VulnCheck KEV listing. Production compromise count unknown.",
+              "reviewed_at": "2026-12-29T08:57:40.336Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://pluto.security/blog/cvss-10-in-bytedance/",
+                "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+                "https://www.cve.org/CVERecord?id=CVE-2026-81735"
+              ],
+              "notes": "Network-reachable HTTP deployment is affected; typical internet exposure unknown.",
+              "reviewed_at": "2026-12-29T08:57:40.336Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://pluto.security/blog/cvss-10-in-bytedance/",
+                "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+                "https://www.cve.org/CVERecord?id=CVE-2026-81735"
+              ],
+              "notes": "Affected network HTTP transport deployment; non-network transport not affected.",
+              "reviewed_at": "2026-12-29T08:57:40.336Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-81735",
+                "product": "ByteDance UI-TARS-desktop",
+                "affected_versions": "mcp-http-server npm 1.2.0–1.2.4; @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem npm 1.2.0–1.2.29 (HTTP deployments)",
+                "fixed_versions": [],
+                "source": "https://pluto.security/blog/cvss-10-in-bytedance/",
+                "typical_exposure": "unknown",
+                "exploitability_status": "confirmed_exploitation",
+                "public_exploit_status": "unknown"
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-81735",
+              "status": "not_listed",
+              "verified_at": "2026-12-29T08:57:40.336Z",
+              "source": "https://github.com/cisagov/kev-data/blob/766c4162ce610fb5334801a151d839438febeb5c/known_exploited_vulnerabilities.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-phoenix-contact-cyberattack-2026-12-28",
+      "type": "news",
+      "title": "Phoenix Contact confirms cyberattack, data theft and operational disruption",
+      "product": "Phoenix Contact",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T08:57:40.336Z",
+      "updated_at": "2026-12-29T08:57:40.336Z",
+      "display_identity": {
+        "product": "Phoenix Contact",
+        "affected_organizations": [
+          {
+            "name": "Phoenix Contact",
+            "domain": "phoenixcontact.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-phoenix-contact-cyberattack-2026-12-28",
+          "type": "Cyber News – Cyber Incident",
+          "title": "Phoenix Contact confirms cyberattack, data theft and operational disruption",
+          "product": "Phoenix Contact",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T08:57:40.336Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact"
+          ],
+          "summary": "Industrial automation supplier Phoenix Contact confirmed a cyberattack on 26 December. It took IT systems offline as a precaution, disrupting business operations. The company confirms that data was stolen; the exact data and scope are under investigation, and it has not identified theft of critical business data so far. Its findings indicate preparations for ransomware, but completed encryption is not confirmed. Restrictions are expected to continue throughout the coming week. No downstream customer or product compromise is established.",
+          "recommended_action": "Follow the supplier's official updates, confirm continuity and delivery arrangements for critical dependencies, and verify any supplier-related access or unusual requests through trusted channels. Monitor for any confirmed downstream exposure; do not assume product compromise.",
+          "relevant_audience": "Industrial automation, operational technology, procurement and security teams",
+          "display_identity": {
+            "product": "Phoenix Contact",
+            "affected_organizations": [
+              {
+                "name": "Phoenix Contact",
+                "domain": "phoenixcontact.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Phoenix Contact corporate IT systems"
+          ],
+          "timeline": [
+            "26 December 2026: cyberattack.",
+            "28 December: company disclosure confirms precautionary shutdown and data theft.",
+            "Report recorded: 2026-12-29T08:57:40.336Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident\n\n*Product:* Phoenix Contact\n*Severity:* Not rated\n*Affected technologies:* Phoenix Contact corporate IT systems\n\n📅 *Timeline*\n26 December 2026: cyberattack.\n28 December: company disclosure confirms precautionary shutdown and data theft.\nReport recorded: 2026-12-29T08:57:40.336Z\n\n🎯 *Relevant audience:* Industrial automation, operational technology, procurement and security teams\n\n📝 *Summary*\nIndustrial automation supplier Phoenix Contact confirmed a cyberattack on 26 December. It took IT systems offline as a precaution, disrupting business operations. The company confirms that data was stolen; the exact data and scope are under investigation, and it has not identified theft of critical business data so far. Its findings indicate preparations for ransomware, but completed encryption is not confirmed. Restrictions are expected to continue throughout the coming week. No downstream customer or product compromise is established.\n\n✅ *Required action*\nFollow the supplier's official updates, confirm continuity and delivery arrangements for critical dependencies, and verify any supplier-related access or unusual requests through trusted channels. Monitor for any confirmed downstream exposure; do not assume product compromise.\n\n🔗 *Sources*\nhttps://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact",
+            "website": "Title: Phoenix Contact confirms cyberattack, data theft and operational disruption\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\n\nOverview: Industrial automation supplier Phoenix Contact confirmed a cyberattack on 26 December. It took IT systems offline as a precaution, disrupting business operations. The company confirms that data was stolen; the exact data and scope are under investigation, and it has not identified theft of critical business data so far. Its findings indicate preparations for ransomware, but completed encryption is not confirmed. Restrictions are expected to continue throughout the coming week. No downstream customer or product compromise is established.\n\nAffected Technologies: Phoenix Contact corporate IT systems\n\nTimeline:\n26 December 2026: cyberattack.\n28 December: company disclosure confirms precautionary shutdown and data theft.\nReport recorded: 2026-12-29T08:57:40.336Z\n\nMitigation and Immediate Actions:\n1. Follow the supplier's official updates, confirm continuity and delivery arrangements for critical dependencies, and verify any supplier-related access or unusual requests through trusted channels. Monitor for any confirmed downstream exposure; do not assume product compromise.\n\nReferences:\nhttps://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact"
+          },
+          "translations": {
+            "ar": {
+              "title": "Phoenix Contact تؤكد هجوماً سيبرانياً وسرقة بيانات وتأثر العمليات",
+              "type": "أخبار الأمن السيبراني – حادث سيبراني",
+              "product": "Phoenix Contact",
+              "summary": "أكدت Phoenix Contact، الموردة لحلول الأتمتة الصناعية، تعرضها لهجوم سيبراني في 26 ديسمبر. وأوقفت أنظمة تقنية المعلومات احترازياً مما أثر على عملياتها. أكدت الشركة سرقة بيانات، ولا يزال نوعها ونطاقها قيد التحقيق، ولم ترصد حتى الآن ما يشير إلى سرقة بيانات أعمال حرجة. تشير النتائج الأولية إلى التحضير لهجوم فدية، دون تأكيد تشفير الأنظمة. يُتوقع استمرار القيود خلال الأسبوع المقبل. ولم يتأكد اختراق منتجات الشركة أو أنظمة عملائها.",
+              "recommended_action": "تابع تحديثات الشركة الرسمية، وتحقق من ترتيبات استمرارية الأعمال والتوريد للخدمات الحرجة. تحقق من أي وصول أو طلبات غير اعتيادية مرتبطة بالمورد عبر قنوات موثوقة، وراقب أي انكشاف مؤكد لدى العملاء دون افتراض اختراق المنتجات.",
+              "relevant_audience": "فرق الأتمتة الصناعية والتقنيات التشغيلية والمشتريات والأمن السيبراني",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* أخبار الأمن السيبراني – حادث سيبراني\n\n*المنتج:* Phoenix Contact\n*الخطورة:* قيد التقييم\n*التقنيات المتأثرة:* أنظمة تقنية المعلومات المؤسسية لدى Phoenix Contact\n\n📅 *التسلسل الزمني*\n26 ديسمبر 2026: الهجوم السيبراني.\n28 ديسمبر: إفصاح الشركة يؤكد الإيقاف الاحترازي وسرقة البيانات.\nتوثيق التقرير: 2026-12-29T08:57:40.336Z\n\n🎯 *الفئة المعنية:* فرق الأتمتة الصناعية والتقنيات التشغيلية والمشتريات والأمن السيبراني\n\n📝 *الملخص*\nأكدت Phoenix Contact، الموردة لحلول الأتمتة الصناعية، تعرضها لهجوم سيبراني في 26 ديسمبر. وأوقفت أنظمة تقنية المعلومات احترازياً مما أثر على عملياتها. أكدت الشركة سرقة بيانات، ولا يزال نوعها ونطاقها قيد التحقيق، ولم ترصد حتى الآن ما يشير إلى سرقة بيانات أعمال حرجة. تشير النتائج الأولية إلى التحضير لهجوم فدية، دون تأكيد تشفير الأنظمة. يُتوقع استمرار القيود خلال الأسبوع المقبل. ولم يتأكد اختراق منتجات الشركة أو أنظمة عملائها.\n\n✅ *الإجراء المطلوب*\nتابع تحديثات الشركة الرسمية، وتحقق من ترتيبات استمرارية الأعمال والتوريد للخدمات الحرجة. تحقق من أي وصول أو طلبات غير اعتيادية مرتبطة بالمورد عبر قنوات موثوقة، وراقب أي انكشاف مؤكد لدى العملاء دون افتراض اختراق المنتجات.\n\n🔗 *المصادر*\nhttps://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact",
+                "website": "العنوان: Phoenix Contact تؤكد هجوماً سيبرانياً وسرقة بيانات وتأثر العمليات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: أخبار الأمن السيبراني – حادث سيبراني\nTLP: CLEAR\n\nنظرة عامة: أكدت Phoenix Contact، الموردة لحلول الأتمتة الصناعية، تعرضها لهجوم سيبراني في 26 ديسمبر. وأوقفت أنظمة تقنية المعلومات احترازياً مما أثر على عملياتها. أكدت الشركة سرقة بيانات، ولا يزال نوعها ونطاقها قيد التحقيق، ولم ترصد حتى الآن ما يشير إلى سرقة بيانات أعمال حرجة. تشير النتائج الأولية إلى التحضير لهجوم فدية، دون تأكيد تشفير الأنظمة. يُتوقع استمرار القيود خلال الأسبوع المقبل. ولم يتأكد اختراق منتجات الشركة أو أنظمة عملائها.\n\nالتقنيات المتأثرة: أنظمة تقنية المعلومات المؤسسية لدى Phoenix Contact\n\nالتسلسل الزمني:\n26 ديسمبر 2026: الهجوم السيبراني.\n28 ديسمبر: إفصاح الشركة يؤكد الإيقاف الاحترازي وسرقة البيانات.\nتوثيق التقرير: 2026-12-29T08:57:40.336Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تابع تحديثات الشركة الرسمية، وتحقق من ترتيبات استمرارية الأعمال والتوريد للخدمات الحرجة. تحقق من أي وصول أو طلبات غير اعتيادية مرتبطة بالمورد عبر قنوات موثوقة، وراقب أي انكشاف مؤكد لدى العملاء دون افتراض اختراق المنتجات.\n\nالمراجع:\nhttps://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact"
+            ],
+            "checked_at": "2026-12-29T08:57:40.336Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Energy and Critical Manufacturing Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-ansible-galaxy-registry-breach-2026-12-28",
       "type": "news",
@@ -130428,7 +130662,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-29T04:56:26.194Z"
+    "last_verified_event_at": "2026-12-29T08:57:40.336Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
