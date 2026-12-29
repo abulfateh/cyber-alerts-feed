@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-29T08:57:40.336Z",
+    "last_included_at": "2026-12-29T09:57:39.858Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,282 @@
     }
   },
   "counts": {
-    "records": 2246,
+    "records": 2249,
     "vulnerability": 566,
-    "news": 1680,
-    "updates": 2265
+    "news": 1683,
+    "updates": 2268
   },
   "items": [
+    {
+      "id": "news-live-citrix-cem-cloud-breach-2026-12-28",
+      "type": "news",
+      "title": "Citrix confirms customer data copied in Endpoint Management cloud breach",
+      "product": "Citrix Endpoint Management (CEM) cloud service",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T09:57:39.858Z",
+      "updated_at": "2026-12-29T09:57:39.858Z",
+      "display_identity": {
+        "product": "Citrix Endpoint Management (CEM) cloud service",
+        "affected_organizations": [
+          {
+            "name": "Citrix",
+            "domain": "citrix.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-citrix-cem-cloud-breach-2026-12-28",
+          "type": "Cyber News – Data Leak",
+          "title": "Citrix confirms customer data copied in Endpoint Management cloud breach",
+          "product": "Citrix Endpoint Management (CEM) cloud service",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T09:57:39.858Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://community.citrix.com/trending/?time=now",
+            "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html",
+            "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+          ],
+          "summary": "Citrix's security-update index reproduces its notice confirming an attacker accessed the CEM cloud production environment on 24 December and copied customer data. Citrix says it revoked the access, rebuilt the cloud environment, rotated its managed secrets and notified affected customers. The notice connects the incident to Apache Axis vulnerability CVE-2026-90436. The complete incident notice could not be independently retrieved, so the number of customers and precise scope of stolen data are not established here. This cloud breach is distinct from earlier vendor reporting of exploitation in customer-managed XenMobile Server deployments.",
+          "recommended_action": "CEM cloud customers should review their Citrix notices and securely rotate potentially exposed customer-managed credentials, keys and tokens in accordance with vendor guidance. Audit authentication and device-management activity since 24 December. Customer-managed XenMobile installations should apply the separate security advisory. Follow vendor updates for exact incident scope.",
+          "relevant_audience": "Endpoint management, identity, cloud and security teams",
+          "display_identity": {
+            "product": "Citrix Endpoint Management (CEM) cloud service",
+            "affected_organizations": [
+              {
+                "name": "Citrix",
+                "domain": "citrix.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Citrix-managed CEM cloud service"
+          ],
+          "timeline": [
+            "24 December: unauthorized access and customer data copying.",
+            "28 December: vendor security notice.",
+            "Report recorded: 2026-12-29T09:57:39.858Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Citrix Endpoint Management (CEM) cloud service\n*Affected organization:* Citrix\n*Severity:* Not rated\n*Affected technologies:* Citrix-managed CEM cloud service\n\n📅 *Timeline*\n24 December: unauthorized access and customer data copying.\n28 December: vendor security notice.\nReport recorded: 2026-12-29T09:57:39.858Z\n\n🎯 *Relevant audience:* Endpoint management, identity, cloud and security teams\n\n📝 *Summary*\nCitrix's security-update index reproduces its notice confirming an attacker accessed the CEM cloud production environment on 24 December and copied customer data. Citrix says it revoked the access, rebuilt the cloud environment, rotated its managed secrets and notified affected customers. The notice connects the incident to Apache Axis vulnerability CVE-2026-90436. The complete incident notice could not be independently retrieved, so the number of customers and precise scope of stolen data are not established here. This cloud breach is distinct from earlier vendor reporting of exploitation in customer-managed XenMobile Server deployments.\n\n✅ *Required action*\nCEM cloud customers should review their Citrix notices and securely rotate potentially exposed customer-managed credentials, keys and tokens in accordance with vendor guidance. Audit authentication and device-management activity since 24 December. Customer-managed XenMobile installations should apply the separate security advisory. Follow vendor updates for exact incident scope.\n\n🔗 *Sources*\nhttps://community.citrix.com/trending/?time=now\nhttps://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html\nhttps://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+            "website": "Title: Citrix confirms customer data copied in Endpoint Management cloud breach\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Citrix's security-update index reproduces its notice confirming an attacker accessed the CEM cloud production environment on 24 December and copied customer data. Citrix says it revoked the access, rebuilt the cloud environment, rotated its managed secrets and notified affected customers. The notice connects the incident to Apache Axis vulnerability CVE-2026-90436. The complete incident notice could not be independently retrieved, so the number of customers and precise scope of stolen data are not established here. This cloud breach is distinct from earlier vendor reporting of exploitation in customer-managed XenMobile Server deployments.\n\nAffected Technologies: Citrix-managed CEM cloud service\n\nTimeline:\n24 December: unauthorized access and customer data copying.\n28 December: vendor security notice.\nReport recorded: 2026-12-29T09:57:39.858Z\n\nMitigation and Immediate Actions:\n1. CEM cloud customers should review their Citrix notices and securely rotate potentially exposed customer-managed credentials, keys and tokens in accordance with vendor guidance. Audit authentication and device-management activity since 24 December. Customer-managed XenMobile installations should apply the separate security advisory. Follow vendor updates for exact incident scope.\n\nReferences:\nhttps://community.citrix.com/trending/?time=now\nhttps://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html\nhttps://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Citrix تؤكد نسخ بيانات العملاء في اختراق خدمة Endpoint Management السحابية",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Citrix Endpoint Management (CEM) cloud service",
+              "summary": "يعرض فهرس التحديثات الأمنية الرسمي لشركة Citrix إشعاراً يؤكد وصول مهاجم إلى بيئة الإنتاج السحابية لخدمة CEM في 24 ديسمبر ونسخ بيانات العملاء. وأفادت الشركة بإلغاء وصول المهاجم وإعادة بناء البيئة السحابية وتغيير الأسرار التي تديرها وإبلاغ العملاء المتأثرين. يربط الإشعار الحادث بثغرة Apache Axis ذات الرقم CVE-2026-90436. تعذر الاطلاع على الإشعار الكامل بصورة مستقلة، ولذلك لم يتم التحقق من عدد العملاء أو النطاق التفصيلي للبيانات المسروقة. وهذا الاختراق السحابي منفصل عن التقارير السابقة حول استغلال خوادم XenMobile التي يديرها العملاء.",
+              "recommended_action": "على عملاء خدمة CEM السحابية مراجعة إشعارات Citrix الرسمية وتغيير بيانات الاعتماد والمفاتيح والرموز التي يديرونها والتي يحتمل تعرضها وفق إرشادات المورد. راجع سجلات المصادقة وإدارة الأجهزة منذ 24 ديسمبر. وعلى الجهات التي تدير خوادم XenMobile تطبيق التنبيه الأمني المنفصل. تابع تحديثات المورد لمعرفة نطاق الحادث.",
+              "relevant_audience": "فرق إدارة الأجهزة والهوية والخدمات السحابية والأمن السيبراني",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Citrix Endpoint Management (CEM) cloud service\n*الجهة المتأثرة:* Citrix\n*الخطورة:* غير مصنفة\n*التقنيات المتأثرة:* خدمة CEM السحابية التي تديرها Citrix\n\n📅 *التسلسل الزمني*\n24 ديسمبر: وصول غير مصرح به ونسخ بيانات العملاء.\n28 ديسمبر: إصدار الإشعار الأمني للمورد.\nتوثيق التقرير: 2026-12-29T09:57:39.858Z\n\n🎯 *الجمهور المعني:* فرق إدارة الأجهزة والهوية والخدمات السحابية والأمن السيبراني\n\n📝 *الملخص*\nيعرض فهرس التحديثات الأمنية الرسمي لشركة Citrix إشعاراً يؤكد وصول مهاجم إلى بيئة الإنتاج السحابية لخدمة CEM في 24 ديسمبر ونسخ بيانات العملاء. وأفادت الشركة بإلغاء وصول المهاجم وإعادة بناء البيئة السحابية وتغيير الأسرار التي تديرها وإبلاغ العملاء المتأثرين. يربط الإشعار الحادث بثغرة Apache Axis ذات الرقم CVE-2026-90436. تعذر الاطلاع على الإشعار الكامل بصورة مستقلة، ولذلك لم يتم التحقق من عدد العملاء أو النطاق التفصيلي للبيانات المسروقة. وهذا الاختراق السحابي منفصل عن التقارير السابقة حول استغلال خوادم XenMobile التي يديرها العملاء.\n\n✅ *الإجراء المطلوب*\nعلى عملاء خدمة CEM السحابية مراجعة إشعارات Citrix الرسمية وتغيير بيانات الاعتماد والمفاتيح والرموز التي يديرونها والتي يحتمل تعرضها وفق إرشادات المورد. راجع سجلات المصادقة وإدارة الأجهزة منذ 24 ديسمبر. وعلى الجهات التي تدير خوادم XenMobile تطبيق التنبيه الأمني المنفصل. تابع تحديثات المورد لمعرفة نطاق الحادث.\n\n🔗 *المصادر*\nhttps://community.citrix.com/trending/?time=now\nhttps://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html\nhttps://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+                "website": "العنوان: Citrix تؤكد نسخ بيانات العملاء في اختراق خدمة Endpoint Management السحابية\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: يعرض فهرس التحديثات الأمنية الرسمي لشركة Citrix إشعاراً يؤكد وصول مهاجم إلى بيئة الإنتاج السحابية لخدمة CEM في 24 ديسمبر ونسخ بيانات العملاء. وأفادت الشركة بإلغاء وصول المهاجم وإعادة بناء البيئة السحابية وتغيير الأسرار التي تديرها وإبلاغ العملاء المتأثرين. يربط الإشعار الحادث بثغرة Apache Axis ذات الرقم CVE-2026-90436. تعذر الاطلاع على الإشعار الكامل بصورة مستقلة، ولذلك لم يتم التحقق من عدد العملاء أو النطاق التفصيلي للبيانات المسروقة. وهذا الاختراق السحابي منفصل عن التقارير السابقة حول استغلال خوادم XenMobile التي يديرها العملاء.\n\nالتقنيات المتأثرة: خدمة CEM السحابية التي تديرها Citrix\n\nالتسلسل الزمني:\n24 ديسمبر: وصول غير مصرح به ونسخ بيانات العملاء.\n28 ديسمبر: إصدار الإشعار الأمني للمورد.\nتوثيق التقرير: 2026-12-29T09:57:39.858Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على عملاء خدمة CEM السحابية مراجعة إشعارات Citrix الرسمية وتغيير بيانات الاعتماد والمفاتيح والرموز التي يديرونها والتي يحتمل تعرضها وفق إرشادات المورد. راجع سجلات المصادقة وإدارة الأجهزة منذ 24 ديسمبر. وعلى الجهات التي تدير خوادم XenMobile تطبيق التنبيه الأمني المنفصل. تابع تحديثات المورد لمعرفة نطاق الحادث.\n\nالمراجع:\nhttps://community.citrix.com/trending/?time=now\nhttps://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html\nhttps://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://community.citrix.com/trending/?time=now",
+              "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html",
+              "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+            ],
+            "checked_at": "2026-12-29T09:57:39.858Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-saraswat-bank-digital-channels-2026-12-27",
+      "type": "news",
+      "title": "Saraswat Bank temporarily suspends mobile and internet banking after cyber incident",
+      "product": "Saraswat Co-operative Bank digital channels",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T09:57:39.858Z",
+      "updated_at": "2026-12-29T09:57:39.858Z",
+      "display_identity": {
+        "product": "Saraswat Co-operative Bank digital channels",
+        "affected_organizations": [
+          {
+            "name": "Saraswat Co-operative Bank",
+            "domain": "saraswatbank.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-saraswat-bank-digital-channels-2026-12-27",
+          "type": "Cyber News – Cyber Incident",
+          "title": "Saraswat Bank temporarily suspends mobile and internet banking after cyber incident",
+          "product": "Saraswat Co-operative Bank digital channels",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T09:57:39.858Z",
+          "source_date": "2026-12-27",
+          "sources": [
+            "https://x.com/SaraswatBank/status/2137081784768901266",
+            "https://www.ndtvprofit.com/business/saraswat-bank-temporarily-suspends-digital-services-following-cyber-incident-12518042",
+            "https://www.hindustantimes.com/cities/mumbai-news/saraswat-bank-shuts-digital-channels-after-suspected-breach-101798398436943.html"
+          ],
+          "summary": "Saraswat Co-operative Bank in India announced a precautionary shutdown of retail and corporate mobile banking, internet banking and its website following a cyber incident. The original bank statement is embedded in NDTV Profit's 27 December report; its chief executive directly confirmed the suspension and said customer accounts had not been affected. A forensic assessment is ongoing. The bank expected services to resume after safeguards were applied; actual restoration, unauthorized data access and any AI involvement are not confirmed. This is a confirmed service disruption, not a confirmed customer-data breach.",
+          "recommended_action": "Follow the bank's official restoration updates and use verified alternative service channels. Avoid unsolicited messages offering to restore banking access, and report unfamiliar transactions through official channels.",
+          "relevant_audience": "Financial institutions, digital banking and business continuity teams; Saraswat customers",
+          "display_identity": {
+            "product": "Saraswat Co-operative Bank digital channels",
+            "affected_organizations": [
+              {
+                "name": "Saraswat Co-operative Bank",
+                "domain": "saraswatbank.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Retail and corporate mobile/internet banking; bank website"
+          ],
+          "timeline": [
+            "27 December: bank announced temporary channel suspension (report published 11:56 UTC).",
+            "28 December: CEO confirms assessments and planned restoration; actual recovery unverified.",
+            "Report recorded: 2026-12-29T09:57:39.858Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal publication: 2026-12-27\nIdentified in this pass's sector discovery; the 27 December disclosure was not present in the verified archive.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident\n\n*Product:* Saraswat Co-operative Bank digital channels\n*Affected organization:* Saraswat Co-operative Bank\n*Severity:* Not rated\n*Affected technologies:* Retail and corporate mobile/internet banking; bank website\n\n📅 *Timeline*\n27 December: bank announced temporary channel suspension (report published 11:56 UTC).\n28 December: CEO confirms assessments and planned restoration; actual recovery unverified.\nReport recorded: 2026-12-29T09:57:39.858Z\n\n🎯 *Relevant audience:* Financial institutions, digital banking and business continuity teams; Saraswat customers\n\n📝 *Summary*\nSaraswat Co-operative Bank in India announced a precautionary shutdown of retail and corporate mobile banking, internet banking and its website following a cyber incident. The original bank statement is embedded in NDTV Profit's 27 December report; its chief executive directly confirmed the suspension and said customer accounts had not been affected. A forensic assessment is ongoing. The bank expected services to resume after safeguards were applied; actual restoration, unauthorized data access and any AI involvement are not confirmed. This is a confirmed service disruption, not a confirmed customer-data breach.\n\n✅ *Required action*\nFollow the bank's official restoration updates and use verified alternative service channels. Avoid unsolicited messages offering to restore banking access, and report unfamiliar transactions through official channels.\n\n🔗 *Sources*\nhttps://x.com/SaraswatBank/status/2137081784768901266\nhttps://www.ndtvprofit.com/business/saraswat-bank-temporarily-suspends-digital-services-following-cyber-incident-12518042\nhttps://www.hindustantimes.com/cities/mumbai-news/saraswat-bank-shuts-digital-channels-after-suspected-breach-101798398436943.html",
+            "website": "Title: Saraswat Bank temporarily suspends mobile and internet banking after cyber incident\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\n\nDelayed alert: Original publication 2026-12-27. Identified in this pass's sector discovery; the 27 December disclosure was not present in the verified archive.\n\nOverview: Saraswat Co-operative Bank in India announced a precautionary shutdown of retail and corporate mobile banking, internet banking and its website following a cyber incident. The original bank statement is embedded in NDTV Profit's 27 December report; its chief executive directly confirmed the suspension and said customer accounts had not been affected. A forensic assessment is ongoing. The bank expected services to resume after safeguards were applied; actual restoration, unauthorized data access and any AI involvement are not confirmed. This is a confirmed service disruption, not a confirmed customer-data breach.\n\nAffected Technologies: Retail and corporate mobile/internet banking; bank website\n\nTimeline:\n27 December: bank announced temporary channel suspension (report published 11:56 UTC).\n28 December: CEO confirms assessments and planned restoration; actual recovery unverified.\nReport recorded: 2026-12-29T09:57:39.858Z\n\nMitigation and Immediate Actions:\n1. Follow the bank's official restoration updates and use verified alternative service channels. Avoid unsolicited messages offering to restore banking access, and report unfamiliar transactions through official channels.\n\nReferences:\nhttps://x.com/SaraswatBank/status/2137081784768901266\nhttps://www.ndtvprofit.com/business/saraswat-bank-temporarily-suspends-digital-services-following-cyber-incident-12518042\nhttps://www.hindustantimes.com/cities/mumbai-news/saraswat-bank-shuts-digital-channels-after-suspected-breach-101798398436943.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "بنك Saraswat يوقف الخدمات المصرفية عبر الهاتف والإنترنت مؤقتاً عقب حادث سيبراني",
+              "type": "خبر سيبراني – حادث سيبراني",
+              "product": "Saraswat Co-operative Bank digital channels",
+              "summary": "أعلن بنك Saraswat التعاوني في الهند الإيقاف الاحترازي للخدمات المصرفية للأفراد والشركات عبر تطبيق الهاتف والإنترنت، بالإضافة إلى موقعه الإلكتروني، عقب حادث سيبراني. نُشر بيان البنك الأصلي ضمن تقرير NDTV Profit بتاريخ 27 ديسمبر، وأكدت الرئيسة التنفيذية الإيقاف وعدم تأثر حسابات العملاء. ويجري تقييم جنائي رقمي للحادث. توقع البنك استعادة الخدمات بعد تطبيق إجراءات الحماية؛ ولم يتم التحقق من استعادتها فعلياً أو من وصول غير مصرح به للبيانات أو ارتباط الحادث بالذكاء الاصطناعي. المؤكد هو تعطل الخدمات، وليس تسرب بيانات العملاء.",
+              "recommended_action": "تابع إشعارات البنك الرسمية بشأن استعادة الخدمات واستخدم قنوات الخدمة البديلة الموثوقة. تجنب الرسائل غير المطلوبة التي تعرض استعادة الوصول للخدمات المصرفية، وأبلغ عن أي معاملات غير معروفة عبر القنوات الرسمية.",
+              "relevant_audience": "المؤسسات المالية وفرق الخدمات المصرفية الرقمية واستمرارية الأعمال وعملاء البنك",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ النشر الأصلي: 2026-12-27\nتم اكتشاف الإفصاح خلال البحث القطاعي لهذه الدورة، ولم يكن إفصاح 27 ديسمبر موجوداً في الأرشيف المتحقق منه.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – حادث سيبراني\n\n*المنتج:* Saraswat Co-operative Bank digital channels\n*الجهة المتأثرة:* Saraswat Co-operative Bank\n*الخطورة:* غير مصنفة\n*التقنيات المتأثرة:* تطبيقات الهاتف وخدمات الإنترنت المصرفية للأفراد والشركات وموقع البنك\n\n📅 *التسلسل الزمني*\n27 ديسمبر: إعلان البنك الإيقاف المؤقت للقنوات (نُشر التقرير 11:56 بالتوقيت العالمي).\n28 ديسمبر: تأكيد الرئيسة التنفيذية استمرار التقييم وخطة الاستعادة؛ الاستعادة الفعلية غير مؤكدة.\nتوثيق التقرير: 2026-12-29T09:57:39.858Z\n\n🎯 *الجمهور المعني:* المؤسسات المالية وفرق الخدمات المصرفية الرقمية واستمرارية الأعمال وعملاء البنك\n\n📝 *الملخص*\nأعلن بنك Saraswat التعاوني في الهند الإيقاف الاحترازي للخدمات المصرفية للأفراد والشركات عبر تطبيق الهاتف والإنترنت، بالإضافة إلى موقعه الإلكتروني، عقب حادث سيبراني. نُشر بيان البنك الأصلي ضمن تقرير NDTV Profit بتاريخ 27 ديسمبر، وأكدت الرئيسة التنفيذية الإيقاف وعدم تأثر حسابات العملاء. ويجري تقييم جنائي رقمي للحادث. توقع البنك استعادة الخدمات بعد تطبيق إجراءات الحماية؛ ولم يتم التحقق من استعادتها فعلياً أو من وصول غير مصرح به للبيانات أو ارتباط الحادث بالذكاء الاصطناعي. المؤكد هو تعطل الخدمات، وليس تسرب بيانات العملاء.\n\n✅ *الإجراء المطلوب*\nتابع إشعارات البنك الرسمية بشأن استعادة الخدمات واستخدم قنوات الخدمة البديلة الموثوقة. تجنب الرسائل غير المطلوبة التي تعرض استعادة الوصول للخدمات المصرفية، وأبلغ عن أي معاملات غير معروفة عبر القنوات الرسمية.\n\n🔗 *المصادر*\nhttps://x.com/SaraswatBank/status/2137081784768901266\nhttps://www.ndtvprofit.com/business/saraswat-bank-temporarily-suspends-digital-services-following-cyber-incident-12518042\nhttps://www.hindustantimes.com/cities/mumbai-news/saraswat-bank-shuts-digital-channels-after-suspected-breach-101798398436943.html",
+                "website": "العنوان: بنك Saraswat يوقف الخدمات المصرفية عبر الهاتف والإنترنت مؤقتاً عقب حادث سيبراني\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سيبراني\nTLP: CLEAR\n\nتنبيه متأخر: تاريخ النشر الأصلي 2026-12-27. تم اكتشاف الإفصاح خلال البحث القطاعي لهذه الدورة، ولم يكن إفصاح 27 ديسمبر موجوداً في الأرشيف المتحقق منه.\n\nنظرة عامة: أعلن بنك Saraswat التعاوني في الهند الإيقاف الاحترازي للخدمات المصرفية للأفراد والشركات عبر تطبيق الهاتف والإنترنت، بالإضافة إلى موقعه الإلكتروني، عقب حادث سيبراني. نُشر بيان البنك الأصلي ضمن تقرير NDTV Profit بتاريخ 27 ديسمبر، وأكدت الرئيسة التنفيذية الإيقاف وعدم تأثر حسابات العملاء. ويجري تقييم جنائي رقمي للحادث. توقع البنك استعادة الخدمات بعد تطبيق إجراءات الحماية؛ ولم يتم التحقق من استعادتها فعلياً أو من وصول غير مصرح به للبيانات أو ارتباط الحادث بالذكاء الاصطناعي. المؤكد هو تعطل الخدمات، وليس تسرب بيانات العملاء.\n\nالتقنيات المتأثرة: تطبيقات الهاتف وخدمات الإنترنت المصرفية للأفراد والشركات وموقع البنك\n\nالتسلسل الزمني:\n27 ديسمبر: إعلان البنك الإيقاف المؤقت للقنوات (نُشر التقرير 11:56 بالتوقيت العالمي).\n28 ديسمبر: تأكيد الرئيسة التنفيذية استمرار التقييم وخطة الاستعادة؛ الاستعادة الفعلية غير مؤكدة.\nتوثيق التقرير: 2026-12-29T09:57:39.858Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تابع إشعارات البنك الرسمية بشأن استعادة الخدمات واستخدم قنوات الخدمة البديلة الموثوقة. تجنب الرسائل غير المطلوبة التي تعرض استعادة الوصول للخدمات المصرفية، وأبلغ عن أي معاملات غير معروفة عبر القنوات الرسمية.\n\nالمراجع:\nhttps://x.com/SaraswatBank/status/2137081784768901266\nhttps://www.ndtvprofit.com/business/saraswat-bank-temporarily-suspends-digital-services-following-cyber-incident-12518042\nhttps://www.hindustantimes.com/cities/mumbai-news/saraswat-bank-shuts-digital-channels-after-suspected-breach-101798398436943.html"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://x.com/SaraswatBank/status/2137081784768901266",
+              "https://www.ndtvprofit.com/business/saraswat-bank-temporarily-suspends-digital-services-following-cyber-incident-12518042",
+              "https://www.hindustantimes.com/cities/mumbai-news/saraswat-bank-shuts-digital-channels-after-suspected-breach-101798398436943.html"
+            ],
+            "checked_at": "2026-12-29T09:57:39.858Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector"
+          ],
+          "delay_reason": "Identified in this pass's sector discovery; the 27 December disclosure was not present in the verified archive."
+        }
+      ]
+    },
+    {
+      "id": "news-live-sumitomo-life-vitality-coin-2026-12-25",
+      "type": "news",
+      "title": "Sumitomo Life confirms 29,000 customers affected by Vitality Coin website breach",
+      "product": "Sumitomo Life Vitality Coin rewards website",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T09:57:39.858Z",
+      "updated_at": "2026-12-29T09:57:39.858Z",
+      "display_identity": {
+        "product": "Sumitomo Life Vitality Coin rewards website",
+        "affected_organizations": [
+          {
+            "name": "Sumitomo Life Insurance Company",
+            "domain": "sumitomolife.co.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-sumitomo-life-vitality-coin-2026-12-25",
+          "type": "Cyber News – Data Leak",
+          "title": "Sumitomo Life confirms 29,000 customers affected by Vitality Coin website breach",
+          "product": "Sumitomo Life Vitality Coin rewards website",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T09:57:39.858Z",
+          "source_date": "2026-12-25",
+          "sources": [
+            "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html",
+            "https://www.sumitomolife.co.jp/news/news_file/file/261225.pdf"
+          ],
+          "summary": "Japan's Sumitomo Life disclosed unauthorized access to the login function of its contractor-operated Vitality Coin website on 20 December. Approximately 29,000 customers' membership numbers, coin balances and redemption histories were disclosed; about 9,000 of those customers experienced unauthorized redemptions for electronic-money gifts. The insurer says all affected coin balances have been restored. It says the site did not store names, addresses, telephone numbers or credit-card information. The rewards website was suspended and is being remediated; other Vitality services and insurance contracts were unaffected. This is distinct from the November standalone Vitality service supplier breach.",
+          "recommended_action": "Members should monitor redemption history, follow official restoration notices and be alert to impersonation or scam messages. Service operators should review supplier authentication controls and redemption authorization, and investigate abnormal activity.",
+          "relevant_audience": "Insurance, loyalty programme operators, third-party service and security teams; affected members",
+          "display_identity": {
+            "product": "Sumitomo Life Vitality Coin rewards website",
+            "affected_organizations": [
+              {
+                "name": "Sumitomo Life Insurance Company",
+                "domain": "sumitomolife.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Contractor-operated Vitality Coin dedicated rewards website"
+          ],
+          "timeline": [
+            "20 December: unauthorized access identified; rewards site suspended.",
+            "25 December: insurer disclosed customer impact and balance restoration.",
+            "Report recorded: 2026-12-29T09:57:39.858Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal publication: 2026-12-25\nLocated during this pass's discovery of a previously missed 25 December primary disclosure.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Leak\n\n*Product:* Sumitomo Life Vitality Coin rewards website\n*Affected organization:* Sumitomo Life Insurance Company\n*Severity:* Not rated\n*Affected technologies:* Contractor-operated Vitality Coin dedicated rewards website\n\n📅 *Timeline*\n20 December: unauthorized access identified; rewards site suspended.\n25 December: insurer disclosed customer impact and balance restoration.\nReport recorded: 2026-12-29T09:57:39.858Z\n\n🎯 *Relevant audience:* Insurance, loyalty programme operators, third-party service and security teams; affected members\n\n📝 *Summary*\nJapan's Sumitomo Life disclosed unauthorized access to the login function of its contractor-operated Vitality Coin website on 20 December. Approximately 29,000 customers' membership numbers, coin balances and redemption histories were disclosed; about 9,000 of those customers experienced unauthorized redemptions for electronic-money gifts. The insurer says all affected coin balances have been restored. It says the site did not store names, addresses, telephone numbers or credit-card information. The rewards website was suspended and is being remediated; other Vitality services and insurance contracts were unaffected. This is distinct from the November standalone Vitality service supplier breach.\n\n✅ *Required action*\nMembers should monitor redemption history, follow official restoration notices and be alert to impersonation or scam messages. Service operators should review supplier authentication controls and redemption authorization, and investigate abnormal activity.\n\n🔗 *Sources*\nhttps://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html\nhttps://www.sumitomolife.co.jp/news/news_file/file/261225.pdf",
+            "website": "Title: Sumitomo Life confirms 29,000 customers affected by Vitality Coin website breach\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nDelayed alert: Original publication 2026-12-25. Located during this pass's discovery of a previously missed 25 December primary disclosure.\n\nOverview: Japan's Sumitomo Life disclosed unauthorized access to the login function of its contractor-operated Vitality Coin website on 20 December. Approximately 29,000 customers' membership numbers, coin balances and redemption histories were disclosed; about 9,000 of those customers experienced unauthorized redemptions for electronic-money gifts. The insurer says all affected coin balances have been restored. It says the site did not store names, addresses, telephone numbers or credit-card information. The rewards website was suspended and is being remediated; other Vitality services and insurance contracts were unaffected. This is distinct from the November standalone Vitality service supplier breach.\n\nAffected Technologies: Contractor-operated Vitality Coin dedicated rewards website\n\nTimeline:\n20 December: unauthorized access identified; rewards site suspended.\n25 December: insurer disclosed customer impact and balance restoration.\nReport recorded: 2026-12-29T09:57:39.858Z\n\nMitigation and Immediate Actions:\n1. Members should monitor redemption history, follow official restoration notices and be alert to impersonation or scam messages. Service operators should review supplier authentication controls and redemption authorization, and investigate abnormal activity.\n\nReferences:\nhttps://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html\nhttps://www.sumitomolife.co.jp/news/news_file/file/261225.pdf"
+          },
+          "translations": {
+            "ar": {
+              "title": "Sumitomo Life تؤكد تأثر نحو 29 ألف عميل باختراق موقع Vitality Coin",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Sumitomo Life Vitality Coin rewards website",
+              "summary": "أفصحت شركة التأمين اليابانية Sumitomo Life عن وصول غير مصرح به إلى وظيفة تسجيل الدخول في موقع Vitality Coin الذي يديره متعاقد في 20 ديسمبر. تسربت أرقام العضوية وأرصدة النقاط وسجلات الاستبدال لنحو 29 ألف عميل، ومنهم نحو 9 آلاف تعرضوا لاستبدال غير مصرح به للنقاط بقسائم إلكترونية. وأفادت الشركة بإعادة جميع الأرصدة المتأثرة إلى وضعها السابق، وأن الموقع لم يحتفظ بالأسماء أو العناوين أو أرقام الهواتف أو بيانات البطاقات الائتمانية. أوقف موقع المكافآت وتجرى معالجته، ولم تتأثر خدمات Vitality الأخرى أو عقود التأمين. يختلف الحادث عن اختراق مورد خدمات Vitality المستقلة الذي أُعلن في نوفمبر.",
+              "recommended_action": "على الأعضاء مراجعة سجلات الاستبدال ومتابعة الإشعارات الرسمية بشأن استعادة الخدمة والحذر من رسائل انتحال الهوية والاحتيال. وعلى مشغلي الخدمات مراجعة ضوابط مصادقة الموردين وصلاحيات الاستبدال والتحقق من الأنشطة غير الاعتيادية.",
+              "relevant_audience": "شركات التأمين ومشغلو برامج المكافآت وفرق الموردين والأمن السيبراني والأعضاء المتأثرون",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ النشر الأصلي: 2026-12-25\nتم اكتشاف الإفصاح الرسمي المؤرخ في 25 ديسمبر خلال البحث في هذه الدورة بعد أن لم يُرصد سابقاً.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Sumitomo Life Vitality Coin rewards website\n*الجهة المتأثرة:* Sumitomo Life Insurance Company\n*الخطورة:* غير مصنفة\n*التقنيات المتأثرة:* موقع مكافآت Vitality Coin الذي يديره متعاقد\n\n📅 *التسلسل الزمني*\n20 ديسمبر: اكتشاف الوصول غير المصرح به وإيقاف موقع المكافآت.\n25 ديسمبر: إفصاح الشركة عن نطاق التأثر وإعادة الأرصدة.\nتوثيق التقرير: 2026-12-29T09:57:39.858Z\n\n🎯 *الجمهور المعني:* شركات التأمين ومشغلو برامج المكافآت وفرق الموردين والأمن السيبراني والأعضاء المتأثرون\n\n📝 *الملخص*\nأفصحت شركة التأمين اليابانية Sumitomo Life عن وصول غير مصرح به إلى وظيفة تسجيل الدخول في موقع Vitality Coin الذي يديره متعاقد في 20 ديسمبر. تسربت أرقام العضوية وأرصدة النقاط وسجلات الاستبدال لنحو 29 ألف عميل، ومنهم نحو 9 آلاف تعرضوا لاستبدال غير مصرح به للنقاط بقسائم إلكترونية. وأفادت الشركة بإعادة جميع الأرصدة المتأثرة إلى وضعها السابق، وأن الموقع لم يحتفظ بالأسماء أو العناوين أو أرقام الهواتف أو بيانات البطاقات الائتمانية. أوقف موقع المكافآت وتجرى معالجته، ولم تتأثر خدمات Vitality الأخرى أو عقود التأمين. يختلف الحادث عن اختراق مورد خدمات Vitality المستقلة الذي أُعلن في نوفمبر.\n\n✅ *الإجراء المطلوب*\nعلى الأعضاء مراجعة سجلات الاستبدال ومتابعة الإشعارات الرسمية بشأن استعادة الخدمة والحذر من رسائل انتحال الهوية والاحتيال. وعلى مشغلي الخدمات مراجعة ضوابط مصادقة الموردين وصلاحيات الاستبدال والتحقق من الأنشطة غير الاعتيادية.\n\n🔗 *المصادر*\nhttps://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html\nhttps://www.sumitomolife.co.jp/news/news_file/file/261225.pdf",
+                "website": "العنوان: Sumitomo Life تؤكد تأثر نحو 29 ألف عميل باختراق موقع Vitality Coin\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nتنبيه متأخر: تاريخ النشر الأصلي 2026-12-25. تم اكتشاف الإفصاح الرسمي المؤرخ في 25 ديسمبر خلال البحث في هذه الدورة بعد أن لم يُرصد سابقاً.\n\nنظرة عامة: أفصحت شركة التأمين اليابانية Sumitomo Life عن وصول غير مصرح به إلى وظيفة تسجيل الدخول في موقع Vitality Coin الذي يديره متعاقد في 20 ديسمبر. تسربت أرقام العضوية وأرصدة النقاط وسجلات الاستبدال لنحو 29 ألف عميل، ومنهم نحو 9 آلاف تعرضوا لاستبدال غير مصرح به للنقاط بقسائم إلكترونية. وأفادت الشركة بإعادة جميع الأرصدة المتأثرة إلى وضعها السابق، وأن الموقع لم يحتفظ بالأسماء أو العناوين أو أرقام الهواتف أو بيانات البطاقات الائتمانية. أوقف موقع المكافآت وتجرى معالجته، ولم تتأثر خدمات Vitality الأخرى أو عقود التأمين. يختلف الحادث عن اختراق مورد خدمات Vitality المستقلة الذي أُعلن في نوفمبر.\n\nالتقنيات المتأثرة: موقع مكافآت Vitality Coin الذي يديره متعاقد\n\nالتسلسل الزمني:\n20 ديسمبر: اكتشاف الوصول غير المصرح به وإيقاف موقع المكافآت.\n25 ديسمبر: إفصاح الشركة عن نطاق التأثر وإعادة الأرصدة.\nتوثيق التقرير: 2026-12-29T09:57:39.858Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على الأعضاء مراجعة سجلات الاستبدال ومتابعة الإشعارات الرسمية بشأن استعادة الخدمة والحذر من رسائل انتحال الهوية والاحتيال. وعلى مشغلي الخدمات مراجعة ضوابط مصادقة الموردين وصلاحيات الاستبدال والتحقق من الأنشطة غير الاعتيادية.\n\nالمراجع:\nhttps://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html\nhttps://www.sumitomolife.co.jp/news/news_file/file/261225.pdf"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html",
+              "https://www.sumitomolife.co.jp/news/news_file/file/261225.pdf"
+            ],
+            "checked_at": "2026-12-29T09:57:39.858Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector"
+          ],
+          "delay_reason": "Located during this pass's discovery of a previously missed 25 December primary disclosure."
+        }
+      ]
+    },
     {
       "id": "cve-2026-81735",
       "type": "vulnerability",
@@ -130662,7 +130932,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-29T08:57:40.336Z"
+    "last_verified_event_at": "2026-12-29T09:57:39.858Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
