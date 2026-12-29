@@ -205,8 +205,8 @@
             "vendor": "Citrix",
             "product": "Citrix Endpoint Management – XenMobile Server",
             "exploitability_status": "confirmed_exploitation",
-            "typical_exposure": "unknown",
-            "exposure_detail": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
@@ -220,10 +220,13 @@
             },
             "typical_exposure_evidence": {
               "sources": [
+                "https://docs.citrix.com/en-us/xenmobile/server/architecture.html",
+                "https://docs.citrix.com/us/en/xenmobile/server/advanced-concepts/deployment/integrating-netscaler-gateway-and-netscaler.html",
                 "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
               ],
-              "notes": "Typical public exposure for this exact affected deployment not established.",
-              "reviewed_at": "2026-12-29T04:56:26.194Z"
+              "notes": "Citrix's reference architecture places XenMobile Server in the DMZ with optional ADC or Gateway in front for external device communication. Its advisory identifies NetScaler WAF as a mitigation for this flaw. Internet input can reach the affected server in those deployments; reachability of the vulnerable Axis component and management console depends on deployment and Gateway/WAF policy. An internal deployment is also supported. Actual exposure is not established.",
+              "notes_ar": "تضع بنية Citrix المرجعية خادم XenMobile في المنطقة المعزولة مع إمكانية وضع ADC أو Gateway أمامه لاتصالات الأجهزة الخارجية. ويذكر التنبيه جدار NetScaler WAF كإجراء تخفيف. يمكن أن يصل الإدخال من الإنترنت إلى الخادم في هذه البيئات، لكن إمكانية الوصول للمكوّن المتأثر أو واجهة الإدارة تعتمد على طريقة النشر والسياسات، كما يمكن نشر الخادم داخلياً. لا يثبت ذلك انكشاف أي خادم بعينه.",
+              "reviewed_at": "2026-12-29T06:57:58.870Z"
             },
             "components": [
               {
@@ -235,13 +238,40 @@
                   "10.16 Rolling Patch 10 Hotfix and later"
                 ],
                 "source": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html",
-                "typical_exposure": "unknown",
-                "exposure_detail": "unknown",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
                 "public_exploit_status": "unknown",
-                "exploitability_status": "confirmed_exploitation"
+                "exploitability_status": "confirmed_exploitation",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://docs.citrix.com/en-us/xenmobile/server/architecture.html",
+                    "https://docs.citrix.com/us/en/xenmobile/server/advanced-concepts/deployment/integrating-netscaler-gateway-and-netscaler.html",
+                    "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+                  ],
+                  "notes": "Citrix's reference architecture places XenMobile Server in the DMZ with optional ADC or Gateway in front for external device communication. Its advisory identifies NetScaler WAF as a mitigation for this flaw. Internet input can reach the affected server in those deployments; reachability of the vulnerable Axis component and management console depends on deployment and Gateway/WAF policy. An internal deployment is also supported. Actual exposure is not established.",
+                  "notes_ar": "تضع بنية Citrix المرجعية خادم XenMobile في المنطقة المعزولة مع إمكانية وضع ADC أو Gateway أمامه لاتصالات الأجهزة الخارجية. ويذكر التنبيه جدار NetScaler WAF كإجراء تخفيف. يمكن أن يصل الإدخال من الإنترنت إلى الخادم في هذه البيئات، لكن إمكانية الوصول للمكوّن المتأثر أو واجهة الإدارة تعتمد على طريقة النشر والسياسات، كما يمكن نشر الخادم داخلياً. لا يثبت ذلك انكشاف أي خادم بعينه.",
+                  "reviewed_at": "2026-12-29T06:57:58.870Z"
+                }
               }
             ]
-          }
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-90436",
+              "status": "listed",
+              "date_added": "2026-11-18",
+              "original_due_date": "2026-11-21",
+              "current_due_date": "2026-11-21",
+              "due_date": "2026-11-21",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/766c4162ce610fb5334801a151d839438febeb5c/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-29T06:57:58.870Z"
+            }
+          ]
         }
       ]
     },
