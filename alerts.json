@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-29T14:57:09.065Z",
+    "last_included_at": "2026-12-29T15:57:18.069Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,102 @@
     }
   },
   "counts": {
-    "records": 2261,
+    "records": 2262,
     "vulnerability": 568,
-    "news": 1693,
-    "updates": 2281
+    "news": 1694,
+    "updates": 2283
   },
   "items": [
+    {
+      "id": "news-live-google-gemini-model-code-theft-2026-12-29",
+      "type": "news",
+      "title": "Google confirms theft of code from Gemini 4 Hydrogen and Carbon in testing-environment breach",
+      "product": "Gemini 4 Hydrogen and Gemini 4 Carbon",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T15:57:18.069Z",
+      "updated_at": "2026-12-29T15:57:18.069Z",
+      "display_identity": {
+        "product": "Gemini 4 Hydrogen and Gemini 4 Carbon",
+        "affected_organizations": [
+          {
+            "name": "Google",
+            "domain": "google.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-google-gemini-model-code-theft-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "Google confirms theft of code from Gemini 4 Hydrogen and Carbon in testing-environment breach",
+          "product": "Gemini 4 Hydrogen and Gemini 4 Carbon",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T15:57:18.069Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm",
+            "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+          ],
+          "summary": "Google confirmed on 29 December that an intrusion on 24–25 December affected a separate cloud testing environment. An attacker exploited a vulnerability involving an employee credential and copied code associated with versions of the Gemini 4 Hydrogen and Gemini 4 Carbon models. Google blocked access and reports no evidence of model tampering, insider involvement, access to customer, user or training data, or compromise of other models, including unreleased ones. Products continue operating normally. The disclosed scope does not establish theft of model weights, full model copies or AI-assisted exploitation. Google is investigating with law enforcement and reports broader attempts to obtain AI model code across the industry.",
+          "recommended_action": "Follow Google's official updates. AI service operators should review isolation of model testing environments, privileged credential protection, monitoring and data access controls; no customer credential reset was requested in the disclosure.",
+          "relevant_audience": "AI model providers, cloud security teams, Gemini users and security leaders",
+          "display_identity": {
+            "product": "Gemini 4 Hydrogen and Gemini 4 Carbon",
+            "affected_organizations": [
+              {
+                "name": "Google",
+                "domain": "google.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Gemini 4 Hydrogen and Gemini 4 Carbon"
+          ],
+          "timeline": [
+            "24–25 December: testing environment intrusion.",
+            "29 December: Google confirms code copying and mitigation.",
+            "Report recorded: 2026-12-29T15:57:18.069Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Gemini 4 Hydrogen and Gemini 4 Carbon\n*Affected organization:* Google\n*Severity:* Not rated\n\n📅 *Timeline*\n24–25 December: testing environment intrusion.\n29 December: Google confirms code copying and mitigation.\nReport recorded: 2026-12-29T15:57:18.069Z\n\n🎯 *Relevant audience:* AI model providers, cloud security teams, Gemini users and security leaders\n\n📝 *Summary*\nGoogle confirmed on 29 December that an intrusion on 24–25 December affected a separate cloud testing environment. An attacker exploited a vulnerability involving an employee credential and copied code associated with versions of the Gemini 4 Hydrogen and Gemini 4 Carbon models. Google blocked access and reports no evidence of model tampering, insider involvement, access to customer, user or training data, or compromise of other models, including unreleased ones. Products continue operating normally. The disclosed scope does not establish theft of model weights, full model copies or AI-assisted exploitation. Google is investigating with law enforcement and reports broader attempts to obtain AI model code across the industry.\n\n✅ *Required action*\nFollow Google's official updates. AI service operators should review isolation of model testing environments, privileged credential protection, monitoring and data access controls; no customer credential reset was requested in the disclosure.\n\n🔗 *Sources*\nhttps://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nhttps://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm\nhttps://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+            "website": "Title: Google confirms theft of code from Gemini 4 Hydrogen and Carbon in testing-environment breach\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Google confirmed on 29 December that an intrusion on 24–25 December affected a separate cloud testing environment. An attacker exploited a vulnerability involving an employee credential and copied code associated with versions of the Gemini 4 Hydrogen and Gemini 4 Carbon models. Google blocked access and reports no evidence of model tampering, insider involvement, access to customer, user or training data, or compromise of other models, including unreleased ones. Products continue operating normally. The disclosed scope does not establish theft of model weights, full model copies or AI-assisted exploitation. Google is investigating with law enforcement and reports broader attempts to obtain AI model code across the industry.\n\nAffected Technologies: Gemini 4 Hydrogen and Gemini 4 Carbon\n\nImpacted Sectors: ICT Sector\n\nTimeline:\n24–25 December: testing environment intrusion.\n29 December: Google confirms code copying and mitigation.\nReport recorded: 2026-12-29T15:57:18.069Z\n\nMitigation and Immediate Actions:\nFollow Google's official updates. AI service operators should review isolation of model testing environments, privileged credential protection, monitoring and data access controls; no customer credential reset was requested in the disclosure.\n\nReferences:\nhttps://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nhttps://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm\nhttps://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Google تؤكد سرقة شيفرات من نموذجي Gemini 4 Hydrogen وCarbon إثر اختراق بيئة اختبار",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "Gemini 4 Hydrogen and Gemini 4 Carbon",
+              "summary": "أكدت Google في 29 ديسمبر وقوع اختراق خلال 24–25 ديسمبر طال بيئة اختبار سحابية مستقلة. استغل المهاجم ثغرة مرتبطة ببيانات اعتماد موظف ونسخ شيفرات مرتبطة بإصدارات نموذجي Gemini 4 Hydrogen وGemini 4 Carbon. أوقفت الشركة الوصول وأفادت بعدم وجود مؤشرات على العبث بالنماذج أو تورط داخلي أو الوصول إلى بيانات العملاء والمستخدمين والتدريب، أو اختراق نماذج أخرى بما فيها غير المطروحة. وتستمر المنتجات في العمل بصورة طبيعية. ولا يثبت النطاق المعلن سرقة أوزان النماذج أو نسخها بالكامل أو استخدام الذكاء الاصطناعي في الاختراق. وتواصل الشركة التحقيق بالتعاون مع جهات إنفاذ القانون، وتشير إلى محاولات أوسع للحصول على شيفرات نماذج الذكاء الاصطناعي في القطاع.",
+              "recommended_action": "متابعة تحديثات Google الرسمية. وعلى مشغلي خدمات الذكاء الاصطناعي مراجعة عزل بيئات الاختبار وحماية بيانات الاعتماد ذات الصلاحيات والرصد وضوابط الوصول إلى البيانات؛ لم يتضمن الإعلان طلباً بتغيير بيانات اعتماد العملاء.",
+              "relevant_audience": "مزودو نماذج الذكاء الاصطناعي وفرق أمن السحابة ومستخدمو Gemini ومسؤولو الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* Gemini 4 Hydrogen and Gemini 4 Carbon\n*الجهة:* Google\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24–25 ديسمبر: اختراق بيئة الاختبار.\n29 ديسمبر: تأكيد نسخ الشيفرات والاحتواء.\nتوثيق التقرير: 2026-12-29T15:57:18.069Z\n\n🎯 *الفئة المعنية:* مزودو نماذج الذكاء الاصطناعي وفرق أمن السحابة ومستخدمو Gemini ومسؤولو الأمن\n\n📝 *الملخص*\nأكدت Google في 29 ديسمبر وقوع اختراق خلال 24–25 ديسمبر طال بيئة اختبار سحابية مستقلة. استغل المهاجم ثغرة مرتبطة ببيانات اعتماد موظف ونسخ شيفرات مرتبطة بإصدارات نموذجي Gemini 4 Hydrogen وGemini 4 Carbon. أوقفت الشركة الوصول وأفادت بعدم وجود مؤشرات على العبث بالنماذج أو تورط داخلي أو الوصول إلى بيانات العملاء والمستخدمين والتدريب، أو اختراق نماذج أخرى بما فيها غير المطروحة. وتستمر المنتجات في العمل بصورة طبيعية. ولا يثبت النطاق المعلن سرقة أوزان النماذج أو نسخها بالكامل أو استخدام الذكاء الاصطناعي في الاختراق. وتواصل الشركة التحقيق بالتعاون مع جهات إنفاذ القانون، وتشير إلى محاولات أوسع للحصول على شيفرات نماذج الذكاء الاصطناعي في القطاع.\n\n✅ *الإجراء المطلوب*\nمتابعة تحديثات Google الرسمية. وعلى مشغلي خدمات الذكاء الاصطناعي مراجعة عزل بيئات الاختبار وحماية بيانات الاعتماد ذات الصلاحيات والرصد وضوابط الوصول إلى البيانات؛ لم يتضمن الإعلان طلباً بتغيير بيانات اعتماد العملاء.\n\n🔗 *المصادر*\nhttps://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nhttps://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm\nhttps://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+                "website": "العنوان: Google تؤكد سرقة شيفرات من نموذجي Gemini 4 Hydrogen وCarbon إثر اختراق بيئة اختبار\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت Google في 29 ديسمبر وقوع اختراق خلال 24–25 ديسمبر طال بيئة اختبار سحابية مستقلة. استغل المهاجم ثغرة مرتبطة ببيانات اعتماد موظف ونسخ شيفرات مرتبطة بإصدارات نموذجي Gemini 4 Hydrogen وGemini 4 Carbon. أوقفت الشركة الوصول وأفادت بعدم وجود مؤشرات على العبث بالنماذج أو تورط داخلي أو الوصول إلى بيانات العملاء والمستخدمين والتدريب، أو اختراق نماذج أخرى بما فيها غير المطروحة. وتستمر المنتجات في العمل بصورة طبيعية. ولا يثبت النطاق المعلن سرقة أوزان النماذج أو نسخها بالكامل أو استخدام الذكاء الاصطناعي في الاختراق. وتواصل الشركة التحقيق بالتعاون مع جهات إنفاذ القانون، وتشير إلى محاولات أوسع للحصول على شيفرات نماذج الذكاء الاصطناعي في القطاع.\n\nالتقنيات المتأثرة: Gemini 4 Hydrogen and Gemini 4 Carbon\n\nالتسلسل الزمني:\n24–25 ديسمبر: اختراق بيئة الاختبار.\n29 ديسمبر: تأكيد نسخ الشيفرات والاحتواء.\nتوثيق التقرير: 2026-12-29T15:57:18.069Z\n\nإجراءات التخفيف والإجراءات الفورية:\nمتابعة تحديثات Google الرسمية. وعلى مشغلي خدمات الذكاء الاصطناعي مراجعة عزل بيئات الاختبار وحماية بيانات الاعتماد ذات الصلاحيات والرصد وضوابط الوصول إلى البيانات؛ لم يتضمن الإعلان طلباً بتغيير بيانات اعتماد العملاء.\n\nالمراجع:\nhttps://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nhttps://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm\nhttps://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm",
+              "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+            ],
+            "checked_at": "2026-12-29T15:57:18.069Z",
+            "reason": "Google reports broader attempts targeting leading AI companies; this specific intrusion's attribution and relation to other cases are unconfirmed."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-taiwan-mydata-household-data-2026-12-29",
       "type": "news",
@@ -119846,12 +119936,12 @@
     {
       "id": "news-live-basware-ramirent-invoice-platform-2026-12-22",
       "type": "news",
-      "title": "Europabank reports potential exposure of about 20,000 customers via Basware",
+      "title": "Basware breach: Islington Council, Peab and Huhtamaki confirm additional affected invoice and supplier records",
       "product": "Basware invoice processing platform",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-24T18:58:40.053Z",
-      "updated_at": "2026-12-28T20:03:00.779Z",
+      "updated_at": "2026-12-29T15:57:18.069Z",
       "display_identity": {
         "product": "Basware invoice processing platform",
         "company": {
@@ -119878,6 +119968,18 @@
           {
             "name": "Europabank",
             "domain": "europabank.be"
+          },
+          {
+            "name": "Islington Council",
+            "domain": "islington.gov.uk"
+          },
+          {
+            "name": "Peab",
+            "domain": "peab.com"
+          },
+          {
+            "name": "Huhtamaki",
+            "domain": "huhtamaki.com"
           }
         ]
       },
@@ -120208,6 +120310,91 @@
           "website_severity": "Pending assessment",
           "impacted_sectors": [
             "Financial Sector"
+          ]
+        },
+        {
+          "id": "evt-live-basware-islington-peab-huhtamaki-scope-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "Basware breach: Islington Council, Peab and Huhtamaki confirm additional affected invoice and supplier records",
+          "product": "Basware invoice processing platform",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T15:57:18.069Z",
+          "source_date": "2026-12-25",
+          "sources": [
+            "https://www.islington.gov.uk/about-the-council/cyber-security/information-for-suppliers-on-data-security-incident",
+            "https://www.peab.com/news/security-incident-at-peabs-service-provider-basware/",
+            "https://www.huhtamaki.com/en/highlights/recent/cybersecurity-incident-at-service-provider-basware-related-supplier-payments-temporarily-paused/"
+          ],
+          "summary": "Additional official customer notices establish new affected organizations in the existing Basware invoice-service breach. Islington Council says historical supplier and invoice records were taken from Basware, potentially affecting suppliers before July 2026; the council reported to the UK ICO. Peab's 25 December notice confirms supplier and invoice information exposure and says normal operations resumed with enhanced controls. Huhtamaki confirms its supplier banking/contact details, invoice and purchase-order information and platform user-account details were exposed; it temporarily paused payments through Basware pending safeguards. These are separate consequences of the supplier incident, not evidence that each customer's own infrastructure was compromised. Individual record counts and misuse are not established.",
+          "recommended_action": "Affected suppliers and finance teams should independently verify any payment-instruction or bank-account changes using existing trusted contacts, monitor suspicious requests and follow the organizations' official notices.",
+          "relevant_audience": "Suppliers, finance departments, procurement teams and security teams using Basware",
+          "display_identity": {
+            "product": "Basware invoice processing platform",
+            "company": {
+              "name": "Basware",
+              "domain": "basware.com"
+            },
+            "affected_organizations": [
+              {
+                "name": "Islington Council",
+                "domain": "islington.gov.uk"
+              },
+              {
+                "name": "Peab",
+                "domain": "peab.com"
+              },
+              {
+                "name": "Huhtamaki",
+                "domain": "huhtamaki.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Basware invoice processing platform"
+          ],
+          "timeline": [
+            "21 December: Basware notified customers.",
+            "25 December: Peab published confirmation of affected records.",
+            "29 December: additional customer notices verified; Islington and Huhtamaki notices do not state publication dates.",
+            "Delayed discovery: Peab confirmation predates this review by more than 24 hours.",
+            "Report recorded: 2026-12-29T15:57:18.069Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Basware invoice processing platform\n*Affected organization:* Islington Council, Peab, Huhtamaki\n*Severity:* Not rated\n\n📅 *Timeline*\n21 December: Basware notified customers.\n25 December: Peab published confirmation of affected records.\n29 December: additional customer notices verified; Islington and Huhtamaki notices do not state publication dates.\nDelayed discovery: Peab confirmation predates this review by more than 24 hours.\nReport recorded: 2026-12-29T15:57:18.069Z\n\n🎯 *Relevant audience:* Suppliers, finance departments, procurement teams and security teams using Basware\n\n📝 *Summary*\nAdditional official customer notices establish new affected organizations in the existing Basware invoice-service breach. Islington Council says historical supplier and invoice records were taken from Basware, potentially affecting suppliers before July 2026; the council reported to the UK ICO. Peab's 25 December notice confirms supplier and invoice information exposure and says normal operations resumed with enhanced controls. Huhtamaki confirms its supplier banking/contact details, invoice and purchase-order information and platform user-account details were exposed; it temporarily paused payments through Basware pending safeguards. These are separate consequences of the supplier incident, not evidence that each customer's own infrastructure was compromised. Individual record counts and misuse are not established.\n\n✅ *Required action*\nAffected suppliers and finance teams should independently verify any payment-instruction or bank-account changes using existing trusted contacts, monitor suspicious requests and follow the organizations' official notices.\n\n🔗 *Sources*\nhttps://www.islington.gov.uk/about-the-council/cyber-security/information-for-suppliers-on-data-security-incident\nhttps://www.peab.com/news/security-incident-at-peabs-service-provider-basware/\nhttps://www.huhtamaki.com/en/highlights/recent/cybersecurity-incident-at-service-provider-basware-related-supplier-payments-temporarily-paused/",
+            "website": "Title: Basware breach: Islington Council, Peab and Huhtamaki confirm additional affected invoice and supplier records\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Additional official customer notices establish new affected organizations in the existing Basware invoice-service breach. Islington Council says historical supplier and invoice records were taken from Basware, potentially affecting suppliers before July 2026; the council reported to the UK ICO. Peab's 25 December notice confirms supplier and invoice information exposure and says normal operations resumed with enhanced controls. Huhtamaki confirms its supplier banking/contact details, invoice and purchase-order information and platform user-account details were exposed; it temporarily paused payments through Basware pending safeguards. These are separate consequences of the supplier incident, not evidence that each customer's own infrastructure was compromised. Individual record counts and misuse are not established.\n\nAffected Technologies: Basware invoice processing platform\n\nImpacted Sectors: Government Sector, Commercial and Tourism Sector, Energy and Critical Manufacturing Sector\n\nTimeline:\n21 December: Basware notified customers.\n25 December: Peab published confirmation of affected records.\n29 December: additional customer notices verified; Islington and Huhtamaki notices do not state publication dates.\nDelayed discovery: Peab confirmation predates this review by more than 24 hours.\nReport recorded: 2026-12-29T15:57:18.069Z\n\nMitigation and Immediate Actions:\nAffected suppliers and finance teams should independently verify any payment-instruction or bank-account changes using existing trusted contacts, monitor suspicious requests and follow the organizations' official notices.\n\nReferences:\nhttps://www.islington.gov.uk/about-the-council/cyber-security/information-for-suppliers-on-data-security-incident\nhttps://www.peab.com/news/security-incident-at-peabs-service-provider-basware/\nhttps://www.huhtamaki.com/en/highlights/recent/cybersecurity-incident-at-service-provider-basware-related-supplier-payments-temporarily-paused/"
+          },
+          "translations": {
+            "ar": {
+              "title": "اختراق Basware: مجلس Islington وشركتا Peab وHuhtamaki تؤكد تأثر بيانات إضافية للفواتير والموردين",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "Basware invoice processing platform",
+              "summary": "تؤكد إعلانات رسمية إضافية من عملاء Basware تأثر جهات أخرى ضمن حادث اختراق خدمة الفواتير القائم. وأفاد مجلس Islington بأن سجلات تاريخية للموردين والفواتير أُخذت من أنظمة Basware، وقد يتأثر الموردون قبل يوليو 2026، وأبلغ المجلس هيئة حماية البيانات البريطانية. وأكد إعلان Peab في 25 ديسمبر تأثر معلومات الموردين والفواتير واستئناف العمليات المعتادة بضوابط إضافية. وأكدت Huhtamaki تعرض معلومات الاتصال والحسابات المصرفية للموردين وبيانات الفواتير وأوامر الشراء وحسابات مستخدمي المنصة، وأوقفت مؤقتاً المدفوعات عبر Basware لحين التحقق من الضوابط. هذه آثار مختلفة لحادث المورد نفسه ولا تثبت اختراق الأنظمة الداخلية لكل جهة. ولم يتحدد عدد السجلات الفردية أو إساءة استخدام البيانات.",
+              "recommended_action": "على الموردين وفرق المالية المتأثرة التحقق بشكل مستقل من أي تغيير في تعليمات الدفع أو الحسابات المصرفية عبر قنوات الاتصال الموثوقة القائمة، ورصد الطلبات المشبوهة ومتابعة الإعلانات الرسمية للجهات.",
+              "relevant_audience": "الموردون والإدارات المالية وفرق المشتريات والأمن لدى مستخدمي Basware",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* Basware invoice processing platform\n*الجهة:* Islington Council, Peab, Huhtamaki\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n21 ديسمبر: إخطار Basware للعملاء.\n25 ديسمبر: نشر Peab تأكيد تأثر السجلات.\n29 ديسمبر: التحقق من إعلانات عملاء إضافية؛ لم يحدد إعلانا Islington وHuhtamaki تاريخ النشر.\nتأخر الرصد: تأكيد Peab يسبق هذه المراجعة بأكثر من 24 ساعة.\nتوثيق التقرير: 2026-12-29T15:57:18.069Z\n\n🎯 *الفئة المعنية:* الموردون والإدارات المالية وفرق المشتريات والأمن لدى مستخدمي Basware\n\n📝 *الملخص*\nتؤكد إعلانات رسمية إضافية من عملاء Basware تأثر جهات أخرى ضمن حادث اختراق خدمة الفواتير القائم. وأفاد مجلس Islington بأن سجلات تاريخية للموردين والفواتير أُخذت من أنظمة Basware، وقد يتأثر الموردون قبل يوليو 2026، وأبلغ المجلس هيئة حماية البيانات البريطانية. وأكد إعلان Peab في 25 ديسمبر تأثر معلومات الموردين والفواتير واستئناف العمليات المعتادة بضوابط إضافية. وأكدت Huhtamaki تعرض معلومات الاتصال والحسابات المصرفية للموردين وبيانات الفواتير وأوامر الشراء وحسابات مستخدمي المنصة، وأوقفت مؤقتاً المدفوعات عبر Basware لحين التحقق من الضوابط. هذه آثار مختلفة لحادث المورد نفسه ولا تثبت اختراق الأنظمة الداخلية لكل جهة. ولم يتحدد عدد السجلات الفردية أو إساءة استخدام البيانات.\n\n✅ *الإجراء المطلوب*\nعلى الموردين وفرق المالية المتأثرة التحقق بشكل مستقل من أي تغيير في تعليمات الدفع أو الحسابات المصرفية عبر قنوات الاتصال الموثوقة القائمة، ورصد الطلبات المشبوهة ومتابعة الإعلانات الرسمية للجهات.\n\n🔗 *المصادر*\nhttps://www.islington.gov.uk/about-the-council/cyber-security/information-for-suppliers-on-data-security-incident\nhttps://www.peab.com/news/security-incident-at-peabs-service-provider-basware/\nhttps://www.huhtamaki.com/en/highlights/recent/cybersecurity-incident-at-service-provider-basware-related-supplier-payments-temporarily-paused/",
+                "website": "العنوان: اختراق Basware: مجلس Islington وشركتا Peab وHuhtamaki تؤكد تأثر بيانات إضافية للفواتير والموردين\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nنظرة عامة: تؤكد إعلانات رسمية إضافية من عملاء Basware تأثر جهات أخرى ضمن حادث اختراق خدمة الفواتير القائم. وأفاد مجلس Islington بأن سجلات تاريخية للموردين والفواتير أُخذت من أنظمة Basware، وقد يتأثر الموردون قبل يوليو 2026، وأبلغ المجلس هيئة حماية البيانات البريطانية. وأكد إعلان Peab في 25 ديسمبر تأثر معلومات الموردين والفواتير واستئناف العمليات المعتادة بضوابط إضافية. وأكدت Huhtamaki تعرض معلومات الاتصال والحسابات المصرفية للموردين وبيانات الفواتير وأوامر الشراء وحسابات مستخدمي المنصة، وأوقفت مؤقتاً المدفوعات عبر Basware لحين التحقق من الضوابط. هذه آثار مختلفة لحادث المورد نفسه ولا تثبت اختراق الأنظمة الداخلية لكل جهة. ولم يتحدد عدد السجلات الفردية أو إساءة استخدام البيانات.\n\nالتقنيات المتأثرة: Basware invoice processing platform\n\nالتسلسل الزمني:\n21 ديسمبر: إخطار Basware للعملاء.\n25 ديسمبر: نشر Peab تأكيد تأثر السجلات.\n29 ديسمبر: التحقق من إعلانات عملاء إضافية؛ لم يحدد إعلانا Islington وHuhtamaki تاريخ النشر.\nتأخر الرصد: تأكيد Peab يسبق هذه المراجعة بأكثر من 24 ساعة.\nتوثيق التقرير: 2026-12-29T15:57:18.069Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الموردين وفرق المالية المتأثرة التحقق بشكل مستقل من أي تغيير في تعليمات الدفع أو الحسابات المصرفية عبر قنوات الاتصال الموثوقة القائمة، ورصد الطلبات المشبوهة ومتابعة الإعلانات الرسمية للجهات.\n\nالمراجع:\nhttps://www.islington.gov.uk/about-the-council/cyber-security/information-for-suppliers-on-data-security-incident\nhttps://www.peab.com/news/security-incident-at-peabs-service-provider-basware/\nhttps://www.huhtamaki.com/en/highlights/recent/cybersecurity-incident-at-service-provider-basware-related-supplier-payments-temporarily-paused/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.islington.gov.uk/about-the-council/cyber-security/information-for-suppliers-on-data-security-incident",
+              "https://www.peab.com/news/security-incident-at-peabs-service-provider-basware/",
+              "https://www.huhtamaki.com/en/highlights/recent/cybersecurity-incident-at-service-provider-basware-related-supplier-payments-temporarily-paused/"
+            ],
+            "checked_at": "2026-12-29T15:57:18.069Z",
+            "reason": "No evidence that the named customers or sectors were individually targeted; impact established through the supplier incident."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector",
+            "Commercial and Tourism Sector",
+            "Energy and Critical Manufacturing Sector"
           ]
         }
       ]
@@ -132184,7 +132371,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-29T14:57:09.065Z"
+    "last_verified_event_at": "2026-12-29T15:57:18.069Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
