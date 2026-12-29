@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-29T17:56:40.807Z",
+    "last_included_at": "2026-12-29T18:56:39.508Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,612 @@
     }
   },
   "counts": {
-    "records": 2269,
-    "vulnerability": 569,
+    "records": 2272,
+    "vulnerability": 572,
     "news": 1700,
-    "updates": 2290
+    "updates": 2294
   },
   "items": [
+    {
+      "id": "cve-2020-15175",
+      "type": "vulnerability",
+      "title": "CISA KEV adds GLPI vulnerability (CVE-2020-15175)",
+      "product": "GLPI",
+      "cves": [
+        "CVE-2020-15175"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-29T18:56:39.508Z",
+      "updated_at": "2026-12-29T18:56:39.508Z",
+      "display_identity": {
+        "product": "GLPI",
+        "company": {
+          "name": "GLPI Project / Teclib",
+          "domain": "glpi-project.org"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "GLPI Project / Teclib",
+      "exploitability_status": "confirmed_exploitation",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "GLPI Project / Teclib",
+        "product": "GLPI",
+        "exploitability_status": "confirmed_exploitation",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+            "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
+          ],
+          "notes": "Official CISA KEV addition confirms exploitation; exact victim scope and timing are not stated.",
+          "reviewed_at": "2026-12-29T18:56:39.508Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+            "https://www.glpi-project.org/en/glpi-9-5-2/"
+          ],
+          "notes": "Vendor advisory establishes a web application endpoint, but typical internet placement is not established.",
+          "notes_ar": "يثبت تنبيه المطور وجود واجهة لتطبيق ويب، دون إثبات نمط نشرها المعتاد على الإنترنت.",
+          "reviewed_at": "2026-12-29T18:56:39.508Z"
+        },
+        "components": [
+          {
+            "cve": "CVE-2020-15175",
+            "product": "GLPI",
+            "affected_versions": "GLPI releases from 0.70 before 9.5.2, per the vendor advisory and fix.",
+            "fixed_versions": [
+              "9.5.2"
+            ],
+            "source": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+            "typical_exposure": "unknown",
+            "exploitability_status": "confirmed_exploitation",
+            "public_exploit_status": "unknown"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-kev-cve-2020-15175-2026-12-29",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV adds GLPI vulnerability (CVE-2020-15175)",
+          "product": "GLPI",
+          "severity": "High",
+          "cves": [
+            "CVE-2020-15175"
+          ],
+          "reported_at": "2026-12-29T18:56:39.508Z",
+          "source_date": "2026-12-29",
+          "source_published_at": "2026-12-29T17:48:43.0698Z",
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+            "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+            "https://www.glpi-project.org/en/glpi-9-5-2/"
+          ],
+          "summary": "CISA added the historical GLPI vulnerability to KEV on 29 December. The flaw can expose protected files, including logs and session data, to unauthenticated users and may enable administrative session compromise. Vendor released a fix in 2020. Ransomware use and specific victims are not established.",
+          "recommended_action": "Upgrade to a current supported fixed GLPI release (the original fix was 9.5.2). Verify the running version and restrict access to sensitive files. Review historical web and application logs, invalidate potentially exposed sessions and rotate affected credentials as appropriate. Investigate suspicious administrative access.",
+          "relevant_audience": "GLPI application owners and security teams",
+          "display_identity": {
+            "product": "GLPI",
+            "company": {
+              "name": "GLPI Project / Teclib",
+              "domain": "glpi-project.org"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "GLPI releases from 0.70 before 9.5.2, per the vendor advisory and fix."
+          ],
+          "timeline": [
+            "2020-10-07: vendor disclosure.",
+            "29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required."
+          ],
+          "assessment": {
+            "vendor": "GLPI Project / Teclib",
+            "product": "GLPI",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+                "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
+              ],
+              "notes": "Official CISA KEV addition confirms exploitation; exact victim scope and timing are not stated.",
+              "reviewed_at": "2026-12-29T18:56:39.508Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+                "https://www.glpi-project.org/en/glpi-9-5-2/"
+              ],
+              "notes": "Vendor advisory establishes a web application endpoint, but typical internet placement is not established.",
+              "notes_ar": "يثبت تنبيه المطور وجود واجهة لتطبيق ويب، دون إثبات نمط نشرها المعتاد على الإنترنت.",
+              "reviewed_at": "2026-12-29T18:56:39.508Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2020-15175",
+                "product": "GLPI",
+                "affected_versions": "GLPI releases from 0.70 before 9.5.2, per the vendor advisory and fix.",
+                "fixed_versions": [
+                  "9.5.2"
+                ],
+                "source": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+                "typical_exposure": "unknown",
+                "exploitability_status": "confirmed_exploitation",
+                "public_exploit_status": "unknown"
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2020-15175",
+              "status": "listed",
+              "date_added": "2026-12-29",
+              "original_due_date": "2027-01-01",
+              "current_due_date": "2027-01-01",
+              "due_date": "2027-01-01",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-29T18:56:39.508Z"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* GLPI\n*Severity:* High\n*CVE:* CVE-2020-15175\n*Affected versions:* GLPI releases from 0.70 before 9.5.2, per the vendor advisory and fix.\n\n📅 *Timeline*\n2020-10-07: vendor disclosure.\n29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required.\n\n🎯 *Relevant audience:* GLPI application owners and security teams\n\n📝 *Summary*\nCISA added the historical GLPI vulnerability to KEV on 29 December. The flaw can expose protected files, including logs and session data, to unauthenticated users and may enable administrative session compromise. Vendor released a fix in 2020. Ransomware use and specific victims are not established.\n\n✅ *Required action*\nUpgrade to a current supported fixed GLPI release (the original fix was 9.5.2). Verify the running version and restrict access to sensitive files. Review historical web and application logs, invalidate potentially exposed sessions and rotate affected credentials as appropriate. Investigate suspicious administrative access.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp\nhttps://www.glpi-project.org/en/glpi-9-5-2/",
+            "website": "Title: CISA KEV adds GLPI vulnerability (CVE-2020-15175)\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2020-15175\n\nOverview: CISA added the historical GLPI vulnerability to KEV on 29 December. The flaw can expose protected files, including logs and session data, to unauthenticated users and may enable administrative session compromise. Vendor released a fix in 2020. Ransomware use and specific victims are not established.\n\nAffected Technologies: GLPI releases from 0.70 before 9.5.2, per the vendor advisory and fix.\n\nTimeline:\n2020-10-07: vendor disclosure.\n29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required.\n\nMitigation and Immediate Actions:\n1. Upgrade to a current supported fixed GLPI release (the original fix was 9.5.2). Verify the running version and restrict access to sensitive files. Review historical web and application logs, invalidate potentially exposed sessions and rotate affected credentials as appropriate. Investigate suspicious administrative access.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp\nhttps://www.glpi-project.org/en/glpi-9-5-2/"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة GLPI في قائمة CISA KEV (CVE-2020-15175)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "GLPI",
+              "summary": "أدرجت CISA ثغرة GLPI السابقة في KEV بتاريخ 29 ديسمبر. قد تتيح الثغرة لمستخدمين غير مصادق عليهم الوصول إلى ملفات محمية، بما فيها السجلات وبيانات الجلسات، وقد تؤدي إلى اختراق جلسات إدارة النظام. أصدر المطور إصلاحاً في 2020. لم يثبت استخدامها في حملات الفدية أو تحديد ضحايا بعينهم.",
+              "recommended_action": "حدّث إلى إصدار GLPI مدعوم ومصحح حالياً (كان الإصلاح الأصلي في 9.5.2). تحقق من الإصدار العامل وقيّد الوصول إلى الملفات الحساسة. راجع سجلات الويب والتطبيق التاريخية، وأبطل الجلسات المحتمل تعرضها وغيّر بيانات الاعتماد المتأثرة عند الحاجة. حقق في أي وصول إداري مشبوه.",
+              "relevant_audience": "مالكو تطبيقات GLPI وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* GLPI\n*الخطورة:* عالية\n*CVE:* CVE-2020-15175\n*الإصدارات المتأثرة:* إصدارات GLPI من 0.70 وقبل 9.5.2 وفق تنبيه المطور والإصلاح.\n\n📅 *التسلسل الزمني*\n2020-10-07: إعلان المطور.\n29 ديسمبر 2026: الإدراج في CISA KEV؛ مهلة المعالجة 3 أيام تقويمية حتى 1 يناير 2027؛ مطلوب التحقق الجنائي.\n\n🎯 *الجمهور المعني:* مالكو تطبيقات GLPI وفرق الأمن\n\n📝 *الملخص*\nأدرجت CISA ثغرة GLPI السابقة في KEV بتاريخ 29 ديسمبر. قد تتيح الثغرة لمستخدمين غير مصادق عليهم الوصول إلى ملفات محمية، بما فيها السجلات وبيانات الجلسات، وقد تؤدي إلى اختراق جلسات إدارة النظام. أصدر المطور إصلاحاً في 2020. لم يثبت استخدامها في حملات الفدية أو تحديد ضحايا بعينهم.\n\n✅ *الإجراء المطلوب*\nحدّث إلى إصدار GLPI مدعوم ومصحح حالياً (كان الإصلاح الأصلي في 9.5.2). تحقق من الإصدار العامل وقيّد الوصول إلى الملفات الحساسة. راجع سجلات الويب والتطبيق التاريخية، وأبطل الجلسات المحتمل تعرضها وغيّر بيانات الاعتماد المتأثرة عند الحاجة. حقق في أي وصول إداري مشبوه.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp\nhttps://www.glpi-project.org/en/glpi-9-5-2/",
+                "website": "العنوان: إدراج ثغرة GLPI في قائمة CISA KEV (CVE-2020-15175)\nمستوى الخطورة: عالية\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2020-15175\n\nنظرة عامة: أدرجت CISA ثغرة GLPI السابقة في KEV بتاريخ 29 ديسمبر. قد تتيح الثغرة لمستخدمين غير مصادق عليهم الوصول إلى ملفات محمية، بما فيها السجلات وبيانات الجلسات، وقد تؤدي إلى اختراق جلسات إدارة النظام. أصدر المطور إصلاحاً في 2020. لم يثبت استخدامها في حملات الفدية أو تحديد ضحايا بعينهم.\n\nالتقنيات المتأثرة: إصدارات GLPI من 0.70 وقبل 9.5.2 وفق تنبيه المطور والإصلاح.\n\nالتسلسل الزمني:\n2020-10-07: إعلان المطور.\n29 ديسمبر 2026: الإدراج في CISA KEV؛ مهلة المعالجة 3 أيام تقويمية حتى 1 يناير 2027؛ مطلوب التحقق الجنائي.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث إلى إصدار GLPI مدعوم ومصحح حالياً (كان الإصلاح الأصلي في 9.5.2). تحقق من الإصدار العامل وقيّد الوصول إلى الملفات الحساسة. راجع سجلات الويب والتطبيق التاريخية، وأبطل الجلسات المحتمل تعرضها وغيّر بيانات الاعتماد المتأثرة عند الحاجة. حقق في أي وصول إداري مشبوه.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp\nhttps://www.glpi-project.org/en/glpi-9-5-2/"
+              },
+              "evidence": {
+                "exploitability_evidence": "يؤكد الإدراج الرسمي في CISA KEV الاستغلال؛ لم يحدد نطاق الضحايا أو توقيت الاستغلال بدقة.",
+                "typical_exposure_evidence": "يثبت تنبيه المطور وجود واجهة لتطبيق ويب، دون إثبات نمط نشرها المعتاد على الإنترنت."
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+              "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
+            ],
+            "checked_at": "2026-12-29T18:56:39.508Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "website_severity": "High"
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-52728",
+      "type": "vulnerability",
+      "title": "CISA KEV adds GLPI GenericObject plugin vulnerability (CVE-2026-52728)",
+      "product": "GLPI GenericObject plugin",
+      "cves": [
+        "CVE-2026-52728"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-29T18:56:39.508Z",
+      "updated_at": "2026-12-29T18:56:39.508Z",
+      "display_identity": {
+        "product": "GLPI GenericObject plugin",
+        "company": {
+          "name": "pluginsGLPI",
+          "domain": "glpi-project.org"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "pluginsGLPI",
+      "exploitability_status": "confirmed_exploitation",
+      "typical_exposure": "unknown",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "pluginsGLPI",
+        "product": "GLPI GenericObject plugin",
+        "exploitability_status": "confirmed_exploitation",
+        "typical_exposure": "unknown",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+            "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
+          ],
+          "notes": "Official CISA KEV addition confirms exploitation; exact victim scope and timing are not stated.",
+          "reviewed_at": "2026-12-29T18:56:39.508Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+            "https://www.glpi-project.org/"
+          ],
+          "notes": "The advisory establishes network access to a GLPI plugin but not typical public exposure.",
+          "notes_ar": "التنبيه يثبت إمكانية الوصول عبر الشبكة إلى إضافة GLPI، لكنه لا يحدد مدى انتشار التعرض للإنترنت.",
+          "reviewed_at": "2026-12-29T18:56:39.508Z"
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-52728",
+            "product": "GLPI GenericObject plugin",
+            "affected_versions": "GenericObject 2.14.14 for GLPI 10.",
+            "fixed_versions": [
+              "2.14.15"
+            ],
+            "source": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+            "typical_exposure": "unknown",
+            "exploitability_status": "confirmed_exploitation",
+            "public_exploit_status": "unknown"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-kev-cve-2026-52728-2026-12-29",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV adds GLPI GenericObject plugin vulnerability (CVE-2026-52728)",
+          "product": "GLPI GenericObject plugin",
+          "severity": "High",
+          "cvss": 8.9,
+          "cves": [
+            "CVE-2026-52728"
+          ],
+          "reported_at": "2026-12-29T18:56:39.508Z",
+          "source_date": "2026-12-29",
+          "source_published_at": "2026-12-29T17:48:43.0698Z",
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+            "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+            "https://www.glpi-project.org/"
+          ],
+          "summary": "CISA added this plugin flaw to KEV on 29 December. The vendor describes code execution requiring an authenticated user with specific update permissions; CISA reports exploitation chained with another authorization weakness to achieve unauthenticated remote code execution. Ransomware use, affected organization count and sector targeting are not established.",
+          "recommended_action": "Upgrade the affected plugin to 2.14.15 or later, verify the installed version and review supported GLPI core updates. Restrict access and privileges; review application and web-server logs and investigate suspected compromise, preserving evidence and rotating exposed credentials where necessary.",
+          "relevant_audience": "GLPI application and IT service management administrators",
+          "display_identity": {
+            "product": "GLPI GenericObject plugin",
+            "company": {
+              "name": "pluginsGLPI",
+              "domain": "glpi-project.org"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "GenericObject 2.14.14 for GLPI 10."
+          ],
+          "timeline": [
+            "2026-07-24: vendor disclosure.",
+            "29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required."
+          ],
+          "assessment": {
+            "vendor": "pluginsGLPI",
+            "product": "GLPI GenericObject plugin",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+                "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
+              ],
+              "notes": "Official CISA KEV addition confirms exploitation; exact victim scope and timing are not stated.",
+              "reviewed_at": "2026-12-29T18:56:39.508Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+                "https://www.glpi-project.org/"
+              ],
+              "notes": "The advisory establishes network access to a GLPI plugin but not typical public exposure.",
+              "notes_ar": "التنبيه يثبت إمكانية الوصول عبر الشبكة إلى إضافة GLPI، لكنه لا يحدد مدى انتشار التعرض للإنترنت.",
+              "reviewed_at": "2026-12-29T18:56:39.508Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-52728",
+                "product": "GLPI GenericObject plugin",
+                "affected_versions": "GenericObject 2.14.14 for GLPI 10.",
+                "fixed_versions": [
+                  "2.14.15"
+                ],
+                "source": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+                "typical_exposure": "unknown",
+                "exploitability_status": "confirmed_exploitation",
+                "public_exploit_status": "unknown"
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-52728",
+              "status": "listed",
+              "date_added": "2026-12-29",
+              "original_due_date": "2027-01-01",
+              "current_due_date": "2027-01-01",
+              "due_date": "2027-01-01",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-29T18:56:39.508Z"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* GLPI GenericObject plugin\n*Severity:* High\n*CVSS:* 8.9\n*CVE:* CVE-2026-52728\n*Affected versions:* GenericObject 2.14.14 for GLPI 10.\n\n📅 *Timeline*\n2026-07-24: vendor disclosure.\n29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required.\n\n🎯 *Relevant audience:* GLPI application and IT service management administrators\n\n📝 *Summary*\nCISA added this plugin flaw to KEV on 29 December. The vendor describes code execution requiring an authenticated user with specific update permissions; CISA reports exploitation chained with another authorization weakness to achieve unauthenticated remote code execution. Ransomware use, affected organization count and sector targeting are not established.\n\n✅ *Required action*\nUpgrade the affected plugin to 2.14.15 or later, verify the installed version and review supported GLPI core updates. Restrict access and privileges; review application and web-server logs and investigate suspected compromise, preserving evidence and rotating exposed credentials where necessary.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5\nhttps://www.glpi-project.org/",
+            "website": "Title: CISA KEV adds GLPI GenericObject plugin vulnerability (CVE-2026-52728)\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 8.9\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-52728\n\nOverview: CISA added this plugin flaw to KEV on 29 December. The vendor describes code execution requiring an authenticated user with specific update permissions; CISA reports exploitation chained with another authorization weakness to achieve unauthenticated remote code execution. Ransomware use, affected organization count and sector targeting are not established.\n\nAffected Technologies: GenericObject 2.14.14 for GLPI 10.\n\nTimeline:\n2026-07-24: vendor disclosure.\n29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required.\n\nMitigation and Immediate Actions:\n1. Upgrade the affected plugin to 2.14.15 or later, verify the installed version and review supported GLPI core updates. Restrict access and privileges; review application and web-server logs and investigate suspected compromise, preserving evidence and rotating exposed credentials where necessary.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5\nhttps://www.glpi-project.org/"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة GLPI GenericObject plugin في قائمة CISA KEV (CVE-2026-52728)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "GLPI GenericObject plugin",
+              "summary": "أدرجت CISA ثغرة الإضافة في KEV بتاريخ 29 ديسمبر. يوضح المطور أن تنفيذ التعليمات البرمجية يتطلب مستخدماً مصادقاً عليه بصلاحيات تحديث محددة؛ وتشير CISA إلى رصد استغلالها بالاقتران مع ضعف آخر في التفويض لتحقيق تنفيذ تعليمات برمجية عن بعد دون مصادقة. لم يثبت استخدامها في حملات الفدية أو عدد الجهات المتأثرة أو استهداف قطاعات.",
+              "recommended_action": "حدّث الإضافة المتأثرة إلى 2.14.15 أو أحدث، وتحقق من الإصدار المثبت وراجع تحديثات GLPI الأساسية المدعومة. قيّد الوصول والصلاحيات؛ راجع سجلات التطبيق وخادم الويب وحقق في حالات الاشتباه بالاختراق، مع حفظ الأدلة وتغيير بيانات الاعتماد المعرضة عند الضرورة.",
+              "relevant_audience": "مسؤولو تطبيقات GLPI وإدارة خدمات تقنية المعلومات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* GLPI GenericObject plugin\n*الخطورة:* عالية\n*CVSS:* 8.9\n*CVE:* CVE-2026-52728\n*الإصدارات المتأثرة:* GenericObject 2.14.14 المتوافق مع GLPI 10.\n\n📅 *التسلسل الزمني*\n2026-07-24: إعلان المطور.\n29 ديسمبر 2026: الإدراج في CISA KEV؛ مهلة المعالجة 3 أيام تقويمية حتى 1 يناير 2027؛ مطلوب التحقق الجنائي.\n\n🎯 *الجمهور المعني:* مسؤولو تطبيقات GLPI وإدارة خدمات تقنية المعلومات\n\n📝 *الملخص*\nأدرجت CISA ثغرة الإضافة في KEV بتاريخ 29 ديسمبر. يوضح المطور أن تنفيذ التعليمات البرمجية يتطلب مستخدماً مصادقاً عليه بصلاحيات تحديث محددة؛ وتشير CISA إلى رصد استغلالها بالاقتران مع ضعف آخر في التفويض لتحقيق تنفيذ تعليمات برمجية عن بعد دون مصادقة. لم يثبت استخدامها في حملات الفدية أو عدد الجهات المتأثرة أو استهداف قطاعات.\n\n✅ *الإجراء المطلوب*\nحدّث الإضافة المتأثرة إلى 2.14.15 أو أحدث، وتحقق من الإصدار المثبت وراجع تحديثات GLPI الأساسية المدعومة. قيّد الوصول والصلاحيات؛ راجع سجلات التطبيق وخادم الويب وحقق في حالات الاشتباه بالاختراق، مع حفظ الأدلة وتغيير بيانات الاعتماد المعرضة عند الضرورة.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5\nhttps://www.glpi-project.org/",
+                "website": "العنوان: إدراج ثغرة GLPI GenericObject plugin في قائمة CISA KEV (CVE-2026-52728)\nمستوى الخطورة: عالية\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 8.9\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-52728\n\nنظرة عامة: أدرجت CISA ثغرة الإضافة في KEV بتاريخ 29 ديسمبر. يوضح المطور أن تنفيذ التعليمات البرمجية يتطلب مستخدماً مصادقاً عليه بصلاحيات تحديث محددة؛ وتشير CISA إلى رصد استغلالها بالاقتران مع ضعف آخر في التفويض لتحقيق تنفيذ تعليمات برمجية عن بعد دون مصادقة. لم يثبت استخدامها في حملات الفدية أو عدد الجهات المتأثرة أو استهداف قطاعات.\n\nالتقنيات المتأثرة: GenericObject 2.14.14 المتوافق مع GLPI 10.\n\nالتسلسل الزمني:\n2026-07-24: إعلان المطور.\n29 ديسمبر 2026: الإدراج في CISA KEV؛ مهلة المعالجة 3 أيام تقويمية حتى 1 يناير 2027؛ مطلوب التحقق الجنائي.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث الإضافة المتأثرة إلى 2.14.15 أو أحدث، وتحقق من الإصدار المثبت وراجع تحديثات GLPI الأساسية المدعومة. قيّد الوصول والصلاحيات؛ راجع سجلات التطبيق وخادم الويب وحقق في حالات الاشتباه بالاختراق، مع حفظ الأدلة وتغيير بيانات الاعتماد المعرضة عند الضرورة.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5\nhttps://www.glpi-project.org/"
+              },
+              "evidence": {
+                "exploitability_evidence": "يؤكد الإدراج الرسمي في CISA KEV الاستغلال؛ لم يحدد نطاق الضحايا أو توقيت الاستغلال بدقة.",
+                "typical_exposure_evidence": "التنبيه يثبت إمكانية الوصول عبر الشبكة إلى إضافة GLPI، لكنه لا يحدد مدى انتشار التعرض للإنترنت."
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+              "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
+            ],
+            "checked_at": "2026-12-29T18:56:39.508Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "website_severity": "High"
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-161211",
+      "type": "vulnerability",
+      "title": "CISA KEV adds Nu Html Checker (Nu.Validator) vulnerability (CVE-2026-161211)",
+      "product": "Nu Html Checker (Nu.Validator)",
+      "cves": [
+        "CVE-2026-161211"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-29T18:56:39.508Z",
+      "updated_at": "2026-12-29T18:56:39.508Z",
+      "display_identity": {
+        "product": "Nu Html Checker (Nu.Validator)",
+        "company": {
+          "name": "Validator",
+          "domain": "validator.github.io"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "Validator",
+      "exploitability_status": "confirmed_exploitation",
+      "typical_exposure": "usually_internet_facing",
+      "configuration_required": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null,
+      "assessment": {
+        "vendor": "Validator",
+        "product": "Nu Html Checker (Nu.Validator)",
+        "exploitability_status": "confirmed_exploitation",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "configuration_required": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+            "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+          ],
+          "notes": "Official CISA KEV addition confirms exploitation; exact victim scope and timing are not stated.",
+          "reviewed_at": "2026-12-29T18:56:39.508Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+            "https://validator.github.io/validator/"
+          ],
+          "notes": "Project documentation supports web-service deployment reachable by external clients; actual placement depends on configuration.",
+          "notes_ar": "توثيق المشروع يدعم نشر خدمة ويب يمكن للعملاء الخارجيين الوصول إليها؛ يعتمد التعرض الفعلي على التهيئة.",
+          "reviewed_at": "2026-12-29T18:56:39.508Z"
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-161211",
+            "product": "Nu Html Checker (Nu.Validator)",
+            "affected_versions": "Web service deployments before 26.12.22; standalone CLI is not affected by itself.",
+            "fixed_versions": [
+              "26.12.22"
+            ],
+            "source": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "exploitability_status": "confirmed_exploitation",
+            "public_exploit_status": "unknown"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-kev-cve-2026-161211-2026-12-29",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV adds Nu Html Checker (Nu.Validator) vulnerability (CVE-2026-161211)",
+          "product": "Nu Html Checker (Nu.Validator)",
+          "severity": "Critical",
+          "cvss": 9.8,
+          "cves": [
+            "CVE-2026-161211"
+          ],
+          "reported_at": "2026-12-29T18:56:39.508Z",
+          "source_date": "2026-12-29",
+          "source_published_at": "2026-12-29T17:48:43.0698Z",
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+            "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+            "https://validator.github.io/validator/"
+          ],
+          "summary": "CISA added the checker web-service vulnerability to KEV on 29 December, confirming exploitation. Unauthenticated access to affected web deployments can allow remote code execution and access to files readable by the service account. The standalone command-line checker is not affected unless integrated into a service accepting untrusted schemas. Ransomware use and targeting are not established.",
+          "recommended_action": "Upgrade to 26.12.22 or later. Until updated, restrict the checker to trusted clients. Assess prior exposure, review access and service logs, and rotate credentials potentially readable by the service; isolate and investigate suspected compromise. Confirm the running version.",
+          "relevant_audience": "Web-service operators and development/security teams",
+          "display_identity": {
+            "product": "Nu Html Checker (Nu.Validator)",
+            "company": {
+              "name": "Validator",
+              "domain": "validator.github.io"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Web service deployments before 26.12.22; standalone CLI is not affected by itself."
+          ],
+          "timeline": [
+            "2026-12-22: vendor disclosure.",
+            "29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required."
+          ],
+          "assessment": {
+            "vendor": "Validator",
+            "product": "Nu Html Checker (Nu.Validator)",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+                "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+              ],
+              "notes": "Official CISA KEV addition confirms exploitation; exact victim scope and timing are not stated.",
+              "reviewed_at": "2026-12-29T18:56:39.508Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+                "https://validator.github.io/validator/"
+              ],
+              "notes": "Project documentation supports web-service deployment reachable by external clients; actual placement depends on configuration.",
+              "notes_ar": "توثيق المشروع يدعم نشر خدمة ويب يمكن للعملاء الخارجيين الوصول إليها؛ يعتمد التعرض الفعلي على التهيئة.",
+              "reviewed_at": "2026-12-29T18:56:39.508Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-161211",
+                "product": "Nu Html Checker (Nu.Validator)",
+                "affected_versions": "Web service deployments before 26.12.22; standalone CLI is not affected by itself.",
+                "fixed_versions": [
+                  "26.12.22"
+                ],
+                "source": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "exploitability_status": "confirmed_exploitation",
+                "public_exploit_status": "unknown"
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-161211",
+              "status": "listed",
+              "date_added": "2026-12-29",
+              "original_due_date": "2027-01-01",
+              "current_due_date": "2027-01-01",
+              "due_date": "2027-01-01",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-29T18:56:39.508Z"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Nu Html Checker (Nu.Validator)\n*Severity:* Critical\n*CVSS:* 9.8\n*CVE:* CVE-2026-161211\n*Affected versions:* Web service deployments before 26.12.22; standalone CLI is not affected by itself.\n\n📅 *Timeline*\n2026-12-22: vendor disclosure.\n29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required.\n\n🎯 *Relevant audience:* Web-service operators and development/security teams\n\n📝 *Summary*\nCISA added the checker web-service vulnerability to KEV on 29 December, confirming exploitation. Unauthenticated access to affected web deployments can allow remote code execution and access to files readable by the service account. The standalone command-line checker is not affected unless integrated into a service accepting untrusted schemas. Ransomware use and targeting are not established.\n\n✅ *Required action*\nUpgrade to 26.12.22 or later. Until updated, restrict the checker to trusted clients. Assess prior exposure, review access and service logs, and rotate credentials potentially readable by the service; isolate and investigate suspected compromise. Confirm the running version.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr\nhttps://validator.github.io/validator/",
+            "website": "Title: CISA KEV adds Nu Html Checker (Nu.Validator) vulnerability (CVE-2026-161211)\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-161211\n\nOverview: CISA added the checker web-service vulnerability to KEV on 29 December, confirming exploitation. Unauthenticated access to affected web deployments can allow remote code execution and access to files readable by the service account. The standalone command-line checker is not affected unless integrated into a service accepting untrusted schemas. Ransomware use and targeting are not established.\n\nAffected Technologies: Web service deployments before 26.12.22; standalone CLI is not affected by itself.\n\nTimeline:\n2026-12-22: vendor disclosure.\n29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required.\n\nMitigation and Immediate Actions:\n1. Upgrade to 26.12.22 or later. Until updated, restrict the checker to trusted clients. Assess prior exposure, review access and service logs, and rotate credentials potentially readable by the service; isolate and investigate suspected compromise. Confirm the running version.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr\nhttps://validator.github.io/validator/"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة Nu Html Checker (Nu.Validator) في قائمة CISA KEV (CVE-2026-161211)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Nu Html Checker (Nu.Validator)",
+              "summary": "أدرجت CISA ثغرة خدمة الويب لمدقق Nu في KEV بتاريخ 29 ديسمبر، مما يؤكد الاستغلال. قد يتيح الوصول غير المصادق عليه إلى عمليات النشر المتأثرة تنفيذ تعليمات برمجية عن بعد والوصول إلى ملفات يستطيع حساب الخدمة قراءتها. واجهة سطر الأوامر المستقلة غير متأثرة إلا عند دمجها في خدمة تقبل مخططات غير موثوقة. لم يثبت استخدام الثغرة في حملات الفدية أو استهداف قطاعات.",
+              "recommended_action": "حدّث إلى 26.12.22 أو أحدث. حتى التحديث، قيّد الوصول إلى المدقق بالعملاء الموثوقين. قيّم التعرض السابق وراجع سجلات الوصول والخدمة وغيّر بيانات الاعتماد التي ربما تمكنت الخدمة من قراءتها؛ اعزل حالات الاشتباه بالاختراق وحقق فيها. تحقق من الإصدار العامل.",
+              "relevant_audience": "مشغلو خدمات الويب وفرق التطوير والأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Nu Html Checker (Nu.Validator)\n*الخطورة:* حرجة\n*CVSS:* 9.8\n*CVE:* CVE-2026-161211\n*الإصدارات المتأثرة:* عمليات نشر خدمة الويب قبل 26.12.22؛ واجهة سطر الأوامر المستقلة غير متأثرة بحد ذاتها.\n\n📅 *التسلسل الزمني*\n2026-12-22: إعلان المطور.\n29 ديسمبر 2026: الإدراج في CISA KEV؛ مهلة المعالجة 3 أيام تقويمية حتى 1 يناير 2027؛ مطلوب التحقق الجنائي.\n\n🎯 *الجمهور المعني:* مشغلو خدمات الويب وفرق التطوير والأمن\n\n📝 *الملخص*\nأدرجت CISA ثغرة خدمة الويب لمدقق Nu في KEV بتاريخ 29 ديسمبر، مما يؤكد الاستغلال. قد يتيح الوصول غير المصادق عليه إلى عمليات النشر المتأثرة تنفيذ تعليمات برمجية عن بعد والوصول إلى ملفات يستطيع حساب الخدمة قراءتها. واجهة سطر الأوامر المستقلة غير متأثرة إلا عند دمجها في خدمة تقبل مخططات غير موثوقة. لم يثبت استخدام الثغرة في حملات الفدية أو استهداف قطاعات.\n\n✅ *الإجراء المطلوب*\nحدّث إلى 26.12.22 أو أحدث. حتى التحديث، قيّد الوصول إلى المدقق بالعملاء الموثوقين. قيّم التعرض السابق وراجع سجلات الوصول والخدمة وغيّر بيانات الاعتماد التي ربما تمكنت الخدمة من قراءتها؛ اعزل حالات الاشتباه بالاختراق وحقق فيها. تحقق من الإصدار العامل.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr\nhttps://validator.github.io/validator/",
+                "website": "العنوان: إدراج ثغرة Nu Html Checker (Nu.Validator) في قائمة CISA KEV (CVE-2026-161211)\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-161211\n\nنظرة عامة: أدرجت CISA ثغرة خدمة الويب لمدقق Nu في KEV بتاريخ 29 ديسمبر، مما يؤكد الاستغلال. قد يتيح الوصول غير المصادق عليه إلى عمليات النشر المتأثرة تنفيذ تعليمات برمجية عن بعد والوصول إلى ملفات يستطيع حساب الخدمة قراءتها. واجهة سطر الأوامر المستقلة غير متأثرة إلا عند دمجها في خدمة تقبل مخططات غير موثوقة. لم يثبت استخدام الثغرة في حملات الفدية أو استهداف قطاعات.\n\nالتقنيات المتأثرة: عمليات نشر خدمة الويب قبل 26.12.22؛ واجهة سطر الأوامر المستقلة غير متأثرة بحد ذاتها.\n\nالتسلسل الزمني:\n2026-12-22: إعلان المطور.\n29 ديسمبر 2026: الإدراج في CISA KEV؛ مهلة المعالجة 3 أيام تقويمية حتى 1 يناير 2027؛ مطلوب التحقق الجنائي.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث إلى 26.12.22 أو أحدث. حتى التحديث، قيّد الوصول إلى المدقق بالعملاء الموثوقين. قيّم التعرض السابق وراجع سجلات الوصول والخدمة وغيّر بيانات الاعتماد التي ربما تمكنت الخدمة من قراءتها؛ اعزل حالات الاشتباه بالاختراق وحقق فيها. تحقق من الإصدار العامل.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr\nhttps://validator.github.io/validator/"
+              },
+              "evidence": {
+                "exploitability_evidence": "يؤكد الإدراج الرسمي في CISA KEV الاستغلال؛ لم يحدد نطاق الضحايا أو توقيت الاستغلال بدقة.",
+                "typical_exposure_evidence": "توثيق المشروع يدعم نشر خدمة ويب يمكن للعملاء الخارجيين الوصول إليها؛ يعتمد التعرض الفعلي على التهيئة."
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+              "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+            ],
+            "checked_at": "2026-12-29T18:56:39.508Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "website_severity": "Critical"
+        }
+      ]
+    },
     {
       "id": "news-live-datasport-myDS-data-theft-2026-12-28",
       "type": "news",
@@ -120200,14 +120800,14 @@
     {
       "id": "cve-2026-149358",
       "type": "vulnerability",
-      "title": "CAREL confirms exploitation of critical boss supervisory device vulnerability (CVE-2026-149358)",
+      "title": "CISA KEV adds CAREL boss supervisors vulnerability (CVE-2026-149358)",
       "product": "CAREL boss supervisors",
       "cves": [
         "CVE-2026-149358"
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-24T16:59:53.890Z",
-      "updated_at": "2026-12-24T16:59:53.890Z",
+      "updated_at": "2026-12-29T18:56:39.508Z",
       "display_identity": {
         "product": "CAREL boss supervisors",
         "company": {
@@ -120235,20 +120835,37 @@
         "social_trend_checked_at": null,
         "exploitability_evidence": {
           "sources": [
-            "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
-            "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+            "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+            "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
           ],
-          "notes": "Vendor confirms observed exploitation in November; CERT-FR validates.",
-          "reviewed_at": "2026-12-24T17:55:58.213Z"
+          "notes": "Official CISA KEV addition confirms exploitation; exact victim scope and timing are not stated.",
+          "reviewed_at": "2026-12-29T18:56:39.508Z"
         },
         "typical_exposure_evidence": {
           "sources": [
             "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
             "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
           ],
-          "notes": "Network access to web management necessary; vendor advises against direct internet exposure. Deployment dependent.",
-          "reviewed_at": "2026-12-24T17:55:58.213Z"
-        }
+          "notes": "Vendor documents the reachable web management interface and recommends against direct internet access; actual exposure depends on deployment.",
+          "notes_ar": "يوثق المزود واجهة إدارة الويب التي يمكن الوصول إليها ويوصي بعدم تعريضها مباشرة للإنترنت؛ يعتمد التعرض الفعلي على النشر.",
+          "reviewed_at": "2026-12-29T18:56:39.508Z"
+        },
+        "components": [
+          {
+            "cve": "CVE-2026-149358",
+            "product": "CAREL boss supervisors",
+            "affected_versions": "boss, boss one, boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501. Release 2.x unaffected.",
+            "fixed_versions": [
+              "SP 1.15.0",
+              "SP 1.15.0 hotfix 20260501 (boss mini)"
+            ],
+            "source": "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "exploitability_status": "confirmed_exploitation",
+            "public_exploit_status": "unknown"
+          }
+        ]
       },
       "events": [
         {
@@ -120343,6 +120960,138 @@
             "checked_at": "2026-12-24T17:55:58.213Z",
             "reason": "No verified deliberate sector targeting."
           }
+        },
+        {
+          "id": "evt-live-kev-cve-2026-149358-2026-12-29",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV adds CAREL boss supervisors vulnerability (CVE-2026-149358)",
+          "product": "CAREL boss supervisors",
+          "severity": "Critical",
+          "cvss": 9.3,
+          "cves": [
+            "CVE-2026-149358"
+          ],
+          "reported_at": "2026-12-29T18:56:39.508Z",
+          "source_date": "2026-12-29",
+          "source_published_at": "2026-12-29T17:48:43.0698Z",
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+            "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+            "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+          ],
+          "summary": "CISA added the previously reported CAREL boss vulnerability to KEV on 29 December. CAREL previously confirmed exploitation in November 2026, involving weak privileged-account credentials on affected refrigeration and HVAC supervisors. Unauthorized administrative access can expose supervisory data or allow disruption of supervision. No physical damage, specific victim count or ransomware use is established.",
+          "recommended_action": "Install the applicable fixed service pack or a later supported version. Restrict management access to trusted networks and VPN. Preserve and review device logs without delaying remediation. If compromise is suspected, coordinate safe containment and vendor-assisted recovery with facility operators; verify the installed version.",
+          "relevant_audience": "Facility and OT administrators responsible for refrigeration and HVAC",
+          "display_identity": {
+            "product": "CAREL boss supervisors",
+            "company": {
+              "name": "CAREL",
+              "domain": "carel.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "boss, boss one, boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501. Release 2.x unaffected."
+          ],
+          "timeline": [
+            "2026-12-21: vendor disclosure.",
+            "29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required."
+          ],
+          "assessment": {
+            "vendor": "CAREL",
+            "product": "CAREL boss supervisors",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+                "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+              ],
+              "notes": "Official CISA KEV addition confirms exploitation; exact victim scope and timing are not stated.",
+              "reviewed_at": "2026-12-29T18:56:39.508Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+                "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+              ],
+              "notes": "Vendor documents the reachable web management interface and recommends against direct internet access; actual exposure depends on deployment.",
+              "notes_ar": "يوثق المزود واجهة إدارة الويب التي يمكن الوصول إليها ويوصي بعدم تعريضها مباشرة للإنترنت؛ يعتمد التعرض الفعلي على النشر.",
+              "reviewed_at": "2026-12-29T18:56:39.508Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-149358",
+                "product": "CAREL boss supervisors",
+                "affected_versions": "boss, boss one, boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501. Release 2.x unaffected.",
+                "fixed_versions": [
+                  "SP 1.15.0",
+                  "SP 1.15.0 hotfix 20260501 (boss mini)"
+                ],
+                "source": "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "exploitability_status": "confirmed_exploitation",
+                "public_exploit_status": "unknown"
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-149358",
+              "status": "listed",
+              "date_added": "2026-12-29",
+              "original_due_date": "2027-01-01",
+              "current_due_date": "2027-01-01",
+              "due_date": "2027-01-01",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-29T18:56:39.508Z"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* CAREL boss supervisors\n*Severity:* Critical\n*CVSS:* 9.3\n*CVE:* CVE-2026-149358\n*Affected versions:* boss, boss one, boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501. Release 2.x unaffected.\n\n📅 *Timeline*\n2026-12-21: vendor disclosure.\n29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required.\n\n🎯 *Relevant audience:* Facility and OT administrators responsible for refrigeration and HVAC\n\n📝 *Summary*\nCISA added the previously reported CAREL boss vulnerability to KEV on 29 December. CAREL previously confirmed exploitation in November 2026, involving weak privileged-account credentials on affected refrigeration and HVAC supervisors. Unauthorized administrative access can expose supervisory data or allow disruption of supervision. No physical damage, specific victim count or ransomware use is established.\n\n✅ *Required action*\nInstall the applicable fixed service pack or a later supported version. Restrict management access to trusted networks and VPN. Preserve and review device logs without delaying remediation. If compromise is suspected, coordinate safe containment and vendor-assisted recovery with facility operators; verify the installed version.\n\n🔗 *Sources*\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://cmslr.carel.com/documents/d/global/202673_security_advisory\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+            "website": "Title: CISA KEV adds CAREL boss supervisors vulnerability (CVE-2026-149358)\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-149358\n\nOverview: CISA added the previously reported CAREL boss vulnerability to KEV on 29 December. CAREL previously confirmed exploitation in November 2026, involving weak privileged-account credentials on affected refrigeration and HVAC supervisors. Unauthorized administrative access can expose supervisory data or allow disruption of supervision. No physical damage, specific victim count or ransomware use is established.\n\nAffected Technologies: boss, boss one, boss micro before SP 1.15.0; boss mini before SP 1.15.0 hotfix 20260501. Release 2.x unaffected.\n\nTimeline:\n2026-12-21: vendor disclosure.\n29 December 2026: CISA KEV addition; remediation window 3 calendar days, due 1 January 2027; forensic triage required.\n\nMitigation and Immediate Actions:\n1. Install the applicable fixed service pack or a later supported version. Restrict management access to trusted networks and VPN. Preserve and review device logs without delaying remediation. If compromise is suspected, coordinate safe containment and vendor-assisted recovery with facility operators; verify the installed version.\n\nReferences:\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://cmslr.carel.com/documents/d/global/202673_security_advisory\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة CAREL boss supervisors في قائمة CISA KEV (CVE-2026-149358)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "CAREL boss supervisors",
+              "summary": "أدرجت CISA ثغرة CAREL boss المعلن عنها سابقاً في KEV بتاريخ 29 ديسمبر. كانت CAREL قد أكدت رصد استغلالها في نوفمبر 2026، وتتعلق بضعف بيانات اعتماد حساب ذي صلاحيات مرتفعة في أنظمة الإشراف على التبريد والتكييف المتأثرة. قد يؤدي الوصول الإداري غير المصرح به إلى كشف بيانات الإشراف أو تعطيله. لم يثبت وقوع ضرر مادي أو عدد محدد للضحايا أو استخدامها في حملات الفدية.",
+              "recommended_action": "ثبّت حزمة الإصلاح المناسبة أو إصداراً مدعوماً أحدث. قيّد الوصول الإداري بالشبكات الموثوقة وVPN. احفظ سجلات الجهاز وراجعها دون تأخير المعالجة. عند الاشتباه بالاختراق نسّق الاحتواء الآمن والاستعادة بمساعدة المزود مع مشغلي المنشأة؛ تحقق من الإصدار المثبت.",
+              "relevant_audience": "مسؤولو المنشآت والتقنية التشغيلية للتبريد والتكييف",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* CAREL boss supervisors\n*الخطورة:* حرجة\n*CVSS:* 9.3\n*CVE:* CVE-2026-149358\n*الإصدارات المتأثرة:* boss وboss one وboss micro قبل SP 1.15.0؛ وboss mini قبل SP 1.15.0 hotfix 20260501. الإصدار 2.x غير متأثر.\n\n📅 *التسلسل الزمني*\n2026-12-21: إعلان المطور.\n29 ديسمبر 2026: الإدراج في CISA KEV؛ مهلة المعالجة 3 أيام تقويمية حتى 1 يناير 2027؛ مطلوب التحقق الجنائي.\n\n🎯 *الجمهور المعني:* مسؤولو المنشآت والتقنية التشغيلية للتبريد والتكييف\n\n📝 *الملخص*\nأدرجت CISA ثغرة CAREL boss المعلن عنها سابقاً في KEV بتاريخ 29 ديسمبر. كانت CAREL قد أكدت رصد استغلالها في نوفمبر 2026، وتتعلق بضعف بيانات اعتماد حساب ذي صلاحيات مرتفعة في أنظمة الإشراف على التبريد والتكييف المتأثرة. قد يؤدي الوصول الإداري غير المصرح به إلى كشف بيانات الإشراف أو تعطيله. لم يثبت وقوع ضرر مادي أو عدد محدد للضحايا أو استخدامها في حملات الفدية.\n\n✅ *الإجراء المطلوب*\nثبّت حزمة الإصلاح المناسبة أو إصداراً مدعوماً أحدث. قيّد الوصول الإداري بالشبكات الموثوقة وVPN. احفظ سجلات الجهاز وراجعها دون تأخير المعالجة. عند الاشتباه بالاختراق نسّق الاحتواء الآمن والاستعادة بمساعدة المزود مع مشغلي المنشأة؛ تحقق من الإصدار المثبت.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://cmslr.carel.com/documents/d/global/202673_security_advisory\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+                "website": "العنوان: إدراج ثغرة CAREL boss supervisors في قائمة CISA KEV (CVE-2026-149358)\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-149358\n\nنظرة عامة: أدرجت CISA ثغرة CAREL boss المعلن عنها سابقاً في KEV بتاريخ 29 ديسمبر. كانت CAREL قد أكدت رصد استغلالها في نوفمبر 2026، وتتعلق بضعف بيانات اعتماد حساب ذي صلاحيات مرتفعة في أنظمة الإشراف على التبريد والتكييف المتأثرة. قد يؤدي الوصول الإداري غير المصرح به إلى كشف بيانات الإشراف أو تعطيله. لم يثبت وقوع ضرر مادي أو عدد محدد للضحايا أو استخدامها في حملات الفدية.\n\nالتقنيات المتأثرة: boss وboss one وboss micro قبل SP 1.15.0؛ وboss mini قبل SP 1.15.0 hotfix 20260501. الإصدار 2.x غير متأثر.\n\nالتسلسل الزمني:\n2026-12-21: إعلان المطور.\n29 ديسمبر 2026: الإدراج في CISA KEV؛ مهلة المعالجة 3 أيام تقويمية حتى 1 يناير 2027؛ مطلوب التحقق الجنائي.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت حزمة الإصلاح المناسبة أو إصداراً مدعوماً أحدث. قيّد الوصول الإداري بالشبكات الموثوقة وVPN. احفظ سجلات الجهاز وراجعها دون تأخير المعالجة. عند الاشتباه بالاختراق نسّق الاحتواء الآمن والاستعادة بمساعدة المزود مع مشغلي المنشأة؛ تحقق من الإصدار المثبت.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json\nhttps://cmslr.carel.com/documents/d/global/202673_security_advisory\nhttps://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/"
+              },
+              "evidence": {
+                "exploitability_evidence": "يؤكد الإدراج الرسمي في CISA KEV الاستغلال؛ لم يحدد نطاق الضحايا أو توقيت الاستغلال بدقة.",
+                "typical_exposure_evidence": "يوثق المزود واجهة إدارة الويب التي يمكن الوصول إليها ويوصي بعدم تعريضها مباشرة للإنترنت؛ يعتمد التعرض الفعلي على النشر."
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+              "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+            ],
+            "checked_at": "2026-12-29T18:56:39.508Z",
+            "reason": "No verified deliberate sector targeting."
+          },
+          "website_severity": "Critical"
         }
       ]
     },
@@ -133052,7 +133801,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-29T17:56:40.807Z"
+    "last_verified_event_at": "2026-12-29T18:56:39.508Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
