@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-28T23:56:02.234Z",
+    "last_included_at": "2026-12-29T00:59:13.467Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,498 @@
     }
   },
   "counts": {
-    "records": 2236,
-    "vulnerability": 562,
-    "news": 1674,
-    "updates": 2251
+    "records": 2240,
+    "vulnerability": 563,
+    "news": 1677,
+    "updates": 2257
   },
   "items": [
+    {
+      "id": "cve-2026-160180",
+      "type": "vulnerability",
+      "title": "Critical Linksys E5600 firmware authentication flaw reports public exploit disclosure",
+      "product": "Linksys E5600 router",
+      "cves": [
+        "CVE-2026-160180"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-29T00:58:50.157Z",
+      "updated_at": "2026-12-29T00:58:50.157Z",
+      "display_identity": {
+        "product": "Linksys E5600 router",
+        "company": {
+          "name": "Linksys",
+          "domain": "linksys.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-linksys-e5600-cve-2026-160180",
+          "type": "Vulnerability Alert",
+          "title": "Critical Linksys E5600 firmware authentication flaw reports public exploit disclosure",
+          "product": "Linksys E5600 router",
+          "severity": "Critical",
+          "cvss": 10,
+          "cves": [
+            "CVE-2026-160180"
+          ],
+          "reported_at": "2026-12-29T00:58:50.157Z",
+          "source_date": "2026-12-27",
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-160180",
+            "https://vuldb.com/vuln/465495",
+            "https://support.linksys.com/kb/article/552-en/"
+          ],
+          "summary": "VulDB, the CVE numbering authority, published CVE-2026-160180 for an improper-authentication flaw in Linksys E5600 firmware 1.1.0.26, with a Critical rating and CVSS 4.0 score of 10. It reports remote reachability and publicly disclosed exploitation material. Actual exploitation in the wild and independent working exploit verification are not established. Linksys lists the affected firmware on its support page; no vendor-confirmed fix for this CVE was located. Typical internet exposure is unknown.",
+          "recommended_action": "Check the exact model and firmware against Linksys support. Restrict administration to trusted networks and disable unnecessary remote management. Seek a vendor-confirmed fix; if unavailable and exposure cannot be contained, consider replacing the affected router.",
+          "relevant_audience": "Owners and administrators of Linksys E5600 routers",
+          "display_identity": {
+            "product": "Linksys E5600 router",
+            "company": {
+              "name": "Linksys",
+              "domain": "linksys.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "E5600 firmware 1.1.0.26"
+          ],
+          "timeline": [
+            "26 December: CNA records disclosure.",
+            "27 December 13:30 UTC: CVE published.",
+            "Report recorded: 2026-12-29T00:58:50.157Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal publication: 2026-12-27T13:30:15.682Z\nFirst verified in this monitoring pass, more than 24 hours after the CNA publication; no confirmed fix.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Linksys E5600 router\n*Severity:* Critical\n*CVSS:* 10\n*CVE:* CVE-2026-160180\n*Affected versions:* E5600 firmware 1.1.0.26\n\n📅 *Timeline*\n26 December: CNA records disclosure.\n27 December 13:30 UTC: CVE published.\nReport recorded: 2026-12-29T00:58:50.157Z\n\n🎯 *Relevant audience:* Owners and administrators of Linksys E5600 routers\n\n📝 *Summary*\nVulDB, the CVE numbering authority, published CVE-2026-160180 for an improper-authentication flaw in Linksys E5600 firmware 1.1.0.26, with a Critical rating and CVSS 4.0 score of 10. It reports remote reachability and publicly disclosed exploitation material. Actual exploitation in the wild and independent working exploit verification are not established. Linksys lists the affected firmware on its support page; no vendor-confirmed fix for this CVE was located. Typical internet exposure is unknown.\n\n✅ *Required action*\nCheck the exact model and firmware against Linksys support. Restrict administration to trusted networks and disable unnecessary remote management. Seek a vendor-confirmed fix; if unavailable and exposure cannot be contained, consider replacing the affected router.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-160180\nhttps://vuldb.com/vuln/465495\nhttps://support.linksys.com/kb/article/552-en/",
+            "website": "Title: Critical Linksys E5600 firmware authentication flaw reports public exploit disclosure\nSeverity Level: Critical\nReference No.: CVE-2026-160180\nDate: Pending publication approval\nCVSS: 10\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-160180\n\nOverview: VulDB, the CVE numbering authority, published CVE-2026-160180 for an improper-authentication flaw in Linksys E5600 firmware 1.1.0.26, with a Critical rating. It reports remote reachability and publicly disclosed exploitation material. Actual exploitation in the wild and independent working exploit verification are not established. Linksys lists the affected firmware on its support page; no vendor-confirmed fix for this CVE was located. Typical internet exposure is unknown.\n\nAffected Technologies: E5600 firmware 1.1.0.26\n\nTimeline:\n26 December: CNA records disclosure.\n27 December 13:30 UTC: CVE published.\nReport recorded: 2026-12-29T00:58:50.157Z\nDelayed alert: First verified in this monitoring pass, more than 24 hours after the CNA publication; no confirmed fix.\n\nMitigation and Immediate Actions:\n1. Check the exact model and firmware against Linksys support. Restrict administration to trusted networks and disable unnecessary remote management. Seek a vendor-confirmed fix; if unavailable and exposure cannot be contained, consider replacing the affected router.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-160180\nhttps://vuldb.com/vuln/465495\nhttps://support.linksys.com/kb/article/552-en/"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة مصادقة حرجة في البرنامج الثابت لموجه Linksys E5600 مع إفصاح عن استغلال علني",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Linksys E5600 router",
+              "summary": "نشرت VulDB، جهة ترقيم الثغرات، الثغرة CVE-2026-160180 المتعلقة بخلل في المصادقة بالبرنامج الثابت 1.1.0.26 لموجه Linksys E5600 بتصنيف حرج ودرجة 10 وفق CVSS 4.0. وتشير إلى إمكانية الوصول عن بعد وإفصاح علني عن مواد استغلال. لم يتأكد الاستغلال الفعلي أو عمل الاستغلال بشكل مستقل. تعرض صفحة دعم Linksys الإصدار المتأثر، ولم يُعثر على إصلاح يؤكده المزود لهذه الثغرة. الانكشاف المعتاد للإنترنت غير معلوم.",
+              "recommended_action": "تحقق من الطراز والبرنامج الثابت عبر دعم Linksys. اقصر الإدارة على الشبكات الموثوقة وعطّل الإدارة عن بعد غير الضرورية. اطلب إصلاحاً يؤكده المزود؛ وإذا لم يتوفر وتعذر احتواء التعرض فادرس استبدال الموجه.",
+              "relevant_audience": "مالكو ومسؤولو موجهات Linksys E5600",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ النشر الأصلي: 2026-12-27T13:30:15.682Z\nتم التحقق لأول مرة في دورة الرصد الحالية بعد مرور أكثر من 24 ساعة؛ ما زالت المعلومات مهمة للمتأثرين.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Linksys E5600 router\n*الخطورة:* حرجة\n*CVSS:* 10\n*CVE:* CVE-2026-160180\n*الإصدارات المتأثرة:* البرنامج الثابت 1.1.0.26 لطراز E5600\n\n📅 *التسلسل الزمني*\n26 ديسمبر: تسجيل الإفصاح لدى جهة ترقيم الثغرات.\n27 ديسمبر 13:30 UTC: نشر سجل الثغرة.\nتوثيق التقرير: 2026-12-29T00:58:50.157Z\n\n🎯 *الجمهور المعني:* مالكو ومسؤولو موجهات Linksys E5600\n\n📝 *الملخص*\nنشرت VulDB، جهة ترقيم الثغرات، الثغرة CVE-2026-160180 المتعلقة بخلل في المصادقة بالبرنامج الثابت 1.1.0.26 لموجه Linksys E5600 بتصنيف حرج ودرجة 10 وفق CVSS 4.0. وتشير إلى إمكانية الوصول عن بعد وإفصاح علني عن مواد استغلال. لم يتأكد الاستغلال الفعلي أو عمل الاستغلال بشكل مستقل. تعرض صفحة دعم Linksys الإصدار المتأثر، ولم يُعثر على إصلاح يؤكده المزود لهذه الثغرة. الانكشاف المعتاد للإنترنت غير معلوم.\n\n✅ *الإجراء المطلوب*\nتحقق من الطراز والبرنامج الثابت عبر دعم Linksys. اقصر الإدارة على الشبكات الموثوقة وعطّل الإدارة عن بعد غير الضرورية. اطلب إصلاحاً يؤكده المزود؛ وإذا لم يتوفر وتعذر احتواء التعرض فادرس استبدال الموجه.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-160180\nhttps://vuldb.com/vuln/465495\nhttps://support.linksys.com/kb/article/552-en/",
+                "website": "العنوان: ثغرة مصادقة حرجة في البرنامج الثابت لموجه Linksys E5600 مع إفصاح عن استغلال علني\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-160180\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 10\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-160180\n\nنظرة عامة: نشرت VulDB، جهة ترقيم الثغرات، الثغرة CVE-2026-160180 المتعلقة بخلل في المصادقة بالبرنامج الثابت 1.1.0.26 لموجه Linksys E5600 بتصنيف حرج. وتشير إلى إمكانية الوصول عن بعد وإفصاح علني عن مواد استغلال. لم يتأكد الاستغلال الفعلي أو عمل الاستغلال بشكل مستقل. تعرض صفحة دعم Linksys الإصدار المتأثر، ولم يُعثر على إصلاح يؤكده المزود لهذه الثغرة. الانكشاف المعتاد للإنترنت غير معلوم.\n\nالتقنيات المتأثرة: البرنامج الثابت 1.1.0.26 لطراز E5600\n\nالتسلسل الزمني:\n26 ديسمبر: تسجيل الإفصاح لدى جهة ترقيم الثغرات.\n27 ديسمبر 13:30 UTC: نشر سجل الثغرة.\nتوثيق التقرير: 2026-12-29T00:58:50.157Z\nتنبيه متأخر: تم التحقق لأول مرة بعد مرور أكثر من 24 ساعة.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تحقق من الطراز والبرنامج الثابت عبر دعم Linksys. اقصر الإدارة على الشبكات الموثوقة وعطّل الإدارة عن بعد غير الضرورية. اطلب إصلاحاً يؤكده المزود؛ وإذا لم يتوفر وتعذر احتواء التعرض فادرس استبدال الموجه.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-160180\nhttps://vuldb.com/vuln/465495\nhttps://support.linksys.com/kb/article/552-en/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-160180",
+              "https://vuldb.com/vuln/465495",
+              "https://support.linksys.com/kb/article/552-en/"
+            ],
+            "checked_at": "2026-12-29T00:59:13.467Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Critical",
+          "impacted_sectors": [],
+          "delay_reason": "First verified in this monitoring pass, more than 24 hours after the CNA publication; no confirmed fix.",
+          "assessment": {
+            "vendor": "Linksys",
+            "product": "Linksys E5600 router",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-160180",
+                "https://vuldb.com/vuln/465495",
+                "https://support.linksys.com/kb/article/552-en/"
+              ],
+              "notes": "CNA reports public disclosure; independent demonstration and active exploitation not verified.",
+              "reviewed_at": "2026-12-29T00:59:13.467Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-160180",
+                "https://vuldb.com/vuln/465495",
+                "https://support.linksys.com/kb/article/552-en/"
+              ],
+              "notes": "Network reachability established, usual public placement of management feature not established.",
+              "reviewed_at": "2026-12-29T00:59:13.467Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-160180",
+                "product": "Linksys E5600 router",
+                "affected_versions": "E5600 firmware 1.1.0.26",
+                "fixed_versions": [],
+                "cvss": 10,
+                "cvss_version": "4.0",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-160180",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-tenchijin-knowaterleak-cyber-incident-2026-12-25",
+      "type": "news",
+      "title": "Tenchijin confirms potentially exposed water service files include personal data",
+      "product": "KnoWaterleak",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T00:58:50.157Z",
+      "updated_at": "2026-12-29T00:58:50.157Z",
+      "display_identity": {
+        "product": "KnoWaterleak",
+        "affected_organizations": [
+          {
+            "name": "Tenchijin",
+            "domain": "tenchijin.co.jp"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-tenchijin-knowaterleak-cyber-incident-2026-12-25",
+          "type": "Cyber News – Supply-chain Compromise",
+          "title": "Tenchijin confirms supplier-linked cloud access incident affecting water analytics data",
+          "product": "KnoWaterleak and Tenchijin Compass",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T00:58:50.157Z",
+          "source_date": "2026-12-25",
+          "sources": [
+            "https://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+          ],
+          "summary": "Tenchijin reported an intrusion originating from a third-party managed server that enabled unauthorized access to cloud storage during 9–11 December. Potentially affected data include water-pipeline and leakage analytics, service-user email addresses and certain initial passwords, which were changed. The company isolated the server, disabled affected credentials and improved logging. Some detailed historical logs were unavailable, so actual acquisition of data and misuse are not established. No disruption of water supply is reported.",
+          "recommended_action": "Follow supplier notifications, change reused initial passwords, review cloud access and logs, and monitor suspicious contact or account activity.",
+          "relevant_audience": "Water utilities, municipal customers and Tenchijin service users",
+          "display_identity": {
+            "product": "KnoWaterleak and Tenchijin Compass",
+            "affected_organizations": [
+              {
+                "name": "Tenchijin",
+                "domain": "tenchijin.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "KnoWaterleak and Tenchijin Compass"
+          ],
+          "timeline": [
+            "9–11 December: unauthorized access to cloud storage was possible; affected credentials disabled progressively.",
+            "25 December: Tenchijin issues initial disclosure.",
+            "Report recorded: 2026-12-29T00:58:50.157Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal publication: 2026-12-25\nFirst verified in this monitoring pass after the 25 December disclosure; still relevant to affected customers.\n\n🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Supply-chain Compromise\n\n*Product:* KnoWaterleak and Tenchijin Compass\n*Affected organization:* Tenchijin\n*Severity:* Not rated\n\n📅 *Timeline*\n9–11 December: unauthorized access to cloud storage was possible; affected credentials disabled progressively.\n25 December: Tenchijin issues initial disclosure.\nReport recorded: 2026-12-29T00:58:50.157Z\n\n🎯 *Relevant audience:* Water utilities, municipal customers and Tenchijin service users\n\n📝 *Summary*\nTenchijin reported an intrusion originating from a third-party managed server that enabled unauthorized access to cloud storage during 9–11 December. Potentially affected data include water-pipeline and leakage analytics, service-user email addresses and certain initial passwords, which were changed. The company isolated the server, disabled affected credentials and improved logging. Some detailed historical logs were unavailable, so actual acquisition of data and misuse are not established. No disruption of water supply is reported.\n\n✅ *Required action*\nFollow supplier notifications, change reused initial passwords, review cloud access and logs, and monitor suspicious contact or account activity.\n\n🔗 *Sources*\nhttps://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/",
+            "website": "Title: Tenchijin confirms supplier-linked cloud access incident affecting water analytics data\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply-chain Compromise\nTLP: CLEAR\n\nOverview: Tenchijin reported an intrusion originating from a third-party managed server that enabled unauthorized access to cloud storage during 9–11 December. Potentially affected data include water-pipeline and leakage analytics, service-user email addresses and certain initial passwords, which were changed. The company isolated the server, disabled affected credentials and improved logging. Some detailed historical logs were unavailable, so actual acquisition of data and misuse are not established. No disruption of water supply is reported.\n\nAffected Technologies: KnoWaterleak and Tenchijin Compass\n\nTimeline:\n9–11 December: unauthorized access to cloud storage was possible; affected credentials disabled progressively.\n25 December: Tenchijin issues initial disclosure.\nReport recorded: 2026-12-29T00:58:50.157Z\nDelayed alert: First verified in this monitoring pass after the 25 December disclosure; still relevant to affected customers.\n\nImpacted Sectors: Government Sector, Energy and Critical Manufacturing Sector, ICT Sector\n\nMitigation and Immediate Actions:\n1. Follow supplier notifications, change reused initial passwords, review cloud access and logs, and monitor suspicious contact or account activity.\n\nReferences:\nhttps://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Tenchijin تؤكد حادث وصول سحابي مرتبط بمزود خدمة يطال بيانات تحليل شبكات المياه",
+              "type": "خبر سيبراني – اختراق سلسلة التوريد",
+              "product": "KnoWaterleak and Tenchijin Compass",
+              "summary": "أبلغت Tenchijin عن اختراق بدأ من خادم يديره مزود خارجي وأتاح وصولاً غير مصرح به إلى التخزين السحابي خلال 9–11 ديسمبر. تشمل البيانات المحتمل تأثرها معلومات شبكات المياه والتسربات والتحليلات وعناوين بريد المستخدمين وبعض كلمات المرور الأولية التي تم تغييرها. وعزلت الشركة الخادم وعطلت بيانات الاعتماد المتأثرة وحسنت التسجيل. لم تتوفر بعض سجلات الوصول التاريخية التفصيلية، لذا لم يتأكد الحصول على البيانات أو إساءة استخدامها. لم يُبلغ عن تعطل إمدادات المياه.",
+              "recommended_action": "اتبع إشعارات المزود وغيّر كلمات المرور الأولية المعاد استخدامها، وراجع صلاحيات الوصول السحابي والسجلات، وراقب الاتصالات المشبوهة ونشاط الحسابات.",
+              "relevant_audience": "مرافق المياه وعملاء البلديات ومستخدمو خدمات Tenchijin",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ النشر الأصلي: 2026-12-25\nتم التحقق لأول مرة في دورة الرصد الحالية بعد مرور أكثر من 24 ساعة؛ ما زالت المعلومات مهمة للمتأثرين.\n\n🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – اختراق سلسلة التوريد\n\n*المنتج:* KnoWaterleak and Tenchijin Compass\n*الجهة المتأثرة:* Tenchijin\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n9–11 ديسمبر: إمكانية الوصول غير المصرح به إلى التخزين السحابي وتعطيل بيانات الاعتماد تدريجياً.\n25 ديسمبر: Tenchijin تصدر الإفصاح الأولي.\nتوثيق التقرير: 2026-12-29T00:58:50.157Z\n\n🎯 *الجمهور المعني:* مرافق المياه وعملاء البلديات ومستخدمو خدمات Tenchijin\n\n📝 *الملخص*\nأبلغت Tenchijin عن اختراق بدأ من خادم يديره مزود خارجي وأتاح وصولاً غير مصرح به إلى التخزين السحابي خلال 9–11 ديسمبر. تشمل البيانات المحتمل تأثرها معلومات شبكات المياه والتسربات والتحليلات وعناوين بريد المستخدمين وبعض كلمات المرور الأولية التي تم تغييرها. وعزلت الشركة الخادم وعطلت بيانات الاعتماد المتأثرة وحسنت التسجيل. لم تتوفر بعض سجلات الوصول التاريخية التفصيلية، لذا لم يتأكد الحصول على البيانات أو إساءة استخدامها. لم يُبلغ عن تعطل إمدادات المياه.\n\n✅ *الإجراء المطلوب*\nاتبع إشعارات المزود وغيّر كلمات المرور الأولية المعاد استخدامها، وراجع صلاحيات الوصول السحابي والسجلات، وراقب الاتصالات المشبوهة ونشاط الحسابات.\n\n🔗 *المصادر*\nhttps://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/",
+                "website": "العنوان: Tenchijin تؤكد حادث وصول سحابي مرتبط بمزود خدمة يطال بيانات تحليل شبكات المياه\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق سلسلة التوريد\nTLP: CLEAR\n\nنظرة عامة: أبلغت Tenchijin عن اختراق بدأ من خادم يديره مزود خارجي وأتاح وصولاً غير مصرح به إلى التخزين السحابي خلال 9–11 ديسمبر. تشمل البيانات المحتمل تأثرها معلومات شبكات المياه والتسربات والتحليلات وعناوين بريد المستخدمين وبعض كلمات المرور الأولية التي تم تغييرها. وعزلت الشركة الخادم وعطلت بيانات الاعتماد المتأثرة وحسنت التسجيل. لم تتوفر بعض سجلات الوصول التاريخية التفصيلية، لذا لم يتأكد الحصول على البيانات أو إساءة استخدامها. لم يُبلغ عن تعطل إمدادات المياه.\n\nالتقنيات المتأثرة: KnoWaterleak and Tenchijin Compass\n\nالتسلسل الزمني:\n9–11 ديسمبر: إمكانية الوصول غير المصرح به إلى التخزين السحابي وتعطيل بيانات الاعتماد تدريجياً.\n25 ديسمبر: Tenchijin تصدر الإفصاح الأولي.\nتوثيق التقرير: 2026-12-29T00:58:50.157Z\nتنبيه متأخر: تم التحقق لأول مرة بعد مرور أكثر من 24 ساعة.\n\nالقطاعات المتأثرة: القطاع الحكومي، قطاع الطاقة والصناعة الحيوية، قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. اتبع إشعارات المزود وغيّر كلمات المرور الأولية المعاد استخدامها، وراجع صلاحيات الوصول السحابي والسجلات، وراقب الاتصالات المشبوهة ونشاط الحسابات.\n\nالمراجع:\nhttps://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+            ],
+            "checked_at": "2026-12-29T00:59:13.467Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector",
+            "Energy and Critical Manufacturing Sector",
+            "ICT Sector"
+          ],
+          "delay_reason": "First verified in this monitoring pass after the 25 December disclosure; still relevant to affected customers."
+        },
+        {
+          "id": "evt-live-tenchijin-knowaterleak-personal-data-2026-12-28",
+          "type": "Cyber News – Data Exposure Update",
+          "title": "Tenchijin confirms potentially exposed water service files include personal data",
+          "product": "KnoWaterleak",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T00:58:50.157Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/",
+            "https://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+          ],
+          "summary": "Tenchijin's second report confirms that some KnoWaterleak data entrusted by local government and other customers contains names, addresses and telephone numbers. It is contacting affected customers individually. Limited historic access logs mean that unauthorized viewing or acquisition cannot be ruled out; the company has not found evidence of acquisition or misuse. No total affected population was disclosed.",
+          "recommended_action": "Coordinate with the provider on individual notifications, review account and data access, and verify unexpected calls or visits through official channels.",
+          "relevant_audience": "Local authorities, water operators and affected individuals",
+          "display_identity": {
+            "product": "KnoWaterleak",
+            "affected_organizations": [
+              {
+                "name": "Tenchijin",
+                "domain": "tenchijin.co.jp"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "KnoWaterleak"
+          ],
+          "timeline": [
+            "25 December: initial supplier-linked cloud access incident disclosed.",
+            "28 December: second report confirms presence of personal information in affected data.",
+            "Report recorded: 2026-12-29T00:58:50.157Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Data Exposure Update\n\n*Product:* KnoWaterleak\n*Affected organization:* Tenchijin\n*Severity:* Not rated\n\n📅 *Timeline*\n25 December: initial supplier-linked cloud access incident disclosed.\n28 December: second report confirms presence of personal information in affected data.\nReport recorded: 2026-12-29T00:58:50.157Z\n\n🎯 *Relevant audience:* Local authorities, water operators and affected individuals\n\n📝 *Summary*\nTenchijin's second report confirms that some KnoWaterleak data entrusted by local government and other customers contains names, addresses and telephone numbers. It is contacting affected customers individually. Limited historic access logs mean that unauthorized viewing or acquisition cannot be ruled out; the company has not found evidence of acquisition or misuse. No total affected population was disclosed.\n\n✅ *Required action*\nCoordinate with the provider on individual notifications, review account and data access, and verify unexpected calls or visits through official channels.\n\n🔗 *Sources*\nhttps://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/\nhttps://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/",
+            "website": "Title: Tenchijin confirms potentially exposed water service files include personal data\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Exposure Update\nTLP: CLEAR\n\nOverview: Tenchijin's second report confirms that some KnoWaterleak data entrusted by local government and other customers contains names, addresses and telephone numbers. It is contacting affected customers individually. Limited historic access logs mean that unauthorized viewing or acquisition cannot be ruled out; the company has not found evidence of acquisition or misuse. No total affected population was disclosed.\n\nAffected Technologies: KnoWaterleak\n\nTimeline:\n25 December: initial supplier-linked cloud access incident disclosed.\n28 December: second report confirms presence of personal information in affected data.\nReport recorded: 2026-12-29T00:58:50.157Z\n\nImpacted Sectors: Government Sector, Energy and Critical Manufacturing Sector, ICT Sector\n\nMitigation and Immediate Actions:\n1. Coordinate with the provider on individual notifications, review account and data access, and verify unexpected calls or visits through official channels.\n\nReferences:\nhttps://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/\nhttps://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Tenchijin تؤكد احتواء ملفات خدمة المياه المحتمل تعرضها على بيانات شخصية",
+              "type": "خبر سيبراني – تحديث تعرض بيانات",
+              "product": "KnoWaterleak",
+              "summary": "أكد التقرير الثاني لشركة Tenchijin أن بعض بيانات KnoWaterleak التي عهدت بها جهات حكومية محلية وعملاء آخرون تشمل أسماء وعناوين وأرقام هواتف. وتتواصل الشركة مع العملاء المتأثرين بشكل فردي. وبسبب محدودية سجلات الوصول التاريخية لا يمكن استبعاد الاطلاع أو الحصول غير المصرح به، إلا أن الشركة لم تجد دليلاً على الحصول على البيانات أو إساءة استخدامها. لم يُعلن إجمالي المتأثرين.",
+              "recommended_action": "نسّق مع المزود بشأن الإشعارات الفردية، وراجع الوصول للحسابات والبيانات، وتحقق من الاتصالات أو الزيارات غير المتوقعة عبر القنوات الرسمية.",
+              "relevant_audience": "الجهات المحلية ومشغلو المياه والأفراد المتأثرون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تحديث تعرض بيانات\n\n*المنتج:* KnoWaterleak\n*الجهة المتأثرة:* Tenchijin\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n25 ديسمبر: الإفصاح الأولي عن حادث وصول سحابي مرتبط بمزود خارجي.\n28 ديسمبر: التقرير الثاني يؤكد وجود بيانات شخصية ضمن البيانات المحتمل تأثرها.\nتوثيق التقرير: 2026-12-29T00:58:50.157Z\n\n🎯 *الجمهور المعني:* الجهات المحلية ومشغلو المياه والأفراد المتأثرون\n\n📝 *الملخص*\nأكد التقرير الثاني لشركة Tenchijin أن بعض بيانات KnoWaterleak التي عهدت بها جهات حكومية محلية وعملاء آخرون تشمل أسماء وعناوين وأرقام هواتف. وتتواصل الشركة مع العملاء المتأثرين بشكل فردي. وبسبب محدودية سجلات الوصول التاريخية لا يمكن استبعاد الاطلاع أو الحصول غير المصرح به، إلا أن الشركة لم تجد دليلاً على الحصول على البيانات أو إساءة استخدامها. لم يُعلن إجمالي المتأثرين.\n\n✅ *الإجراء المطلوب*\nنسّق مع المزود بشأن الإشعارات الفردية، وراجع الوصول للحسابات والبيانات، وتحقق من الاتصالات أو الزيارات غير المتوقعة عبر القنوات الرسمية.\n\n🔗 *المصادر*\nhttps://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/\nhttps://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/",
+                "website": "العنوان: Tenchijin تؤكد احتواء ملفات خدمة المياه المحتمل تعرضها على بيانات شخصية\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث تعرض بيانات\nTLP: CLEAR\n\nنظرة عامة: أكد التقرير الثاني لشركة Tenchijin أن بعض بيانات KnoWaterleak التي عهدت بها جهات حكومية محلية وعملاء آخرون تشمل أسماء وعناوين وأرقام هواتف. وتتواصل الشركة مع العملاء المتأثرين بشكل فردي. وبسبب محدودية سجلات الوصول التاريخية لا يمكن استبعاد الاطلاع أو الحصول غير المصرح به، إلا أن الشركة لم تجد دليلاً على الحصول على البيانات أو إساءة استخدامها. لم يُعلن إجمالي المتأثرين.\n\nالتقنيات المتأثرة: KnoWaterleak\n\nالتسلسل الزمني:\n25 ديسمبر: الإفصاح الأولي عن حادث وصول سحابي مرتبط بمزود خارجي.\n28 ديسمبر: التقرير الثاني يؤكد وجود بيانات شخصية ضمن البيانات المحتمل تأثرها.\nتوثيق التقرير: 2026-12-29T00:58:50.157Z\n\nالقطاعات المتأثرة: القطاع الحكومي، قطاع الطاقة والصناعة الحيوية، قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. نسّق مع المزود بشأن الإشعارات الفردية، وراجع الوصول للحسابات والبيانات، وتحقق من الاتصالات أو الزيارات غير المتوقعة عبر القنوات الرسمية.\n\nالمراجع:\nhttps://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/\nhttps://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://tenchijin.co.jp/en/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/",
+              "https://tenchijin.co.jp/en/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+            ],
+            "checked_at": "2026-12-29T00:59:13.467Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector",
+            "Energy and Critical Manufacturing Sector",
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-tankbar-update-system-sweden-municipal-data-2026-12-28",
+      "type": "news",
+      "title": "Swedish municipal business registry provider confirms database copying",
+      "product": "Update System Business municipal registry",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T00:00:59.399Z",
+      "updated_at": "2026-12-29T00:00:59.399Z",
+      "display_identity": {
+        "product": "Update System Business municipal registry",
+        "affected_organizations": [
+          {
+            "name": "Update System",
+            "domain": "updatesystem.se"
+          },
+          {
+            "name": "Tankbar",
+            "domain": "tankbar.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-tankbar-update-system-sweden-municipal-data-2026-12-28",
+          "type": "Cyber News – Supply-chain Compromise",
+          "title": "Swedish municipal business registry provider confirms database copying",
+          "product": "Update System Business municipal registry",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T00:00:59.399Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://www.updatesystem.se/foretagsregister-utsatt-for-dataintrang/",
+            "https://tankbar.com/blogg/information-med-anledning-av-sakerhetsincident/",
+            "https://hc.arboga.se/nyheter/2026-12-28-uppdaterad-information-om-dataintrang-hos-extern-systemleverantor.html",
+            "https://www.emmaboda.se/jobb--foretagande/nyheter-for-jobb-och-foretagande/nyheter-for-jobb-och-foretagande/2026-12-28-dataintrang-hos-leverantor-av-kommunens-foretagsregister.html"
+          ],
+          "summary": "The hosting provider Tankbar detected unauthorized access on 23 December. Update System confirmed copying of Business registry databases, including historical backups and business and contact information for current and former customers. Some sole proprietor identification data and user accounts were affected; passwords were protected rather than plaintext. Some mail server configurations and additional registry records were copied. Newsletter and event participant data are only suspected to be affected. The Business service remains offline; account resets are planned before restoration. Several municipalities have confirmed investigations. Total affected persons and misuse remain unconfirmed.",
+          "recommended_action": "Affected customers should follow vendor account reset instructions, change exposed mail-server credentials and configuration as applicable, review logs, and watch for impersonation or phishing. Coordinate notification and recovery with the providers.",
+          "relevant_audience": "Municipalities and Business registry customers",
+          "display_identity": {
+            "product": "Update System Business municipal registry",
+            "affected_organizations": [
+              {
+                "name": "Update System",
+                "domain": "updatesystem.se"
+              },
+              {
+                "name": "Tankbar",
+                "domain": "tankbar.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Update System Business municipal registry"
+          ],
+          "timeline": [
+            "23 December: Tankbar detects hosting intrusion.",
+            "27–28 December: vendors confirm database copying; municipalities investigate.",
+            "Report recorded: 2026-12-29T00:00:59.399Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Supply-chain Compromise\n\n*Product:* Update System Business municipal registry\n*Affected organization:* Update System, Tankbar\n*Severity:* Not rated\n\n📅 *Timeline*\n23 December: Tankbar detects hosting intrusion.\n27–28 December: vendors confirm database copying; municipalities investigate.\nReport recorded: 2026-12-29T00:00:59.399Z\n\n🎯 *Relevant audience:* Municipalities and Business registry customers\n\n📝 *Summary*\nThe hosting provider Tankbar detected unauthorized access on 23 December. Update System confirmed copying of Business registry databases, including historical backups and business and contact information for current and former customers. Some sole proprietor identification data and user accounts were affected; passwords were protected rather than plaintext. Some mail server configurations and additional registry records were copied. Newsletter and event participant data are only suspected to be affected. The Business service remains offline; account resets are planned before restoration. Several municipalities have confirmed investigations. Total affected persons and misuse remain unconfirmed.\n\n✅ *Required action*\nAffected customers should follow vendor account reset instructions, change exposed mail-server credentials and configuration as applicable, review logs, and watch for impersonation or phishing. Coordinate notification and recovery with the providers.\n\n🔗 *Sources*\nhttps://www.updatesystem.se/foretagsregister-utsatt-for-dataintrang/\nhttps://tankbar.com/blogg/information-med-anledning-av-sakerhetsincident/\nhttps://hc.arboga.se/nyheter/2026-12-28-uppdaterad-information-om-dataintrang-hos-extern-systemleverantor.html\nhttps://www.emmaboda.se/jobb--foretagande/nyheter-for-jobb-och-foretagande/nyheter-for-jobb-och-foretagande/2026-12-28-dataintrang-hos-leverantor-av-kommunens-foretagsregister.html",
+            "website": "Title: Swedish municipal business registry provider confirms database copying\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply-chain Compromise\nTLP: CLEAR\n\nOverview: The hosting provider Tankbar detected unauthorized access on 23 December. Update System confirmed copying of Business registry databases, including historical backups and business and contact information for current and former customers. Some sole proprietor identification data and user accounts were affected; passwords were protected rather than plaintext. Some mail server configurations and additional registry records were copied. Newsletter and event participant data are only suspected to be affected. The Business service remains offline; account resets are planned before restoration. Several municipalities have confirmed investigations. Total affected persons and misuse remain unconfirmed.\n\nAffected Technologies: Update System Business municipal registry\n\nTimeline:\n23 December: Tankbar detects hosting intrusion.\n27–28 December: vendors confirm database copying; municipalities investigate.\nReport recorded: 2026-12-29T00:00:59.399Z\n\nImpacted Sectors: Government Sector, ICT Sector\n\nMitigation and Immediate Actions:\n1. Affected customers should follow vendor account reset instructions, change exposed mail-server credentials and configuration as applicable, review logs, and watch for impersonation or phishing. Coordinate notification and recovery with the providers.\n\nReferences:\nhttps://www.updatesystem.se/foretagsregister-utsatt-for-dataintrang/\nhttps://tankbar.com/blogg/information-med-anledning-av-sakerhetsincident/\nhttps://hc.arboga.se/nyheter/2026-12-28-uppdaterad-information-om-dataintrang-hos-extern-systemleverantor.html\nhttps://www.emmaboda.se/jobb--foretagande/nyheter-for-jobb-och-foretagande/nyheter-for-jobb-och-foretagande/2026-12-28-dataintrang-hos-leverantor-av-kommunens-foretagsregister.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "مزود سجلات الشركات للبلديات السويدية يؤكد نسخ قواعد بيانات",
+              "type": "خبر سيبراني – اختراق سلسلة التوريد",
+              "product": "Update System Business municipal registry",
+              "summary": "اكتشف مزود الاستضافة Tankbar وصولاً غير مصرح به في 23 ديسمبر. وأكد Update System نسخ قواعد بيانات سجلات Business، بما فيها النسخ الاحتياطية التاريخية وبيانات الشركات والتواصل لعملاء حاليين وسابقين. تأثرت بعض بيانات هوية أصحاب المؤسسات الفردية وحسابات المستخدمين، وكانت كلمات المرور محمية وليست بنص واضح. ونُسخت بعض إعدادات خوادم البريد وسجلات إضافية. أما بيانات النشرات والفعاليات فتأثرها محتمل فقط. الخدمة متوقفة مع التخطيط لإعادة تعيين الحسابات قبل الاستعادة. تحقق عدة بلديات في الحادث، ولم يتأكد إجمالي الأشخاص المتأثرين أو إساءة الاستخدام.",
+              "recommended_action": "على العملاء المتأثرين اتباع تعليمات إعادة تعيين الحسابات وتغيير بيانات اعتماد خوادم البريد وإعداداتها المتأثرة حسب الحاجة، ومراجعة السجلات والانتباه للتصيد وانتحال الهوية، والتنسيق مع المزودين بشأن الإخطار والاستعادة.",
+              "relevant_audience": "البلديات وعملاء سجلات Business",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – اختراق سلسلة التوريد\n\n*المنتج:* Update System Business municipal registry\n*الجهة المتأثرة:* Update System، Tankbar\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n23 ديسمبر: Tankbar يكتشف اختراق الاستضافة.\n27–28 ديسمبر: المزودون يؤكدون نسخ قواعد البيانات والبلديات تحقق في النطاق.\nتوثيق التقرير: 2026-12-29T00:00:59.399Z\n\n🎯 *الجمهور المعني:* البلديات وعملاء سجلات Business\n\n📝 *الملخص*\nاكتشف مزود الاستضافة Tankbar وصولاً غير مصرح به في 23 ديسمبر. وأكد Update System نسخ قواعد بيانات سجلات Business، بما فيها النسخ الاحتياطية التاريخية وبيانات الشركات والتواصل لعملاء حاليين وسابقين. تأثرت بعض بيانات هوية أصحاب المؤسسات الفردية وحسابات المستخدمين، وكانت كلمات المرور محمية وليست بنص واضح. ونُسخت بعض إعدادات خوادم البريد وسجلات إضافية. أما بيانات النشرات والفعاليات فتأثرها محتمل فقط. الخدمة متوقفة مع التخطيط لإعادة تعيين الحسابات قبل الاستعادة. تحقق عدة بلديات في الحادث، ولم يتأكد إجمالي الأشخاص المتأثرين أو إساءة الاستخدام.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين اتباع تعليمات إعادة تعيين الحسابات وتغيير بيانات اعتماد خوادم البريد وإعداداتها المتأثرة حسب الحاجة، ومراجعة السجلات والانتباه للتصيد وانتحال الهوية، والتنسيق مع المزودين بشأن الإخطار والاستعادة.\n\n🔗 *المصادر*\nhttps://www.updatesystem.se/foretagsregister-utsatt-for-dataintrang/\nhttps://tankbar.com/blogg/information-med-anledning-av-sakerhetsincident/\nhttps://hc.arboga.se/nyheter/2026-12-28-uppdaterad-information-om-dataintrang-hos-extern-systemleverantor.html\nhttps://www.emmaboda.se/jobb--foretagande/nyheter-for-jobb-och-foretagande/nyheter-for-jobb-och-foretagande/2026-12-28-dataintrang-hos-leverantor-av-kommunens-foretagsregister.html",
+                "website": "العنوان: مزود سجلات الشركات للبلديات السويدية يؤكد نسخ قواعد بيانات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق سلسلة التوريد\nTLP: CLEAR\n\nنظرة عامة: اكتشف مزود الاستضافة Tankbar وصولاً غير مصرح به في 23 ديسمبر. وأكد Update System نسخ قواعد بيانات سجلات Business، بما فيها النسخ الاحتياطية التاريخية وبيانات الشركات والتواصل لعملاء حاليين وسابقين. تأثرت بعض بيانات هوية أصحاب المؤسسات الفردية وحسابات المستخدمين، وكانت كلمات المرور محمية وليست بنص واضح. ونُسخت بعض إعدادات خوادم البريد وسجلات إضافية. أما بيانات النشرات والفعاليات فتأثرها محتمل فقط. الخدمة متوقفة مع التخطيط لإعادة تعيين الحسابات قبل الاستعادة. تحقق عدة بلديات في الحادث، ولم يتأكد إجمالي الأشخاص المتأثرين أو إساءة الاستخدام.\n\nالتقنيات المتأثرة: Update System Business municipal registry\n\nالتسلسل الزمني:\n23 ديسمبر: Tankbar يكتشف اختراق الاستضافة.\n27–28 ديسمبر: المزودون يؤكدون نسخ قواعد البيانات والبلديات تحقق في النطاق.\nتوثيق التقرير: 2026-12-29T00:00:59.399Z\n\nالقطاعات المتأثرة: القطاع الحكومي، قطاع الاتصالات وتقنية المعلومات\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على العملاء المتأثرين اتباع تعليمات إعادة تعيين الحسابات وتغيير بيانات اعتماد خوادم البريد وإعداداتها المتأثرة حسب الحاجة، ومراجعة السجلات والانتباه للتصيد وانتحال الهوية، والتنسيق مع المزودين بشأن الإخطار والاستعادة.\n\nالمراجع:\nhttps://www.updatesystem.se/foretagsregister-utsatt-for-dataintrang/\nhttps://tankbar.com/blogg/information-med-anledning-av-sakerhetsincident/\nhttps://hc.arboga.se/nyheter/2026-12-28-uppdaterad-information-om-dataintrang-hos-extern-systemleverantor.html\nhttps://www.emmaboda.se/jobb--foretagande/nyheter-for-jobb-och-foretagande/nyheter-for-jobb-och-foretagande/2026-12-28-dataintrang-hos-leverantor-av-kommunens-foretagsregister.html"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.updatesystem.se/foretagsregister-utsatt-for-dataintrang/",
+              "https://tankbar.com/blogg/information-med-anledning-av-sakerhetsincident/",
+              "https://hc.arboga.se/nyheter/2026-12-28-uppdaterad-information-om-dataintrang-hos-extern-systemleverantor.html",
+              "https://www.emmaboda.se/jobb--foretagande/nyheter-for-jobb-och-foretagande/nyheter-for-jobb-och-foretagande/2026-12-28-dataintrang-hos-leverantor-av-kommunens-foretagsregister.html"
+            ],
+            "checked_at": "2026-12-29T00:59:13.467Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector",
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-zambia-government-websites-cyberattack-2026-12-28",
+      "type": "news",
+      "title": "Zambia confirms government website compromises and begins restoring sites",
+      "product": "Government websites and CMS",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T00:00:59.399Z",
+      "updated_at": "2026-12-29T00:00:59.399Z",
+      "display_identity": {
+        "product": "Government websites and CMS",
+        "affected_organizations": [
+          {
+            "name": "Zambia Cyber Security Agency",
+            "domain": "csa.gov.zm"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-zambia-government-websites-cyberattack-2026-12-28",
+          "type": "Cyber News – Cyber Incident",
+          "title": "Zambia confirms government website compromises and begins restoring sites",
+          "product": "Government websites and CMS",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T00:00:59.399Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://diggers.news/local/2026/12/26/hackers-hijack-govt-websites-in-term-limit-protest/",
+            "https://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/",
+            "https://www.maravipost.com/zambia-starts-tracking-govt-websites-hackers/"
+          ],
+          "summary": "Zambia's Ministry of Labour and the Zambia Cyber Security Agency confirmed unauthorized access and unauthorized content on several government websites in late December. The agency said it was coordinating with the Electronic Government Division and identified weaknesses in WordPress-based sites; no specific CVE was confirmed. Reports of the 28 December briefing say ten websites had been restored. The exact number of affected systems and whether any sensitive data was taken are not independently established.",
+          "recommended_action": "Review affected CMS installations and privileged access; apply supported security updates, enforce MFA, preserve logs and verify restoration before reopening services.",
+          "relevant_audience": "Government website operators, security teams and service owners",
+          "display_identity": {
+            "product": "Government websites and CMS",
+            "affected_organizations": [
+              {
+                "name": "Zambia Cyber Security Agency",
+                "domain": "csa.gov.zm"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Government websites and CMS"
+          ],
+          "timeline": [
+            "24 December: Ministry of Labour confirms website compromise.",
+            "25 December: ZCSA acknowledges unauthorized access to several government sites.",
+            "28 December: Director's briefing reported; restoration underway.",
+            "Report recorded: 2026-12-29T00:00:59.399Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident\n\n*Product:* Government websites and CMS\n*Affected organization:* Zambia Cyber Security Agency\n*Severity:* Not rated\n\n📅 *Timeline*\n24 December: Ministry of Labour confirms website compromise.\n25 December: ZCSA acknowledges unauthorized access to several government sites.\n28 December: Director's briefing reported; restoration underway.\nReport recorded: 2026-12-29T00:00:59.399Z\n\n🎯 *Relevant audience:* Government website operators, security teams and service owners\n\n📝 *Summary*\nZambia's Ministry of Labour and the Zambia Cyber Security Agency confirmed unauthorized access and unauthorized content on several government websites in late December. The agency said it was coordinating with the Electronic Government Division and identified weaknesses in WordPress-based sites; no specific CVE was confirmed. Reports of the 28 December briefing say ten websites had been restored. The exact number of affected systems and whether any sensitive data was taken are not independently established.\n\n✅ *Required action*\nReview affected CMS installations and privileged access; apply supported security updates, enforce MFA, preserve logs and verify restoration before reopening services.\n\n🔗 *Sources*\nhttps://diggers.news/local/2026/12/26/hackers-hijack-govt-websites-in-term-limit-protest/\nhttps://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/\nhttps://www.maravipost.com/zambia-starts-tracking-govt-websites-hackers/",
+            "website": "Title: Zambia confirms government website compromises and begins restoring sites\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\n\nOverview: Zambia's Ministry of Labour and the Zambia Cyber Security Agency confirmed unauthorized access and unauthorized content on several government websites in late December. The agency said it was coordinating with the Electronic Government Division and identified weaknesses in WordPress-based sites; no specific CVE was confirmed. Reports of the 28 December briefing say ten websites had been restored. The exact number of affected systems and whether any sensitive data was taken are not independently established.\n\nAffected Technologies: Government websites and CMS\n\nTimeline:\n24 December: Ministry of Labour confirms website compromise.\n25 December: ZCSA acknowledges unauthorized access to several government sites.\n28 December: Director's briefing reported; restoration underway.\nReport recorded: 2026-12-29T00:00:59.399Z\n\nImpacted Sectors: Government Sector\n\nMitigation and Immediate Actions:\n1. Review affected CMS installations and privileged access; apply supported security updates, enforce MFA, preserve logs and verify restoration before reopening services.\n\nReferences:\nhttps://diggers.news/local/2026/12/26/hackers-hijack-govt-websites-in-term-limit-protest/\nhttps://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/\nhttps://www.maravipost.com/zambia-starts-tracking-govt-websites-hackers/"
+          },
+          "translations": {
+            "ar": {
+              "title": "زامبيا تؤكد اختراق مواقع حكومية وتبدأ استعادتها",
+              "type": "خبر سيبراني – حادث سيبراني",
+              "product": "Government websites and CMS",
+              "summary": "أكدت وزارة العمل وهيئة الأمن السيبراني في زامبيا وصولاً غير مصرح به ونشر محتوى غير مصرح به على عدة مواقع حكومية في أواخر ديسمبر. وأشارت الهيئة إلى التنسيق مع إدارة الحكومة الإلكترونية ووجود نقاط ضعف في مواقع تستخدم WordPress، دون تأكيد ثغرة محددة. وذكرت تقارير عن إحاطة 28 ديسمبر استعادة عشرة مواقع. لم يتأكد مستقلاً إجمالي الأنظمة المتأثرة أو سرقة بيانات حساسة.",
+              "recommended_action": "راجع أنظمة إدارة المحتوى المتأثرة والصلاحيات المميزة، وطبّق التحديثات المدعومة والمصادقة متعددة العوامل، واحفظ السجلات وتحقق من سلامة الاستعادة قبل إعادة فتح الخدمات.",
+              "relevant_audience": "مشغلو المواقع الحكومية وفرق الأمن ومالكو الخدمات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – حادث سيبراني\n\n*المنتج:* Government websites and CMS\n*الجهة المتأثرة:* Zambia Cyber Security Agency\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24 ديسمبر: وزارة العمل تؤكد اختراق موقعها.\n25 ديسمبر: هيئة الأمن السيبراني تؤكد وصولاً غير مصرح به إلى عدة مواقع حكومية.\n28 ديسمبر: تقارير عن إحاطة الهيئة واستعادة المواقع.\nتوثيق التقرير: 2026-12-29T00:00:59.399Z\n\n🎯 *الجمهور المعني:* مشغلو المواقع الحكومية وفرق الأمن ومالكو الخدمات\n\n📝 *الملخص*\nأكدت وزارة العمل وهيئة الأمن السيبراني في زامبيا وصولاً غير مصرح به ونشر محتوى غير مصرح به على عدة مواقع حكومية في أواخر ديسمبر. وأشارت الهيئة إلى التنسيق مع إدارة الحكومة الإلكترونية ووجود نقاط ضعف في مواقع تستخدم WordPress، دون تأكيد ثغرة محددة. وذكرت تقارير عن إحاطة 28 ديسمبر استعادة عشرة مواقع. لم يتأكد مستقلاً إجمالي الأنظمة المتأثرة أو سرقة بيانات حساسة.\n\n✅ *الإجراء المطلوب*\nراجع أنظمة إدارة المحتوى المتأثرة والصلاحيات المميزة، وطبّق التحديثات المدعومة والمصادقة متعددة العوامل، واحفظ السجلات وتحقق من سلامة الاستعادة قبل إعادة فتح الخدمات.\n\n🔗 *المصادر*\nhttps://diggers.news/local/2026/12/26/hackers-hijack-govt-websites-in-term-limit-protest/\nhttps://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/\nhttps://www.maravipost.com/zambia-starts-tracking-govt-websites-hackers/",
+                "website": "العنوان: زامبيا تؤكد اختراق مواقع حكومية وتبدأ استعادتها\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سيبراني\nTLP: CLEAR\n\nنظرة عامة: أكدت وزارة العمل وهيئة الأمن السيبراني في زامبيا وصولاً غير مصرح به ونشر محتوى غير مصرح به على عدة مواقع حكومية في أواخر ديسمبر. وأشارت الهيئة إلى التنسيق مع إدارة الحكومة الإلكترونية ووجود نقاط ضعف في مواقع تستخدم WordPress، دون تأكيد ثغرة محددة. وذكرت تقارير عن إحاطة 28 ديسمبر استعادة عشرة مواقع. لم يتأكد مستقلاً إجمالي الأنظمة المتأثرة أو سرقة بيانات حساسة.\n\nالتقنيات المتأثرة: Government websites and CMS\n\nالتسلسل الزمني:\n24 ديسمبر: وزارة العمل تؤكد اختراق موقعها.\n25 ديسمبر: هيئة الأمن السيبراني تؤكد وصولاً غير مصرح به إلى عدة مواقع حكومية.\n28 ديسمبر: تقارير عن إحاطة الهيئة واستعادة المواقع.\nتوثيق التقرير: 2026-12-29T00:00:59.399Z\n\nالقطاعات المتأثرة: القطاع الحكومي\n\nإجراءات التخفيف والإجراءات الفورية:\n1. راجع أنظمة إدارة المحتوى المتأثرة والصلاحيات المميزة، وطبّق التحديثات المدعومة والمصادقة متعددة العوامل، واحفظ السجلات وتحقق من سلامة الاستعادة قبل إعادة فتح الخدمات.\n\nالمراجع:\nhttps://diggers.news/local/2026/12/26/hackers-hijack-govt-websites-in-term-limit-protest/\nhttps://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/\nhttps://www.maravipost.com/zambia-starts-tracking-govt-websites-hackers/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://diggers.news/local/2026/12/26/hackers-hijack-govt-websites-in-term-limit-protest/",
+              "https://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/",
+              "https://www.maravipost.com/zambia-starts-tracking-govt-websites-hackers/"
+            ],
+            "checked_at": "2026-12-29T00:59:13.467Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-bandhan-bank-cyber-incident-2026-12-28",
       "type": "news",
@@ -72449,12 +72935,12 @@
     {
       "id": "news-115dd1",
       "type": "news",
-      "title": "U.S. Financial Crimes Enforcement Network (FinCEN) — Confirmed Cyber Incident",
-      "product": "U.S. Financial Crimes Enforcement Network (FinCEN)",
+      "title": "FinCEN confirms containment and phased service restoration following cyber incident",
+      "product": "FinCEN BSA reporting and FI Portal",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-11-25T03:30:29.071Z",
-      "updated_at": "2026-11-25T03:30:29.071Z",
+      "updated_at": "2026-12-29T00:58:50.157Z",
       "events": [
         {
           "id": "evt-2026-11-25-15ong52",
@@ -72468,8 +72954,86 @@
           "summary": "FinCEN disclosed unauthorized access to a limited subset of systems and took some systems offline as a precaution. It has not disclosed which data, if any, was accessed. In a separate order addressing the filing disruption, FinCEN extended eligible submissions originally due 18 November through 29 December to 30 December 2026. This is not a blanket extension.",
           "recommended_action": "1. Check which submissions qualify under the official order. Other applicable AML/CFT obligations remain in effect. 2. For urgent suspicious activity information, FinCEN says its Financial Institutions Hotline remains available.",
           "product": "U.S. Financial Crimes Enforcement Network (FinCEN)"
+        },
+        {
+          "id": "evt-live-fincen-security-and-service-recovery-2026-12-28",
+          "type": "Cyber News – Remediation Update",
+          "title": "FinCEN confirms containment and phased service restoration following cyber incident",
+          "product": "FinCEN BSA reporting and FI Portal",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T00:58:50.157Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf",
+            "https://bsaefiling.fincen.gov/SDTM"
+          ],
+          "summary": "In its 28 December FAQ, FinCEN said its investigation found no evidence of a persistent threat or access to law-enforcement, regulatory or financial-institution systems through the incident. It found no exposure of SDTM or the FI Portal. SDTM resumed normal operation on 14 December after security verification and key replacement; the web filing interface remained available. Restoration of the FI Portal still requires remediation and validation. Affected filers have specific regulatory relief; the agency has not declared all services restored.",
+          "recommended_action": "Follow FinCEN's official recovery instructions, verify new authentication keys and report status, and avoid duplicate submissions when acknowledgements are delayed. Check applicable filing relief with the official FAQ.",
+          "relevant_audience": "Financial institutions and FinCEN reporting service users",
+          "display_identity": {
+            "product": "FinCEN BSA reporting and FI Portal",
+            "affected_organizations": [
+              {
+                "name": "Financial Crimes Enforcement Network (FinCEN)",
+                "domain": "fincen.gov"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "FinCEN BSA reporting and FI Portal"
+          ],
+          "timeline": [
+            "18 November: FinCEN took systems offline following unusual activity.",
+            "14 December: SDTM restored after testing and new authentication keys.",
+            "28 December: FAQ confirms containment; FI Portal restoration remains pending.",
+            "Report recorded: 2026-12-29T00:58:50.157Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Remediation Update\n\n*Product:* FinCEN BSA reporting and FI Portal\n*Affected organization:* Financial Crimes Enforcement Network (FinCEN)\n*Severity:* Not rated\n\n📅 *Timeline*\n18 November: FinCEN took systems offline following unusual activity.\n14 December: SDTM restored after testing and new authentication keys.\n28 December: FAQ confirms containment; FI Portal restoration remains pending.\nReport recorded: 2026-12-29T00:58:50.157Z\n\n🎯 *Relevant audience:* Financial institutions and FinCEN reporting service users\n\n📝 *Summary*\nIn its 28 December FAQ, FinCEN said its investigation found no evidence of a persistent threat or access to law-enforcement, regulatory or financial-institution systems through the incident. It found no exposure of SDTM or the FI Portal. SDTM resumed normal operation on 14 December after security verification and key replacement; the web filing interface remained available. Restoration of the FI Portal still requires remediation and validation. Affected filers have specific regulatory relief; the agency has not declared all services restored.\n\n✅ *Required action*\nFollow FinCEN's official recovery instructions, verify new authentication keys and report status, and avoid duplicate submissions when acknowledgements are delayed. Check applicable filing relief with the official FAQ.\n\n🔗 *Sources*\nhttps://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf\nhttps://bsaefiling.fincen.gov/SDTM",
+            "website": "Title: FinCEN confirms containment and phased service restoration following cyber incident\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Remediation Update\nTLP: CLEAR\n\nOverview: In its 28 December FAQ, FinCEN said its investigation found no evidence of a persistent threat or access to law-enforcement, regulatory or financial-institution systems through the incident. It found no exposure of SDTM or the FI Portal. SDTM resumed normal operation on 14 December after security verification and key replacement; the web filing interface remained available. Restoration of the FI Portal still requires remediation and validation. Affected filers have specific regulatory relief; the agency has not declared all services restored.\n\nAffected Technologies: FinCEN BSA reporting and FI Portal\n\nTimeline:\n18 November: FinCEN took systems offline following unusual activity.\n14 December: SDTM restored after testing and new authentication keys.\n28 December: FAQ confirms containment; FI Portal restoration remains pending.\nReport recorded: 2026-12-29T00:58:50.157Z\n\nImpacted Sectors: Government Sector, Financial Sector\n\nMitigation and Immediate Actions:\n1. Follow FinCEN's official recovery instructions, verify new authentication keys and report status, and avoid duplicate submissions when acknowledgements are delayed. Check applicable filing relief with the official FAQ.\n\nReferences:\nhttps://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf\nhttps://bsaefiling.fincen.gov/SDTM"
+          },
+          "translations": {
+            "ar": {
+              "title": "FinCEN تؤكد احتواء الحادث السيبراني واستعادة الخدمات تدريجياً",
+              "type": "خبر سيبراني – تحديث المعالجة",
+              "product": "FinCEN BSA reporting and FI Portal",
+              "summary": "أوضحت FinCEN في الأسئلة الشائعة المنشورة في 28 ديسمبر عدم وجود دليل على استمرار التهديد أو الوصول عبر الحادث إلى أنظمة إنفاذ القانون أو الجهات الرقابية أو المؤسسات المالية. ولم تجد تعرضاً لخدمتي SDTM وFI Portal. استؤنفت SDTM في 14 ديسمبر بعد التحقق الأمني واستبدال مفاتيح المصادقة، وظلت واجهة التقارير الإلكترونية متاحة. ما زالت استعادة FI Portal تتطلب المعالجة والتحقق. توجد تسهيلات تنظيمية محددة للجهات المتأثرة، ولم تعلن الهيئة استعادة كل الخدمات.",
+              "recommended_action": "اتبع تعليمات الاستعادة الرسمية وتحقق من مفاتيح المصادقة الجديدة وحالة التقارير، وتجنب إعادة إرسال التقارير بسبب تأخر الإشعارات وحده. راجع التسهيلات المنطبقة في الأسئلة الشائعة الرسمية.",
+              "relevant_audience": "المؤسسات المالية ومستخدمو خدمات التقارير لدى FinCEN",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تحديث المعالجة\n\n*المنتج:* FinCEN BSA reporting and FI Portal\n*الجهة المتأثرة:* Financial Crimes Enforcement Network (FinCEN)\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n18 نوفمبر: عزل أنظمة بعد رصد نشاط غير معتاد.\n14 ديسمبر: استعادة SDTM عقب الاختبار وإصدار مفاتيح مصادقة جديدة.\n28 ديسمبر: تأكيد الاحتواء واستمرار العمل على استعادة FI Portal.\nتوثيق التقرير: 2026-12-29T00:58:50.157Z\n\n🎯 *الجمهور المعني:* المؤسسات المالية ومستخدمو خدمات التقارير لدى FinCEN\n\n📝 *الملخص*\nأوضحت FinCEN في الأسئلة الشائعة المنشورة في 28 ديسمبر عدم وجود دليل على استمرار التهديد أو الوصول عبر الحادث إلى أنظمة إنفاذ القانون أو الجهات الرقابية أو المؤسسات المالية. ولم تجد تعرضاً لخدمتي SDTM وFI Portal. استؤنفت SDTM في 14 ديسمبر بعد التحقق الأمني واستبدال مفاتيح المصادقة، وظلت واجهة التقارير الإلكترونية متاحة. ما زالت استعادة FI Portal تتطلب المعالجة والتحقق. توجد تسهيلات تنظيمية محددة للجهات المتأثرة، ولم تعلن الهيئة استعادة كل الخدمات.\n\n✅ *الإجراء المطلوب*\nاتبع تعليمات الاستعادة الرسمية وتحقق من مفاتيح المصادقة الجديدة وحالة التقارير، وتجنب إعادة إرسال التقارير بسبب تأخر الإشعارات وحده. راجع التسهيلات المنطبقة في الأسئلة الشائعة الرسمية.\n\n🔗 *المصادر*\nhttps://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf\nhttps://bsaefiling.fincen.gov/SDTM",
+                "website": "العنوان: FinCEN تؤكد احتواء الحادث السيبراني واستعادة الخدمات تدريجياً\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث المعالجة\nTLP: CLEAR\n\nنظرة عامة: أوضحت FinCEN في الأسئلة الشائعة المنشورة في 28 ديسمبر عدم وجود دليل على استمرار التهديد أو الوصول عبر الحادث إلى أنظمة إنفاذ القانون أو الجهات الرقابية أو المؤسسات المالية. ولم تجد تعرضاً لخدمتي SDTM وFI Portal. استؤنفت SDTM في 14 ديسمبر بعد التحقق الأمني واستبدال مفاتيح المصادقة، وظلت واجهة التقارير الإلكترونية متاحة. ما زالت استعادة FI Portal تتطلب المعالجة والتحقق. توجد تسهيلات تنظيمية محددة للجهات المتأثرة، ولم تعلن الهيئة استعادة كل الخدمات.\n\nالتقنيات المتأثرة: FinCEN BSA reporting and FI Portal\n\nالتسلسل الزمني:\n18 نوفمبر: عزل أنظمة بعد رصد نشاط غير معتاد.\n14 ديسمبر: استعادة SDTM عقب الاختبار وإصدار مفاتيح مصادقة جديدة.\n28 ديسمبر: تأكيد الاحتواء واستمرار العمل على استعادة FI Portal.\nتوثيق التقرير: 2026-12-29T00:58:50.157Z\n\nالقطاعات المتأثرة: القطاع الحكومي، القطاع المالي\n\nإجراءات التخفيف والإجراءات الفورية:\n1. اتبع تعليمات الاستعادة الرسمية وتحقق من مفاتيح المصادقة الجديدة وحالة التقارير، وتجنب إعادة إرسال التقارير بسبب تأخر الإشعارات وحده. راجع التسهيلات المنطبقة في الأسئلة الشائعة الرسمية.\n\nالمراجع:\nhttps://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf\nhttps://bsaefiling.fincen.gov/SDTM"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf",
+              "https://bsaefiling.fincen.gov/SDTM"
+            ],
+            "checked_at": "2026-12-29T00:59:13.467Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector",
+            "Financial Sector"
+          ]
         }
-      ]
+      ],
+      "display_identity": {
+        "product": "FinCEN BSA reporting and FI Portal",
+        "affected_organizations": [
+          {
+            "name": "Financial Crimes Enforcement Network (FinCEN)",
+            "domain": "fincen.gov"
+          }
+        ]
+      }
     },
     {
       "id": "news-1394uom",
