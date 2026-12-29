@@ -16,12 +16,369 @@
     }
   },
   "counts": {
-    "records": 2241,
-    "vulnerability": 563,
-    "news": 1678,
-    "updates": 2260
+    "records": 2244,
+    "vulnerability": 565,
+    "news": 1679,
+    "updates": 2263
   },
   "items": [
+    {
+      "id": "news-live-ansible-galaxy-registry-breach-2026-12-28",
+      "type": "news",
+      "title": "Ansible Galaxy confirms security incident and suspends registry",
+      "product": "Ansible Galaxy",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T04:56:26.194Z",
+      "updated_at": "2026-12-29T04:56:26.194Z",
+      "display_identity": {
+        "product": "Ansible Galaxy",
+        "company": {
+          "name": "Red Hat",
+          "domain": "redhat.com"
+        },
+        "affected_organizations": [
+          {
+            "name": "Ansible Community Galaxy",
+            "domain": "ansible.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-ansible-galaxy-registry-breach-2026-12-28",
+          "type": "Cyber News – Cyber Incident",
+          "title": "Ansible Galaxy confirms security incident and suspends registry",
+          "product": "Ansible Galaxy",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T04:56:26.194Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041",
+            "https://lava.security/blog/ansible-galaxy-compromise",
+            "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+          ],
+          "summary": "The Ansible Community team confirmed a security incident and took the registry offline, rotated credentials and invalidated sessions. Lava Security says it found a production compromise on 26 December, with the reported attack dating to 7 December. StepSecurity reviewed 1,026 recoverable collection versions; no malicious alteration of those installable collections was identified, but its review does not cover every artifact or interval. Downstream compromise and actual theft of user tokens are not confirmed. There is no confirmed restoration time.",
+          "recommended_action": "Inventory collections retrieved from Galaxy since 7 December, including CI/CD caches. Verify integrity against trusted releases and previously recorded hashes. Investigate unexplained discrepancies, rotate affected credentials where warranted and follow the official incident notice.",
+          "relevant_audience": "Infrastructure automation, DevOps and security teams",
+          "display_identity": {
+            "product": "Ansible Galaxy",
+            "company": {
+              "name": "Red Hat",
+              "domain": "redhat.com"
+            },
+            "affected_organizations": [
+              {
+                "name": "Ansible Community Galaxy",
+                "domain": "ansible.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Ansible Galaxy public automation collection registry"
+          ],
+          "timeline": [
+            "7 December: suspected attack date reported by Lava.",
+            "26 December: compromise discovered and registry taken offline.",
+            "28 December: community confirmation and researcher publications.",
+            "Report recorded: 2026-12-29T04:56:26.194Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Cyber Incident\n\n*Product:* Ansible Galaxy\n*Affected organization:* Ansible Community Galaxy\n*Severity:* Not rated\n*Affected technologies:* Ansible Galaxy public automation collection registry\n\n📅 *Timeline*\n7 December: suspected attack date reported by Lava.\n26 December: compromise discovered and registry taken offline.\n28 December: community confirmation and researcher publications.\nReport recorded: 2026-12-29T04:56:26.194Z\n\n🎯 *Relevant audience:* Infrastructure automation, DevOps and security teams\n\n📝 *Summary*\nThe Ansible Community team confirmed a security incident and took the registry offline, rotated credentials and invalidated sessions. Lava Security says it found a production compromise on 26 December, with the reported attack dating to 7 December. StepSecurity reviewed 1,026 recoverable collection versions; no malicious alteration of those installable collections was identified, but its review does not cover every artifact or interval. Downstream compromise and actual theft of user tokens are not confirmed. There is no confirmed restoration time.\n\n✅ *Required action*\nInventory collections retrieved from Galaxy since 7 December, including CI/CD caches. Verify integrity against trusted releases and previously recorded hashes. Investigate unexplained discrepancies, rotate affected credentials where warranted and follow the official incident notice.\n\n🔗 *Sources*\nhttps://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041\nhttps://lava.security/blog/ansible-galaxy-compromise\nhttps://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
+            "website": "Title: Ansible Galaxy confirms security incident and suspends registry\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\n\nOverview: The Ansible Community team confirmed a security incident and took the registry offline, rotated credentials and invalidated sessions. Lava Security says it found a production compromise on 26 December, with the reported attack dating to 7 December. StepSecurity reviewed 1,026 recoverable collection versions; no malicious alteration of those installable collections was identified, but its review does not cover every artifact or interval. Downstream compromise and actual theft of user tokens are not confirmed. There is no confirmed restoration time.\n\nAffected Technologies: Ansible Galaxy public automation collection registry\n\nTimeline:\n7 December: suspected attack date reported by Lava.\n26 December: compromise discovered and registry taken offline.\n28 December: community confirmation and researcher publications.\nReport recorded: 2026-12-29T04:56:26.194Z\n\nMitigation and Immediate Actions:\n1. Inventory collections retrieved from Galaxy since 7 December, including CI/CD caches. Verify integrity against trusted releases and previously recorded hashes. Investigate unexplained discrepancies, rotate affected credentials where warranted and follow the official incident notice.\n\nReferences:\nhttps://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041\nhttps://lava.security/blog/ansible-galaxy-compromise\nhttps://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+          },
+          "translations": {
+            "ar": {
+              "title": "Ansible Galaxy تؤكد حادثاً سيبرانياً وتوقف سجل البرمجيات",
+              "type": "خبر سيبراني – حادث سيبراني",
+              "product": "Ansible Galaxy",
+              "summary": "أكد فريق مجتمع Ansible حادثاً أمنياً وأوقف السجل وغيّر بيانات الاعتماد وأبطل الجلسات. وأفادت Lava Security باكتشاف اختراق بيئة الإنتاج في 26 ديسمبر مع إرجاع الهجوم المبلغ عنه إلى 7 ديسمبر. راجعت StepSecurity عدد 1,026 إصداراً متاحاً من المجموعات ولم ترصد تعديلاً ضاراً فيها، لكن المراجعة لا تشمل جميع الملفات والفترات. لم يتأكد اختراق الجهات المستخدمة أو سرقة رموز المستخدمين فعلياً، ولا يوجد موعد مؤكد لاستعادة الخدمة.",
+              "recommended_action": "احصر المجموعات التي نُزّلت من Galaxy منذ 7 ديسمبر، بما فيها ذاكرات CI/CD المؤقتة. تحقق من سلامتها مقابل الإصدارات الموثوقة والبصمات المسجلة سابقاً. حقق في الاختلافات غير المبررة وغيّر بيانات الاعتماد المتأثرة عند الحاجة وتابع التنبيه الرسمي.",
+              "relevant_audience": "فرق أتمتة البنية التحتية وDevOps والأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – حادث سيبراني\n\n*المنتج:* Ansible Galaxy\n*الجهة المتأثرة:* Ansible Community Galaxy\n*الخطورة:* غير مصنفة\n*التقنيات المتأثرة:* سجل مجموعات الأتمتة العام Ansible Galaxy\n\n📅 *التسلسل الزمني*\n7 ديسمبر: تاريخ الهجوم المحتمل بحسب Lava.\n26 ديسمبر: اكتشاف الاختراق وإيقاف السجل.\n28 ديسمبر: تأكيد المجتمع ونشر تقارير الباحثين.\nتوثيق التقرير: 2026-12-29T04:56:26.194Z\n\n🎯 *الجمهور المعني:* فرق أتمتة البنية التحتية وDevOps والأمن\n\n📝 *الملخص*\nأكد فريق مجتمع Ansible حادثاً أمنياً وأوقف السجل وغيّر بيانات الاعتماد وأبطل الجلسات. وأفادت Lava Security باكتشاف اختراق بيئة الإنتاج في 26 ديسمبر مع إرجاع الهجوم المبلغ عنه إلى 7 ديسمبر. راجعت StepSecurity عدد 1,026 إصداراً متاحاً من المجموعات ولم ترصد تعديلاً ضاراً فيها، لكن المراجعة لا تشمل جميع الملفات والفترات. لم يتأكد اختراق الجهات المستخدمة أو سرقة رموز المستخدمين فعلياً، ولا يوجد موعد مؤكد لاستعادة الخدمة.\n\n✅ *الإجراء المطلوب*\nاحصر المجموعات التي نُزّلت من Galaxy منذ 7 ديسمبر، بما فيها ذاكرات CI/CD المؤقتة. تحقق من سلامتها مقابل الإصدارات الموثوقة والبصمات المسجلة سابقاً. حقق في الاختلافات غير المبررة وغيّر بيانات الاعتماد المتأثرة عند الحاجة وتابع التنبيه الرسمي.\n\n🔗 *المصادر*\nhttps://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041\nhttps://lava.security/blog/ansible-galaxy-compromise\nhttps://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
+                "website": "العنوان: Ansible Galaxy تؤكد حادثاً سيبرانياً وتوقف سجل البرمجيات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سيبراني\nTLP: CLEAR\n\nنظرة عامة: أكد فريق مجتمع Ansible حادثاً أمنياً وأوقف السجل وغيّر بيانات الاعتماد وأبطل الجلسات. وأفادت Lava Security باكتشاف اختراق بيئة الإنتاج في 26 ديسمبر مع إرجاع الهجوم المبلغ عنه إلى 7 ديسمبر. راجعت StepSecurity عدد 1,026 إصداراً متاحاً من المجموعات ولم ترصد تعديلاً ضاراً فيها، لكن المراجعة لا تشمل جميع الملفات والفترات. لم يتأكد اختراق الجهات المستخدمة أو سرقة رموز المستخدمين فعلياً، ولا يوجد موعد مؤكد لاستعادة الخدمة.\n\nالتقنيات المتأثرة: سجل مجموعات الأتمتة العام Ansible Galaxy\n\nالتسلسل الزمني:\n7 ديسمبر: تاريخ الهجوم المحتمل بحسب Lava.\n26 ديسمبر: اكتشاف الاختراق وإيقاف السجل.\n28 ديسمبر: تأكيد المجتمع ونشر تقارير الباحثين.\nتوثيق التقرير: 2026-12-29T04:56:26.194Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. احصر المجموعات التي نُزّلت من Galaxy منذ 7 ديسمبر، بما فيها ذاكرات CI/CD المؤقتة. تحقق من سلامتها مقابل الإصدارات الموثوقة والبصمات المسجلة سابقاً. حقق في الاختلافات غير المبررة وغيّر بيانات الاعتماد المتأثرة عند الحاجة وتابع التنبيه الرسمي.\n\nالمراجع:\nhttps://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041\nhttps://lava.security/blog/ansible-galaxy-compromise\nhttps://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041",
+              "https://lava.security/blog/ansible-galaxy-compromise",
+              "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+            ],
+            "checked_at": "2026-12-29T04:56:26.194Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": []
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-90436-citrix-xenmobile",
+      "type": "vulnerability",
+      "title": "Citrix confirms exploitation of critical XenMobile Server vulnerability",
+      "product": "Citrix Endpoint Management – XenMobile Server",
+      "cves": [
+        "CVE-2026-90436"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-29T04:56:26.194Z",
+      "updated_at": "2026-12-29T04:56:26.194Z",
+      "display_identity": {
+        "product": "Citrix Endpoint Management – XenMobile Server",
+        "company": {
+          "name": "Citrix",
+          "domain": "citrix.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-citrix-xenmobile-cve-2026-90436-2026-12-28",
+          "type": "Vulnerability Alert",
+          "title": "Citrix confirms exploitation of critical XenMobile Server vulnerability",
+          "product": "Citrix Endpoint Management – XenMobile Server",
+          "severity": "Critical",
+          "cves": [
+            "CVE-2026-90436"
+          ],
+          "reported_at": "2026-12-29T04:56:26.194Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+          ],
+          "summary": "Citrix confirmed observed attacks against unmitigated XenMobile Server installations affected by CVE-2026-90436, involving an Apache Axis component. Citrix rates the issue Critical and recommends installing the hotfix versions promptly. Citrix says required mitigations for its managed Endpoint Management cloud services are in place. Customer data-theft reporting is separate and not established by this bulletin.",
+          "recommended_action": "Install 10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix (or later supported releases). Where applicable, apply updated NetScaler WAF signatures as a temporary mitigation, review exposure and investigate signs of prior compromise.",
+          "relevant_audience": "Citrix XenMobile Server administrators and security teams",
+          "display_identity": {
+            "product": "Citrix Endpoint Management – XenMobile Server",
+            "company": {
+              "name": "Citrix",
+              "domain": "citrix.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "10.15 before Rolling Patch 15; 10.16 before Rolling Patch 10"
+          ],
+          "timeline": [
+            "28 December: Citrix security bulletin confirms observed exploitation.",
+            "Report recorded: 2026-12-29T04:56:26.194Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Citrix Endpoint Management – XenMobile Server\n*Severity:* Critical\n*CVE:* CVE-2026-90436\n*Affected technologies:* 10.15 before Rolling Patch 15; 10.16 before Rolling Patch 10\n\n📅 *Timeline*\n28 December: Citrix security bulletin confirms observed exploitation.\nReport recorded: 2026-12-29T04:56:26.194Z\n\n🎯 *Relevant audience:* Citrix XenMobile Server administrators and security teams\n\n📝 *Summary*\nCitrix confirmed observed attacks against unmitigated XenMobile Server installations affected by CVE-2026-90436, involving an Apache Axis component. Citrix rates the issue Critical and recommends installing the hotfix versions promptly. Citrix says required mitigations for its managed Endpoint Management cloud services are in place. Customer data-theft reporting is separate and not established by this bulletin.\n\n✅ *Required action*\nInstall 10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix (or later supported releases). Where applicable, apply updated NetScaler WAF signatures as a temporary mitigation, review exposure and investigate signs of prior compromise.\n\n🔗 *Sources*\nhttps://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html",
+            "website": "Title: Citrix confirms exploitation of critical XenMobile Server vulnerability\nSeverity Level: Critical\nReference No.: CVE-2026-90436\nDate: Pending publication approval\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-90436\n\nOverview: Citrix confirmed observed attacks against unmitigated XenMobile Server installations affected by CVE-2026-90436, involving an Apache Axis component. Citrix rates the issue Critical and recommends installing the hotfix versions promptly. Citrix says required mitigations for its managed Endpoint Management cloud services are in place. Customer data-theft reporting is separate and not established by this bulletin.\n\nAffected Technologies: 10.15 before Rolling Patch 15; 10.16 before Rolling Patch 10\n\nTimeline:\n28 December: Citrix security bulletin confirms observed exploitation.\nReport recorded: 2026-12-29T04:56:26.194Z\n\nMitigation and Immediate Actions:\n1. Install 10.15 Rolling Patch 15 Hotfix or 10.16 Rolling Patch 10 Hotfix (or later supported releases). Where applicable, apply updated NetScaler WAF signatures as a temporary mitigation, review exposure and investigate signs of prior compromise.\n\nReferences:\nhttps://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "Citrix تؤكد استغلال ثغرة حرجة في XenMobile Server",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Citrix Endpoint Management – XenMobile Server",
+              "summary": "أكدت Citrix رصد استغلال الثغرة CVE-2026-90436 ضد خوادم XenMobile Server التي لم تُطبق عليها إجراءات التخفيف، والمتعلقة بمكون Apache Axis. صنّفت الشركة الثغرة حرجة وأوصت بتثبيت الإصدارات المصححة سريعاً. وأفادت بتطبيق المعالجات اللازمة لخدمات Endpoint Management السحابية التي تديرها. لا يثبت هذا التنبيه وحده التقارير المتعلقة بسرقة بيانات العملاء.",
+              "recommended_action": "ثبّت 10.15 Rolling Patch 15 Hotfix أو 10.16 Rolling Patch 10 Hotfix أو الإصدارات المدعومة الأحدث. عند الملاءمة طبّق توقيعات NetScaler WAF المحدثة كإجراء تخفيف مؤقت، وراجع الانكشاف وافحص مؤشرات الاختراق السابق.",
+              "relevant_audience": "مسؤولو خوادم Citrix XenMobile وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Citrix Endpoint Management – XenMobile Server\n*الخطورة:* حرجة\n*CVE:* CVE-2026-90436\n*التقنيات المتأثرة:* 10.15 قبل Rolling Patch 15؛ و10.16 قبل Rolling Patch 10\n\n📅 *التسلسل الزمني*\n28 ديسمبر: تنبيه Citrix يؤكد رصد استغلال فعلي.\nتوثيق التقرير: 2026-12-29T04:56:26.194Z\n\n🎯 *الجمهور المعني:* مسؤولو خوادم Citrix XenMobile وفرق الأمن\n\n📝 *الملخص*\nأكدت Citrix رصد استغلال الثغرة CVE-2026-90436 ضد خوادم XenMobile Server التي لم تُطبق عليها إجراءات التخفيف، والمتعلقة بمكون Apache Axis. صنّفت الشركة الثغرة حرجة وأوصت بتثبيت الإصدارات المصححة سريعاً. وأفادت بتطبيق المعالجات اللازمة لخدمات Endpoint Management السحابية التي تديرها. لا يثبت هذا التنبيه وحده التقارير المتعلقة بسرقة بيانات العملاء.\n\n✅ *الإجراء المطلوب*\nثبّت 10.15 Rolling Patch 15 Hotfix أو 10.16 Rolling Patch 10 Hotfix أو الإصدارات المدعومة الأحدث. عند الملاءمة طبّق توقيعات NetScaler WAF المحدثة كإجراء تخفيف مؤقت، وراجع الانكشاف وافحص مؤشرات الاختراق السابق.\n\n🔗 *المصادر*\nhttps://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html",
+                "website": "العنوان: Citrix تؤكد استغلال ثغرة حرجة في XenMobile Server\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-90436\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-90436\n\nنظرة عامة: أكدت Citrix رصد استغلال الثغرة CVE-2026-90436 ضد خوادم XenMobile Server التي لم تُطبق عليها إجراءات التخفيف، والمتعلقة بمكون Apache Axis. صنّفت الشركة الثغرة حرجة وأوصت بتثبيت الإصدارات المصححة سريعاً. وأفادت بتطبيق المعالجات اللازمة لخدمات Endpoint Management السحابية التي تديرها. لا يثبت هذا التنبيه وحده التقارير المتعلقة بسرقة بيانات العملاء.\n\nالتقنيات المتأثرة: 10.15 قبل Rolling Patch 15؛ و10.16 قبل Rolling Patch 10\n\nالتسلسل الزمني:\n28 ديسمبر: تنبيه Citrix يؤكد رصد استغلال فعلي.\nتوثيق التقرير: 2026-12-29T04:56:26.194Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت 10.15 Rolling Patch 15 Hotfix أو 10.16 Rolling Patch 10 Hotfix أو الإصدارات المدعومة الأحدث. عند الملاءمة طبّق توقيعات NetScaler WAF المحدثة كإجراء تخفيف مؤقت، وراجع الانكشاف وافحص مؤشرات الاختراق السابق.\n\nالمراجع:\nhttps://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+            ],
+            "checked_at": "2026-12-29T04:56:26.194Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Critical",
+          "impacted_sectors": [],
+          "assessment": {
+            "vendor": "Citrix",
+            "product": "Citrix Endpoint Management – XenMobile Server",
+            "exploitability_status": "confirmed_exploitation",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+              ],
+              "notes": "Vendor bulletin confirms observed exploitation.",
+              "reviewed_at": "2026-12-29T04:56:26.194Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+              ],
+              "notes": "Typical public exposure for this exact affected deployment not established.",
+              "reviewed_at": "2026-12-29T04:56:26.194Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-90436",
+                "product": "Citrix Endpoint Management – XenMobile Server",
+                "affected_versions": "10.15 before Rolling Patch 15; 10.16 before Rolling Patch 10",
+                "fixed_versions": [
+                  "10.15 Rolling Patch 15 Hotfix and later",
+                  "10.16 Rolling Patch 10 Hotfix and later"
+                ],
+                "source": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "confirmed_exploitation"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cve-2026-160357",
+      "type": "vulnerability",
+      "title": "Critical unauthenticated remote code execution vulnerability in Hitachi Content Platform",
+      "product": "Hitachi Content Platform (HCP)",
+      "cves": [
+        "CVE-2026-160357"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-29T03:58:03.294Z",
+      "updated_at": "2026-12-29T03:58:03.294Z",
+      "display_identity": {
+        "product": "Hitachi Content Platform (HCP)",
+        "company": {
+          "name": "Hitachi Vantara",
+          "domain": "hitachivantara.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-160357-2026-12-28",
+          "type": "Vulnerability Alert",
+          "title": "Critical unauthenticated remote code execution vulnerability in Hitachi Content Platform",
+          "product": "Hitachi Content Platform (HCP)",
+          "severity": "Critical",
+          "cvss": 9.3,
+          "cves": [
+            "CVE-2026-160357"
+          ],
+          "reported_at": "2026-12-29T03:58:03.294Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?isfavorite=false&page=1&position=1&q=CVE-2026-160357&solutionid=261228141630363",
+            "https://www.cve.org/CVERecord?id=CVE-2026-160357",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160357.json"
+          ],
+          "summary": "Hitachi Vantara disclosed a Critical vulnerability in Hitachi Content Platform's metadata query API that may allow unauthenticated remote code execution. Exploitation requires the affected API to be enabled and reachable. No fixed version, confirmed real-world exploitation or public proof of concept was identified. Typical internet exposure is unconfirmed.",
+          "recommended_action": "Review exposure and dependencies. Following vendor guidance, disable the metadata query API where operationally feasible, restrict access to trusted networks and coordinate further mitigations with Hitachi Vantara support. Review prior exposure and preserve relevant logs.",
+          "relevant_audience": "Enterprise storage administrators and security teams",
+          "display_identity": {
+            "product": "Hitachi Content Platform (HCP)",
+            "company": {
+              "name": "Hitachi Vantara",
+              "domain": "hitachivantara.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "HCP 9.7.x through 10.1.1.14 (vendor: versions through 10.1.1.14)"
+          ],
+          "timeline": [
+            "28 December: manufacturer advisory and CNA record published.",
+            "Report recorded: 2026-12-29T03:58:03.294Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Hitachi Content Platform (HCP)\n*Severity:* Critical\n*CVSS:* 9.3\n*CVE:* CVE-2026-160357\n*Affected technologies:* HCP 9.7.x through 10.1.1.14 (vendor: versions through 10.1.1.14)\n\n📅 *Timeline*\n28 December: manufacturer advisory and CNA record published.\nReport recorded: 2026-12-29T03:58:03.294Z\n\n🎯 *Relevant audience:* Enterprise storage administrators and security teams\n\n📝 *Summary*\nHitachi Vantara disclosed a Critical vulnerability in Hitachi Content Platform's metadata query API that may allow unauthenticated remote code execution. Exploitation requires the affected API to be enabled and reachable. No fixed version, confirmed real-world exploitation or public proof of concept was identified. Typical internet exposure is unconfirmed.\n\n✅ *Required action*\nReview exposure and dependencies. Following vendor guidance, disable the metadata query API where operationally feasible, restrict access to trusted networks and coordinate further mitigations with Hitachi Vantara support. Review prior exposure and preserve relevant logs.\n\n🔗 *Sources*\nhttps://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?isfavorite=false&page=1&position=1&q=CVE-2026-160357&solutionid=261228141630363\nhttps://www.cve.org/CVERecord?id=CVE-2026-160357\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160357.json",
+            "website": "Title: Critical unauthenticated remote code execution vulnerability in Hitachi Content Platform\nSeverity Level: Critical\nReference No.: CVE-2026-160357\nDate: Pending publication approval\nCVSS: 9.3\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-160357\n\nOverview: Hitachi Vantara disclosed a Critical vulnerability in Hitachi Content Platform's metadata query API that may allow unauthenticated remote code execution. Exploitation requires the affected API to be enabled and reachable. No fixed version, confirmed real-world exploitation or public proof of concept was identified. Typical internet exposure is unconfirmed.\n\nAffected Technologies: HCP 9.7.x through 10.1.1.14 (vendor: versions through 10.1.1.14)\n\nTimeline:\n28 December: manufacturer advisory and CNA record published.\nReport recorded: 2026-12-29T03:58:03.294Z\n\nMitigation and Immediate Actions:\n1. Review exposure and dependencies. Following vendor guidance, disable the metadata query API where operationally feasible, restrict access to trusted networks and coordinate further mitigations with Hitachi Vantara support. Review prior exposure and preserve relevant logs.\n\nReferences:\nhttps://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?isfavorite=false&page=1&position=1&q=CVE-2026-160357&solutionid=261228141630363\nhttps://www.cve.org/CVERecord?id=CVE-2026-160357\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160357.json"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة حرجة لتنفيذ تعليمات برمجية عن بعد دون مصادقة في Hitachi Content Platform",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Hitachi Content Platform (HCP)",
+              "summary": "أعلنت Hitachi Vantara عن ثغرة حرجة في واجهة استعلام البيانات الوصفية بمنصة Hitachi Content Platform قد تتيح تنفيذ تعليمات برمجية عن بعد دون مصادقة. يتطلب الاستغلال تفعيل الواجهة المتأثرة وإمكانية الوصول إليها. لم يُحدد إصدار مصحح أو يتأكد استغلال فعلي أو إثبات مفهوم علني. الانكشاف المعتاد للإنترنت غير مؤكد.",
+              "recommended_action": "راجع الانكشاف والاعتماديات. وفق إرشادات المزود، عطّل واجهة استعلام البيانات الوصفية متى أمكن تشغيلياً، واقصر الوصول على الشبكات الموثوقة، ونسّق إجراءات التخفيف الإضافية مع دعم Hitachi Vantara. راجع الانكشاف السابق واحفظ السجلات ذات الصلة.",
+              "relevant_audience": "مسؤولو التخزين المؤسسي وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Hitachi Content Platform (HCP)\n*الخطورة:* حرجة\n*CVSS:* 9.3\n*CVE:* CVE-2026-160357\n*التقنيات المتأثرة:* إصدارات HCP من 9.7.x حتى 10.1.1.14 (المزود: الإصدارات حتى 10.1.1.14)\n\n📅 *التسلسل الزمني*\n28 ديسمبر: نشر تنبيه المزود وسجل الثغرة.\nتوثيق التقرير: 2026-12-29T03:58:03.294Z\n\n🎯 *الجمهور المعني:* مسؤولو التخزين المؤسسي وفرق الأمن\n\n📝 *الملخص*\nأعلنت Hitachi Vantara عن ثغرة حرجة في واجهة استعلام البيانات الوصفية بمنصة Hitachi Content Platform قد تتيح تنفيذ تعليمات برمجية عن بعد دون مصادقة. يتطلب الاستغلال تفعيل الواجهة المتأثرة وإمكانية الوصول إليها. لم يُحدد إصدار مصحح أو يتأكد استغلال فعلي أو إثبات مفهوم علني. الانكشاف المعتاد للإنترنت غير مؤكد.\n\n✅ *الإجراء المطلوب*\nراجع الانكشاف والاعتماديات. وفق إرشادات المزود، عطّل واجهة استعلام البيانات الوصفية متى أمكن تشغيلياً، واقصر الوصول على الشبكات الموثوقة، ونسّق إجراءات التخفيف الإضافية مع دعم Hitachi Vantara. راجع الانكشاف السابق واحفظ السجلات ذات الصلة.\n\n🔗 *المصادر*\nhttps://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?isfavorite=false&page=1&position=1&q=CVE-2026-160357&solutionid=261228141630363\nhttps://www.cve.org/CVERecord?id=CVE-2026-160357\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160357.json",
+                "website": "العنوان: ثغرة حرجة لتنفيذ تعليمات برمجية عن بعد دون مصادقة في Hitachi Content Platform\nمستوى الخطورة: حرجة\nالرقم المرجعي: CVE-2026-160357\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-160357\n\nنظرة عامة: أعلنت Hitachi Vantara عن ثغرة حرجة في واجهة استعلام البيانات الوصفية بمنصة Hitachi Content Platform قد تتيح تنفيذ تعليمات برمجية عن بعد دون مصادقة. يتطلب الاستغلال تفعيل الواجهة المتأثرة وإمكانية الوصول إليها. لم يُحدد إصدار مصحح أو يتأكد استغلال فعلي أو إثبات مفهوم علني. الانكشاف المعتاد للإنترنت غير مؤكد.\n\nالتقنيات المتأثرة: إصدارات HCP من 9.7.x حتى 10.1.1.14 (المزود: الإصدارات حتى 10.1.1.14)\n\nالتسلسل الزمني:\n28 ديسمبر: نشر تنبيه المزود وسجل الثغرة.\nتوثيق التقرير: 2026-12-29T03:58:03.294Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. راجع الانكشاف والاعتماديات. وفق إرشادات المزود، عطّل واجهة استعلام البيانات الوصفية متى أمكن تشغيلياً، واقصر الوصول على الشبكات الموثوقة، ونسّق إجراءات التخفيف الإضافية مع دعم Hitachi Vantara. راجع الانكشاف السابق واحفظ السجلات ذات الصلة.\n\nالمراجع:\nhttps://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?isfavorite=false&page=1&position=1&q=CVE-2026-160357&solutionid=261228141630363\nhttps://www.cve.org/CVERecord?id=CVE-2026-160357\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160357.json"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?isfavorite=false&page=1&position=1&q=CVE-2026-160357&solutionid=261228141630363",
+              "https://www.cve.org/CVERecord?id=CVE-2026-160357",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160357.json"
+            ],
+            "checked_at": "2026-12-29T04:56:26.194Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Critical",
+          "impacted_sectors": [],
+          "assessment": {
+            "vendor": "Hitachi Vantara",
+            "product": "Hitachi Content Platform (HCP)",
+            "exploitability_status": "unknown",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?isfavorite=false&page=1&position=1&q=CVE-2026-160357&solutionid=261228141630363",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160357",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160357.json"
+              ],
+              "notes": "No confirmed exploitation or public proof of concept identified.",
+              "reviewed_at": "2026-12-29T04:56:26.194Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?isfavorite=false&page=1&position=1&q=CVE-2026-160357&solutionid=261228141630363",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160357",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160357.json"
+              ],
+              "notes": "Typical public exposure for this exact affected deployment not established.",
+              "reviewed_at": "2026-12-29T04:56:26.194Z"
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-160357",
+                "product": "Hitachi Content Platform (HCP)",
+                "affected_versions": "HCP 9.7.x through 10.1.1.14 (vendor: versions through 10.1.1.14)",
+                "fixed_versions": [],
+                "cvss": 9.3,
+                "cvss_version": "4.0",
+                "source": "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?isfavorite=false&page=1&position=1&q=CVE-2026-160357&solutionid=261228141630363",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "public_exploit_status": "unknown",
+                "exploitability_status": "unknown"
+              }
+            ]
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-shizuoka-bulky-waste-booking-data-2026-12-24",
       "type": "news",
@@ -130041,7 +130398,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-21T11:57:08.038Z"
+    "last_verified_event_at": "2026-12-29T04:56:26.194Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
