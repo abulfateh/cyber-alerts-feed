@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-29T10:58:35.054Z",
+    "last_included_at": "2026-12-29T14:57:09.065Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,368 @@
     }
   },
   "counts": {
-    "records": 2257,
+    "records": 2261,
     "vulnerability": 568,
-    "news": 1689,
-    "updates": 2277
+    "news": 1693,
+    "updates": 2281
   },
   "items": [
+    {
+      "id": "news-live-taiwan-mydata-household-data-2026-12-29",
+      "type": "news",
+      "title": "Taiwan MyData incident may expose household registry data for 458,986 households",
+      "product": "MyData Identity Verification Service",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T14:57:09.065Z",
+      "updated_at": "2026-12-29T14:57:09.065Z",
+      "display_identity": {
+        "product": "MyData Identity Verification Service",
+        "affected_organizations": [
+          {
+            "name": "Taiwan Ministry of Digital Affairs",
+            "domain": "moda.gov.tw"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-taiwan-mydata-household-data-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "Taiwan MyData incident may expose household registry data for 458,986 households",
+          "product": "MyData Identity Verification Service",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T14:57:09.065Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://moda.gov.tw/press/press-releases/21940"
+          ],
+          "summary": "Taiwan's Ministry of Digital Affairs announced on 29 December that abnormal MyData traffic detected on 16 December was assessed as a level-3 cyber incident. Review of connection records identified possible unauthorized reading or downloading of registry information for 458,986 households, approximately 4.6% of national households. The ministry assesses that AI tools were used to bypass identity verification and access registry data via an API; it states that the core MyData and Interior Ministry registry systems were not directly compromised. Potentially exposed data includes household registration and national identity information, not financial account, card, mobile number, email or social messaging data. An official affected-person lookup is planned for 30 December at 10:00 local time; the ministry will not contact affected people by SMS or email.",
+          "recommended_action": "Use the ministry's official affected-person lookup when available; be alert to impersonation. Government service owners should review API authentication, authorization, unusual data access patterns and security monitoring.",
+          "relevant_audience": "MyData users and government digital-service security teams",
+          "display_identity": {
+            "product": "MyData Identity Verification Service",
+            "affected_organizations": [
+              {
+                "name": "Taiwan Ministry of Digital Affairs",
+                "domain": "moda.gov.tw"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "MyData Identity Verification Service"
+          ],
+          "timeline": [
+            "16 December: abnormal traffic detected; response initiated.",
+            "29 December: ministry discloses scope and assessment.",
+            "30 December: official affected-person lookup planned.",
+            "Report recorded: 2026-12-29T14:57:09.065Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* MyData Identity Verification Service\n*Affected organization:* Taiwan Ministry of Digital Affairs\n*Severity:* Not rated\n\n📅 *Timeline*\n16 December: abnormal traffic detected; response initiated.\n29 December: ministry discloses scope and assessment.\n30 December: official affected-person lookup planned.\nReport recorded: 2026-12-29T14:57:09.065Z\n\n🎯 *Relevant audience:* MyData users and government digital-service security teams\n\n📝 *Summary*\nTaiwan's Ministry of Digital Affairs announced on 29 December that abnormal MyData traffic detected on 16 December was assessed as a level-3 cyber incident. Review of connection records identified possible unauthorized reading or downloading of registry information for 458,986 households, approximately 4.6% of national households. The ministry assesses that AI tools were used to bypass identity verification and access registry data via an API; it states that the core MyData and Interior Ministry registry systems were not directly compromised. Potentially exposed data includes household registration and national identity information, not financial account, card, mobile number, email or social messaging data. An official affected-person lookup is planned for 30 December at 10:00 local time; the ministry will not contact affected people by SMS or email.\n\n✅ *Required action*\nUse the ministry's official affected-person lookup when available; be alert to impersonation. Government service owners should review API authentication, authorization, unusual data access patterns and security monitoring.\n\n🔗 *Sources*\nhttps://moda.gov.tw/press/press-releases/21940",
+            "website": "Title: Taiwan MyData incident may expose household registry data for 458,986 households\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Taiwan's Ministry of Digital Affairs announced on 29 December that abnormal MyData traffic detected on 16 December was assessed as a level-3 cyber incident. Review of connection records identified possible unauthorized reading or downloading of registry information for 458,986 households, approximately 4.6% of national households. The ministry assesses that AI tools were used to bypass identity verification and access registry data via an API; it states that the core MyData and Interior Ministry registry systems were not directly compromised. Potentially exposed data includes household registration and national identity information, not financial account, card, mobile number, email or social messaging data. An official affected-person lookup is planned for 30 December at 10:00 local time; the ministry will not contact affected people by SMS or email.\n\nAffected Technologies: MyData Identity Verification Service\n\nImpacted Sectors: Government Sector\n\nTimeline:\n16 December: abnormal traffic detected; response initiated.\n29 December: ministry discloses scope and assessment.\n30 December: official affected-person lookup planned.\nReport recorded: 2026-12-29T14:57:09.065Z\n\nMitigation and Immediate Actions:\nUse the ministry's official affected-person lookup when available; be alert to impersonation. Government service owners should review API authentication, authorization, unusual data access patterns and security monitoring.\n\nReferences:\nhttps://moda.gov.tw/press/press-releases/21940"
+          },
+          "translations": {
+            "ar": {
+              "title": "حادث MyData في تايوان قد يكشف بيانات السجل السكاني لنحو 458,986 أسرة",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "MyData Identity Verification Service",
+              "summary": "أعلنت وزارة الشؤون الرقمية في تايوان في 29 ديسمبر عن حادث سيبراني من المستوى الثالث بعد رصد حركة غير اعتيادية في MyData بتاريخ 16 ديسمبر. أظهر تحليل السجلات احتمال قراءة أو تنزيل بيانات السجل السكاني لنحو 458,986 أسرة، أي 4.6% تقريباً من الأسر. وترجح الوزارة استخدام أدوات الذكاء الاصطناعي لتجاوز التحقق من الهوية والوصول إلى البيانات عبر واجهة برمجية، دون اختراق مباشر لأنظمة MyData الأساسية أو سجل وزارة الداخلية. تشمل البيانات المحتملة معلومات السجل والهوية الوطنية، ولا تشمل البيانات المالية أو أرقام الهواتف أو البريد الإلكتروني أو حسابات التواصل. ومن المقرر توفير خدمة رسمية للاستعلام عن التأثر في 30 ديسمبر الساعة 10 صباحاً بالتوقيت المحلي، دون إرسال إشعارات عبر الرسائل النصية أو البريد الإلكتروني.",
+              "recommended_action": "استخدام خدمة الاستعلام الرسمية عند إتاحتها والحذر من انتحال صفة الوزارة. وعلى مالكي الخدمات الحكومية مراجعة التحقق من الهوية والصلاحيات في الواجهات البرمجية ورصد أنماط الوصول غير الاعتيادية للبيانات.",
+              "relevant_audience": "مستخدمو MyData وفرق أمن الخدمات الحكومية الرقمية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* MyData Identity Verification Service\n*الجهة:* Taiwan Ministry of Digital Affairs\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n16 ديسمبر: رصد الحركة غير الاعتيادية وبدء الاستجابة.\n29 ديسمبر: إعلان الوزارة عن النطاق والتقييم.\n30 ديسمبر: الموعد المقرر لإتاحة الاستعلام الرسمي.\nتوثيق التقرير: 2026-12-29T14:57:09.065Z\n\n🎯 *الفئة المعنية:* مستخدمو MyData وفرق أمن الخدمات الحكومية الرقمية\n\n📝 *الملخص*\nأعلنت وزارة الشؤون الرقمية في تايوان في 29 ديسمبر عن حادث سيبراني من المستوى الثالث بعد رصد حركة غير اعتيادية في MyData بتاريخ 16 ديسمبر. أظهر تحليل السجلات احتمال قراءة أو تنزيل بيانات السجل السكاني لنحو 458,986 أسرة، أي 4.6% تقريباً من الأسر. وترجح الوزارة استخدام أدوات الذكاء الاصطناعي لتجاوز التحقق من الهوية والوصول إلى البيانات عبر واجهة برمجية، دون اختراق مباشر لأنظمة MyData الأساسية أو سجل وزارة الداخلية. تشمل البيانات المحتملة معلومات السجل والهوية الوطنية، ولا تشمل البيانات المالية أو أرقام الهواتف أو البريد الإلكتروني أو حسابات التواصل. ومن المقرر توفير خدمة رسمية للاستعلام عن التأثر في 30 ديسمبر الساعة 10 صباحاً بالتوقيت المحلي، دون إرسال إشعارات عبر الرسائل النصية أو البريد الإلكتروني.\n\n✅ *الإجراء المطلوب*\nاستخدام خدمة الاستعلام الرسمية عند إتاحتها والحذر من انتحال صفة الوزارة. وعلى مالكي الخدمات الحكومية مراجعة التحقق من الهوية والصلاحيات في الواجهات البرمجية ورصد أنماط الوصول غير الاعتيادية للبيانات.\n\n🔗 *المصادر*\nhttps://moda.gov.tw/press/press-releases/21940",
+                "website": "العنوان: حادث MyData في تايوان قد يكشف بيانات السجل السكاني لنحو 458,986 أسرة\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nنظرة عامة: أعلنت وزارة الشؤون الرقمية في تايوان في 29 ديسمبر عن حادث سيبراني من المستوى الثالث بعد رصد حركة غير اعتيادية في MyData بتاريخ 16 ديسمبر. أظهر تحليل السجلات احتمال قراءة أو تنزيل بيانات السجل السكاني لنحو 458,986 أسرة، أي 4.6% تقريباً من الأسر. وترجح الوزارة استخدام أدوات الذكاء الاصطناعي لتجاوز التحقق من الهوية والوصول إلى البيانات عبر واجهة برمجية، دون اختراق مباشر لأنظمة MyData الأساسية أو سجل وزارة الداخلية. تشمل البيانات المحتملة معلومات السجل والهوية الوطنية، ولا تشمل البيانات المالية أو أرقام الهواتف أو البريد الإلكتروني أو حسابات التواصل. ومن المقرر توفير خدمة رسمية للاستعلام عن التأثر في 30 ديسمبر الساعة 10 صباحاً بالتوقيت المحلي، دون إرسال إشعارات عبر الرسائل النصية أو البريد الإلكتروني.\n\nالتقنيات المتأثرة: MyData Identity Verification Service\n\nالتسلسل الزمني:\n16 ديسمبر: رصد الحركة غير الاعتيادية وبدء الاستجابة.\n29 ديسمبر: إعلان الوزارة عن النطاق والتقييم.\n30 ديسمبر: الموعد المقرر لإتاحة الاستعلام الرسمي.\nتوثيق التقرير: 2026-12-29T14:57:09.065Z\n\nإجراءات التخفيف والإجراءات الفورية:\nاستخدام خدمة الاستعلام الرسمية عند إتاحتها والحذر من انتحال صفة الوزارة. وعلى مالكي الخدمات الحكومية مراجعة التحقق من الهوية والصلاحيات في الواجهات البرمجية ورصد أنماط الوصول غير الاعتيادية للبيانات.\n\nالمراجع:\nhttps://moda.gov.tw/press/press-releases/21940"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://moda.gov.tw/press/press-releases/21940"
+            ],
+            "checked_at": "2026-12-29T14:57:09.065Z",
+            "reason": "No deliberate sector targeting or linkage to a wider campaign established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-keris-riss-research-portal-data-2026-12-29",
+      "type": "news",
+      "title": "South Korea's RISS research service reports member information breach affecting about 550,000 active accounts",
+      "product": "Research Information Sharing Service (RISS)",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T14:57:09.065Z",
+      "updated_at": "2026-12-29T14:57:09.065Z",
+      "display_identity": {
+        "product": "Research Information Sharing Service (RISS)",
+        "affected_organizations": [
+          {
+            "name": "Korea Education and Research Information Service (KERIS)",
+            "domain": "keris.or.kr"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-keris-riss-research-portal-data-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "South Korea's RISS research service reports member information breach affecting about 550,000 active accounts",
+          "product": "Research Information Sharing Service (RISS)",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T14:57:09.065Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.yna.co.kr/view/AKR20261229090951530?section=industry%2Fall",
+            "https://m.nocutnews.co.kr/news/amp/6628515",
+            "https://www.nbntv.co.kr/news/articleView.html?idxno=4029898"
+          ],
+          "summary": "KERIS disclosed a compromise of the RISS research portal, with member and social-login data taken on 24–25 December. Korean reporting quotes the Education Ministry as estimating that approximately 550,000 active accounts were affected. Data categories include names, login identifiers, addresses, contacts, dates of birth and protected password representations; the ministry says passwords were encrypted, and reporting quoting the notice describes one-way protection. Exact unique-person count, full affected scope and secondary misuse remain unconfirmed. KERIS reports containment measures and continuous monitoring and advises users to change passwords.",
+          "recommended_action": "Change RISS passwords and reused passwords elsewhere; use MFA where available and watch for impersonation and suspicious account activity. Follow the KERIS notice through official channels.",
+          "relevant_audience": "RISS members, researchers and education-sector security teams",
+          "display_identity": {
+            "product": "Research Information Sharing Service (RISS)",
+            "affected_organizations": [
+              {
+                "name": "Korea Education and Research Information Service (KERIS)",
+                "domain": "keris.or.kr"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Research Information Sharing Service (RISS)"
+          ],
+          "timeline": [
+            "24–25 December: member and social-login information taken.",
+            "29 December: disclosure and affected-account estimate reported.",
+            "Report recorded: 2026-12-29T14:57:09.065Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Research Information Sharing Service (RISS)\n*Affected organization:* Korea Education and Research Information Service (KERIS)\n*Severity:* Not rated\n\n📅 *Timeline*\n24–25 December: member and social-login information taken.\n29 December: disclosure and affected-account estimate reported.\nReport recorded: 2026-12-29T14:57:09.065Z\n\n🎯 *Relevant audience:* RISS members, researchers and education-sector security teams\n\n📝 *Summary*\nKERIS disclosed a compromise of the RISS research portal, with member and social-login data taken on 24–25 December. Korean reporting quotes the Education Ministry as estimating that approximately 550,000 active accounts were affected. Data categories include names, login identifiers, addresses, contacts, dates of birth and protected password representations; the ministry says passwords were encrypted, and reporting quoting the notice describes one-way protection. Exact unique-person count, full affected scope and secondary misuse remain unconfirmed. KERIS reports containment measures and continuous monitoring and advises users to change passwords.\n\n✅ *Required action*\nChange RISS passwords and reused passwords elsewhere; use MFA where available and watch for impersonation and suspicious account activity. Follow the KERIS notice through official channels.\n\n🔗 *Sources*\nhttps://www.yna.co.kr/view/AKR20261229090951530?section=industry%2Fall\nhttps://m.nocutnews.co.kr/news/amp/6628515\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029898",
+            "website": "Title: South Korea's RISS research service reports member information breach affecting about 550,000 active accounts\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: KERIS disclosed a compromise of the RISS research portal, with member and social-login data taken on 24–25 December. Korean reporting quotes the Education Ministry as estimating that approximately 550,000 active accounts were affected. Data categories include names, login identifiers, addresses, contacts, dates of birth and protected password representations; the ministry says passwords were encrypted, and reporting quoting the notice describes one-way protection. Exact unique-person count, full affected scope and secondary misuse remain unconfirmed. KERIS reports containment measures and continuous monitoring and advises users to change passwords.\n\nAffected Technologies: Research Information Sharing Service (RISS)\n\nImpacted Sectors: Education Sector\n\nTimeline:\n24–25 December: member and social-login information taken.\n29 December: disclosure and affected-account estimate reported.\nReport recorded: 2026-12-29T14:57:09.065Z\n\nMitigation and Immediate Actions:\nChange RISS passwords and reused passwords elsewhere; use MFA where available and watch for impersonation and suspicious account activity. Follow the KERIS notice through official channels.\n\nReferences:\nhttps://www.yna.co.kr/view/AKR20261229090951530?section=industry%2Fall\nhttps://m.nocutnews.co.kr/news/amp/6628515\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029898"
+          },
+          "translations": {
+            "ar": {
+              "title": "تسريب بيانات خدمة الأبحاث RISS في كوريا الجنوبية يؤثر على نحو 550 ألف حساب نشط",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "Research Information Sharing Service (RISS)",
+              "summary": "أفادت هيئة معلومات التعليم والأبحاث الكورية باختراق بوابة RISS وتسريب بيانات الأعضاء وتسجيل الدخول الاجتماعي خلال 24–25 ديسمبر. ونقلت وسائل إعلام كورية عن وزارة التعليم تقديراً بتأثر نحو 550 ألف حساب نشط. تشمل البيانات الأسماء ومعرفات الدخول والعناوين وبيانات التواصل وتواريخ الميلاد وكلمات المرور المحمية؛ وذكرت الوزارة أن كلمات المرور مشفرة، فيما وصفت تقارير نقلاً عن الإخطار حمايتها أحادية الاتجاه. لم يتأكد العدد الفعلي للأشخاص أو النطاق الكامل أو إساءة الاستخدام اللاحقة. وأعلنت الهيئة اتخاذ تدابير الاحتواء والرصد المستمر، وأوصت بتغيير كلمات المرور.",
+              "recommended_action": "تغيير كلمات مرور RISS وأي كلمات مرور أعيد استخدامها في خدمات أخرى، وتفعيل المصادقة متعددة العوامل حيث تتوفر، والحذر من انتحال الهوية والنشاط المشبوه. متابعة إعلانات الهيئة عبر قنواتها الرسمية.",
+              "relevant_audience": "أعضاء RISS والباحثون وفرق أمن قطاع التعليم",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* Research Information Sharing Service (RISS)\n*الجهة:* Korea Education and Research Information Service (KERIS)\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24–25 ديسمبر: تسريب بيانات الأعضاء وتسجيل الدخول الاجتماعي.\n29 ديسمبر: إعلان الحادث ونشر تقدير الحسابات المتأثرة.\nتوثيق التقرير: 2026-12-29T14:57:09.065Z\n\n🎯 *الفئة المعنية:* أعضاء RISS والباحثون وفرق أمن قطاع التعليم\n\n📝 *الملخص*\nأفادت هيئة معلومات التعليم والأبحاث الكورية باختراق بوابة RISS وتسريب بيانات الأعضاء وتسجيل الدخول الاجتماعي خلال 24–25 ديسمبر. ونقلت وسائل إعلام كورية عن وزارة التعليم تقديراً بتأثر نحو 550 ألف حساب نشط. تشمل البيانات الأسماء ومعرفات الدخول والعناوين وبيانات التواصل وتواريخ الميلاد وكلمات المرور المحمية؛ وذكرت الوزارة أن كلمات المرور مشفرة، فيما وصفت تقارير نقلاً عن الإخطار حمايتها أحادية الاتجاه. لم يتأكد العدد الفعلي للأشخاص أو النطاق الكامل أو إساءة الاستخدام اللاحقة. وأعلنت الهيئة اتخاذ تدابير الاحتواء والرصد المستمر، وأوصت بتغيير كلمات المرور.\n\n✅ *الإجراء المطلوب*\nتغيير كلمات مرور RISS وأي كلمات مرور أعيد استخدامها في خدمات أخرى، وتفعيل المصادقة متعددة العوامل حيث تتوفر، والحذر من انتحال الهوية والنشاط المشبوه. متابعة إعلانات الهيئة عبر قنواتها الرسمية.\n\n🔗 *المصادر*\nhttps://www.yna.co.kr/view/AKR20261229090951530?section=industry%2Fall\nhttps://m.nocutnews.co.kr/news/amp/6628515\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029898",
+                "website": "العنوان: تسريب بيانات خدمة الأبحاث RISS في كوريا الجنوبية يؤثر على نحو 550 ألف حساب نشط\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nنظرة عامة: أفادت هيئة معلومات التعليم والأبحاث الكورية باختراق بوابة RISS وتسريب بيانات الأعضاء وتسجيل الدخول الاجتماعي خلال 24–25 ديسمبر. ونقلت وسائل إعلام كورية عن وزارة التعليم تقديراً بتأثر نحو 550 ألف حساب نشط. تشمل البيانات الأسماء ومعرفات الدخول والعناوين وبيانات التواصل وتواريخ الميلاد وكلمات المرور المحمية؛ وذكرت الوزارة أن كلمات المرور مشفرة، فيما وصفت تقارير نقلاً عن الإخطار حمايتها أحادية الاتجاه. لم يتأكد العدد الفعلي للأشخاص أو النطاق الكامل أو إساءة الاستخدام اللاحقة. وأعلنت الهيئة اتخاذ تدابير الاحتواء والرصد المستمر، وأوصت بتغيير كلمات المرور.\n\nالتقنيات المتأثرة: Research Information Sharing Service (RISS)\n\nالتسلسل الزمني:\n24–25 ديسمبر: تسريب بيانات الأعضاء وتسجيل الدخول الاجتماعي.\n29 ديسمبر: إعلان الحادث ونشر تقدير الحسابات المتأثرة.\nتوثيق التقرير: 2026-12-29T14:57:09.065Z\n\nإجراءات التخفيف والإجراءات الفورية:\nتغيير كلمات مرور RISS وأي كلمات مرور أعيد استخدامها في خدمات أخرى، وتفعيل المصادقة متعددة العوامل حيث تتوفر، والحذر من انتحال الهوية والنشاط المشبوه. متابعة إعلانات الهيئة عبر قنواتها الرسمية.\n\nالمراجع:\nhttps://www.yna.co.kr/view/AKR20261229090951530?section=industry%2Fall\nhttps://m.nocutnews.co.kr/news/amp/6628515\nhttps://www.nbntv.co.kr/news/articleView.html?idxno=4029898"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.yna.co.kr/view/AKR20261229090951530?section=industry%2Fall",
+              "https://m.nocutnews.co.kr/news/amp/6628515",
+              "https://www.nbntv.co.kr/news/articleView.html?idxno=4029898"
+            ],
+            "checked_at": "2026-12-29T14:57:09.065Z",
+            "reason": "No deliberate sector targeting or linkage to a wider campaign established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Education Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-advancer-global-cyber-incident-2026-12-29",
+      "type": "news",
+      "title": "Advancer Global discloses cyber breach potentially affecting about 8,000 people",
+      "product": "Enterprise and Facilities Management Systems",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T14:57:09.065Z",
+      "updated_at": "2026-12-29T14:57:09.065Z",
+      "display_identity": {
+        "product": "Enterprise and Facilities Management Systems",
+        "affected_organizations": [
+          {
+            "name": "Advancer Global Limited",
+            "domain": "advancer.sg"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-advancer-global-cyber-incident-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "Advancer Global discloses cyber breach potentially affecting about 8,000 people",
+          "product": "Enterprise and Facilities Management Systems",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T14:57:09.065Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/",
+            "https://www.zaobao.com.sg/finance/singapore/story20261229-10221516",
+            "https://links.sgx.com/1.0.0/corporate-information/2781"
+          ],
+          "summary": "Advancer Global disclosed to the Singapore Exchange that unauthorized access detected on 26 December involved information held in ERP, facilities-management and time-management systems across subsidiaries. According to reporting quoting the company's disclosure, preliminary findings indicate about 8,000 individuals may be affected, including employees and customers; potentially compromised data includes names, identity/contact and banking information. The company engaged independent forensic specialists, notified authorities and is assessing notifications and scope. No material business disruption or impact on accounting and financial reporting systems was reported; exact extraction and misuse remain under investigation.",
+          "recommended_action": "Affected employees and customers should follow official notices, verify unexpected requests and monitor relevant accounts for suspicious activity.",
+          "relevant_audience": "Advancer Global employees, customers and enterprise security teams",
+          "display_identity": {
+            "product": "Enterprise and Facilities Management Systems",
+            "affected_organizations": [
+              {
+                "name": "Advancer Global Limited",
+                "domain": "advancer.sg"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Enterprise and Facilities Management Systems"
+          ],
+          "timeline": [
+            "26 December: unauthorized access detected.",
+            "29 December: issuer disclosure reported; preliminary scope published.",
+            "Report recorded: 2026-12-29T14:57:09.065Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Enterprise and Facilities Management Systems\n*Affected organization:* Advancer Global Limited\n*Severity:* Not rated\n\n📅 *Timeline*\n26 December: unauthorized access detected.\n29 December: issuer disclosure reported; preliminary scope published.\nReport recorded: 2026-12-29T14:57:09.065Z\n\n🎯 *Relevant audience:* Advancer Global employees, customers and enterprise security teams\n\n📝 *Summary*\nAdvancer Global disclosed to the Singapore Exchange that unauthorized access detected on 26 December involved information held in ERP, facilities-management and time-management systems across subsidiaries. According to reporting quoting the company's disclosure, preliminary findings indicate about 8,000 individuals may be affected, including employees and customers; potentially compromised data includes names, identity/contact and banking information. The company engaged independent forensic specialists, notified authorities and is assessing notifications and scope. No material business disruption or impact on accounting and financial reporting systems was reported; exact extraction and misuse remain under investigation.\n\n✅ *Required action*\nAffected employees and customers should follow official notices, verify unexpected requests and monitor relevant accounts for suspicious activity.\n\n🔗 *Sources*\nhttps://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/\nhttps://www.zaobao.com.sg/finance/singapore/story20261229-10221516\nhttps://links.sgx.com/1.0.0/corporate-information/2781",
+            "website": "Title: Advancer Global discloses cyber breach potentially affecting about 8,000 people\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Advancer Global disclosed to the Singapore Exchange that unauthorized access detected on 26 December involved information held in ERP, facilities-management and time-management systems across subsidiaries. According to reporting quoting the company's disclosure, preliminary findings indicate about 8,000 individuals may be affected, including employees and customers; potentially compromised data includes names, identity/contact and banking information. The company engaged independent forensic specialists, notified authorities and is assessing notifications and scope. No material business disruption or impact on accounting and financial reporting systems was reported; exact extraction and misuse remain under investigation.\n\nAffected Technologies: Enterprise and Facilities Management Systems\n\nImpacted Sectors: Commercial and Tourism Sector\n\nTimeline:\n26 December: unauthorized access detected.\n29 December: issuer disclosure reported; preliminary scope published.\nReport recorded: 2026-12-29T14:57:09.065Z\n\nMitigation and Immediate Actions:\nAffected employees and customers should follow official notices, verify unexpected requests and monitor relevant accounts for suspicious activity.\n\nReferences:\nhttps://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/\nhttps://www.zaobao.com.sg/finance/singapore/story20261229-10221516\nhttps://links.sgx.com/1.0.0/corporate-information/2781"
+          },
+          "translations": {
+            "ar": {
+              "title": "Advancer Global تفصح عن اختراق سيبراني قد يؤثر على نحو 8 آلاف شخص",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "Enterprise and Facilities Management Systems",
+              "summary": "أفصحت Advancer Global لبورصة سنغافورة عن وصول غير مصرح به اكتُشف في 26 ديسمبر وشمل معلومات في أنظمة تخطيط الموارد وإدارة المرافق والوقت في شركات تابعة. ووفق تقارير نقلت إفصاح الشركة، تشير النتائج الأولية إلى احتمال تأثر نحو 8 آلاف شخص من الموظفين والعملاء، وتشمل البيانات المحتملة الأسماء ومعلومات الهوية والتواصل والبيانات المصرفية. استعانت الشركة بخبراء تحقيق مستقلين وأخطرت الجهات المعنية وتواصل تقييم النطاق والإخطارات. ولم تبلغ عن اضطراب جوهري للأعمال أو تأثر أنظمة المحاسبة والتقارير المالية، ولا يزال نطاق استخراج البيانات وإساءة استخدامها قيد التحقيق.",
+              "recommended_action": "على الموظفين والعملاء المتأثرين متابعة الإخطارات الرسمية والتحقق من الطلبات غير المتوقعة ورصد أي نشاط مشبوه في الحسابات المعنية.",
+              "relevant_audience": "موظفو وعملاء Advancer Global وفرق أمن المؤسسات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* Enterprise and Facilities Management Systems\n*الجهة:* Advancer Global Limited\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26 ديسمبر: اكتشاف الوصول غير المصرح به.\n29 ديسمبر: نشر الإفصاح والنطاق الأولي.\nتوثيق التقرير: 2026-12-29T14:57:09.065Z\n\n🎯 *الفئة المعنية:* موظفو وعملاء Advancer Global وفرق أمن المؤسسات\n\n📝 *الملخص*\nأفصحت Advancer Global لبورصة سنغافورة عن وصول غير مصرح به اكتُشف في 26 ديسمبر وشمل معلومات في أنظمة تخطيط الموارد وإدارة المرافق والوقت في شركات تابعة. ووفق تقارير نقلت إفصاح الشركة، تشير النتائج الأولية إلى احتمال تأثر نحو 8 آلاف شخص من الموظفين والعملاء، وتشمل البيانات المحتملة الأسماء ومعلومات الهوية والتواصل والبيانات المصرفية. استعانت الشركة بخبراء تحقيق مستقلين وأخطرت الجهات المعنية وتواصل تقييم النطاق والإخطارات. ولم تبلغ عن اضطراب جوهري للأعمال أو تأثر أنظمة المحاسبة والتقارير المالية، ولا يزال نطاق استخراج البيانات وإساءة استخدامها قيد التحقيق.\n\n✅ *الإجراء المطلوب*\nعلى الموظفين والعملاء المتأثرين متابعة الإخطارات الرسمية والتحقق من الطلبات غير المتوقعة ورصد أي نشاط مشبوه في الحسابات المعنية.\n\n🔗 *المصادر*\nhttps://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/\nhttps://www.zaobao.com.sg/finance/singapore/story20261229-10221516\nhttps://links.sgx.com/1.0.0/corporate-information/2781",
+                "website": "العنوان: Advancer Global تفصح عن اختراق سيبراني قد يؤثر على نحو 8 آلاف شخص\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nنظرة عامة: أفصحت Advancer Global لبورصة سنغافورة عن وصول غير مصرح به اكتُشف في 26 ديسمبر وشمل معلومات في أنظمة تخطيط الموارد وإدارة المرافق والوقت في شركات تابعة. ووفق تقارير نقلت إفصاح الشركة، تشير النتائج الأولية إلى احتمال تأثر نحو 8 آلاف شخص من الموظفين والعملاء، وتشمل البيانات المحتملة الأسماء ومعلومات الهوية والتواصل والبيانات المصرفية. استعانت الشركة بخبراء تحقيق مستقلين وأخطرت الجهات المعنية وتواصل تقييم النطاق والإخطارات. ولم تبلغ عن اضطراب جوهري للأعمال أو تأثر أنظمة المحاسبة والتقارير المالية، ولا يزال نطاق استخراج البيانات وإساءة استخدامها قيد التحقيق.\n\nالتقنيات المتأثرة: Enterprise and Facilities Management Systems\n\nالتسلسل الزمني:\n26 ديسمبر: اكتشاف الوصول غير المصرح به.\n29 ديسمبر: نشر الإفصاح والنطاق الأولي.\nتوثيق التقرير: 2026-12-29T14:57:09.065Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى الموظفين والعملاء المتأثرين متابعة الإخطارات الرسمية والتحقق من الطلبات غير المتوقعة ورصد أي نشاط مشبوه في الحسابات المعنية.\n\nالمراجع:\nhttps://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/\nhttps://www.zaobao.com.sg/finance/singapore/story20261229-10221516\nhttps://links.sgx.com/1.0.0/corporate-information/2781"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/",
+              "https://www.zaobao.com.sg/finance/singapore/story20261229-10221516",
+              "https://links.sgx.com/1.0.0/corporate-information/2781"
+            ],
+            "checked_at": "2026-12-29T14:57:09.065Z",
+            "reason": "No deliberate sector targeting or linkage to a wider campaign established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Commercial and Tourism Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-lausanne-municipal-cyber-incident-2026-12-28",
+      "type": "news",
+      "title": "City of Lausanne confirms cyberattack; website and bicycle locker services unavailable",
+      "product": "Municipal Digital Services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T14:57:09.065Z",
+      "updated_at": "2026-12-29T14:57:09.065Z",
+      "display_identity": {
+        "product": "Municipal Digital Services",
+        "affected_organizations": [
+          {
+            "name": "City of Lausanne",
+            "domain": "lausanne.ch"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-lausanne-municipal-cyber-incident-2026-12-28",
+          "type": "Cyber News – Cyber Incident",
+          "title": "City of Lausanne confirms cyberattack; website and bicycle locker services unavailable",
+          "product": "Municipal Digital Services",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T14:57:09.065Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354",
+            "https://www.lematin.ch/story/cyberattque-des-pirates-disent-detenir-des-donnees-de-la-ville-de-lausanne-103692989"
+          ],
+          "summary": "The City of Lausanne confirmed in a 28 December statement that its IT department detected a cyberattack on 27 December, according to Swiss reporting. Its website and Velobox bicycle lockers were unavailable on 28 December; the city established a crisis team and obtained cantonal and external cybersecurity support, while assessing impacts. It has not confirmed data theft, attribution, a causal link between all outages and the attack, or a restoration schedule. The criminal claim is unverified.",
+          "recommended_action": "Residents should follow official municipal updates for alternate arrangements and avoid unverified messages. Municipal security teams should review incident continuity and recovery procedures.",
+          "relevant_audience": "Lausanne residents and municipal cybersecurity teams",
+          "display_identity": {
+            "product": "Municipal Digital Services",
+            "affected_organizations": [
+              {
+                "name": "City of Lausanne",
+                "domain": "lausanne.ch"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Municipal Digital Services"
+          ],
+          "timeline": [
+            "27 December: cyberattack detected.",
+            "28 December: municipality confirms incident; website and lockers unavailable.",
+            "Discovery after 24 hours: confirmed municipal statement was identified during this pass.",
+            "Report recorded: 2026-12-29T14:57:09.065Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cyber Incident\n\n*Product:* Municipal Digital Services\n*Affected organization:* City of Lausanne\n*Severity:* Not rated\n\n📅 *Timeline*\n27 December: cyberattack detected.\n28 December: municipality confirms incident; website and lockers unavailable.\nDiscovery after 24 hours: confirmed municipal statement was identified during this pass.\nReport recorded: 2026-12-29T14:57:09.065Z\n\n🎯 *Relevant audience:* Lausanne residents and municipal cybersecurity teams\n\n📝 *Summary*\nThe City of Lausanne confirmed in a 28 December statement that its IT department detected a cyberattack on 27 December, according to Swiss reporting. Its website and Velobox bicycle lockers were unavailable on 28 December; the city established a crisis team and obtained cantonal and external cybersecurity support, while assessing impacts. It has not confirmed data theft, attribution, a causal link between all outages and the attack, or a restoration schedule. The criminal claim is unverified.\n\n✅ *Required action*\nResidents should follow official municipal updates for alternate arrangements and avoid unverified messages. Municipal security teams should review incident continuity and recovery procedures.\n\n🔗 *Sources*\nhttps://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354\nhttps://www.lematin.ch/story/cyberattque-des-pirates-disent-detenir-des-donnees-de-la-ville-de-lausanne-103692989",
+            "website": "Title: City of Lausanne confirms cyberattack; website and bicycle locker services unavailable\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyber Incident\nTLP: CLEAR\n\nOverview: The City of Lausanne confirmed in a 28 December statement that its IT department detected a cyberattack on 27 December, according to Swiss reporting. Its website and Velobox bicycle lockers were unavailable on 28 December; the city established a crisis team and obtained cantonal and external cybersecurity support, while assessing impacts. It has not confirmed data theft, attribution, a causal link between all outages and the attack, or a restoration schedule. The criminal claim is unverified.\n\nAffected Technologies: Municipal Digital Services\n\nImpacted Sectors: Government Sector\n\nTimeline:\n27 December: cyberattack detected.\n28 December: municipality confirms incident; website and lockers unavailable.\nDiscovery after 24 hours: confirmed municipal statement was identified during this pass.\nReport recorded: 2026-12-29T14:57:09.065Z\n\nMitigation and Immediate Actions:\nResidents should follow official municipal updates for alternate arrangements and avoid unverified messages. Municipal security teams should review incident continuity and recovery procedures.\n\nReferences:\nhttps://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354\nhttps://www.lematin.ch/story/cyberattque-des-pirates-disent-detenir-des-donnees-de-la-ville-de-lausanne-103692989"
+          },
+          "translations": {
+            "ar": {
+              "title": "مدينة لوزان تؤكد تعرضها لهجوم سيبراني مع تعطل الموقع وخدمات خزائن الدراجات",
+              "type": "خبر سيبراني – حادث سيبراني",
+              "product": "Municipal Digital Services",
+              "summary": "أكدت مدينة لوزان، في بيان بتاريخ 28 ديسمبر نقلته وسائل إعلام سويسرية، أن إدارة تقنية المعلومات رصدت هجوماً سيبرانياً في 27 ديسمبر. تعطل موقع المدينة وخزائن الدراجات Velobox في 28 ديسمبر، وشكلت البلدية فريقاً لإدارة الأزمة واستعانت بخبراء الأمن السيبراني المحليين والخارجيين مع استمرار تقييم الآثار. لم تؤكد البلدية سرقة البيانات أو الجهة المسؤولة أو ارتباط جميع حالات التعطل بالهجوم، ولم تعلن موعداً لاستعادة الخدمات. ولا تزال مزاعم الجهة الإجرامية غير مؤكدة.",
+              "recommended_action": "على السكان متابعة الإعلانات الرسمية للبلدية بشأن البدائل وتجنب الرسائل غير الموثوقة. وعلى فرق الأمن مراجعة إجراءات استمرارية الخدمات والتعافي.",
+              "relevant_audience": "سكان لوزان وفرق الأمن السيبراني في البلديات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حادث سيبراني\n\n*المنتج:* Municipal Digital Services\n*الجهة:* City of Lausanne\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n27 ديسمبر: رصد الهجوم السيبراني.\n28 ديسمبر: إعلان البلدية وتعطل الموقع والخزائن.\nتأخر الرصد لأكثر من 24 ساعة: تم تحديد البيان المؤكد في هذه الدورة.\nتوثيق التقرير: 2026-12-29T14:57:09.065Z\n\n🎯 *الفئة المعنية:* سكان لوزان وفرق الأمن السيبراني في البلديات\n\n📝 *الملخص*\nأكدت مدينة لوزان، في بيان بتاريخ 28 ديسمبر نقلته وسائل إعلام سويسرية، أن إدارة تقنية المعلومات رصدت هجوماً سيبرانياً في 27 ديسمبر. تعطل موقع المدينة وخزائن الدراجات Velobox في 28 ديسمبر، وشكلت البلدية فريقاً لإدارة الأزمة واستعانت بخبراء الأمن السيبراني المحليين والخارجيين مع استمرار تقييم الآثار. لم تؤكد البلدية سرقة البيانات أو الجهة المسؤولة أو ارتباط جميع حالات التعطل بالهجوم، ولم تعلن موعداً لاستعادة الخدمات. ولا تزال مزاعم الجهة الإجرامية غير مؤكدة.\n\n✅ *الإجراء المطلوب*\nعلى السكان متابعة الإعلانات الرسمية للبلدية بشأن البدائل وتجنب الرسائل غير الموثوقة. وعلى فرق الأمن مراجعة إجراءات استمرارية الخدمات والتعافي.\n\n🔗 *المصادر*\nhttps://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354\nhttps://www.lematin.ch/story/cyberattque-des-pirates-disent-detenir-des-donnees-de-la-ville-de-lausanne-103692989",
+                "website": "العنوان: مدينة لوزان تؤكد تعرضها لهجوم سيبراني مع تعطل الموقع وخدمات خزائن الدراجات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حادث سيبراني\nTLP: CLEAR\n\nنظرة عامة: أكدت مدينة لوزان، في بيان بتاريخ 28 ديسمبر نقلته وسائل إعلام سويسرية، أن إدارة تقنية المعلومات رصدت هجوماً سيبرانياً في 27 ديسمبر. تعطل موقع المدينة وخزائن الدراجات Velobox في 28 ديسمبر، وشكلت البلدية فريقاً لإدارة الأزمة واستعانت بخبراء الأمن السيبراني المحليين والخارجيين مع استمرار تقييم الآثار. لم تؤكد البلدية سرقة البيانات أو الجهة المسؤولة أو ارتباط جميع حالات التعطل بالهجوم، ولم تعلن موعداً لاستعادة الخدمات. ولا تزال مزاعم الجهة الإجرامية غير مؤكدة.\n\nالتقنيات المتأثرة: Municipal Digital Services\n\nالتسلسل الزمني:\n27 ديسمبر: رصد الهجوم السيبراني.\n28 ديسمبر: إعلان البلدية وتعطل الموقع والخزائن.\nتأخر الرصد لأكثر من 24 ساعة: تم تحديد البيان المؤكد في هذه الدورة.\nتوثيق التقرير: 2026-12-29T14:57:09.065Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى السكان متابعة الإعلانات الرسمية للبلدية بشأن البدائل وتجنب الرسائل غير الموثوقة. وعلى فرق الأمن مراجعة إجراءات استمرارية الخدمات والتعافي.\n\nالمراجع:\nhttps://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354\nhttps://www.lematin.ch/story/cyberattque-des-pirates-disent-detenir-des-donnees-de-la-ville-de-lausanne-103692989"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.swissinfo.ch/fre/la-ville-de-lausanne-vis%C3%A9e-par-une-attaque-informatique/92606354",
+              "https://www.lematin.ch/story/cyberattque-des-pirates-disent-detenir-des-donnees-de-la-ville-de-lausanne-103692989"
+            ],
+            "checked_at": "2026-12-29T14:57:09.065Z",
+            "reason": "No deliberate sector targeting or linkage to a wider campaign established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Government Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "vuln-live-livewire-pagination-ghsa-cj62-77f8-5j8p-2026-12-29",
       "type": "vulnerability",
@@ -131828,7 +132184,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-29T13:56:47.930Z"
+    "last_verified_event_at": "2026-12-29T14:57:09.065Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
