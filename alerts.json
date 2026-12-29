@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-29T09:57:39.858Z",
+    "last_included_at": "2026-12-29T10:58:35.054Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,270 @@
     }
   },
   "counts": {
-    "records": 2249,
+    "records": 2250,
     "vulnerability": 566,
-    "news": 1683,
-    "updates": 2268
+    "news": 1684,
+    "updates": 2270
   },
   "items": [
+    {
+      "id": "news-live-ecash-cashtab-web-wallet-2026-12-27",
+      "type": "news",
+      "title": "eCash confirms malicious Cashtab web-wallet deployment; recovery phrases potentially exposed",
+      "product": "Cashtab web wallet",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T10:58:35.054Z",
+      "updated_at": "2026-12-29T10:58:35.054Z",
+      "display_identity": {
+        "product": "Cashtab web wallet",
+        "affected_organizations": [
+          {
+            "name": "eCash",
+            "domain": "e.cash"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-ecash-cashtab-web-wallet-2026-12-27",
+          "type": "Cyber News – Supply-chain Compromise",
+          "title": "eCash confirms malicious Cashtab web-wallet deployment; recovery phrases potentially exposed",
+          "product": "Cashtab web wallet",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T10:58:35.054Z",
+          "source_date": "2026-12-27",
+          "sources": [
+            "https://x.com/eCash/status/2137301617942872143",
+            "https://coinalerts.org/news/articles/739668/",
+            "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases"
+          ],
+          "summary": "In its 27 December statement, reproduced by CoinAlerts and linked by Cointelegraph, eCash confirmed that its Cashtab deployment infrastructure was compromised and a malicious web-wallet version was published from approximately 15:35 to 20:15 UTC. It took the site offline and advised users who opened it during that interval to treat their wallet recovery phrases as compromised. Preliminary findings indicate the mobile app and browser extension were unaffected. XECX redemptions were temporarily suspended. The affected user count and verified losses were not disclosed; the original social post could not be directly retrieved.",
+          "recommended_action": "Follow the official eCash incident guidance. Do not open the affected website and close any existing tabs. Users who accessed it during the stated interval should treat their recovery phrase as potentially compromised and follow the issuer's guidance to secure remaining assets using a trusted unaffected wallet. Never disclose recovery phrases to anyone.",
+          "relevant_audience": "Cashtab users, digital-asset security and incident response teams",
+          "display_identity": {
+            "product": "Cashtab web wallet",
+            "affected_organizations": [
+              {
+                "name": "eCash",
+                "domain": "e.cash"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Cashtab web wallet"
+          ],
+          "timeline": [
+            "27 December: malicious web-wallet deployment and eCash disclosure.",
+            "28 December: reporting corroborates the issuer's warning.",
+            "Report recorded: 2026-12-29T10:58:35.054Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supply-chain Compromise\n\n*Product:* Cashtab web wallet\n*Affected organization:* eCash\n*Severity:* Not rated\n⏱️ *Delayed alert:* Original disclosure was more than 24 hours ago; discovered and verified in this pass.\n\n📅 *Timeline*\n27 December: malicious web-wallet deployment and eCash disclosure.\n28 December: reporting corroborates the issuer's warning.\nReport recorded: 2026-12-29T10:58:35.054Z\n\n🎯 *Relevant audience:* Cashtab users, digital-asset security and incident response teams\n\n📝 *Summary*\nIn its 27 December statement, reproduced by CoinAlerts and linked by Cointelegraph, eCash confirmed that its Cashtab deployment infrastructure was compromised and a malicious web-wallet version was published from approximately 15:35 to 20:15 UTC. It took the site offline and advised users who opened it during that interval to treat their wallet recovery phrases as compromised. Preliminary findings indicate the mobile app and browser extension were unaffected. XECX redemptions were temporarily suspended. The affected user count and verified losses were not disclosed; the original social post could not be directly retrieved.\n\n✅ *Required action*\nFollow the official eCash incident guidance. Do not open the affected website and close any existing tabs. Users who accessed it during the stated interval should treat their recovery phrase as potentially compromised and follow the issuer's guidance to secure remaining assets using a trusted unaffected wallet. Never disclose recovery phrases to anyone.\n\n🔗 *Sources*\nhttps://x.com/eCash/status/2137301617942872143\nhttps://coinalerts.org/news/articles/739668/\nhttps://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+            "website": "Title: eCash confirms malicious Cashtab web-wallet deployment; recovery phrases potentially exposed\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply-chain Compromise\nTLP: CLEAR\n\nOverview: In its 27 December statement, reproduced by CoinAlerts and linked by Cointelegraph, eCash confirmed that its Cashtab deployment infrastructure was compromised and a malicious web-wallet version was published from approximately 15:35 to 20:15 UTC. It took the site offline and advised users who opened it during that interval to treat their wallet recovery phrases as compromised. Preliminary findings indicate the mobile app and browser extension were unaffected. XECX redemptions were temporarily suspended. The affected user count and verified losses were not disclosed; the original social post could not be directly retrieved. Original disclosure: 2026-12-27; delayed discovery in this monitoring pass.\n\nAffected Technologies: Cashtab web wallet\n\nTimeline:\n27 December: malicious web-wallet deployment and eCash disclosure.\n28 December: reporting corroborates the issuer's warning.\nReport recorded: 2026-12-29T10:58:35.054Z\n\nMitigation and Immediate Actions:\n1. Follow the official eCash incident guidance. Do not open the affected website and close any existing tabs. Users who accessed it during the stated interval should treat their recovery phrase as potentially compromised and follow the issuer's guidance to secure remaining assets using a trusted unaffected wallet. Never disclose recovery phrases to anyone.\n\nReferences:\nhttps://x.com/eCash/status/2137301617942872143\nhttps://coinalerts.org/news/articles/739668/\nhttps://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases"
+          },
+          "translations": {
+            "ar": {
+              "title": "eCash تؤكد اختراق آلية نشر محفظة Cashtab واحتمال تعرض عبارات الاسترداد",
+              "type": "خبر سيبراني – اختراق سلسلة التوريد",
+              "product": "Cashtab web wallet",
+              "summary": "أكدت eCash في بيانها بتاريخ 27 ديسمبر، الذي نقلته CoinAlerts وأشارت إليه Cointelegraph، اختراق البنية المسؤولة عن نشر محفظة Cashtab وإتاحة نسخة ضارة من محفظة الويب بين الساعة 15:35 و20:15 تقريباً بالتوقيت العالمي. أوقفت الموقع وأوصت من فتحه خلال تلك الفترة باعتبار عبارة استرداد المحفظة معرضة للخطر. تشير النتائج الأولية إلى عدم تأثر تطبيق الهاتف وإضافة المتصفح. كما أوقفت عمليات استرداد XECX مؤقتاً. لم تكشف عن عدد المتأثرين أو قيمة الخسائر المؤكدة، وتعذر فتح المنشور الأصلي مباشرة.",
+              "recommended_action": "اتباع إرشادات eCash الرسمية وعدم فتح الموقع المتأثر وإغلاق صفحاته المفتوحة. على من استخدمه خلال الفترة المذكورة اعتبار عبارة الاسترداد معرضة للخطر واتباع إرشادات الجهة لتأمين الأصول المتبقية باستخدام محفظة موثوقة غير متأثرة. لا تشارك عبارة الاسترداد مع أي جهة.",
+              "relevant_audience": "مستخدمو Cashtab وفرق أمن الأصول الرقمية والاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق سلسلة التوريد\n\n*المنتج:* Cashtab web wallet\n*الجهة المتأثرة:* eCash\n*الخطورة:* غير مصنفة\n⏱️ *تنبيه متأخر:* تم اكتشاف الخبر والتحقق منه في هذه الدورة بعد مرور أكثر من 24 ساعة على الإعلان الأصلي.\n\n📅 *التسلسل الزمني*\n27 ديسمبر: نشر نسخة ضارة والإعلان من eCash.\n28 ديسمبر: تقارير تؤكد تحذير الجهة.\nتوثيق التقرير: 2026-12-29T10:58:35.054Z\n\n🎯 *الجمهور المعني:* مستخدمو Cashtab وفرق أمن الأصول الرقمية والاستجابة للحوادث\n\n📝 *الملخص*\nأكدت eCash في بيانها بتاريخ 27 ديسمبر، الذي نقلته CoinAlerts وأشارت إليه Cointelegraph، اختراق البنية المسؤولة عن نشر محفظة Cashtab وإتاحة نسخة ضارة من محفظة الويب بين الساعة 15:35 و20:15 تقريباً بالتوقيت العالمي. أوقفت الموقع وأوصت من فتحه خلال تلك الفترة باعتبار عبارة استرداد المحفظة معرضة للخطر. تشير النتائج الأولية إلى عدم تأثر تطبيق الهاتف وإضافة المتصفح. كما أوقفت عمليات استرداد XECX مؤقتاً. لم تكشف عن عدد المتأثرين أو قيمة الخسائر المؤكدة، وتعذر فتح المنشور الأصلي مباشرة.\n\n✅ *الإجراء المطلوب*\nاتباع إرشادات eCash الرسمية وعدم فتح الموقع المتأثر وإغلاق صفحاته المفتوحة. على من استخدمه خلال الفترة المذكورة اعتبار عبارة الاسترداد معرضة للخطر واتباع إرشادات الجهة لتأمين الأصول المتبقية باستخدام محفظة موثوقة غير متأثرة. لا تشارك عبارة الاسترداد مع أي جهة.\n\n🔗 *المصادر*\nhttps://x.com/eCash/status/2137301617942872143\nhttps://coinalerts.org/news/articles/739668/\nhttps://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+                "website": "العنوان: eCash تؤكد اختراق آلية نشر محفظة Cashtab واحتمال تعرض عبارات الاسترداد\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق سلسلة التوريد\nTLP: CLEAR\n\nنظرة عامة: أكدت eCash في بيانها بتاريخ 27 ديسمبر، الذي نقلته CoinAlerts وأشارت إليه Cointelegraph، اختراق البنية المسؤولة عن نشر محفظة Cashtab وإتاحة نسخة ضارة من محفظة الويب بين الساعة 15:35 و20:15 تقريباً بالتوقيت العالمي. أوقفت الموقع وأوصت من فتحه خلال تلك الفترة باعتبار عبارة استرداد المحفظة معرضة للخطر. تشير النتائج الأولية إلى عدم تأثر تطبيق الهاتف وإضافة المتصفح. كما أوقفت عمليات استرداد XECX مؤقتاً. لم تكشف عن عدد المتأثرين أو قيمة الخسائر المؤكدة، وتعذر فتح المنشور الأصلي مباشرة. تم اكتشاف الخبر والتحقق منه في هذه الدورة بعد الإعلان الأصلي.\n\nالتقنيات المتأثرة: Cashtab web wallet\n\nالتسلسل الزمني:\n27 ديسمبر: نشر نسخة ضارة والإعلان من eCash.\n28 ديسمبر: تقارير تؤكد تحذير الجهة.\nتوثيق التقرير: 2026-12-29T10:58:35.054Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. اتباع إرشادات eCash الرسمية وعدم فتح الموقع المتأثر وإغلاق صفحاته المفتوحة. على من استخدمه خلال الفترة المذكورة اعتبار عبارة الاسترداد معرضة للخطر واتباع إرشادات الجهة لتأمين الأصول المتبقية باستخدام محفظة موثوقة غير متأثرة. لا تشارك عبارة الاسترداد مع أي جهة.\n\nالمراجع:\nhttps://x.com/eCash/status/2137301617942872143\nhttps://coinalerts.org/news/articles/739668/\nhttps://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Original disclosure more than 24 hours before first verified discovery in this pass.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://x.com/eCash/status/2137301617942872143",
+              "https://coinalerts.org/news/articles/739668/",
+              "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases"
+            ],
+            "checked_at": "2026-12-29T10:58:35.054Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector",
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-dongwon-fnb-matrix-cloud-2026-12-28",
+      "type": "news",
+      "title": "MatrixCloud supplier breach expands to about 24,000 telephone numbers across 10 client companies",
+      "product": "Dongwon F&B customer call center / Matrix Cloud",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-28T10:59:41.344Z",
+      "updated_at": "2026-12-29T10:58:35.054Z",
+      "display_identity": {
+        "product": "Dongwon F&B customer call center / Matrix Cloud",
+        "affected_organizations": [
+          {
+            "name": "Dongwon F&B",
+            "domain": "dongwonfnb.com"
+          },
+          {
+            "name": "MatrixCloud",
+            "domain": "matrixcloud.kr"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-dongwon-fnb-matrix-cloud-2026-12-28",
+          "title": "Dongwon F&B confirms supplier breach affecting 5,168 customer telephone numbers",
+          "type": "Cyber News – Data Leak",
+          "product": "Dongwon F&B customer call center / Matrix Cloud",
+          "severity": "Not rated",
+          "reported_at": "2026-12-28T10:59:41.344Z",
+          "source_date": "2026-12-28",
+          "cves": [],
+          "sources": [
+            "https://www.yna.co.kr/view/AKR20261228142200030",
+            "https://www.etnews.com/20261228000417",
+            "https://www.dongwonfnb.com/services/EN/Company/Company"
+          ],
+          "summary": "Dongwon F&B told Korean media on 28 December that its call-center provider Matrix Cloud suffered unauthorized access on 25 December to speech-to-text processing records. The investigation identified exposure of 5,168 customer telephone numbers, call dates and call identifiers. The company says names, addresses, conversation contents and recordings were not leaked. Matrix Cloud blocked the intrusion route and reported the incident to KISA; Dongwon F&B plans individual customer notifications. No evidence establishes compromise of Dongwon's own systems or a broader campaign. No deliberate sector targeting was established.",
+          "recommended_action": "Affected customers should be alert to phishing and impersonation calls or texts. Verify any requests directly through the company's official channels and do not share personal information in response to unsolicited messages. Organizations using the supplier should confirm their exposure and review access logs.",
+          "relevant_audience": "Dongwon F&B customers and call-center service operators",
+          "display_identity": {
+            "product": "Dongwon F&B customer call center / Matrix Cloud",
+            "affected_organizations": [
+              {
+                "name": "Dongwon F&B",
+                "domain": "dongwonfnb.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Dongwon F&B customer call center / Matrix Cloud"
+          ],
+          "timeline": [
+            "25 Dec: unauthorized access to supplier processing records.",
+            "28 Dec: Dongwon F&B confirms affected fields and telephone number count.",
+            "Report recorded: 2026-12-28T10:59:41.344Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Dongwon F&B customer call center / Matrix Cloud\n*Affected organization:* Dongwon F&B\n*Severity:* Not rated\n\n📅 *Timeline*\n25 Dec: unauthorized access to supplier processing records.\n28 Dec: Dongwon F&B confirms affected fields and telephone number count.\nReport recorded: 2026-12-28T10:59:41.344Z\n\n🎯 *Relevant audience:* Dongwon F&B customers and call-center service operators\n\n📝 *Summary*\nDongwon F&B told Korean media on 28 December that its call-center provider Matrix Cloud suffered unauthorized access on 25 December to speech-to-text processing records. The investigation identified exposure of 5,168 customer telephone numbers, call dates and call identifiers. The company says names, addresses, conversation contents and recordings were not leaked. Matrix Cloud blocked the intrusion route and reported the incident to KISA; Dongwon F&B plans individual customer notifications. No evidence establishes compromise of Dongwon's own systems or a broader campaign. No deliberate sector targeting was established.\n\n✅ *Required action*\nAffected customers should be alert to phishing and impersonation calls or texts. Verify any requests directly through the company's official channels and do not share personal information in response to unsolicited messages. Organizations using the supplier should confirm their exposure and review access logs.\n\n🔗 *Sources*\nhttps://www.yna.co.kr/view/AKR20261228142200030\nhttps://www.etnews.com/20261228000417\nhttps://www.dongwonfnb.com/services/EN/Company/Company",
+            "website": "Title: Dongwon F&B confirms supplier breach affecting 5,168 customer telephone numbers\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Dongwon F&B told Korean media on 28 December that its call-center provider Matrix Cloud suffered unauthorized access on 25 December to speech-to-text processing records. The investigation identified exposure of 5,168 customer telephone numbers, call dates and call identifiers. The company says names, addresses, conversation contents and recordings were not leaked. Matrix Cloud blocked the intrusion route and reported the incident to KISA; Dongwon F&B plans individual customer notifications. No evidence establishes compromise of Dongwon's own systems or a broader campaign. No deliberate sector targeting was established.\n\nAffected Technologies: Dongwon F&B customer call center / Matrix Cloud\n\nTimeline:\n25 Dec: unauthorized access to supplier processing records.\n28 Dec: Dongwon F&B confirms affected fields and telephone number count.\nReport recorded: 2026-12-28T10:59:41.344Z\n\nImpacted Sectors: Commercial Sector\n\nMitigation and Immediate Actions:\nAffected customers should be alert to phishing and impersonation calls or texts. Verify any requests directly through the company's official channels and do not share personal information in response to unsolicited messages. Organizations using the supplier should confirm their exposure and review access logs.\n\nReferences:\nhttps://www.yna.co.kr/view/AKR20261228142200030\nhttps://www.etnews.com/20261228000417\nhttps://www.dongwonfnb.com/services/EN/Company/Company"
+          },
+          "translations": {
+            "ar": {
+              "title": "Dongwon F&B تؤكد تسرب 5,168 رقم هاتف للعملاء نتيجة اختراق مزود",
+              "type": "خبر سيبراني – تسرب بيانات",
+              "product": "Dongwon F&B customer call center / Matrix Cloud",
+              "summary": "أبلغت Dongwon F&B وسائل إعلام كورية في 28 ديسمبر أن مزود مركز الاتصال Matrix Cloud تعرض في 25 ديسمبر لوصول غير مصرح به إلى سجلات معالجة تحويل الصوت إلى نص. حدد التحقيق تسرب 5,168 رقم هاتف للعملاء وتواريخ المكالمات ومعرفاتها. وتقول الشركة إن الأسماء والعناوين ومحتوى المحادثات والتسجيلات الصوتية لم تتسرب. حجب المزود مسار الاختراق وأبلغ KISA، وتعتزم Dongwon إبلاغ العملاء فردياً. لا يوجد دليل يثبت اختراق أنظمة Dongwon نفسها أو استهدافاً أوسع. لم يتأكد استهداف قطاع بعينه.",
+              "recommended_action": "على العملاء المتأثرين الحذر من التصيد واتصالات ورسائل الانتحال والتحقق من الطلبات عبر قنوات الشركة الرسمية وعدم مشاركة البيانات الشخصية استجابة لرسائل غير متوقعة. وعلى الجهات المستخدمة للمزود التحقق من نطاق التأثر ومراجعة سجلات الوصول.",
+              "relevant_audience": "عملاء Dongwon F&B ومشغلو مراكز الاتصال",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Dongwon F&B customer call center / Matrix Cloud\n*الجهة المتأثرة:* Dongwon F&B\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n25 ديسمبر: وصول غير مصرح به إلى سجلات المزود.\n28 ديسمبر: تأكيد Dongwon F&B للبيانات المتأثرة وعدد أرقام الهواتف.\nتوثيق التقرير: 2026-12-28T10:59:41.344Z\n\n🎯 *الجمهور المعني:* عملاء Dongwon F&B ومشغلو مراكز الاتصال\n\n📝 *الملخص*\nأبلغت Dongwon F&B وسائل إعلام كورية في 28 ديسمبر أن مزود مركز الاتصال Matrix Cloud تعرض في 25 ديسمبر لوصول غير مصرح به إلى سجلات معالجة تحويل الصوت إلى نص. حدد التحقيق تسرب 5,168 رقم هاتف للعملاء وتواريخ المكالمات ومعرفاتها. وتقول الشركة إن الأسماء والعناوين ومحتوى المحادثات والتسجيلات الصوتية لم تتسرب. حجب المزود مسار الاختراق وأبلغ KISA، وتعتزم Dongwon إبلاغ العملاء فردياً. لا يوجد دليل يثبت اختراق أنظمة Dongwon نفسها أو استهدافاً أوسع. لم يتأكد استهداف قطاع بعينه.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين الحذر من التصيد واتصالات ورسائل الانتحال والتحقق من الطلبات عبر قنوات الشركة الرسمية وعدم مشاركة البيانات الشخصية استجابة لرسائل غير متوقعة. وعلى الجهات المستخدمة للمزود التحقق من نطاق التأثر ومراجعة سجلات الوصول.\n\n🔗 *المصادر*\nhttps://www.yna.co.kr/view/AKR20261228142200030\nhttps://www.etnews.com/20261228000417\nhttps://www.dongwonfnb.com/services/EN/Company/Company",
+                "website": "العنوان: Dongwon F&B تؤكد تسرب 5,168 رقم هاتف للعملاء نتيجة اختراق مزود\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أبلغت Dongwon F&B وسائل إعلام كورية في 28 ديسمبر أن مزود مركز الاتصال Matrix Cloud تعرض في 25 ديسمبر لوصول غير مصرح به إلى سجلات معالجة تحويل الصوت إلى نص. حدد التحقيق تسرب 5,168 رقم هاتف للعملاء وتواريخ المكالمات ومعرفاتها. وتقول الشركة إن الأسماء والعناوين ومحتوى المحادثات والتسجيلات الصوتية لم تتسرب. حجب المزود مسار الاختراق وأبلغ KISA، وتعتزم Dongwon إبلاغ العملاء فردياً. لا يوجد دليل يثبت اختراق أنظمة Dongwon نفسها أو استهدافاً أوسع. لم يتأكد استهداف قطاع بعينه.\n\nالتقنيات المتأثرة: Dongwon F&B customer call center / Matrix Cloud\n\nالتسلسل الزمني:\n25 ديسمبر: وصول غير مصرح به إلى سجلات المزود.\n28 ديسمبر: تأكيد Dongwon F&B للبيانات المتأثرة وعدد أرقام الهواتف.\nتوثيق التقرير: 2026-12-28T10:59:41.344Z\n\nالقطاعات المتأثرة: القطاع التجاري\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء المتأثرين الحذر من التصيد واتصالات ورسائل الانتحال والتحقق من الطلبات عبر قنوات الشركة الرسمية وعدم مشاركة البيانات الشخصية استجابة لرسائل غير متوقعة. وعلى الجهات المستخدمة للمزود التحقق من نطاق التأثر ومراجعة سجلات الوصول.\n\nالمراجع:\nhttps://www.yna.co.kr/view/AKR20261228142200030\nhttps://www.etnews.com/20261228000417\nhttps://www.dongwonfnb.com/services/EN/Company/Company"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.yna.co.kr/view/AKR20261228142200030",
+              "https://www.etnews.com/20261228000417",
+              "https://www.dongwonfnb.com/services/EN/Company/Company"
+            ],
+            "checked_at": "2026-12-28T10:59:41.344Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "impacted_sectors": [
+            "Commercial Sector"
+          ]
+        },
+        {
+          "id": "evt-live-matrixcloud-supplier-scope-2026-12-29",
+          "type": "Cyber News – Supply-chain Compromise",
+          "title": "MatrixCloud supplier breach expands to about 24,000 telephone numbers across 10 client companies",
+          "product": "MatrixCloud cloud contact-center service",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T10:58:35.054Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.yna.co.kr/view/AKR20261229151900030?section=industry%2Fall",
+            "https://byline.network/2026/12/29-604/",
+            "https://www.news1.kr/industry/distribution/6401975",
+            "https://matrixcloud.kr/"
+          ],
+          "summary": "Korean media including Yonhap and Byline Network cite MatrixCloud's 29 December company notice confirming that the 25 December intrusion exposed approximately 24,000 telephone numbers across 10 companies using its voice callback service. This broader supplier scope includes the 5,168 Dongwon F&B telephone numbers previously reported; Maeil, Paldo and Ottogi separately confirmed impacts. Exposed records contain telephone numbers and related call dates or identifiers, not the actual audio, names, addresses or consultation content according to the company. The provider blocked the intrusion route, repaired or stopped affected programs, rotated credentials and notified authorities and clients. The complete company notice could not be retrieved directly; other customers' exposure and exact unique-person count remain unconfirmed.",
+          "recommended_action": "Contact MatrixCloud through official support to establish whether your organization is affected. Review supplier integrations, coordinate appropriate notifications and monitor for impersonation or phishing. Customers should verify unsolicited calls and messages directly with the relevant company.",
+          "relevant_audience": "Contact-center customers, supplier assurance, privacy and security teams",
+          "display_identity": {
+            "product": "MatrixCloud cloud contact-center service",
+            "affected_organizations": [
+              {
+                "name": "MatrixCloud",
+                "domain": "matrixcloud.kr"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "MatrixCloud cloud contact-center service"
+          ],
+          "timeline": [
+            "25 December: unauthorized access to provider systems.",
+            "28 December: initial affected company notices and supplier notification.",
+            "29 December: supplier-wide scope reported from company notice.",
+            "Report recorded: 2026-12-29T10:58:35.054Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supply-chain Compromise\n\n*Product:* MatrixCloud cloud contact-center service\n*Affected organization:* MatrixCloud\n*Severity:* Not rated\n\n📅 *Timeline*\n25 December: unauthorized access to provider systems.\n28 December: initial affected company notices and supplier notification.\n29 December: supplier-wide scope reported from company notice.\nReport recorded: 2026-12-29T10:58:35.054Z\n\n🎯 *Relevant audience:* Contact-center customers, supplier assurance, privacy and security teams\n\n📝 *Summary*\nKorean media including Yonhap and Byline Network cite MatrixCloud's 29 December company notice confirming that the 25 December intrusion exposed approximately 24,000 telephone numbers across 10 companies using its voice callback service. This broader supplier scope includes the 5,168 Dongwon F&B telephone numbers previously reported; Maeil, Paldo and Ottogi separately confirmed impacts. Exposed records contain telephone numbers and related call dates or identifiers, not the actual audio, names, addresses or consultation content according to the company. The provider blocked the intrusion route, repaired or stopped affected programs, rotated credentials and notified authorities and clients. The complete company notice could not be retrieved directly; other customers' exposure and exact unique-person count remain unconfirmed.\n\n✅ *Required action*\nContact MatrixCloud through official support to establish whether your organization is affected. Review supplier integrations, coordinate appropriate notifications and monitor for impersonation or phishing. Customers should verify unsolicited calls and messages directly with the relevant company.\n\n🔗 *Sources*\nhttps://www.yna.co.kr/view/AKR20261229151900030?section=industry%2Fall\nhttps://byline.network/2026/12/29-604/\nhttps://www.news1.kr/industry/distribution/6401975\nhttps://matrixcloud.kr/",
+            "website": "Title: MatrixCloud supplier breach expands to about 24,000 telephone numbers across 10 client companies\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supply-chain Compromise\nTLP: CLEAR\n\nOverview: Korean media including Yonhap and Byline Network cite MatrixCloud's 29 December company notice confirming that the 25 December intrusion exposed approximately 24,000 telephone numbers across 10 companies using its voice callback service. This broader supplier scope includes the 5,168 Dongwon F&B telephone numbers previously reported; Maeil, Paldo and Ottogi separately confirmed impacts. Exposed records contain telephone numbers and related call dates or identifiers, not the actual audio, names, addresses or consultation content according to the company. The provider blocked the intrusion route, repaired or stopped affected programs, rotated credentials and notified authorities and clients. The complete company notice could not be retrieved directly; other customers' exposure and exact unique-person count remain unconfirmed.\n\nAffected Technologies: MatrixCloud cloud contact-center service\n\nTimeline:\n25 December: unauthorized access to provider systems.\n28 December: initial affected company notices and supplier notification.\n29 December: supplier-wide scope reported from company notice.\nReport recorded: 2026-12-29T10:58:35.054Z\n\nMitigation and Immediate Actions:\n1. Contact MatrixCloud through official support to establish whether your organization is affected. Review supplier integrations, coordinate appropriate notifications and monitor for impersonation or phishing. Customers should verify unsolicited calls and messages directly with the relevant company.\n\nReferences:\nhttps://www.yna.co.kr/view/AKR20261229151900030?section=industry%2Fall\nhttps://byline.network/2026/12/29-604/\nhttps://www.news1.kr/industry/distribution/6401975\nhttps://matrixcloud.kr/"
+          },
+          "translations": {
+            "ar": {
+              "title": "اتساع نطاق اختراق مزود MatrixCloud ليشمل نحو 24 ألف رقم هاتف لدى 10 شركات",
+              "type": "خبر سيبراني – اختراق سلسلة التوريد",
+              "product": "MatrixCloud cloud contact-center service",
+              "summary": "نقلت وسائل إعلام كورية بينها Yonhap وByline Network عن إشعار MatrixCloud بتاريخ 29 ديسمبر تأكيد تسرب نحو 24 ألف رقم هاتف لدى 10 شركات تستخدم خدمة معاودة الاتصال الصوتية إثر اختراق 25 ديسمبر. يشمل نطاق المزود الأوسع 5,168 رقم هاتف لعملاء Dongwon F&B المبلغ عنها سابقاً، وأكدت Maeil وPaldo وOttogi تأثرها بشكل منفصل. تشمل السجلات أرقام الهواتف وتواريخ المكالمات أو معرفاتها، وقالت الشركة إن التسجيلات الصوتية والأسماء والعناوين ومحتوى الاستشارات لم تتسرب. حجب المزود مسار الاختراق وأصلح أو أوقف البرامج المتأثرة وغير بيانات الاعتماد وأبلغ الجهات المختصة والعملاء. تعذر استرجاع الإشعار الكامل من موقع الشركة مباشرة، ولم يتأكد تأثر بقية العملاء أو عدد الأشخاص الفريدين.",
+              "recommended_action": "على الجهات المستخدمة للخدمة التواصل مع الدعم الرسمي للمزود لتحديد نطاق تأثرها ومراجعة التكاملات وتنسيق الإبلاغ الملائم ومراقبة محاولات التصيد والانتحال. وعلى العملاء التحقق من المكالمات والرسائل غير المتوقعة عبر قنوات الشركات الرسمية.",
+              "relevant_audience": "عملاء مراكز الاتصال وفرق ضمان المورّدين والخصوصية والأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق سلسلة التوريد\n\n*المنتج:* MatrixCloud cloud contact-center service\n*الجهة المتأثرة:* MatrixCloud\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n25 ديسمبر: وصول غير مصرح به إلى أنظمة المزود.\n28 ديسمبر: الإشعارات الأولى من الشركات المتأثرة وإبلاغ المزود للعملاء.\n29 ديسمبر: نشر نطاق التأثر الأوسع استناداً إلى إشعار الشركة.\nتوثيق التقرير: 2026-12-29T10:58:35.054Z\n\n🎯 *الجمهور المعني:* عملاء مراكز الاتصال وفرق ضمان المورّدين والخصوصية والأمن\n\n📝 *الملخص*\nنقلت وسائل إعلام كورية بينها Yonhap وByline Network عن إشعار MatrixCloud بتاريخ 29 ديسمبر تأكيد تسرب نحو 24 ألف رقم هاتف لدى 10 شركات تستخدم خدمة معاودة الاتصال الصوتية إثر اختراق 25 ديسمبر. يشمل نطاق المزود الأوسع 5,168 رقم هاتف لعملاء Dongwon F&B المبلغ عنها سابقاً، وأكدت Maeil وPaldo وOttogi تأثرها بشكل منفصل. تشمل السجلات أرقام الهواتف وتواريخ المكالمات أو معرفاتها، وقالت الشركة إن التسجيلات الصوتية والأسماء والعناوين ومحتوى الاستشارات لم تتسرب. حجب المزود مسار الاختراق وأصلح أو أوقف البرامج المتأثرة وغير بيانات الاعتماد وأبلغ الجهات المختصة والعملاء. تعذر استرجاع الإشعار الكامل من موقع الشركة مباشرة، ولم يتأكد تأثر بقية العملاء أو عدد الأشخاص الفريدين.\n\n✅ *الإجراء المطلوب*\nعلى الجهات المستخدمة للخدمة التواصل مع الدعم الرسمي للمزود لتحديد نطاق تأثرها ومراجعة التكاملات وتنسيق الإبلاغ الملائم ومراقبة محاولات التصيد والانتحال. وعلى العملاء التحقق من المكالمات والرسائل غير المتوقعة عبر قنوات الشركات الرسمية.\n\n🔗 *المصادر*\nhttps://www.yna.co.kr/view/AKR20261229151900030?section=industry%2Fall\nhttps://byline.network/2026/12/29-604/\nhttps://www.news1.kr/industry/distribution/6401975\nhttps://matrixcloud.kr/",
+                "website": "العنوان: اتساع نطاق اختراق مزود MatrixCloud ليشمل نحو 24 ألف رقم هاتف لدى 10 شركات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق سلسلة التوريد\nTLP: CLEAR\n\nنظرة عامة: نقلت وسائل إعلام كورية بينها Yonhap وByline Network عن إشعار MatrixCloud بتاريخ 29 ديسمبر تأكيد تسرب نحو 24 ألف رقم هاتف لدى 10 شركات تستخدم خدمة معاودة الاتصال الصوتية إثر اختراق 25 ديسمبر. يشمل نطاق المزود الأوسع 5,168 رقم هاتف لعملاء Dongwon F&B المبلغ عنها سابقاً، وأكدت Maeil وPaldo وOttogi تأثرها بشكل منفصل. تشمل السجلات أرقام الهواتف وتواريخ المكالمات أو معرفاتها، وقالت الشركة إن التسجيلات الصوتية والأسماء والعناوين ومحتوى الاستشارات لم تتسرب. حجب المزود مسار الاختراق وأصلح أو أوقف البرامج المتأثرة وغير بيانات الاعتماد وأبلغ الجهات المختصة والعملاء. تعذر استرجاع الإشعار الكامل من موقع الشركة مباشرة، ولم يتأكد تأثر بقية العملاء أو عدد الأشخاص الفريدين.\n\nالتقنيات المتأثرة: MatrixCloud cloud contact-center service\n\nالتسلسل الزمني:\n25 ديسمبر: وصول غير مصرح به إلى أنظمة المزود.\n28 ديسمبر: الإشعارات الأولى من الشركات المتأثرة وإبلاغ المزود للعملاء.\n29 ديسمبر: نشر نطاق التأثر الأوسع استناداً إلى إشعار الشركة.\nتوثيق التقرير: 2026-12-29T10:58:35.054Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على الجهات المستخدمة للخدمة التواصل مع الدعم الرسمي للمزود لتحديد نطاق تأثرها ومراجعة التكاملات وتنسيق الإبلاغ الملائم ومراقبة محاولات التصيد والانتحال. وعلى العملاء التحقق من المكالمات والرسائل غير المتوقعة عبر قنوات الشركات الرسمية.\n\nالمراجع:\nhttps://www.yna.co.kr/view/AKR20261229151900030?section=industry%2Fall\nhttps://byline.network/2026/12/29-604/\nhttps://www.news1.kr/industry/distribution/6401975\nhttps://matrixcloud.kr/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.yna.co.kr/view/AKR20261229151900030?section=industry%2Fall",
+              "https://byline.network/2026/12/29-604/",
+              "https://www.news1.kr/industry/distribution/6401975",
+              "https://matrixcloud.kr/"
+            ],
+            "checked_at": "2026-12-29T10:58:35.054Z",
+            "reason": "No deliberate sector targeting established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "ICT Sector",
+            "Commercial and Tourism Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-citrix-cem-cloud-breach-2026-12-28",
       "type": "news",
@@ -5409,95 +5667,6 @@
               "https://adt.com.es/contacto-atencion-al-cliente-adt/"
             ],
             "checked_at": "2026-12-28T10:59:41.345Z",
-            "reason": "No deliberate sector targeting established."
-          },
-          "impacted_sectors": [
-            "Commercial Sector"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "news-live-dongwon-fnb-matrix-cloud-2026-12-28",
-      "type": "news",
-      "title": "Dongwon F&B confirms supplier breach affecting 5,168 customer telephone numbers",
-      "product": "Dongwon F&B customer call center / Matrix Cloud",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-28T10:59:41.344Z",
-      "updated_at": "2026-12-28T10:59:41.344Z",
-      "display_identity": {
-        "product": "Dongwon F&B customer call center / Matrix Cloud",
-        "affected_organizations": [
-          {
-            "name": "Dongwon F&B",
-            "domain": "dongwonfnb.com"
-          }
-        ]
-      },
-      "events": [
-        {
-          "id": "evt-live-dongwon-fnb-matrix-cloud-2026-12-28",
-          "title": "Dongwon F&B confirms supplier breach affecting 5,168 customer telephone numbers",
-          "type": "Cyber News – Data Leak",
-          "product": "Dongwon F&B customer call center / Matrix Cloud",
-          "severity": "Not rated",
-          "reported_at": "2026-12-28T10:59:41.344Z",
-          "source_date": "2026-12-28",
-          "cves": [],
-          "sources": [
-            "https://www.yna.co.kr/view/AKR20261228142200030",
-            "https://www.etnews.com/20261228000417",
-            "https://www.dongwonfnb.com/services/EN/Company/Company"
-          ],
-          "summary": "Dongwon F&B told Korean media on 28 December that its call-center provider Matrix Cloud suffered unauthorized access on 25 December to speech-to-text processing records. The investigation identified exposure of 5,168 customer telephone numbers, call dates and call identifiers. The company says names, addresses, conversation contents and recordings were not leaked. Matrix Cloud blocked the intrusion route and reported the incident to KISA; Dongwon F&B plans individual customer notifications. No evidence establishes compromise of Dongwon's own systems or a broader campaign. No deliberate sector targeting was established.",
-          "recommended_action": "Affected customers should be alert to phishing and impersonation calls or texts. Verify any requests directly through the company's official channels and do not share personal information in response to unsolicited messages. Organizations using the supplier should confirm their exposure and review access logs.",
-          "relevant_audience": "Dongwon F&B customers and call-center service operators",
-          "display_identity": {
-            "product": "Dongwon F&B customer call center / Matrix Cloud",
-            "affected_organizations": [
-              {
-                "name": "Dongwon F&B",
-                "domain": "dongwonfnb.com"
-              }
-            ]
-          },
-          "affected_technologies": [
-            "Dongwon F&B customer call center / Matrix Cloud"
-          ],
-          "timeline": [
-            "25 Dec: unauthorized access to supplier processing records.",
-            "28 Dec: Dongwon F&B confirms affected fields and telephone number count.",
-            "Report recorded: 2026-12-28T10:59:41.344Z"
-          ],
-          "formats": {
-            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Dongwon F&B customer call center / Matrix Cloud\n*Affected organization:* Dongwon F&B\n*Severity:* Not rated\n\n📅 *Timeline*\n25 Dec: unauthorized access to supplier processing records.\n28 Dec: Dongwon F&B confirms affected fields and telephone number count.\nReport recorded: 2026-12-28T10:59:41.344Z\n\n🎯 *Relevant audience:* Dongwon F&B customers and call-center service operators\n\n📝 *Summary*\nDongwon F&B told Korean media on 28 December that its call-center provider Matrix Cloud suffered unauthorized access on 25 December to speech-to-text processing records. The investigation identified exposure of 5,168 customer telephone numbers, call dates and call identifiers. The company says names, addresses, conversation contents and recordings were not leaked. Matrix Cloud blocked the intrusion route and reported the incident to KISA; Dongwon F&B plans individual customer notifications. No evidence establishes compromise of Dongwon's own systems or a broader campaign. No deliberate sector targeting was established.\n\n✅ *Required action*\nAffected customers should be alert to phishing and impersonation calls or texts. Verify any requests directly through the company's official channels and do not share personal information in response to unsolicited messages. Organizations using the supplier should confirm their exposure and review access logs.\n\n🔗 *Sources*\nhttps://www.yna.co.kr/view/AKR20261228142200030\nhttps://www.etnews.com/20261228000417\nhttps://www.dongwonfnb.com/services/EN/Company/Company",
-            "website": "Title: Dongwon F&B confirms supplier breach affecting 5,168 customer telephone numbers\nSeverity Level: Not rated\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Dongwon F&B told Korean media on 28 December that its call-center provider Matrix Cloud suffered unauthorized access on 25 December to speech-to-text processing records. The investigation identified exposure of 5,168 customer telephone numbers, call dates and call identifiers. The company says names, addresses, conversation contents and recordings were not leaked. Matrix Cloud blocked the intrusion route and reported the incident to KISA; Dongwon F&B plans individual customer notifications. No evidence establishes compromise of Dongwon's own systems or a broader campaign. No deliberate sector targeting was established.\n\nAffected Technologies: Dongwon F&B customer call center / Matrix Cloud\n\nTimeline:\n25 Dec: unauthorized access to supplier processing records.\n28 Dec: Dongwon F&B confirms affected fields and telephone number count.\nReport recorded: 2026-12-28T10:59:41.344Z\n\nImpacted Sectors: Commercial Sector\n\nMitigation and Immediate Actions:\nAffected customers should be alert to phishing and impersonation calls or texts. Verify any requests directly through the company's official channels and do not share personal information in response to unsolicited messages. Organizations using the supplier should confirm their exposure and review access logs.\n\nReferences:\nhttps://www.yna.co.kr/view/AKR20261228142200030\nhttps://www.etnews.com/20261228000417\nhttps://www.dongwonfnb.com/services/EN/Company/Company"
-          },
-          "translations": {
-            "ar": {
-              "title": "Dongwon F&B تؤكد تسرب 5,168 رقم هاتف للعملاء نتيجة اختراق مزود",
-              "type": "خبر سيبراني – تسرب بيانات",
-              "product": "Dongwon F&B customer call center / Matrix Cloud",
-              "summary": "أبلغت Dongwon F&B وسائل إعلام كورية في 28 ديسمبر أن مزود مركز الاتصال Matrix Cloud تعرض في 25 ديسمبر لوصول غير مصرح به إلى سجلات معالجة تحويل الصوت إلى نص. حدد التحقيق تسرب 5,168 رقم هاتف للعملاء وتواريخ المكالمات ومعرفاتها. وتقول الشركة إن الأسماء والعناوين ومحتوى المحادثات والتسجيلات الصوتية لم تتسرب. حجب المزود مسار الاختراق وأبلغ KISA، وتعتزم Dongwon إبلاغ العملاء فردياً. لا يوجد دليل يثبت اختراق أنظمة Dongwon نفسها أو استهدافاً أوسع. لم يتأكد استهداف قطاع بعينه.",
-              "recommended_action": "على العملاء المتأثرين الحذر من التصيد واتصالات ورسائل الانتحال والتحقق من الطلبات عبر قنوات الشركة الرسمية وعدم مشاركة البيانات الشخصية استجابة لرسائل غير متوقعة. وعلى الجهات المستخدمة للمزود التحقق من نطاق التأثر ومراجعة سجلات الوصول.",
-              "relevant_audience": "عملاء Dongwon F&B ومشغلو مراكز الاتصال",
-              "formats": {
-                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسرب بيانات\n\n*المنتج:* Dongwon F&B customer call center / Matrix Cloud\n*الجهة المتأثرة:* Dongwon F&B\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n25 ديسمبر: وصول غير مصرح به إلى سجلات المزود.\n28 ديسمبر: تأكيد Dongwon F&B للبيانات المتأثرة وعدد أرقام الهواتف.\nتوثيق التقرير: 2026-12-28T10:59:41.344Z\n\n🎯 *الجمهور المعني:* عملاء Dongwon F&B ومشغلو مراكز الاتصال\n\n📝 *الملخص*\nأبلغت Dongwon F&B وسائل إعلام كورية في 28 ديسمبر أن مزود مركز الاتصال Matrix Cloud تعرض في 25 ديسمبر لوصول غير مصرح به إلى سجلات معالجة تحويل الصوت إلى نص. حدد التحقيق تسرب 5,168 رقم هاتف للعملاء وتواريخ المكالمات ومعرفاتها. وتقول الشركة إن الأسماء والعناوين ومحتوى المحادثات والتسجيلات الصوتية لم تتسرب. حجب المزود مسار الاختراق وأبلغ KISA، وتعتزم Dongwon إبلاغ العملاء فردياً. لا يوجد دليل يثبت اختراق أنظمة Dongwon نفسها أو استهدافاً أوسع. لم يتأكد استهداف قطاع بعينه.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين الحذر من التصيد واتصالات ورسائل الانتحال والتحقق من الطلبات عبر قنوات الشركة الرسمية وعدم مشاركة البيانات الشخصية استجابة لرسائل غير متوقعة. وعلى الجهات المستخدمة للمزود التحقق من نطاق التأثر ومراجعة سجلات الوصول.\n\n🔗 *المصادر*\nhttps://www.yna.co.kr/view/AKR20261228142200030\nhttps://www.etnews.com/20261228000417\nhttps://www.dongwonfnb.com/services/EN/Company/Company",
-                "website": "العنوان: Dongwon F&B تؤكد تسرب 5,168 رقم هاتف للعملاء نتيجة اختراق مزود\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسرب بيانات\nTLP: CLEAR\n\nنظرة عامة: أبلغت Dongwon F&B وسائل إعلام كورية في 28 ديسمبر أن مزود مركز الاتصال Matrix Cloud تعرض في 25 ديسمبر لوصول غير مصرح به إلى سجلات معالجة تحويل الصوت إلى نص. حدد التحقيق تسرب 5,168 رقم هاتف للعملاء وتواريخ المكالمات ومعرفاتها. وتقول الشركة إن الأسماء والعناوين ومحتوى المحادثات والتسجيلات الصوتية لم تتسرب. حجب المزود مسار الاختراق وأبلغ KISA، وتعتزم Dongwon إبلاغ العملاء فردياً. لا يوجد دليل يثبت اختراق أنظمة Dongwon نفسها أو استهدافاً أوسع. لم يتأكد استهداف قطاع بعينه.\n\nالتقنيات المتأثرة: Dongwon F&B customer call center / Matrix Cloud\n\nالتسلسل الزمني:\n25 ديسمبر: وصول غير مصرح به إلى سجلات المزود.\n28 ديسمبر: تأكيد Dongwon F&B للبيانات المتأثرة وعدد أرقام الهواتف.\nتوثيق التقرير: 2026-12-28T10:59:41.344Z\n\nالقطاعات المتأثرة: القطاع التجاري\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء المتأثرين الحذر من التصيد واتصالات ورسائل الانتحال والتحقق من الطلبات عبر قنوات الشركة الرسمية وعدم مشاركة البيانات الشخصية استجابة لرسائل غير متوقعة. وعلى الجهات المستخدمة للمزود التحقق من نطاق التأثر ومراجعة سجلات الوصول.\n\nالمراجع:\nhttps://www.yna.co.kr/view/AKR20261228142200030\nhttps://www.etnews.com/20261228000417\nhttps://www.dongwonfnb.com/services/EN/Company/Company"
-              }
-            }
-          },
-          "delayed_alert": false,
-          "targeting": {
-            "status": "unknown",
-            "sectors": [],
-            "sources": [
-              "https://www.yna.co.kr/view/AKR20261228142200030",
-              "https://www.etnews.com/20261228000417",
-              "https://www.dongwonfnb.com/services/EN/Company/Company"
-            ],
-            "checked_at": "2026-12-28T10:59:41.344Z",
             "reason": "No deliberate sector targeting established."
           },
           "impacted_sectors": [
@@ -130932,7 +131101,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-29T09:57:39.858Z"
+    "last_verified_event_at": "2026-12-29T10:58:35.054Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
