@@ -16,12 +16,646 @@
     }
   },
   "counts": {
-    "records": 2251,
-    "vulnerability": 566,
-    "news": 1685,
-    "updates": 2271
+    "records": 2257,
+    "vulnerability": 568,
+    "news": 1689,
+    "updates": 2277
   },
   "items": [
+    {
+      "id": "vuln-live-livewire-pagination-ghsa-cj62-77f8-5j8p-2026-12-29",
+      "type": "vulnerability",
+      "title": "Laravel Livewire fixes critical unauthenticated remote code execution flaw",
+      "product": "Laravel Livewire",
+      "cves": [],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-29T13:56:47.930Z",
+      "updated_at": "2026-12-29T13:56:47.930Z",
+      "display_identity": {
+        "product": "Laravel Livewire",
+        "company": {
+          "name": "Livewire",
+          "domain": "livewire.laravel.com"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-livewire-pagination-ghsa-cj62-77f8-5j8p-2026-12-29",
+          "type": "Vulnerability Alert",
+          "title": "Laravel Livewire fixes critical unauthenticated remote code execution flaw",
+          "product": "Laravel Livewire",
+          "severity": "Critical",
+          "cves": [],
+          "reported_at": "2026-12-29T13:56:47.930Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p",
+            "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+          ],
+          "summary": "Livewire's 29 December advisory rates a vulnerability in versions 4.3.2–4.4.13 Critical. An unauthenticated attacker with access to an affected paginated component may expose application secrets, read database records or execute arbitrary PHP code. Production deployments are affected; Livewire 3.x and 4.0.0–4.3.1 are not affected. No CVE or confirmed exploitation in the wild was disclosed. The vendor states that upgrading is the only workaround.",
+          "recommended_action": "Upgrade to Livewire 4.4.14 or later promptly. Prioritize reachable web applications containing affected components. Review logs for suspicious activity; if targeting is suspected, rotate the application key and configuration credentials following the vendor guidance.",
+          "relevant_audience": "Laravel and Livewire application owners, developers and security teams",
+          "display_identity": {
+            "product": "Laravel Livewire",
+            "company": {
+              "name": "Livewire",
+              "domain": "livewire.laravel.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Livewire 4.3.2 through 4.4.13"
+          ],
+          "timeline": [
+            "29 December: vendor advisory and fixed version published.",
+            "Report recorded: 2026-12-29T13:56:47.930Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Laravel Livewire\n*Vendor:* Livewire\n*Severity:* Critical\n*CVE:* Not assigned\n\n📅 *Timeline*\n29 December: vendor advisory and fixed version published.\nReport recorded: 2026-12-29T13:56:47.930Z\n\n🎯 *Relevant audience:* Laravel and Livewire application owners, developers and security teams\n\n📝 *Summary*\nLivewire's 29 December advisory rates a vulnerability in versions 4.3.2–4.4.13 Critical. An unauthenticated attacker with access to an affected paginated component may expose application secrets, read database records or execute arbitrary PHP code. Production deployments are affected; Livewire 3.x and 4.0.0–4.3.1 are not affected. No CVE or confirmed exploitation in the wild was disclosed. The vendor states that upgrading is the only workaround.\n\n✅ *Required action*\nUpgrade to Livewire 4.4.14 or later promptly. Prioritize reachable web applications containing affected components. Review logs for suspicious activity; if targeting is suspected, rotate the application key and configuration credentials following the vendor guidance.\n\n🔗 *Sources*\nhttps://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p\nhttps://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+            "website": "Title: Laravel Livewire fixes critical unauthenticated remote code execution flaw\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: Not assigned\nCVSS: Not available\n\nOverview: Livewire's 29 December advisory rates a vulnerability in versions 4.3.2–4.4.13 Critical. An unauthenticated attacker with access to an affected paginated component may expose application secrets, read database records or execute arbitrary PHP code. Production deployments are affected; Livewire 3.x and 4.0.0–4.3.1 are not affected. No CVE or confirmed exploitation in the wild was disclosed. The vendor states that upgrading is the only workaround.\n\nAffected Technologies: Livewire 4.3.2 through 4.4.13\n\nTimeline:\n29 December: vendor advisory and fixed version published.\nReport recorded: 2026-12-29T13:56:47.930Z\n\nMitigation and Immediate Actions:\nUpgrade to Livewire 4.4.14 or later promptly. Prioritize reachable web applications containing affected components. Review logs for suspicious activity; if targeting is suspected, rotate the application key and configuration credentials following the vendor guidance.\n\nReferences:\nhttps://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p\nhttps://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "Laravel Livewire يصلح ثغرة حرجة لتنفيذ التعليمات البرمجية عن بُعد دون مصادقة",
+              "type": "تنبيه ثغرة",
+              "product": "Laravel Livewire",
+              "summary": "صنّف مطورو Livewire في إعلان 29 ديسمبر ثغرة في الإصدارات من 4.3.2 إلى 4.4.13 بأنها حرجة. وقد تتيح لمهاجم غير مصادق يستطيع الوصول إلى مكوّن متأثر يستخدم ترقيم الصفحات كشف أسرار التطبيق وقراءة سجلات قاعدة البيانات أو تنفيذ تعليمات PHP عن بُعد. تتأثر بيئات الإنتاج، ولا تتأثر سلسلة 3.x والإصدارات من 4.0.0 إلى 4.3.1. لم يُعلن عن رقم CVE أو استغلال فعلي مؤكد. ويذكر المطورون أن الترقية هي الإجراء الوحيد.",
+              "recommended_action": "الترقية سريعاً إلى Livewire 4.4.14 أو أحدث، مع إعطاء الأولوية لتطبيقات الويب التي يمكن الوصول إلى مكوناتها المتأثرة. مراجعة السجلات، وعند الاشتباه في الاستهداف، تغيير مفتاح التطبيق وبيانات اعتماد الإعدادات وفق إرشادات المطور.",
+              "relevant_audience": "مالكو تطبيقات Laravel وLivewire والمطورون وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Laravel Livewire\n*الجهة:* Livewire\n*الخطورة:* حرجة\n*CVE:* لم يخصص\n\n📅 *التسلسل الزمني*\n29 ديسمبر: نشر إعلان المطور والإصدار المصحح.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\n🎯 *الفئة المعنية:* مالكو تطبيقات Laravel وLivewire والمطورون وفرق الأمن\n\n📝 *الملخص*\nصنّف مطورو Livewire في إعلان 29 ديسمبر ثغرة في الإصدارات من 4.3.2 إلى 4.4.13 بأنها حرجة. وقد تتيح لمهاجم غير مصادق يستطيع الوصول إلى مكوّن متأثر يستخدم ترقيم الصفحات كشف أسرار التطبيق وقراءة سجلات قاعدة البيانات أو تنفيذ تعليمات PHP عن بُعد. تتأثر بيئات الإنتاج، ولا تتأثر سلسلة 3.x والإصدارات من 4.0.0 إلى 4.3.1. لم يُعلن عن رقم CVE أو استغلال فعلي مؤكد. ويذكر المطورون أن الترقية هي الإجراء الوحيد.\n\n✅ *الإجراء المطلوب*\nالترقية سريعاً إلى Livewire 4.4.14 أو أحدث، مع إعطاء الأولوية لتطبيقات الويب التي يمكن الوصول إلى مكوناتها المتأثرة. مراجعة السجلات، وعند الاشتباه في الاستهداف، تغيير مفتاح التطبيق وبيانات اعتماد الإعدادات وفق إرشادات المطور.\n\n🔗 *المصادر*\nhttps://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p\nhttps://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+                "website": "العنوان: Laravel Livewire يصلح ثغرة حرجة لتنفيذ التعليمات البرمجية عن بُعد دون مصادقة\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: لم يخصص\nCVSS: غير متاح\n\nنظرة عامة: صنّف مطورو Livewire في إعلان 29 ديسمبر ثغرة في الإصدارات من 4.3.2 إلى 4.4.13 بأنها حرجة. وقد تتيح لمهاجم غير مصادق يستطيع الوصول إلى مكوّن متأثر يستخدم ترقيم الصفحات كشف أسرار التطبيق وقراءة سجلات قاعدة البيانات أو تنفيذ تعليمات PHP عن بُعد. تتأثر بيئات الإنتاج، ولا تتأثر سلسلة 3.x والإصدارات من 4.0.0 إلى 4.3.1. لم يُعلن عن رقم CVE أو استغلال فعلي مؤكد. ويذكر المطورون أن الترقية هي الإجراء الوحيد.\n\nالتقنيات المتأثرة: Livewire 4.3.2 through 4.4.13\n\nالتسلسل الزمني:\n29 ديسمبر: نشر إعلان المطور والإصدار المصحح.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\nإجراءات التخفيف والإجراءات الفورية:\nالترقية سريعاً إلى Livewire 4.4.14 أو أحدث، مع إعطاء الأولوية لتطبيقات الويب التي يمكن الوصول إلى مكوناتها المتأثرة. مراجعة السجلات، وعند الاشتباه في الاستهداف، تغيير مفتاح التطبيق وبيانات اعتماد الإعدادات وفق إرشادات المطور.\n\nالمراجع:\nhttps://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p\nhttps://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p",
+              "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+            ],
+            "checked_at": "2026-12-29T13:56:47.930Z",
+            "reason": "No confirmed deliberate targeting."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [],
+          "assessment": {
+            "vendor": "Livewire",
+            "product": "Laravel Livewire",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "yes",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p",
+                "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+              ],
+              "reviewed_at": "2026-12-29T13:56:47.930Z",
+              "notes": "Vendor confirms critical impact, no in-the-wild exploitation or public working exploit reported."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p",
+                "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+              ],
+              "reviewed_at": "2026-12-29T13:56:47.930Z",
+              "notes": "Vendor states reachable Livewire paginated components are affected, including open registration."
+            },
+            "components": [
+              {
+                "cve": null,
+                "product": "Laravel Livewire",
+                "affected_versions": "Livewire 4.3.2 through 4.4.13",
+                "fixed_versions": [
+                  "4.4.14"
+                ],
+                "cvss": null,
+                "source": "https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vuln-live-linux-bunkerbuster-cve-2026-157642-2026-12-28",
+      "type": "vulnerability",
+      "title": "Linux kernel flaw BunkerBuster can undermine IPv6 firewall filtering",
+      "product": "Linux kernel (Netfilter)",
+      "cves": [
+        "CVE-2026-157642"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-29T13:56:47.930Z",
+      "updated_at": "2026-12-29T13:56:47.930Z",
+      "display_identity": {
+        "product": "Linux kernel (Netfilter)",
+        "company": {
+          "name": "Linux",
+          "domain": "kernel.org"
+        },
+        "affected_organizations": []
+      },
+      "events": [
+        {
+          "id": "evt-live-linux-bunkerbuster-cve-2026-157642-2026-12-28",
+          "type": "Vulnerability Alert",
+          "title": "Linux kernel flaw BunkerBuster can undermine IPv6 firewall filtering",
+          "product": "Linux kernel (Netfilter)",
+          "severity": "High",
+          "cves": [
+            "CVE-2026-157642"
+          ],
+          "reported_at": "2026-12-29T13:56:47.930Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://access.redhat.com/security/cve/cve-2026-157642",
+            "https://ubuntu.com/security/CVE-2026-157642",
+            "https://www.cve.org/CVERecord?id=CVE-2026-157642",
+            "https://cyberstack.org/n/linux-kernel-ipv6-firewall-bypass-bunkerbuster-cve-2026-157642-20261222",
+            "https://cybersixt.com/a/lDB-Q2XSO1W3kUGOSO48yE"
+          ],
+          "summary": "CVE-2026-157642 affects Linux Netfilter IPv6 connection tracking. Researchers reported a practical firewall bypass demonstration on 28 December, potentially exposing services that should have been filtered, depending on network configuration. Service authentication still applies. Red Hat scores the issue 7.6 (CVSS 3.1, preliminary) and describes denial-of-service impact; Ubuntu rates it Medium, 6.9 (CVSS 4.0), with updates in progress for several releases as of 27 December. No confirmed real-world exploitation or public working exploit was established. The original researcher page was unavailable; the demonstration is reported by secondary sources.",
+          "recommended_action": "Review distribution-specific advisories and install supported kernel fixes as they become available. Prioritize systems receiving untrusted IPv6 traffic. Validate filtering and reachability, restrict unnecessary external access using independent network controls, and assess service exposure before and after remediation.",
+          "relevant_audience": "Linux system administrators and network security teams",
+          "display_identity": {
+            "product": "Linux kernel (Netfilter)",
+            "company": {
+              "name": "Linux",
+              "domain": "kernel.org"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Affected Linux kernel versions; distribution-specific status"
+          ],
+          "timeline": [
+            "22 December: CVE disclosed.",
+            "28 December: reported practical firewall bypass demonstration.",
+            "Report recorded: 2026-12-29T13:56:47.930Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Linux kernel (Netfilter)\n*Vendor:* Linux\n*Severity:* High\n*CVE:* CVE-2026-157642\n*CVSS:* 7.6\n\n📅 *Timeline*\n22 December: CVE disclosed.\n28 December: reported practical firewall bypass demonstration.\nReport recorded: 2026-12-29T13:56:47.930Z\n\n🎯 *Relevant audience:* Linux system administrators and network security teams\n\n📝 *Summary*\nCVE-2026-157642 affects Linux Netfilter IPv6 connection tracking. Researchers reported a practical firewall bypass demonstration on 28 December, potentially exposing services that should have been filtered, depending on network configuration. Service authentication still applies. Red Hat scores the issue 7.6 (CVSS 3.1, preliminary) and describes denial-of-service impact; Ubuntu rates it Medium, 6.9 (CVSS 4.0), with updates in progress for several releases as of 27 December. No confirmed real-world exploitation or public working exploit was established. The original researcher page was unavailable; the demonstration is reported by secondary sources.\n\n✅ *Required action*\nReview distribution-specific advisories and install supported kernel fixes as they become available. Prioritize systems receiving untrusted IPv6 traffic. Validate filtering and reachability, restrict unnecessary external access using independent network controls, and assess service exposure before and after remediation.\n\n🔗 *Sources*\nhttps://access.redhat.com/security/cve/cve-2026-157642\nhttps://ubuntu.com/security/CVE-2026-157642\nhttps://www.cve.org/CVERecord?id=CVE-2026-157642\nhttps://cyberstack.org/n/linux-kernel-ipv6-firewall-bypass-bunkerbuster-cve-2026-157642-20261222\nhttps://cybersixt.com/a/lDB-Q2XSO1W3kUGOSO48yE",
+            "website": "Title: Linux kernel flaw BunkerBuster can undermine IPv6 firewall filtering\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-157642\nCVSS: 7.6\n\nOverview: CVE-2026-157642 affects Linux Netfilter IPv6 connection tracking. Researchers reported a practical firewall bypass demonstration on 28 December, potentially exposing services that should have been filtered, depending on network configuration. Service authentication still applies. Red Hat scores the issue 7.6 (CVSS 3.1, preliminary) and describes denial-of-service impact; Ubuntu rates it Medium, 6.9 (CVSS 4.0), with updates in progress for several releases as of 27 December. No confirmed real-world exploitation or public working exploit was established. The original researcher page was unavailable; the demonstration is reported by secondary sources.\n\nAffected Technologies: Affected Linux kernel versions; distribution-specific status\n\nTimeline:\n22 December: CVE disclosed.\n28 December: reported practical firewall bypass demonstration.\nReport recorded: 2026-12-29T13:56:47.930Z\n\nMitigation and Immediate Actions:\nReview distribution-specific advisories and install supported kernel fixes as they become available. Prioritize systems receiving untrusted IPv6 traffic. Validate filtering and reachability, restrict unnecessary external access using independent network controls, and assess service exposure before and after remediation.\n\nReferences:\nhttps://access.redhat.com/security/cve/cve-2026-157642\nhttps://ubuntu.com/security/CVE-2026-157642\nhttps://www.cve.org/CVERecord?id=CVE-2026-157642\nhttps://cyberstack.org/n/linux-kernel-ipv6-firewall-bypass-bunkerbuster-cve-2026-157642-20261222\nhttps://cybersixt.com/a/lDB-Q2XSO1W3kUGOSO48yE"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة BunkerBuster في نواة لينكس قد تتجاوز تصفية جدار الحماية IPv6",
+              "type": "تنبيه ثغرة",
+              "product": "Linux kernel (Netfilter)",
+              "summary": "تؤثر CVE-2026-157642 في تتبع اتصالات IPv6 ضمن Netfilter في نواة لينكس. ونُقل عن باحثين في 28 ديسمبر عرض عملي لتجاوز جدار الحماية قد يكشف خدمات يفترض حجبها بحسب إعدادات الشبكة، مع استمرار متطلبات مصادقة الخدمة نفسها. حددت Red Hat تقييماً أولياً 7.6 وفق CVSS 3.1 ووصفت أثر حجب الخدمة، بينما صنفت Ubuntu الثغرة متوسطة بدرجة 6.9 وفق CVSS 4.0، مع العمل على تحديث عدة إصدارات حتى 27 ديسمبر. لم يثبت استغلال فعلي أو توفر استغلال عملي علني. تعذر فتح صفحة الباحث الأصلية، ونقلت مصادر ثانوية العرض العملي.",
+              "recommended_action": "مراجعة إعلانات التوزيعات وتثبيت تحديثات النواة المدعومة عند توفرها، مع إعطاء الأولوية للأنظمة التي تستقبل حركة IPv6 غير موثوقة. التحقق من قواعد التصفية وإمكانية الوصول، وتقييد الوصول الخارجي غير الضروري بضوابط شبكية مستقلة، وتقييم التعرض قبل المعالجة وبعدها.",
+              "relevant_audience": "مسؤولو أنظمة لينكس وفرق أمن الشبكات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة\n\n*المنتج:* Linux kernel (Netfilter)\n*الجهة:* Linux\n*الخطورة:* عالية\n*CVE:* CVE-2026-157642\n*CVSS:* 7.6\n\n📅 *التسلسل الزمني*\n22 ديسمبر: نشر الثغرة.\n28 ديسمبر: نقل عرض عملي لتجاوز جدار الحماية.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\n🎯 *الفئة المعنية:* مسؤولو أنظمة لينكس وفرق أمن الشبكات\n\n📝 *الملخص*\nتؤثر CVE-2026-157642 في تتبع اتصالات IPv6 ضمن Netfilter في نواة لينكس. ونُقل عن باحثين في 28 ديسمبر عرض عملي لتجاوز جدار الحماية قد يكشف خدمات يفترض حجبها بحسب إعدادات الشبكة، مع استمرار متطلبات مصادقة الخدمة نفسها. حددت Red Hat تقييماً أولياً 7.6 وفق CVSS 3.1 ووصفت أثر حجب الخدمة، بينما صنفت Ubuntu الثغرة متوسطة بدرجة 6.9 وفق CVSS 4.0، مع العمل على تحديث عدة إصدارات حتى 27 ديسمبر. لم يثبت استغلال فعلي أو توفر استغلال عملي علني. تعذر فتح صفحة الباحث الأصلية، ونقلت مصادر ثانوية العرض العملي.\n\n✅ *الإجراء المطلوب*\nمراجعة إعلانات التوزيعات وتثبيت تحديثات النواة المدعومة عند توفرها، مع إعطاء الأولوية للأنظمة التي تستقبل حركة IPv6 غير موثوقة. التحقق من قواعد التصفية وإمكانية الوصول، وتقييد الوصول الخارجي غير الضروري بضوابط شبكية مستقلة، وتقييم التعرض قبل المعالجة وبعدها.\n\n🔗 *المصادر*\nhttps://access.redhat.com/security/cve/cve-2026-157642\nhttps://ubuntu.com/security/CVE-2026-157642\nhttps://www.cve.org/CVERecord?id=CVE-2026-157642\nhttps://cyberstack.org/n/linux-kernel-ipv6-firewall-bypass-bunkerbuster-cve-2026-157642-20261222\nhttps://cybersixt.com/a/lDB-Q2XSO1W3kUGOSO48yE",
+                "website": "العنوان: ثغرة BunkerBuster في نواة لينكس قد تتجاوز تصفية جدار الحماية IPv6\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: تنبيه ثغرة\nTLP: CLEAR\nCVE: CVE-2026-157642\nCVSS: 7.6\n\nنظرة عامة: تؤثر CVE-2026-157642 في تتبع اتصالات IPv6 ضمن Netfilter في نواة لينكس. ونُقل عن باحثين في 28 ديسمبر عرض عملي لتجاوز جدار الحماية قد يكشف خدمات يفترض حجبها بحسب إعدادات الشبكة، مع استمرار متطلبات مصادقة الخدمة نفسها. حددت Red Hat تقييماً أولياً 7.6 وفق CVSS 3.1 ووصفت أثر حجب الخدمة، بينما صنفت Ubuntu الثغرة متوسطة بدرجة 6.9 وفق CVSS 4.0، مع العمل على تحديث عدة إصدارات حتى 27 ديسمبر. لم يثبت استغلال فعلي أو توفر استغلال عملي علني. تعذر فتح صفحة الباحث الأصلية، ونقلت مصادر ثانوية العرض العملي.\n\nالتقنيات المتأثرة: Affected Linux kernel versions; distribution-specific status\n\nالتسلسل الزمني:\n22 ديسمبر: نشر الثغرة.\n28 ديسمبر: نقل عرض عملي لتجاوز جدار الحماية.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\nإجراءات التخفيف والإجراءات الفورية:\nمراجعة إعلانات التوزيعات وتثبيت تحديثات النواة المدعومة عند توفرها، مع إعطاء الأولوية للأنظمة التي تستقبل حركة IPv6 غير موثوقة. التحقق من قواعد التصفية وإمكانية الوصول، وتقييد الوصول الخارجي غير الضروري بضوابط شبكية مستقلة، وتقييم التعرض قبل المعالجة وبعدها.\n\nالمراجع:\nhttps://access.redhat.com/security/cve/cve-2026-157642\nhttps://ubuntu.com/security/CVE-2026-157642\nhttps://www.cve.org/CVERecord?id=CVE-2026-157642\nhttps://cyberstack.org/n/linux-kernel-ipv6-firewall-bypass-bunkerbuster-cve-2026-157642-20261222\nhttps://cybersixt.com/a/lDB-Q2XSO1W3kUGOSO48yE"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://access.redhat.com/security/cve/cve-2026-157642",
+              "https://ubuntu.com/security/CVE-2026-157642",
+              "https://www.cve.org/CVERecord?id=CVE-2026-157642",
+              "https://cyberstack.org/n/linux-kernel-ipv6-firewall-bypass-bunkerbuster-cve-2026-157642-20261222",
+              "https://cybersixt.com/a/lDB-Q2XSO1W3kUGOSO48yE"
+            ],
+            "checked_at": "2026-12-29T13:56:47.930Z",
+            "reason": "No confirmed deliberate targeting."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [],
+          "cvss": 7.6,
+          "assessment": {
+            "vendor": "Linux",
+            "product": "Linux kernel (Netfilter)",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "configuration_required": "yes",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://access.redhat.com/security/cve/cve-2026-157642",
+                "https://ubuntu.com/security/CVE-2026-157642",
+                "https://www.cve.org/CVERecord?id=CVE-2026-157642",
+                "https://cyberstack.org/n/linux-kernel-ipv6-firewall-bypass-bunkerbuster-cve-2026-157642-20261222",
+                "https://cybersixt.com/a/lDB-Q2XSO1W3kUGOSO48yE"
+              ],
+              "reviewed_at": "2026-12-29T13:56:47.930Z",
+              "notes": "Vendor records and secondary reporting; reported lab demonstration, no confirmed real-world exploitation or public working exploit."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://access.redhat.com/security/cve/cve-2026-157642",
+                "https://ubuntu.com/security/CVE-2026-157642"
+              ],
+              "reviewed_at": "2026-12-29T13:56:47.930Z",
+              "notes": "IPv6 network filtering vulnerability; exposure depends on untrusted IPv6 reaching affected processing."
+            },
+            "components": [
+              {
+                "cve": "CVE-2026-157642",
+                "product": "Linux kernel (Netfilter)",
+                "affected_versions": "Affected Linux kernel versions; distribution-specific status",
+                "fixed_versions": [],
+                "cvss": 7.6,
+                "source": "https://access.redhat.com/security/cve/cve-2026-157642",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-singapore-pools-onboarding-2026-12-29",
+      "type": "news",
+      "title": "Singapore Pools confirms personal data access affecting about 494,000 individuals",
+      "product": "Customer Onboarding Module",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T13:56:47.930Z",
+      "updated_at": "2026-12-29T13:56:47.930Z",
+      "display_identity": {
+        "product": "Customer Onboarding Module",
+        "affected_organizations": [
+          {
+            "name": "Singapore Pools",
+            "domain": "singaporepools.com.sg"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-singapore-pools-onboarding-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "Singapore Pools confirms personal data access affecting about 494,000 individuals",
+          "product": "Customer Onboarding Module",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T13:56:47.930Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx",
+            "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+          ],
+          "summary": "Singapore Pools confirmed unauthorized access to its separate identity-verification module, detected on 26 December and contained that evening. Approximately 494,000 individuals are affected; the accessed data includes identity and contact information and around 500 supporting documents. The module was suspended. Singpass verification, betting systems and operations remain available; the company reported no evidence of account, password or balance compromise or unauthorized transactions. The affected individuals are due to receive email notifications on 30 December.",
+          "recommended_action": "Follow the operator's official incident notice and be alert to impersonation. Verify unexpected communications through official channels; the operator says it will not seek personal details by telephone or SMS for this incident.",
+          "relevant_audience": "Affected customers and identity-verification service security teams",
+          "display_identity": {
+            "product": "Customer Onboarding Module",
+            "affected_organizations": [
+              {
+                "name": "Singapore Pools",
+                "domain": "singaporepools.com.sg"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Customer Onboarding Module"
+          ],
+          "timeline": [
+            "26 December: incident detected and contained.",
+            "29 December: scope disclosed.",
+            "30 December: affected-customer emails planned.",
+            "Report recorded: 2026-12-29T13:56:47.930Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Customer Onboarding Module\n*Affected organization:* Singapore Pools\n*Severity:* Not rated\n\n📅 *Timeline*\n26 December: incident detected and contained.\n29 December: scope disclosed.\n30 December: affected-customer emails planned.\nReport recorded: 2026-12-29T13:56:47.930Z\n\n🎯 *Relevant audience:* Affected customers and identity-verification service security teams\n\n📝 *Summary*\nSingapore Pools confirmed unauthorized access to its separate identity-verification module, detected on 26 December and contained that evening. Approximately 494,000 individuals are affected; the accessed data includes identity and contact information and around 500 supporting documents. The module was suspended. Singpass verification, betting systems and operations remain available; the company reported no evidence of account, password or balance compromise or unauthorized transactions. The affected individuals are due to receive email notifications on 30 December.\n\n✅ *Required action*\nFollow the operator's official incident notice and be alert to impersonation. Verify unexpected communications through official channels; the operator says it will not seek personal details by telephone or SMS for this incident.\n\n🔗 *Sources*\nhttps://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx\nhttps://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+            "website": "Title: Singapore Pools confirms personal data access affecting about 494,000 individuals\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Singapore Pools confirmed unauthorized access to its separate identity-verification module, detected on 26 December and contained that evening. Approximately 494,000 individuals are affected; the accessed data includes identity and contact information and around 500 supporting documents. The module was suspended. Singpass verification, betting systems and operations remain available; the company reported no evidence of account, password or balance compromise or unauthorized transactions. The affected individuals are due to receive email notifications on 30 December.\n\nAffected Technologies: Customer Onboarding Module\n\nImpacted Sectors: Commercial and Tourism Sector\n\nTimeline:\n26 December: incident detected and contained.\n29 December: scope disclosed.\n30 December: affected-customer emails planned.\nReport recorded: 2026-12-29T13:56:47.930Z\n\nMitigation and Immediate Actions:\nFollow the operator's official incident notice and be alert to impersonation. Verify unexpected communications through official channels; the operator says it will not seek personal details by telephone or SMS for this incident.\n\nReferences:\nhttps://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx\nhttps://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+          },
+          "translations": {
+            "ar": {
+              "title": "Singapore Pools تؤكد الوصول غير المصرح به لبيانات نحو 494 ألف شخص",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "Customer Onboarding Module",
+              "summary": "أكدت Singapore Pools وصولاً غير مصرح به إلى وحدة التحقق من الهوية المستقلة، اكتشفته في 26 ديسمبر واحتوته مساء اليوم نفسه. تأثر نحو 494 ألف شخص، وتشمل البيانات التي تم الوصول إليها معلومات الهوية والتواصل ونحو 500 مستند داعم. أوقفت الوحدة المتأثرة، بينما يستمر التحقق عبر Singpass وتعمل الأنظمة والخدمات الأساسية. لم تجد الشركة أدلة على اختراق الحسابات أو كلمات المرور أو الأرصدة أو معاملات غير مصرح بها. ومن المقرر إخطار المتأثرين بالبريد الإلكتروني في 30 ديسمبر.",
+              "recommended_action": "اتباع إعلان الجهة الرسمي والحذر من انتحال صفتها. التحقق من أي اتصال غير متوقع عبر القنوات الرسمية، إذ أوضحت الجهة أنها لن تطلب المعلومات الشخصية عبر الهاتف أو الرسائل النصية بشأن الحادث.",
+              "relevant_audience": "العملاء المتأثرون وفرق أمن خدمات التحقق من الهوية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* Customer Onboarding Module\n*الجهة:* Singapore Pools\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26 ديسمبر: اكتشاف الحادث واحتواؤه.\n29 ديسمبر: إعلان النطاق.\n30 ديسمبر: الموعد المقرر للإخطارات.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\n🎯 *الفئة المعنية:* العملاء المتأثرون وفرق أمن خدمات التحقق من الهوية\n\n📝 *الملخص*\nأكدت Singapore Pools وصولاً غير مصرح به إلى وحدة التحقق من الهوية المستقلة، اكتشفته في 26 ديسمبر واحتوته مساء اليوم نفسه. تأثر نحو 494 ألف شخص، وتشمل البيانات التي تم الوصول إليها معلومات الهوية والتواصل ونحو 500 مستند داعم. أوقفت الوحدة المتأثرة، بينما يستمر التحقق عبر Singpass وتعمل الأنظمة والخدمات الأساسية. لم تجد الشركة أدلة على اختراق الحسابات أو كلمات المرور أو الأرصدة أو معاملات غير مصرح بها. ومن المقرر إخطار المتأثرين بالبريد الإلكتروني في 30 ديسمبر.\n\n✅ *الإجراء المطلوب*\nاتباع إعلان الجهة الرسمي والحذر من انتحال صفتها. التحقق من أي اتصال غير متوقع عبر القنوات الرسمية، إذ أوضحت الجهة أنها لن تطلب المعلومات الشخصية عبر الهاتف أو الرسائل النصية بشأن الحادث.\n\n🔗 *المصادر*\nhttps://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx\nhttps://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+                "website": "العنوان: Singapore Pools تؤكد الوصول غير المصرح به لبيانات نحو 494 ألف شخص\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nنظرة عامة: أكدت Singapore Pools وصولاً غير مصرح به إلى وحدة التحقق من الهوية المستقلة، اكتشفته في 26 ديسمبر واحتوته مساء اليوم نفسه. تأثر نحو 494 ألف شخص، وتشمل البيانات التي تم الوصول إليها معلومات الهوية والتواصل ونحو 500 مستند داعم. أوقفت الوحدة المتأثرة، بينما يستمر التحقق عبر Singpass وتعمل الأنظمة والخدمات الأساسية. لم تجد الشركة أدلة على اختراق الحسابات أو كلمات المرور أو الأرصدة أو معاملات غير مصرح بها. ومن المقرر إخطار المتأثرين بالبريد الإلكتروني في 30 ديسمبر.\n\nالتقنيات المتأثرة: Customer Onboarding Module\n\nالتسلسل الزمني:\n26 ديسمبر: اكتشاف الحادث واحتواؤه.\n29 ديسمبر: إعلان النطاق.\n30 ديسمبر: الموعد المقرر للإخطارات.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\nإجراءات التخفيف والإجراءات الفورية:\nاتباع إعلان الجهة الرسمي والحذر من انتحال صفتها. التحقق من أي اتصال غير متوقع عبر القنوات الرسمية، إذ أوضحت الجهة أنها لن تطلب المعلومات الشخصية عبر الهاتف أو الرسائل النصية بشأن الحادث.\n\nالمراجع:\nhttps://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx\nhttps://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx",
+              "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+            ],
+            "checked_at": "2026-12-29T13:56:47.930Z",
+            "reason": "No deliberate sector targeting or linkage to a wider campaign established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Commercial and Tourism Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-endowus-nightfall-data-2026-12-29",
+      "type": "news",
+      "title": "Endowus reports client data exposure involving third-party security vendor",
+      "product": "Internal document storage",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T13:56:47.930Z",
+      "updated_at": "2026-12-29T13:56:47.930Z",
+      "display_identity": {
+        "product": "Internal document storage",
+        "affected_organizations": [
+          {
+            "name": "Endowus",
+            "domain": "endowus.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-endowus-nightfall-data-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "Endowus reports client data exposure involving third-party security vendor",
+          "product": "Internal document storage",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T13:56:47.930Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.businesstimes.com.sg/companies-markets/endowus-hit-data-breach-wave-cyberattacks",
+            "https://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor/",
+            "https://www.theedgesingapore.com/news/fintech/wealth-manager-endowus-reports-hack-client-data",
+            "https://www.asiaone.com/singapore/endowus-clients-personal-info-exposed-nightfall-security-incident"
+          ],
+          "summary": "Endowus notified affected clients on 29 December that an unauthorized party used access assigned to its security vendor Nightfall to retrieve files from internal document storage on 24 December. Information included names, email addresses and account-related details. The company reported no evidence of access to client investment accounts, cash or its app/website and no passwords or OTPs in reviewed files. Nightfall disabled the implicated access key on 24 December; Endowus notified the regulators and is reviewing vendor access. Affected count and independent confirmation of wider vendor compromise remain undisclosed. Multiple outlets reviewed the company notification; a public original was not located.",
+          "recommended_action": "Affected clients should verify unexpected messages through the company's official channels and review account activity. Organizations using the provider should assess relevant access permissions, review audit logs, and ask the vendor for scope-specific incident guidance.",
+          "relevant_audience": "Digital investment platform clients, vendor-risk and security teams",
+          "display_identity": {
+            "product": "Internal document storage",
+            "affected_organizations": [
+              {
+                "name": "Endowus",
+                "domain": "endowus.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Endowus internal document storage",
+            "Nightfall access integration"
+          ],
+          "timeline": [
+            "24 December: unauthorized file access; associated key disabled.",
+            "29 December: affected clients notified.",
+            "Report recorded: 2026-12-29T13:56:47.930Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Internal document storage\n*Affected organization:* Endowus\n*Severity:* Not rated\n\n📅 *Timeline*\n24 December: unauthorized file access; associated key disabled.\n29 December: affected clients notified.\nReport recorded: 2026-12-29T13:56:47.930Z\n\n🎯 *Relevant audience:* Digital investment platform clients, vendor-risk and security teams\n\n📝 *Summary*\nEndowus notified affected clients on 29 December that an unauthorized party used access assigned to its security vendor Nightfall to retrieve files from internal document storage on 24 December. Information included names, email addresses and account-related details. The company reported no evidence of access to client investment accounts, cash or its app/website and no passwords or OTPs in reviewed files. Nightfall disabled the implicated access key on 24 December; Endowus notified the regulators and is reviewing vendor access. Affected count and independent confirmation of wider vendor compromise remain undisclosed. Multiple outlets reviewed the company notification; a public original was not located.\n\n✅ *Required action*\nAffected clients should verify unexpected messages through the company's official channels and review account activity. Organizations using the provider should assess relevant access permissions, review audit logs, and ask the vendor for scope-specific incident guidance.\n\n🔗 *Sources*\nhttps://www.businesstimes.com.sg/companies-markets/endowus-hit-data-breach-wave-cyberattacks\nhttps://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor/\nhttps://www.theedgesingapore.com/news/fintech/wealth-manager-endowus-reports-hack-client-data\nhttps://www.asiaone.com/singapore/endowus-clients-personal-info-exposed-nightfall-security-incident",
+            "website": "Title: Endowus reports client data exposure involving third-party security vendor\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Endowus notified affected clients on 29 December that an unauthorized party used access assigned to its security vendor Nightfall to retrieve files from internal document storage on 24 December. Information included names, email addresses and account-related details. The company reported no evidence of access to client investment accounts, cash or its app/website and no passwords or OTPs in reviewed files. Nightfall disabled the implicated access key on 24 December; Endowus notified the regulators and is reviewing vendor access. Affected count and independent confirmation of wider vendor compromise remain undisclosed. Multiple outlets reviewed the company notification; a public original was not located.\n\nAffected Technologies: Endowus internal document storage; Nightfall access integration\n\nImpacted Sectors: Financial Sector, ICT Sector\n\nTimeline:\n24 December: unauthorized file access; associated key disabled.\n29 December: affected clients notified.\nReport recorded: 2026-12-29T13:56:47.930Z\n\nMitigation and Immediate Actions:\nAffected clients should verify unexpected messages through the company's official channels and review account activity. Organizations using the provider should assess relevant access permissions, review audit logs, and ask the vendor for scope-specific incident guidance.\n\nReferences:\nhttps://www.businesstimes.com.sg/companies-markets/endowus-hit-data-breach-wave-cyberattacks\nhttps://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor/\nhttps://www.theedgesingapore.com/news/fintech/wealth-manager-endowus-reports-hack-client-data\nhttps://www.asiaone.com/singapore/endowus-clients-personal-info-exposed-nightfall-security-incident"
+          },
+          "translations": {
+            "ar": {
+              "title": "Endowus تبلغ عن تعرض بيانات عملاء في حادث يتعلق بمزود أمني خارجي",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "Internal document storage",
+              "summary": "أخطرت Endowus عملاء متأثرين في 29 ديسمبر بأن جهة غير مصرح لها استخدمت صلاحيات مخصصة لمزودها الأمني Nightfall لاسترجاع ملفات من مخزن مستندات داخلي في 24 ديسمبر. شملت المعلومات الأسماء وعناوين البريد الإلكتروني وتفاصيل مرتبطة بالحسابات. ولم تجد الشركة دليلاً على الوصول إلى حسابات الاستثمار أو الأموال أو التطبيق أو الموقع، ولم تتضمن الملفات التي تمت مراجعتها كلمات مرور أو رموز تحقق لمرة واحدة. عطّل Nightfall مفتاح الوصول المعني في 24 ديسمبر، وأبلغت Endowus الجهات الرقابية وتراجع صلاحيات الموردين. لم يُعلن العدد المتأثر، ولم يتأكد مستقلاً نطاق اختراق أوسع لدى المورد. اطلعت عدة وسائل إعلام على إخطار الشركة، ولم يعثر على نسخة أصلية علنية.",
+              "recommended_action": "على العملاء المتأثرين التحقق من الرسائل غير المتوقعة عبر القنوات الرسمية ومراجعة نشاط الحساب. وعلى الجهات التي تستخدم المزود تقييم صلاحيات الوصول ذات الصلة ومراجعة سجلات التدقيق والحصول على إرشادات تتعلق بنطاق تعرضها.",
+              "relevant_audience": "عملاء منصات الاستثمار الرقمية وفرق مخاطر الموردين والأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* Internal document storage\n*الجهة:* Endowus\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24 ديسمبر: الوصول غير المصرح به وتعطيل المفتاح المعني.\n29 ديسمبر: إخطار العملاء المتأثرين.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\n🎯 *الفئة المعنية:* عملاء منصات الاستثمار الرقمية وفرق مخاطر الموردين والأمن\n\n📝 *الملخص*\nأخطرت Endowus عملاء متأثرين في 29 ديسمبر بأن جهة غير مصرح لها استخدمت صلاحيات مخصصة لمزودها الأمني Nightfall لاسترجاع ملفات من مخزن مستندات داخلي في 24 ديسمبر. شملت المعلومات الأسماء وعناوين البريد الإلكتروني وتفاصيل مرتبطة بالحسابات. ولم تجد الشركة دليلاً على الوصول إلى حسابات الاستثمار أو الأموال أو التطبيق أو الموقع، ولم تتضمن الملفات التي تمت مراجعتها كلمات مرور أو رموز تحقق لمرة واحدة. عطّل Nightfall مفتاح الوصول المعني في 24 ديسمبر، وأبلغت Endowus الجهات الرقابية وتراجع صلاحيات الموردين. لم يُعلن العدد المتأثر، ولم يتأكد مستقلاً نطاق اختراق أوسع لدى المورد. اطلعت عدة وسائل إعلام على إخطار الشركة، ولم يعثر على نسخة أصلية علنية.\n\n✅ *الإجراء المطلوب*\nعلى العملاء المتأثرين التحقق من الرسائل غير المتوقعة عبر القنوات الرسمية ومراجعة نشاط الحساب. وعلى الجهات التي تستخدم المزود تقييم صلاحيات الوصول ذات الصلة ومراجعة سجلات التدقيق والحصول على إرشادات تتعلق بنطاق تعرضها.\n\n🔗 *المصادر*\nhttps://www.businesstimes.com.sg/companies-markets/endowus-hit-data-breach-wave-cyberattacks\nhttps://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor/\nhttps://www.theedgesingapore.com/news/fintech/wealth-manager-endowus-reports-hack-client-data\nhttps://www.asiaone.com/singapore/endowus-clients-personal-info-exposed-nightfall-security-incident",
+                "website": "العنوان: Endowus تبلغ عن تعرض بيانات عملاء في حادث يتعلق بمزود أمني خارجي\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nنظرة عامة: أخطرت Endowus عملاء متأثرين في 29 ديسمبر بأن جهة غير مصرح لها استخدمت صلاحيات مخصصة لمزودها الأمني Nightfall لاسترجاع ملفات من مخزن مستندات داخلي في 24 ديسمبر. شملت المعلومات الأسماء وعناوين البريد الإلكتروني وتفاصيل مرتبطة بالحسابات. ولم تجد الشركة دليلاً على الوصول إلى حسابات الاستثمار أو الأموال أو التطبيق أو الموقع، ولم تتضمن الملفات التي تمت مراجعتها كلمات مرور أو رموز تحقق لمرة واحدة. عطّل Nightfall مفتاح الوصول المعني في 24 ديسمبر، وأبلغت Endowus الجهات الرقابية وتراجع صلاحيات الموردين. لم يُعلن العدد المتأثر، ولم يتأكد مستقلاً نطاق اختراق أوسع لدى المورد. اطلعت عدة وسائل إعلام على إخطار الشركة، ولم يعثر على نسخة أصلية علنية.\n\nالتقنيات المتأثرة: Endowus internal document storage; Nightfall access integration\n\nالتسلسل الزمني:\n24 ديسمبر: الوصول غير المصرح به وتعطيل المفتاح المعني.\n29 ديسمبر: إخطار العملاء المتأثرين.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى العملاء المتأثرين التحقق من الرسائل غير المتوقعة عبر القنوات الرسمية ومراجعة نشاط الحساب. وعلى الجهات التي تستخدم المزود تقييم صلاحيات الوصول ذات الصلة ومراجعة سجلات التدقيق والحصول على إرشادات تتعلق بنطاق تعرضها.\n\nالمراجع:\nhttps://www.businesstimes.com.sg/companies-markets/endowus-hit-data-breach-wave-cyberattacks\nhttps://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor/\nhttps://www.theedgesingapore.com/news/fintech/wealth-manager-endowus-reports-hack-client-data\nhttps://www.asiaone.com/singapore/endowus-clients-personal-info-exposed-nightfall-security-incident"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.businesstimes.com.sg/companies-markets/endowus-hit-data-breach-wave-cyberattacks",
+              "https://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor/",
+              "https://www.theedgesingapore.com/news/fintech/wealth-manager-endowus-reports-hack-client-data",
+              "https://www.asiaone.com/singapore/endowus-clients-personal-info-exposed-nightfall-security-incident"
+            ],
+            "checked_at": "2026-12-29T13:56:47.930Z",
+            "reason": "No deliberate sector targeting or linkage to a wider campaign established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector",
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-ihh-healthcare-website-access-2026-12-29",
+      "type": "news",
+      "title": "IHH Healthcare confirms unauthorized website access; online services restricted",
+      "product": "IHH Healthcare digital platforms",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T13:56:47.930Z",
+      "updated_at": "2026-12-29T13:56:47.930Z",
+      "display_identity": {
+        "product": "IHH Healthcare digital platforms",
+        "affected_organizations": [
+          {
+            "name": "IHH Healthcare",
+            "domain": "ihhhealthcare.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-ihh-healthcare-website-access-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "IHH Healthcare confirms unauthorized website access; online services restricted",
+          "product": "IHH Healthcare digital platforms",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T13:56:47.930Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://maintenance.sg.ihhhealthcare.com/",
+            "https://mothership.sg/2026/12/ihh-healthcare-cyberbreach/",
+            "https://www.businesstoday.com.my/2026/12/29/ihh-healthcare-report-unauthorised-website-access-at-singapore-hospitals/",
+            "https://www.malaymail.com/amp/news/singapore/2026/12/29/ihh-healthcare-restricts-access-to-four-singapore-hospital-websites-as-cybersecurity-precaution/248852"
+          ],
+          "summary": "IHH Healthcare said on 29 December that it identified unauthorized access to certain group websites during a security review, involving some web contact/feedback form information and publicly available corporate and doctor information. Its Singapore maintenance notice shows online appointment bookings and interactive features temporarily unavailable since 25 December; restrictions at four Singapore hospital websites are precautionary and do not establish those sites were breached. Clinical care and hospital operations continue normally, according to its CIO. Affected individuals, exact websites compromised and recovery dates are undisclosed.",
+          "recommended_action": "Use official hospital channels for appointment bookings and enquiries. Monitor official updates and be cautious with messages purporting to relate to submitted forms. Healthcare operators should review externally accessible portals and incident response readiness.",
+          "relevant_audience": "Healthcare service users and healthcare security teams",
+          "display_identity": {
+            "product": "IHH Healthcare digital platforms",
+            "affected_organizations": [
+              {
+                "name": "IHH Healthcare",
+                "domain": "ihhhealthcare.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Group websites and contact/feedback forms",
+            "Online appointment bookings temporarily suspended"
+          ],
+          "timeline": [
+            "25 December: precautionary online-service restrictions began.",
+            "29 December: CIO confirmed unauthorized access to certain group websites.",
+            "Report recorded: 2026-12-29T13:56:47.930Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* IHH Healthcare digital platforms\n*Affected organization:* IHH Healthcare\n*Severity:* Not rated\n\n📅 *Timeline*\n25 December: precautionary online-service restrictions began.\n29 December: CIO confirmed unauthorized access to certain group websites.\nReport recorded: 2026-12-29T13:56:47.930Z\n\n🎯 *Relevant audience:* Healthcare service users and healthcare security teams\n\n📝 *Summary*\nIHH Healthcare said on 29 December that it identified unauthorized access to certain group websites during a security review, involving some web contact/feedback form information and publicly available corporate and doctor information. Its Singapore maintenance notice shows online appointment bookings and interactive features temporarily unavailable since 25 December; restrictions at four Singapore hospital websites are precautionary and do not establish those sites were breached. Clinical care and hospital operations continue normally, according to its CIO. Affected individuals, exact websites compromised and recovery dates are undisclosed.\n\n✅ *Required action*\nUse official hospital channels for appointment bookings and enquiries. Monitor official updates and be cautious with messages purporting to relate to submitted forms. Healthcare operators should review externally accessible portals and incident response readiness.\n\n🔗 *Sources*\nhttps://maintenance.sg.ihhhealthcare.com/\nhttps://mothership.sg/2026/12/ihh-healthcare-cyberbreach/\nhttps://www.businesstoday.com.my/2026/12/29/ihh-healthcare-report-unauthorised-website-access-at-singapore-hospitals/\nhttps://www.malaymail.com/amp/news/singapore/2026/12/29/ihh-healthcare-restricts-access-to-four-singapore-hospital-websites-as-cybersecurity-precaution/248852",
+            "website": "Title: IHH Healthcare confirms unauthorized website access; online services restricted\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: IHH Healthcare said on 29 December that it identified unauthorized access to certain group websites during a security review, involving some web contact/feedback form information and publicly available corporate and doctor information. Its Singapore maintenance notice shows online appointment bookings and interactive features temporarily unavailable since 25 December; restrictions at four Singapore hospital websites are precautionary and do not establish those sites were breached. Clinical care and hospital operations continue normally, according to its CIO. Affected individuals, exact websites compromised and recovery dates are undisclosed.\n\nAffected Technologies: Group websites and contact/feedback forms; Online appointment bookings temporarily suspended\n\nImpacted Sectors: Healthcare Sector\n\nTimeline:\n25 December: precautionary online-service restrictions began.\n29 December: CIO confirmed unauthorized access to certain group websites.\nReport recorded: 2026-12-29T13:56:47.930Z\n\nMitigation and Immediate Actions:\nUse official hospital channels for appointment bookings and enquiries. Monitor official updates and be cautious with messages purporting to relate to submitted forms. Healthcare operators should review externally accessible portals and incident response readiness.\n\nReferences:\nhttps://maintenance.sg.ihhhealthcare.com/\nhttps://mothership.sg/2026/12/ihh-healthcare-cyberbreach/\nhttps://www.businesstoday.com.my/2026/12/29/ihh-healthcare-report-unauthorised-website-access-at-singapore-hospitals/\nhttps://www.malaymail.com/amp/news/singapore/2026/12/29/ihh-healthcare-restricts-access-to-four-singapore-hospital-websites-as-cybersecurity-precaution/248852"
+          },
+          "translations": {
+            "ar": {
+              "title": "IHH Healthcare تؤكد وصولاً غير مصرح به لبعض المواقع وتقييد الخدمات الإلكترونية",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "IHH Healthcare digital platforms",
+              "summary": "أفادت IHH Healthcare في 29 ديسمبر باكتشاف وصول غير مصرح به إلى بعض مواقع المجموعة أثناء مراجعة أمنية، شمل بعض معلومات نماذج التواصل والملاحظات ومعلومات عامة عن الشركة والأطباء. ويبين إعلان الصيانة في سنغافورة توقف بعض خدمات حجز المواعيد والميزات التفاعلية منذ 25 ديسمبر؛ والقيود على مواقع أربعة مستشفيات في سنغافورة احترازية ولا تثبت اختراق تلك المواقع. وتستمر الرعاية السريرية وعمليات المستشفيات بصورة طبيعية وفق مسؤول التقنية. لم يُكشف عدد المتأثرين أو المواقع المخترقة تحديداً أو موعد الاستعادة.",
+              "recommended_action": "استخدام قنوات المستشفيات الرسمية لحجز المواعيد والاستفسارات ومتابعة التحديثات الرسمية والحذر من الرسائل التي تدعي ارتباطها بالنماذج المقدمة. وعلى الجهات الصحية مراجعة البوابات المكشوفة للإنترنت وجاهزية الاستجابة للحوادث.",
+              "relevant_audience": "مستخدمو الخدمات الصحية وفرق أمن القطاع الصحي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* IHH Healthcare digital platforms\n*الجهة:* IHH Healthcare\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n25 ديسمبر: بدء تقييد بعض الخدمات الإلكترونية احترازياً.\n29 ديسمبر: تأكيد المسؤول حدوث وصول غير مصرح به لبعض مواقع المجموعة.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\n🎯 *الفئة المعنية:* مستخدمو الخدمات الصحية وفرق أمن القطاع الصحي\n\n📝 *الملخص*\nأفادت IHH Healthcare في 29 ديسمبر باكتشاف وصول غير مصرح به إلى بعض مواقع المجموعة أثناء مراجعة أمنية، شمل بعض معلومات نماذج التواصل والملاحظات ومعلومات عامة عن الشركة والأطباء. ويبين إعلان الصيانة في سنغافورة توقف بعض خدمات حجز المواعيد والميزات التفاعلية منذ 25 ديسمبر؛ والقيود على مواقع أربعة مستشفيات في سنغافورة احترازية ولا تثبت اختراق تلك المواقع. وتستمر الرعاية السريرية وعمليات المستشفيات بصورة طبيعية وفق مسؤول التقنية. لم يُكشف عدد المتأثرين أو المواقع المخترقة تحديداً أو موعد الاستعادة.\n\n✅ *الإجراء المطلوب*\nاستخدام قنوات المستشفيات الرسمية لحجز المواعيد والاستفسارات ومتابعة التحديثات الرسمية والحذر من الرسائل التي تدعي ارتباطها بالنماذج المقدمة. وعلى الجهات الصحية مراجعة البوابات المكشوفة للإنترنت وجاهزية الاستجابة للحوادث.\n\n🔗 *المصادر*\nhttps://maintenance.sg.ihhhealthcare.com/\nhttps://mothership.sg/2026/12/ihh-healthcare-cyberbreach/\nhttps://www.businesstoday.com.my/2026/12/29/ihh-healthcare-report-unauthorised-website-access-at-singapore-hospitals/\nhttps://www.malaymail.com/amp/news/singapore/2026/12/29/ihh-healthcare-restricts-access-to-four-singapore-hospital-websites-as-cybersecurity-precaution/248852",
+                "website": "العنوان: IHH Healthcare تؤكد وصولاً غير مصرح به لبعض المواقع وتقييد الخدمات الإلكترونية\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nنظرة عامة: أفادت IHH Healthcare في 29 ديسمبر باكتشاف وصول غير مصرح به إلى بعض مواقع المجموعة أثناء مراجعة أمنية، شمل بعض معلومات نماذج التواصل والملاحظات ومعلومات عامة عن الشركة والأطباء. ويبين إعلان الصيانة في سنغافورة توقف بعض خدمات حجز المواعيد والميزات التفاعلية منذ 25 ديسمبر؛ والقيود على مواقع أربعة مستشفيات في سنغافورة احترازية ولا تثبت اختراق تلك المواقع. وتستمر الرعاية السريرية وعمليات المستشفيات بصورة طبيعية وفق مسؤول التقنية. لم يُكشف عدد المتأثرين أو المواقع المخترقة تحديداً أو موعد الاستعادة.\n\nالتقنيات المتأثرة: Group websites and contact/feedback forms; Online appointment bookings temporarily suspended\n\nالتسلسل الزمني:\n25 ديسمبر: بدء تقييد بعض الخدمات الإلكترونية احترازياً.\n29 ديسمبر: تأكيد المسؤول حدوث وصول غير مصرح به لبعض مواقع المجموعة.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\nإجراءات التخفيف والإجراءات الفورية:\nاستخدام قنوات المستشفيات الرسمية لحجز المواعيد والاستفسارات ومتابعة التحديثات الرسمية والحذر من الرسائل التي تدعي ارتباطها بالنماذج المقدمة. وعلى الجهات الصحية مراجعة البوابات المكشوفة للإنترنت وجاهزية الاستجابة للحوادث.\n\nالمراجع:\nhttps://maintenance.sg.ihhhealthcare.com/\nhttps://mothership.sg/2026/12/ihh-healthcare-cyberbreach/\nhttps://www.businesstoday.com.my/2026/12/29/ihh-healthcare-report-unauthorised-website-access-at-singapore-hospitals/\nhttps://www.malaymail.com/amp/news/singapore/2026/12/29/ihh-healthcare-restricts-access-to-four-singapore-hospital-websites-as-cybersecurity-precaution/248852"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://maintenance.sg.ihhhealthcare.com/",
+              "https://mothership.sg/2026/12/ihh-healthcare-cyberbreach/",
+              "https://www.businesstoday.com.my/2026/12/29/ihh-healthcare-report-unauthorised-website-access-at-singapore-hospitals/",
+              "https://www.malaymail.com/amp/news/singapore/2026/12/29/ihh-healthcare-restricts-access-to-four-singapore-hospital-websites-as-cybersecurity-precaution/248852"
+            ],
+            "checked_at": "2026-12-29T13:56:47.930Z",
+            "reason": "No deliberate sector targeting or linkage to a wider campaign established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Healthcare Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-matilda-hospital-website-data-2026-12-29",
+      "type": "news",
+      "title": "Hong Kong health authority investigates Matilda hospital patient data breach",
+      "product": "Matilda hospital website",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-29T13:56:47.930Z",
+      "updated_at": "2026-12-29T13:56:47.930Z",
+      "display_identity": {
+        "product": "Matilda hospital website",
+        "affected_organizations": [
+          {
+            "name": "Matilda International Hospital",
+            "domain": "matilda.org"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-matilda-hospital-website-data-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "Hong Kong health authority investigates Matilda hospital patient data breach",
+          "product": "Matilda hospital website",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-29T13:56:47.930Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm",
+            "https://www.info.gov.hk/gia/general/today.htm",
+            "https://www.bastillepost.com/global/article/6492880-department-of-health-investigates-internet-security-incident-at-matilda-and-war-memorial-hospital",
+            "https://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way"
+          ],
+          "summary": "Hong Kong's Department of Health announced on 29 December that Matilda and War Memorial Hospital reported unauthorized access to patient personal information stored on its website on 28 December. The hospital's investigation identified access on 27 December. Data includes names, identity numbers and telephone numbers; exact affected count is unknown. The hospital notified authorities and affected patients. The regulator requested a detailed investigation report within four weeks and measures to protect operations and clinical services. The official press index confirms the notice; the detailed original was unavailable and its contents were corroborated by reporting quoting the department.",
+          "recommended_action": "Affected patients should follow the hospital's notification and official guidance, verify suspicious communications independently, and report suspected misuse. Health providers should review third-party website access and preserve investigation evidence.",
+          "relevant_audience": "Patients, healthcare providers and security teams",
+          "display_identity": {
+            "product": "Matilda hospital website",
+            "affected_organizations": [
+              {
+                "name": "Matilda International Hospital",
+                "domain": "matilda.org"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Hospital website patient data"
+          ],
+          "timeline": [
+            "27 December: unauthorized access identified.",
+            "28 December: hospital notified the Department of Health.",
+            "29 December: regulator announced investigation.",
+            "Report recorded: 2026-12-29T13:56:47.930Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Matilda hospital website\n*Affected organization:* Matilda International Hospital\n*Severity:* Not rated\n\n📅 *Timeline*\n27 December: unauthorized access identified.\n28 December: hospital notified the Department of Health.\n29 December: regulator announced investigation.\nReport recorded: 2026-12-29T13:56:47.930Z\n\n🎯 *Relevant audience:* Patients, healthcare providers and security teams\n\n📝 *Summary*\nHong Kong's Department of Health announced on 29 December that Matilda and War Memorial Hospital reported unauthorized access to patient personal information stored on its website on 28 December. The hospital's investigation identified access on 27 December. Data includes names, identity numbers and telephone numbers; exact affected count is unknown. The hospital notified authorities and affected patients. The regulator requested a detailed investigation report within four weeks and measures to protect operations and clinical services. The official press index confirms the notice; the detailed original was unavailable and its contents were corroborated by reporting quoting the department.\n\n✅ *Required action*\nAffected patients should follow the hospital's notification and official guidance, verify suspicious communications independently, and report suspected misuse. Health providers should review third-party website access and preserve investigation evidence.\n\n🔗 *Sources*\nhttps://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm\nhttps://www.info.gov.hk/gia/general/today.htm\nhttps://www.bastillepost.com/global/article/6492880-department-of-health-investigates-internet-security-incident-at-matilda-and-war-memorial-hospital\nhttps://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way",
+            "website": "Title: Hong Kong health authority investigates Matilda hospital patient data breach\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nOverview: Hong Kong's Department of Health announced on 29 December that Matilda and War Memorial Hospital reported unauthorized access to patient personal information stored on its website on 28 December. The hospital's investigation identified access on 27 December. Data includes names, identity numbers and telephone numbers; exact affected count is unknown. The hospital notified authorities and affected patients. The regulator requested a detailed investigation report within four weeks and measures to protect operations and clinical services. The official press index confirms the notice; the detailed original was unavailable and its contents were corroborated by reporting quoting the department.\n\nAffected Technologies: Hospital website patient data\n\nImpacted Sectors: Healthcare Sector\n\nTimeline:\n27 December: unauthorized access identified.\n28 December: hospital notified the Department of Health.\n29 December: regulator announced investigation.\nReport recorded: 2026-12-29T13:56:47.930Z\n\nMitigation and Immediate Actions:\nAffected patients should follow the hospital's notification and official guidance, verify suspicious communications independently, and report suspected misuse. Health providers should review third-party website access and preserve investigation evidence.\n\nReferences:\nhttps://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm\nhttps://www.info.gov.hk/gia/general/today.htm\nhttps://www.bastillepost.com/global/article/6492880-department-of-health-investigates-internet-security-incident-at-matilda-and-war-memorial-hospital\nhttps://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way"
+          },
+          "translations": {
+            "ar": {
+              "title": "سلطات الصحة في هونغ كونغ تحقق في تعرض بيانات مرضى مستشفى Matilda",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "Matilda hospital website",
+              "summary": "أعلنت إدارة الصحة في هونغ كونغ في 29 ديسمبر أن مستشفى Matilda وWar Memorial أبلغها في 28 ديسمبر بوصول غير مصرح به إلى بيانات شخصية للمرضى مخزنة على موقعه. وحددت تحقيقات المستشفى حدوث الوصول في 27 ديسمبر. تشمل البيانات أسماء وأرقام هوية وأرقام هواتف، ولم يتحدد عدد المتأثرين. وأبلغ المستشفى الجهات المعنية والمرضى المتأثرين. طلبت الجهة الرقابية تقرير تحقيق مفصلاً خلال أربعة أسابيع واتخاذ تدابير لحماية العمليات والخدمات السريرية. يؤكد فهرس البيانات الحكومية صدور الإعلان؛ وتعذر فتح النص الأصلي المفصل، وأيدته تقارير تنقل بيان الإدارة.",
+              "recommended_action": "على المرضى المتأثرين اتباع إخطار المستشفى وإرشاداته الرسمية والتحقق مستقلاً من الاتصالات المشبوهة والإبلاغ عن أي اشتباه في إساءة الاستخدام. وعلى الجهات الصحية مراجعة وصول الموردين للمواقع وحفظ أدلة التحقيق.",
+              "relevant_audience": "المرضى ومقدمو الرعاية الصحية وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* Matilda hospital website\n*الجهة:* Matilda International Hospital\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n27 ديسمبر: حدوث الوصول غير المصرح به.\n28 ديسمبر: إخطار إدارة الصحة.\n29 ديسمبر: إعلان الجهة الرقابية بدء التحقيق.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\n🎯 *الفئة المعنية:* المرضى ومقدمو الرعاية الصحية وفرق الأمن\n\n📝 *الملخص*\nأعلنت إدارة الصحة في هونغ كونغ في 29 ديسمبر أن مستشفى Matilda وWar Memorial أبلغها في 28 ديسمبر بوصول غير مصرح به إلى بيانات شخصية للمرضى مخزنة على موقعه. وحددت تحقيقات المستشفى حدوث الوصول في 27 ديسمبر. تشمل البيانات أسماء وأرقام هوية وأرقام هواتف، ولم يتحدد عدد المتأثرين. وأبلغ المستشفى الجهات المعنية والمرضى المتأثرين. طلبت الجهة الرقابية تقرير تحقيق مفصلاً خلال أربعة أسابيع واتخاذ تدابير لحماية العمليات والخدمات السريرية. يؤكد فهرس البيانات الحكومية صدور الإعلان؛ وتعذر فتح النص الأصلي المفصل، وأيدته تقارير تنقل بيان الإدارة.\n\n✅ *الإجراء المطلوب*\nعلى المرضى المتأثرين اتباع إخطار المستشفى وإرشاداته الرسمية والتحقق مستقلاً من الاتصالات المشبوهة والإبلاغ عن أي اشتباه في إساءة الاستخدام. وعلى الجهات الصحية مراجعة وصول الموردين للمواقع وحفظ أدلة التحقيق.\n\n🔗 *المصادر*\nhttps://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm\nhttps://www.info.gov.hk/gia/general/today.htm\nhttps://www.bastillepost.com/global/article/6492880-department-of-health-investigates-internet-security-incident-at-matilda-and-war-memorial-hospital\nhttps://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way",
+                "website": "العنوان: سلطات الصحة في هونغ كونغ تحقق في تعرض بيانات مرضى مستشفى Matilda\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nنظرة عامة: أعلنت إدارة الصحة في هونغ كونغ في 29 ديسمبر أن مستشفى Matilda وWar Memorial أبلغها في 28 ديسمبر بوصول غير مصرح به إلى بيانات شخصية للمرضى مخزنة على موقعه. وحددت تحقيقات المستشفى حدوث الوصول في 27 ديسمبر. تشمل البيانات أسماء وأرقام هوية وأرقام هواتف، ولم يتحدد عدد المتأثرين. وأبلغ المستشفى الجهات المعنية والمرضى المتأثرين. طلبت الجهة الرقابية تقرير تحقيق مفصلاً خلال أربعة أسابيع واتخاذ تدابير لحماية العمليات والخدمات السريرية. يؤكد فهرس البيانات الحكومية صدور الإعلان؛ وتعذر فتح النص الأصلي المفصل، وأيدته تقارير تنقل بيان الإدارة.\n\nالتقنيات المتأثرة: Hospital website patient data\n\nالتسلسل الزمني:\n27 ديسمبر: حدوث الوصول غير المصرح به.\n28 ديسمبر: إخطار إدارة الصحة.\n29 ديسمبر: إعلان الجهة الرقابية بدء التحقيق.\nتوثيق التقرير: 2026-12-29T13:56:47.930Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المرضى المتأثرين اتباع إخطار المستشفى وإرشاداته الرسمية والتحقق مستقلاً من الاتصالات المشبوهة والإبلاغ عن أي اشتباه في إساءة الاستخدام. وعلى الجهات الصحية مراجعة وصول الموردين للمواقع وحفظ أدلة التحقيق.\n\nالمراجع:\nhttps://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm\nhttps://www.info.gov.hk/gia/general/today.htm\nhttps://www.bastillepost.com/global/article/6492880-department-of-health-investigates-internet-security-incident-at-matilda-and-war-memorial-hospital\nhttps://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm",
+              "https://www.info.gov.hk/gia/general/today.htm",
+              "https://www.bastillepost.com/global/article/6492880-department-of-health-investigates-internet-security-incident-at-matilda-and-war-memorial-hospital",
+              "https://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way"
+            ],
+            "checked_at": "2026-12-29T13:56:47.930Z",
+            "reason": "No deliberate sector targeting or linkage to a wider campaign established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Healthcare Sector"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-live-dukcapil-indonesia-ransomware-2026-12-28",
       "type": "news",
@@ -131194,7 +131828,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-29T12:57:17.237Z"
+    "last_verified_event_at": "2026-12-29T13:56:47.930Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
