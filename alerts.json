@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T19:58:38.290Z",
+    "last_included_at": "2026-12-30T20:57:04.351Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -19,7 +19,7 @@
     "records": 2314,
     "vulnerability": 579,
     "news": 1735,
-    "updates": 2354
+    "updates": 2355
   },
   "items": [
     {
@@ -17032,12 +17032,15 @@
     {
       "id": "vulnerability-live-halopsa-zero-day-2026-12-27",
       "type": "vulnerability",
-      "title": "Halo confirms active exploitation of critical zero-day in unpatched self-hosted instances",
+      "title": "HaloPSA: two CVE identifiers and fixed versions confirmed; Halo2Shell actively exploited",
       "product": "HaloPSA and HaloITSM",
-      "cves": [],
+      "cves": [
+        "CVE-2026-160777",
+        "CVE-2026-160778"
+      ],
       "severity": "Critical",
       "first_reported_at": "2026-12-28T06:05:11.550Z",
-      "updated_at": "2026-12-28T20:57:01.987Z",
+      "updated_at": "2026-12-30T20:57:04.351Z",
       "display_identity": {
         "product": "HaloPSA and HaloITSM",
         "affected_organizations": [],
@@ -17403,55 +17406,458 @@
               "reviewed_at": "2026-12-30T06:58:08.399Z"
             }
           }
+        },
+        {
+          "id": "evt-live-halopsa-cve-assignment-2026-12-28",
+          "type": "Vulnerability Alert",
+          "title": "HaloPSA: two CVE identifiers and fixed versions confirmed; Halo2Shell actively exploited",
+          "product": "HaloPSA",
+          "severity": "Critical",
+          "cvss": 9.3,
+          "cvss_version": "4.0",
+          "cves": [
+            "CVE-2026-160777",
+            "CVE-2026-160778"
+          ],
+          "reported_at": "2026-12-30T20:57:04.351Z",
+          "source_date": "2026-12-28",
+          "source_published_at": "2026-12-28T21:25:22.085Z",
+          "sources": [
+            "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+            "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+            "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+            "https://www.cve.org/CVERecord?id=CVE-2026-160778",
+            "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+          ],
+          "summary": "The CVE assignments now distinguish the original Halo2Shell authentication bypass (CVE-2026-160777, CVSS 4.0 9.3), which permits compromise of affected accessible self-hosted servers and has confirmed public exploit and observed exploitation, from CVE-2026-160778 (9.2), a separate authorization flaw requiring a particular feedback configuration. The Dutch NCSC identifies the first as actively exploited and reports no known attacks on the second. The new identifiers and precise affected/fixed versions are material updates to the previously reported Halo incident.",
+          "recommended_action": "Install HaloPSA stable 2.250.115 or later, or beta 2.264.9 or later. Keep affected unpatched self-hosted servers offline until updated and checked. Preserve logs and relevant evidence before remediation, investigate suspicious activity, and rotate affected credentials if compromise is suspected. Hosted customers should confirm patch status with Halo.",
+          "relevant_audience": "IT service providers (MSPs), HaloPSA administrators and security teams",
+          "display_identity": {
+            "product": "HaloPSA",
+            "company": {
+              "name": "Halo Service Solutions",
+              "domain": "haloservicesolutions.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Stable releases before 2.250.115; beta builds before 2.264.9."
+          ],
+          "timeline": [
+            "27 December 2026: initial disclosure.",
+            "28 December 2026: CVE records published; active exploitation confirmed for the original flaw.",
+            "29 December 2026: Dutch NCSC corroborates the two CVEs and their fixed versions."
+          ],
+          "assessment": {
+            "vendor": "Halo Service Solutions",
+            "product": "HaloPSA",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+              ],
+              "notes": "Public access to the vulnerable self-hosted web application is supported by observed attacks and prior vendor scope. Not every deployment is exposed.",
+              "notes_ar": "يدعم رصد الهجمات ونطاق المورد السابق إمكانية الوصول العام إلى تطبيق الويب الذاتي المتأثر، وليس كل نشر مكشوفاً.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+              ],
+              "notes": "Dutch NCSC and Huntress confirm real exploitation of CVE-2026-160777 and public functioning exploit. The second CVE is separate and has no known real exploitation.",
+              "notes_ar": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+              ],
+              "notes": "CVE-2026-160778 requires a special feedback configuration; the exact setting is not established. For the first CVE the CNA identifies no attack requirements, but default deployment configuration is not independently verified.",
+              "notes_ar": "تتطلب CVE-2026-160778 تهيئة خاصة لميزة التقييم؛ لم يتحدد الإعداد الدقيق. لا يحدد سجل CVE الأول متطلبات هجوم إضافية لكن لم يتم التحقق مستقلاً من التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+              ],
+              "notes": "Dutch NCSC and Huntress confirm real exploitation of CVE-2026-160777 and public functioning exploit. The second CVE is separate and has no known real exploitation.",
+              "notes_ar": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-160777",
+                "product": "HaloPSA",
+                "vendor": "Halo Service Solutions",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+                "affected_versions": "Stable releases before 2.250.115; beta builds before 2.264.9.",
+                "fixed_versions": [
+                  "2.250.115",
+                  "2.264.9"
+                ],
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "public_poc",
+                "social_trend": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+                  ],
+                  "notes": "Public access to the vulnerable self-hosted web application is supported by observed attacks and prior vendor scope. Not every deployment is exposed.",
+                  "notes_ar": "يدعم رصد الهجمات ونطاق المورد السابق إمكانية الوصول العام إلى تطبيق الويب الذاتي المتأثر، وليس كل نشر مكشوفاً.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                },
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+                  ],
+                  "notes": "Dutch NCSC and Huntress confirm real exploitation of CVE-2026-160777 and public functioning exploit. The second CVE is separate and has no known real exploitation.",
+                  "notes_ar": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+                  ],
+                  "notes": "CVE-2026-160778 requires a special feedback configuration; the exact setting is not established. For the first CVE the CNA identifies no attack requirements, but default deployment configuration is not independently verified.",
+                  "notes_ar": "تتطلب CVE-2026-160778 تهيئة خاصة لميزة التقييم؛ لم يتحدد الإعداد الدقيق. لا يحدد سجل CVE الأول متطلبات هجوم إضافية لكن لم يتم التحقق مستقلاً من التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+                  ],
+                  "notes": "Dutch NCSC and Huntress confirm real exploitation of CVE-2026-160777 and public functioning exploit. The second CVE is separate and has no known real exploitation.",
+                  "notes_ar": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                }
+              },
+              {
+                "cve": "CVE-2026-160778",
+                "product": "HaloPSA",
+                "vendor": "Halo Service Solutions",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-160778",
+                "affected_versions": "Stable releases before 2.250.115; beta builds before 2.264.9.",
+                "fixed_versions": [
+                  "2.250.115",
+                  "2.264.9"
+                ],
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "non_default_required",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+                  ],
+                  "notes": "Remote affected feedback interface is documented; evidence is insufficient to classify public Internet placement of this specific configured route.",
+                  "notes_ar": "واجهة التقييم المتأثرة البعيدة موثقة؛ ولا يكفي الدليل لتصنيف موضع هذه الواجهة المهيأة على الإنترنت.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+                  ],
+                  "notes": "CVE-2026-160778 requires a special feedback configuration; the exact setting is not established. For the first CVE the CNA identifies no attack requirements, but default deployment configuration is not independently verified.",
+                  "notes_ar": "تتطلب CVE-2026-160778 تهيئة خاصة لميزة التقييم؛ لم يتحدد الإعداد الدقيق. لا يحدد سجل CVE الأول متطلبات هجوم إضافية لكن لم يتم التحقق مستقلاً من التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                },
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+                  ],
+                  "notes": "NCSC says no known exploitation for the second CVE. No working public proof of concept independently established.",
+                  "notes_ar": "لا يعرف المركز الهولندي استغلالاً للثغرة الثانية؛ ولم يثبت وجود إثبات مفهوم علني عامل لها.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+                  ],
+                  "notes": "NCSC says no known exploitation for the second CVE. No working public proof of concept independently established.",
+                  "notes_ar": "لا يعرف المركز الهولندي استغلالاً للثغرة الثانية؛ ولم يثبت وجود إثبات مفهوم علني عامل لها.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                }
+              }
+            ]
+          },
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-160777",
+              "severity": "Critical",
+              "cvss": 9.3,
+              "cvss_version": "4.0"
+            },
+            {
+              "cve": "CVE-2026-160778",
+              "severity": "Critical",
+              "cvss": 9.2,
+              "cvss_version": "4.0"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* HaloPSA\n*Severity:* Critical\n*CVSS:* 9.3 / 9.2 (4.0)\n*CVE:* CVE-2026-160777, CVE-2026-160778\n*Affected versions:* Stable releases before 2.250.115; beta builds before 2.264.9.\n\n📅 *Timeline*\n27 December 2026: initial disclosure.\n28 December 2026: CVE records published; active exploitation confirmed for the original flaw.\n29 December 2026: Dutch NCSC corroborates the two CVEs and their fixed versions.\n\n🎯 *Relevant audience:* IT service providers (MSPs), HaloPSA administrators and security teams\n\n📝 *Summary*\nThe CVE assignments now distinguish the original Halo2Shell authentication bypass (CVE-2026-160777, CVSS 4.0 9.3), which permits compromise of affected accessible self-hosted servers and has confirmed public exploit and observed exploitation, from CVE-2026-160778 (9.2), a separate authorization flaw requiring a particular feedback configuration. The Dutch NCSC identifies the first as actively exploited and reports no known attacks on the second. The new identifiers and precise affected/fixed versions are material updates to the previously reported Halo incident.\n\n*Delayed alert:* The CVE records were published 28 December after the previous alert; this material follow-up was verified 30 December.\n\n✅ *Required action*\nInstall HaloPSA stable 2.250.115 or later, or beta 2.264.9 or later. Keep affected unpatched self-hosted servers offline until updated and checked. Preserve logs and relevant evidence before remediation, investigate suspicious activity, and rotate affected credentials if compromise is suspected. Hosted customers should confirm patch status with Halo.\n\n🔗 *Sources*\nhttps://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu\nhttps://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA\nhttps://www.cve.org/CVERecord?id=CVE-2026-160777\nhttps://www.cve.org/CVERecord?id=CVE-2026-160778\nhttps://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+            "website": "Title: HaloPSA: two CVE identifiers and fixed versions confirmed; Halo2Shell actively exploited\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3 / 9.2 (4.0)\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-160777, CVE-2026-160778\n\nOverview: The CVE assignments now distinguish the original Halo2Shell authentication bypass (CVE-2026-160777, CVSS 4.0 9.3), which permits compromise of affected accessible self-hosted servers and has confirmed public exploit and observed exploitation, from CVE-2026-160778 (9.2), a separate authorization flaw requiring a particular feedback configuration. The Dutch NCSC identifies the first as actively exploited and reports no known attacks on the second. The new identifiers and precise affected/fixed versions are material updates to the previously reported Halo incident.\n\nAffected Technologies: Stable releases before 2.250.115; beta builds before 2.264.9.\n\nTimeline:\n27 December 2026: initial disclosure.\n28 December 2026: CVE records published; active exploitation confirmed for the original flaw.\n29 December 2026: Dutch NCSC corroborates the two CVEs and their fixed versions.\n\nDelayed alert: The CVE records were published 28 December after the previous alert; this material follow-up was verified 30 December.\n\nMitigation and Immediate Actions:\n1. Install HaloPSA stable 2.250.115 or later, or beta 2.264.9 or later. Keep affected unpatched self-hosted servers offline until updated and checked. Preserve logs and relevant evidence before remediation, investigate suspicious activity, and rotate affected credentials if compromise is suspected. Hosted customers should confirm patch status with Halo.\n\nReferences:\nhttps://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu\nhttps://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA\nhttps://www.cve.org/CVERecord?id=CVE-2026-160777\nhttps://www.cve.org/CVERecord?id=CVE-2026-160778\nhttps://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+          },
+          "translations": {
+            "ar": {
+              "title": "تأكيد رقمي CVE والإصدارات المصححة لـHaloPSA؛ استغلال Halo2Shell فعلياً",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "HaloPSA",
+              "summary": "تميز أرقام CVE المخصصة الآن بين تجاوز المصادقة الأصلي Halo2Shell ‏(CVE-2026-160777، درجة CVSS 4.0‏ 9.3)، الذي قد يتيح اختراق الخوادم الذاتية المتأثرة التي يمكن الوصول إليها وقد ثبت وجود استغلال علني واستغلال فعلي له، والثغرة CVE-2026-160778 ‏(9.2)، وهي خلل منفصل في التفويض يتطلب تهيئة محددة لميزة التقييم. يؤكد المركز الوطني الهولندي للأمن السيبراني الاستغلال الفعلي للأولى ولا يعرف هجمات على الثانية. وتعد أرقام الثغرات والإصدارات المتأثرة والمصححة المحددة تحديثاً جوهرياً للواقعة المنشورة سابقاً.",
+              "recommended_action": "ثبّت الإصدار المستقر 2.250.115 أو أحدث، أو التجريبي 2.264.9 أو أحدث من HaloPSA. أبق الخوادم الذاتية المتأثرة وغير المحدثة خارج الشبكة حتى تحديثها والتحقق منها. احفظ السجلات والأدلة ذات الصلة قبل المعالجة، وحقق في الأنشطة المشبوهة، وغيّر بيانات الاعتماد المتأثرة عند الاشتباه بالاختراق. على العملاء المستضافين التأكد من حالة التصحيح مع Halo.",
+              "relevant_audience": "مزودو خدمات تقنية المعلومات (MSPs) ومسؤولو HaloPSA وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* HaloPSA\n*الخطورة:* حرجة\n*CVSS:* 9.3 / 9.2 (4.0)\n*CVE:* CVE-2026-160777, CVE-2026-160778\n*الإصدارات المتأثرة:* الإصدارات المستقرة قبل 2.250.115؛ والإصدارات التجريبية قبل 2.264.9.\n\n📅 *التسلسل الزمني*\n27 ديسمبر 2026: الإفصاح الأولي.\n28 ديسمبر 2026: نشر سجلات CVE؛ وتأكيد الاستغلال الفعلي للثغرة الأصلية.\n29 ديسمبر 2026: المركز الوطني الهولندي للأمن السيبراني يؤكد رقمي CVE والإصدارات المصححة.\n\n🎯 *الجمهور المعني:* مزودو خدمات تقنية المعلومات (MSPs) ومسؤولو HaloPSA وفرق الأمن\n\n📝 *الملخص*\nتميز أرقام CVE المخصصة الآن بين تجاوز المصادقة الأصلي Halo2Shell ‏(CVE-2026-160777، درجة CVSS 4.0‏ 9.3)، الذي قد يتيح اختراق الخوادم الذاتية المتأثرة التي يمكن الوصول إليها وقد ثبت وجود استغلال علني واستغلال فعلي له، والثغرة CVE-2026-160778 ‏(9.2)، وهي خلل منفصل في التفويض يتطلب تهيئة محددة لميزة التقييم. يؤكد المركز الوطني الهولندي للأمن السيبراني الاستغلال الفعلي للأولى ولا يعرف هجمات على الثانية. وتعد أرقام الثغرات والإصدارات المتأثرة والمصححة المحددة تحديثاً جوهرياً للواقعة المنشورة سابقاً.\n\n*تنبيه متأخر:* نُشرت سجلات CVE في 28 ديسمبر بعد التنبيه السابق، وتم التحقق من هذا التحديث الجوهري في 30 ديسمبر.\n\n✅ *الإجراء المطلوب*\nثبّت الإصدار المستقر 2.250.115 أو أحدث، أو التجريبي 2.264.9 أو أحدث من HaloPSA. أبق الخوادم الذاتية المتأثرة وغير المحدثة خارج الشبكة حتى تحديثها والتحقق منها. احفظ السجلات والأدلة ذات الصلة قبل المعالجة، وحقق في الأنشطة المشبوهة، وغيّر بيانات الاعتماد المتأثرة عند الاشتباه بالاختراق. على العملاء المستضافين التأكد من حالة التصحيح مع Halo.\n\n🔗 *المصادر*\nhttps://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu\nhttps://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA\nhttps://www.cve.org/CVERecord?id=CVE-2026-160777\nhttps://www.cve.org/CVERecord?id=CVE-2026-160778\nhttps://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+                "website": "العنوان: تأكيد رقمي CVE والإصدارات المصححة لـHaloPSA؛ استغلال Halo2Shell فعلياً\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3 / 9.2 (4.0)\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-160777, CVE-2026-160778\n\nنظرة عامة: تميز أرقام CVE المخصصة الآن بين تجاوز المصادقة الأصلي Halo2Shell ‏(CVE-2026-160777، درجة CVSS 4.0‏ 9.3)، الذي قد يتيح اختراق الخوادم الذاتية المتأثرة التي يمكن الوصول إليها وقد ثبت وجود استغلال علني واستغلال فعلي له، والثغرة CVE-2026-160778 ‏(9.2)، وهي خلل منفصل في التفويض يتطلب تهيئة محددة لميزة التقييم. يؤكد المركز الوطني الهولندي للأمن السيبراني الاستغلال الفعلي للأولى ولا يعرف هجمات على الثانية. وتعد أرقام الثغرات والإصدارات المتأثرة والمصححة المحددة تحديثاً جوهرياً للواقعة المنشورة سابقاً.\n\nالتقنيات المتأثرة: الإصدارات المستقرة قبل 2.250.115؛ والإصدارات التجريبية قبل 2.264.9.\n\nالتسلسل الزمني:\n27 ديسمبر 2026: الإفصاح الأولي.\n28 ديسمبر 2026: نشر سجلات CVE؛ وتأكيد الاستغلال الفعلي للثغرة الأصلية.\n29 ديسمبر 2026: المركز الوطني الهولندي للأمن السيبراني يؤكد رقمي CVE والإصدارات المصححة.\n\nتنبيه متأخر: نُشرت سجلات CVE في 28 ديسمبر بعد التنبيه السابق، وتم التحقق من هذا التحديث الجوهري في 30 ديسمبر.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت الإصدار المستقر 2.250.115 أو أحدث، أو التجريبي 2.264.9 أو أحدث من HaloPSA. أبق الخوادم الذاتية المتأثرة وغير المحدثة خارج الشبكة حتى تحديثها والتحقق منها. احفظ السجلات والأدلة ذات الصلة قبل المعالجة، وحقق في الأنشطة المشبوهة، وغيّر بيانات الاعتماد المتأثرة عند الاشتباه بالاختراق. على العملاء المستضافين التأكد من حالة التصحيح مع Halo.\n\nالمراجع:\nhttps://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu\nhttps://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA\nhttps://www.cve.org/CVERecord?id=CVE-2026-160777\nhttps://www.cve.org/CVERecord?id=CVE-2026-160778\nhttps://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+              },
+              "evidence": {
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+                  ],
+                  "notes": "يدعم رصد الهجمات ونطاق المورد السابق إمكانية الوصول العام إلى تطبيق الويب الذاتي المتأثر، وليس كل نشر مكشوفاً.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                },
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+                  ],
+                  "notes": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+                  ],
+                  "notes": "تتطلب CVE-2026-160778 تهيئة خاصة لميزة التقييم؛ لم يتحدد الإعداد الدقيق. لا يحدد سجل CVE الأول متطلبات هجوم إضافية لكن لم يتم التحقق مستقلاً من التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                    "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+                  ],
+                  "notes": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+                  "reviewed_at": "2026-12-30T20:57:04.351Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "The CVE records were published 28 December after the previous alert; this material follow-up was verified 30 December.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+              "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
+            ],
+            "checked_at": "2026-12-30T20:57:04.351Z",
+            "reason": "No verified deliberately targeted sector beyond confirmed affected deployment."
+          },
+          "website_severity": "Critical"
         }
       ],
       "assessment": {
+        "vendor": "Halo Service Solutions",
+        "product": "HaloPSA",
         "typical_exposure": "usually_internet_facing",
         "exposure_detail": "potentially_internet_facing",
         "configuration_required": "unknown",
         "exploitability_status": "confirmed_in_the_wild",
         "public_exploit_status": "public_poc",
         "social_trend": "unknown",
-        "exploitability_evidence": {
-          "sources": [
-            "https://status.haloservicesolutions.com/",
-            "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
-            "https://www.huntress.com/blog/halo2shell-halopsa"
-          ],
-          "notes": "Halo's dated 28 December update confirms exploitation in unpatched self-hosted instances; Huntress reports released working exploit and observed attempts. No CVE or default configuration is established.",
-          "reviewed_at": "2026-12-30T06:58:08.399Z",
-          "notes_ar": "أكد تحديث Halo المؤرخ 28 ديسمبر الاستغلال في البيئات الذاتية غير المحدثة؛ وأفادت Huntress بإصدار استغلال عملي ورصد محاولات. لم يثبت رقم CVE أو الإعداد الافتراضي."
-        },
         "typical_exposure_evidence": {
           "sources": [
-            "https://status.haloservicesolutions.com/",
-            "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
-            "https://www.huntress.com/blog/halo2shell-halopsa"
+            "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+            "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+            "https://www.cve.org/CVERecord?id=CVE-2026-160777"
           ],
-          "notes": "Halo's dated 28 December update confirms exploitation in unpatched self-hosted instances; Huntress reports released working exploit and observed attempts. No CVE or default configuration is established.",
-          "reviewed_at": "2026-12-30T06:58:08.399Z",
-          "notes_ar": "أكد تحديث Halo المؤرخ 28 ديسمبر الاستغلال في البيئات الذاتية غير المحدثة؛ وأفادت Huntress بإصدار استغلال عملي ورصد محاولات. لم يثبت رقم CVE أو الإعداد الافتراضي."
+          "notes": "Public access to the vulnerable self-hosted web application is supported by observed attacks and prior vendor scope. Not every deployment is exposed.",
+          "notes_ar": "يدعم رصد الهجمات ونطاق المورد السابق إمكانية الوصول العام إلى تطبيق الويب الذاتي المتأثر، وليس كل نشر مكشوفاً.",
+          "reviewed_at": "2026-12-30T20:57:04.351Z"
+        },
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+            "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+            "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+          ],
+          "notes": "Dutch NCSC and Huntress confirm real exploitation of CVE-2026-160777 and public functioning exploit. The second CVE is separate and has no known real exploitation.",
+          "notes_ar": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+          "reviewed_at": "2026-12-30T20:57:04.351Z"
         },
         "configuration_required_evidence": {
           "sources": [
-            "https://status.haloservicesolutions.com/",
-            "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
-            "https://www.huntress.com/blog/halo2shell-halopsa"
+            "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+            "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+            "https://www.cve.org/CVERecord?id=CVE-2026-160778"
           ],
-          "notes": "Halo's dated 28 December update confirms exploitation in unpatched self-hosted instances; Huntress reports released working exploit and observed attempts. No CVE or default configuration is established.",
-          "notes_ar": "أكد تحديث Halo المؤرخ 28 ديسمبر الاستغلال في البيئات الذاتية غير المحدثة؛ وأفادت Huntress بإصدار استغلال عملي ورصد محاولات. لم يثبت رقم CVE أو الإعداد الافتراضي.",
-          "reviewed_at": "2026-12-30T06:58:08.399Z"
+          "notes": "CVE-2026-160778 requires a special feedback configuration; the exact setting is not established. For the first CVE the CNA identifies no attack requirements, but default deployment configuration is not independently verified.",
+          "notes_ar": "تتطلب CVE-2026-160778 تهيئة خاصة لميزة التقييم؛ لم يتحدد الإعداد الدقيق. لا يحدد سجل CVE الأول متطلبات هجوم إضافية لكن لم يتم التحقق مستقلاً من التهيئة الافتراضية.",
+          "reviewed_at": "2026-12-30T20:57:04.351Z"
         },
         "public_exploit_evidence": {
           "sources": [
-            "https://status.haloservicesolutions.com/",
-            "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
-            "https://www.huntress.com/blog/halo2shell-halopsa"
+            "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+            "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+            "https://www.cve.org/CVERecord?id=CVE-2026-160777"
           ],
-          "notes": "Halo's dated 28 December update confirms exploitation in unpatched self-hosted instances; Huntress reports released working exploit and observed attempts. No CVE or default configuration is established.",
-          "notes_ar": "أكد تحديث Halo المؤرخ 28 ديسمبر الاستغلال في البيئات الذاتية غير المحدثة؛ وأفادت Huntress بإصدار استغلال عملي ورصد محاولات. لم يثبت رقم CVE أو الإعداد الافتراضي.",
-          "reviewed_at": "2026-12-30T06:58:08.399Z"
-        }
+          "notes": "Dutch NCSC and Huntress confirm real exploitation of CVE-2026-160777 and public functioning exploit. The second CVE is separate and has no known real exploitation.",
+          "notes_ar": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+          "reviewed_at": "2026-12-30T20:57:04.351Z"
+        },
+        "affected_components": [
+          {
+            "cve": "CVE-2026-160777",
+            "product": "HaloPSA",
+            "vendor": "Halo Service Solutions",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+            "affected_versions": "Stable releases before 2.250.115; beta builds before 2.264.9.",
+            "fixed_versions": [
+              "2.250.115",
+              "2.264.9"
+            ],
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "public_poc",
+            "social_trend": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+              ],
+              "notes": "Public access to the vulnerable self-hosted web application is supported by observed attacks and prior vendor scope. Not every deployment is exposed.",
+              "notes_ar": "يدعم رصد الهجمات ونطاق المورد السابق إمكانية الوصول العام إلى تطبيق الويب الذاتي المتأثر، وليس كل نشر مكشوفاً.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+              ],
+              "notes": "Dutch NCSC and Huntress confirm real exploitation of CVE-2026-160777 and public functioning exploit. The second CVE is separate and has no known real exploitation.",
+              "notes_ar": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+              ],
+              "notes": "CVE-2026-160778 requires a special feedback configuration; the exact setting is not established. For the first CVE the CNA identifies no attack requirements, but default deployment configuration is not independently verified.",
+              "notes_ar": "تتطلب CVE-2026-160778 تهيئة خاصة لميزة التقييم؛ لم يتحدد الإعداد الدقيق. لا يحدد سجل CVE الأول متطلبات هجوم إضافية لكن لم يتم التحقق مستقلاً من التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+              ],
+              "notes": "Dutch NCSC and Huntress confirm real exploitation of CVE-2026-160777 and public functioning exploit. The second CVE is separate and has no known real exploitation.",
+              "notes_ar": "يؤكد المركز الهولندي وHuntress الاستغلال الفعلي للثغرة CVE-2026-160777 ووجود استغلال علني عامل؛ ولم يثبت الاستغلال الفعلي للثغرة الثانية.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            }
+          },
+          {
+            "cve": "CVE-2026-160778",
+            "product": "HaloPSA",
+            "vendor": "Halo Service Solutions",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-160778",
+            "affected_versions": "Stable releases before 2.250.115; beta builds before 2.264.9.",
+            "fixed_versions": [
+              "2.250.115",
+              "2.264.9"
+            ],
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "non_default_required",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+              ],
+              "notes": "Remote affected feedback interface is documented; evidence is insufficient to classify public Internet placement of this specific configured route.",
+              "notes_ar": "واجهة التقييم المتأثرة البعيدة موثقة؛ ولا يكفي الدليل لتصنيف موضع هذه الواجهة المهيأة على الإنترنت.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+              ],
+              "notes": "CVE-2026-160778 requires a special feedback configuration; the exact setting is not established. For the first CVE the CNA identifies no attack requirements, but default deployment configuration is not independently verified.",
+              "notes_ar": "تتطلب CVE-2026-160778 تهيئة خاصة لميزة التقييم؛ لم يتحدد الإعداد الدقيق. لا يحدد سجل CVE الأول متطلبات هجوم إضافية لكن لم يتم التحقق مستقلاً من التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+              ],
+              "notes": "NCSC says no known exploitation for the second CVE. No working public proof of concept independently established.",
+              "notes_ar": "لا يعرف المركز الهولندي استغلالاً للثغرة الثانية؛ ولم يثبت وجود إثبات مفهوم علني عامل لها.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+                "https://www.cve.org/CVERecord?id=CVE-2026-160778"
+              ],
+              "notes": "NCSC says no known exploitation for the second CVE. No working public proof of concept independently established.",
+              "notes_ar": "لا يعرف المركز الهولندي استغلالاً للثغرة الثانية؛ ولم يثبت وجود إثبات مفهوم علني عامل لها.",
+              "reviewed_at": "2026-12-30T20:57:04.351Z"
+            }
+          }
+        ]
       },
       "typical_exposure": "usually_internet_facing",
       "exposure_detail": "potentially_internet_facing",
@@ -157403,7 +157809,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T19:58:38.290Z"
+    "last_verified_event_at": "2026-12-30T20:57:04.351Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
