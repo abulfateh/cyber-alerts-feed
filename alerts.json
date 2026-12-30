@@ -33490,13 +33490,37 @@
       "assessment": {
         "vendor": "Ping Identity",
         "product": "Ping Identity PingAM",
-        "exploitability_status": "confirmed_exploitation",
-        "exploitability_evidence": "CISA added CVE-2026-133146 to KEV on 2026-12-17.",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+          "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+        },
         "typical_exposure": "unknown",
         "configuration_required": "unknown",
         "public_exploit_status": "unknown",
         "social_trend": "unknown",
-        "social_trend_checked_at": null
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2026-133146",
+            "product": "Ping Identity PingAM",
+            "vendor": "Ping Identity",
+            "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
       },
       "kev": [
         {
@@ -33552,13 +33576,37 @@
           "assessment": {
             "vendor": "Ping Identity",
             "product": "Ping Identity PingAM",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-133146 to KEV on 2026-12-17.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+              "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+            },
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-133146",
+                "product": "Ping Identity PingAM",
+                "vendor": "Ping Identity",
+                "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "kev": [
             {
@@ -33598,7 +33646,7 @@
               "recommended_action": "1. راجع نشرة Ping Identity وطبّق التحديث أو التخفيف الموصى به على بيئات PingAM المتأثرة. إذا لم يتوفر تخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n2. افحص البيئات المتأثرة بحثاً عن آثار اختراق وفق إجراءات الفحص الجنائي الرقمي.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. راجع سجلات الهوية لرصد عمليات دخول غير معتادة وتغييرات الصلاحيات ورموز الوصول الجديدة. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.",
               "relevant_audience": "المؤسسات: مسؤولو PingAM وفرق الاستجابة للحوادث.",
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-133146 ضمن KEV بتاريخ 2026-12-17."
+                "exploitability_evidence": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
               },
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Ping Identity PingAM\n*الخطورة:* غير مؤكدة\n*CVE:* CVE-2026-133146\n\n📅 *التسلسل الزمني*\n- الإدراج في CISA KEV: 2026-12-17؛ الموعد النهائي الفدرالي الأمريكي: 2026-12-20 (3 أيام).\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو PingAM وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nأكدت CISA الاستغلال بإدراج ثغرة تصعيد الصلاحيات هذه ضمن KEV. يشمل نطاقها بعض عمليات نشر PingAM ذاتية الاستضافة، بما فيها بعض البيئات التي تستخدم PingIDM أو ForgeOps. ولم تحدد CISA قطاعاً مستهدفاً أو استخدام الثغرة في هجمات فدية.\n\n✅ *الإجراء المطلوب*\n1. راجع نشرة Ping Identity وطبّق التحديث أو التخفيف الموصى به على بيئات PingAM المتأثرة. إذا لم يتوفر تخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n2. افحص البيئات المتأثرة بحثاً عن آثار اختراق وفق إجراءات الفحص الجنائي الرقمي.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. راجع سجلات الهوية لرصد عمليات دخول غير معتادة وتغييرات الصلاحيات ورموز الوصول الجديدة. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\n🔗 *المصادر*\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
@@ -34071,13 +34119,59 @@
       "assessment": {
         "vendor": "Drupal",
         "product": "Drupal core JSON:API",
-        "exploitability_status": "confirmed_exploitation",
-        "exploitability_evidence": "CISA added CVE-2026-154269 to KEV on 2026-12-17.",
-        "typical_exposure": "unknown",
-        "configuration_required": "unknown",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "https://www.drupal.org/sa-core-2026-020",
+            "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+          "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+        },
+        "typical_exposure": "usually_internet_facing",
+        "configuration_required": "non_default_required",
         "public_exploit_status": "unknown",
         "social_trend": "unknown",
-        "social_trend_checked_at": null
+        "social_trend_checked_at": null,
+        "exposure_detail": "potentially_internet_facing",
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "https://www.drupal.org/sa-core-2026-020",
+            "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "The affected JSON:API module provides web services; public reach depends on deployment.",
+          "notes_ar": "توفر وحدة JSON:API خدمات ويب؛ ويعتمد التعرض العام على طريقة النشر."
+        },
+        "configuration_required_evidence": {
+          "sources": [
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "https://www.drupal.org/sa-core-2026-020",
+            "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+            "https://classic.drupal.org/project/jsonapi"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Drupal states sites without JSON:API module installed are not affected, and documents explicit module enablement.",
+          "notes_ar": "تؤكد Drupal أن المواقع التي لم تثبت وحدة JSON:API غير متأثرة، وتوثق ضرورة تفعيل الوحدة."
+        },
+        "affected_components": [
+          {
+            "cve": "CVE-2026-154269",
+            "product": "Drupal core JSON:API",
+            "vendor": "Drupal",
+            "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "non_default_required",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
       },
       "kev": [
         {
@@ -34134,13 +34228,59 @@
           "assessment": {
             "vendor": "Drupal",
             "product": "Drupal core JSON:API",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-154269 to KEV on 2026-12-17.",
-            "typical_exposure": "unknown",
-            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.drupal.org/sa-core-2026-020",
+                "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+              "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+            },
+            "typical_exposure": "usually_internet_facing",
+            "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.drupal.org/sa-core-2026-020",
+                "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "The affected JSON:API module provides web services; public reach depends on deployment.",
+              "notes_ar": "توفر وحدة JSON:API خدمات ويب؛ ويعتمد التعرض العام على طريقة النشر."
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.drupal.org/sa-core-2026-020",
+                "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+                "https://classic.drupal.org/project/jsonapi"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Drupal states sites without JSON:API module installed are not affected, and documents explicit module enablement.",
+              "notes_ar": "تؤكد Drupal أن المواقع التي لم تثبت وحدة JSON:API غير متأثرة، وتوثق ضرورة تفعيل الوحدة."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-154269",
+                "product": "Drupal core JSON:API",
+                "vendor": "Drupal",
+                "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "non_default_required",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "kev": [
             {
@@ -34180,7 +34320,9 @@
               "recommended_action": "1. تحقّق من تثبيت وحدة JSON:API. إذا كانت مثبّتة، فحدّث Drupal إلى الإصدار المصحّح لفرعك (10.6.24 أو 11.4.15 أو 11.5.1 أو 12.0.1) وتحقّق من الإصدار الفعلي على كل خادم.\n2. إذا تعذّر التحديث فوراً، فأزِل الوحدة مؤقتاً حتى تثبيت الإصلاح. خطّط لنقل مواقع Drupal 10 إلى إصدار مدعوم.\n\nفحص التعرّض السابق\nحدّد متى كانت الوحدة المتأثرة متاحة. راجع سجلات الويب والوكيل بحثاً عن طلبات غير معتادة لقراءة بيانات مقيّدة عبر JSON:API. عند الاشتباه، احفظ السجلات وحدّد البيانات التي يُحتمل كشفها. أشرك فريق الاستجابة إذا اشتبهت بتسرّب بيانات. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.",
               "relevant_audience": "مسؤولو Drupal ومزوّدو الاستضافة وفرق الاستجابة للحوادث",
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-154269 في KEV بتاريخ 2026-12-17."
+                "exploitability_evidence": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى.",
+                "typical_exposure_evidence": "توفر وحدة JSON:API خدمات ويب؛ ويعتمد التعرض العام على طريقة النشر.",
+                "configuration_required_evidence": "تؤكد Drupal أن المواقع التي لم تثبت وحدة JSON:API غير متأثرة، وتوثق ضرورة تفعيل الوحدة."
               },
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Drupal core JSON:API\n*الخطورة:* حرجة (Drupal)\n*CVE:* CVE-2026-154269\n\n📅 *التسلسل الزمني*\n- الإدراج في KEV: 2026-12-17؛ الموعد النهائي الفدرالي الأمريكي: 2026-12-20 (3 أيام)\n\n🎯 *الجمهور المعني:* مسؤولو Drupal ومزوّدو الاستضافة وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nتدرج CISA هذه الثغرة في نواة Drupal ضمن الثغرات التي ثبت استغلالها. وأكدت Drupal الاستغلال وأوضحت أن المواقع المتأثرة التي تستخدم وحدة JSON:API قد تكشف بيانات مقيّدة. ولا تتأثر المواقع التي لم تثبّت هذه الوحدة. ولا يثبت الإدراج استخدامها في حوادث فدية.\n\n✅ *الإجراء المطلوب*\n1. تحقّق من تثبيت وحدة JSON:API. إذا كانت مثبّتة، فحدّث Drupal إلى الإصدار المصحّح لفرعك (10.6.24 أو 11.4.15 أو 11.5.1 أو 12.0.1) وتحقّق من الإصدار الفعلي على كل خادم.\n2. إذا تعذّر التحديث فوراً، فأزِل الوحدة مؤقتاً حتى تثبيت الإصلاح. خطّط لنقل مواقع Drupal 10 إلى إصدار مدعوم.\n\nفحص التعرّض السابق\nحدّد متى كانت الوحدة المتأثرة متاحة. راجع سجلات الويب والوكيل بحثاً عن طلبات غير معتادة لقراءة بيانات مقيّدة عبر JSON:API. عند الاشتباه، احفظ السجلات وحدّد البيانات التي يُحتمل كشفها. أشرك فريق الاستجابة إذا اشتبهت بتسرّب بيانات. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\n🔗 *المصادر*\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://www.drupal.org/sa-core-2026-020\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
@@ -34213,13 +34355,46 @@
       "assessment": {
         "vendor": "Barracuda Networks",
         "product": "Barracuda Email Security Gateway",
-        "exploitability_status": "confirmed_exploitation",
-        "exploitability_evidence": "CISA added CVE-2026-151754 to KEV on 2026-12-17.",
-        "typical_exposure": "unknown",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://trust.barracuda.com/security/cve-2026-151754",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+          "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+        },
+        "typical_exposure": "usually_internet_facing",
         "configuration_required": "unknown",
         "public_exploit_status": "unknown",
         "social_trend": "unknown",
-        "social_trend_checked_at": null
+        "social_trend_checked_at": null,
+        "exposure_detail": "potentially_internet_facing",
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://trust.barracuda.com/security/cve-2026-151754",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Vendor states network access to ESG web interface is required; Internet-accessible interfaces are more exposed. Actual deployment varies.",
+          "notes_ar": "يشترط المطور الوصول الشبكي إلى واجهة ESG؛ وتزيد خطورة التعرض عند إتاحتها للإنترنت."
+        },
+        "affected_components": [
+          {
+            "cve": "CVE-2026-151754",
+            "product": "Barracuda Email Security Gateway",
+            "vendor": "Barracuda Networks",
+            "source": "https://trust.barracuda.com/security/cve-2026-151754",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
       },
       "kev": [
         {
@@ -34275,13 +34450,48 @@
           "assessment": {
             "vendor": "Barracuda Networks",
             "product": "Barracuda Email Security Gateway",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-151754 to KEV on 2026-12-17.",
-            "typical_exposure": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://trust.barracuda.com/security/cve-2026-151754",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+              "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+            },
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://trust.barracuda.com/security/cve-2026-151754",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Vendor states network access to ESG web interface is required; Internet-accessible interfaces are more exposed. Actual deployment varies.",
+              "notes_ar": "يشترط المطور الوصول الشبكي إلى واجهة ESG؛ وتزيد خطورة التعرض عند إتاحتها للإنترنت."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-151754",
+                "product": "Barracuda Email Security Gateway",
+                "vendor": "Barracuda Networks",
+                "source": "https://trust.barracuda.com/security/cve-2026-151754",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "kev": [
             {
@@ -34321,7 +34531,8 @@
               "recommended_action": "1. طبّق التحديث أو التخفيف الذي توصي به Barracuda لبوابة أمن البريد الإلكتروني المتأثرة. إذا لم يتوفر تخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n2. تحقّق من تطبيق التحديث أو سريان إجراءات التخفيف على كل جهاز متأثر.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن نشاط بوابة البريد بسجلات الشبكة الخارجية لرصد اتصالات أو تغييرات إدارية غير متوقعة. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.",
               "relevant_audience": "مسؤولو Barracuda Email Security Gateway وفرق الاستجابة للحوادث",
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-151754 في KEV بتاريخ 2026-12-17."
+                "exploitability_evidence": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى.",
+                "typical_exposure_evidence": "يشترط المطور الوصول الشبكي إلى واجهة ESG؛ وتزيد خطورة التعرض عند إتاحتها للإنترنت."
               },
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Barracuda Email Security Gateway\n*الخطورة:* غير مؤكدة\n*CVE:* CVE-2026-151754\n\n📅 *التسلسل الزمني*\n- الإدراج في KEV: 2026-12-17؛ الموعد النهائي الفدرالي الأمريكي: 2026-12-20 (3 أيام)\n\n🎯 *الجمهور المعني:* مسؤولو Barracuda Email Security Gateway وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nتدرج CISA هذه الثغرة في Barracuda Email Security Gateway ضمن الثغرات التي ثبت استغلالها. وقد يتيح استغلالها تنفيذ أوامر غير مصرّح بها على الجهاز المتأثر. ولا يحدد الإدراج عدد الجهات المتأثرة أو ما إذا كانت برمجيات الفدية قد استغلتها.\n\n✅ *الإجراء المطلوب*\n1. طبّق التحديث أو التخفيف الذي توصي به Barracuda لبوابة أمن البريد الإلكتروني المتأثرة. إذا لم يتوفر تخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n2. تحقّق من تطبيق التحديث أو سريان إجراءات التخفيف على كل جهاز متأثر.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن نشاط بوابة البريد بسجلات الشبكة الخارجية لرصد اتصالات أو تغييرات إدارية غير متوقعة. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\n🔗 *المصادر*\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
@@ -34366,13 +34577,46 @@
           "assessment": {
             "vendor": "Barracuda Networks",
             "product": "Barracuda Email Security Gateway",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-151754 to KEV on 2026-12-17.",
-            "typical_exposure": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://trust.barracuda.com/security/cve-2026-151754",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+              "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+            },
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://trust.barracuda.com/security/cve-2026-151754",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Vendor states network access to ESG web interface is required; Internet-accessible interfaces are more exposed. Actual deployment varies.",
+              "notes_ar": "يشترط المطور الوصول الشبكي إلى واجهة ESG؛ وتزيد خطورة التعرض عند إتاحتها للإنترنت."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-151754",
+                "product": "Barracuda Email Security Gateway",
+                "vendor": "Barracuda Networks",
+                "source": "https://trust.barracuda.com/security/cve-2026-151754",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "kev": [
             {
@@ -34413,7 +34657,8 @@
               "recommended_action": "1. تحقق من تطبيق التصحيح BNSF-40690 على الفروع المدعومة. طبّقه يدوياً إذا لم يُطبّق تلقائياً.\n2. رقِّ الأجهزة التي تعمل بالإصدار 9.1.x أو أقدم إلى 9.4.0.033 لتلقي التصحيح.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن نشاط بوابة البريد بسجلات الشبكة الخارجية لرصد اتصالات أو تغييرات إدارية غير متوقعة. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.",
               "relevant_audience": "المؤسسات: مسؤولو Barracuda ESG وفرق الاستجابة للحوادث",
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-151754 في KEV بتاريخ 2026-12-17."
+                "exploitability_evidence": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى.",
+                "typical_exposure_evidence": "يشترط المطور الوصول الشبكي إلى واجهة ESG؛ وتزيد خطورة التعرض عند إتاحتها للإنترنت."
               },
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث المعالجة\n\n*المنتج:* Barracuda Email Security Gateway\n*الخطورة:* غير مؤكدة\n*CVE:* CVE-2026-151754\n\n📅 *التسلسل الزمني*\n- نشرة الشركة بتاريخ 2026-12-16؛ إدراج CISA في KEV بتاريخ 2026-12-17.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو Barracuda ESG وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأكدت Barracuda رصد استغلال طال عدداً محدوداً من الأجهزة، وأصدرت التصحيح BNSF-40690 للفروع 9.2.x و9.3.x و9.4.x. لن يصدر تصحيح للإصدار 9.1.x أو ما قبله. لم تحدد الشركة قطاعاً مستهدفاً.\n\n✅ *الإجراء المطلوب*\n1. تحقق من تطبيق التصحيح BNSF-40690 على الفروع المدعومة. طبّقه يدوياً إذا لم يُطبّق تلقائياً.\n2. رقِّ الأجهزة التي تعمل بالإصدار 9.1.x أو أقدم إلى 9.4.0.033 لتلقي التصحيح.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن نشاط بوابة البريد بسجلات الشبكة الخارجية لرصد اتصالات أو تغييرات إدارية غير متوقعة. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\n🔗 *المصادر*\nBarracuda security advisory:\nhttps://trust.barracuda.com/security/cve-2026-151754\n\nCISA KEV Catalog:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -40173,13 +40418,38 @@
           "assessment": {
             "vendor": "Microsoft",
             "product": "Microsoft Windows HTTP.sys",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-145705 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+                "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+              "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-145705",
+                "product": "Microsoft Windows HTTP.sys",
+                "vendor": "Microsoft",
+                "source": "https://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "kev": [
             {
@@ -40210,7 +40480,7 @@
                 "website": "العنوان: أدرجت CISA ثغرة Windows HTTP.sys CVE-2026-145705 في قائمة KEV\nمستوى الخطورة: مهمة (Microsoft)\nالرقم المرجعي: لم يُخصّص\nالتاريخ: 2026-12-16\nCVSS: 7.5\nنوع التهديد: إدراج في قائمة الثغرات المستغلة المعروفة (CISA KEV)\nTLP: CLEAR\nCVE: CVE-2026-145705\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2026-145705 في قائمة الثغرات المستغلة المعروفة (KEV) بتاريخ 2026-12-16. قد تؤدي هذه الثغرة في Windows HTTP.sys إلى كشف محتوى حساس من الذاكرة. يؤكد الإدراج وجود استغلال معروف، لكنه لا يحدد نطاق الاستهداف أو الأثر على أي جهة بعينها. وصنّفت CISA استخدامها في حملات برامج الفدية بأنه غير معروف، ولم تضع على هذا الإدراج علامة تستوجب الفرز الجنائي الرقمي.\n\nالتقنيات المتأثرة: Microsoft Windows HTTP.sys\nالقطاعات المتأثرة: لم يثبت استهداف قطاع محدد\n\nالتسلسل الزمني:\n- الإفصاح الأول: 2026-12-08\n- الإدراج في CISA KEV: 2026-12-16؛ الموعد النهائي الفيدرالي الأمريكي: 2026-12-19 (3 أيام)\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّد أنظمة Windows المتأثرة التي تستخدم HTTP.sys وتحقّق من الخدمات التي يمكن الوصول إليها من الإنترنت.\n2. ثبّت تحديث الأمان المناسب من Microsoft أو تحديثاً لاحقاً يتضمن الإصلاح. إذا لم يتوفر تخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. راجع سجلات خدمة HTTP والوكيل للبحث عن طلبات أو استجابات غير معتادة، وحدّد البيانات التي يُحتمل كشفها. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-145705 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
               }
             }
           }
@@ -40262,6 +40532,42 @@
           "name": "Microsoft",
           "domain": "microsoft.com"
         }
+      },
+      "assessment": {
+        "vendor": "Microsoft",
+        "product": "Microsoft Windows HTTP.sys",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json",
+            "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+            "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+          "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2026-145705",
+            "product": "Microsoft Windows HTTP.sys",
+            "vendor": "Microsoft",
+            "source": "https://github.com/cisagov/kev-data/blob/3234e71c4b9d034535d712cf8de6e718bfdea1d8/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
       }
     },
     {
@@ -68284,7 +68590,7 @@
       "first_reported_at": "2026-12-04T02:56:36.503Z",
       "updated_at": "2026-12-19T01:25:29.387Z",
       "vendor": "Acronis",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
@@ -68552,13 +68858,49 @@
           "assessment": {
             "vendor": "Acronis",
             "product": "Acronis Backup plugin for cPanel & WHM",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "Official KEV catalog version 2026.12.18 lists CVE-2026-152070, CVE-2026-152079.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+                "https://security-advisory.acronis.com/UPD-2612-a721-d5bc",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+              "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+            },
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-152070",
+                "product": "Acronis Backup plugin for cPanel & WHM",
+                "vendor": "Acronis",
+                "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-152079",
+                "product": "Acronis Backup plugin for cPanel & WHM",
+                "vendor": "Acronis",
+                "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "kev": [
             {
@@ -68614,7 +68956,7 @@
               "recommended_action": "ثبّت إصدار المورّد 1.9.3.1039 على فرع 1.9.3 وتحقّق من إصدار الإضافة المثبّت. لفرع 1.9.4 اتبع أحدث إرشادات المورّد الخاصة بالفرع ولا تفترض انطباق إصدار 1.9.3 عليه مباشرةً. راجع التعرّض السابق وحقّق في النشاط المشبوه دون تأخير المعالجة.",
               "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
               "evidence": {
-                "exploitability_evidence": "تدرج النسخة الرسمية 2026.12.18 من KEV الثغرات: CVE-2026-152070, CVE-2026-152079."
+                "exploitability_evidence": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
               },
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* Acronis Backup plugin for cPanel & WHM\n*الخطورة:* تختلف حسب الثغرة\n*CVE:* CVE-2026-152070, CVE-2026-152079\n\n📅 *التسلسل الزمني*\n- 2026-12-18: إدراج في CISA KEV؛ الموعد الفدرالي الأمريكي: 2027-01-01 (14 أيام).\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nتضيف القائمة CVE-2026-152070 وCVE-2026-152079. وأفادت Acronis باستغلال محدود وموجّه. والثغرتان منفصلتان عن CVE-2026-87887 التي تناولها التنبيه السابق للإضافة نفسها.\n\n✅ *الإجراء المطلوب*\nثبّت إصدار المورّد 1.9.3.1039 على فرع 1.9.3 وتحقّق من إصدار الإضافة المثبّت. لفرع 1.9.4 اتبع أحدث إرشادات المورّد الخاصة بالفرع ولا تفترض انطباق إصدار 1.9.3 عليه مباشرةً. راجع التعرّض السابق وحقّق في النشاط المشبوه دون تأخير المعالجة.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://security-advisory.acronis.com/UPD-2612-a721-d5bc",
@@ -68693,13 +69035,49 @@
       "assessment": {
         "vendor": "Acronis",
         "product": "Acronis Backup plugin for cPanel & WHM",
-        "exploitability_status": "confirmed_exploitation",
-        "exploitability_evidence": "Official KEV catalog version 2026.12.18 lists CVE-2026-152070, CVE-2026-152079.",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+            "https://security-advisory.acronis.com/UPD-2612-a721-d5bc",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+          "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+        },
         "typical_exposure": "unknown",
         "configuration_required": "unknown",
         "public_exploit_status": "unknown",
         "social_trend": "unknown",
-        "social_trend_checked_at": null
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2026-152070",
+            "product": "Acronis Backup plugin for cPanel & WHM",
+            "vendor": "Acronis",
+            "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          {
+            "cve": "CVE-2026-152079",
+            "product": "Acronis Backup plugin for cPanel & WHM",
+            "vendor": "Acronis",
+            "source": "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
       },
       "kev": [
         {
@@ -70138,7 +70516,7 @@
       "first_reported_at": "2026-12-03T18:10:31.892Z",
       "updated_at": "2026-12-19T01:25:29.387Z",
       "vendor": "Mitel",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
@@ -70236,13 +70614,121 @@
           "assessment": {
             "vendor": "Mitel",
             "product": "MiCollab / MiVB SVI",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "Mitel confirms exploitation of the CVEs listed in this event.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Vendor revision 3 confirms active exploitation of these exact eight CVEs; all eight are listed in CISA KEV.",
+              "notes_ar": "أكد إصدار النشرة الثالث الاستغلال الفعلي للثغرات الثماني المحددة؛ وأدرجتها CISA جميعاً."
+            },
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-146888",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-146879",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-146868",
+                "product": "MiCollab / MiVB SVI (MiCollab Client Service)",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-146859",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-146857",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-155117",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-155111",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-155112",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "kev": [],
           "targeting": {
@@ -70267,7 +70753,7 @@
               "recommended_action": "ثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.",
               "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
               "evidence": {
-                "exploitability_evidence": "تؤكد Mitel استغلال الثغرات الواردة في هذا الحدث."
+                "exploitability_evidence": "أكد إصدار النشرة الثالث الاستغلال الفعلي للثغرات الثماني المحددة؛ وأدرجتها CISA جميعاً."
               },
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث جوهري\n\n*المنتج:* MiCollab / MiVB SVI\n*الخطورة:* حرجة\n*CVE:* CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\n📅 *التسلسل الزمني*\n- 2026-12-17: نشر المورّد نشرة أمنية أو تحديثاً لها أو بدأ طرح الإصلاح.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nتؤكد نشرة Mitel المحدّثة استغلال الثغرات الثماني المدرجة وتحدد الإصلاحات وإجراءات التحصين. ولا يثبت الدليل استغلال بقية ثغرات النشرة.\n\n✅ *الإجراء المطلوب*\nثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.\n\n🔗 *المصادر*\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925",
@@ -70321,13 +70807,122 @@
           "assessment": {
             "vendor": "Mitel",
             "product": "MiCollab / MiVB SVI",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "Official KEV catalog version 2026.12.18 lists CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+                "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Vendor revision 3 confirms active exploitation of these exact eight CVEs; all eight are listed in CISA KEV.",
+              "notes_ar": "أكد إصدار النشرة الثالث الاستغلال الفعلي للثغرات الثماني المحددة؛ وأدرجتها CISA جميعاً."
+            },
             "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-146888",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-146879",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-146868",
+                "product": "MiCollab / MiVB SVI (MiCollab Client Service)",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-146859",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-146857",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-155117",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-155111",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-155112",
+                "product": "MiCollab",
+                "vendor": "Mitel",
+                "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "kev": [
             {
@@ -70474,7 +71069,7 @@
               "recommended_action": "ثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.",
               "relevant_audience": "المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.",
               "evidence": {
-                "exploitability_evidence": "تدرج النسخة الرسمية 2026.12.18 من KEV الثغرات: CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112."
+                "exploitability_evidence": "أكد إصدار النشرة الثالث الاستغلال الفعلي للثغرات الثماني المحددة؛ وأدرجتها CISA جميعاً."
               },
               "formats": {
                 "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* إدراج في CISA KEV\n\n*المنتج:* MiCollab / MiVB SVI\n*الخطورة:* حرجة\n*CVE:* CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112\n\n📅 *التسلسل الزمني*\n- 2026-12-18: إدراج في CISA KEV؛ الموعد الفدرالي الأمريكي: 2026-12-21 (3 أيام).\n- حددت القائمة الفحص الجنائي الرقمي للثغرات: CVE-2026-146888, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112.\n\n🎯 *الجمهور المعني:* المؤسسات: مسؤولو البيئات المتأثرة وفرق الاستجابة للحوادث.\n\n📝 *الملخص*\nتضيف القائمة ثماني ثغرات تشملها نشرة Mitel المحدّثة. ويختلف نطاق المنتجات ومتطلبات الفحص الجنائي بحسب الثغرة. والإدراج تطوّر مستقل عن تحديث المورّد السابق بشأن الاستغلال.\n\n✅ *الإجراء المطلوب*\nثبّت MiCollab 10.3 HF1 (10.3.0.105) أو إصداراً أحدث. بالنسبة إلى MiVB SVI، طبّق الإصلاح المحدد لفرعك في جدول المنتجات المتأثرة، إذ تختلف أرقام الفروع بين الجدول والنص العام للنشرة. تحقّق من رقم الإصدار الفعلي بعد التحديث. إذا تعذّر التحديث فوراً فراجع إجراءات التحصين في KB000129466 وأثرها على الخدمة. قيّم التعرّض السابق، واحفظ الأدلة عند الاشتباه، ونسّق الاستجابة دون تأخير التصحيح. التحديث وحده لا يزيل اختراقاً قائماً.\n\n🔗 *المصادر*\nhttps://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json\nhttps://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\nhttps://digital.nhs.uk/cyber-alerts/2026/cc-4925",
@@ -70513,13 +71108,122 @@
       "assessment": {
         "vendor": "Mitel",
         "product": "MiCollab / MiVB SVI",
-        "exploitability_status": "confirmed_exploitation",
-        "exploitability_evidence": "Official KEV catalog version 2026.12.18 lists CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112.",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "https://github.com/cisagov/kev-data/blob/b1ef00331a9d0310564b42d15796615e02b73a28/known_exploited_vulnerabilities.json",
+            "https://digital.nhs.uk/cyber-alerts/2026/cc-4925",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Vendor revision 3 confirms active exploitation of these exact eight CVEs; all eight are listed in CISA KEV.",
+          "notes_ar": "أكد إصدار النشرة الثالث الاستغلال الفعلي للثغرات الثماني المحددة؛ وأدرجتها CISA جميعاً."
+        },
         "typical_exposure": "unknown",
         "configuration_required": "unknown",
         "public_exploit_status": "unknown",
         "social_trend": "unknown",
-        "social_trend_checked_at": null
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2026-146888",
+            "product": "MiCollab",
+            "vendor": "Mitel",
+            "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          {
+            "cve": "CVE-2026-146879",
+            "product": "MiCollab",
+            "vendor": "Mitel",
+            "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          {
+            "cve": "CVE-2026-146868",
+            "product": "MiCollab / MiVB SVI (MiCollab Client Service)",
+            "vendor": "Mitel",
+            "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          {
+            "cve": "CVE-2026-146859",
+            "product": "MiCollab",
+            "vendor": "Mitel",
+            "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          {
+            "cve": "CVE-2026-146857",
+            "product": "MiCollab",
+            "vendor": "Mitel",
+            "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          {
+            "cve": "CVE-2026-155117",
+            "product": "MiCollab",
+            "vendor": "Mitel",
+            "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          {
+            "cve": "CVE-2026-155111",
+            "product": "MiCollab",
+            "vendor": "Mitel",
+            "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          },
+          {
+            "cve": "CVE-2026-155112",
+            "product": "MiCollab",
+            "vendor": "Mitel",
+            "source": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
       },
       "kev": [
         {
@@ -121521,9 +122225,9 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T20:33:39.551Z",
       "vendor": "Cisco",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2026-131524 to KEV on 2026-12-16.",
-      "configuration_required": "unknown",
+      "configuration_required": "non_default_required",
       "typical_exposure": "usually_internet_facing",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
@@ -121695,7 +122399,9 @@
                 "website": "العنوان: Cisco تنشر إصدارات مصححة للثغرة CVE-2026-131524 وتؤكد عدم توفر حل بديل\nمستوى الخطورة: حرجة\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: 10.0\nنوع التهديد: تحديث بشأن ثغرة\nTLP: CLEAR\nCVE: CVE-2026-131524\n\nنظرة عامة: صنّفت Cisco الثغرة CVE-2026-131524 بأنها حرجة (CVSS 10.0)، وأكدت توفر برمجيات مصححة للإصدارات المتأثرة من ASA وFTD، وعدم توفر حل بديل. ويتعلق التنبيه بالإعدادات المتأثرة، لا بجميع عمليات تثبيت ASA وFTD. وأدرجت CISA الثغرة في قائمة KEV بموعد نهائي فدرالي أمريكي في 2026-12-19.\n\nالتقنيات المتأثرة: برمجيات Cisco Secure Firewall ASA وFTD\nالقطاعات المتأثرة: لم يُحدد\n\nالتخفيف والإجراءات الفورية:\n1. استخدم جدول Fixed Software في تنبيه Cisco لاختيار الإصدار المناسب، وحدّث الأجهزة المتأثرة فوراً.\n2. لم تذكر Cisco حلاً مؤقتاً. افحص الأجهزة المتأثرة بحثاً عن آثار اختراق.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن سجلات الدخول والتدقيق على الجهاز بالسجلات المحفوظة خارجه، وتحقّق من الجلسات والحسابات الإدارية والتغييرات غير المصرّح بها. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog"
               },
               "evidence": {
-                "exploitability_evidence": "تدرج CISA الثغرة CVE-2026-131524 في قائمة KEV."
+                "exploitability_evidence": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى.",
+                "typical_exposure_evidence": "واجهة خادم VPN المتأثرة تستقبل اتصالات HTTPS عن بعد؛ ويتطلب الأمر تفعيل الميزة.",
+                "configuration_required_evidence": "تحدد Cisco إعدادات الميزات المتأثرة ولا تشمل جميع تركيبات ASA وFTD."
               }
             }
           },
@@ -121708,8 +122414,17 @@
           "assessment": {
             "vendor": "Cisco",
             "product": "Cisco Secure Firewall ASA and FTD",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA lists CVE-2026-131524 in KEV.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+              "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+            },
             "typical_exposure": "usually_internet_facing",
             "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
@@ -121718,10 +122433,36 @@
             "typical_exposure_evidence": {
               "sources": [
                 "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
-                "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
               ],
-              "notes": "Cisco identifies the VPN web server used by SSL VPN or IKEv2 remote access with client services. The remote-access listener normally uses the outside (Internet-facing) interface. Actual reachability depends on deployment."
-            }
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Affected VPN web listener receives remote HTTPS traffic; configured feature required.",
+              "notes_ar": "واجهة خادم VPN المتأثرة تستقبل اتصالات HTTPS عن بعد؛ ويتطلب الأمر تفعيل الميزة."
+            },
+            "exposure_detail": "usually_internet_facing",
+            "configuration_required_evidence": {
+              "sources": [
+                "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Cisco explicitly lists vulnerable feature configurations, not every ASA/FTD installation.",
+              "notes_ar": "تحدد Cisco إعدادات الميزات المتأثرة ولا تشمل جميع تركيبات ASA وFTD."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-131524",
+                "product": "Cisco Secure Firewall ASA and FTD",
+                "vendor": "Cisco",
+                "source": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "usually_internet_facing",
+                "configuration_required": "non_default_required",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           }
         }
       ],
@@ -121731,6 +122472,59 @@
           "https://scale.manage.security.cisco.com/content/docs/t-create-an-asa-ra-vpn-configuration.html"
         ],
         "notes": "Cisco identifies the VPN web server used by SSL VPN or IKEv2 remote access with client services. The remote-access listener normally uses the outside (Internet-facing) interface. Actual reachability depends on deployment."
+      },
+      "assessment": {
+        "vendor": "Cisco",
+        "product": "Cisco Secure Firewall ASA and FTD",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Official KEV confirms exploitation of the exact listed CVE(s), not other CVEs or products.",
+          "notes_ar": "تؤكد قائمة CISA الاستغلال للثغرات المحددة دون تعميم على ثغرات أو منتجات أخرى."
+        },
+        "typical_exposure": "usually_internet_facing",
+        "configuration_required": "non_default_required",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Affected VPN web listener receives remote HTTPS traffic; configured feature required.",
+          "notes_ar": "واجهة خادم VPN المتأثرة تستقبل اتصالات HTTPS عن بعد؛ ويتطلب الأمر تفعيل الميزة."
+        },
+        "exposure_detail": "usually_internet_facing",
+        "configuration_required_evidence": {
+          "sources": [
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          ],
+          "reviewed_at": "2026-12-30T13:02:02.484Z",
+          "notes": "Cisco explicitly lists vulnerable feature configurations, not every ASA/FTD installation.",
+          "notes_ar": "تحدد Cisco إعدادات الميزات المتأثرة ولا تشمل جميع تركيبات ASA وFTD."
+        },
+        "affected_components": [
+          {
+            "cve": "CVE-2026-131524",
+            "product": "Cisco Secure Firewall ASA and FTD",
+            "vendor": "Cisco",
+            "source": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "usually_internet_facing",
+            "configuration_required": "non_default_required",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
       }
     },
     {
@@ -121905,7 +122699,9 @@
                 "website": "العنوان: Ubuntu تنشر إرشادات بشأن ثغرة تصعيد الصلاحيات CVE-2026-145930 في نواة Linux\nمستوى الخطورة: متوسطة (أولوية Ubuntu)\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: تنبيه بشأن ثغرة\nTLP: CLEAR\nCVE: CVE-2026-145930\n\nنظرة عامة: نشرت Ubuntu في 16 ديسمبر 2026 سجل الثغرة CVE-2026-145930 في نواة Linux وصنّفت أولويتها متوسطة. وأفاد الباحث بنجاح تصعيد الصلاحيات محلياً في اختبارات على عدة توزيعات Linux. ويثبت ذلك قابلية الاستغلال في الاختبارات، لا وقوع استغلال فعلي. وتختلف حالة التصحيح بحسب التوزيعة وبنية النواة.\n\nالتقنيات المتأثرة: حزم نواة Linux المتأثرة\nالقطاعات المتأثرة: لم يُحدد\n\nالتخفيف والإجراءات الفورية:\n1. راجع سجل الأمان الرسمي لتوزيعتك ولحزمة النواة التي تعمل عليها. ثبّت النواة المصححة من المورّد عند توفرها واتبع إرشاداته لإعادة التشغيل.\n2. أعطِ الأولوية للأنظمة التي تستضيف مستخدمين محليين أو أحمال عمل غير موثوق بها.\n\nالمراجع:\nhttps://ubuntu.com/security/CVE-2026-145930"
               },
               "evidence": {
-                "exploitability_evidence": "أفاد الباحث بتصعيد الصلاحيات محلياً في الاختبارات؛ لم تؤكد المصادر التي روجعت استغلالاً فعلياً."
+                "exploitability_evidence": "أعلن الباحث الأصلي نجاح اختبار تصعيد الصلاحيات محلياً في 16 ديسمبر؛ ولم يثبت الاستغلال الفعلي.",
+                "public_exploit_evidence": "أفاد الإفصاح الأصلي في 16 ديسمبر بنشر إثبات مفهوم محلي يعمل وأكدت SUSE ذلك؛ ولم يُراجع كود الاستغلال.",
+                "typical_exposure_evidence": "تصعيد صلاحيات محلي وليس خدمة مكشوفة للإنترنت."
               }
             }
           },
@@ -121917,13 +122713,57 @@
           "assessment": {
             "vendor": "Linux",
             "product": "Linux kernel",
-            "exploitability_status": "demonstrated_exploitability",
-            "exploitability_evidence": "The researcher reported local escalation in testing; no real-world exploitation was confirmed by the sources reviewed.",
-            "typical_exposure": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://ubuntu.com/security/CVE-2026-145930",
+                "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+                "https://support.scc.suse.com/s/kb/Security-Vulnerability-Local-privilege-escalation-in-the-kernel-aka-Dirty-Wrap-CVE-2026-145930?language=en_US"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Original researcher reported successful local privilege escalation testing on 16 December; no real-world exploitation verified.",
+              "notes_ar": "أعلن الباحث الأصلي نجاح اختبار تصعيد الصلاحيات محلياً في 16 ديسمبر؛ ولم يثبت الاستغلال الفعلي."
+            },
+            "typical_exposure": "usually_internal",
             "configuration_required": "unknown",
-            "public_exploit_status": "unknown",
+            "public_exploit_status": "public_poc",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "usually_internal",
+            "public_exploit_evidence": {
+              "sources": [
+                "https://ubuntu.com/security/CVE-2026-145930",
+                "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+                "https://support.scc.suse.com/s/kb/Security-Vulnerability-Local-privilege-escalation-in-the-kernel-aka-Dirty-Wrap-CVE-2026-145930?language=en_US"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "The 16 December researcher disclosure reports a working public local demonstration, corroborated by SUSE; no exploit code was inspected.",
+              "notes_ar": "أفاد الإفصاح الأصلي في 16 ديسمبر بنشر إثبات مفهوم محلي يعمل وأكدت SUSE ذلك؛ ولم يُراجع كود الاستغلال."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://ubuntu.com/security/CVE-2026-145930",
+                "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+                "https://support.scc.suse.com/s/kb/Security-Vulnerability-Local-privilege-escalation-in-the-kernel-aka-Dirty-Wrap-CVE-2026-145930?language=en_US"
+              ],
+              "reviewed_at": "2026-12-30T13:02:02.484Z",
+              "notes": "Local privilege escalation, not a public-facing listener.",
+              "notes_ar": "تصعيد صلاحيات محلي وليس خدمة مكشوفة للإنترنت."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-145930",
+                "product": "Linux kernel",
+                "vendor": "Linux",
+                "source": "https://www.openwall.com/lists/oss-security/2026/12/16/3",
+                "typical_exposure": "usually_internal",
+                "exposure_detail": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+                "public_exploit_status": "public_poc",
+                "social_trend": "unknown"
+              }
+            ]
           }
         },
         {
