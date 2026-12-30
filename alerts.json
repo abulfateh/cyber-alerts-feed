@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T14:57:56.817Z",
+    "last_included_at": "2026-12-30T19:01:14.282Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 2310,
+    "records": 2313,
     "vulnerability": 578,
-    "news": 1732,
-    "updates": 2343
+    "news": 1735,
+    "updates": 2346
   },
   "items": [
     {
@@ -154577,6 +154577,288 @@
           ]
         }
       ]
+    },
+    {
+      "id": "news-live-google-gemini-testing-environment-code-theft-2026-12-29",
+      "type": "news",
+      "title": "Google confirms theft of code from two Gemini models in isolated testing environment",
+      "product": "Gemini 4 Hydrogen and Gemini 4 Carbon testing environment",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T19:01:14.282Z",
+      "updated_at": "2026-12-30T19:01:14.282Z",
+      "display_identity": {
+        "product": "Gemini 4 Hydrogen and Gemini 4 Carbon testing environment",
+        "affected_organizations": [
+          {
+            "name": "Google",
+            "domain": "google.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-google-gemini-testing-environment-code-theft-2026-12-29",
+          "type": "Cyber News – Code Theft",
+          "title": "Google confirms theft of code from two Gemini models in isolated testing environment",
+          "product": "Gemini 4 Hydrogen and Gemini 4 Carbon testing environment",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T19:01:14.282Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+            "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+          ],
+          "summary": "Google reported that an intruder obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon through a weakness involving an employee credential in a separate cloud test environment on 24–25 December. Google blocked access and is investigating with law enforcement. It reported no indication of model tampering, insider involvement, access to customer, user or training data, or access to other models; its products and operations continued normally. Alphabet filed an Item 1.05 disclosure on 29 December. Google also described wider attempts at AI model code theft, but did not attribute this incident to a named actor or establish a connection to other attacks.",
+          "recommended_action": "AI development and security teams should review access to isolated testing environments, enforce strong authentication and least privilege, and investigate abnormal code access or exports. If unauthorized access is suspected, contain affected sessions and credentials and preserve audit logs. No customer credential reset or product patch was announced for this incident.",
+          "relevant_audience": "Organizations — AI development, cloud security and identity-management teams",
+          "display_identity": {
+            "product": "Gemini 4 Hydrogen and Gemini 4 Carbon testing environment",
+            "affected_organizations": [
+              {
+                "name": "Google",
+                "domain": "google.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Gemini 4 Hydrogen and Gemini 4 Carbon testing environment"
+          ],
+          "timeline": [
+            "24–25 December: unauthorized access to standalone cloud testing environment.",
+            "29 December: Google disclosed copied code and containment; Alphabet filed a material incident report.",
+            "Report recorded: 2026-12-30T19:01:14.282Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal public disclosure: 29 December 2026; verified during the current pass after the initial disclosure, still relevant for AI development environments.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Code Theft\n\n*Product:* Gemini 4 Hydrogen and Gemini 4 Carbon testing environment\n*Affected organization:* Google\n*Severity:* Not rated\n\n📅 *Timeline*\n24–25 December: unauthorized access to standalone cloud testing environment.\n29 December: Google disclosed copied code and containment; Alphabet filed a material incident report.\nReport recorded: 2026-12-30T19:01:14.282Z\n\n🎯 *Relevant audience:* Organizations — AI development, cloud security and identity-management teams\n\n📝 *Summary*\nGoogle reported that an intruder obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon through a weakness involving an employee credential in a separate cloud test environment on 24–25 December. Google blocked access and is investigating with law enforcement. It reported no indication of model tampering, insider involvement, access to customer, user or training data, or access to other models; its products and operations continued normally. Alphabet filed an Item 1.05 disclosure on 29 December. Google also described wider attempts at AI model code theft, but did not attribute this incident to a named actor or establish a connection to other attacks.\n\n✅ *Required action*\nAI development and security teams should review access to isolated testing environments, enforce strong authentication and least privilege, and investigate abnormal code access or exports. If unauthorized access is suspected, contain affected sessions and credentials and preserve audit logs. No customer credential reset or product patch was announced for this incident.\n\n🔗 *Sources*\nhttps://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nhttps://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html",
+            "website": "Title: Google confirms theft of code from two Gemini models in isolated testing environment\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Code Theft\nTLP: CLEAR\n\nDelay: Original public disclosure: 29 December 2026; verified during the current pass after the initial disclosure, still relevant for AI development environments.\n\nOverview: Google reported that an intruder obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon through a weakness involving an employee credential in a separate cloud test environment on 24–25 December. Google blocked access and is investigating with law enforcement. It reported no indication of model tampering, insider involvement, access to customer, user or training data, or access to other models; its products and operations continued normally. Alphabet filed an Item 1.05 disclosure on 29 December. Google also described wider attempts at AI model code theft, but did not attribute this incident to a named actor or establish a connection to other attacks.\n\nAffected Technologies: Gemini 4 Hydrogen and Gemini 4 Carbon testing environment\n\nImpacted Sectors: ICT Sector\n\nTimeline:\n24–25 December: unauthorized access to standalone cloud testing environment.\n29 December: Google disclosed copied code and containment; Alphabet filed a material incident report.\nReport recorded: 2026-12-30T19:01:14.282Z\n\nMitigation and Immediate Actions:\nAI development and security teams should review access to isolated testing environments, enforce strong authentication and least privilege, and investigate abnormal code access or exports. If unauthorized access is suspected, contain affected sessions and credentials and preserve audit logs. No customer credential reset or product patch was announced for this incident.\n\nReferences:\nhttps://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nhttps://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+          },
+          "translations": {
+            "ar": {
+              "title": "Google تؤكد سرقة نسخ من شيفرة نموذجين من Gemini في بيئة اختبار مستقلة",
+              "type": "خبر سيبراني – سرقة شيفرة",
+              "product": "Gemini 4 Hydrogen and Gemini 4 Carbon testing environment",
+              "summary": "أعلنت Google أن متسللاً حصل على نسخ من شيفرة إصدارين من Gemini 4 Hydrogen وGemini 4 Carbon عبر ضعف متعلق ببيانات اعتماد موظف في بيئة اختبار سحابية منفصلة يومي 24 و25 ديسمبر. حجبت Google الوصول وتتعاون مع جهات إنفاذ القانون في التحقيق. وأفادت بعدم وجود مؤشرات على التلاعب بالنماذج أو تورط موظف داخلي أو الوصول إلى بيانات العملاء أو المستخدمين أو التدريب أو نماذج أخرى، مع استمرار المنتجات والعمليات بشكل طبيعي. وقدمت Alphabet إفصاحاً وفق البند 1.05 في 29 ديسمبر. كما أشارت Google إلى محاولات أوسع لسرقة شيفرة نماذج الذكاء الاصطناعي، دون إسناد الحادث لجهة محددة أو إثبات صلته بهجمات أخرى.",
+              "recommended_action": "على فرق تطوير الذكاء الاصطناعي والأمن مراجعة الوصول إلى بيئات الاختبار المعزولة، وتطبيق المصادقة القوية وأقل الصلاحيات، والتحقيق في الوصول غير المعتاد إلى الشيفرة أو تصديرها. عند الاشتباه في وصول غير مصرح به، احتوِ الجلسات وبيانات الاعتماد المتأثرة واحفظ سجلات التدقيق. لم يُعلن عن إعادة تعيين بيانات اعتماد العملاء أو تحديث للمنتجات بسبب هذا الحادث.",
+              "relevant_audience": "الجهات — فرق تطوير الذكاء الاصطناعي وأمن السحابة وإدارة الهوية",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح الأصلي: 29 ديسمبر 2026؛ تم التحقق منه خلال الدورة الحالية بعد الإفصاح الأول، وما زالت التوصيات مهمة لبيئات تطوير الذكاء الاصطناعي.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – سرقة شيفرة\n\n*المنتج:* Gemini 4 Hydrogen and Gemini 4 Carbon testing environment\n*الجهة المتأثرة:* Google\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24–25 ديسمبر: وصول غير مصرح به إلى بيئة اختبار سحابية مستقلة.\n29 ديسمبر: أعلنت Google نسخ الشيفرة واحتواء الوصول، وقدمت Alphabet إفصاحاً عن الحادث.\nتوثيق التقرير: 2026-12-30T19:01:14.282Z\n\n🎯 *الفئة المعنية:* الجهات — فرق تطوير الذكاء الاصطناعي وأمن السحابة وإدارة الهوية\n\n📝 *الملخص*\nأعلنت Google أن متسللاً حصل على نسخ من شيفرة إصدارين من Gemini 4 Hydrogen وGemini 4 Carbon عبر ضعف متعلق ببيانات اعتماد موظف في بيئة اختبار سحابية منفصلة يومي 24 و25 ديسمبر. حجبت Google الوصول وتتعاون مع جهات إنفاذ القانون في التحقيق. وأفادت بعدم وجود مؤشرات على التلاعب بالنماذج أو تورط موظف داخلي أو الوصول إلى بيانات العملاء أو المستخدمين أو التدريب أو نماذج أخرى، مع استمرار المنتجات والعمليات بشكل طبيعي. وقدمت Alphabet إفصاحاً وفق البند 1.05 في 29 ديسمبر. كما أشارت Google إلى محاولات أوسع لسرقة شيفرة نماذج الذكاء الاصطناعي، دون إسناد الحادث لجهة محددة أو إثبات صلته بهجمات أخرى.\n\n✅ *الإجراء المطلوب*\nعلى فرق تطوير الذكاء الاصطناعي والأمن مراجعة الوصول إلى بيئات الاختبار المعزولة، وتطبيق المصادقة القوية وأقل الصلاحيات، والتحقيق في الوصول غير المعتاد إلى الشيفرة أو تصديرها. عند الاشتباه في وصول غير مصرح به، احتوِ الجلسات وبيانات الاعتماد المتأثرة واحفظ سجلات التدقيق. لم يُعلن عن إعادة تعيين بيانات اعتماد العملاء أو تحديث للمنتجات بسبب هذا الحادث.\n\n🔗 *المصادر*\nhttps://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nhttps://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html",
+                "website": "العنوان: Google تؤكد سرقة نسخ من شيفرة نموذجين من Gemini في بيئة اختبار مستقلة\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – سرقة شيفرة\nTLP: CLEAR\n\nالتأخير: تاريخ الإفصاح الأصلي: 29 ديسمبر 2026؛ تم التحقق منه خلال الدورة الحالية بعد الإفصاح الأول، وما زالت التوصيات مهمة لبيئات تطوير الذكاء الاصطناعي.\n\nنظرة عامة: أعلنت Google أن متسللاً حصل على نسخ من شيفرة إصدارين من Gemini 4 Hydrogen وGemini 4 Carbon عبر ضعف متعلق ببيانات اعتماد موظف في بيئة اختبار سحابية منفصلة يومي 24 و25 ديسمبر. حجبت Google الوصول وتتعاون مع جهات إنفاذ القانون في التحقيق. وأفادت بعدم وجود مؤشرات على التلاعب بالنماذج أو تورط موظف داخلي أو الوصول إلى بيانات العملاء أو المستخدمين أو التدريب أو نماذج أخرى، مع استمرار المنتجات والعمليات بشكل طبيعي. وقدمت Alphabet إفصاحاً وفق البند 1.05 في 29 ديسمبر. كما أشارت Google إلى محاولات أوسع لسرقة شيفرة نماذج الذكاء الاصطناعي، دون إسناد الحادث لجهة محددة أو إثبات صلته بهجمات أخرى.\n\nالتقنيات المتأثرة: Gemini 4 Hydrogen and Gemini 4 Carbon testing environment\n\nالقطاعات المتأثرة: قطاع تقنية المعلومات والاتصالات\n\nالتسلسل الزمني:\n24–25 ديسمبر: وصول غير مصرح به إلى بيئة اختبار سحابية مستقلة.\n29 ديسمبر: أعلنت Google نسخ الشيفرة واحتواء الوصول، وقدمت Alphabet إفصاحاً عن الحادث.\nتوثيق التقرير: 2026-12-30T19:01:14.282Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى فرق تطوير الذكاء الاصطناعي والأمن مراجعة الوصول إلى بيئات الاختبار المعزولة، وتطبيق المصادقة القوية وأقل الصلاحيات، والتحقيق في الوصول غير المعتاد إلى الشيفرة أو تصديرها. عند الاشتباه في وصول غير مصرح به، احتوِ الجلسات وبيانات الاعتماد المتأثرة واحفظ سجلات التدقيق. لم يُعلن عن إعادة تعيين بيانات اعتماد العملاء أو تحديث للمنتجات بسبب هذا الحادث.\n\nالمراجع:\nhttps://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nhttps://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Original public disclosure: 29 December 2026; verified during the current pass after the initial disclosure, still relevant for AI development environments.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+            ],
+            "checked_at": "2026-12-30T19:01:14.282Z",
+            "reason": "Confirmed compromise of Google's testing environment, but no evidence establishing deliberate sector or geographic targeting."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "ICT Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-vagaro-ai-enabled-credential-data-breach-2026-12-18",
+      "type": "news",
+      "title": "Vagaro confirms breach involving account information and login credentials",
+      "product": "Vagaro online booking platform",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T19:01:14.282Z",
+      "updated_at": "2026-12-30T19:01:14.282Z",
+      "display_identity": {
+        "product": "Vagaro online booking platform",
+        "affected_organizations": [
+          {
+            "name": "Vagaro",
+            "domain": "vagaro.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-vagaro-ai-enabled-credential-data-breach-2026-12-18",
+          "type": "Cyber News – Data Breach",
+          "title": "Vagaro confirms breach involving account information and login credentials",
+          "product": "Vagaro online booking platform",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T19:01:14.282Z",
+          "source_date": "2026-12-18",
+          "sources": [
+            "https://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach",
+            "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Vagaro-Individual-Notice-Template.pdf",
+            "https://www.fox5dc.com/news/online-booking-app-vagaro-says-ai-tools-were-used-breach-exposing-login-credentials"
+          ],
+          "summary": "Vagaro disclosed that on 23 October an unauthorized party used automated tools employing AI to access part of its online booking systems and obtain account information. Its 18 December support notice says business owners, employees and customers were affected; the data varies by account and may include login credentials and basic identity/contact information. Vagaro says payment card and bank details, appointment records and other listed sensitive information were not involved. It contained access, repaired affected systems, required two-factor authentication for new logins and began direct notifications. It reported no evidence of misuse; the total affected is not established in the notice. The incident was reported again on 30 December.",
+          "recommended_action": "Change the Vagaro password using the app or official website, and change any reused or similar passwords on other services. Use two-factor authentication and verify communications independently; do not use password-reset links in unsolicited messages. Businesses should alert affected users through trusted channels and monitor account activity.",
+          "relevant_audience": "Both — Vagaro customers, business owners, staff and account-security teams",
+          "display_identity": {
+            "product": "Vagaro online booking platform",
+            "affected_organizations": [
+              {
+                "name": "Vagaro",
+                "domain": "vagaro.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Vagaro online booking platform"
+          ],
+          "timeline": [
+            "23 October: unauthorized activity detected and contained.",
+            "18 December: support notice updated with credential exposure and actions.",
+            "30 December: new media reporting led to verification of the earlier notice.",
+            "Report recorded: 2026-12-30T19:01:14.282Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal public disclosure: 18 December 2026 support notice; identified late through 30 December reporting and independently verified; password advice remains relevant.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Breach\n\n*Product:* Vagaro online booking platform\n*Affected organization:* Vagaro\n*Severity:* Not rated\n\n📅 *Timeline*\n23 October: unauthorized activity detected and contained.\n18 December: support notice updated with credential exposure and actions.\n30 December: new media reporting led to verification of the earlier notice.\nReport recorded: 2026-12-30T19:01:14.282Z\n\n🎯 *Relevant audience:* Both — Vagaro customers, business owners, staff and account-security teams\n\n📝 *Summary*\nVagaro disclosed that on 23 October an unauthorized party used automated tools employing AI to access part of its online booking systems and obtain account information. Its 18 December support notice says business owners, employees and customers were affected; the data varies by account and may include login credentials and basic identity/contact information. Vagaro says payment card and bank details, appointment records and other listed sensitive information were not involved. It contained access, repaired affected systems, required two-factor authentication for new logins and began direct notifications. It reported no evidence of misuse; the total affected is not established in the notice. The incident was reported again on 30 December.\n\n✅ *Required action*\nChange the Vagaro password using the app or official website, and change any reused or similar passwords on other services. Use two-factor authentication and verify communications independently; do not use password-reset links in unsolicited messages. Businesses should alert affected users through trusted channels and monitor account activity.\n\n🔗 *Sources*\nhttps://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach\nhttps://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Vagaro-Individual-Notice-Template.pdf\nhttps://www.fox5dc.com/news/online-booking-app-vagaro-says-ai-tools-were-used-breach-exposing-login-credentials",
+            "website": "Title: Vagaro confirms breach involving account information and login credentials\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Breach\nTLP: CLEAR\n\nDelay: Original public disclosure: 18 December 2026 support notice; identified late through 30 December reporting and independently verified; password advice remains relevant.\n\nOverview: Vagaro disclosed that on 23 October an unauthorized party used automated tools employing AI to access part of its online booking systems and obtain account information. Its 18 December support notice says business owners, employees and customers were affected; the data varies by account and may include login credentials and basic identity/contact information. Vagaro says payment card and bank details, appointment records and other listed sensitive information were not involved. It contained access, repaired affected systems, required two-factor authentication for new logins and began direct notifications. It reported no evidence of misuse; the total affected is not established in the notice. The incident was reported again on 30 December.\n\nAffected Technologies: Vagaro online booking platform\n\nImpacted Sectors: ICT Sector, Commercial and Tourism Sector\n\nTimeline:\n23 October: unauthorized activity detected and contained.\n18 December: support notice updated with credential exposure and actions.\n30 December: new media reporting led to verification of the earlier notice.\nReport recorded: 2026-12-30T19:01:14.282Z\n\nMitigation and Immediate Actions:\nChange the Vagaro password using the app or official website, and change any reused or similar passwords on other services. Use two-factor authentication and verify communications independently; do not use password-reset links in unsolicited messages. Businesses should alert affected users through trusted channels and monitor account activity.\n\nReferences:\nhttps://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach\nhttps://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Vagaro-Individual-Notice-Template.pdf\nhttps://www.fox5dc.com/news/online-booking-app-vagaro-says-ai-tools-were-used-breach-exposing-login-credentials"
+          },
+          "translations": {
+            "ar": {
+              "title": "Vagaro تؤكد اختراقاً طال معلومات الحسابات وبيانات اعتماد الدخول",
+              "type": "خبر سيبراني – اختراق بيانات",
+              "product": "Vagaro online booking platform",
+              "summary": "أعلنت Vagaro أن طرفاً غير مصرح له استخدم أدوات مؤتمتة تعتمد على الذكاء الاصطناعي في 23 أكتوبر للوصول إلى جزء من أنظمة الحجز الإلكتروني والحصول على معلومات حسابات. وأوضح إعلان الدعم في 18 ديسمبر تأثر أصحاب الأعمال والموظفين والعملاء؛ وتختلف البيانات باختلاف الحساب وقد تشمل بيانات اعتماد الدخول ومعلومات الهوية والتواصل الأساسية. وأفادت الشركة بعدم شمول بيانات البطاقات والحسابات المصرفية وسجلات المواعيد وغيرها من المعلومات الحساسة المذكورة. احتوت الوصول وأصلحت الأنظمة المتأثرة وفرضت المصادقة الثنائية لعمليات الدخول الجديدة وبدأت إخطار المتأثرين مباشرة. لم تجد أدلة على إساءة الاستخدام؛ ولم يحدد الإعلان العدد الإجمالي للمتأثرين. وأعيد تناول الحادث في تقارير 30 ديسمبر.",
+              "recommended_action": "غيّر كلمة مرور Vagaro من التطبيق أو الموقع الرسمي، وغيّر أي كلمات مرور مماثلة أو معاد استخدامها في خدمات أخرى. استخدم المصادقة الثنائية وتحقق من الرسائل عبر قنوات مستقلة، ولا تستخدم روابط إعادة التعيين في الرسائل غير المتوقعة. على الشركات تنبيه المستخدمين المتأثرين عبر قنوات موثوقة ومراقبة نشاط الحسابات.",
+              "relevant_audience": "الأفراد والجهات — عملاء Vagaro وأصحاب الأعمال والموظفون وفرق أمن الحسابات",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإفصاح الأصلي: إعلان الدعم في 18 ديسمبر 2026؛ تم رصده متأخراً عبر تقارير 30 ديسمبر والتحقق منه بصورة مستقلة؛ وتظل توصيات كلمات المرور مهمة.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق بيانات\n\n*المنتج:* Vagaro online booking platform\n*الجهة المتأثرة:* Vagaro\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n23 أكتوبر: رصد النشاط غير المصرح به واحتواؤه.\n18 ديسمبر: تحديث إعلان الدعم بشأن تعرض بيانات الاعتماد والإجراءات.\n30 ديسمبر: أدت تقارير إعلامية إلى التحقق من الإعلان السابق.\nتوثيق التقرير: 2026-12-30T19:01:14.282Z\n\n🎯 *الفئة المعنية:* الأفراد والجهات — عملاء Vagaro وأصحاب الأعمال والموظفون وفرق أمن الحسابات\n\n📝 *الملخص*\nأعلنت Vagaro أن طرفاً غير مصرح له استخدم أدوات مؤتمتة تعتمد على الذكاء الاصطناعي في 23 أكتوبر للوصول إلى جزء من أنظمة الحجز الإلكتروني والحصول على معلومات حسابات. وأوضح إعلان الدعم في 18 ديسمبر تأثر أصحاب الأعمال والموظفين والعملاء؛ وتختلف البيانات باختلاف الحساب وقد تشمل بيانات اعتماد الدخول ومعلومات الهوية والتواصل الأساسية. وأفادت الشركة بعدم شمول بيانات البطاقات والحسابات المصرفية وسجلات المواعيد وغيرها من المعلومات الحساسة المذكورة. احتوت الوصول وأصلحت الأنظمة المتأثرة وفرضت المصادقة الثنائية لعمليات الدخول الجديدة وبدأت إخطار المتأثرين مباشرة. لم تجد أدلة على إساءة الاستخدام؛ ولم يحدد الإعلان العدد الإجمالي للمتأثرين. وأعيد تناول الحادث في تقارير 30 ديسمبر.\n\n✅ *الإجراء المطلوب*\nغيّر كلمة مرور Vagaro من التطبيق أو الموقع الرسمي، وغيّر أي كلمات مرور مماثلة أو معاد استخدامها في خدمات أخرى. استخدم المصادقة الثنائية وتحقق من الرسائل عبر قنوات مستقلة، ولا تستخدم روابط إعادة التعيين في الرسائل غير المتوقعة. على الشركات تنبيه المستخدمين المتأثرين عبر قنوات موثوقة ومراقبة نشاط الحسابات.\n\n🔗 *المصادر*\nhttps://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach\nhttps://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Vagaro-Individual-Notice-Template.pdf\nhttps://www.fox5dc.com/news/online-booking-app-vagaro-says-ai-tools-were-used-breach-exposing-login-credentials",
+                "website": "العنوان: Vagaro تؤكد اختراقاً طال معلومات الحسابات وبيانات اعتماد الدخول\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق بيانات\nTLP: CLEAR\n\nالتأخير: تاريخ الإفصاح الأصلي: إعلان الدعم في 18 ديسمبر 2026؛ تم رصده متأخراً عبر تقارير 30 ديسمبر والتحقق منه بصورة مستقلة؛ وتظل توصيات كلمات المرور مهمة.\n\nنظرة عامة: أعلنت Vagaro أن طرفاً غير مصرح له استخدم أدوات مؤتمتة تعتمد على الذكاء الاصطناعي في 23 أكتوبر للوصول إلى جزء من أنظمة الحجز الإلكتروني والحصول على معلومات حسابات. وأوضح إعلان الدعم في 18 ديسمبر تأثر أصحاب الأعمال والموظفين والعملاء؛ وتختلف البيانات باختلاف الحساب وقد تشمل بيانات اعتماد الدخول ومعلومات الهوية والتواصل الأساسية. وأفادت الشركة بعدم شمول بيانات البطاقات والحسابات المصرفية وسجلات المواعيد وغيرها من المعلومات الحساسة المذكورة. احتوت الوصول وأصلحت الأنظمة المتأثرة وفرضت المصادقة الثنائية لعمليات الدخول الجديدة وبدأت إخطار المتأثرين مباشرة. لم تجد أدلة على إساءة الاستخدام؛ ولم يحدد الإعلان العدد الإجمالي للمتأثرين. وأعيد تناول الحادث في تقارير 30 ديسمبر.\n\nالتقنيات المتأثرة: Vagaro online booking platform\n\nالقطاعات المتأثرة: قطاع تقنية المعلومات والاتصالات والقطاع التجاري والسياحي\n\nالتسلسل الزمني:\n23 أكتوبر: رصد النشاط غير المصرح به واحتواؤه.\n18 ديسمبر: تحديث إعلان الدعم بشأن تعرض بيانات الاعتماد والإجراءات.\n30 ديسمبر: أدت تقارير إعلامية إلى التحقق من الإعلان السابق.\nتوثيق التقرير: 2026-12-30T19:01:14.282Z\n\nإجراءات التخفيف والإجراءات الفورية:\nغيّر كلمة مرور Vagaro من التطبيق أو الموقع الرسمي، وغيّر أي كلمات مرور مماثلة أو معاد استخدامها في خدمات أخرى. استخدم المصادقة الثنائية وتحقق من الرسائل عبر قنوات مستقلة، ولا تستخدم روابط إعادة التعيين في الرسائل غير المتوقعة. على الشركات تنبيه المستخدمين المتأثرين عبر قنوات موثوقة ومراقبة نشاط الحسابات.\n\nالمراجع:\nhttps://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach\nhttps://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Vagaro-Individual-Notice-Template.pdf\nhttps://www.fox5dc.com/news/online-booking-app-vagaro-says-ai-tools-were-used-breach-exposing-login-credentials"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Original public disclosure: 18 December 2026 support notice; identified late through 30 December reporting and independently verified; password advice remains relevant.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach",
+              "https://attorneygeneral.delaware.gov/wp-content/uploads/sites/50/2026/12/Vagaro-Individual-Notice-Template.pdf",
+              "https://www.fox5dc.com/news/online-booking-app-vagaro-says-ai-tools-were-used-breach-exposing-login-credentials"
+            ],
+            "checked_at": "2026-12-30T19:01:14.282Z",
+            "reason": "The provider and customers are affected; no evidence of deliberate national or specific sector targeting."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "ICT Sector",
+            "Commercial and Tourism Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-xchanging-italy-financial-provider-breach-2026-12-30",
+      "type": "news",
+      "title": "Xchanging Italy breach affects financial services data; multiple firms reported affected",
+      "product": "Xchanging Italy document exchange environment",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T19:01:14.282Z",
+      "updated_at": "2026-12-30T19:01:14.282Z",
+      "display_identity": {
+        "product": "Xchanging Italy document exchange environment",
+        "affected_organizations": [
+          {
+            "name": "Saxo SIM",
+            "domain": "home.saxo"
+          },
+          {
+            "name": "Eurizon Capital",
+            "domain": "eurizoncapital.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-xchanging-italy-financial-provider-breach-2026-12-30",
+          "type": "Cyber News – Supplier Data Breach",
+          "title": "Xchanging Italy breach affects financial services data; multiple firms reported affected",
+          "product": "Xchanging Italy document exchange environment",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T19:01:14.282Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://campaigns.home.saxo/it-it/legal/privacy-policy/notices",
+            "https://www.eurizoncapital.com/-/media/Project/Eurizon/EurizonPortals/EurizonPortal/Files/Footer/Allegato-avviso_20261215.pdf",
+            "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+          ],
+          "summary": "Saxo SIM confirmed that supplier Xchanging Italy suffered unauthorized access to its document-exchange environment between 30 September and 2 October, with copying of files containing personal information for some current and former clients. Saxo found no evidence of unauthorized access to its own systems or direct impact on account credentials. Eurizon separately notified clients of an unnamed subcontractor breach in the same period. On 30 December Reuters reported a common supplier incident affecting about 30 financial firms, citing sources, and quoted Italy's privacy regulator confirming the investigation. The exact total and full list are not confirmed by the regulator; Deutsche Bank Italy was reported affected, not independently confirmed. This is distinct from the December CSE incident.",
+          "recommended_action": "Financial institutions should verify their shared supplier dependencies, request incident scope and containment evidence through established channels, and assess exposure of their own client documentation. Customers should verify unexpected communications through official channels and watch for identity fraud; Saxo says it found no direct account-credential compromise.",
+          "relevant_audience": "Both — financial institutions, third-party risk teams and affected customers",
+          "display_identity": {
+            "product": "Xchanging Italy document exchange environment",
+            "affected_organizations": [
+              {
+                "name": "Saxo SIM",
+                "domain": "home.saxo"
+              },
+              {
+                "name": "Eurizon Capital",
+                "domain": "eurizoncapital.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Xchanging Italy document exchange environment"
+          ],
+          "timeline": [
+            "30 September–2 October: supplier document environment intrusion.",
+            "21 December: Saxo notice described affected current and former clients.",
+            "30 December 18:20 UTC: broader scope reported, with regulator investigation attributed by Reuters.",
+            "Report recorded: 2026-12-30T19:01:14.282Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Supplier Data Breach\n\n*Product:* Xchanging Italy document exchange environment\n*Affected organization:* Saxo SIM, Eurizon Capital\n*Severity:* Not rated\n\n📅 *Timeline*\n30 September–2 October: supplier document environment intrusion.\n21 December: Saxo notice described affected current and former clients.\n30 December 18:20 UTC: broader scope reported, with regulator investigation attributed by Reuters.\nReport recorded: 2026-12-30T19:01:14.282Z\n\n🎯 *Relevant audience:* Both — financial institutions, third-party risk teams and affected customers\n\n📝 *Summary*\nSaxo SIM confirmed that supplier Xchanging Italy suffered unauthorized access to its document-exchange environment between 30 September and 2 October, with copying of files containing personal information for some current and former clients. Saxo found no evidence of unauthorized access to its own systems or direct impact on account credentials. Eurizon separately notified clients of an unnamed subcontractor breach in the same period. On 30 December Reuters reported a common supplier incident affecting about 30 financial firms, citing sources, and quoted Italy's privacy regulator confirming the investigation. The exact total and full list are not confirmed by the regulator; Deutsche Bank Italy was reported affected, not independently confirmed. This is distinct from the December CSE incident.\n\n✅ *Required action*\nFinancial institutions should verify their shared supplier dependencies, request incident scope and containment evidence through established channels, and assess exposure of their own client documentation. Customers should verify unexpected communications through official channels and watch for identity fraud; Saxo says it found no direct account-credential compromise.\n\n🔗 *Sources*\nhttps://campaigns.home.saxo/it-it/legal/privacy-policy/notices\nhttps://www.eurizoncapital.com/-/media/Project/Eurizon/EurizonPortals/EurizonPortal/Files/Footer/Allegato-avviso_20261215.pdf\nhttps://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/",
+            "website": "Title: Xchanging Italy breach affects financial services data; multiple firms reported affected\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Supplier Data Breach\nTLP: CLEAR\n\nOverview: Saxo SIM confirmed that supplier Xchanging Italy suffered unauthorized access to its document-exchange environment between 30 September and 2 October, with copying of files containing personal information for some current and former clients. Saxo found no evidence of unauthorized access to its own systems or direct impact on account credentials. Eurizon separately notified clients of an unnamed subcontractor breach in the same period. On 30 December Reuters reported a common supplier incident affecting about 30 financial firms, citing sources, and quoted Italy's privacy regulator confirming the investigation. The exact total and full list are not confirmed by the regulator; Deutsche Bank Italy was reported affected, not independently confirmed. This is distinct from the December CSE incident.\n\nAffected Technologies: Xchanging Italy document exchange environment\n\nImpacted Sectors: Financial Sector, ICT Sector\n\nTimeline:\n30 September–2 October: supplier document environment intrusion.\n21 December: Saxo notice described affected current and former clients.\n30 December 18:20 UTC: broader scope reported, with regulator investigation attributed by Reuters.\nReport recorded: 2026-12-30T19:01:14.282Z\n\nMitigation and Immediate Actions:\nFinancial institutions should verify their shared supplier dependencies, request incident scope and containment evidence through established channels, and assess exposure of their own client documentation. Customers should verify unexpected communications through official channels and watch for identity fraud; Saxo says it found no direct account-credential compromise.\n\nReferences:\nhttps://campaigns.home.saxo/it-it/legal/privacy-policy/notices\nhttps://www.eurizoncapital.com/-/media/Project/Eurizon/EurizonPortals/EurizonPortal/Files/Footer/Allegato-avviso_20261215.pdf\nhttps://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+          },
+          "translations": {
+            "ar": {
+              "title": "اختراق Xchanging Italy يطال بيانات مالية وتقارير عن تأثر عدة مؤسسات",
+              "type": "خبر سيبراني – اختراق بيانات لدى مورد",
+              "product": "Xchanging Italy document exchange environment",
+              "summary": "أكدت Saxo SIM أن موردها Xchanging Italy تعرض لوصول غير مصرح به إلى بيئة تبادل المستندات بين 30 سبتمبر و2 أكتوبر، مع نسخ ملفات تحتوي على معلومات شخصية لبعض العملاء الحاليين والسابقين. لم تجد Saxo أدلة على وصول غير مصرح به إلى أنظمتها أو تأثير مباشر على بيانات اعتماد الحسابات. وأخطرت Eurizon عملاءها بشكل منفصل باختراق متعاقد فرعي لم تسمّه في الفترة ذاتها. وفي 30 ديسمبر أفادت Reuters، نقلاً عن مصادر، بحادث لدى مورد مشترك أثر على نحو 30 مؤسسة مالية، ونقلت تأكيد جهة حماية البيانات الإيطالية للتحقيق. لم تؤكد الجهة العدد الإجمالي أو القائمة الكاملة؛ وأُبلغ عن تأثر Deutsche Bank في إيطاليا دون تأكيد مستقل. وهذا حادث مختلف عن حادث CSE في ديسمبر.",
+              "recommended_action": "على المؤسسات المالية مراجعة الاعتماد على الموردين المشتركين، وطلب أدلة نطاق الحادث واحتوائه عبر القنوات المعتمدة، وتقييم تعرض وثائق عملائها. على العملاء التحقق من الرسائل غير المتوقعة عبر القنوات الرسمية والحذر من احتيال الهوية؛ وأفادت Saxo بعدم العثور على اختراق مباشر لبيانات اعتماد الحسابات.",
+              "relevant_audience": "الأفراد والجهات — المؤسسات المالية وفرق مخاطر الأطراف الثالثة والعملاء المتأثرون",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – اختراق بيانات لدى مورد\n\n*المنتج:* Xchanging Italy document exchange environment\n*الجهة المتأثرة:* Saxo SIM، Eurizon Capital\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n30 سبتمبر–2 أكتوبر: اختراق بيئة مستندات المورد.\n21 ديسمبر: أوضح إعلان Saxo تأثر عملاء حاليين وسابقين.\n30 ديسمبر 18:20 UTC: أُبلغ عن نطاق أوسع، ونقلت Reuters تأكيد التحقيق التنظيمي.\nتوثيق التقرير: 2026-12-30T19:01:14.282Z\n\n🎯 *الفئة المعنية:* الأفراد والجهات — المؤسسات المالية وفرق مخاطر الأطراف الثالثة والعملاء المتأثرون\n\n📝 *الملخص*\nأكدت Saxo SIM أن موردها Xchanging Italy تعرض لوصول غير مصرح به إلى بيئة تبادل المستندات بين 30 سبتمبر و2 أكتوبر، مع نسخ ملفات تحتوي على معلومات شخصية لبعض العملاء الحاليين والسابقين. لم تجد Saxo أدلة على وصول غير مصرح به إلى أنظمتها أو تأثير مباشر على بيانات اعتماد الحسابات. وأخطرت Eurizon عملاءها بشكل منفصل باختراق متعاقد فرعي لم تسمّه في الفترة ذاتها. وفي 30 ديسمبر أفادت Reuters، نقلاً عن مصادر، بحادث لدى مورد مشترك أثر على نحو 30 مؤسسة مالية، ونقلت تأكيد جهة حماية البيانات الإيطالية للتحقيق. لم تؤكد الجهة العدد الإجمالي أو القائمة الكاملة؛ وأُبلغ عن تأثر Deutsche Bank في إيطاليا دون تأكيد مستقل. وهذا حادث مختلف عن حادث CSE في ديسمبر.\n\n✅ *الإجراء المطلوب*\nعلى المؤسسات المالية مراجعة الاعتماد على الموردين المشتركين، وطلب أدلة نطاق الحادث واحتوائه عبر القنوات المعتمدة، وتقييم تعرض وثائق عملائها. على العملاء التحقق من الرسائل غير المتوقعة عبر القنوات الرسمية والحذر من احتيال الهوية؛ وأفادت Saxo بعدم العثور على اختراق مباشر لبيانات اعتماد الحسابات.\n\n🔗 *المصادر*\nhttps://campaigns.home.saxo/it-it/legal/privacy-policy/notices\nhttps://www.eurizoncapital.com/-/media/Project/Eurizon/EurizonPortals/EurizonPortal/Files/Footer/Allegato-avviso_20261215.pdf\nhttps://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/",
+                "website": "العنوان: اختراق Xchanging Italy يطال بيانات مالية وتقارير عن تأثر عدة مؤسسات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – اختراق بيانات لدى مورد\nTLP: CLEAR\n\nنظرة عامة: أكدت Saxo SIM أن موردها Xchanging Italy تعرض لوصول غير مصرح به إلى بيئة تبادل المستندات بين 30 سبتمبر و2 أكتوبر، مع نسخ ملفات تحتوي على معلومات شخصية لبعض العملاء الحاليين والسابقين. لم تجد Saxo أدلة على وصول غير مصرح به إلى أنظمتها أو تأثير مباشر على بيانات اعتماد الحسابات. وأخطرت Eurizon عملاءها بشكل منفصل باختراق متعاقد فرعي لم تسمّه في الفترة ذاتها. وفي 30 ديسمبر أفادت Reuters، نقلاً عن مصادر، بحادث لدى مورد مشترك أثر على نحو 30 مؤسسة مالية، ونقلت تأكيد جهة حماية البيانات الإيطالية للتحقيق. لم تؤكد الجهة العدد الإجمالي أو القائمة الكاملة؛ وأُبلغ عن تأثر Deutsche Bank في إيطاليا دون تأكيد مستقل. وهذا حادث مختلف عن حادث CSE في ديسمبر.\n\nالتقنيات المتأثرة: Xchanging Italy document exchange environment\n\nالقطاعات المتأثرة: القطاع المالي وقطاع تقنية المعلومات والاتصالات\n\nالتسلسل الزمني:\n30 سبتمبر–2 أكتوبر: اختراق بيئة مستندات المورد.\n21 ديسمبر: أوضح إعلان Saxo تأثر عملاء حاليين وسابقين.\n30 ديسمبر 18:20 UTC: أُبلغ عن نطاق أوسع، ونقلت Reuters تأكيد التحقيق التنظيمي.\nتوثيق التقرير: 2026-12-30T19:01:14.282Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المؤسسات المالية مراجعة الاعتماد على الموردين المشتركين، وطلب أدلة نطاق الحادث واحتوائه عبر القنوات المعتمدة، وتقييم تعرض وثائق عملائها. على العملاء التحقق من الرسائل غير المتوقعة عبر القنوات الرسمية والحذر من احتيال الهوية؛ وأفادت Saxo بعدم العثور على اختراق مباشر لبيانات اعتماد الحسابات.\n\nالمراجع:\nhttps://campaigns.home.saxo/it-it/legal/privacy-policy/notices\nhttps://www.eurizoncapital.com/-/media/Project/Eurizon/EurizonPortals/EurizonPortal/Files/Footer/Allegato-avviso_20261215.pdf\nhttps://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://campaigns.home.saxo/it-it/legal/privacy-policy/notices",
+              "https://www.eurizoncapital.com/-/media/Project/Eurizon/EurizonPortals/EurizonPortal/Files/Footer/Allegato-avviso_20261215.pdf",
+              "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+            ],
+            "checked_at": "2026-12-30T19:01:14.282Z",
+            "reason": "Financial-sector supplier and data impact confirmed; an intentional campaign against all reported firms or Bahrain is not established."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector",
+            "ICT Sector"
+          ]
+        }
+      ]
     }
   ],
   "enrichment": {
@@ -154589,7 +154871,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T16:57:08.775Z"
+    "last_verified_event_at": "2026-12-30T19:01:14.282Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
