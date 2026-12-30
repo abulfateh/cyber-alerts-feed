@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 2309,
+    "records": 2310,
     "vulnerability": 578,
-    "news": 1731,
-    "updates": 2341
+    "news": 1732,
+    "updates": 2343
   },
   "items": [
     {
@@ -904,12 +904,12 @@
     {
       "id": "news-live-maybank-singapore-web-banking-incident-2026-12-27",
       "type": "news",
-      "title": "Maybank Singapore confirms web banking cyber incident and S$227,000 in unauthorized transfers",
+      "title": "Singapore authorities report Maybank authentication weaknesses fixed and customers reimbursed",
       "product": "Maybank2u SG web banking",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-30T10:56:39.938Z",
-      "updated_at": "2026-12-30T10:56:39.938Z",
+      "updated_at": "2026-12-30T16:57:08.775Z",
       "display_identity": {
         "product": "Maybank2u SG web banking",
         "affected_organizations": [
@@ -981,6 +981,77 @@
             ],
             "checked_at": "2026-12-30T11:56:46.279Z",
             "reason": "Entity is affected; no evidence of deliberate sector targeting or Bahrain-specific impact."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector"
+          ]
+        },
+        {
+          "id": "evt-live-maybank-singapore-authentication-cause-2026-12-30",
+          "type": "Cyber News – Financial Cyberattack Update",
+          "title": "Singapore authorities report Maybank authentication weaknesses fixed and customers reimbursed",
+          "product": "Maybank2u SG web banking",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T16:57:08.775Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+            "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+            "https://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa",
+            "https://www.bernama.com/en/region/news.php?id=2653429"
+          ],
+          "summary": "Singapore's MAS and CSA jointly attributed Maybank Singapore's December incident to two weaknesses in its consumer internet-banking authentication, according to the authorities' statement quoted by CNA and The Straits Times on 30 December. One weakness allowed initiation of unauthorized transactions and a separate weakness bypassed transaction second-factor verification. The authorities said the flaws were addressed, affected customers have been reimbursed, and the bank requires affected customers to reset digital banking credentials at a branch; further system testing precedes restoration of web banking. Checks by other key Singapore banks have not identified similar weaknesses in their applications. The 27 December bank notice previously reported about 1,160 affected customers and S$227,000 in unauthorized transfers affecting 138 customers. This is a material cause, recovery and customer reimbursement update, not a new incident. The regulator statement is attributed through established media; a separate directly accessible regulator copy was not recovered. No specific AI-tool attribution is established.",
+          "recommended_action": "Financial institutions should verify independent transaction authorization and enforce second-factor checks end to end. Affected customers should use official branch and support channels for credential resets, reject unsolicited refund or service-restoration messages, and verify account activity.",
+          "relevant_audience": "Bank customers, financial-sector security and fraud teams",
+          "display_identity": {
+            "product": "Maybank2u SG web banking",
+            "affected_organizations": [
+              {
+                "name": "Maybank Singapore",
+                "domain": "maybank2u.com.sg"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Maybank2u SG web banking"
+          ],
+          "timeline": [
+            "24 December: unusual activity detected.",
+            "27 December: bank confirmed incident and financial scope.",
+            "30 December: regulator statement reported authentication flaws, completed reimbursement and credential resets; web service restoration requires testing."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Financial Cyberattack Update\n\n*Product:* Maybank2u SG web banking\n*Affected organization:* Maybank Singapore\n*Severity:* Not rated\n\n📅 *Timeline*\n24 December: unusual activity detected.\n27 December: bank confirmed incident and financial scope.\n30 December: regulator statement reported authentication flaws, completed reimbursement and credential resets; web service restoration requires testing.\n\n🎯 *Relevant audience:* Bank customers, financial-sector security and fraud teams\n\n📝 *Summary*\nSingapore's MAS and CSA jointly attributed Maybank Singapore's December incident to two weaknesses in its consumer internet-banking authentication, according to the authorities' statement quoted by CNA and The Straits Times on 30 December. One weakness allowed initiation of unauthorized transactions and a separate weakness bypassed transaction second-factor verification. The authorities said the flaws were addressed, affected customers have been reimbursed, and the bank requires affected customers to reset digital banking credentials at a branch; further system testing precedes restoration of web banking. Checks by other key Singapore banks have not identified similar weaknesses in their applications. The 27 December bank notice previously reported about 1,160 affected customers and S$227,000 in unauthorized transfers affecting 138 customers. This is a material cause, recovery and customer reimbursement update, not a new incident. The regulator statement is attributed through established media; a separate directly accessible regulator copy was not recovered. No specific AI-tool attribution is established.\n\n✅ *Required action*\nFinancial institutions should verify independent transaction authorization and enforce second-factor checks end to end. Affected customers should use official branch and support channels for credential resets, reject unsolicited refund or service-restoration messages, and verify account activity.\n\n🔗 *Sources*\nhttps://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page\nhttps://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336\nhttps://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa\nhttps://www.bernama.com/en/region/news.php?id=2653429",
+            "website": "Title: Singapore authorities report Maybank authentication weaknesses fixed and customers reimbursed\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Financial Cyberattack Update\nTLP: CLEAR\n\nOverview: Singapore's MAS and CSA jointly attributed Maybank Singapore's December incident to two weaknesses in its consumer internet-banking authentication, according to the authorities' statement quoted by CNA and The Straits Times on 30 December. One weakness allowed initiation of unauthorized transactions and a separate weakness bypassed transaction second-factor verification. The authorities said the flaws were addressed, affected customers have been reimbursed, and the bank requires affected customers to reset digital banking credentials at a branch; further system testing precedes restoration of web banking. Checks by other key Singapore banks have not identified similar weaknesses in their applications. The 27 December bank notice previously reported about 1,160 affected customers and S$227,000 in unauthorized transfers affecting 138 customers. This is a material cause, recovery and customer reimbursement update, not a new incident. The regulator statement is attributed through established media; a separate directly accessible regulator copy was not recovered. No specific AI-tool attribution is established.\n\nAffected Technologies: Maybank2u SG web banking\n\nImpacted Sectors: Financial Sector\n\nTimeline:\n24 December: unusual activity detected.\n27 December: bank confirmed incident and financial scope.\n30 December: regulator statement reported authentication flaws, completed reimbursement and credential resets; web service restoration requires testing.\n\nMitigation and Immediate Actions:\nFinancial institutions should verify independent transaction authorization and enforce second-factor checks end to end. Affected customers should use official branch and support channels for credential resets, reject unsolicited refund or service-restoration messages, and verify account activity.\n\nReferences:\nhttps://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page\nhttps://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336\nhttps://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa\nhttps://www.bernama.com/en/region/news.php?id=2653429"
+          },
+          "translations": {
+            "ar": {
+              "title": "سلطات سنغافورة تفيد بمعالجة أوجه ضعف المصادقة وتعويض عملاء Maybank",
+              "type": "خبر سيبراني – تحديث هجوم سيبراني",
+              "product": "Maybank2u SG web banking",
+              "summary": "نقلت CNA وThe Straits Times في 30 ديسمبر بياناً مشتركاً لسلطة النقد ووكالة الأمن السيبراني في سنغافورة ينسب حادث Maybank Singapore في ديسمبر إلى ضعفين في مصادقة الخدمات المصرفية للأفراد عبر الإنترنت. أتاح أحدهما بدء معاملات غير مصرح بها، وأتاح الآخر تجاوز التحقق بالعامل الثاني للمعاملات. وأفادت الجهتان بمعالجة أوجه الضعف وتعويض العملاء المتأثرين، واشتراط مراجعة الفرع لإعادة ضبط بيانات الاعتماد المصرفية الرقمية للعملاء المتأثرين؛ وتسبق استعادة الخدمات عبر الويب اختبارات إضافية للأنظمة. ولم تُظهر فحوص بنوك رئيسية أخرى في سنغافورة نقاط ضعف مماثلة في تطبيقاتها. وكان بيان البنك في 27 ديسمبر قد أفاد بتأثر نحو 1,160 عميلاً وتحويلات غير مصرح بها بقيمة 227 ألف دولار سنغافوري تخص 138 عميلاً. هذا تحديث جوهري بشأن السبب والتعافي والتعويض، وليس حادثاً جديداً. نُسب البيان إلى الجهتين عبر التغطية الموثوقة؛ ولم تتوفر نسخة مستقلة مباشرة من الجهة الرقابية. لم يثبت ارتباط الحادث بأداة ذكاء اصطناعي محددة.",
+              "recommended_action": "على المؤسسات المالية التحقق من اعتماد المعاملات بشكل مستقل وفرض التحقق بالعامل الثاني من البداية إلى النهاية. على العملاء المتأثرين استخدام الفروع وقنوات الدعم الرسمية لإعادة ضبط بيانات الاعتماد، ورفض الرسائل غير المتوقعة بشأن التعويض أو استعادة الخدمة، ومراجعة نشاط الحساب.",
+              "relevant_audience": "عملاء البنوك وفرق الأمن ومكافحة الاحتيال في القطاع المالي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث هجوم سيبراني\n\n*المنتج:* Maybank2u SG web banking\n*الجهة المتأثرة:* Maybank Singapore\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24 ديسمبر: رصد نشاط غير معتاد.\n27 ديسمبر: أكد البنك الحادث ونطاقه المالي.\n30 ديسمبر: أفاد البيان الرقابي بأوجه ضعف المصادقة وإتمام التعويض وإعادة ضبط بيانات الاعتماد؛ وتستلزم استعادة الخدمة اختبارات.\n\n🎯 *الفئة المعنية:* عملاء البنوك وفرق الأمن ومكافحة الاحتيال في القطاع المالي\n\n📝 *الملخص*\nنقلت CNA وThe Straits Times في 30 ديسمبر بياناً مشتركاً لسلطة النقد ووكالة الأمن السيبراني في سنغافورة ينسب حادث Maybank Singapore في ديسمبر إلى ضعفين في مصادقة الخدمات المصرفية للأفراد عبر الإنترنت. أتاح أحدهما بدء معاملات غير مصرح بها، وأتاح الآخر تجاوز التحقق بالعامل الثاني للمعاملات. وأفادت الجهتان بمعالجة أوجه الضعف وتعويض العملاء المتأثرين، واشتراط مراجعة الفرع لإعادة ضبط بيانات الاعتماد المصرفية الرقمية للعملاء المتأثرين؛ وتسبق استعادة الخدمات عبر الويب اختبارات إضافية للأنظمة. ولم تُظهر فحوص بنوك رئيسية أخرى في سنغافورة نقاط ضعف مماثلة في تطبيقاتها. وكان بيان البنك في 27 ديسمبر قد أفاد بتأثر نحو 1,160 عميلاً وتحويلات غير مصرح بها بقيمة 227 ألف دولار سنغافوري تخص 138 عميلاً. هذا تحديث جوهري بشأن السبب والتعافي والتعويض، وليس حادثاً جديداً. نُسب البيان إلى الجهتين عبر التغطية الموثوقة؛ ولم تتوفر نسخة مستقلة مباشرة من الجهة الرقابية. لم يثبت ارتباط الحادث بأداة ذكاء اصطناعي محددة.\n\n✅ *الإجراء المطلوب*\nعلى المؤسسات المالية التحقق من اعتماد المعاملات بشكل مستقل وفرض التحقق بالعامل الثاني من البداية إلى النهاية. على العملاء المتأثرين استخدام الفروع وقنوات الدعم الرسمية لإعادة ضبط بيانات الاعتماد، ورفض الرسائل غير المتوقعة بشأن التعويض أو استعادة الخدمة، ومراجعة نشاط الحساب.\n\n🔗 *المصادر*\nhttps://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page\nhttps://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336\nhttps://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa\nhttps://www.bernama.com/en/region/news.php?id=2653429",
+                "website": "العنوان: سلطات سنغافورة تفيد بمعالجة أوجه ضعف المصادقة وتعويض عملاء Maybank\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث هجوم سيبراني\nTLP: CLEAR\n\nنظرة عامة: نقلت CNA وThe Straits Times في 30 ديسمبر بياناً مشتركاً لسلطة النقد ووكالة الأمن السيبراني في سنغافورة ينسب حادث Maybank Singapore في ديسمبر إلى ضعفين في مصادقة الخدمات المصرفية للأفراد عبر الإنترنت. أتاح أحدهما بدء معاملات غير مصرح بها، وأتاح الآخر تجاوز التحقق بالعامل الثاني للمعاملات. وأفادت الجهتان بمعالجة أوجه الضعف وتعويض العملاء المتأثرين، واشتراط مراجعة الفرع لإعادة ضبط بيانات الاعتماد المصرفية الرقمية للعملاء المتأثرين؛ وتسبق استعادة الخدمات عبر الويب اختبارات إضافية للأنظمة. ولم تُظهر فحوص بنوك رئيسية أخرى في سنغافورة نقاط ضعف مماثلة في تطبيقاتها. وكان بيان البنك في 27 ديسمبر قد أفاد بتأثر نحو 1,160 عميلاً وتحويلات غير مصرح بها بقيمة 227 ألف دولار سنغافوري تخص 138 عميلاً. هذا تحديث جوهري بشأن السبب والتعافي والتعويض، وليس حادثاً جديداً. نُسب البيان إلى الجهتين عبر التغطية الموثوقة؛ ولم تتوفر نسخة مستقلة مباشرة من الجهة الرقابية. لم يثبت ارتباط الحادث بأداة ذكاء اصطناعي محددة.\n\nالتقنيات المتأثرة: Maybank2u SG web banking\n\nالقطاعات المتأثرة: القطاع المالي\n\nالتسلسل الزمني:\n24 ديسمبر: رصد نشاط غير معتاد.\n27 ديسمبر: أكد البنك الحادث ونطاقه المالي.\n30 ديسمبر: أفاد البيان الرقابي بأوجه ضعف المصادقة وإتمام التعويض وإعادة ضبط بيانات الاعتماد؛ وتستلزم استعادة الخدمة اختبارات.\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المؤسسات المالية التحقق من اعتماد المعاملات بشكل مستقل وفرض التحقق بالعامل الثاني من البداية إلى النهاية. على العملاء المتأثرين استخدام الفروع وقنوات الدعم الرسمية لإعادة ضبط بيانات الاعتماد، ورفض الرسائل غير المتوقعة بشأن التعويض أو استعادة الخدمة، ومراجعة نشاط الحساب.\n\nالمراجع:\nhttps://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page\nhttps://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336\nhttps://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa\nhttps://www.bernama.com/en/region/news.php?id=2653429"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+              "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+              "https://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa",
+              "https://www.bernama.com/en/region/news.php?id=2653429"
+            ],
+            "checked_at": "2026-12-30T17:58:20.044Z",
+            "reason": "Affected financial institution; no verified wider targeting or Bahrain-specific impact."
           },
           "website_severity": "Pending assessment",
           "impacted_sectors": [
@@ -154416,6 +154487,96 @@
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
       "social_trend_checked_at": null
+    },
+    {
+      "id": "news-live-hanseatic-bank-cyber-incident-2026-12-30",
+      "type": "news",
+      "title": "Hanseatic Bank confirms data impact and warns about impersonation during incident recovery",
+      "product": "Hanseatic Bank digital banking",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T16:57:08.775Z",
+      "updated_at": "2026-12-30T16:57:08.775Z",
+      "display_identity": {
+        "product": "Hanseatic Bank digital banking",
+        "affected_organizations": [
+          {
+            "name": "Hanseatic Bank",
+            "domain": "hanseaticbank.de"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-hanseatic-bank-cyber-incident-2026-12-30",
+          "type": "Cyber News – Cyberattack",
+          "title": "Hanseatic Bank confirms data impact and warns about impersonation during incident recovery",
+          "product": "Hanseatic Bank digital banking",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T16:57:08.775Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://www.hanseaticbank.de/informationen",
+            "https://www.hanseaticbank.de/hilfe-services/phishing",
+            "https://www.reuters.com/legal/government/wrapup-banks-tighten-cyber-defences-amid-wave-year-end-attacks-2026-12-30/"
+          ],
+          "summary": "Hanseatic Bank's official customer incident page confirms an IT security incident associated with a third-party provider, affecting personal data of a limited number of customers. The bank disabled its digital services and separately blocked affected online-banking accounts for enhanced monitoring. It reports no known customer financial loss as of the notice. The updated customer guidance also explicitly warns of an ongoing fraudulent account-update email impersonating the bank and says customers must wait for individual instructions before re-downloading the app. The bank does not identify the supplier, affected count or precise data fields in its public notice. No evidence establishes a wider campaign involving this bank or a causal connection between the fraudulent email and the data incident.",
+          "recommended_action": "Use the bank's official website and established support channels. Disregard messages requesting an account update or credentials. Affected customers should wait for the bank's individualized restoration guidance and install the app only from the official store. Financial institutions should review third-party access controls and secure business continuity.",
+          "relevant_audience": "Bank customers, financial-sector security and third-party risk teams",
+          "display_identity": {
+            "product": "Hanseatic Bank digital banking",
+            "affected_organizations": [
+              {
+                "name": "Hanseatic Bank",
+                "domain": "hanseaticbank.de"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Hanseatic Bank digital banking"
+          ],
+          "timeline": [
+            "Previous week: third-party-linked anomaly identified; digital services disabled.",
+            "29–30 December: issuer confirmed the incident and provided customer security guidance.",
+            "30 December: official page rechecked, including warning of impersonation emails."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cyberattack\n\n*Product:* Hanseatic Bank digital banking\n*Affected organization:* Hanseatic Bank\n*Severity:* Not rated\n\n📅 *Timeline*\nPrevious week: third-party-linked anomaly identified; digital services disabled.\n29–30 December: issuer confirmed the incident and provided customer security guidance.\n30 December: official page rechecked, including warning of impersonation emails.\n\n🎯 *Relevant audience:* Bank customers, financial-sector security and third-party risk teams\n\n📝 *Summary*\nHanseatic Bank's official customer incident page confirms an IT security incident associated with a third-party provider, affecting personal data of a limited number of customers. The bank disabled its digital services and separately blocked affected online-banking accounts for enhanced monitoring. It reports no known customer financial loss as of the notice. The updated customer guidance also explicitly warns of an ongoing fraudulent account-update email impersonating the bank and says customers must wait for individual instructions before re-downloading the app. The bank does not identify the supplier, affected count or precise data fields in its public notice. No evidence establishes a wider campaign involving this bank or a causal connection between the fraudulent email and the data incident.\n\n✅ *Required action*\nUse the bank's official website and established support channels. Disregard messages requesting an account update or credentials. Affected customers should wait for the bank's individualized restoration guidance and install the app only from the official store. Financial institutions should review third-party access controls and secure business continuity.\n\n🔗 *Sources*\nhttps://www.hanseaticbank.de/informationen\nhttps://www.hanseaticbank.de/hilfe-services/phishing\nhttps://www.reuters.com/legal/government/wrapup-banks-tighten-cyber-defences-amid-wave-year-end-attacks-2026-12-30/",
+            "website": "Title: Hanseatic Bank confirms data impact and warns about impersonation during incident recovery\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyberattack\nTLP: CLEAR\n\nOverview: Hanseatic Bank's official customer incident page confirms an IT security incident associated with a third-party provider, affecting personal data of a limited number of customers. The bank disabled its digital services and separately blocked affected online-banking accounts for enhanced monitoring. It reports no known customer financial loss as of the notice. The updated customer guidance also explicitly warns of an ongoing fraudulent account-update email impersonating the bank and says customers must wait for individual instructions before re-downloading the app. The bank does not identify the supplier, affected count or precise data fields in its public notice. No evidence establishes a wider campaign involving this bank or a causal connection between the fraudulent email and the data incident.\n\nAffected Technologies: Hanseatic Bank digital banking\n\nImpacted Sectors: Financial Sector\n\nTimeline:\nPrevious week: third-party-linked anomaly identified; digital services disabled.\n29–30 December: issuer confirmed the incident and provided customer security guidance.\n30 December: official page rechecked, including warning of impersonation emails.\n\nMitigation and Immediate Actions:\nUse the bank's official website and established support channels. Disregard messages requesting an account update or credentials. Affected customers should wait for the bank's individualized restoration guidance and install the app only from the official store. Financial institutions should review third-party access controls and secure business continuity.\n\nReferences:\nhttps://www.hanseaticbank.de/informationen\nhttps://www.hanseaticbank.de/hilfe-services/phishing\nhttps://www.reuters.com/legal/government/wrapup-banks-tighten-cyber-defences-amid-wave-year-end-attacks-2026-12-30/"
+          },
+          "translations": {
+            "ar": {
+              "title": "بنك Hanseatic يؤكد تأثر بيانات ويحذر من انتحال هويته خلال التعافي من الحادث",
+              "type": "خبر سيبراني – هجوم سيبراني",
+              "product": "Hanseatic Bank digital banking",
+              "summary": "تؤكد صفحة البنك الرسمية وقوع حادث أمني مرتبط بمزود خدمة خارجي، طال بيانات شخصية لعدد محدود من العملاء. أوقف البنك خدماته الرقمية وقيّد حسابات الخدمات المصرفية عبر الإنترنت للعملاء المتأثرين لتعزيز مراقبتها. لم يثبت لدى البنك وقوع خسائر مالية للعملاء وفق البيان. وتحذر إرشادات العملاء أيضاً صراحةً من رسالة احتيالية تنتحل هوية البنك وتطلب تحديث الحساب، وتطلب من العملاء انتظار تعليماتهم الفردية قبل إعادة تنزيل التطبيق. لم يحدد البنك المزود أو عدد المتأثرين أو أنواع البيانات بدقة في البيان العام. ولم يثبت ارتباط الحادث بحملة أوسع أو وجود صلة سببية بين الرسالة الاحتيالية وحادث البيانات.",
+              "recommended_action": "استخدم موقع البنك وقنوات الدعم الرسمية وتجاهل الرسائل التي تطلب تحديث الحساب أو بيانات الاعتماد. على العملاء المتأثرين انتظار تعليمات البنك الخاصة باستعادة الخدمة وتثبيت التطبيق من المتجر الرسمي فقط. وعلى المؤسسات المالية مراجعة ضوابط وصول الأطراف الثالثة واستمرارية الأعمال الآمنة.",
+              "relevant_audience": "عملاء البنك وفرق الأمن السيبراني وإدارة مخاطر الأطراف الثالثة في القطاع المالي",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – هجوم سيبراني\n\n*المنتج:* Hanseatic Bank digital banking\n*الجهة المتأثرة:* Hanseatic Bank\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\nالأسبوع السابق: رصد نشاط غير معتاد مرتبط بطرف ثالث وإيقاف الخدمات الرقمية.\n29–30 ديسمبر: أكد البنك الحادث وأصدر إرشادات أمنية للعملاء.\n30 ديسمبر: تمت إعادة مراجعة الصفحة الرسمية، بما فيها التحذير من رسائل انتحال الهوية.\n\n🎯 *الفئة المعنية:* عملاء البنك وفرق الأمن السيبراني وإدارة مخاطر الأطراف الثالثة في القطاع المالي\n\n📝 *الملخص*\nتؤكد صفحة البنك الرسمية وقوع حادث أمني مرتبط بمزود خدمة خارجي، طال بيانات شخصية لعدد محدود من العملاء. أوقف البنك خدماته الرقمية وقيّد حسابات الخدمات المصرفية عبر الإنترنت للعملاء المتأثرين لتعزيز مراقبتها. لم يثبت لدى البنك وقوع خسائر مالية للعملاء وفق البيان. وتحذر إرشادات العملاء أيضاً صراحةً من رسالة احتيالية تنتحل هوية البنك وتطلب تحديث الحساب، وتطلب من العملاء انتظار تعليماتهم الفردية قبل إعادة تنزيل التطبيق. لم يحدد البنك المزود أو عدد المتأثرين أو أنواع البيانات بدقة في البيان العام. ولم يثبت ارتباط الحادث بحملة أوسع أو وجود صلة سببية بين الرسالة الاحتيالية وحادث البيانات.\n\n✅ *الإجراء المطلوب*\nاستخدم موقع البنك وقنوات الدعم الرسمية وتجاهل الرسائل التي تطلب تحديث الحساب أو بيانات الاعتماد. على العملاء المتأثرين انتظار تعليمات البنك الخاصة باستعادة الخدمة وتثبيت التطبيق من المتجر الرسمي فقط. وعلى المؤسسات المالية مراجعة ضوابط وصول الأطراف الثالثة واستمرارية الأعمال الآمنة.\n\n🔗 *المصادر*\nhttps://www.hanseaticbank.de/informationen\nhttps://www.hanseaticbank.de/hilfe-services/phishing\nhttps://www.reuters.com/legal/government/wrapup-banks-tighten-cyber-defences-amid-wave-year-end-attacks-2026-12-30/",
+                "website": "العنوان: بنك Hanseatic يؤكد تأثر بيانات ويحذر من انتحال هويته خلال التعافي من الحادث\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – هجوم سيبراني\nTLP: CLEAR\n\nنظرة عامة: تؤكد صفحة البنك الرسمية وقوع حادث أمني مرتبط بمزود خدمة خارجي، طال بيانات شخصية لعدد محدود من العملاء. أوقف البنك خدماته الرقمية وقيّد حسابات الخدمات المصرفية عبر الإنترنت للعملاء المتأثرين لتعزيز مراقبتها. لم يثبت لدى البنك وقوع خسائر مالية للعملاء وفق البيان. وتحذر إرشادات العملاء أيضاً صراحةً من رسالة احتيالية تنتحل هوية البنك وتطلب تحديث الحساب، وتطلب من العملاء انتظار تعليماتهم الفردية قبل إعادة تنزيل التطبيق. لم يحدد البنك المزود أو عدد المتأثرين أو أنواع البيانات بدقة في البيان العام. ولم يثبت ارتباط الحادث بحملة أوسع أو وجود صلة سببية بين الرسالة الاحتيالية وحادث البيانات.\n\nالتقنيات المتأثرة: Hanseatic Bank digital banking\n\nالقطاعات المتأثرة: القطاع المالي\n\nالتسلسل الزمني:\nالأسبوع السابق: رصد نشاط غير معتاد مرتبط بطرف ثالث وإيقاف الخدمات الرقمية.\n29–30 ديسمبر: أكد البنك الحادث وأصدر إرشادات أمنية للعملاء.\n30 ديسمبر: تمت إعادة مراجعة الصفحة الرسمية، بما فيها التحذير من رسائل انتحال الهوية.\n\nإجراءات التخفيف والإجراءات الفورية:\nاستخدم موقع البنك وقنوات الدعم الرسمية وتجاهل الرسائل التي تطلب تحديث الحساب أو بيانات الاعتماد. على العملاء المتأثرين انتظار تعليمات البنك الخاصة باستعادة الخدمة وتثبيت التطبيق من المتجر الرسمي فقط. وعلى المؤسسات المالية مراجعة ضوابط وصول الأطراف الثالثة واستمرارية الأعمال الآمنة.\n\nالمراجع:\nhttps://www.hanseaticbank.de/informationen\nhttps://www.hanseaticbank.de/hilfe-services/phishing\nhttps://www.reuters.com/legal/government/wrapup-banks-tighten-cyber-defences-amid-wave-year-end-attacks-2026-12-30/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.hanseaticbank.de/informationen",
+              "https://www.hanseaticbank.de/hilfe-services/phishing",
+              "https://www.reuters.com/legal/government/wrapup-banks-tighten-cyber-defences-amid-wave-year-end-attacks-2026-12-30/"
+            ],
+            "checked_at": "2026-12-30T17:58:20.044Z",
+            "reason": "Affected financial institution; no verified wider targeting or Bahrain-specific impact."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector"
+          ]
+        }
+      ]
     }
   ],
   "enrichment": {
@@ -154428,7 +154589,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T15:58:02.873Z"
+    "last_verified_event_at": "2026-12-30T16:57:08.775Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
