@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T13:58:00.608Z",
+    "last_included_at": "2026-12-30T14:57:56.817Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,299 @@
     }
   },
   "counts": {
-    "records": 2306,
-    "vulnerability": 575,
+    "records": 2307,
+    "vulnerability": 576,
     "news": 1731,
-    "updates": 2338
+    "updates": 2339
   },
   "items": [
+    {
+      "id": "cve-2026-149407",
+      "type": "vulnerability",
+      "title": "Apache confirms infrastructure intrusion linked to exploited Syncope flaw (CVE-2026-149407)",
+      "product": "Apache Syncope",
+      "vendor": "Apache Software Foundation",
+      "cves": [
+        "CVE-2026-149407"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-30T14:57:56.817Z",
+      "updated_at": "2026-12-30T14:57:56.817Z",
+      "display_identity": {
+        "product": "Apache Syncope",
+        "company": {
+          "name": "Apache Software Foundation",
+          "domain": "apache.org"
+        },
+        "affected_organizations": [
+          {
+            "name": "Apache Software Foundation",
+            "domain": "apache.org"
+          }
+        ]
+      },
+      "assessment": {
+        "vendor": "Apache Software Foundation",
+        "product": "Apache Syncope",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "default",
+        "exploitability_status": "confirmed_in_the_wild",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://infra.apache.org/blog/security-notice-2026.html",
+            "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+            "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+            "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+          ],
+          "reviewed_at": "2026-12-30T14:57:56.817Z",
+          "notes": "ASF confirms unauthorized access linked to this vulnerability in its public demo; scope limited to that observed incident.",
+          "notes_ar": "أكدت المؤسسة وصولاً غير مصرح به مرتبطاً بهذه الثغرة في النسخة التجريبية العامة؛ ويقتصر الدليل على الحادث المرصود."
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://infra.apache.org/blog/security-notice-2026.html",
+            "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+            "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+            "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+          ],
+          "reviewed_at": "2026-12-30T14:57:56.817Z",
+          "notes": "The affected ASF demonstration instance was public; typical exposure for deployments is not established by this one instance.",
+          "notes_ar": "كانت نسخة المؤسسة التجريبية المتأثرة متاحة للعامة؛ ولا يثبت ذلك نمط التعرض المعتاد للنسخ الأخرى."
+        },
+        "configuration_required_evidence": {
+          "sources": [
+            "https://infra.apache.org/blog/security-notice-2026.html",
+            "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+            "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+            "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+          ],
+          "reviewed_at": "2026-12-30T14:57:56.817Z",
+          "notes": "The affected connector is bundled by default; exploitation requires administrator privileges to manage connectors.",
+          "notes_ar": "مكوّن الاتصال المتأثر مضمن افتراضياً؛ ويتطلب الاستغلال صلاحيات إدارية لإدارة مكونات الاتصال."
+        },
+        "public_exploit_evidence": {
+          "sources": [
+            "https://infra.apache.org/blog/security-notice-2026.html",
+            "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+            "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+            "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+          ],
+          "reviewed_at": "2026-12-30T14:57:56.817Z",
+          "notes": "No working public proof of concept was established by the checked authoritative sources.",
+          "notes_ar": "لم تثبت المصادر الموثوقة التي تمت مراجعتها وجود نموذج استغلال عملي متاح للعامة."
+        },
+        "affected_components": [
+          {
+            "cve": "CVE-2026-149407",
+            "product": "Apache Syncope",
+            "vendor": "Apache Software Foundation",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "default",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "affected_versions": "Apache Syncope 3.0.0-M0 through 3.0.16; 4.0.0-M0 through 4.0.9; 4.1.0-M0 through 4.1.4.",
+            "fixed_versions": [
+              "4.1.5",
+              "4.2.0"
+            ]
+          }
+        ],
+        "cve_assessments": [
+          {
+            "cve": "CVE-2026-149407",
+            "severity": "High",
+            "cvss": 7.2,
+            "source": "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-apache-syncope-cve-2026-149407-asf-2026-12-21",
+          "title": "Apache confirms infrastructure intrusion linked to exploited Syncope flaw (CVE-2026-149407)",
+          "type": "Vulnerability Alert",
+          "product": "Apache Syncope",
+          "summary": "The Apache Software Foundation disclosed on 21 December that it detected unauthorized access on 8 December through a publicly reachable Syncope demonstration instance with administrator access available for testing. The vendor linked the incident to CVE-2026-149407, an isolation flaw in a default connector that permits privileged command execution by an authorized connector administrator. CISA-ADP rates the CVE High (CVSS 3.1 7.2). Some internal systems, backups and stored credentials were accessible; ASF rotated potentially exposed credentials and disabled the demo. ASF did not believe project source code or releases were affected. No broader campaign, public working exploit code, or further affected organizations were established. The observed deployment was internet-facing, but typical exposure of affected installations is not established. This is a delayed discovery of the 21 December notice, not a new attack today.",
+          "recommended_action": "Upgrade to Apache Syncope 4.1.5 or 4.2.0. Follow the vendor advisory to verify the affected connector is absent even after updating and restart Core instances as required. Restrict administrative access, review access logs for unauthorized activity, and rotate potentially exposed credentials where indicated.",
+          "relevant_audience": "Apache Syncope administrators, identity management teams and organizations running affected deployments",
+          "affected_technologies": [
+            "Apache Syncope 3.0.0-M0 through 3.0.16; 4.0.0-M0 through 4.0.9; 4.1.0-M0 through 4.1.4."
+          ],
+          "timeline": [
+            "8 December: ASF detected unauthorized access.",
+            "21 December: ASF published the incident notice and vendor advisory.",
+            "30 December: additional reporting brought the older disclosure to this review."
+          ],
+          "severity": "High",
+          "cves": [
+            "CVE-2026-149407"
+          ],
+          "reported_at": "2026-12-30T14:57:56.817Z",
+          "source_date": "2026-12-21",
+          "sources": [
+            "https://infra.apache.org/blog/security-notice-2026.html",
+            "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+            "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+            "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+          ],
+          "display_identity": {
+            "product": "Apache Syncope",
+            "company": {
+              "name": "Apache Software Foundation",
+              "domain": "apache.org"
+            },
+            "affected_organizations": [
+              {
+                "name": "Apache Software Foundation",
+                "domain": "apache.org"
+              }
+            ]
+          },
+          "delayed_alert": true,
+          "website_severity": "High",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "Actual intrusion into ASF; no wider targeting or attribution established.",
+            "sources": [
+              "https://infra.apache.org/blog/security-notice-2026.html",
+              "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+              "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+              "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+            ],
+            "checked_at": "2026-12-30T14:57:56.817Z"
+          },
+          "cvss": 7.2,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Apache Syncope\n*Severity:* High\n*CVSS:* 7.2\n*CVE:* CVE-2026-149407\n\n📅 *Timeline*\n8 December: ASF detected unauthorized access.\n21 December: ASF published the incident notice and vendor advisory.\n30 December: additional reporting brought the older disclosure to this review.\n\n🎯 *Relevant audience:* Apache Syncope administrators, identity management teams and organizations running affected deployments\n\n📝 *Summary*\nThe Apache Software Foundation disclosed on 21 December that it detected unauthorized access on 8 December through a publicly reachable Syncope demonstration instance with administrator access available for testing. The vendor linked the incident to CVE-2026-149407, an isolation flaw in a default connector that permits privileged command execution by an authorized connector administrator. CISA-ADP rates the CVE High (CVSS 3.1 7.2). Some internal systems, backups and stored credentials were accessible; ASF rotated potentially exposed credentials and disabled the demo. ASF did not believe project source code or releases were affected. No broader campaign, public working exploit code, or further affected organizations were established. The observed deployment was internet-facing, but typical exposure of affected installations is not established. This is a delayed discovery of the 21 December notice, not a new attack today.\n\n✅ *Required action*\n1. Upgrade to Apache Syncope 4.1.5 or 4.2.0. Follow the vendor advisory to verify the affected connector is absent even after updating and restart Core instances as required. Restrict administrative access, review access logs for unauthorized activity, and rotate potentially exposed credentials where indicated.\n\n🔗 *Sources*\nhttps://infra.apache.org/blog/security-notice-2026.html\nhttps://www.cve.org/CVERecord?id=CVE-2026-149407\nhttps://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s\nhttps://nvd.nist.gov/vuln/detail/cve-2026-149407",
+            "website": "Title: Apache confirms infrastructure intrusion linked to exploited Syncope flaw (CVE-2026-149407)\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.2\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-149407\n\nOverview: The Apache Software Foundation disclosed on 21 December that it detected unauthorized access on 8 December through a publicly reachable Syncope demonstration instance with administrator access available for testing. The vendor linked the incident to CVE-2026-149407, an isolation flaw in a default connector that permits privileged command execution by an authorized connector administrator. CISA-ADP rates the CVE High (CVSS 3.1 7.2). Some internal systems, backups and stored credentials were accessible; ASF rotated potentially exposed credentials and disabled the demo. ASF did not believe project source code or releases were affected. No broader campaign, public working exploit code, or further affected organizations were established. The observed deployment was internet-facing, but typical exposure of affected installations is not established. This is a delayed discovery of the 21 December notice, not a new attack today.\n\nAffected Technologies: Apache Syncope 3.0.0-M0 through 3.0.16; 4.0.0-M0 through 4.0.9; 4.1.0-M0 through 4.1.4.\n\nTimeline:\n8 December: ASF detected unauthorized access.\n21 December: ASF published the incident notice and vendor advisory.\n30 December: additional reporting brought the older disclosure to this review.\n\nMitigation and Immediate Actions:\n1. Upgrade to Apache Syncope 4.1.5 or 4.2.0. Follow the vendor advisory to verify the affected connector is absent even after updating and restart Core instances as required. Restrict administrative access, review access logs for unauthorized activity, and rotate potentially exposed credentials where indicated.\n\nReferences:\nhttps://infra.apache.org/blog/security-notice-2026.html\nhttps://www.cve.org/CVERecord?id=CVE-2026-149407\nhttps://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s\nhttps://nvd.nist.gov/vuln/detail/cve-2026-149407"
+          },
+          "translations": {
+            "ar": {
+              "title": "Apache تؤكد اختراقاً لبنيتها التحتية مرتبطاً باستغلال ثغرة Syncope (CVE-2026-149407)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Apache Syncope",
+              "summary": "أفادت مؤسسة Apache Software Foundation في 21 ديسمبر بأنها رصدت وصولاً غير مصرح به في 8 ديسمبر عبر نسخة تجريبية من Syncope متاحة عبر الإنترنت مع صلاحيات إدارية للاختبار. وربط المورد الحادث بالثغرة CVE-2026-149407، وهي ضعف في عزل مكوّن اتصال افتراضي يتيح تنفيذ أوامر بصلاحيات مرتفعة لمسؤول مخول بإدارة مكونات الاتصال. صنفت CISA-ADP الثغرة عالية الخطورة بدرجة 7.2 وفق CVSS 3.1. أتيح الوصول إلى بعض الأنظمة الداخلية والنسخ الاحتياطية وبيانات الاعتماد المخزنة؛ واستبدلت المؤسسة بيانات الاعتماد التي قد تكون تعرضت للاختراق وأوقفت النسخة التجريبية. ولم تعتقد المؤسسة أن الشيفرة المصدرية أو إصدارات مشاريعها تأثرت. ولم يثبت وجود حملة أوسع أو كود استغلال عملي متاح للعامة أو جهات أخرى متأثرة. كانت النسخة المستغلة متاحة عبر الإنترنت، لكن لم يثبت أن هذا هو نمط التعرض المعتاد للنسخ المتأثرة. هذا اكتشاف متأخر لإفصاح 21 ديسمبر، وليس هجوماً جديداً اليوم.",
+              "recommended_action": "حدّث Apache Syncope إلى 4.1.5 أو 4.2.0. اتبع تنبيه المورد للتأكد من عدم وجود مكوّن الاتصال المتأثر حتى بعد التحديث وأعد تشغيل مثيلات Core حسب المطلوب. قيّد صلاحيات الوصول الإداري وراجع سجلات الوصول للتحقق من أي نشاط غير مصرح به واستبدل بيانات الاعتماد التي يحتمل تعرضها عند الحاجة.",
+              "relevant_audience": "مسؤولو Apache Syncope وفرق إدارة الهوية والجهات التي تستخدم الإصدارات المتأثرة",
+              "affected_technologies": [
+                "Apache Syncope من 3.0.0-M0 إلى 3.0.16؛ ومن 4.0.0-M0 إلى 4.0.9؛ ومن 4.1.0-M0 إلى 4.1.4."
+              ],
+              "timeline": [
+                "8 ديسمبر: رصدت المؤسسة وصولاً غير مصرح به.",
+                "21 ديسمبر: نشرت المؤسسة إفصاح الحادث وتنبيه المورد.",
+                "30 ديسمبر: أدت تغطية إضافية إلى اكتشاف الإفصاح السابق خلال المراجعة."
+              ],
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Apache Syncope\n*الخطورة:* عالية\n*CVSS:* 7.2\n*CVE:* CVE-2026-149407\n\n📅 *التسلسل الزمني*\n8 ديسمبر: رصدت المؤسسة وصولاً غير مصرح به.\n21 ديسمبر: نشرت المؤسسة إفصاح الحادث وتنبيه المورد.\n30 ديسمبر: أدت تغطية إضافية إلى اكتشاف الإفصاح السابق خلال المراجعة.\n\n🎯 *الجمهور المعني:* مسؤولو Apache Syncope وفرق إدارة الهوية والجهات التي تستخدم الإصدارات المتأثرة\n\n📝 *الملخص*\nأفادت مؤسسة Apache Software Foundation في 21 ديسمبر بأنها رصدت وصولاً غير مصرح به في 8 ديسمبر عبر نسخة تجريبية من Syncope متاحة عبر الإنترنت مع صلاحيات إدارية للاختبار. وربط المورد الحادث بالثغرة CVE-2026-149407، وهي ضعف في عزل مكوّن اتصال افتراضي يتيح تنفيذ أوامر بصلاحيات مرتفعة لمسؤول مخول بإدارة مكونات الاتصال. صنفت CISA-ADP الثغرة عالية الخطورة بدرجة 7.2 وفق CVSS 3.1. أتيح الوصول إلى بعض الأنظمة الداخلية والنسخ الاحتياطية وبيانات الاعتماد المخزنة؛ واستبدلت المؤسسة بيانات الاعتماد التي قد تكون تعرضت للاختراق وأوقفت النسخة التجريبية. ولم تعتقد المؤسسة أن الشيفرة المصدرية أو إصدارات مشاريعها تأثرت. ولم يثبت وجود حملة أوسع أو كود استغلال عملي متاح للعامة أو جهات أخرى متأثرة. كانت النسخة المستغلة متاحة عبر الإنترنت، لكن لم يثبت أن هذا هو نمط التعرض المعتاد للنسخ المتأثرة. هذا اكتشاف متأخر لإفصاح 21 ديسمبر، وليس هجوماً جديداً اليوم.\n\n✅ *الإجراء المطلوب*\n1. حدّث Apache Syncope إلى 4.1.5 أو 4.2.0. اتبع تنبيه المورد للتأكد من عدم وجود مكوّن الاتصال المتأثر حتى بعد التحديث وأعد تشغيل مثيلات Core حسب المطلوب. قيّد صلاحيات الوصول الإداري وراجع سجلات الوصول للتحقق من أي نشاط غير مصرح به واستبدل بيانات الاعتماد التي يحتمل تعرضها عند الحاجة.\n\n🔗 *المصادر*\nhttps://infra.apache.org/blog/security-notice-2026.html\nhttps://www.cve.org/CVERecord?id=CVE-2026-149407\nhttps://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s\nhttps://nvd.nist.gov/vuln/detail/cve-2026-149407",
+                "website": "العنوان: Apache تؤكد اختراقاً لبنيتها التحتية مرتبطاً باستغلال ثغرة Syncope (CVE-2026-149407)\nمستوى الخطورة: عالية\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 7.2\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-149407\n\nنظرة عامة: أفادت مؤسسة Apache Software Foundation في 21 ديسمبر بأنها رصدت وصولاً غير مصرح به في 8 ديسمبر عبر نسخة تجريبية من Syncope متاحة عبر الإنترنت مع صلاحيات إدارية للاختبار. وربط المورد الحادث بالثغرة CVE-2026-149407، وهي ضعف في عزل مكوّن اتصال افتراضي يتيح تنفيذ أوامر بصلاحيات مرتفعة لمسؤول مخول بإدارة مكونات الاتصال. صنفت CISA-ADP الثغرة عالية الخطورة بدرجة 7.2 وفق CVSS 3.1. أتيح الوصول إلى بعض الأنظمة الداخلية والنسخ الاحتياطية وبيانات الاعتماد المخزنة؛ واستبدلت المؤسسة بيانات الاعتماد التي قد تكون تعرضت للاختراق وأوقفت النسخة التجريبية. ولم تعتقد المؤسسة أن الشيفرة المصدرية أو إصدارات مشاريعها تأثرت. ولم يثبت وجود حملة أوسع أو كود استغلال عملي متاح للعامة أو جهات أخرى متأثرة. كانت النسخة المستغلة متاحة عبر الإنترنت، لكن لم يثبت أن هذا هو نمط التعرض المعتاد للنسخ المتأثرة. هذا اكتشاف متأخر لإفصاح 21 ديسمبر، وليس هجوماً جديداً اليوم.\n\nالتقنيات المتأثرة: Apache Syncope من 3.0.0-M0 إلى 3.0.16؛ ومن 4.0.0-M0 إلى 4.0.9؛ ومن 4.1.0-M0 إلى 4.1.4.\n\nالتسلسل الزمني:\n8 ديسمبر: رصدت المؤسسة وصولاً غير مصرح به.\n21 ديسمبر: نشرت المؤسسة إفصاح الحادث وتنبيه المورد.\n30 ديسمبر: أدت تغطية إضافية إلى اكتشاف الإفصاح السابق خلال المراجعة.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث Apache Syncope إلى 4.1.5 أو 4.2.0. اتبع تنبيه المورد للتأكد من عدم وجود مكوّن الاتصال المتأثر حتى بعد التحديث وأعد تشغيل مثيلات Core حسب المطلوب. قيّد صلاحيات الوصول الإداري وراجع سجلات الوصول للتحقق من أي نشاط غير مصرح به واستبدل بيانات الاعتماد التي يحتمل تعرضها عند الحاجة.\n\nالمراجع:\nhttps://infra.apache.org/blog/security-notice-2026.html\nhttps://www.cve.org/CVERecord?id=CVE-2026-149407\nhttps://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s\nhttps://nvd.nist.gov/vuln/detail/cve-2026-149407"
+              },
+              "evidence": {
+                "exploitability_evidence": "أكدت المؤسسة وصولاً غير مصرح به مرتبطاً بهذه الثغرة في النسخة التجريبية العامة؛ ويقتصر الدليل على الحادث المرصود.",
+                "typical_exposure_evidence": "كانت نسخة المؤسسة التجريبية المتأثرة متاحة للعامة؛ ولا يثبت ذلك نمط التعرض المعتاد للنسخ الأخرى.",
+                "configuration_required_evidence": "مكوّن الاتصال المتأثر مضمن افتراضياً؛ ويتطلب الاستغلال صلاحيات إدارية لإدارة مكونات الاتصال.",
+                "public_exploit_evidence": "لم تثبت المصادر الموثوقة التي تمت مراجعتها وجود نموذج استغلال عملي متاح للعامة."
+              }
+            }
+          },
+          "assessment": {
+            "vendor": "Apache Software Foundation",
+            "product": "Apache Syncope",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "default",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://infra.apache.org/blog/security-notice-2026.html",
+                "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+                "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+                "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+              ],
+              "reviewed_at": "2026-12-30T14:57:56.817Z",
+              "notes": "ASF confirms unauthorized access linked to this vulnerability in its public demo; scope limited to that observed incident.",
+              "notes_ar": "أكدت المؤسسة وصولاً غير مصرح به مرتبطاً بهذه الثغرة في النسخة التجريبية العامة؛ ويقتصر الدليل على الحادث المرصود."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://infra.apache.org/blog/security-notice-2026.html",
+                "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+                "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+                "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+              ],
+              "reviewed_at": "2026-12-30T14:57:56.817Z",
+              "notes": "The affected ASF demonstration instance was public; typical exposure for deployments is not established by this one instance.",
+              "notes_ar": "كانت نسخة المؤسسة التجريبية المتأثرة متاحة للعامة؛ ولا يثبت ذلك نمط التعرض المعتاد للنسخ الأخرى."
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://infra.apache.org/blog/security-notice-2026.html",
+                "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+                "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+                "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+              ],
+              "reviewed_at": "2026-12-30T14:57:56.817Z",
+              "notes": "The affected connector is bundled by default; exploitation requires administrator privileges to manage connectors.",
+              "notes_ar": "مكوّن الاتصال المتأثر مضمن افتراضياً؛ ويتطلب الاستغلال صلاحيات إدارية لإدارة مكونات الاتصال."
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://infra.apache.org/blog/security-notice-2026.html",
+                "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+                "https://lists.apache.org/thread/4r0slon3zplj1ttd7w3o2g6h8hzd0c8s",
+                "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+              ],
+              "reviewed_at": "2026-12-30T14:57:56.817Z",
+              "notes": "No working public proof of concept was established by the checked authoritative sources.",
+              "notes_ar": "لم تثبت المصادر الموثوقة التي تمت مراجعتها وجود نموذج استغلال عملي متاح للعامة."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-149407",
+                "product": "Apache Syncope",
+                "vendor": "Apache Software Foundation",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-149407",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "default",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "affected_versions": "Apache Syncope 3.0.0-M0 through 3.0.16; 4.0.0-M0 through 4.0.9; 4.1.0-M0 through 4.1.4.",
+                "fixed_versions": [
+                  "4.1.5",
+                  "4.2.0"
+                ]
+              }
+            ],
+            "cve_assessments": [
+              {
+                "cve": "CVE-2026-149407",
+                "severity": "High",
+                "cvss": 7.2,
+                "source": "https://nvd.nist.gov/vuln/detail/cve-2026-149407"
+              }
+            ]
+          }
+        }
+      ],
+      "typical_exposure": "unknown",
+      "exposure_detail": "unknown",
+      "configuration_required": "default",
+      "exploitability_status": "confirmed_in_the_wild",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown"
+    },
     {
       "id": "cve-2026-136270",
       "type": "vulnerability",
@@ -45314,10 +45601,12 @@
                 "domain": "suntory.co.jp"
               },
               {
-                "name": "Suntory Logistics"
+                "name": "Suntory Logistics",
+                "domain": "suntorylogistics.co.jp"
               },
               {
-                "name": "Dynac"
+                "name": "Dynac",
+                "domain": "dynac.co.jp"
               }
             ]
           },
@@ -45368,10 +45657,12 @@
             "domain": "suntory.co.jp"
           },
           {
-            "name": "Suntory Logistics"
+            "name": "Suntory Logistics",
+            "domain": "suntorylogistics.co.jp"
           },
           {
-            "name": "Dynac"
+            "name": "Dynac",
+            "domain": "dynac.co.jp"
           }
         ]
       }
@@ -56136,7 +56427,8 @@
                 "domain": "jaccs.co.jp"
               },
               {
-                "name": "Scala Communications"
+                "name": "Scala Communications",
+                "domain": "scala-com.jp"
               },
               {
                 "name": "Sigma Japan",
@@ -56190,7 +56482,8 @@
             "domain": "jaccs.co.jp"
           },
           {
-            "name": "Scala Communications"
+            "name": "Scala Communications",
+            "domain": "scala-com.jp"
           },
           {
             "name": "Sigma Japan",
@@ -77977,7 +78270,8 @@
                 "domain": "mhlw.go.jp"
               },
               {
-                "name": "Pasona"
+                "name": "Pasona",
+                "domain": "pasonagroup.co.jp"
               }
             ]
           },
@@ -78032,7 +78326,8 @@
             "domain": "mhlw.go.jp"
           },
           {
-            "name": "Pasona"
+            "name": "Pasona",
+            "domain": "pasonagroup.co.jp"
           }
         ]
       }
@@ -90988,7 +91283,8 @@
             "product": "KEPCO procurement systems",
             "affected_organizations": [
               {
-                "name": "Korea Electric Power Corporation (KEPCO)"
+                "name": "Korea Electric Power Corporation (KEPCO)",
+                "domain": "kepco.co.kr"
               }
             ]
           },
@@ -91034,7 +91330,8 @@
         "product": "KEPCO procurement systems",
         "affected_organizations": [
           {
-            "name": "Korea Electric Power Corporation (KEPCO)"
+            "name": "Korea Electric Power Corporation (KEPCO)",
+            "domain": "kepco.co.kr"
           }
         ]
       }
@@ -109105,7 +109402,8 @@
             "company": null,
             "affected_organizations": [
               {
-                "name": "Abrigo"
+                "name": "Abrigo",
+                "domain": "abrigo.com"
               }
             ]
           },
@@ -109154,7 +109452,8 @@
         "company": null,
         "affected_organizations": [
           {
-            "name": "Abrigo"
+            "name": "Abrigo",
+            "domain": "abrigo.com"
           }
         ]
       }
@@ -152809,7 +153108,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T13:58:00.608Z"
+    "last_verified_event_at": "2026-12-30T14:57:56.817Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
