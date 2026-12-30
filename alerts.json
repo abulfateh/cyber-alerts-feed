@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T09:58:00.443Z",
+    "last_included_at": "2026-12-30T11:56:46.279Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,436 @@
     }
   },
   "counts": {
-    "records": 2300,
+    "records": 2303,
     "vulnerability": 574,
-    "news": 1726,
-    "updates": 2327
+    "news": 1729,
+    "updates": 2331
   },
   "items": [
+    {
+      "id": "news-live-jio-payments-bank-supplier-cyber-fraud-2026-12-26",
+      "type": "news",
+      "title": "Jio Financial Services confirms vendor-system incident at Jio Payments Bank and completed remediation",
+      "product": "Jio Payments Bank third-party transaction system",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-27T19:57:34.421Z",
+      "updated_at": "2026-12-30T11:56:46.279Z",
+      "display_identity": {
+        "product": "Jio Payments Bank third-party transaction system",
+        "affected_organizations": [
+          {
+            "name": "Jio Payments Bank",
+            "domain": "jiopayments.bank.in"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-jio-payments-bank-supplier-cyber-fraud-2026-12-26",
+          "type": "Cyber News – Cyberattack",
+          "title": "Police investigate cyber fraud affecting Jio Payments Bank through outsourced system",
+          "product": "Jio Payments Bank third-party transaction system",
+          "severity": "Not rated",
+          "reported_at": "2026-12-27T19:57:34.421Z",
+          "source_date": "2026-12-26",
+          "source_published_at": "2026-12-26T04:26:00Z",
+          "cves": [],
+          "sources": [
+            "https://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms"
+          ],
+          "summary": "The Times of India reports from a police complaint filed by Jio Payments Bank on 24 December and quotes a Navi Mumbai cyber police inspector. According to the complaint, the bank detected compromise of an outsourced transaction-processing system on 19 December and reported 110 unauthorized transfers totaling approximately INR 36.3 million. The affected system was shut down, stopping unauthorized transfers; police reported freezing approximately INR 6.8 million. The precise entry point, customer-account impact, wider service availability and any link to AI-assisted attacks remain unconfirmed. A bank-issued public statement was not obtained.",
+          "recommended_action": "No public incident-specific technical mitigation or indicators were released. Financial institutions using outsourced transaction processing should validate supplier access, transaction reconciliation and fraud-control effectiveness.",
+          "relevant_audience": "Financial institutions, payment service providers and third-party risk teams",
+          "display_identity": {
+            "product": "Jio Payments Bank third-party transaction system",
+            "affected_organizations": [
+              {
+                "name": "Jio Payments Bank",
+                "domain": "jiopayments.bank.in"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Outsourced transaction-processing system (specific vulnerability unconfirmed)"
+          ],
+          "timeline": [
+            "19 Dec 2026: reported detection and unauthorized transfers.",
+            "24 Dec 2026: bank complaint filed with police.",
+            "26 Dec 2026 04:26 UTC: report quoting police.",
+            "Report recorded: 2026-12-27T19:57:34.421Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal publication: 26 December 2026, 04:26 UTC. Continuing relevance: significant fraud through an outsourced financial system. First verified in the current pass; earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cyberattack\n\n*Product:* Jio Payments Bank third-party transaction system\n*Affected organization:* Jio Payments Bank\n*Severity:* Not rated\n\n📅 *Timeline*\n19 Dec 2026: reported detection and unauthorized transfers.\n24 Dec 2026: bank complaint filed with police.\n26 Dec 2026 04:26 UTC: report quoting police.\nReport recorded: 2026-12-27T19:57:34.421Z\n\n🎯 *Relevant audience:* Financial institutions, payment service providers and third-party risk teams\n\n📝 *Summary*\nThe Times of India reports from a police complaint filed by Jio Payments Bank on 24 December and quotes a Navi Mumbai cyber police inspector. According to the complaint, the bank detected compromise of an outsourced transaction-processing system on 19 December and reported 110 unauthorized transfers totaling approximately INR 36.3 million. The affected system was shut down, stopping unauthorized transfers; police reported freezing approximately INR 6.8 million. The precise entry point, customer-account impact, wider service availability and any link to AI-assisted attacks remain unconfirmed. A bank-issued public statement was not obtained.\n\n✅ *Required action*\nNo public incident-specific technical mitigation or indicators were released. Financial institutions using outsourced transaction processing should validate supplier access, transaction reconciliation and fraud-control effectiveness.\n\n🔗 *Sources*\nhttps://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms",
+            "website": "Title: Police investigate cyber fraud affecting Jio Payments Bank through outsourced system\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Cyberattack\nTLP: CLEAR\nCVE: N/A\n\nDelay: First verified in the current pass; earlier omission cause unknown. Original publication 26 December 2026, 04:26 UTC.\n\nOverview: The Times of India reports from a police complaint filed by Jio Payments Bank on 24 December and quotes a Navi Mumbai cyber police inspector. According to the complaint, the bank detected compromise of an outsourced transaction-processing system on 19 December and reported 110 unauthorized transfers totaling approximately INR 36.3 million. The affected system was shut down, stopping unauthorized transfers; police reported freezing approximately INR 6.8 million. The precise entry point, customer-account impact, wider service availability and any link to AI-assisted attacks remain unconfirmed. A bank-issued public statement was not obtained.\n\nAffected Technologies: Outsourced transaction-processing system (specific vulnerability unconfirmed)\n\nImpacted Sectors: Financial Services\n\nTimeline:\n19 Dec 2026: reported detection and unauthorized transfers.\n24 Dec 2026: bank complaint filed with police.\n26 Dec 2026 04:26 UTC: report quoting police.\nReport recorded: 2026-12-27T19:57:34.421Z\n\nMitigation and Immediate Actions:\nNo public incident-specific technical mitigation or indicators were released. Financial institutions using outsourced transaction processing should validate supplier access, transaction reconciliation and fraud-control effectiveness.\n\nReferences:\nhttps://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms"
+          },
+          "translations": {
+            "ar": {
+              "title": "الشرطة تحقق في احتيال سيبراني لدى بنك Jio Payments Bank عبر نظام خارجي",
+              "type": "خبر سيبراني – هجوم سيبراني",
+              "product": "نظام معالجة معاملات خارجي لبنك Jio Payments Bank",
+              "summary": "أفادت صحيفة Times of India استنادًا إلى بلاغ قدمه بنك Jio Payments Bank للشرطة في 24 ديسمبر، ونقلت تصريحًا عن مفتش شرطة الجرائم السيبرانية في نافي مومباي. وبحسب البلاغ، اكتشف البنك اختراق نظام خارجي لمعالجة المعاملات في 19 ديسمبر وأبلغ عن 110 عمليات تحويل غير مصرح بها بلغت نحو 36.3 مليون روبية هندية. أوقف النظام المتأثر فتوقفت التحويلات غير المصرح بها، وأفادت الشرطة بتجميد نحو 6.8 مليون روبية. لم تتأكد نقطة الدخول أو التأثير على حسابات العملاء والخدمات الأوسع أو وجود ارتباط بهجمات مدعومة بالذكاء الاصطناعي. لم يتسن الحصول على بيان علني صادر عن البنك.",
+              "recommended_action": "لم تُنشر إجراءات تخفيف فنية خاصة بالحادث أو مؤشرات اختراق علنية. على المؤسسات المالية التي تستعين بمزودين خارجيين لمعالجة المعاملات التحقق من صلاحيات المزود وتسوية المعاملات وفعالية ضوابط مكافحة الاحتيال.",
+              "relevant_audience": "المؤسسات المالية ومزودو خدمات الدفع وفرق مخاطر الأطراف الثالثة",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nنُشر التقرير في 26 ديسمبر 2026 الساعة 04:26 UTC. لا يزال الحادث مهمًا لارتباطه باحتيال مالي عبر نظام خارجي. تم التحقق لأول مرة في هذه الدورة؛ وسبب عدم رصده سابقًا غير معلوم.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – هجوم سيبراني\n\n*المنتج:* نظام معالجة معاملات خارجي لبنك Jio Payments Bank\n*الجهة المتأثرة:* Jio Payments Bank\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n19 ديسمبر 2026: رصد الحادث والتحويلات غير المصرح بها بحسب البلاغ.\n24 ديسمبر 2026: تقديم البلاغ للشرطة.\n26 ديسمبر 2026 04:26 UTC: نشر تقرير ينقل تصريح الشرطة.\nتوثيق التقرير: 2026-12-27T19:57:34.421Z\n\n🎯 *الفئة المعنية:* المؤسسات المالية ومزودو خدمات الدفع وفرق مخاطر الأطراف الثالثة\n\n📝 *الملخص*\nأفادت صحيفة Times of India استنادًا إلى بلاغ قدمه بنك Jio Payments Bank للشرطة في 24 ديسمبر، ونقلت تصريحًا عن مفتش شرطة الجرائم السيبرانية في نافي مومباي. وبحسب البلاغ، اكتشف البنك اختراق نظام خارجي لمعالجة المعاملات في 19 ديسمبر وأبلغ عن 110 عمليات تحويل غير مصرح بها بلغت نحو 36.3 مليون روبية هندية. أوقف النظام المتأثر فتوقفت التحويلات غير المصرح بها، وأفادت الشرطة بتجميد نحو 6.8 مليون روبية. لم تتأكد نقطة الدخول أو التأثير على حسابات العملاء والخدمات الأوسع أو وجود ارتباط بهجمات مدعومة بالذكاء الاصطناعي. لم يتسن الحصول على بيان علني صادر عن البنك.\n\n✅ *الإجراء المطلوب*\nلم تُنشر إجراءات تخفيف فنية خاصة بالحادث أو مؤشرات اختراق علنية. على المؤسسات المالية التي تستعين بمزودين خارجيين لمعالجة المعاملات التحقق من صلاحيات المزود وتسوية المعاملات وفعالية ضوابط مكافحة الاحتيال.\n\n🔗 *المصادر*\nhttps://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms",
+                "website": "العنوان: الشرطة تحقق في احتيال سيبراني لدى بنك Jio Payments Bank عبر نظام خارجي\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – هجوم سيبراني\nTLP: CLEAR\nCVE: لا ينطبق\n\nالتأخر: تم التحقق لأول مرة في هذه الدورة؛ وسبب عدم رصده سابقًا غير معلوم. تاريخ النشر 26 ديسمبر 2026 الساعة 04:26 UTC.\n\nنظرة عامة: أفادت صحيفة Times of India استنادًا إلى بلاغ قدمه بنك Jio Payments Bank للشرطة في 24 ديسمبر، ونقلت تصريحًا عن مفتش شرطة الجرائم السيبرانية في نافي مومباي. وبحسب البلاغ، اكتشف البنك اختراق نظام خارجي لمعالجة المعاملات في 19 ديسمبر وأبلغ عن 110 عمليات تحويل غير مصرح بها بلغت نحو 36.3 مليون روبية هندية. أوقف النظام المتأثر فتوقفت التحويلات غير المصرح بها، وأفادت الشرطة بتجميد نحو 6.8 مليون روبية. لم تتأكد نقطة الدخول أو التأثير على حسابات العملاء والخدمات الأوسع أو وجود ارتباط بهجمات مدعومة بالذكاء الاصطناعي. لم يتسن الحصول على بيان علني صادر عن البنك.\n\nالتقنيات المتأثرة: نظام خارجي لمعالجة المعاملات (لم تتأكد الثغرة المحددة)\n\nالقطاعات المتأثرة: القطاع المالي\n\nالتسلسل الزمني:\n19 ديسمبر 2026: رصد الحادث والتحويلات غير المصرح بها بحسب البلاغ.\n24 ديسمبر 2026: تقديم البلاغ للشرطة.\n26 ديسمبر 2026 04:26 UTC: نشر تقرير ينقل تصريح الشرطة.\nتوثيق التقرير: 2026-12-27T19:57:34.421Z\n\nإجراءات التخفيف والإجراءات الفورية:\nلم تُنشر إجراءات تخفيف فنية خاصة بالحادث أو مؤشرات اختراق علنية. على المؤسسات المالية التي تستعين بمزودين خارجيين لمعالجة المعاملات التحقق من صلاحيات المزود وتسوية المعاملات وفعالية ضوابط مكافحة الاحتيال.\n\nالمراجع:\nhttps://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms"
+              }
+            }
+          },
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms"
+            ],
+            "checked_at": "2026-12-27T19:57:34.421Z",
+            "reason": "A financial institution was affected; deliberate targeting of the wider financial sector or link to another campaign is not established."
+          },
+          "delayed_alert": true,
+          "impacted_sectors": [
+            "Financial Services"
+          ],
+          "delay_reason": "First verified in the current discovery pass; earlier omission cause unknown."
+        },
+        {
+          "id": "evt-live-jio-payments-bank-issuer-clarification-2026-12-30",
+          "type": "Cyber News – Cyberattack",
+          "title": "Jio Financial Services confirms vendor-system incident at Jio Payments Bank and completed remediation",
+          "product": "Jio Payments Bank third-party transaction system",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T11:56:46.279Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf",
+            "https://bazaarwatch.com/announcement/410570/jio-financial-services-limited-news-verification",
+            "https://www.reuters.com/legal/government/indias-jio-financial-services-reports-cyber-incident-payments-bank-unit-2026-12-30/"
+          ],
+          "summary": "In a 30 December stock-exchange clarification, Jio Financial Services confirmed that its Jio Payments Bank subsidiary detected a cyber incident on 19 December involving a vendor system supporting its business correspondent network. It said the affected system was shut down within 32 minutes of detection, that forensics, root cause analysis and remediation were completed, and that CERT-In and CSITE-RBI were notified. The parent company reported no material impact to itself. The filing does not quantify the financial loss, confirm customer account impact, identify the entry point or establish a link to AI-assisted attacks. The earlier INR 36.3 million fraud figure remains attributed to reporting on the police complaint, not confirmed by this issuer statement.",
+          "recommended_action": "Financial institutions should validate third-party transaction authorization and reconciliation, isolate affected vendor systems when compromise is suspected, preserve evidence and coordinate incident response with the relevant regulator. Follow official bank notices; no public incident-specific technical indicators were disclosed in the filing.",
+          "relevant_audience": "Financial institutions, payment service providers and third-party risk teams",
+          "display_identity": {
+            "product": "Jio Payments Bank third-party transaction system",
+            "affected_organizations": [
+              {
+                "name": "Jio Payments Bank",
+                "domain": "jiopayments.bank.in"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Jio Payments Bank third-party transaction system"
+          ],
+          "timeline": [
+            "19 December: vendor-system incident detected; affected system shut down within 32 minutes, according to issuer.",
+            "24 December: police complaint reported in earlier coverage.",
+            "30 December: stock-exchange clarification confirms incident and completion of corrective work.",
+            "Report recorded: 2026-12-30T11:56:46.279Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cyberattack\n\n*Product:* Jio Payments Bank third-party transaction system\n*Affected organization:* Jio Payments Bank\n*Severity:* Not rated\n\n📅 *Timeline*\n19 December: vendor-system incident detected; affected system shut down within 32 minutes, according to issuer.\n24 December: police complaint reported in earlier coverage.\n30 December: stock-exchange clarification confirms incident and completion of corrective work.\nReport recorded: 2026-12-30T11:56:46.279Z\n\n🎯 *Relevant audience:* Financial institutions, payment service providers and third-party risk teams\n\n📝 *Summary*\nIn a 30 December stock-exchange clarification, Jio Financial Services confirmed that its Jio Payments Bank subsidiary detected a cyber incident on 19 December involving a vendor system supporting its business correspondent network. It said the affected system was shut down within 32 minutes of detection, that forensics, root cause analysis and remediation were completed, and that CERT-In and CSITE-RBI were notified. The parent company reported no material impact to itself. The filing does not quantify the financial loss, confirm customer account impact, identify the entry point or establish a link to AI-assisted attacks. The earlier INR 36.3 million fraud figure remains attributed to reporting on the police complaint, not confirmed by this issuer statement.\n\n✅ *Required action*\nFinancial institutions should validate third-party transaction authorization and reconciliation, isolate affected vendor systems when compromise is suspected, preserve evidence and coordinate incident response with the relevant regulator. Follow official bank notices; no public incident-specific technical indicators were disclosed in the filing.\n\n🔗 *Sources*\nhttps://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf\nhttps://bazaarwatch.com/announcement/410570/jio-financial-services-limited-news-verification\nhttps://www.reuters.com/legal/government/indias-jio-financial-services-reports-cyber-incident-payments-bank-unit-2026-12-30/",
+            "website": "Title: Jio Financial Services confirms vendor-system incident at Jio Payments Bank and completed remediation\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyberattack\nTLP: CLEAR\n\nOverview: In a 30 December stock-exchange clarification, Jio Financial Services confirmed that its Jio Payments Bank subsidiary detected a cyber incident on 19 December involving a vendor system supporting its business correspondent network. It said the affected system was shut down within 32 minutes of detection, that forensics, root cause analysis and remediation were completed, and that CERT-In and CSITE-RBI were notified. The parent company reported no material impact to itself. The filing does not quantify the financial loss, confirm customer account impact, identify the entry point or establish a link to AI-assisted attacks. The earlier INR 36.3 million fraud figure remains attributed to reporting on the police complaint, not confirmed by this issuer statement.\n\nAffected Technologies: Jio Payments Bank third-party transaction system\n\nImpacted Sectors: Financial Services\n\nTimeline:\n19 December: vendor-system incident detected; affected system shut down within 32 minutes, according to issuer.\n24 December: police complaint reported in earlier coverage.\n30 December: stock-exchange clarification confirms incident and completion of corrective work.\nReport recorded: 2026-12-30T11:56:46.279Z\n\nMitigation and Immediate Actions:\nFinancial institutions should validate third-party transaction authorization and reconciliation, isolate affected vendor systems when compromise is suspected, preserve evidence and coordinate incident response with the relevant regulator. Follow official bank notices; no public incident-specific technical indicators were disclosed in the filing.\n\nReferences:\nhttps://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf\nhttps://bazaarwatch.com/announcement/410570/jio-financial-services-limited-news-verification\nhttps://www.reuters.com/legal/government/indias-jio-financial-services-reports-cyber-incident-payments-bank-unit-2026-12-30/"
+          },
+          "translations": {
+            "ar": {
+              "title": "Jio Financial Services تؤكد حادث نظام مورّد لدى Jio Payments Bank واستكمال إجراءات المعالجة",
+              "type": "خبر سيبراني – هجوم سيبراني",
+              "product": "Jio Payments Bank third-party transaction system",
+              "summary": "أكدت Jio Financial Services في إفصاح للبورصة بتاريخ 30 ديسمبر أن مصرفها التابع Jio Payments Bank رصد في 19 ديسمبر حادثاً سيبرانياً طال نظام أحد الموردين الذي يدعم شبكة الوكلاء المصرفيين. وأفادت بإيقاف النظام المتأثر خلال 32 دقيقة من الرصد، واستكمال التحقيق الجنائي الرقمي وتحليل السبب الجذري والمعالجة، وإبلاغ CERT-In والجهة الرقابية المختصة في البنك المركزي الهندي CSITE-RBI. وذكرت الشركة الأم عدم وجود أثر جوهري عليها. لم يحدد الإفصاح قيمة الخسائر أو أثر الحادث على حسابات العملاء أو نقطة الدخول أو صلته بهجمات مدعومة بالذكاء الاصطناعي. ويظل مبلغ الاحتيال السابق البالغ 36.3 مليون روبية هندية منسوباً إلى التقارير المستندة إلى البلاغ الشرطي، وليس مؤكداً في الإفصاح.",
+              "recommended_action": "على المؤسسات المالية التحقق من اعتماد ومطابقة معاملات الأنظمة الخارجية، وعزل أنظمة الموردين عند الاشتباه باختراقها، وحفظ الأدلة وتنسيق الاستجابة مع الجهات الرقابية المختصة. تابع البيانات الرسمية للبنك؛ لم ينشر الإفصاح مؤشرات تقنية خاصة بالحادث.",
+              "relevant_audience": "المؤسسات المالية ومزودو خدمات الدفع وفرق مخاطر الأطراف الخارجية",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – هجوم سيبراني\n\n*المنتج:* Jio Payments Bank third-party transaction system\n*الجهة المتأثرة:* Jio Payments Bank\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n19 ديسمبر: رصد الحادث في نظام المورد وإيقاف النظام خلال 32 دقيقة بحسب الإفصاح.\n24 ديسمبر: تسجيل البلاغ الشرطي وفق التغطية السابقة.\n30 ديسمبر: إفصاح البورصة يؤكد الحادث واستكمال الإجراءات التصحيحية.\nتوثيق التقرير: 2026-12-30T11:56:46.279Z\n\n🎯 *الفئة المعنية:* المؤسسات المالية ومزودو خدمات الدفع وفرق مخاطر الأطراف الخارجية\n\n📝 *الملخص*\nأكدت Jio Financial Services في إفصاح للبورصة بتاريخ 30 ديسمبر أن مصرفها التابع Jio Payments Bank رصد في 19 ديسمبر حادثاً سيبرانياً طال نظام أحد الموردين الذي يدعم شبكة الوكلاء المصرفيين. وأفادت بإيقاف النظام المتأثر خلال 32 دقيقة من الرصد، واستكمال التحقيق الجنائي الرقمي وتحليل السبب الجذري والمعالجة، وإبلاغ CERT-In والجهة الرقابية المختصة في البنك المركزي الهندي CSITE-RBI. وذكرت الشركة الأم عدم وجود أثر جوهري عليها. لم يحدد الإفصاح قيمة الخسائر أو أثر الحادث على حسابات العملاء أو نقطة الدخول أو صلته بهجمات مدعومة بالذكاء الاصطناعي. ويظل مبلغ الاحتيال السابق البالغ 36.3 مليون روبية هندية منسوباً إلى التقارير المستندة إلى البلاغ الشرطي، وليس مؤكداً في الإفصاح.\n\n✅ *الإجراء المطلوب*\nعلى المؤسسات المالية التحقق من اعتماد ومطابقة معاملات الأنظمة الخارجية، وعزل أنظمة الموردين عند الاشتباه باختراقها، وحفظ الأدلة وتنسيق الاستجابة مع الجهات الرقابية المختصة. تابع البيانات الرسمية للبنك؛ لم ينشر الإفصاح مؤشرات تقنية خاصة بالحادث.\n\n🔗 *المصادر*\nhttps://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf\nhttps://bazaarwatch.com/announcement/410570/jio-financial-services-limited-news-verification\nhttps://www.reuters.com/legal/government/indias-jio-financial-services-reports-cyber-incident-payments-bank-unit-2026-12-30/",
+                "website": "العنوان: Jio Financial Services تؤكد حادث نظام مورّد لدى Jio Payments Bank واستكمال إجراءات المعالجة\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – هجوم سيبراني\nTLP: CLEAR\n\nنظرة عامة: أكدت Jio Financial Services في إفصاح للبورصة بتاريخ 30 ديسمبر أن مصرفها التابع Jio Payments Bank رصد في 19 ديسمبر حادثاً سيبرانياً طال نظام أحد الموردين الذي يدعم شبكة الوكلاء المصرفيين. وأفادت بإيقاف النظام المتأثر خلال 32 دقيقة من الرصد، واستكمال التحقيق الجنائي الرقمي وتحليل السبب الجذري والمعالجة، وإبلاغ CERT-In والجهة الرقابية المختصة في البنك المركزي الهندي CSITE-RBI. وذكرت الشركة الأم عدم وجود أثر جوهري عليها. لم يحدد الإفصاح قيمة الخسائر أو أثر الحادث على حسابات العملاء أو نقطة الدخول أو صلته بهجمات مدعومة بالذكاء الاصطناعي. ويظل مبلغ الاحتيال السابق البالغ 36.3 مليون روبية هندية منسوباً إلى التقارير المستندة إلى البلاغ الشرطي، وليس مؤكداً في الإفصاح.\n\nالتقنيات المتأثرة: Jio Payments Bank third-party transaction system\n\nالقطاعات المتأثرة: القطاع المالي\n\nالتسلسل الزمني:\n19 ديسمبر: رصد الحادث في نظام المورد وإيقاف النظام خلال 32 دقيقة بحسب الإفصاح.\n24 ديسمبر: تسجيل البلاغ الشرطي وفق التغطية السابقة.\n30 ديسمبر: إفصاح البورصة يؤكد الحادث واستكمال الإجراءات التصحيحية.\nتوثيق التقرير: 2026-12-30T11:56:46.279Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المؤسسات المالية التحقق من اعتماد ومطابقة معاملات الأنظمة الخارجية، وعزل أنظمة الموردين عند الاشتباه باختراقها، وحفظ الأدلة وتنسيق الاستجابة مع الجهات الرقابية المختصة. تابع البيانات الرسمية للبنك؛ لم ينشر الإفصاح مؤشرات تقنية خاصة بالحادث.\n\nالمراجع:\nhttps://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf\nhttps://bazaarwatch.com/announcement/410570/jio-financial-services-limited-news-verification\nhttps://www.reuters.com/legal/government/indias-jio-financial-services-reports-cyber-incident-payments-bank-unit-2026-12-30/"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf",
+              "https://bazaarwatch.com/announcement/410570/jio-financial-services-limited-news-verification",
+              "https://www.reuters.com/legal/government/indias-jio-financial-services-reports-cyber-incident-payments-bank-unit-2026-12-30/"
+            ],
+            "checked_at": "2026-12-30T11:56:46.279Z",
+            "reason": "Entity is affected; no evidence of deliberate sector targeting or Bahrain-specific impact."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Services"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-maybank-singapore-web-banking-incident-2026-12-27",
+      "type": "news",
+      "title": "Maybank Singapore confirms web banking cyber incident and S$227,000 in unauthorized transfers",
+      "product": "Maybank2u SG web banking",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T10:56:39.938Z",
+      "updated_at": "2026-12-30T10:56:39.938Z",
+      "display_identity": {
+        "product": "Maybank2u SG web banking",
+        "affected_organizations": [
+          {
+            "name": "Maybank Singapore",
+            "domain": "maybank2u.com.sg"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-maybank-singapore-web-banking-incident-2026-12-27",
+          "type": "Cyber News – Cyberattack",
+          "title": "Maybank Singapore confirms web banking cyber incident and S$227,000 in unauthorized transfers",
+          "product": "Maybank2u SG web banking",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T10:56:39.938Z",
+          "source_date": "2026-12-27",
+          "sources": [
+            "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+          ],
+          "summary": "Maybank Singapore disclosed on 27 December a cybersecurity incident affecting its web banking service. It detected unusual activity on 24 December and restricted web access from 25 December. About 1,160 customers were affected; 138 experienced unauthorized transfers totaling S$227,000. The bank said it would reimburse the affected customers and was coordinating investigations with MAS, CSA and police. Mobile banking, cards and ATMs remained available subject to temporary transfer safeguards; selected branches offered extended support. The bank did not identify the cause or establish an AI-tool link in this notice. This relates to Singapore, not the wider group. Delayed alert: the official notice was identified during this monitoring pass.",
+          "recommended_action": "Verify account activity and report unauthorized transactions through official bank channels. Avoid messages claiming to restore banking access, and never share passwords, PINs or one-time codes. Financial institutions should review transaction authorization, fraud detection, access controls and continuity of secure alternative channels.",
+          "relevant_audience": "Bank customers, financial-sector security and fraud teams",
+          "display_identity": {
+            "product": "Maybank2u SG web banking",
+            "affected_organizations": [
+              {
+                "name": "Maybank Singapore",
+                "domain": "maybank2u.com.sg"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Maybank2u SG web banking"
+          ],
+          "timeline": [
+            "24 December: unusual activity detected.",
+            "25 December: web banking access restricted.",
+            "27 December: bank disclosed affected customers and unauthorized transfer total.",
+            "Report recorded: 2026-12-30T10:56:39.938Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal public notice: 2026-12-27. Verified late; publication is delayed by prior discovery/review or recovery, not a new incident date.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cyberattack\n\n*Product:* Maybank2u SG web banking\n*Affected organization:* Maybank Singapore\n*Severity:* Not rated\n\n📅 *Timeline*\n24 December: unusual activity detected.\n25 December: web banking access restricted.\n27 December: bank disclosed affected customers and unauthorized transfer total.\nReport recorded: 2026-12-30T10:56:39.938Z\n\n🎯 *Relevant audience:* Bank customers, financial-sector security and fraud teams\n\n📝 *Summary*\nMaybank Singapore disclosed on 27 December a cybersecurity incident affecting its web banking service. It detected unusual activity on 24 December and restricted web access from 25 December. About 1,160 customers were affected; 138 experienced unauthorized transfers totaling S$227,000. The bank said it would reimburse the affected customers and was coordinating investigations with MAS, CSA and police. Mobile banking, cards and ATMs remained available subject to temporary transfer safeguards; selected branches offered extended support. The bank did not identify the cause or establish an AI-tool link in this notice. This relates to Singapore, not the wider group. Delayed alert: the official notice was identified during this monitoring pass.\n\n✅ *Required action*\nVerify account activity and report unauthorized transactions through official bank channels. Avoid messages claiming to restore banking access, and never share passwords, PINs or one-time codes. Financial institutions should review transaction authorization, fraud detection, access controls and continuity of secure alternative channels.\n\n🔗 *Sources*\nhttps://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+            "website": "Title: Maybank Singapore confirms web banking cyber incident and S$227,000 in unauthorized transfers\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Cyberattack\nTLP: CLEAR\n\nDelay: Original public notice: 2026-12-27. Verified late; publication is delayed by prior discovery/review or recovery, not a new incident date.\n\nOverview: Maybank Singapore disclosed on 27 December a cybersecurity incident affecting its web banking service. It detected unusual activity on 24 December and restricted web access from 25 December. About 1,160 customers were affected; 138 experienced unauthorized transfers totaling S$227,000. The bank said it would reimburse the affected customers and was coordinating investigations with MAS, CSA and police. Mobile banking, cards and ATMs remained available subject to temporary transfer safeguards; selected branches offered extended support. The bank did not identify the cause or establish an AI-tool link in this notice. This relates to Singapore, not the wider group. Delayed alert: the official notice was identified during this monitoring pass.\n\nAffected Technologies: Maybank2u SG web banking\n\nImpacted Sectors: Financial Sector\n\nTimeline:\n24 December: unusual activity detected.\n25 December: web banking access restricted.\n27 December: bank disclosed affected customers and unauthorized transfer total.\nReport recorded: 2026-12-30T10:56:39.938Z\n\nMitigation and Immediate Actions:\nVerify account activity and report unauthorized transactions through official bank channels. Avoid messages claiming to restore banking access, and never share passwords, PINs or one-time codes. Financial institutions should review transaction authorization, fraud detection, access controls and continuity of secure alternative channels.\n\nReferences:\nhttps://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+          },
+          "translations": {
+            "ar": {
+              "title": "Maybank Singapore يؤكد حادثاً سيبرانياً في الخدمات المصرفية عبر الويب وتحويلات غير مصرح بها بقيمة 227 ألف دولار سنغافوري",
+              "type": "خبر سيبراني – هجوم سيبراني",
+              "product": "Maybank2u SG web banking",
+              "summary": "أعلن Maybank Singapore في 27 ديسمبر عن حادث سيبراني طال خدماته المصرفية عبر الويب. ورصد أنشطة غير معتادة في 24 ديسمبر وقيّد الوصول عبر الويب اعتباراً من 25 ديسمبر. تأثر نحو 1,160 عميلاً، وتعرض 138 منهم لتحويلات غير مصرح بها بقيمة إجمالية 227 ألف دولار سنغافوري. وأفاد البنك بأنه سيعوض العملاء المتأثرين ويواصل التحقيق بالتنسيق مع سلطة النقد ووكالة الأمن السيبراني والشرطة في سنغافورة. استمرت خدمات التطبيق والبطاقات وأجهزة الصراف الآلي مع ضوابط مؤقتة للتحويلات، وامتدت ساعات العمل في فروع محددة. لم يحدد البنك سبب الحادث أو يثبت صلته بأدوات الذكاء الاصطناعي في هذا البيان. يتعلق الحادث بسنغافورة وليس المجموعة بأكملها. تنبيه متأخر: تم رصد البيان الرسمي خلال هذه الدورة.",
+              "recommended_action": "راجع نشاط الحساب وأبلغ عن التحويلات غير المصرح بها عبر القنوات الرسمية للبنك. تجنب الرسائل التي تدعي إعادة تفعيل الخدمات المصرفية، ولا تفصح عن كلمات المرور أو الأرقام السرية أو رموز الاستخدام لمرة واحدة. على المؤسسات المالية مراجعة ضوابط اعتماد التحويلات وكشف الاحتيال والوصول واستمرارية القنوات البديلة الآمنة.",
+              "relevant_audience": "عملاء البنوك وفرق الأمن ومكافحة الاحتيال في القطاع المالي",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإعلان الأصلي: 2026-12-27. رصد متأخر أو استعادة سجل معلق؛ لا يمثل ذلك تاريخ حادث جديد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – هجوم سيبراني\n\n*المنتج:* Maybank2u SG web banking\n*الجهة المتأثرة:* Maybank Singapore\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n24 ديسمبر: رصد نشاط غير معتاد.\n25 ديسمبر: تقييد الخدمات المصرفية عبر الويب.\n27 ديسمبر: إعلان عدد العملاء المتأثرين وإجمالي التحويلات غير المصرح بها.\nتوثيق التقرير: 2026-12-30T10:56:39.938Z\n\n🎯 *الفئة المعنية:* عملاء البنوك وفرق الأمن ومكافحة الاحتيال في القطاع المالي\n\n📝 *الملخص*\nأعلن Maybank Singapore في 27 ديسمبر عن حادث سيبراني طال خدماته المصرفية عبر الويب. ورصد أنشطة غير معتادة في 24 ديسمبر وقيّد الوصول عبر الويب اعتباراً من 25 ديسمبر. تأثر نحو 1,160 عميلاً، وتعرض 138 منهم لتحويلات غير مصرح بها بقيمة إجمالية 227 ألف دولار سنغافوري. وأفاد البنك بأنه سيعوض العملاء المتأثرين ويواصل التحقيق بالتنسيق مع سلطة النقد ووكالة الأمن السيبراني والشرطة في سنغافورة. استمرت خدمات التطبيق والبطاقات وأجهزة الصراف الآلي مع ضوابط مؤقتة للتحويلات، وامتدت ساعات العمل في فروع محددة. لم يحدد البنك سبب الحادث أو يثبت صلته بأدوات الذكاء الاصطناعي في هذا البيان. يتعلق الحادث بسنغافورة وليس المجموعة بأكملها. تنبيه متأخر: تم رصد البيان الرسمي خلال هذه الدورة.\n\n✅ *الإجراء المطلوب*\nراجع نشاط الحساب وأبلغ عن التحويلات غير المصرح بها عبر القنوات الرسمية للبنك. تجنب الرسائل التي تدعي إعادة تفعيل الخدمات المصرفية، ولا تفصح عن كلمات المرور أو الأرقام السرية أو رموز الاستخدام لمرة واحدة. على المؤسسات المالية مراجعة ضوابط اعتماد التحويلات وكشف الاحتيال والوصول واستمرارية القنوات البديلة الآمنة.\n\n🔗 *المصادر*\nhttps://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+                "website": "العنوان: Maybank Singapore يؤكد حادثاً سيبرانياً في الخدمات المصرفية عبر الويب وتحويلات غير مصرح بها بقيمة 227 ألف دولار سنغافوري\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – هجوم سيبراني\nTLP: CLEAR\n\nالتأخير: تاريخ الإعلان الأصلي: 2026-12-27. رصد متأخر أو استعادة سجل معلق؛ لا يمثل ذلك تاريخ حادث جديد.\n\nنظرة عامة: أعلن Maybank Singapore في 27 ديسمبر عن حادث سيبراني طال خدماته المصرفية عبر الويب. ورصد أنشطة غير معتادة في 24 ديسمبر وقيّد الوصول عبر الويب اعتباراً من 25 ديسمبر. تأثر نحو 1,160 عميلاً، وتعرض 138 منهم لتحويلات غير مصرح بها بقيمة إجمالية 227 ألف دولار سنغافوري. وأفاد البنك بأنه سيعوض العملاء المتأثرين ويواصل التحقيق بالتنسيق مع سلطة النقد ووكالة الأمن السيبراني والشرطة في سنغافورة. استمرت خدمات التطبيق والبطاقات وأجهزة الصراف الآلي مع ضوابط مؤقتة للتحويلات، وامتدت ساعات العمل في فروع محددة. لم يحدد البنك سبب الحادث أو يثبت صلته بأدوات الذكاء الاصطناعي في هذا البيان. يتعلق الحادث بسنغافورة وليس المجموعة بأكملها. تنبيه متأخر: تم رصد البيان الرسمي خلال هذه الدورة.\n\nالتقنيات المتأثرة: Maybank2u SG web banking\n\nالقطاعات المتأثرة: القطاع المالي\n\nالتسلسل الزمني:\n24 ديسمبر: رصد نشاط غير معتاد.\n25 ديسمبر: تقييد الخدمات المصرفية عبر الويب.\n27 ديسمبر: إعلان عدد العملاء المتأثرين وإجمالي التحويلات غير المصرح بها.\nتوثيق التقرير: 2026-12-30T10:56:39.938Z\n\nإجراءات التخفيف والإجراءات الفورية:\nراجع نشاط الحساب وأبلغ عن التحويلات غير المصرح بها عبر القنوات الرسمية للبنك. تجنب الرسائل التي تدعي إعادة تفعيل الخدمات المصرفية، ولا تفصح عن كلمات المرور أو الأرقام السرية أو رموز الاستخدام لمرة واحدة. على المؤسسات المالية مراجعة ضوابط اعتماد التحويلات وكشف الاحتيال والوصول واستمرارية القنوات البديلة الآمنة.\n\nالمراجع:\nhttps://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Original public notice: 2026-12-27. Verified late; publication is delayed by prior discovery/review or recovery, not a new incident date.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+            ],
+            "checked_at": "2026-12-30T11:56:46.279Z",
+            "reason": "Entity is affected; no evidence of deliberate sector targeting or Bahrain-specific impact."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Financial Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-sonetel-service-intrusions-2026-12-29",
+      "type": "news",
+      "title": "Sonetel expands possible account exposure to about 3,800 after cyber incidents",
+      "product": "Sonetel communications service",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T10:56:39.938Z",
+      "updated_at": "2026-12-30T10:56:39.938Z",
+      "display_identity": {
+        "product": "Sonetel communications service",
+        "affected_organizations": [
+          {
+            "name": "Sonetel AB",
+            "domain": "sonetel.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-sonetel-service-intrusions-2026-12-29",
+          "type": "Cyber News – Data Leak",
+          "title": "Sonetel expands possible account exposure to about 3,800 after cyber incidents",
+          "product": "Sonetel communications service",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T10:56:39.938Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://sonetel.com/en/investor-relations/press-releases/7F7EC27354407299/?from=list",
+            "https://sonetel.com/en/investor-relations/press-releases/693042A075F12A54/?from=hub"
+          ],
+          "summary": "Sonetel's 29 December issuer update revised the preliminary scope of an intrusion disclosed on 21 December from just over 1,100 to up to about 3,800 user accounts. Login information was or may have been exposed for the newly identified accounts. The attacker also reached a test project containing employee communications and some customer data. A separate incident on 25 December involved unauthorized international calls, was stopped the same day and briefly disrupted call forwarding. The company has found no link between the incidents so far. Incoming call forwarding and web calling had resumed at the time of the update, but mobile-app and some other calling functions remained disabled. The count is preliminary; Bahrain-specific impact and data-field details are not confirmed. Delayed alert: the 29 December update was identified in this pass.",
+          "recommended_action": "Users should review account and calling activity, follow official Sonetel notices and change exposed or reused passwords through a trusted channel. Organizations relying on Sonetel should confirm alternative communications channels and investigate unexplained charges.",
+          "relevant_audience": "Sonetel customers and communications-service operators",
+          "display_identity": {
+            "product": "Sonetel communications service",
+            "affected_organizations": [
+              {
+                "name": "Sonetel AB",
+                "domain": "sonetel.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Sonetel communications service"
+          ],
+          "timeline": [
+            "21 December: first intrusion disclosed.",
+            "22 December: preliminary scope of over 1,100 accounts announced.",
+            "25 December: second incident stopped.",
+            "29 December: revised potential scope and service status disclosed.",
+            "Report recorded: 2026-12-30T10:56:39.938Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal public notice: 2026-12-29. Verified late; publication is delayed by prior discovery/review or recovery, not a new incident date.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Sonetel communications service\n*Affected organization:* Sonetel AB\n*Severity:* Not rated\n\n📅 *Timeline*\n21 December: first intrusion disclosed.\n22 December: preliminary scope of over 1,100 accounts announced.\n25 December: second incident stopped.\n29 December: revised potential scope and service status disclosed.\nReport recorded: 2026-12-30T10:56:39.938Z\n\n🎯 *Relevant audience:* Sonetel customers and communications-service operators\n\n📝 *Summary*\nSonetel's 29 December issuer update revised the preliminary scope of an intrusion disclosed on 21 December from just over 1,100 to up to about 3,800 user accounts. Login information was or may have been exposed for the newly identified accounts. The attacker also reached a test project containing employee communications and some customer data. A separate incident on 25 December involved unauthorized international calls, was stopped the same day and briefly disrupted call forwarding. The company has found no link between the incidents so far. Incoming call forwarding and web calling had resumed at the time of the update, but mobile-app and some other calling functions remained disabled. The count is preliminary; Bahrain-specific impact and data-field details are not confirmed. Delayed alert: the 29 December update was identified in this pass.\n\n✅ *Required action*\nUsers should review account and calling activity, follow official Sonetel notices and change exposed or reused passwords through a trusted channel. Organizations relying on Sonetel should confirm alternative communications channels and investigate unexplained charges.\n\n🔗 *Sources*\nhttps://sonetel.com/en/investor-relations/press-releases/7F7EC27354407299/?from=list\nhttps://sonetel.com/en/investor-relations/press-releases/693042A075F12A54/?from=hub",
+            "website": "Title: Sonetel expands possible account exposure to about 3,800 after cyber incidents\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nDelay: Original public notice: 2026-12-29. Verified late; publication is delayed by prior discovery/review or recovery, not a new incident date.\n\nOverview: Sonetel's 29 December issuer update revised the preliminary scope of an intrusion disclosed on 21 December from just over 1,100 to up to about 3,800 user accounts. Login information was or may have been exposed for the newly identified accounts. The attacker also reached a test project containing employee communications and some customer data. A separate incident on 25 December involved unauthorized international calls, was stopped the same day and briefly disrupted call forwarding. The company has found no link between the incidents so far. Incoming call forwarding and web calling had resumed at the time of the update, but mobile-app and some other calling functions remained disabled. The count is preliminary; Bahrain-specific impact and data-field details are not confirmed. Delayed alert: the 29 December update was identified in this pass.\n\nAffected Technologies: Sonetel communications service\n\nImpacted Sectors: Telecommunications Sector\n\nTimeline:\n21 December: first intrusion disclosed.\n22 December: preliminary scope of over 1,100 accounts announced.\n25 December: second incident stopped.\n29 December: revised potential scope and service status disclosed.\nReport recorded: 2026-12-30T10:56:39.938Z\n\nMitigation and Immediate Actions:\nUsers should review account and calling activity, follow official Sonetel notices and change exposed or reused passwords through a trusted channel. Organizations relying on Sonetel should confirm alternative communications channels and investigate unexplained charges.\n\nReferences:\nhttps://sonetel.com/en/investor-relations/press-releases/7F7EC27354407299/?from=list\nhttps://sonetel.com/en/investor-relations/press-releases/693042A075F12A54/?from=hub"
+          },
+          "translations": {
+            "ar": {
+              "title": "Sonetel توسع تقدير الحسابات المحتمل تأثرها إلى نحو 3,800 بعد حادثين سيبرانيين",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "Sonetel communications service",
+              "summary": "حدّثت Sonetel في بيانها الصادر في 29 ديسمبر التقدير الأولي لحادث أعلن عنه في 21 ديسمبر، من أكثر بقليل من 1,100 إلى ما يصل إلى نحو 3,800 حساب مستخدم. كُشفت بيانات تسجيل الدخول للحسابات الإضافية أو يحتمل كشفها. ووصل المهاجم أيضاً إلى مشروع اختباري يتضمن مراسلات موظفين وبعض بيانات العملاء. وشمل حادث منفصل في 25 ديسمبر مكالمات دولية غير مصرح بها، وتم إيقافه في اليوم نفسه وأدى إلى انقطاع مؤقت في تحويل المكالمات. لم تجد الشركة حتى الآن ارتباطاً بين الحادثين. واستؤنف تحويل المكالمات الواردة والاتصال عبر الويب وقت البيان، بينما بقي الاتصال عبر تطبيق الهاتف وبعض الوظائف الأخرى معطلاً. العدد أولي، ولم يتأكد الأثر في البحرين أو تفاصيل حقول البيانات. تنبيه متأخر: تم رصد تحديث 29 ديسمبر خلال هذه الدورة.",
+              "recommended_action": "على المستخدمين مراجعة نشاط الحساب والمكالمات ومتابعة بيانات Sonetel الرسمية وتغيير كلمات المرور المكشوفة أو المعاد استخدامها عبر قناة موثوقة. وعلى الجهات التي تعتمد على الخدمة التحقق من قنوات الاتصال البديلة والتحقيق في الرسوم غير المبررة.",
+              "relevant_audience": "عملاء Sonetel ومشغلو خدمات الاتصالات",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإعلان الأصلي: 2026-12-29. رصد متأخر أو استعادة سجل معلق؛ لا يمثل ذلك تاريخ حادث جديد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* Sonetel communications service\n*الجهة المتأثرة:* Sonetel AB\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n21 ديسمبر: الإعلان عن الحادث الأول.\n22 ديسمبر: الإعلان عن نطاق أولي لأكثر من 1,100 حساب.\n25 ديسمبر: إيقاف الحادث الثاني.\n29 ديسمبر: إعلان النطاق المحتمل المحدّث وحالة الخدمات.\nتوثيق التقرير: 2026-12-30T10:56:39.938Z\n\n🎯 *الفئة المعنية:* عملاء Sonetel ومشغلو خدمات الاتصالات\n\n📝 *الملخص*\nحدّثت Sonetel في بيانها الصادر في 29 ديسمبر التقدير الأولي لحادث أعلن عنه في 21 ديسمبر، من أكثر بقليل من 1,100 إلى ما يصل إلى نحو 3,800 حساب مستخدم. كُشفت بيانات تسجيل الدخول للحسابات الإضافية أو يحتمل كشفها. ووصل المهاجم أيضاً إلى مشروع اختباري يتضمن مراسلات موظفين وبعض بيانات العملاء. وشمل حادث منفصل في 25 ديسمبر مكالمات دولية غير مصرح بها، وتم إيقافه في اليوم نفسه وأدى إلى انقطاع مؤقت في تحويل المكالمات. لم تجد الشركة حتى الآن ارتباطاً بين الحادثين. واستؤنف تحويل المكالمات الواردة والاتصال عبر الويب وقت البيان، بينما بقي الاتصال عبر تطبيق الهاتف وبعض الوظائف الأخرى معطلاً. العدد أولي، ولم يتأكد الأثر في البحرين أو تفاصيل حقول البيانات. تنبيه متأخر: تم رصد تحديث 29 ديسمبر خلال هذه الدورة.\n\n✅ *الإجراء المطلوب*\nعلى المستخدمين مراجعة نشاط الحساب والمكالمات ومتابعة بيانات Sonetel الرسمية وتغيير كلمات المرور المكشوفة أو المعاد استخدامها عبر قناة موثوقة. وعلى الجهات التي تعتمد على الخدمة التحقق من قنوات الاتصال البديلة والتحقيق في الرسوم غير المبررة.\n\n🔗 *المصادر*\nhttps://sonetel.com/en/investor-relations/press-releases/7F7EC27354407299/?from=list\nhttps://sonetel.com/en/investor-relations/press-releases/693042A075F12A54/?from=hub",
+                "website": "العنوان: Sonetel توسع تقدير الحسابات المحتمل تأثرها إلى نحو 3,800 بعد حادثين سيبرانيين\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nالتأخير: تاريخ الإعلان الأصلي: 2026-12-29. رصد متأخر أو استعادة سجل معلق؛ لا يمثل ذلك تاريخ حادث جديد.\n\nنظرة عامة: حدّثت Sonetel في بيانها الصادر في 29 ديسمبر التقدير الأولي لحادث أعلن عنه في 21 ديسمبر، من أكثر بقليل من 1,100 إلى ما يصل إلى نحو 3,800 حساب مستخدم. كُشفت بيانات تسجيل الدخول للحسابات الإضافية أو يحتمل كشفها. ووصل المهاجم أيضاً إلى مشروع اختباري يتضمن مراسلات موظفين وبعض بيانات العملاء. وشمل حادث منفصل في 25 ديسمبر مكالمات دولية غير مصرح بها، وتم إيقافه في اليوم نفسه وأدى إلى انقطاع مؤقت في تحويل المكالمات. لم تجد الشركة حتى الآن ارتباطاً بين الحادثين. واستؤنف تحويل المكالمات الواردة والاتصال عبر الويب وقت البيان، بينما بقي الاتصال عبر تطبيق الهاتف وبعض الوظائف الأخرى معطلاً. العدد أولي، ولم يتأكد الأثر في البحرين أو تفاصيل حقول البيانات. تنبيه متأخر: تم رصد تحديث 29 ديسمبر خلال هذه الدورة.\n\nالتقنيات المتأثرة: Sonetel communications service\n\nالقطاعات المتأثرة: قطاع الاتصالات\n\nالتسلسل الزمني:\n21 ديسمبر: الإعلان عن الحادث الأول.\n22 ديسمبر: الإعلان عن نطاق أولي لأكثر من 1,100 حساب.\n25 ديسمبر: إيقاف الحادث الثاني.\n29 ديسمبر: إعلان النطاق المحتمل المحدّث وحالة الخدمات.\nتوثيق التقرير: 2026-12-30T10:56:39.938Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المستخدمين مراجعة نشاط الحساب والمكالمات ومتابعة بيانات Sonetel الرسمية وتغيير كلمات المرور المكشوفة أو المعاد استخدامها عبر قناة موثوقة. وعلى الجهات التي تعتمد على الخدمة التحقق من قنوات الاتصال البديلة والتحقيق في الرسوم غير المبررة.\n\nالمراجع:\nhttps://sonetel.com/en/investor-relations/press-releases/7F7EC27354407299/?from=list\nhttps://sonetel.com/en/investor-relations/press-releases/693042A075F12A54/?from=hub"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Original public notice: 2026-12-29. Verified late; publication is delayed by prior discovery/review or recovery, not a new incident date.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://sonetel.com/en/investor-relations/press-releases/7F7EC27354407299/?from=list",
+              "https://sonetel.com/en/investor-relations/press-releases/693042A075F12A54/?from=hub"
+            ],
+            "checked_at": "2026-12-30T11:56:46.279Z",
+            "reason": "Entity is affected; no evidence of deliberate sector targeting or Bahrain-specific impact."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Telecommunications Sector"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "news-live-oscar-health-texas-breach-2026-12-28",
+      "type": "news",
+      "title": "Texas regulator lists 1.58 million residents affected by Oscar Health data breach",
+      "product": "Oscar Health member information",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T10:05:13.594Z",
+      "updated_at": "2026-12-30T10:05:13.594Z",
+      "display_identity": {
+        "product": "Oscar Health member information",
+        "affected_organizations": [
+          {
+            "name": "Oscar Management Corp. / Oscar Health",
+            "domain": "hioscar.com"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-oscar-health-texas-breach-2026-12-28",
+          "type": "Cyber News – Data Leak",
+          "title": "Texas regulator lists 1.58 million residents affected by Oscar Health data breach",
+          "product": "Oscar Health member information",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T10:05:13.594Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+          ],
+          "summary": "The Texas Attorney General's public breach register lists Oscar Management Corp. with 1,584,789 Texas residents affected. The reported categories include names, Social Security numbers, medical and health insurance information. The register indicates notification by website and mail and a publication date of 28 December. This is the verified Texas count, not a verified nationwide count. The initial intrusion details, national scope and any local impact remain unconfirmed in the directly accessible evidence. Delayed alert: the official register entry was first verified during the previous monitoring pass after its archive cutoff.",
+          "recommended_action": "Affected individuals should verify notices through Oscar's official website, monitor insurance statements and financial accounts, and consider appropriate identity-protection measures. Healthcare and insurance security teams should review access controls and investigate unexpected activity against patient and member records.",
+          "relevant_audience": "Affected insured individuals and healthcare/insurance security teams",
+          "display_identity": {
+            "product": "Oscar Health member information",
+            "affected_organizations": [
+              {
+                "name": "Oscar Management Corp. / Oscar Health",
+                "domain": "hioscar.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Oscar Health member information"
+          ],
+          "timeline": [
+            "28 December: Texas breach record published.",
+            "30 December: official Texas entry verified at 10:05 UTC.",
+            "Report recorded: 2026-12-30T10:05:13.594Z"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nOriginal public notice: 2026-12-28. Verified late; publication is delayed by prior discovery/review or recovery, not a new incident date.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Data Leak\n\n*Product:* Oscar Health member information\n*Affected organization:* Oscar Management Corp. / Oscar Health\n*Severity:* Not rated\n\n📅 *Timeline*\n28 December: Texas breach record published.\n30 December: official Texas entry verified at 10:05 UTC.\nReport recorded: 2026-12-30T10:05:13.594Z\n\n🎯 *Relevant audience:* Affected insured individuals and healthcare/insurance security teams\n\n📝 *Summary*\nThe Texas Attorney General's public breach register lists Oscar Management Corp. with 1,584,789 Texas residents affected. The reported categories include names, Social Security numbers, medical and health insurance information. The register indicates notification by website and mail and a publication date of 28 December. This is the verified Texas count, not a verified nationwide count. The initial intrusion details, national scope and any local impact remain unconfirmed in the directly accessible evidence. Delayed alert: the official register entry was first verified during the previous monitoring pass after its archive cutoff.\n\n✅ *Required action*\nAffected individuals should verify notices through Oscar's official website, monitor insurance statements and financial accounts, and consider appropriate identity-protection measures. Healthcare and insurance security teams should review access controls and investigate unexpected activity against patient and member records.\n\n🔗 *Sources*\nhttps://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
+            "website": "Title: Texas regulator lists 1.58 million residents affected by Oscar Health data breach\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Data Leak\nTLP: CLEAR\n\nDelay: Original public notice: 2026-12-28. Verified late; publication is delayed by prior discovery/review or recovery, not a new incident date.\n\nOverview: The Texas Attorney General's public breach register lists Oscar Management Corp. with 1,584,789 Texas residents affected. The reported categories include names, Social Security numbers, medical and health insurance information. The register indicates notification by website and mail and a publication date of 28 December. This is the verified Texas count, not a verified nationwide count. The initial intrusion details, national scope and any local impact remain unconfirmed in the directly accessible evidence. Delayed alert: the official register entry was first verified during the previous monitoring pass after its archive cutoff.\n\nAffected Technologies: Oscar Health member information\n\nImpacted Sectors: Healthcare / Insurance\n\nTimeline:\n28 December: Texas breach record published.\n30 December: official Texas entry verified at 10:05 UTC.\nReport recorded: 2026-12-30T10:05:13.594Z\n\nMitigation and Immediate Actions:\nAffected individuals should verify notices through Oscar's official website, monitor insurance statements and financial accounts, and consider appropriate identity-protection measures. Healthcare and insurance security teams should review access controls and investigate unexpected activity against patient and member records.\n\nReferences:\nhttps://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+          },
+          "translations": {
+            "ar": {
+              "title": "سجل تكساس يوضح تأثر 1.58 مليون من سكان الولاية بتسريب بيانات Oscar Health",
+              "type": "خبر سيبراني – تسريب بيانات",
+              "product": "Oscar Health member information",
+              "summary": "أدرج سجل تسريبات البيانات العلني لدى المدعي العام لتكساس شركة Oscar Management Corp. مع تأثر 1,584,789 من سكان الولاية. وتشمل فئات البيانات الأسماء وأرقام الضمان الاجتماعي والمعلومات الطبية ومعلومات التأمين الصحي. ويشير السجل إلى الإخطار عبر الموقع والبريد وإلى نشر السجل في 28 ديسمبر. هذا عدد سكان تكساس المتأثرين الذي تم التحقق منه، وليس إجمالي المتأثرين على مستوى الولايات المتحدة. لم تؤكد الأدلة الرسمية المتاحة مباشرة تفاصيل الاختراق الأولي أو النطاق الوطني أو أي أثر محلي. تنبيه متأخر: تم التحقق من السجل الرسمي لأول مرة في الدورة السابقة بعد إغلاق سجل النشر.",
+              "recommended_action": "على المتأثرين التحقق من الإخطارات عبر موقع Oscar الرسمي ومراجعة بيانات التأمين والحسابات المالية والنظر في تدابير مناسبة لحماية الهوية. وعلى فرق الأمن في قطاعي الصحة والتأمين مراجعة ضوابط الوصول والتحقق من الأنشطة غير المعتادة المتعلقة بسجلات المرضى والمشتركين.",
+              "relevant_audience": "المؤمن عليهم المتأثرون وفرق الأمن في قطاعي الصحة والتأمين",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتاريخ الإعلان الأصلي: 2026-12-28. رصد متأخر أو استعادة سجل معلق؛ لا يمثل ذلك تاريخ حادث جديد.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تسريب بيانات\n\n*المنتج:* Oscar Health member information\n*الجهة المتأثرة:* Oscar Management Corp. / Oscar Health\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n28 ديسمبر: نشر سجل تسريب البيانات في تكساس.\n30 ديسمبر: التحقق من السجل الرسمي عند 10:05 بالتوقيت العالمي.\nتوثيق التقرير: 2026-12-30T10:05:13.594Z\n\n🎯 *الفئة المعنية:* المؤمن عليهم المتأثرون وفرق الأمن في قطاعي الصحة والتأمين\n\n📝 *الملخص*\nأدرج سجل تسريبات البيانات العلني لدى المدعي العام لتكساس شركة Oscar Management Corp. مع تأثر 1,584,789 من سكان الولاية. وتشمل فئات البيانات الأسماء وأرقام الضمان الاجتماعي والمعلومات الطبية ومعلومات التأمين الصحي. ويشير السجل إلى الإخطار عبر الموقع والبريد وإلى نشر السجل في 28 ديسمبر. هذا عدد سكان تكساس المتأثرين الذي تم التحقق منه، وليس إجمالي المتأثرين على مستوى الولايات المتحدة. لم تؤكد الأدلة الرسمية المتاحة مباشرة تفاصيل الاختراق الأولي أو النطاق الوطني أو أي أثر محلي. تنبيه متأخر: تم التحقق من السجل الرسمي لأول مرة في الدورة السابقة بعد إغلاق سجل النشر.\n\n✅ *الإجراء المطلوب*\nعلى المتأثرين التحقق من الإخطارات عبر موقع Oscar الرسمي ومراجعة بيانات التأمين والحسابات المالية والنظر في تدابير مناسبة لحماية الهوية. وعلى فرق الأمن في قطاعي الصحة والتأمين مراجعة ضوابط الوصول والتحقق من الأنشطة غير المعتادة المتعلقة بسجلات المرضى والمشتركين.\n\n🔗 *المصادر*\nhttps://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
+                "website": "العنوان: سجل تكساس يوضح تأثر 1.58 مليون من سكان الولاية بتسريب بيانات Oscar Health\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تسريب بيانات\nTLP: CLEAR\n\nالتأخير: تاريخ الإعلان الأصلي: 2026-12-28. رصد متأخر أو استعادة سجل معلق؛ لا يمثل ذلك تاريخ حادث جديد.\n\nنظرة عامة: أدرج سجل تسريبات البيانات العلني لدى المدعي العام لتكساس شركة Oscar Management Corp. مع تأثر 1,584,789 من سكان الولاية. وتشمل فئات البيانات الأسماء وأرقام الضمان الاجتماعي والمعلومات الطبية ومعلومات التأمين الصحي. ويشير السجل إلى الإخطار عبر الموقع والبريد وإلى نشر السجل في 28 ديسمبر. هذا عدد سكان تكساس المتأثرين الذي تم التحقق منه، وليس إجمالي المتأثرين على مستوى الولايات المتحدة. لم تؤكد الأدلة الرسمية المتاحة مباشرة تفاصيل الاختراق الأولي أو النطاق الوطني أو أي أثر محلي. تنبيه متأخر: تم التحقق من السجل الرسمي لأول مرة في الدورة السابقة بعد إغلاق سجل النشر.\n\nالتقنيات المتأثرة: Oscar Health member information\n\nالقطاعات المتأثرة: الصحة والتأمين\n\nالتسلسل الزمني:\n28 ديسمبر: نشر سجل تسريب البيانات في تكساس.\n30 ديسمبر: التحقق من السجل الرسمي عند 10:05 بالتوقيت العالمي.\nتوثيق التقرير: 2026-12-30T10:05:13.594Z\n\nإجراءات التخفيف والإجراءات الفورية:\nعلى المتأثرين التحقق من الإخطارات عبر موقع Oscar الرسمي ومراجعة بيانات التأمين والحسابات المالية والنظر في تدابير مناسبة لحماية الهوية. وعلى فرق الأمن في قطاعي الصحة والتأمين مراجعة ضوابط الوصول والتحقق من الأنشطة غير المعتادة المتعلقة بسجلات المرضى والمشتركين.\n\nالمراجع:\nhttps://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Original public notice: 2026-12-28. Verified late; publication is delayed by prior discovery/review or recovery, not a new incident date.",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+            ],
+            "checked_at": "2026-12-30T11:56:46.279Z",
+            "reason": "Entity is affected; no evidence of deliberate sector targeting or Bahrain-specific impact."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [
+            "Healthcare / Insurance"
+          ]
+        }
+      ]
+    },
     {
       "id": "vuln-live-mailcow-sogo-unauthenticated-file-access-2026-12-28",
       "type": "vulnerability",
@@ -18085,94 +18509,6 @@
             "checked_at": "2026-12-27T21:58:51.305Z",
             "reason": "No verified evidence of deliberate sector targeting."
           }
-        }
-      ]
-    },
-    {
-      "id": "news-live-jio-payments-bank-supplier-cyber-fraud-2026-12-26",
-      "type": "news",
-      "title": "Police investigate cyber fraud affecting Jio Payments Bank through outsourced system",
-      "product": "Jio Payments Bank third-party transaction system",
-      "cves": [],
-      "severity": "Not rated",
-      "first_reported_at": "2026-12-27T19:57:34.421Z",
-      "updated_at": "2026-12-27T19:57:34.421Z",
-      "display_identity": {
-        "product": "Jio Payments Bank third-party transaction system",
-        "affected_organizations": [
-          {
-            "name": "Jio Payments Bank",
-            "domain": "jiopayments.bank.in"
-          }
-        ]
-      },
-      "events": [
-        {
-          "id": "evt-live-jio-payments-bank-supplier-cyber-fraud-2026-12-26",
-          "type": "Cyber News – Cyberattack",
-          "title": "Police investigate cyber fraud affecting Jio Payments Bank through outsourced system",
-          "product": "Jio Payments Bank third-party transaction system",
-          "severity": "Not rated",
-          "reported_at": "2026-12-27T19:57:34.421Z",
-          "source_date": "2026-12-26",
-          "source_published_at": "2026-12-26T04:26:00Z",
-          "cves": [],
-          "sources": [
-            "https://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms"
-          ],
-          "summary": "The Times of India reports from a police complaint filed by Jio Payments Bank on 24 December and quotes a Navi Mumbai cyber police inspector. According to the complaint, the bank detected compromise of an outsourced transaction-processing system on 19 December and reported 110 unauthorized transfers totaling approximately INR 36.3 million. The affected system was shut down, stopping unauthorized transfers; police reported freezing approximately INR 6.8 million. The precise entry point, customer-account impact, wider service availability and any link to AI-assisted attacks remain unconfirmed. A bank-issued public statement was not obtained.",
-          "recommended_action": "No public incident-specific technical mitigation or indicators were released. Financial institutions using outsourced transaction processing should validate supplier access, transaction reconciliation and fraud-control effectiveness.",
-          "relevant_audience": "Financial institutions, payment service providers and third-party risk teams",
-          "display_identity": {
-            "product": "Jio Payments Bank third-party transaction system",
-            "affected_organizations": [
-              {
-                "name": "Jio Payments Bank",
-                "domain": "jiopayments.bank.in"
-              }
-            ]
-          },
-          "affected_technologies": [
-            "Outsourced transaction-processing system (specific vulnerability unconfirmed)"
-          ],
-          "timeline": [
-            "19 Dec 2026: reported detection and unauthorized transfers.",
-            "24 Dec 2026: bank complaint filed with police.",
-            "26 Dec 2026 04:26 UTC: report quoting police.",
-            "Report recorded: 2026-12-27T19:57:34.421Z"
-          ],
-          "formats": {
-            "chat": "*Delayed alert*\nOriginal publication: 26 December 2026, 04:26 UTC. Continuing relevance: significant fraud through an outsourced financial system. First verified in the current pass; earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cyberattack\n\n*Product:* Jio Payments Bank third-party transaction system\n*Affected organization:* Jio Payments Bank\n*Severity:* Not rated\n\n📅 *Timeline*\n19 Dec 2026: reported detection and unauthorized transfers.\n24 Dec 2026: bank complaint filed with police.\n26 Dec 2026 04:26 UTC: report quoting police.\nReport recorded: 2026-12-27T19:57:34.421Z\n\n🎯 *Relevant audience:* Financial institutions, payment service providers and third-party risk teams\n\n📝 *Summary*\nThe Times of India reports from a police complaint filed by Jio Payments Bank on 24 December and quotes a Navi Mumbai cyber police inspector. According to the complaint, the bank detected compromise of an outsourced transaction-processing system on 19 December and reported 110 unauthorized transfers totaling approximately INR 36.3 million. The affected system was shut down, stopping unauthorized transfers; police reported freezing approximately INR 6.8 million. The precise entry point, customer-account impact, wider service availability and any link to AI-assisted attacks remain unconfirmed. A bank-issued public statement was not obtained.\n\n✅ *Required action*\nNo public incident-specific technical mitigation or indicators were released. Financial institutions using outsourced transaction processing should validate supplier access, transaction reconciliation and fraud-control effectiveness.\n\n🔗 *Sources*\nhttps://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms",
-            "website": "Title: Police investigate cyber fraud affecting Jio Payments Bank through outsourced system\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: Not available\nThreat Type: Cyber News – Cyberattack\nTLP: CLEAR\nCVE: N/A\n\nDelay: First verified in the current pass; earlier omission cause unknown. Original publication 26 December 2026, 04:26 UTC.\n\nOverview: The Times of India reports from a police complaint filed by Jio Payments Bank on 24 December and quotes a Navi Mumbai cyber police inspector. According to the complaint, the bank detected compromise of an outsourced transaction-processing system on 19 December and reported 110 unauthorized transfers totaling approximately INR 36.3 million. The affected system was shut down, stopping unauthorized transfers; police reported freezing approximately INR 6.8 million. The precise entry point, customer-account impact, wider service availability and any link to AI-assisted attacks remain unconfirmed. A bank-issued public statement was not obtained.\n\nAffected Technologies: Outsourced transaction-processing system (specific vulnerability unconfirmed)\n\nImpacted Sectors: Financial Services\n\nTimeline:\n19 Dec 2026: reported detection and unauthorized transfers.\n24 Dec 2026: bank complaint filed with police.\n26 Dec 2026 04:26 UTC: report quoting police.\nReport recorded: 2026-12-27T19:57:34.421Z\n\nMitigation and Immediate Actions:\nNo public incident-specific technical mitigation or indicators were released. Financial institutions using outsourced transaction processing should validate supplier access, transaction reconciliation and fraud-control effectiveness.\n\nReferences:\nhttps://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms"
-          },
-          "translations": {
-            "ar": {
-              "title": "الشرطة تحقق في احتيال سيبراني لدى بنك Jio Payments Bank عبر نظام خارجي",
-              "type": "خبر سيبراني – هجوم سيبراني",
-              "product": "نظام معالجة معاملات خارجي لبنك Jio Payments Bank",
-              "summary": "أفادت صحيفة Times of India استنادًا إلى بلاغ قدمه بنك Jio Payments Bank للشرطة في 24 ديسمبر، ونقلت تصريحًا عن مفتش شرطة الجرائم السيبرانية في نافي مومباي. وبحسب البلاغ، اكتشف البنك اختراق نظام خارجي لمعالجة المعاملات في 19 ديسمبر وأبلغ عن 110 عمليات تحويل غير مصرح بها بلغت نحو 36.3 مليون روبية هندية. أوقف النظام المتأثر فتوقفت التحويلات غير المصرح بها، وأفادت الشرطة بتجميد نحو 6.8 مليون روبية. لم تتأكد نقطة الدخول أو التأثير على حسابات العملاء والخدمات الأوسع أو وجود ارتباط بهجمات مدعومة بالذكاء الاصطناعي. لم يتسن الحصول على بيان علني صادر عن البنك.",
-              "recommended_action": "لم تُنشر إجراءات تخفيف فنية خاصة بالحادث أو مؤشرات اختراق علنية. على المؤسسات المالية التي تستعين بمزودين خارجيين لمعالجة المعاملات التحقق من صلاحيات المزود وتسوية المعاملات وفعالية ضوابط مكافحة الاحتيال.",
-              "relevant_audience": "المؤسسات المالية ومزودو خدمات الدفع وفرق مخاطر الأطراف الثالثة",
-              "formats": {
-                "chat": "*تنبيه متأخر*\nنُشر التقرير في 26 ديسمبر 2026 الساعة 04:26 UTC. لا يزال الحادث مهمًا لارتباطه باحتيال مالي عبر نظام خارجي. تم التحقق لأول مرة في هذه الدورة؛ وسبب عدم رصده سابقًا غير معلوم.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – هجوم سيبراني\n\n*المنتج:* نظام معالجة معاملات خارجي لبنك Jio Payments Bank\n*الجهة المتأثرة:* Jio Payments Bank\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n19 ديسمبر 2026: رصد الحادث والتحويلات غير المصرح بها بحسب البلاغ.\n24 ديسمبر 2026: تقديم البلاغ للشرطة.\n26 ديسمبر 2026 04:26 UTC: نشر تقرير ينقل تصريح الشرطة.\nتوثيق التقرير: 2026-12-27T19:57:34.421Z\n\n🎯 *الفئة المعنية:* المؤسسات المالية ومزودو خدمات الدفع وفرق مخاطر الأطراف الثالثة\n\n📝 *الملخص*\nأفادت صحيفة Times of India استنادًا إلى بلاغ قدمه بنك Jio Payments Bank للشرطة في 24 ديسمبر، ونقلت تصريحًا عن مفتش شرطة الجرائم السيبرانية في نافي مومباي. وبحسب البلاغ، اكتشف البنك اختراق نظام خارجي لمعالجة المعاملات في 19 ديسمبر وأبلغ عن 110 عمليات تحويل غير مصرح بها بلغت نحو 36.3 مليون روبية هندية. أوقف النظام المتأثر فتوقفت التحويلات غير المصرح بها، وأفادت الشرطة بتجميد نحو 6.8 مليون روبية. لم تتأكد نقطة الدخول أو التأثير على حسابات العملاء والخدمات الأوسع أو وجود ارتباط بهجمات مدعومة بالذكاء الاصطناعي. لم يتسن الحصول على بيان علني صادر عن البنك.\n\n✅ *الإجراء المطلوب*\nلم تُنشر إجراءات تخفيف فنية خاصة بالحادث أو مؤشرات اختراق علنية. على المؤسسات المالية التي تستعين بمزودين خارجيين لمعالجة المعاملات التحقق من صلاحيات المزود وتسوية المعاملات وفعالية ضوابط مكافحة الاحتيال.\n\n🔗 *المصادر*\nhttps://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms",
-                "website": "العنوان: الشرطة تحقق في احتيال سيبراني لدى بنك Jio Payments Bank عبر نظام خارجي\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – هجوم سيبراني\nTLP: CLEAR\nCVE: لا ينطبق\n\nالتأخر: تم التحقق لأول مرة في هذه الدورة؛ وسبب عدم رصده سابقًا غير معلوم. تاريخ النشر 26 ديسمبر 2026 الساعة 04:26 UTC.\n\nنظرة عامة: أفادت صحيفة Times of India استنادًا إلى بلاغ قدمه بنك Jio Payments Bank للشرطة في 24 ديسمبر، ونقلت تصريحًا عن مفتش شرطة الجرائم السيبرانية في نافي مومباي. وبحسب البلاغ، اكتشف البنك اختراق نظام خارجي لمعالجة المعاملات في 19 ديسمبر وأبلغ عن 110 عمليات تحويل غير مصرح بها بلغت نحو 36.3 مليون روبية هندية. أوقف النظام المتأثر فتوقفت التحويلات غير المصرح بها، وأفادت الشرطة بتجميد نحو 6.8 مليون روبية. لم تتأكد نقطة الدخول أو التأثير على حسابات العملاء والخدمات الأوسع أو وجود ارتباط بهجمات مدعومة بالذكاء الاصطناعي. لم يتسن الحصول على بيان علني صادر عن البنك.\n\nالتقنيات المتأثرة: نظام خارجي لمعالجة المعاملات (لم تتأكد الثغرة المحددة)\n\nالقطاعات المتأثرة: القطاع المالي\n\nالتسلسل الزمني:\n19 ديسمبر 2026: رصد الحادث والتحويلات غير المصرح بها بحسب البلاغ.\n24 ديسمبر 2026: تقديم البلاغ للشرطة.\n26 ديسمبر 2026 04:26 UTC: نشر تقرير ينقل تصريح الشرطة.\nتوثيق التقرير: 2026-12-27T19:57:34.421Z\n\nإجراءات التخفيف والإجراءات الفورية:\nلم تُنشر إجراءات تخفيف فنية خاصة بالحادث أو مؤشرات اختراق علنية. على المؤسسات المالية التي تستعين بمزودين خارجيين لمعالجة المعاملات التحقق من صلاحيات المزود وتسوية المعاملات وفعالية ضوابط مكافحة الاحتيال.\n\nالمراجع:\nhttps://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms"
-              }
-            }
-          },
-          "targeting": {
-            "status": "unknown",
-            "sectors": [],
-            "sources": [
-              "https://timesofindia.indiatimes.com/city/navi-mumbai/jio-payments-bank-suffers-rs-3-63-crore-cyber-fraud-after-hackers-compromise-a-software-firms-system-triggering-110-unauthorised-transfers-police-trace-funds-to-mule-accounts-across-india/articleshow/137053226.cms"
-            ],
-            "checked_at": "2026-12-27T19:57:34.421Z",
-            "reason": "A financial institution was affected; deliberate targeting of the wider financial sector or link to another campaign is not established."
-          },
-          "delayed_alert": true,
-          "impacted_sectors": [
-            "Financial Services"
-          ],
-          "delay_reason": "First verified in the current discovery pass; earlier omission cause unknown."
         }
       ]
     },
@@ -149855,7 +150191,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T09:58:00.443Z"
+    "last_verified_event_at": "2026-12-30T11:56:46.279Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
