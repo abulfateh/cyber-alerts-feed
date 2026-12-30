@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T05:59:05.421Z",
+    "last_included_at": "2026-12-30T08:57:24.420Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,92 @@
     }
   },
   "counts": {
-    "records": 2298,
+    "records": 2299,
     "vulnerability": 573,
-    "news": 1725,
-    "updates": 2324
+    "news": 1726,
+    "updates": 2325
   },
   "items": [
+    {
+      "id": "news-live-iverify-p7-iphone-stealer-image-infrastructure-2026-12-29",
+      "type": "news",
+      "title": "iVerify reports widespread iPhone data-stealing campaign using hidden server information in images",
+      "product": "Apple iPhone / iOS",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T08:57:24.420Z",
+      "updated_at": "2026-12-30T08:57:24.420Z",
+      "display_identity": {
+        "product": "Apple iPhone / iOS",
+        "company": {
+          "name": "Apple",
+          "domain": "apple.com"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-iverify-p7-iphone-stealer-image-infrastructure-2026-12-29",
+          "type": "Cyber News – Exploitation Campaign",
+          "title": "iVerify reports widespread iPhone data-stealing campaign using hidden server information in images",
+          "product": "Apple iPhone / iOS",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T08:57:24.420Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos",
+            "https://support.apple.com/en-us/150281",
+            "https://support.apple.com/en-us/150283"
+          ],
+          "summary": "iVerify's 29 December investigation describes an active P7 (DarkSword-derived) iPhone malware campaign and a related older-iOS stealer. Network telemetry from late December indicates thousands of likely infected iPhones across more than 90 countries and territories; iVerify assesses most traffic came from infected phones, but did not examine those individual devices. The malware can collect saved passwords, cryptocurrency wallet data and messages. It uses innocuous-looking brand images to conceal server information. Six AWS storage locations were disabled; 19 at Alibaba and Tencent remained online at publication. The images do not establish compromise of the named brands or cloud providers. The exact victim count and Bahrain-specific impact are not established.",
+          "recommended_action": "Install the latest security update supported by each iPhone. iVerify recommends iOS 27.3.1 or 18.7.13, and current supported updates for older devices. Security teams should enforce updates, review device and network evidence using the investigator's published detection guidance, and avoid blocking entire shared cloud services. If a device is suspected compromised, rotate passwords and review linked accounts from a trusted device after updating; secure cryptocurrency wallets where relevant.",
+          "relevant_audience": "iPhone users, enterprise mobility administrators and incident response teams",
+          "display_identity": {
+            "product": "Apple iPhone / iOS",
+            "company": {
+              "name": "Apple",
+              "domain": "apple.com"
+            }
+          },
+          "affected_technologies": [
+            "Apple iPhone / iOS"
+          ],
+          "timeline": [
+            "22 December: iVerify reported the storage infrastructure to the providers.",
+            "29 December: iVerify disclosed new malware infrastructure and global infection telemetry; AWS had disabled six storage locations.",
+            "Report recorded: 2026-12-30T08:57:24.420Z"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Exploitation Campaign\n\n*Product:* Apple iPhone / iOS\n*Severity:* Not rated\n\n📅 *Timeline*\n22 December: iVerify reported the storage infrastructure to the providers.\n29 December: iVerify disclosed new malware infrastructure and global infection telemetry; AWS had disabled six storage locations.\nReport recorded: 2026-12-30T08:57:24.420Z\n\n🎯 *Relevant audience:* iPhone users, enterprise mobility administrators and incident response teams\n\n📝 *Summary*\niVerify's 29 December investigation describes an active P7 (DarkSword-derived) iPhone malware campaign and a related older-iOS stealer. Network telemetry from late December indicates thousands of likely infected iPhones across more than 90 countries and territories; iVerify assesses most traffic came from infected phones, but did not examine those individual devices. The malware can collect saved passwords, cryptocurrency wallet data and messages. It uses innocuous-looking brand images to conceal server information. Six AWS storage locations were disabled; 19 at Alibaba and Tencent remained online at publication. The images do not establish compromise of the named brands or cloud providers. The exact victim count and Bahrain-specific impact are not established.\n\n✅ *Required action*\nInstall the latest security update supported by each iPhone. iVerify recommends iOS 27.3.1 or 18.7.13, and current supported updates for older devices. Security teams should enforce updates, review device and network evidence using the investigator's published detection guidance, and avoid blocking entire shared cloud services. If a device is suspected compromised, rotate passwords and review linked accounts from a trusted device after updating; secure cryptocurrency wallets where relevant.\n\n🔗 *Sources*\nhttps://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos\nhttps://support.apple.com/en-us/150281\nhttps://support.apple.com/en-us/150283",
+            "website": "Title: iVerify reports widespread iPhone data-stealing campaign using hidden server information in images\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Exploitation Campaign\nTLP: CLEAR\n\nOverview: iVerify's 29 December investigation describes an active P7 (DarkSword-derived) iPhone malware campaign and a related older-iOS stealer. Network telemetry from late December indicates thousands of likely infected iPhones across more than 90 countries and territories; iVerify assesses most traffic came from infected phones, but did not examine those individual devices. The malware can collect saved passwords, cryptocurrency wallet data and messages. It uses innocuous-looking brand images to conceal server information. Six AWS storage locations were disabled; 19 at Alibaba and Tencent remained online at publication. The images do not establish compromise of the named brands or cloud providers. The exact victim count and Bahrain-specific impact are not established.\n\nAffected Technologies: Apple iPhone / iOS\n\nImpacted Sectors: Cross-sector / consumers\n\nTimeline:\n22 December: iVerify reported the storage infrastructure to the providers.\n29 December: iVerify disclosed new malware infrastructure and global infection telemetry; AWS had disabled six storage locations.\nReport recorded: 2026-12-30T08:57:24.420Z\n\nMitigation and Immediate Actions:\n1. Install the latest security update supported by each iPhone. iVerify recommends iOS 27.3.1 or 18.7.13, and current supported updates for older devices. Security teams should enforce updates, review device and network evidence using the investigator's published detection guidance, and avoid blocking entire shared cloud services. If a device is suspected compromised, rotate passwords and review linked accounts from a trusted device after updating; secure cryptocurrency wallets where relevant.\n\nReferences:\nhttps://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos\nhttps://support.apple.com/en-us/150281\nhttps://support.apple.com/en-us/150283"
+          },
+          "translations": {
+            "ar": {
+              "title": "iVerify ترصد حملة واسعة لسرقة بيانات هواتف iPhone تستخدم صوراً لإخفاء معلومات الخوادم",
+              "type": "خبر سيبراني – حملة استغلال",
+              "product": "Apple iPhone / iOS",
+              "summary": "كشف تحقيق iVerify المنشور في 29 ديسمبر عن حملة نشطة لبرمجية P7 المشتقة من DarkSword تستهدف هواتف iPhone، وبرمجية أخرى مرتبطة بها لإصدارات iOS الأقدم. تشير بيانات الشبكة في أواخر ديسمبر إلى آلاف الهواتف المحتمل إصابتها في أكثر من 90 دولة وإقليماً؛ وتقدّر iVerify أن معظم الحركة صدرت من أجهزة مصابة، لكنها لم تفحص تلك الأجهزة فردياً. يمكن للبرمجية جمع كلمات المرور المحفوظة وبيانات محافظ العملات المشفرة والرسائل، وتستخدم صوراً تبدو عادية لإخفاء معلومات الخوادم. عُطّلت ستة مواقع تخزين لدى AWS، بينما بقي 19 موقعاً لدى Alibaba وTencent متاحاً وقت النشر. لا تثبت الصور اختراق العلامات التجارية أو مزودي الخدمات السحابية. لم يتحدد العدد الدقيق للضحايا أو وجود أثر خاص بالبحرين.",
+              "recommended_action": "تثبيت أحدث تحديث أمني يدعمه كل هاتف iPhone. توصي iVerify بالإصدارين iOS 27.3.1 أو 18.7.13، وأحدث التحديثات المدعومة للأجهزة الأقدم. على فرق الأمن فرض التحديثات ومراجعة أدلة الأجهزة والشبكة وفق إرشادات الكشف المنشورة من الجهة الباحثة، وتجنب حجب الخدمات السحابية المشتركة بالكامل. عند الاشتباه بإصابة جهاز، تُغيّر كلمات المرور وتُراجع الحسابات المرتبطة من جهاز موثوق بعد التحديث، وتؤمّن محافظ العملات المشفرة عند الاقتضاء.",
+              "relevant_audience": "مستخدمو iPhone ومسؤولو إدارة الأجهزة المحمولة وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – حملة استغلال\n\n*المنتج:* Apple iPhone / iOS\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n22 ديسمبر: أبلغت iVerify مزودي الخدمات عن البنية التحتية للتخزين.\n29 ديسمبر: نشرت iVerify معلومات البنية التحتية الجديدة وبيانات الإصابات العالمية؛ وكانت AWS قد عطلت ستة مواقع تخزين.\nتوثيق التقرير: 2026-12-30T08:57:24.420Z\n\n🎯 *الفئة المعنية:* مستخدمو iPhone ومسؤولو إدارة الأجهزة المحمولة وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nكشف تحقيق iVerify المنشور في 29 ديسمبر عن حملة نشطة لبرمجية P7 المشتقة من DarkSword تستهدف هواتف iPhone، وبرمجية أخرى مرتبطة بها لإصدارات iOS الأقدم. تشير بيانات الشبكة في أواخر ديسمبر إلى آلاف الهواتف المحتمل إصابتها في أكثر من 90 دولة وإقليماً؛ وتقدّر iVerify أن معظم الحركة صدرت من أجهزة مصابة، لكنها لم تفحص تلك الأجهزة فردياً. يمكن للبرمجية جمع كلمات المرور المحفوظة وبيانات محافظ العملات المشفرة والرسائل، وتستخدم صوراً تبدو عادية لإخفاء معلومات الخوادم. عُطّلت ستة مواقع تخزين لدى AWS، بينما بقي 19 موقعاً لدى Alibaba وTencent متاحاً وقت النشر. لا تثبت الصور اختراق العلامات التجارية أو مزودي الخدمات السحابية. لم يتحدد العدد الدقيق للضحايا أو وجود أثر خاص بالبحرين.\n\n✅ *الإجراء المطلوب*\nتثبيت أحدث تحديث أمني يدعمه كل هاتف iPhone. توصي iVerify بالإصدارين iOS 27.3.1 أو 18.7.13، وأحدث التحديثات المدعومة للأجهزة الأقدم. على فرق الأمن فرض التحديثات ومراجعة أدلة الأجهزة والشبكة وفق إرشادات الكشف المنشورة من الجهة الباحثة، وتجنب حجب الخدمات السحابية المشتركة بالكامل. عند الاشتباه بإصابة جهاز، تُغيّر كلمات المرور وتُراجع الحسابات المرتبطة من جهاز موثوق بعد التحديث، وتؤمّن محافظ العملات المشفرة عند الاقتضاء.\n\n🔗 *المصادر*\nhttps://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos\nhttps://support.apple.com/en-us/150281\nhttps://support.apple.com/en-us/150283",
+                "website": "العنوان: iVerify ترصد حملة واسعة لسرقة بيانات هواتف iPhone تستخدم صوراً لإخفاء معلومات الخوادم\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – حملة استغلال\nTLP: CLEAR\n\nنظرة عامة: كشف تحقيق iVerify المنشور في 29 ديسمبر عن حملة نشطة لبرمجية P7 المشتقة من DarkSword تستهدف هواتف iPhone، وبرمجية أخرى مرتبطة بها لإصدارات iOS الأقدم. تشير بيانات الشبكة في أواخر ديسمبر إلى آلاف الهواتف المحتمل إصابتها في أكثر من 90 دولة وإقليماً؛ وتقدّر iVerify أن معظم الحركة صدرت من أجهزة مصابة، لكنها لم تفحص تلك الأجهزة فردياً. يمكن للبرمجية جمع كلمات المرور المحفوظة وبيانات محافظ العملات المشفرة والرسائل، وتستخدم صوراً تبدو عادية لإخفاء معلومات الخوادم. عُطّلت ستة مواقع تخزين لدى AWS، بينما بقي 19 موقعاً لدى Alibaba وTencent متاحاً وقت النشر. لا تثبت الصور اختراق العلامات التجارية أو مزودي الخدمات السحابية. لم يتحدد العدد الدقيق للضحايا أو وجود أثر خاص بالبحرين.\n\nالتقنيات المتأثرة: Apple iPhone / iOS\n\nالقطاعات المتأثرة: مختلف القطاعات والمستهلكون\n\nالتسلسل الزمني:\n22 ديسمبر: أبلغت iVerify مزودي الخدمات عن البنية التحتية للتخزين.\n29 ديسمبر: نشرت iVerify معلومات البنية التحتية الجديدة وبيانات الإصابات العالمية؛ وكانت AWS قد عطلت ستة مواقع تخزين.\nتوثيق التقرير: 2026-12-30T08:57:24.420Z\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تثبيت أحدث تحديث أمني يدعمه كل هاتف iPhone. توصي iVerify بالإصدارين iOS 27.3.1 أو 18.7.13، وأحدث التحديثات المدعومة للأجهزة الأقدم. على فرق الأمن فرض التحديثات ومراجعة أدلة الأجهزة والشبكة وفق إرشادات الكشف المنشورة من الجهة الباحثة، وتجنب حجب الخدمات السحابية المشتركة بالكامل. عند الاشتباه بإصابة جهاز، تُغيّر كلمات المرور وتُراجع الحسابات المرتبطة من جهاز موثوق بعد التحديث، وتؤمّن محافظ العملات المشفرة عند الاقتضاء.\n\nالمراجع:\nhttps://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos\nhttps://support.apple.com/en-us/150281\nhttps://support.apple.com/en-us/150283"
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos"
+            ],
+            "checked_at": "2026-12-30T08:57:24.420Z",
+            "reason": "Reported campaign has global reach; deliberate sector targeting and Bahrain-specific impact are not verified."
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-interbank-peru-ai-attempt-banking-restoration-2026-12-29",
       "type": "news",
@@ -142164,7 +142244,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T05:59:05.421Z"
+    "last_verified_event_at": "2026-12-30T08:57:24.420Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
