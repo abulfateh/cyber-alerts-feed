@@ -121994,7 +121994,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Claris",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2026-86934 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -122064,13 +122064,35 @@
           "assessment": {
             "vendor": "Claris",
             "product": "FileMaker Server",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-86934 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2026-86934 for Claris FileMaker Server, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2026-86934 لمنتج Claris FileMaker Server، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-86934",
+                "product": "FileMaker Server",
+                "vendor": "Claris",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -122084,7 +122106,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2026-86934 في FileMaker Server إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-86934\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2026-86934 التي تؤثر في FileMaker Server في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: FileMaker Server\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق إصلاح المورّد المناسب لإصدار Claris FileMaker Server المتأثر وتحقّق من الإصدار المثبّت بعد المعالجة.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن طلبات الويب بسجلات التطبيق وتقصَّ أي وصول إلى البيانات أو تغييرات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-86934 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2026-86934 لمنتج Claris FileMaker Server، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -122106,7 +122128,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Claris",
+        "product": "FileMaker Server",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2026-86934 for Claris FileMaker Server, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2026-86934 لمنتج Claris FileMaker Server، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2026-86934",
+            "product": "FileMaker Server",
+            "vendor": "Claris",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2025-54249",
@@ -122120,7 +122176,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Adobe",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2025-54249 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -122190,13 +122246,35 @@
           "assessment": {
             "vendor": "Adobe",
             "product": "Experience Manager",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2025-54249 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2025-54249 for Adobe Experience Manager, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-54249 لمنتج Adobe Experience Manager، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2025-54249",
+                "product": "Experience Manager",
+                "vendor": "Adobe",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -122210,7 +122288,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2025-54249 في Experience Manager إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2025-54249\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2025-54249 التي تؤثر في Experience Manager في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «لا».\n\nالتقنيات المتأثرة: Experience Manager\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-30 (14 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق إصلاح المورّد المناسب لإصدار Adobe Experience Manager المتأثر وتحقّق من الإصدار المثبّت بعد المعالجة.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت.\n3. إذا كانت الخدمة مُدارة، فتأكّد من مزوّد الخدمة أن المعالجة تمّت.\n4. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن طلبات الويب بسجلات التطبيق وتقصَّ أي وصول إلى البيانات أو تغييرات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2025-54249 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-54249 لمنتج Adobe Experience Manager، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -122232,7 +122310,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Adobe",
+        "product": "Experience Manager",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2025-54249 for Adobe Experience Manager, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-54249 لمنتج Adobe Experience Manager، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2025-54249",
+            "product": "Experience Manager",
+            "vendor": "Adobe",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2025-4576",
@@ -122246,7 +122358,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Liferay",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2025-4576 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -122316,13 +122428,35 @@
           "assessment": {
             "vendor": "Liferay",
             "product": "Portal and DXP",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2025-4576 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2025-4576 for Liferay Portal and DXP, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-4576 لمنتج Liferay Portal and DXP، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2025-4576",
+                "product": "Portal and DXP",
+                "vendor": "Liferay",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -122336,7 +122470,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2025-4576 في Portal and DXP إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2025-4576\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2025-4576 التي تؤثر في Portal and DXP في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «لا».\n\nالتقنيات المتأثرة: Portal and DXP\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق إصلاح Liferay المناسب لإصدار Portal أو DXP وتحقّق من الإصدار بعد التحديث في كل بيئة متأثرة.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت.\n3. إذا كانت الخدمة مُدارة، فتأكّد من مزوّد الخدمة أن المعالجة تمّت.\n4. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن طلبات الويب بسجلات التطبيق وتقصَّ أي وصول إلى البيانات أو تغييرات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2025-4576 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-4576 لمنتج Liferay Portal and DXP، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -122358,7 +122492,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Liferay",
+        "product": "Portal and DXP",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2025-4576 for Liferay Portal and DXP, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-4576 لمنتج Liferay Portal and DXP، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2025-4576",
+            "product": "Portal and DXP",
+            "vendor": "Liferay",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2025-4123",
@@ -122372,7 +122540,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Grafana",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2025-4123 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -122442,13 +122610,35 @@
           "assessment": {
             "vendor": "Grafana",
             "product": "Grafana",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2025-4123 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2025-4123 for Grafana Grafana, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-4123 لمنتج Grafana Grafana، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2025-4123",
+                "product": "Grafana",
+                "vendor": "Grafana",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -122462,7 +122652,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2025-4123 في Grafana إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2025-4123\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2025-4123 التي تؤثر في Grafana في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «لا».\n\nالتقنيات المتأثرة: Grafana\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-30 (14 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق إصلاح المورّد المناسب لإصدار Grafana المتأثر وتحقّق من الإصدار المثبّت بعد المعالجة.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت.\n3. إذا كانت الخدمة مُدارة، فتأكّد من مزوّد الخدمة أن المعالجة تمّت.\n4. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن طلبات الويب بسجلات التطبيق وتقصَّ أي وصول إلى البيانات أو تغييرات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2025-4123 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-4123 لمنتج Grafana Grafana، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -122484,7 +122674,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Grafana",
+        "product": "Grafana",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2025-4123 for Grafana Grafana, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-4123 لمنتج Grafana Grafana، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2025-4123",
+            "product": "Grafana",
+            "vendor": "Grafana",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2025-4388",
@@ -122498,7 +122722,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Liferay",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2025-4388 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -122568,13 +122792,35 @@
           "assessment": {
             "vendor": "Liferay",
             "product": "Portal and DXP",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2025-4388 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2025-4388 for Liferay Portal and DXP, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-4388 لمنتج Liferay Portal and DXP، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2025-4388",
+                "product": "Portal and DXP",
+                "vendor": "Liferay",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -122588,7 +122834,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2025-4388 في Portal and DXP إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2025-4388\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2025-4388 التي تؤثر في Portal and DXP في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «لا».\n\nالتقنيات المتأثرة: Portal and DXP\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق إصلاح Liferay المناسب لإصدار Portal أو DXP وتحقّق من الإصدار بعد التحديث في كل بيئة متأثرة.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت.\n3. إذا كانت الخدمة مُدارة، فتأكّد من مزوّد الخدمة أن المعالجة تمّت.\n4. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن طلبات الويب بسجلات التطبيق وتقصَّ أي وصول إلى البيانات أو تغييرات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2025-4388 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-4388 لمنتج Liferay Portal and DXP، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -122610,7 +122856,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Liferay",
+        "product": "Portal and DXP",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2025-4388 for Liferay Portal and DXP, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2025-4388 لمنتج Liferay Portal and DXP، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2025-4388",
+            "product": "Portal and DXP",
+            "vendor": "Liferay",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2024-38474",
@@ -122624,7 +122904,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Apache",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2024-38474 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -122694,13 +122974,35 @@
           "assessment": {
             "vendor": "Apache",
             "product": "HTTP Server",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2024-38474 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2024-38474 for Apache HTTP Server, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2024-38474 لمنتج Apache HTTP Server، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2024-38474",
+                "product": "HTTP Server",
+                "vendor": "Apache",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -122714,7 +123016,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2024-38474 في HTTP Server إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2024-38474\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2024-38474 التي تؤثر في HTTP Server في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: HTTP Server\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق إصلاح Apache HTTP Server المناسب لإصدارك وتحقّق من الإصدار العامل على كل خادم متأثر.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن طلبات الويب بسجلات التطبيق وتقصَّ أي وصول إلى البيانات أو تغييرات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2024-38474 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2024-38474 لمنتج Apache HTTP Server، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -122736,7 +123038,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Apache",
+        "product": "HTTP Server",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2024-38474 for Apache HTTP Server, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2024-38474 لمنتج Apache HTTP Server، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2024-38474",
+            "product": "HTTP Server",
+            "vendor": "Apache",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2024-25608",
@@ -122750,7 +123086,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Liferay",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2024-25608 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -122820,13 +123156,35 @@
           "assessment": {
             "vendor": "Liferay",
             "product": "Portal and DXP",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2024-25608 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2024-25608 for Liferay Portal and DXP, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2024-25608 لمنتج Liferay Portal and DXP، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2024-25608",
+                "product": "Portal and DXP",
+                "vendor": "Liferay",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -122840,7 +123198,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2024-25608 في Portal and DXP إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2024-25608\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2024-25608 التي تؤثر في Portal and DXP في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «لا».\n\nالتقنيات المتأثرة: Portal and DXP\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-30 (14 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق إصلاح Liferay المناسب لإصدار Portal أو DXP وتحقّق من الإصدار بعد التحديث في كل بيئة متأثرة.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت.\n3. إذا كانت الخدمة مُدارة، فتأكّد من مزوّد الخدمة أن المعالجة تمّت.\n4. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن طلبات الويب بسجلات التطبيق وتقصَّ أي وصول إلى البيانات أو تغييرات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2024-25608 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2024-25608 لمنتج Liferay Portal and DXP، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -122862,7 +123220,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Liferay",
+        "product": "Portal and DXP",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2024-25608 for Liferay Portal and DXP, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2024-25608 لمنتج Liferay Portal and DXP، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2024-25608",
+            "product": "Portal and DXP",
+            "vendor": "Liferay",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2024-37152",
@@ -122876,7 +123268,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Argo Project",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2024-37152 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -122946,13 +123338,35 @@
           "assessment": {
             "vendor": "Argo Project",
             "product": "Argo CD",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2024-37152 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2024-37152 for Argo Project Argo CD, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2024-37152 لمنتج Argo Project Argo CD، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2024-37152",
+                "product": "Argo CD",
+                "vendor": "Argo Project",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -122966,7 +123380,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2024-37152 في Argo CD إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2024-37152\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2024-37152 التي تؤثر في Argo CD في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «لا».\n\nالتقنيات المتأثرة: Argo CD\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. راجع بيئات Argo CD المتأثرة وطبّق الإصلاح الموصى به للإصدار المثبّت.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت.\n3. إذا كانت الخدمة مُدارة، فتأكّد من مزوّد الخدمة أن المعالجة تمّت.\n4. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. دقّق في النشاط الإداري وسجل النشر بحثاً عن مهام أو مستخدمين أو تغييرات في الإعدادات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2024-37152 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2024-37152 لمنتج Argo Project Argo CD، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -122988,7 +123402,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Argo Project",
+        "product": "Argo CD",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2024-37152 for Argo Project Argo CD, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2024-37152 لمنتج Argo Project Argo CD، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2024-37152",
+            "product": "Argo CD",
+            "vendor": "Argo Project",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2023-45648",
@@ -123002,7 +123450,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Apache",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2023-45648 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -123072,13 +123520,35 @@
           "assessment": {
             "vendor": "Apache",
             "product": "Tomcat",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2023-45648 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2023-45648 for Apache Tomcat, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2023-45648 لمنتج Apache Tomcat، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2023-45648",
+                "product": "Tomcat",
+                "vendor": "Apache",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -123092,7 +123562,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2023-45648 في Tomcat إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2023-45648\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2023-45648 التي تؤثر في Tomcat في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «لا».\n\nالتقنيات المتأثرة: Tomcat\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق إصلاح المورّد المناسب لإصدار Apache Tomcat المتأثر وتحقّق من الإصدار المثبّت بعد المعالجة.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن طلبات الويب بسجلات التطبيق وتقصَّ أي وصول إلى البيانات أو تغييرات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2023-45648 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2023-45648 لمنتج Apache Tomcat، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -123114,7 +123584,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Apache",
+        "product": "Tomcat",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2023-45648 for Apache Tomcat, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2023-45648 لمنتج Apache Tomcat، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2023-45648",
+            "product": "Tomcat",
+            "vendor": "Apache",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2022-0342",
@@ -123128,7 +123632,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Zyxel",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2022-0342 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -123198,13 +123702,35 @@
           "assessment": {
             "vendor": "Zyxel",
             "product": "Multiple Firewalls",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2022-0342 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:01:39.491Z",
+              "notes": "CISA's official 16 December KEV catalog lists CVE-2022-0342 for Zyxel Multiple Firewalls, establishing confirmed exploitation for this exact CVE.",
+              "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2022-0342 لمنتج Zyxel Multiple Firewalls، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2022-0342",
+                "product": "Multiple Firewalls",
+                "vendor": "Zyxel",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -123218,7 +123744,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2022-0342 في Multiple Firewalls إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2022-0342\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2022-0342 التي تؤثر في Multiple Firewalls في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: Multiple Firewalls\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. حدّد طرازات جدران الحماية المتأثرة من Zyxel وطبّق الإصلاح الموصى به لكل طراز.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن سجلات الدخول والتدقيق على الجهاز بالسجلات المحفوظة خارجه، وتحقّق من الجلسات والحسابات الإدارية والتغييرات غير المصرّح بها. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2022-0342 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2022-0342 لمنتج Zyxel Multiple Firewalls، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
               }
             }
           },
@@ -123240,7 +123766,41 @@
             }
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "vendor": "Zyxel",
+        "product": "Multiple Firewalls",
+        "exploitability_status": "confirmed_in_the_wild",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:01:39.491Z",
+          "notes": "CISA's official 16 December KEV catalog lists CVE-2022-0342 for Zyxel Multiple Firewalls, establishing confirmed exploitation for this exact CVE.",
+          "notes_ar": "أدرج كتالوج CISA الرسمي في 16 ديسمبر الثغرة CVE-2022-0342 لمنتج Zyxel Multiple Firewalls، مما يثبت الاستغلال الفعلي لهذه الثغرة تحديداً."
+        },
+        "configuration_required": "unknown",
+        "typical_exposure": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exposure_detail": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2022-0342",
+            "product": "Multiple Firewalls",
+            "vendor": "Zyxel",
+            "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown"
+          }
+        ]
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2026-131524",
