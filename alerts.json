@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 2307,
-    "vulnerability": 576,
+    "records": 2309,
+    "vulnerability": 578,
     "news": 1731,
-    "updates": 2339
+    "updates": 2341
   },
   "items": [
     {
@@ -153656,6 +153656,584 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cve-2026-162357",
+      "type": "vulnerability",
+      "title": "Ubiquiti fixes critical authentication bypass in UniFi OS devices",
+      "product": "Ubiquiti UniFi OS",
+      "vendor": "Ubiquiti",
+      "cves": [
+        "CVE-2026-162357"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-30T15:58:02.873Z",
+      "updated_at": "2026-12-30T15:58:02.873Z",
+      "display_identity": {
+        "product": "Ubiquiti UniFi OS",
+        "company": {
+          "name": "Ubiquiti",
+          "domain": "ui.com"
+        },
+        "affected_organizations": [
+          {
+            "name": "Ubiquiti",
+            "domain": "ui.com"
+          }
+        ]
+      },
+      "assessment": {
+        "vendor": "Ubiquiti",
+        "product": "Ubiquiti UniFi OS",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "exploitability_status": "unknown",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+            "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+          ],
+          "reviewed_at": "2026-12-30T15:58:02.873Z",
+          "notes": "Network access is required; the affected service's typical internet exposure is not established.",
+          "notes_ar": "يتطلب الاستغلال وصولاً إلى الشبكة؛ ولم يثبت نمط التعرض المعتاد للإنترنت."
+        },
+        "configuration_required_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+            "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+          ],
+          "reviewed_at": "2026-12-30T15:58:02.873Z",
+          "notes": "The CNA specifies certain conditions but does not describe default configuration reachability.",
+          "notes_ar": "يشير سجل المورد إلى ظروف معينة دون توضيح تأثر الإعدادات الافتراضية."
+        },
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+            "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+          ],
+          "reviewed_at": "2026-12-30T15:58:02.873Z",
+          "notes": "No demonstrated or observed exploitation established by the vendor CNA record.",
+          "notes_ar": "لم يثبت سجل المورد استغلالاً عملياً أو مرصوداً."
+        },
+        "public_exploit_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+            "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+          ],
+          "reviewed_at": "2026-12-30T15:58:02.873Z",
+          "notes": "No working public proof of concept established by reviewed sources.",
+          "notes_ar": "لم تثبت المصادر المراجعة وجود نموذج استغلال عملي متاح للعامة."
+        },
+        "affected_components": [
+          {
+            "cve": "CVE-2026-162357",
+            "product": "Ubiquiti UniFi OS",
+            "vendor": "Ubiquiti",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "affected_versions": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways and Enterprise Firewalls before 6.1.13; Express 7 before 5.2.18; UniFi OS Server before 6.0.27.",
+            "fixed_versions": [
+              "6.1.13",
+              "5.2.18 (Express 7)",
+              "6.0.27 (UniFi OS Server)"
+            ]
+          }
+        ],
+        "cve_assessments": [
+          {
+            "cve": "CVE-2026-162357",
+            "severity": "Critical",
+            "cvss": 9,
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-162357-2026-12-30",
+          "type": "Vulnerability Alert",
+          "title": "Ubiquiti fixes critical authentication bypass in UniFi OS devices",
+          "product": "Ubiquiti UniFi OS",
+          "severity": "Critical",
+          "cvss": 9,
+          "cves": [
+            "CVE-2026-162357"
+          ],
+          "reported_at": "2026-12-30T15:58:02.873Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+            "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+          ],
+          "summary": "Ubiquiti published CVE-2026-162357 on 30 December. A session isolation flaw may permit an attacker with network access to bypass authentication and gain unauthorized access to the device under certain conditions. The vendor rates it Critical (CVSS 3.1 9.0). Affected products include gateways, routers, firewalls, recorders, storage, Cloud Keys and UniFi OS Server. The vendor record does not establish default-configuration vulnerability, typical internet exposure, a working public proof of concept or actual exploitation. No targeting is established.",
+          "recommended_action": "Update affected UniFi OS appliances to 6.1.13 or later; Express 7 to 5.2.18 or later; UniFi OS Server to 6.0.27 or later. Verify models and versions in the vendor bulletin, prioritize exposed management services, restrict access to trusted networks and review authentication logs.",
+          "relevant_audience": "Network administrators, home users and operators of affected UniFi devices",
+          "display_identity": {
+            "product": "Ubiquiti UniFi OS",
+            "company": {
+              "name": "Ubiquiti",
+              "domain": "ui.com"
+            },
+            "affected_organizations": [
+              {
+                "name": "Ubiquiti",
+                "domain": "ui.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways and Enterprise Firewalls before 6.1.13; Express 7 before 5.2.18; UniFi OS Server before 6.0.27."
+          ],
+          "timeline": [
+            "30 December 2026: Ubiquiti published the CNA record and referenced Security Advisory Bulletin 075."
+          ],
+          "assessment": {
+            "vendor": "Ubiquiti",
+            "product": "Ubiquiti UniFi OS",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+                "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+              ],
+              "reviewed_at": "2026-12-30T15:58:02.873Z",
+              "notes": "Network access is required; the affected service's typical internet exposure is not established.",
+              "notes_ar": "يتطلب الاستغلال وصولاً إلى الشبكة؛ ولم يثبت نمط التعرض المعتاد للإنترنت."
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+                "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+              ],
+              "reviewed_at": "2026-12-30T15:58:02.873Z",
+              "notes": "The CNA specifies certain conditions but does not describe default configuration reachability.",
+              "notes_ar": "يشير سجل المورد إلى ظروف معينة دون توضيح تأثر الإعدادات الافتراضية."
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+                "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+              ],
+              "reviewed_at": "2026-12-30T15:58:02.873Z",
+              "notes": "No demonstrated or observed exploitation established by the vendor CNA record.",
+              "notes_ar": "لم يثبت سجل المورد استغلالاً عملياً أو مرصوداً."
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+                "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+              ],
+              "reviewed_at": "2026-12-30T15:58:02.873Z",
+              "notes": "No working public proof of concept established by reviewed sources.",
+              "notes_ar": "لم تثبت المصادر المراجعة وجود نموذج استغلال عملي متاح للعامة."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-162357",
+                "product": "Ubiquiti UniFi OS",
+                "vendor": "Ubiquiti",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "affected_versions": "Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways and Enterprise Firewalls before 6.1.13; Express 7 before 5.2.18; UniFi OS Server before 6.0.27.",
+                "fixed_versions": [
+                  "6.1.13",
+                  "5.2.18 (Express 7)",
+                  "6.0.27 (UniFi OS Server)"
+                ]
+              }
+            ],
+            "cve_assessments": [
+              {
+                "cve": "CVE-2026-162357",
+                "severity": "Critical",
+                "cvss": 9,
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json"
+              }
+            ]
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Ubiquiti UniFi OS\n*Severity:* Critical\n*CVSS:* 9\n*CVE:* CVE-2026-162357\n\n📅 *Timeline*\n30 December 2026: Ubiquiti published the CNA record and referenced Security Advisory Bulletin 075.\n\n🎯 *Relevant audience:* Network administrators, home users and operators of affected UniFi devices\n\n📝 *Summary*\nUbiquiti published CVE-2026-162357 on 30 December. A session isolation flaw may permit an attacker with network access to bypass authentication and gain unauthorized access to the device under certain conditions. The vendor rates it Critical (CVSS 3.1 9.0). Affected products include gateways, routers, firewalls, recorders, storage, Cloud Keys and UniFi OS Server. The vendor record does not establish default-configuration vulnerability, typical internet exposure, a working public proof of concept or actual exploitation. No targeting is established.\n\n✅ *Required action*\n1. Update affected UniFi OS appliances to 6.1.13 or later; Express 7 to 5.2.18 or later; UniFi OS Server to 6.0.27 or later. Verify models and versions in the vendor bulletin, prioritize exposed management services, restrict access to trusted networks and review authentication logs.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json\nhttps://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6",
+            "website": "Title: Ubiquiti fixes critical authentication bypass in UniFi OS devices\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-162357\n\nOverview: Ubiquiti published CVE-2026-162357 on 30 December. A session isolation flaw may permit an attacker with network access to bypass authentication and gain unauthorized access to the device under certain conditions. The vendor rates it Critical (CVSS 3.1 9.0). Affected products include gateways, routers, firewalls, recorders, storage, Cloud Keys and UniFi OS Server. The vendor record does not establish default-configuration vulnerability, typical internet exposure, a working public proof of concept or actual exploitation. No targeting is established.\n\nAffected Technologies: Cloud Keys, Network Video Recorders, Enterprise Network Video Recorders, Network Attached Storage, Enterprise Network Attached Storage, Dream Machines, Dream Routers, Dream Wall, Cloud Gateways and Enterprise Firewalls before 6.1.13; Express 7 before 5.2.18; UniFi OS Server before 6.0.27.\n\nTimeline:\n30 December 2026: Ubiquiti published the CNA record and referenced Security Advisory Bulletin 075.\n\nMitigation and Immediate Actions:\n1. Update affected UniFi OS appliances to 6.1.13 or later; Express 7 to 5.2.18 or later; UniFi OS Server to 6.0.27 or later. Verify models and versions in the vendor bulletin, prioritize exposed management services, restrict access to trusted networks and review authentication logs.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json\nhttps://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+          },
+          "translations": {
+            "ar": {
+              "title": "Ubiquiti تعالج ثغرة حرجة لتجاوز المصادقة في أجهزة UniFi OS",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Ubiquiti UniFi OS",
+              "summary": "نشرت Ubiquiti في 30 ديسمبر الثغرة CVE-2026-162357. قد يتيح ضعف في عزل الجلسات لمهاجم لديه وصول إلى الشبكة تجاوز المصادقة والوصول إلى الجهاز دون تصريح ضمن ظروف معينة. صنّف المورد الثغرة حرجة بدرجة 9.0 وفق CVSS 3.1. تشمل المنتجات المتأثرة البوابات والموجّهات والجدران النارية وأجهزة التسجيل والتخزين وCloud Keys وUniFi OS Server. لا يثبت سجل المورد تأثر الإعدادات الافتراضية أو التعرض المعتاد للإنترنت أو وجود نموذج استغلال عملي متاح للعامة أو استغلال فعلي. ولم يثبت استهداف جهات محددة.",
+              "recommended_action": "حدّث أجهزة UniFi OS المتأثرة إلى 6.1.13 أو أحدث، وأجهزة Express 7 إلى 5.2.18 أو أحدث، وUniFi OS Server إلى 6.0.27 أو أحدث. تحقق من الطرازات والإصدارات في تنبيه المورد، وأعطِ الأولوية لخدمات الإدارة المكشوفة، وقيّد الوصول للشبكات الموثوقة وراجع سجلات المصادقة.",
+              "relevant_audience": "مسؤولو الشبكات والمستخدمون المنزليون ومشغلو أجهزة UniFi المتأثرة",
+              "affected_technologies": [
+                "Cloud Keys وأجهزة تسجيل الفيديو الشبكية والمؤسسية والتخزين الشبكي والمؤسسي وDream Machines وDream Routers وDream Wall وCloud Gateways والجدران النارية المؤسسية قبل 6.1.13؛ وExpress 7 قبل 5.2.18؛ وUniFi OS Server قبل 6.0.27."
+              ],
+              "timeline": [
+                "30 ديسمبر 2026: نشر المورد سجل الثغرة وأشار إلى التنبيه الأمني 075."
+              ],
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Ubiquiti UniFi OS\n*الخطورة:* حرجة\n*CVSS:* 9\n*CVE:* CVE-2026-162357\n\n📅 *التسلسل الزمني*\n30 ديسمبر 2026: نشر المورد سجل الثغرة وأشار إلى التنبيه الأمني 075.\n\n🎯 *الجمهور المعني:* مسؤولو الشبكات والمستخدمون المنزليون ومشغلو أجهزة UniFi المتأثرة\n\n📝 *الملخص*\nنشرت Ubiquiti في 30 ديسمبر الثغرة CVE-2026-162357. قد يتيح ضعف في عزل الجلسات لمهاجم لديه وصول إلى الشبكة تجاوز المصادقة والوصول إلى الجهاز دون تصريح ضمن ظروف معينة. صنّف المورد الثغرة حرجة بدرجة 9.0 وفق CVSS 3.1. تشمل المنتجات المتأثرة البوابات والموجّهات والجدران النارية وأجهزة التسجيل والتخزين وCloud Keys وUniFi OS Server. لا يثبت سجل المورد تأثر الإعدادات الافتراضية أو التعرض المعتاد للإنترنت أو وجود نموذج استغلال عملي متاح للعامة أو استغلال فعلي. ولم يثبت استهداف جهات محددة.\n\n✅ *الإجراء المطلوب*\n1. حدّث أجهزة UniFi OS المتأثرة إلى 6.1.13 أو أحدث، وأجهزة Express 7 إلى 5.2.18 أو أحدث، وUniFi OS Server إلى 6.0.27 أو أحدث. تحقق من الطرازات والإصدارات في تنبيه المورد، وأعطِ الأولوية لخدمات الإدارة المكشوفة، وقيّد الوصول للشبكات الموثوقة وراجع سجلات المصادقة.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json\nhttps://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6",
+                "website": "العنوان: Ubiquiti تعالج ثغرة حرجة لتجاوز المصادقة في أجهزة UniFi OS\nمستوى الخطورة: حرجة\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-162357\n\nنظرة عامة: نشرت Ubiquiti في 30 ديسمبر الثغرة CVE-2026-162357. قد يتيح ضعف في عزل الجلسات لمهاجم لديه وصول إلى الشبكة تجاوز المصادقة والوصول إلى الجهاز دون تصريح ضمن ظروف معينة. صنّف المورد الثغرة حرجة بدرجة 9.0 وفق CVSS 3.1. تشمل المنتجات المتأثرة البوابات والموجّهات والجدران النارية وأجهزة التسجيل والتخزين وCloud Keys وUniFi OS Server. لا يثبت سجل المورد تأثر الإعدادات الافتراضية أو التعرض المعتاد للإنترنت أو وجود نموذج استغلال عملي متاح للعامة أو استغلال فعلي. ولم يثبت استهداف جهات محددة.\n\nالتقنيات المتأثرة: Cloud Keys وأجهزة تسجيل الفيديو الشبكية والمؤسسية والتخزين الشبكي والمؤسسي وDream Machines وDream Routers وDream Wall وCloud Gateways والجدران النارية المؤسسية قبل 6.1.13؛ وExpress 7 قبل 5.2.18؛ وUniFi OS Server قبل 6.0.27.\n\nالتسلسل الزمني:\n30 ديسمبر 2026: نشر المورد سجل الثغرة وأشار إلى التنبيه الأمني 075.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث أجهزة UniFi OS المتأثرة إلى 6.1.13 أو أحدث، وأجهزة Express 7 إلى 5.2.18 أو أحدث، وUniFi OS Server إلى 6.0.27 أو أحدث. تحقق من الطرازات والإصدارات في تنبيه المورد، وأعطِ الأولوية لخدمات الإدارة المكشوفة، وقيّد الوصول للشبكات الموثوقة وراجع سجلات المصادقة.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json\nhttps://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+              },
+              "evidence": {
+                "typical_exposure_evidence": "يتطلب الاستغلال وصولاً إلى الشبكة؛ ولم يثبت نمط التعرض المعتاد للإنترنت.",
+                "configuration_required_evidence": "يشير سجل المورد إلى ظروف معينة دون توضيح تأثر الإعدادات الافتراضية.",
+                "exploitability_evidence": "لم يثبت سجل المورد استغلالاً عملياً أو مرصوداً.",
+                "public_exploit_evidence": "لم تثبت المصادر المراجعة وجود نموذج استغلال عملي متاح للعامة."
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No verified sector targeting established.",
+            "sources": [
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json",
+              "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+            ],
+            "checked_at": "2026-12-30T15:58:02.873Z"
+          },
+          "website_severity": "Critical",
+          "source_published_at": "2026-12-30T08:18:30.247Z"
+        }
+      ],
+      "typical_exposure": "unknown",
+      "exposure_detail": "unknown",
+      "configuration_required": "unknown",
+      "exploitability_status": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null
+    },
+    {
+      "id": "cve-2026-19490",
+      "type": "vulnerability",
+      "title": "Researchers report renewed exploitation of patched Citrix NetScaler authentication bypass",
+      "product": "Citrix NetScaler ADC and Gateway",
+      "vendor": "Citrix",
+      "cves": [
+        "CVE-2026-19490"
+      ],
+      "severity": "Critical",
+      "first_reported_at": "2026-12-30T15:58:02.873Z",
+      "updated_at": "2026-12-30T15:58:02.873Z",
+      "display_identity": {
+        "product": "Citrix NetScaler ADC and Gateway",
+        "company": {
+          "name": "Citrix",
+          "domain": "citrix.com"
+        },
+        "affected_organizations": [
+          {
+            "name": "Citrix",
+            "domain": "citrix.com"
+          }
+        ]
+      },
+      "assessment": {
+        "vendor": "Citrix",
+        "product": "Citrix NetScaler ADC and Gateway",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "usually_internet_facing",
+        "configuration_required": "non_default_required",
+        "exploitability_status": "confirmed_in_the_wild",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://support.citrix.com/external/article/CTX696939",
+            "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+            "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:58:02.873Z",
+          "notes": "The vulnerable Gateway/AAA service is used for remote access; the reported campaign concerns publicly reachable gateways.",
+          "notes_ar": "تُستخدم خدمة Gateway/AAA المتأثرة للوصول عن بعد؛ وتتعلق الحملة المبلغ عنها ببوابات متاحة عبر الإنترنت."
+        },
+        "configuration_required_evidence": {
+          "sources": [
+            "https://support.citrix.com/external/article/CTX696939",
+            "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+            "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:58:02.873Z",
+          "notes": "Vendor bulletin requires Gateway or AAA virtual server configuration and version-specific SAML conditions.",
+          "notes_ar": "يشترط تنبيه المورد تهيئة Gateway أو خادم AAA افتراضي وشروط SAML بحسب الإصدار."
+        },
+        "exploitability_evidence": {
+          "sources": [
+            "https://support.citrix.com/external/article/CTX696939",
+            "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+            "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:58:02.873Z",
+          "notes": "CISA KEV confirms exploitation. SOCRadar's newer analysis reports operator records of unauthorized sessions; precise figures not independently confirmed.",
+          "notes_ar": "تؤكد قائمة CISA KEV الاستغلال الفعلي. ويورد تحليل SOCRadar الأحدث سجلات المنفذ لجلسات غير مصرح بها؛ ولم تؤكد الأرقام بشكل مستقل."
+        },
+        "public_exploit_evidence": {
+          "sources": [
+            "https://support.citrix.com/external/article/CTX696939",
+            "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+            "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "reviewed_at": "2026-12-30T15:58:02.873Z",
+          "notes": "The checked sources do not establish a working publicly available proof of concept; operator records are not a public PoC validation.",
+          "notes_ar": "لا تثبت المصادر وجود نموذج استغلال عملي متاح للعامة؛ ولا تعد سجلات المنفذ تحققاً من نموذج عام."
+        },
+        "affected_components": [
+          {
+            "cve": "CVE-2026-19490",
+            "product": "Citrix NetScaler ADC and Gateway",
+            "vendor": "Citrix",
+            "source": "https://support.citrix.com/external/article/CTX696939",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "usually_internet_facing",
+            "configuration_required": "non_default_required",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "affected_versions": "Customer-managed NetScaler ADC and Gateway before 14.1-73.32 or 13.1-63.21; 14.1 FIPS before 14.1-73.32 FIPS; 13.1 FIPS/NDcPP before 13.1-37.277, subject to vendor gateway/AAA and version-specific SAML conditions.",
+            "fixed_versions": [
+              "14.1-73.32",
+              "13.1-63.21",
+              "14.1-73.32 FIPS",
+              "13.1-37.277 FIPS/NDcPP"
+            ]
+          }
+        ],
+        "cve_assessments": [
+          {
+            "cve": "CVE-2026-19490",
+            "severity": "Critical",
+            "cvss": 9.3,
+            "source": "https://support.citrix.com/external/article/CTX696939"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-19490-2026-12-29",
+          "type": "Vulnerability Alert",
+          "title": "Researchers report renewed exploitation of patched Citrix NetScaler authentication bypass",
+          "product": "Citrix NetScaler ADC and Gateway",
+          "severity": "Critical",
+          "cvss": 9.3,
+          "cves": [
+            "CVE-2026-19490"
+          ],
+          "reported_at": "2026-12-30T15:58:02.873Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://support.citrix.com/external/article/CTX696939",
+            "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+            "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+            "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          ],
+          "summary": "SOCRadar reported on 29 December that it analyzed operator-generated records of a 24 December campaign against Citrix NetScaler and found evidence of unauthorized sessions on 94 endpoints. The figures are attributed to the operator records analyzed by researchers and have not been independently confirmed by victims or Citrix; downstream compromise and data theft are not established. CVE-2026-19490 is a Critical (vendor CVSS 4.0 9.3) authentication bypass affecting configured Gateway or AAA virtual servers, with version-specific SAML conditions. It has been in CISA KEV since 9 September; the new material is the reported December campaign, not a new KEV addition. Targeted sectors and ransomware use are unknown.",
+          "recommended_action": "Upgrade customer-managed appliances to a current supported fixed build per CTX696939, including at least 14.1-73.32, 13.1-63.21, 14.1-73.32 FIPS, or 13.1-37.277 FIPS/NDcPP as applicable. Prioritize internet-facing gateways, assess past exposure, invalidate active sessions where appropriate and review authentication and access logs for suspicious activity. Follow CISA forensic triage guidance.",
+          "relevant_audience": "Citrix NetScaler administrators and SOC teams, especially organizations using internet-facing remote access gateways",
+          "display_identity": {
+            "product": "Citrix NetScaler ADC and Gateway",
+            "company": {
+              "name": "Citrix",
+              "domain": "citrix.com"
+            },
+            "affected_organizations": [
+              {
+                "name": "Citrix",
+                "domain": "citrix.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Customer-managed NetScaler ADC and Gateway before 14.1-73.32 or 13.1-63.21; 14.1 FIPS before 14.1-73.32 FIPS; 13.1 FIPS/NDcPP before 13.1-37.277, subject to vendor gateway/AAA and version-specific SAML conditions."
+          ],
+          "timeline": [
+            "August 2026: vendor released fixes.",
+            "9 September: CISA KEV addition; original deadline 12 September (3 calendar days).",
+            "24 December: activity described in researcher report.",
+            "29 December: SOCRadar published its analysis."
+          ],
+          "assessment": {
+            "vendor": "Citrix",
+            "product": "Citrix NetScaler ADC and Gateway",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "usually_internet_facing",
+            "configuration_required": "non_default_required",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://support.citrix.com/external/article/CTX696939",
+                "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+                "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:58:02.873Z",
+              "notes": "The vulnerable Gateway/AAA service is used for remote access; the reported campaign concerns publicly reachable gateways.",
+              "notes_ar": "تُستخدم خدمة Gateway/AAA المتأثرة للوصول عن بعد؛ وتتعلق الحملة المبلغ عنها ببوابات متاحة عبر الإنترنت."
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://support.citrix.com/external/article/CTX696939",
+                "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+                "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:58:02.873Z",
+              "notes": "Vendor bulletin requires Gateway or AAA virtual server configuration and version-specific SAML conditions.",
+              "notes_ar": "يشترط تنبيه المورد تهيئة Gateway أو خادم AAA افتراضي وشروط SAML بحسب الإصدار."
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://support.citrix.com/external/article/CTX696939",
+                "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+                "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:58:02.873Z",
+              "notes": "CISA KEV confirms exploitation. SOCRadar's newer analysis reports operator records of unauthorized sessions; precise figures not independently confirmed.",
+              "notes_ar": "تؤكد قائمة CISA KEV الاستغلال الفعلي. ويورد تحليل SOCRadar الأحدث سجلات المنفذ لجلسات غير مصرح بها؛ ولم تؤكد الأرقام بشكل مستقل."
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://support.citrix.com/external/article/CTX696939",
+                "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+                "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+                "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              ],
+              "reviewed_at": "2026-12-30T15:58:02.873Z",
+              "notes": "The checked sources do not establish a working publicly available proof of concept; operator records are not a public PoC validation.",
+              "notes_ar": "لا تثبت المصادر وجود نموذج استغلال عملي متاح للعامة؛ ولا تعد سجلات المنفذ تحققاً من نموذج عام."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-19490",
+                "product": "Citrix NetScaler ADC and Gateway",
+                "vendor": "Citrix",
+                "source": "https://support.citrix.com/external/article/CTX696939",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "usually_internet_facing",
+                "configuration_required": "non_default_required",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "affected_versions": "Customer-managed NetScaler ADC and Gateway before 14.1-73.32 or 13.1-63.21; 14.1 FIPS before 14.1-73.32 FIPS; 13.1 FIPS/NDcPP before 13.1-37.277, subject to vendor gateway/AAA and version-specific SAML conditions.",
+                "fixed_versions": [
+                  "14.1-73.32",
+                  "13.1-63.21",
+                  "14.1-73.32 FIPS",
+                  "13.1-37.277 FIPS/NDcPP"
+                ]
+              }
+            ],
+            "cve_assessments": [
+              {
+                "cve": "CVE-2026-19490",
+                "severity": "Critical",
+                "cvss": 9.3,
+                "source": "https://support.citrix.com/external/article/CTX696939"
+              }
+            ]
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Citrix NetScaler ADC and Gateway\n*Severity:* Critical\n*CVSS:* 9.3\n*CVE:* CVE-2026-19490\n\n📅 *Timeline*\nAugust 2026: vendor released fixes.\n9 September: CISA KEV addition; original deadline 12 September (3 calendar days).\n24 December: activity described in researcher report.\n29 December: SOCRadar published its analysis.\n\n🎯 *Relevant audience:* Citrix NetScaler administrators and SOC teams, especially organizations using internet-facing remote access gateways\n\n📝 *Summary*\nSOCRadar reported on 29 December that it analyzed operator-generated records of a 24 December campaign against Citrix NetScaler and found evidence of unauthorized sessions on 94 endpoints. The figures are attributed to the operator records analyzed by researchers and have not been independently confirmed by victims or Citrix; downstream compromise and data theft are not established. CVE-2026-19490 is a Critical (vendor CVSS 4.0 9.3) authentication bypass affecting configured Gateway or AAA virtual servers, with version-specific SAML conditions. It has been in CISA KEV since 9 September; the new material is the reported December campaign, not a new KEV addition. Targeted sectors and ransomware use are unknown.\n\n✅ *Required action*\n1. Upgrade customer-managed appliances to a current supported fixed build per CTX696939, including at least 14.1-73.32, 13.1-63.21, 14.1-73.32 FIPS, or 13.1-37.277 FIPS/NDcPP as applicable. Prioritize internet-facing gateways, assess past exposure, invalidate active sessions where appropriate and review authentication and access logs for suspicious activity. Follow CISA forensic triage guidance.\n\n🔗 *Sources*\nhttps://support.citrix.com/external/article/CTX696939\nhttps://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/\nhttps://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489\nhttps://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json",
+            "website": "Title: Researchers report renewed exploitation of patched Citrix NetScaler authentication bypass\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-19490\n\nOverview: SOCRadar reported on 29 December that it analyzed operator-generated records of a 24 December campaign against Citrix NetScaler and found evidence of unauthorized sessions on 94 endpoints. The figures are attributed to the operator records analyzed by researchers and have not been independently confirmed by victims or Citrix; downstream compromise and data theft are not established. CVE-2026-19490 is a Critical (vendor CVSS 4.0 9.3) authentication bypass affecting configured Gateway or AAA virtual servers, with version-specific SAML conditions. It has been in CISA KEV since 9 September; the new material is the reported December campaign, not a new KEV addition. Targeted sectors and ransomware use are unknown.\n\nAffected Technologies: Customer-managed NetScaler ADC and Gateway before 14.1-73.32 or 13.1-63.21; 14.1 FIPS before 14.1-73.32 FIPS; 13.1 FIPS/NDcPP before 13.1-37.277, subject to vendor gateway/AAA and version-specific SAML conditions.\n\nTimeline:\nAugust 2026: vendor released fixes.\n9 September: CISA KEV addition; original deadline 12 September (3 calendar days).\n24 December: activity described in researcher report.\n29 December: SOCRadar published its analysis.\n\nMitigation and Immediate Actions:\n1. Upgrade customer-managed appliances to a current supported fixed build per CTX696939, including at least 14.1-73.32, 13.1-63.21, 14.1-73.32 FIPS, or 13.1-37.277 FIPS/NDcPP as applicable. Prioritize internet-facing gateways, assess past exposure, invalidate active sessions where appropriate and review authentication and access logs for suspicious activity. Follow CISA forensic triage guidance.\n\nReferences:\nhttps://support.citrix.com/external/article/CTX696939\nhttps://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/\nhttps://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489\nhttps://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+          },
+          "translations": {
+            "ar": {
+              "title": "باحثون يرصدون استغلالاً متجدداً لثغرة تجاوز المصادقة المعالجة في Citrix NetScaler",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Citrix NetScaler ADC and Gateway",
+              "summary": "أفادت SOCRadar في 29 ديسمبر بأنها حللت سجلات صادرة عن منفذ حملة في 24 ديسمبر ضد Citrix NetScaler ووجدت أدلة على جلسات غير مصرح بها في 94 نقطة. وتُنسب الأرقام إلى سجلات المنفذ التي حللها الباحثون، ولم يؤكدها الضحايا أو Citrix بشكل مستقل؛ ولم يثبت اختراق الأنظمة خلف البوابات أو سرقة البيانات. الثغرة CVE-2026-19490 حرجة بدرجة 9.3 وفق CVSS 4.0 للمورد، وتتيح تجاوز المصادقة في الأجهزة المهيأة كبوابات أو خوادم AAA افتراضية، مع شروط تخص SAML بحسب الإصدار. وهي مدرجة في CISA KEV منذ 9 سبتمبر؛ والمستجد هو حملة ديسمبر المبلغ عنها، وليس إضافة جديدة للقائمة. ولم يتحدد استهداف القطاعات أو ارتباطها ببرامج الفدية.",
+              "recommended_action": "حدّث الأجهزة التي يديرها العملاء إلى إصدار مدعوم ومصحح وفق CTX696939، بما لا يقل عن 14.1-73.32 أو 13.1-63.21 أو 14.1-73.32 FIPS أو 13.1-37.277 FIPS/NDcPP حسب الحالة. أعطِ الأولوية للبوابات المكشوفة للإنترنت، وقيّم التعرض السابق، وألغِ الجلسات النشطة عند الاقتضاء وراجع سجلات المصادقة والوصول لرصد النشاط المشبوه. اتبع إرشادات CISA للفحص الجنائي الأولي.",
+              "relevant_audience": "مسؤولو Citrix NetScaler وفرق المراقبة الأمنية، خصوصاً الجهات التي تستخدم بوابات وصول عن بعد مكشوفة للإنترنت",
+              "affected_technologies": [
+                "NetScaler ADC وGateway التي يديرها العملاء قبل 14.1-73.32 أو 13.1-63.21؛ و14.1 FIPS قبل 14.1-73.32 FIPS؛ و13.1 FIPS/NDcPP قبل 13.1-37.277، بحسب شروط تهيئة البوابة وAAA وSAML المحددة للمورد."
+              ],
+              "timeline": [
+                "أغسطس 2026: أصدر المورد التحديثات.",
+                "9 سبتمبر: أضيفت إلى CISA KEV؛ الموعد الأصلي 12 سبتمبر (3 أيام تقويمية).",
+                "24 ديسمبر: النشاط الموصوف في تقرير الباحثين.",
+                "29 ديسمبر: نشرت SOCRadar تحليلها."
+              ],
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Citrix NetScaler ADC and Gateway\n*الخطورة:* حرجة\n*CVSS:* 9.3\n*CVE:* CVE-2026-19490\n\n📅 *التسلسل الزمني*\nأغسطس 2026: أصدر المورد التحديثات.\n9 سبتمبر: أضيفت إلى CISA KEV؛ الموعد الأصلي 12 سبتمبر (3 أيام تقويمية).\n24 ديسمبر: النشاط الموصوف في تقرير الباحثين.\n29 ديسمبر: نشرت SOCRadar تحليلها.\n\n🎯 *الجمهور المعني:* مسؤولو Citrix NetScaler وفرق المراقبة الأمنية، خصوصاً الجهات التي تستخدم بوابات وصول عن بعد مكشوفة للإنترنت\n\n📝 *الملخص*\nأفادت SOCRadar في 29 ديسمبر بأنها حللت سجلات صادرة عن منفذ حملة في 24 ديسمبر ضد Citrix NetScaler ووجدت أدلة على جلسات غير مصرح بها في 94 نقطة. وتُنسب الأرقام إلى سجلات المنفذ التي حللها الباحثون، ولم يؤكدها الضحايا أو Citrix بشكل مستقل؛ ولم يثبت اختراق الأنظمة خلف البوابات أو سرقة البيانات. الثغرة CVE-2026-19490 حرجة بدرجة 9.3 وفق CVSS 4.0 للمورد، وتتيح تجاوز المصادقة في الأجهزة المهيأة كبوابات أو خوادم AAA افتراضية، مع شروط تخص SAML بحسب الإصدار. وهي مدرجة في CISA KEV منذ 9 سبتمبر؛ والمستجد هو حملة ديسمبر المبلغ عنها، وليس إضافة جديدة للقائمة. ولم يتحدد استهداف القطاعات أو ارتباطها ببرامج الفدية.\n\n✅ *الإجراء المطلوب*\n1. حدّث الأجهزة التي يديرها العملاء إلى إصدار مدعوم ومصحح وفق CTX696939، بما لا يقل عن 14.1-73.32 أو 13.1-63.21 أو 14.1-73.32 FIPS أو 13.1-37.277 FIPS/NDcPP حسب الحالة. أعطِ الأولوية للبوابات المكشوفة للإنترنت، وقيّم التعرض السابق، وألغِ الجلسات النشطة عند الاقتضاء وراجع سجلات المصادقة والوصول لرصد النشاط المشبوه. اتبع إرشادات CISA للفحص الجنائي الأولي.\n\n🔗 *المصادر*\nhttps://support.citrix.com/external/article/CTX696939\nhttps://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/\nhttps://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489\nhttps://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json",
+                "website": "العنوان: باحثون يرصدون استغلالاً متجدداً لثغرة تجاوز المصادقة المعالجة في Citrix NetScaler\nمستوى الخطورة: حرجة\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-19490\n\nنظرة عامة: أفادت SOCRadar في 29 ديسمبر بأنها حللت سجلات صادرة عن منفذ حملة في 24 ديسمبر ضد Citrix NetScaler ووجدت أدلة على جلسات غير مصرح بها في 94 نقطة. وتُنسب الأرقام إلى سجلات المنفذ التي حللها الباحثون، ولم يؤكدها الضحايا أو Citrix بشكل مستقل؛ ولم يثبت اختراق الأنظمة خلف البوابات أو سرقة البيانات. الثغرة CVE-2026-19490 حرجة بدرجة 9.3 وفق CVSS 4.0 للمورد، وتتيح تجاوز المصادقة في الأجهزة المهيأة كبوابات أو خوادم AAA افتراضية، مع شروط تخص SAML بحسب الإصدار. وهي مدرجة في CISA KEV منذ 9 سبتمبر؛ والمستجد هو حملة ديسمبر المبلغ عنها، وليس إضافة جديدة للقائمة. ولم يتحدد استهداف القطاعات أو ارتباطها ببرامج الفدية.\n\nالتقنيات المتأثرة: NetScaler ADC وGateway التي يديرها العملاء قبل 14.1-73.32 أو 13.1-63.21؛ و14.1 FIPS قبل 14.1-73.32 FIPS؛ و13.1 FIPS/NDcPP قبل 13.1-37.277، بحسب شروط تهيئة البوابة وAAA وSAML المحددة للمورد.\n\nالتسلسل الزمني:\nأغسطس 2026: أصدر المورد التحديثات.\n9 سبتمبر: أضيفت إلى CISA KEV؛ الموعد الأصلي 12 سبتمبر (3 أيام تقويمية).\n24 ديسمبر: النشاط الموصوف في تقرير الباحثين.\n29 ديسمبر: نشرت SOCRadar تحليلها.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. حدّث الأجهزة التي يديرها العملاء إلى إصدار مدعوم ومصحح وفق CTX696939، بما لا يقل عن 14.1-73.32 أو 13.1-63.21 أو 14.1-73.32 FIPS أو 13.1-37.277 FIPS/NDcPP حسب الحالة. أعطِ الأولوية للبوابات المكشوفة للإنترنت، وقيّم التعرض السابق، وألغِ الجلسات النشطة عند الاقتضاء وراجع سجلات المصادقة والوصول لرصد النشاط المشبوه. اتبع إرشادات CISA للفحص الجنائي الأولي.\n\nالمراجع:\nhttps://support.citrix.com/external/article/CTX696939\nhttps://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/\nhttps://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489\nhttps://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+              },
+              "evidence": {
+                "typical_exposure_evidence": "تُستخدم خدمة Gateway/AAA المتأثرة للوصول عن بعد؛ وتتعلق الحملة المبلغ عنها ببوابات متاحة عبر الإنترنت.",
+                "configuration_required_evidence": "يشترط تنبيه المورد تهيئة Gateway أو خادم AAA افتراضي وشروط SAML بحسب الإصدار.",
+                "exploitability_evidence": "تؤكد قائمة CISA KEV الاستغلال الفعلي. ويورد تحليل SOCRadar الأحدث سجلات المنفذ لجلسات غير مصرح بها؛ ولم تؤكد الأرقام بشكل مستقل.",
+                "public_exploit_evidence": "لا تثبت المصادر وجود نموذج استغلال عملي متاح للعامة؛ ولا تعد سجلات المنفذ تحققاً من نموذج عام."
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "No verified sector targeting established.",
+            "sources": [
+              "https://support.citrix.com/external/article/CTX696939",
+              "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/",
+              "https://www.cyber.gc.ca/en/alerts-advisories/al26-019-vulnerabilities-impacting-citrix-netscaler-adc-netscaler-gateway-cve-2026-19490-cve-2026-19489",
+              "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+            ],
+            "checked_at": "2026-12-30T15:58:02.873Z"
+          },
+          "website_severity": "Critical",
+          "kev": [
+            {
+              "cve": "CVE-2026-19490",
+              "status": "listed",
+              "date_added": "2026-09-09",
+              "original_due_date": "2026-09-12",
+              "current_due_date": "2026-09-12",
+              "due_date": "2026-09-12",
+              "original_window_days": 3,
+              "current_window_days": 3,
+              "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+              "known_ransomware_campaign_use": "Unknown",
+              "forensic_triage": true,
+              "source": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json",
+              "verified_at": "2026-12-30T15:58:02.873Z"
+            }
+          ]
+        }
+      ],
+      "typical_exposure": "usually_internet_facing",
+      "exposure_detail": "usually_internet_facing",
+      "configuration_required": "non_default_required",
+      "exploitability_status": "confirmed_in_the_wild",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "social_trend_checked_at": null
     }
   ],
   "enrichment": {
@@ -153668,7 +154246,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T14:57:56.817Z"
+    "last_verified_event_at": "2026-12-30T15:58:02.873Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
