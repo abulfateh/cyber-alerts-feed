@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T02:57:00.783Z",
+    "last_included_at": "2026-12-30T05:59:05.421Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,10 +16,10 @@
     }
   },
   "counts": {
-    "records": 2297,
-    "vulnerability": 572,
+    "records": 2298,
+    "vulnerability": 573,
     "news": 1725,
-    "updates": 2323
+    "updates": 2324
   },
   "items": [
     {
@@ -136367,6 +136367,396 @@
       "exposure_detail": "unknown",
       "social_trend": "unknown",
       "social_trend_checked_at": null
+    },
+    {
+      "id": "cve-2026-151656",
+      "type": "vulnerability",
+      "title": "rsyslog RootRelic flaw enables local privilege escalation in affected default Linux deployments",
+      "product": "rsyslog",
+      "cves": [
+        "CVE-2026-151656"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-30T05:59:05.421Z",
+      "updated_at": "2026-12-30T05:59:05.421Z",
+      "display_identity": {
+        "product": "rsyslog",
+        "company": {
+          "name": "rsyslog",
+          "domain": "rsyslog.com"
+        },
+        "affected_organizations": []
+      },
+      "vendor": "rsyslog",
+      "typical_exposure": "usually_internal",
+      "exposure_detail": "usually_internal",
+      "configuration_required": "default",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "assessment": {
+        "vendor": "rsyslog",
+        "product": "rsyslog",
+        "typical_exposure": "usually_internal",
+        "exposure_detail": "usually_internal",
+        "configuration_required": "default",
+        "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "exploitability_evidence": {
+          "sources": [
+            "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+            "https://ikotaslabs.com/en/news"
+          ],
+          "notes": "Maintainer reproduced root execution on default Fedora Server 44 and credits the reported Fedora 45 demonstration. Real attacks are not established.",
+          "notes_ar": "أعاد المطور إثبات تنفيذ الشيفرة بصلاحيات root في Fedora Server 44 الافتراضي، وأشار إلى تجربة Fedora 45. لا توجد هجمات فعلية مؤكدة.",
+          "reviewed_at": "2026-12-30T05:59:05.421Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+            "https://access.redhat.com/security/cve/cve-2026-151656"
+          ],
+          "notes": "Requires a local authenticated login session on the affected host; remote log senders alone cannot trigger the privilege-escalation chain.",
+          "notes_ar": "يتطلب جلسة دخول محلية مصادقاً عليها في المضيف المتأثر؛ إرسال السجلات عن بُعد وحده لا يحقق تصعيد الصلاحيات.",
+          "reviewed_at": "2026-12-30T05:59:05.421Z"
+        },
+        "configuration_required_evidence": {
+          "sources": [
+            "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c"
+          ],
+          "notes": "Affected defaults documented for Fedora and RHEL 9/10 configurations running rsyslogd as root with the user-message output enabled; not a blanket claim for every Linux or container deployment.",
+          "notes_ar": "وثق المطور تأثر الإعدادات الافتراضية في Fedora وRHEL 9/10 حيث تعمل rsyslogd بصلاحيات root ويكون إخراج رسائل المستخدمين مفعلاً؛ ولا ينطبق ذلك على كل بيئات Linux أو الحاويات.",
+          "reviewed_at": "2026-12-30T05:59:05.421Z"
+        },
+        "public_exploit_evidence": {
+          "sources": [
+            "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+            "https://ikotaslabs.com/en/news"
+          ],
+          "notes": "Working lab demonstration confirmed; a publicly usable working proof of concept has not been verified.",
+          "notes_ar": "ثبتت التجربة المعملية؛ ولم يُتحقق من توفر إثبات مفهوم عملي متاح للاستخدام العام.",
+          "reviewed_at": "2026-12-30T05:59:05.421Z"
+        },
+        "social_trend_evidence": {
+          "sources": [
+            "https://ikotaslabs.com/en/news"
+          ],
+          "notes": "A research publication exists, but the number of distinct voices and measured trend are not established.",
+          "notes_ar": "نُشر تقرير بحثي، لكن عدد المشاركين المستقلين واتجاه النقاش المقاس غير مثبتين.",
+          "reviewed_at": "2026-12-30T05:59:05.421Z"
+        },
+        "social_trend_checked_at": "2026-12-30T05:59:05.421Z",
+        "affected_components": [
+          {
+            "cve": "CVE-2026-151656",
+            "product": "rsyslog user-message output on affected Linux deployments",
+            "vendor": "rsyslog",
+            "source": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "default",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "severity": "High",
+            "cvss_score": 7.8,
+            "affected_versions": "Upstream through 8.2612.15; distribution package status varies. Default Fedora and RHEL 9/10 root-service configurations are affected, with narrower impact where confined.",
+            "fixed_versions": [
+              "8.2612.16 (upstream)"
+            ],
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                "https://ikotaslabs.com/en/news"
+              ],
+              "notes": "Maintainer reproduced root execution on default Fedora Server 44 and credits the reported Fedora 45 demonstration. Real attacks are not established.",
+              "notes_ar": "أعاد المطور إثبات تنفيذ الشيفرة بصلاحيات root في Fedora Server 44 الافتراضي، وأشار إلى تجربة Fedora 45. لا توجد هجمات فعلية مؤكدة.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                "https://access.redhat.com/security/cve/cve-2026-151656"
+              ],
+              "notes": "Requires a local authenticated login session on the affected host; remote log senders alone cannot trigger the privilege-escalation chain.",
+              "notes_ar": "يتطلب جلسة دخول محلية مصادقاً عليها في المضيف المتأثر؛ إرسال السجلات عن بُعد وحده لا يحقق تصعيد الصلاحيات.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c"
+              ],
+              "notes": "Affected defaults documented for Fedora and RHEL 9/10 configurations running rsyslogd as root with the user-message output enabled; not a blanket claim for every Linux or container deployment.",
+              "notes_ar": "وثق المطور تأثر الإعدادات الافتراضية في Fedora وRHEL 9/10 حيث تعمل rsyslogd بصلاحيات root ويكون إخراج رسائل المستخدمين مفعلاً؛ ولا ينطبق ذلك على كل بيئات Linux أو الحاويات.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                "https://ikotaslabs.com/en/news"
+              ],
+              "notes": "Working lab demonstration confirmed; a publicly usable working proof of concept has not been verified.",
+              "notes_ar": "ثبتت التجربة المعملية؛ ولم يُتحقق من توفر إثبات مفهوم عملي متاح للاستخدام العام.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            },
+            "social_trend_evidence": {
+              "sources": [
+                "https://ikotaslabs.com/en/news"
+              ],
+              "notes": "A research publication exists, but the number of distinct voices and measured trend are not established.",
+              "notes_ar": "نُشر تقرير بحثي، لكن عدد المشاركين المستقلين واتجاه النقاش المقاس غير مثبتين.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-rsyslog-cve-2026-151656-rootrelic-2026-12-28",
+          "type": "Vulnerability Alert",
+          "title": "rsyslog RootRelic flaw enables local privilege escalation in affected default Linux deployments",
+          "product": "rsyslog",
+          "severity": "High",
+          "cves": [
+            "CVE-2026-151656"
+          ],
+          "reported_at": "2026-12-30T05:59:05.421Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+            "https://access.redhat.com/security/cve/cve-2026-151656",
+            "https://security-tracker.debian.org/tracker/CVE-2026-151656",
+            "https://ikotaslabs.com/en/news"
+          ],
+          "summary": "The rsyslog maintainers confirm a High-severity local privilege-escalation vulnerability in the user-message output module. Red Hat rates CVE-2026-151656 at CVSS 7.8. A local user with a login session can potentially cause root-privileged file modification and root code execution. The maintainers confirmed the complete chain on a default Fedora Server 44 system; researchers also demonstrated it on Fedora Server 45. Default configurations differ across distributions, and Ubuntu's confined non-root service limits the impact to log tampering on the tested path. No real-world exploitation is confirmed. Upstream versions through 8.2612.15 are affected; 8.2612.16 fixes the upstream issue. Red Hat and Debian publish distribution-specific status and mitigation guidance.",
+          "recommended_action": "Apply supported distribution security updates or upstream 8.2612.16 where appropriate. If no supported update is available, assess disabling emergency messages to logged-in user terminals according to vendor guidance and coordinate a service restart. Limit untrusted local logins, preserve logging coverage, and verify remediation with the system administrator.",
+          "relevant_audience": "Linux and infrastructure administrators, logging platform operators and security teams",
+          "display_identity": {
+            "product": "rsyslog",
+            "company": {
+              "name": "rsyslog",
+              "domain": "rsyslog.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "rsyslog through 8.2612.15; distribution packages vary"
+          ],
+          "timeline": [
+            "15 December: upstream security advisory published.",
+            "23 December: Red Hat CVE record published.",
+            "28 December: Ikotas Labs published its independent demonstration report.",
+            "30 December: source-verified delayed discovery during monitoring."
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* rsyslog\n*Vendor:* rsyslog\n*Severity:* High\n*CVE:* CVE-2026-151656\n*CVSS:* 7.8 (Red Hat)\n*Exploitation:* Demonstrated; not confirmed in the wild\n\n📅 *Timeline*\n15 December: upstream security advisory published.\n23 December: Red Hat CVE record published.\n28 December: Ikotas Labs published its independent demonstration report.\n30 December: source-verified delayed discovery during monitoring.\n\n🎯 *Relevant audience:* Linux and infrastructure administrators, logging platform operators and security teams\n\n📝 *Summary*\nThe rsyslog maintainers confirm a High-severity local privilege-escalation vulnerability in the user-message output module. Red Hat rates CVE-2026-151656 at CVSS 7.8. A local user with a login session can potentially cause root-privileged file modification and root code execution. The maintainers confirmed the complete chain on a default Fedora Server 44 system; researchers also demonstrated it on Fedora Server 45. Default configurations differ across distributions, and Ubuntu's confined non-root service limits the impact to log tampering on the tested path. No real-world exploitation is confirmed. Upstream versions through 8.2612.15 are affected; 8.2612.16 fixes the upstream issue. Red Hat and Debian publish distribution-specific status and mitigation guidance.\n\n✅ *Required action*\nApply supported distribution security updates or upstream 8.2612.16 where appropriate. If no supported update is available, assess disabling emergency messages to logged-in user terminals according to vendor guidance and coordinate a service restart. Limit untrusted local logins, preserve logging coverage, and verify remediation with the system administrator.\n\n🔗 *Sources*\nrsyslog security advisory: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c\nRed Hat CVE: https://access.redhat.com/security/cve/cve-2026-151656\nDebian security tracker: https://security-tracker.debian.org/tracker/CVE-2026-151656\nIkotas Labs research: https://ikotaslabs.com/en/news",
+            "website": "Title: rsyslog RootRelic flaw enables local privilege escalation in affected default Linux deployments\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-151656\n\nOverview: The rsyslog maintainers confirm a High-severity local privilege-escalation vulnerability in the user-message output module. A local user with a login session can potentially cause root-privileged file modification and root code execution. The maintainers confirmed the complete chain on a default Fedora Server 44 system; researchers also demonstrated it on Fedora Server 45. Default configurations differ across distributions, and Ubuntu's confined non-root service limits the impact to log tampering on the tested path. No real-world exploitation is confirmed. Upstream versions through 8.2612.15 are affected; 8.2612.16 fixes the upstream issue. Red Hat and Debian publish distribution-specific status and mitigation guidance.\n\nAffected Technologies: rsyslog through 8.2612.15; distribution-specific packages; upstream fix 8.2612.16.\n\nTimeline:\n15 December: upstream security advisory published.\n23 December: Red Hat CVE record published.\n28 December: Ikotas Labs published its independent demonstration report.\n30 December: source-verified delayed discovery during monitoring.\n\nMitigation and Immediate Actions:\n1. Apply supported distribution security updates or upstream 8.2612.16 where appropriate. If no supported update is available, assess disabling emergency messages to logged-in user terminals according to vendor guidance and coordinate a service restart. Limit untrusted local logins, preserve logging coverage, and verify remediation with the system administrator.\n\nReferences:\nrsyslog security advisory: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c\nRed Hat CVE: https://access.redhat.com/security/cve/cve-2026-151656\nDebian security tracker: https://security-tracker.debian.org/tracker/CVE-2026-151656\nIkotas Labs research: https://ikotaslabs.com/en/news"
+          },
+          "translations": {
+            "ar": {
+              "title": "ثغرة RootRelic في rsyslog تتيح تصعيد الصلاحيات محلياً في بيئات Linux المتأثرة بإعداداتها الافتراضية",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "rsyslog",
+              "summary": "أكد مطورو rsyslog وجود ثغرة محلية عالية الخطورة لتصعيد الصلاحيات في مكوّن إخراج رسائل المستخدمين. وصنفت Red Hat الثغرة CVE-2026-151656 بدرجة 7.8 وفق CVSS. يمكن لمستخدم محلي لديه جلسة دخول التسبب في تعديل ملفات بصلاحيات root وتنفيذ شيفرة بهذه الصلاحيات. أكد المطورون السلسلة كاملة في نظام Fedora Server 44 بإعداداته الافتراضية، كما أثبت الباحثون الاستغلال في Fedora Server 45. وتختلف الإعدادات الافتراضية حسب التوزيعة، وتحد خدمة Ubuntu المقيدة التي لا تعمل بصلاحيات root من الأثر إلى العبث بالسجلات عبر المسار المختبر. لم يتأكد الاستغلال الفعلي في الهجمات. تتأثر إصدارات المشروع الأصلية حتى 8.2612.15، ويعالج الإصدار 8.2612.16 الثغرة. تنشر Red Hat وDebian حالة التوزيعات وإرشادات التخفيف الخاصة بها.",
+              "recommended_action": "تطبيق تحديثات الأمان المدعومة للتوزيعة أو الإصدار الأصلي 8.2612.16 عند ملاءمته. في حال عدم توفر تحديث مدعوم، تقييم تعطيل رسائل الطوارئ الموجهة إلى جلسات المستخدمين وفق إرشادات المزود والتنسيق لإعادة تشغيل الخدمة. تقييد تسجيل الدخول المحلي غير الموثوق، والحفاظ على تغطية السجلات، والتحقق من المعالجة مع مسؤول النظام.",
+              "relevant_audience": "مسؤولو Linux والبنية التحتية ومشغلو منصات السجلات وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* rsyslog\n*الجهة:* rsyslog\n*الخطورة:* عالية\n*الثغرة:* CVE-2026-151656\n*CVSS:* 7.8 (Red Hat)\n*الاستغلال:* مثبت معملياً؛ غير مؤكد في الهجمات الفعلية\n\n📅 *التسلسل الزمني*\n15 ديسمبر: نشر التنبيه الأمني للمشروع الأصلي.\n23 ديسمبر: نشر سجل CVE من Red Hat.\n28 ديسمبر: نشر Ikotas Labs تقرير التجربة المستقلة.\n30 ديسمبر: اكتشاف متأخر خلال الرصد والتحقق من المصادر.\n\n🎯 *الفئة المعنية:* مسؤولو Linux والبنية التحتية ومشغلو منصات السجلات وفرق الأمن\n\n📝 *الملخص*\nأكد مطورو rsyslog وجود ثغرة محلية عالية الخطورة لتصعيد الصلاحيات في مكوّن إخراج رسائل المستخدمين. وصنفت Red Hat الثغرة CVE-2026-151656 بدرجة 7.8 وفق CVSS. يمكن لمستخدم محلي لديه جلسة دخول التسبب في تعديل ملفات بصلاحيات root وتنفيذ شيفرة بهذه الصلاحيات. أكد المطورون السلسلة كاملة في نظام Fedora Server 44 بإعداداته الافتراضية، كما أثبت الباحثون الاستغلال في Fedora Server 45. وتختلف الإعدادات الافتراضية حسب التوزيعة، وتحد خدمة Ubuntu المقيدة التي لا تعمل بصلاحيات root من الأثر إلى العبث بالسجلات عبر المسار المختبر. لم يتأكد الاستغلال الفعلي في الهجمات. تتأثر إصدارات المشروع الأصلية حتى 8.2612.15، ويعالج الإصدار 8.2612.16 الثغرة. تنشر Red Hat وDebian حالة التوزيعات وإرشادات التخفيف الخاصة بها.\n\n✅ *الإجراء المطلوب*\nتطبيق تحديثات الأمان المدعومة للتوزيعة أو الإصدار الأصلي 8.2612.16 عند ملاءمته. في حال عدم توفر تحديث مدعوم، تقييم تعطيل رسائل الطوارئ الموجهة إلى جلسات المستخدمين وفق إرشادات المزود والتنسيق لإعادة تشغيل الخدمة. تقييد تسجيل الدخول المحلي غير الموثوق، والحفاظ على تغطية السجلات، والتحقق من المعالجة مع مسؤول النظام.\n\n🔗 *المصادر*\nrsyslog security advisory: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c\nRed Hat CVE: https://access.redhat.com/security/cve/cve-2026-151656\nDebian security tracker: https://security-tracker.debian.org/tracker/CVE-2026-151656\nIkotas Labs research: https://ikotaslabs.com/en/news",
+                "website": "العنوان: ثغرة RootRelic في rsyslog تتيح تصعيد الصلاحيات محلياً في بيئات Linux المتأثرة بإعداداتها الافتراضية\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 7.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nالثغرة: CVE-2026-151656\n\nنظرة عامة: أكد مطورو rsyslog وجود ثغرة محلية عالية الخطورة لتصعيد الصلاحيات في مكوّن إخراج رسائل المستخدمين. يمكن لمستخدم محلي لديه جلسة دخول التسبب في تعديل ملفات بصلاحيات root وتنفيذ شيفرة بهذه الصلاحيات. أكد المطورون السلسلة كاملة في نظام Fedora Server 44 بإعداداته الافتراضية، كما أثبت الباحثون الاستغلال في Fedora Server 45. وتختلف الإعدادات الافتراضية حسب التوزيعة، وتحد خدمة Ubuntu المقيدة التي لا تعمل بصلاحيات root من الأثر إلى العبث بالسجلات عبر المسار المختبر. لم يتأكد الاستغلال الفعلي في الهجمات. تتأثر إصدارات المشروع الأصلية حتى 8.2612.15، ويعالج الإصدار 8.2612.16 الثغرة. تنشر Red Hat وDebian حالة التوزيعات وإرشادات التخفيف الخاصة بها.\n\nالتقنيات المتأثرة: rsyslog حتى 8.2612.15؛ حزم التوزيعات حسب الحالة؛ الإصلاح الأصلي 8.2612.16.\n\nالتسلسل الزمني:\n15 ديسمبر: نشر التنبيه الأمني للمشروع الأصلي.\n23 ديسمبر: نشر سجل CVE من Red Hat.\n28 ديسمبر: نشر Ikotas Labs تقرير التجربة المستقلة.\n30 ديسمبر: اكتشاف متأخر خلال الرصد والتحقق من المصادر.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. تطبيق تحديثات الأمان المدعومة للتوزيعة أو الإصدار الأصلي 8.2612.16 عند ملاءمته. في حال عدم توفر تحديث مدعوم، تقييم تعطيل رسائل الطوارئ الموجهة إلى جلسات المستخدمين وفق إرشادات المزود والتنسيق لإعادة تشغيل الخدمة. تقييد تسجيل الدخول المحلي غير الموثوق، والحفاظ على تغطية السجلات، والتحقق من المعالجة مع مسؤول النظام.\n\nالمراجع:\nrsyslog security advisory: https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c\nRed Hat CVE: https://access.redhat.com/security/cve/cve-2026-151656\nDebian security tracker: https://security-tracker.debian.org/tracker/CVE-2026-151656\nIkotas Labs research: https://ikotaslabs.com/en/news"
+              },
+              "evidence": {
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                    "https://ikotaslabs.com/en/news"
+                  ],
+                  "notes": "أعاد المطور إثبات تنفيذ الشيفرة بصلاحيات root في Fedora Server 44 الافتراضي، وأشار إلى تجربة Fedora 45. لا توجد هجمات فعلية مؤكدة.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                    "https://access.redhat.com/security/cve/cve-2026-151656"
+                  ],
+                  "notes": "يتطلب جلسة دخول محلية مصادقاً عليها في المضيف المتأثر؛ إرسال السجلات عن بُعد وحده لا يحقق تصعيد الصلاحيات.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c"
+                  ],
+                  "notes": "وثق المطور تأثر الإعدادات الافتراضية في Fedora وRHEL 9/10 حيث تعمل rsyslogd بصلاحيات root ويكون إخراج رسائل المستخدمين مفعلاً؛ ولا ينطبق ذلك على كل بيئات Linux أو الحاويات.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                    "https://ikotaslabs.com/en/news"
+                  ],
+                  "notes": "ثبتت التجربة المعملية؛ ولم يُتحقق من توفر إثبات مفهوم عملي متاح للاستخدام العام.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                },
+                "social_trend_evidence": {
+                  "sources": [
+                    "https://ikotaslabs.com/en/news"
+                  ],
+                  "notes": "نُشر تقرير بحثي، لكن عدد المشاركين المستقلين واتجاه النقاش المقاس غير مثبتين.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": true,
+          "delay_reason": "Public research disclosure was identified during supplementary discovery on 30 December, more than 24 hours after publication.",
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "sources": [
+              "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+              "https://ikotaslabs.com/en/news"
+            ],
+            "checked_at": "2026-12-30T05:59:05.421Z",
+            "reason": "Lab demonstration, not a confirmed attack on victims."
+          },
+          "website_severity": "Pending assessment",
+          "impacted_sectors": [],
+          "cvss": 7.8,
+          "assessment": {
+            "vendor": "rsyslog",
+            "product": "rsyslog",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "default",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                "https://ikotaslabs.com/en/news"
+              ],
+              "notes": "Maintainer reproduced root execution on default Fedora Server 44 and credits the reported Fedora 45 demonstration. Real attacks are not established.",
+              "notes_ar": "أعاد المطور إثبات تنفيذ الشيفرة بصلاحيات root في Fedora Server 44 الافتراضي، وأشار إلى تجربة Fedora 45. لا توجد هجمات فعلية مؤكدة.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                "https://access.redhat.com/security/cve/cve-2026-151656"
+              ],
+              "notes": "Requires a local authenticated login session on the affected host; remote log senders alone cannot trigger the privilege-escalation chain.",
+              "notes_ar": "يتطلب جلسة دخول محلية مصادقاً عليها في المضيف المتأثر؛ إرسال السجلات عن بُعد وحده لا يحقق تصعيد الصلاحيات.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c"
+              ],
+              "notes": "Affected defaults documented for Fedora and RHEL 9/10 configurations running rsyslogd as root with the user-message output enabled; not a blanket claim for every Linux or container deployment.",
+              "notes_ar": "وثق المطور تأثر الإعدادات الافتراضية في Fedora وRHEL 9/10 حيث تعمل rsyslogd بصلاحيات root ويكون إخراج رسائل المستخدمين مفعلاً؛ ولا ينطبق ذلك على كل بيئات Linux أو الحاويات.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                "https://ikotaslabs.com/en/news"
+              ],
+              "notes": "Working lab demonstration confirmed; a publicly usable working proof of concept has not been verified.",
+              "notes_ar": "ثبتت التجربة المعملية؛ ولم يُتحقق من توفر إثبات مفهوم عملي متاح للاستخدام العام.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            },
+            "social_trend_evidence": {
+              "sources": [
+                "https://ikotaslabs.com/en/news"
+              ],
+              "notes": "A research publication exists, but the number of distinct voices and measured trend are not established.",
+              "notes_ar": "نُشر تقرير بحثي، لكن عدد المشاركين المستقلين واتجاه النقاش المقاس غير مثبتين.",
+              "reviewed_at": "2026-12-30T05:59:05.421Z"
+            },
+            "social_trend_checked_at": "2026-12-30T05:59:05.421Z",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-151656",
+                "product": "rsyslog user-message output on affected Linux deployments",
+                "vendor": "rsyslog",
+                "source": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                "typical_exposure": "usually_internal",
+                "exposure_detail": "usually_internal",
+                "configuration_required": "default",
+                "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "severity": "High",
+                "cvss_score": 7.8,
+                "affected_versions": "Upstream through 8.2612.15; distribution package status varies. Default Fedora and RHEL 9/10 root-service configurations are affected, with narrower impact where confined.",
+                "fixed_versions": [
+                  "8.2612.16 (upstream)"
+                ],
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                    "https://ikotaslabs.com/en/news"
+                  ],
+                  "notes": "Maintainer reproduced root execution on default Fedora Server 44 and credits the reported Fedora 45 demonstration. Real attacks are not established.",
+                  "notes_ar": "أعاد المطور إثبات تنفيذ الشيفرة بصلاحيات root في Fedora Server 44 الافتراضي، وأشار إلى تجربة Fedora 45. لا توجد هجمات فعلية مؤكدة.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                    "https://access.redhat.com/security/cve/cve-2026-151656"
+                  ],
+                  "notes": "Requires a local authenticated login session on the affected host; remote log senders alone cannot trigger the privilege-escalation chain.",
+                  "notes_ar": "يتطلب جلسة دخول محلية مصادقاً عليها في المضيف المتأثر؛ إرسال السجلات عن بُعد وحده لا يحقق تصعيد الصلاحيات.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c"
+                  ],
+                  "notes": "Affected defaults documented for Fedora and RHEL 9/10 configurations running rsyslogd as root with the user-message output enabled; not a blanket claim for every Linux or container deployment.",
+                  "notes_ar": "وثق المطور تأثر الإعدادات الافتراضية في Fedora وRHEL 9/10 حيث تعمل rsyslogd بصلاحيات root ويكون إخراج رسائل المستخدمين مفعلاً؛ ولا ينطبق ذلك على كل بيئات Linux أو الحاويات.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c",
+                    "https://ikotaslabs.com/en/news"
+                  ],
+                  "notes": "Working lab demonstration confirmed; a publicly usable working proof of concept has not been verified.",
+                  "notes_ar": "ثبتت التجربة المعملية؛ ولم يُتحقق من توفر إثبات مفهوم عملي متاح للاستخدام العام.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                },
+                "social_trend_evidence": {
+                  "sources": [
+                    "https://ikotaslabs.com/en/news"
+                  ],
+                  "notes": "A research publication exists, but the number of distinct voices and measured trend are not established.",
+                  "notes_ar": "نُشر تقرير بحثي، لكن عدد المشاركين المستقلين واتجاه النقاش المقاس غير مثبتين.",
+                  "reviewed_at": "2026-12-30T05:59:05.421Z"
+                }
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-151656",
+              "status": "not_listed",
+              "verified_at": "2026-12-30T05:59:05.421Z",
+              "source": "https://github.com/cisagov/kev-data/blob/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json"
+            }
+          ],
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-151656",
+              "severity": "High",
+              "cvss_score": 7.8,
+              "source": "https://access.redhat.com/security/cve/cve-2026-151656"
+            }
+          ]
+        }
+      ]
     }
   ],
   "enrichment": {
@@ -136379,7 +136769,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T02:57:00.783Z"
+    "last_verified_event_at": "2026-12-30T05:59:05.421Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
