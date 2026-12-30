@@ -55771,7 +55771,7 @@
       "updated_at": "2026-12-08T18:58:39.293Z",
       "vendor": "Microsoft",
       "exploitability_status": "confirmed_in_the_wild",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "usually_internet_facing",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
@@ -55794,14 +55794,45 @@
             "vendor": "Microsoft",
             "product": "Microsoft Exchange Server Subscription Edition",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
-            "configuration_required": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-13T19:20:35.192Z",
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft verifies the affected OWA client interface and documents optional external web access; actual deployment may remain internal.",
+              "notes_ar": "يؤكد Microsoft واجهة OWA المتأثرة ويوثق الوصول الخارجي الاختياري؛ وقد يبقى النشر داخلياً.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft confirms observed exploitation of this specific OWA vulnerability. This historical update does not claim a new attack.",
+              "notes_ar": "يؤكد Microsoft استغلال هذه الثغرة المحددة في OWA؛ ولا يدعي التحديث التاريخي وقوع هجوم جديد.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft documents OWA available by default for internal users; external URLs optional. User interaction is an exploit condition, not the default configuration.",
+              "notes_ar": "يوثق Microsoft توفر OWA افتراضياً للمستخدمين الداخليين؛ والعناوين الخارجية اختيارية، وتفاعل المستخدم شرط استغلال وليس تهيئة غير افتراضية.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            }
           },
           "relevant_audience": "Organizations — messaging administrators and incident responders",
           "affected_technologies": [
@@ -55849,14 +55880,45 @@
             "vendor": "Microsoft",
             "product": "Microsoft Exchange Server Subscription Edition",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
-            "configuration_required": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-13T19:20:35.192Z",
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft verifies the affected OWA client interface and documents optional external web access; actual deployment may remain internal.",
+              "notes_ar": "يؤكد Microsoft واجهة OWA المتأثرة ويوثق الوصول الخارجي الاختياري؛ وقد يبقى النشر داخلياً.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft confirms observed exploitation of this specific OWA vulnerability. This historical update does not claim a new attack.",
+              "notes_ar": "يؤكد Microsoft استغلال هذه الثغرة المحددة في OWA؛ ولا يدعي التحديث التاريخي وقوع هجوم جديد.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft documents OWA available by default for internal users; external URLs optional. User interaction is an exploit condition, not the default configuration.",
+              "notes_ar": "يوثق Microsoft توفر OWA افتراضياً للمستخدمين الداخليين؛ والعناوين الخارجية اختيارية، وتفاعل المستخدم شرط استغلال وليس تهيئة غير افتراضية.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            }
           },
           "relevant_audience": "Organizations — messaging administrators and incident responders",
           "affected_technologies": [
@@ -55905,14 +55967,45 @@
             "vendor": "Microsoft",
             "product": "Microsoft Exchange Server Subscription Edition",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
-            "configuration_required": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-13T19:20:35.192Z",
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft verifies the affected OWA client interface and documents optional external web access; actual deployment may remain internal.",
+              "notes_ar": "يؤكد Microsoft واجهة OWA المتأثرة ويوثق الوصول الخارجي الاختياري؛ وقد يبقى النشر داخلياً.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft confirms observed exploitation of this specific OWA vulnerability. This historical update does not claim a new attack.",
+              "notes_ar": "يؤكد Microsoft استغلال هذه الثغرة المحددة في OWA؛ ولا يدعي التحديث التاريخي وقوع هجوم جديد.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft documents OWA available by default for internal users; external URLs optional. User interaction is an exploit condition, not the default configuration.",
+              "notes_ar": "يوثق Microsoft توفر OWA افتراضياً للمستخدمين الداخليين؛ والعناوين الخارجية اختيارية، وتفاعل المستخدم شرط استغلال وليس تهيئة غير افتراضية.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            }
           },
           "relevant_audience": "Organizations — messaging administrators and incident responders",
           "affected_technologies": [
@@ -55961,14 +56054,45 @@
             "vendor": "Microsoft",
             "product": "Microsoft Exchange Server Subscription Edition RTM",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
-            "configuration_required": "unknown",
+            "typical_exposure": "usually_internet_facing",
+            "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-13T19:20:35.192Z",
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft verifies the affected OWA client interface and documents optional external web access; actual deployment may remain internal.",
+              "notes_ar": "يؤكد Microsoft واجهة OWA المتأثرة ويوثق الوصول الخارجي الاختياري؛ وقد يبقى النشر داخلياً.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft confirms observed exploitation of this specific OWA vulnerability. This historical update does not claim a new attack.",
+              "notes_ar": "يؤكد Microsoft استغلال هذه الثغرة المحددة في OWA؛ ولا يدعي التحديث التاريخي وقوع هجوم جديد.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+              ],
+              "notes": "Microsoft documents OWA available by default for internal users; external URLs optional. User interaction is an exploit condition, not the default configuration.",
+              "notes_ar": "يوثق Microsoft توفر OWA افتراضياً للمستخدمين الداخليين؛ والعناوين الخارجية اختيارية، وتفاعل المستخدم شرط استغلال وليس تهيئة غير افتراضية.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            }
           },
           "relevant_audience": "Organizations — messaging administrators and incident responders",
           "affected_technologies": [
@@ -56150,6 +56274,17 @@
           "domain": "microsoft.com"
         },
         "product": "Exchange Server Subscription Edition"
+      },
+      "exposure_detail": "potentially_internet_facing",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+          "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145693.json"
+        ],
+        "notes": "Microsoft verifies the affected OWA client interface and documents optional external web access; actual deployment may remain internal.",
+        "notes_ar": "يؤكد Microsoft واجهة OWA المتأثرة ويوثق الوصول الخارجي الاختياري؛ وقد يبقى النشر داخلياً.",
+        "reviewed_at": "2026-12-30T20:03:34.162Z"
       }
     },
     {
@@ -57253,7 +57388,9 @@
                   "source": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "SAP identifies the yForms authorization finding, not every Commerce Cloud endpoint. The patch-day list does not establish typical placement of this exact component."
-                }
+                },
+                "exposure_detail": "unknown",
+                "social_trend": "unknown"
               },
               {
                 "cve": "CVE-2026-120166",
@@ -57268,7 +57405,9 @@
                   "source": "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "The affected component runs in the code-generation workflow, not as a public-facing web listener."
-                }
+                },
+                "exposure_detail": "usually_internal",
+                "social_trend": "unknown"
               },
               {
                 "cve": "CVE-2026-120172",
@@ -57283,7 +57422,9 @@
                   "source": "https://help.sap.com/docs/SAP_HANA_PLATFORM/2c1988d620e04368aa4103bf26f17727/f9aba40d6c4c4ae48cce461db4d42d88.html",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "The affected protocol is served by the database tier rather than the Internet ingress tier."
-                }
+                },
+                "exposure_detail": "usually_internal",
+                "social_trend": "unknown"
               },
               {
                 "cve": "CVE-2026-120161",
@@ -57291,16 +57432,29 @@
                 "product": "Web Dispatcher HTTP gateway",
                 "source": "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html",
                 "typical_exposure": "usually_internet_facing",
-                "configuration_required": "unknown",
+                "configuration_required": "non_default_required",
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "typical_exposure_evidence": {
                   "source": "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "SAP documents Web Dispatcher as a central external access point in a DMZ deployment. The same product can also be used for internal routing."
+                },
+                "exposure_detail": "potentially_internet_facing",
+                "social_trend": "unknown",
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/120xxx/CVE-2026-120161.json",
+                    "https://help.sap.com/docs/ABAP_PLATFORM_NEW/621bb4e3951b4a8ca633ca7ed1c0aba2/46d37efbe5343c1de10000000a155369.html",
+                    "https://help.sap.com/docs/ABAP_PLATFORM_NEW/a7b390faab1140c087b8926571e942b7/a3d329d2a7d94293bb2f1e2f5ae5df5b.html"
+                  ],
+                  "notes": "Web Dispatcher is an HTTP gateway and CNA specifies an undocumented configuration condition.",
+                  "notes_ar": "Web Dispatcher بوابة HTTP، ويحدد سجل CVE شرط تهيئة غير موثق.",
+                  "reviewed_at": "2026-12-30T20:04:21.318Z"
                 }
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Both — developers and build platform administrators",
           "affected_technologies": [
@@ -57437,7 +57591,8 @@
           "name": "SAP",
           "domain": "sap.com"
         }
-      }
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "news-1gs1pgg",
@@ -61891,7 +62046,7 @@
       "updated_at": "2026-12-06T08:25:14.891Z",
       "vendor": "BerriAI",
       "exploitability_status": "unknown",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "usually_internet_facing",
       "configuration_required": "non_default_required",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
@@ -61913,14 +62068,25 @@
             "vendor": "BerriAI",
             "product": "LiteLLM Enterprise proxy",
             "exploitability_status": "unknown",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-13T19:20:35.192Z",
             "vendor_candidates": [
               "BerriAI"
-            ]
+            ],
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145672.json",
+                "https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8",
+                "https://docs.litellm.ai/docs/proxy/prod"
+              ],
+              "notes": "CNA identifies the affected LLM request routes; LiteLLM production guidance documents external clients via reverse proxy/API gateway. Internal deployment recommended.",
+              "notes_ar": "يحدد سجل CVE مسارات طلبات نماذج اللغة المتأثرة؛ ويوثق LiteLLM وصول العملاء الخارجيين عبر وكيل عكسي أو بوابة API، مع التوصية بالنشر الداخلي.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            }
           },
           "relevant_audience": "Both — developers and build platform administrators",
           "affected_technologies": [
@@ -61973,6 +62139,17 @@
           "name": "BerriAI"
         },
         "product": "LiteLLM Enterprise proxy"
+      },
+      "exposure_detail": "potentially_internet_facing",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145672.json",
+          "https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8",
+          "https://docs.litellm.ai/docs/proxy/prod"
+        ],
+        "notes": "CNA identifies the affected LLM request routes; LiteLLM production guidance documents external clients via reverse proxy/API gateway. Internal deployment recommended.",
+        "notes_ar": "يحدد سجل CVE مسارات طلبات نماذج اللغة المتأثرة؛ ويوثق LiteLLM وصول العملاء الخارجيين عبر وكيل عكسي أو بوابة API، مع التوصية بالنشر الداخلي.",
+        "reviewed_at": "2026-12-30T20:03:34.162Z"
       }
     },
     {
@@ -63502,7 +63679,7 @@
       "updated_at": "2026-12-05T13:38:13.633Z",
       "vendor": "mafintosh",
       "exploitability_status": "unknown",
-      "typical_exposure": "configuration_dependent",
+      "typical_exposure": "unknown",
       "configuration_required": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
@@ -63524,14 +63701,24 @@
             "vendor": "mafintosh",
             "product": "tar-fs for Node.js",
             "exploitability_status": "unknown",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-13T19:20:35.192Z",
             "vendor_candidates": [
               "mafintosh"
-            ]
+            ],
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145489.json",
+                "https://www.vulncheck.com/advisories/tar-fs-before-2.1.6-and-3-x-before-3.1.4-symlink-validation-bypass-via-nested-symlinks"
+              ],
+              "notes": "CNA identifies archive extraction in a library; no verified public-input route for the specific affected integration.",
+              "notes_ar": "يحدد سجل CVE استخراج الأرشيف في مكتبة؛ ولم يثبت مسار مدخلات عامة للتكامل المتأثر تحديداً.",
+              "reviewed_at": "2026-12-30T20:03:34.162Z"
+            }
           },
           "relevant_audience": "Both — developers and build platform administrators",
           "affected_technologies": [
@@ -63582,6 +63769,16 @@
       "display_identity": {
         "affected_organizations": [],
         "product": "tar-fs for Node.js"
+      },
+      "exposure_detail": "unknown",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/145xxx/CVE-2026-145489.json",
+          "https://www.vulncheck.com/advisories/tar-fs-before-2.1.6-and-3-x-before-3.1.4-symlink-validation-bypass-via-nested-symlinks"
+        ],
+        "notes": "CNA identifies archive extraction in a library; no verified public-input route for the specific affected integration.",
+        "notes_ar": "يحدد سجل CVE استخراج الأرشيف في مكتبة؛ ولم يثبت مسار مدخلات عامة للتكامل المتأثر تحديداً.",
+        "reviewed_at": "2026-12-30T20:03:34.162Z"
       }
     },
     {
@@ -63686,7 +63883,9 @@
                   "source": "https://wordpress.org/plugins/essential-widgets/#developers",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "A component of a normally public WordPress site; the vendor changelog indicates the 3.2.2 release. Exact prior default prerequisites not independently established."
-                }
+                },
+                "exposure_detail": "potentially_internet_facing",
+                "social_trend": "unknown"
               },
               {
                 "cve": "CVE-2026-142640",
@@ -63701,9 +63900,12 @@
                   "source": "https://wordpress.org/plugins/firebox/#developers",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "The vulnerable plugin operates on a website front end. Preserve the separately reported condition for the unauthenticated path; it does not establish a default across sites."
-                }
+                },
+                "exposure_detail": "potentially_internet_facing",
+                "social_trend": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Organizations — web publishers and application administrators",
           "affected_technologies": [
@@ -63800,7 +64002,8 @@
       },
       "display_identity": {
         "affected_organizations": []
-      }
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2026-145366",
@@ -66474,15 +66677,13 @@
                 "source": "https://www.cve.org/CVERecord?id=CVE-2026-80325",
                 "exploitability_evidence": {
                   "sources": [
-                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
-                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
-                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
-                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/80xxx/CVE-2026-80325.json",
                     "https://www.cve.org/CVERecord?id=CVE-2026-80325",
-                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                    "https://github.com/cisagov/kev-data/blob/3e9ea62d609114762f7e6d3d210bfb89eb8bac66/known_exploited_vulnerabilities.json"
                   ],
-                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
-                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                  "notes": "Pinned historical catalog explicitly lists CVE on 4 December; later removal does not alter this historical event. CNA identifies authenticated interface.",
+                  "notes_ar": "تدرج النسخة التاريخية المثبتة الثغرة في 4 ديسمبر؛ ولا تغير الإزالة اللاحقة هذا الحدث التاريخي. ويحدد سجل CVE واجهة تتطلب المصادقة.",
+                  "reviewed_at": "2026-12-30T20:04:21.318Z"
                 },
                 "typical_exposure_evidence": {
                   "sources": [
@@ -66519,7 +66720,8 @@
                   ],
                   "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               },
               {
                 "cve": "CVE-2026-80326",
@@ -66533,15 +66735,13 @@
                 "source": "https://www.cve.org/CVERecord?id=CVE-2026-80326",
                 "exploitability_evidence": {
                   "sources": [
-                    "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
-                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
-                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
-                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-                    "https://www.cve.org/CVERecord?id=CVE-2026-80325",
-                    "https://www.cve.org/CVERecord?id=CVE-2026-80326"
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/80xxx/CVE-2026-80326.json",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-80326",
+                    "https://github.com/cisagov/kev-data/blob/3e9ea62d609114762f7e6d3d210bfb89eb8bac66/known_exploited_vulnerabilities.json"
                   ],
-                  "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
-                  "reviewed_at": "2026-12-14T03:13:25.989Z"
+                  "notes": "Pinned historical catalog explicitly lists CVE on 4 December; later removal does not alter this historical event. CNA identifies authenticated interface.",
+                  "notes_ar": "تدرج النسخة التاريخية المثبتة الثغرة في 4 ديسمبر؛ ولا تغير الإزالة اللاحقة هذا الحدث التاريخي. ويحدد سجل CVE واجهة تتطلب المصادقة.",
+                  "reviewed_at": "2026-12-30T20:04:21.318Z"
                 },
                 "typical_exposure_evidence": {
                   "sources": [
@@ -66578,9 +66778,11 @@
                   ],
                   "notes": "CISA confirms exploitation of both CVEs. The CNA distinguishes fresh fixed-version installs from upgrades for 80325. Authentication and roles do not establish presence or absence of non-default exposure in affected versions.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Organizations — identity administrators and incident responders",
           "affected_technologies": [
@@ -67093,7 +67295,8 @@
                   ],
                   "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               },
               {
                 "cve": "CVE-2026-59039",
@@ -67144,7 +67347,8 @@
                   ],
                   "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               },
               {
                 "cve": "CVE-2026-49928",
@@ -67195,9 +67399,11 @@
                   ],
                   "notes": "Google reports no active customer exploitation at release. Mobile client components are not a usual public server listener; exact exposure/default conditions vary and were not established.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Both — Android users and mobile device administrators",
           "affected_technologies": [
@@ -67305,7 +67511,8 @@
           "domain": "google.com"
         },
         "product": "Android"
-      }
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "news-1n7wdk1",
