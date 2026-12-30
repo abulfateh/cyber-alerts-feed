@@ -38181,13 +38181,35 @@
           "assessment": {
             "vendor": "Fortinet",
             "product": "FortiWeb",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-142383 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2026-142383 for Fortinet FortiWeb; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-142383 ضمن Fortinet FortiWeb؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-142383",
+                "product": "FortiWeb",
+                "vendor": "Fortinet",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -38201,7 +38223,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2026-142383 في FortiWeb إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-142383\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2026-142383 التي تؤثر في FortiWeb في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: FortiWeb\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق الإصلاح المناسب لفرع FortiWeb واقصر الوصول الإداري على الشبكات الموثوقة أثناء التحديث.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن سجلات الدخول والتدقيق على الجهاز بالسجلات المحفوظة خارجه، وتحقّق من الجلسات والحسابات الإدارية والتغييرات غير المصرّح بها. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-142383 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-142383 ضمن Fortinet FortiWeb؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة."
               }
             }
           },
@@ -70451,13 +70473,35 @@
           "assessment": {
             "vendor": "F5",
             "product": "BIG-IP",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-41225 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2026-41225 for F5 BIG-IP; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-41225 ضمن F5 BIG-IP؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-41225",
+                "product": "BIG-IP",
+                "vendor": "F5",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -70471,7 +70515,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2026-41225 في BIG-IP إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-41225\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2026-41225 التي تؤثر في BIG-IP في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: BIG-IP\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. حدّث أنظمة BIG-IP المتأثرة إلى إصدار مصحّح. إذا تعذّر التحديث فوراً، فقيّد الوصول إلى iControl REST عبر عناوين Self IP في BIG-IP.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن سجلات الدخول والتدقيق على الجهاز بالسجلات المحفوظة خارجه، وتحقّق من الجلسات والحسابات الإدارية والتغييرات غير المصرّح بها. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-41225 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-41225 ضمن F5 BIG-IP؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة."
               }
             }
           },
@@ -70547,13 +70591,35 @@
           "assessment": {
             "vendor": "ADOdb",
             "product": "ADOdb",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2025-46337 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2025-46337 for ADOdb ADOdb; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2025-46337 ضمن ADOdb ADOdb؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2025-46337",
+                "product": "ADOdb",
+                "vendor": "ADOdb",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -70567,7 +70633,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2025-46337 في ADOdb إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2025-46337\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2025-46337 التي تؤثر في ADOdb في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: ADOdb\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. حدّد التطبيقات التي تستخدم إصداراً متأثراً من ADOdb وطبّق إصلاح المورّد في كل بيئة متأثرة.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن طلبات الويب بسجلات التطبيق وتقصَّ أي وصول إلى البيانات أو تغييرات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2025-46337 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2025-46337 ضمن ADOdb ADOdb؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة."
               }
             }
           },
@@ -70750,13 +70816,35 @@
           "assessment": {
             "vendor": "Veeam",
             "product": "Service Provider Console",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-58072 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2026-58072 for Veeam Service Provider Console; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-58072 ضمن Veeam Service Provider Console؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-58072",
+                "product": "Service Provider Console",
+                "vendor": "Veeam",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -70770,7 +70858,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2026-58072 في Service Provider Console إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-58072\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2026-58072 التي تؤثر في Service Provider Console في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: Service Provider Console\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق تحديث Veeam الموصى به على كل وحدة Service Provider Console متأثرة وتحقّق من رقم الإصدار المثبّت.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا كانت الخدمة مُدارة، فتأكّد من مزوّد الخدمة أن المعالجة تمّت.\n4. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن سجلات الدخول والتدقيق على الجهاز بالسجلات المحفوظة خارجه، وتحقّق من الجلسات والحسابات الإدارية والتغييرات غير المصرّح بها. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-58072 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-58072 ضمن Veeam Service Provider Console؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة."
               }
             }
           },
@@ -70846,13 +70934,35 @@
           "assessment": {
             "vendor": "Veeam",
             "product": "Service Provider Console",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-58073 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2026-58073 for Veeam Service Provider Console; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-58073 ضمن Veeam Service Provider Console؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-58073",
+                "product": "Service Provider Console",
+                "vendor": "Veeam",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -70866,7 +70976,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2026-58073 في Service Provider Console إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-58073\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2026-58073 التي تؤثر في Service Provider Console في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: Service Provider Console\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. طبّق تحديث Veeam الموصى به على كل وحدة Service Provider Console متأثرة وتحقّق من رقم الإصدار المثبّت.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا كانت الخدمة مُدارة، فتأكّد من مزوّد الخدمة أن المعالجة تمّت.\n4. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. قارن سجلات الدخول والتدقيق على الجهاز بالسجلات المحفوظة خارجه، وتحقّق من الجلسات والحسابات الإدارية والتغييرات غير المصرّح بها. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-58073 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-58073 ضمن Veeam Service Provider Console؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة."
               }
             }
           },
@@ -106519,13 +106629,35 @@
           "assessment": {
             "vendor": "SAP",
             "product": "NetWeaver AS ABAP and ABAP Platform",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2026-120017 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2026-120017 for SAP NetWeaver AS ABAP and ABAP Platform; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-120017 ضمن SAP NetWeaver AS ABAP and ABAP Platform؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-120017",
+                "product": "NetWeaver AS ABAP and ABAP Platform",
+                "vendor": "SAP",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -106539,7 +106671,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2026-120017 في NetWeaver AS ABAP and ABAP Platform إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2026-120017\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2026-120017 التي تؤثر في NetWeaver AS ABAP and ABAP Platform في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: NetWeaver AS ABAP and ABAP Platform\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. حدّد الإعدادات المتأثرة في SAP NetWeaver AS ABAP وABAP Platform وطبّق تصحيحات SAP الأمنية المناسبة.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. دقّق في النشاط الإداري وسجل النشر بحثاً عن مهام أو مستخدمين أو تغييرات في الإعدادات دون تصريح. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2026-120017 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2026-120017 ضمن SAP NetWeaver AS ABAP and ABAP Platform؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة."
               }
             }
           },
@@ -120958,7 +121090,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Apple",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2022-32793 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -121028,13 +121160,35 @@
           "assessment": {
             "vendor": "Apple",
             "product": "Apple iOS, iPadOS, macOS, tvOS and watchOS",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2022-32793 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2022-32793 for Apple Multiple Products; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2022-32793 ضمن Apple Multiple Products؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2022-32793",
+                "product": "Apple iOS, iPadOS, macOS, tvOS and watchOS",
+                "vendor": "Apple",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -121048,7 +121202,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2022-32793 في Apple iOS, iPadOS, macOS, tvOS and watchOS إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2022-32793\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2022-32793 التي تؤثر في Apple iOS, iPadOS, macOS, tvOS and watchOS في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «لا».\n\nالتقنيات المتأثرة: Apple iOS, iPadOS, macOS, tvOS and watchOS\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. حدّد الأجهزة المتأثرة التي تعمل بأنظمة iOS، iPadOS، macOS، tvOS أو watchOS وثبّت تحديث Apple الأمني المناسب لكل جهاز.\n2. تحقّق من الإصدار بعد التحديث على كل جهاز.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. راجع تنبيهات حماية الجهاز وسجل الدخول إلى الحسابات. أحِل الأجهزة المشتبه بها للفحص الجنائي الرقمي. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2022-32793 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2022-32793 ضمن Apple Multiple Products؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة."
               }
             }
           },
@@ -121070,7 +121224,8 @@
             }
           ]
         }
-      ]
+      ],
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2022-26771",
@@ -121084,7 +121239,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Apple",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2022-26771 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -121154,13 +121309,35 @@
           "assessment": {
             "vendor": "Apple",
             "product": "Apple iOS, iPadOS, watchOS and tvOS",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2022-26771 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2022-26771 for Apple Multiple Products; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2022-26771 ضمن Apple Multiple Products؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2022-26771",
+                "product": "Apple iOS, iPadOS, watchOS and tvOS",
+                "vendor": "Apple",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -121174,7 +121351,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2022-26771 في Apple iOS, iPadOS, watchOS and tvOS إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2022-26771\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2022-26771 التي تؤثر في Apple iOS, iPadOS, watchOS and tvOS في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: Apple iOS, iPadOS, watchOS and tvOS\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. حدّد الأجهزة المتأثرة التي تعمل بأنظمة iOS، iPadOS، watchOS أو tvOS وثبّت تحديث Apple الأمني المناسب لكل جهاز.\n2. تحقّق من الإصدار بعد التحديث على كل جهاز. وافحص الأجهزة المتأثرة بحثاً عن آثار اختراق.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. راجع تنبيهات حماية الجهاز وسجل الدخول إلى الحسابات. أحِل الأجهزة المشتبه بها للفحص الجنائي الرقمي. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2022-26771 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2022-26771 ضمن Apple Multiple Products؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة."
               }
             }
           },
@@ -121196,7 +121373,8 @@
             }
           ]
         }
-      ]
+      ],
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2024-3157",
@@ -121210,7 +121388,7 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Google",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2024-3157 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
       "typical_exposure": "unknown",
@@ -121280,13 +121458,35 @@
           "assessment": {
             "vendor": "Google",
             "product": "Google Chromium",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2024-3157 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2024-3157 for Google Chromium; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2024-3157 ضمن Google Chromium؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
             "typical_exposure": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2024-3157",
+                "product": "Google Chromium",
+                "vendor": "Google",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -121300,7 +121500,7 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2024-3157 في Google Chromium إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2024-3157\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2024-3157 التي تؤثر في Google Chromium في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «لا».\n\nالتقنيات المتأثرة: Google Chromium\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-30 (14 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. حدّد المتصفحات المتأثرة المبنية على Chromium وثبّت التحديث الأمني الذي يوفّره مورّد كل متصفح.\n2. تحقّق من الإصدار بعد التحديث على كل جهاز.\n3. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. راجع تنبيهات حماية الجهاز وسجل الدخول إلى الحسابات. أحِل الأجهزة المشتبه بها للفحص الجنائي الرقمي. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2024-3157 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2024-3157 ضمن Google Chromium؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة."
               }
             }
           },
@@ -121322,7 +121522,8 @@
             }
           ]
         }
-      ]
+      ],
+      "exposure_detail": "unknown"
     },
     {
       "id": "cve-2025-29927",
@@ -121336,10 +121537,10 @@
       "first_reported_at": "2026-12-16T19:33:15.316Z",
       "updated_at": "2026-12-16T19:33:15.316Z",
       "vendor": "Vercel",
-      "exploitability_status": "confirmed_exploitation",
+      "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": "CISA added CVE-2025-29927 to KEV on 2026-12-16.",
       "configuration_required": "unknown",
-      "typical_exposure": "unknown",
+      "typical_exposure": "usually_internet_facing",
       "public_exploit_status": "unknown",
       "social_trend": "unknown",
       "social_trend_checked_at": null,
@@ -121406,13 +121607,43 @@
           "assessment": {
             "vendor": "Vercel",
             "product": "Next.js",
-            "exploitability_status": "confirmed_exploitation",
-            "exploitability_evidence": "CISA added CVE-2025-29927 to KEV on 2026-12-16.",
+            "exploitability_status": "confirmed_in_the_wild",
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json"
+              ],
+              "notes": "CISA's historical 16 December 2026 catalog lists CVE-2025-29927 for Vercel Next.js; known real-world exploitation is confirmed for that CVE.",
+              "notes_ar": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2025-29927 ضمن Vercel Next.js؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
             "configuration_required": "unknown",
-            "typical_exposure": "unknown",
+            "typical_exposure": "usually_internet_facing",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "social_trend_checked_at": null
+            "social_trend_checked_at": null,
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw"
+              ],
+              "notes": "The maintainer confirms authorization bypass in applications using middleware for authorization and recommends blocking affected external requests. Public service exposure depends on deployment.",
+              "notes_ar": "يؤكد المطور تجاوز التحقق من الصلاحيات في التطبيقات التي تعتمد على البرمجيات الوسيطة للتحقق منها ويوصي بمنع الطلبات الخارجية المتأثرة. يعتمد التعرض على النشر.",
+              "reviewed_at": "2026-12-30T14:02:39.655Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2025-29927",
+                "product": "Next.js",
+                "vendor": "Vercel",
+                "source": "https://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ]
           },
           "translations": {
             "ar": {
@@ -121426,7 +121657,8 @@
                 "website": "العنوان: أضافت CISA الثغرة CVE-2025-29927 في Next.js إلى قائمة KEV\nمستوى الخطورة: لم تُحدد هنا\nالرقم المرجعي: لم يُسند رقم\nالتاريخ: 2026-12-16\nCVSS: لم يُذكر هنا\nنوع التهديد: إضافة إلى قائمة CISA KEV\nTLP: CLEAR\nCVE: CVE-2025-29927\n\nنظرة عامة: أدرجت CISA الثغرة CVE-2025-29927 التي تؤثر في Next.js في قائمة الثغرات المعروفة باستغلالها (KEV) بتاريخ 2026-12-16. ويؤكد الإدراج وجود استغلال معروف، لا وقوعه لدى جهة بعينها. وسجّلت CISA أن الاستخدام في حملات الفدية غير معروف، وأن اشتراط الفرز الجنائي الرقمي (Forensic Triage) هو «نعم».\n\nالتقنيات المتأثرة: Next.js\nالقطاعات المتأثرة: لم يُحدد قطاع بعينه\n\nالتسلسل الزمني:\n- CISA KEV: 2026-12-16 · الموعد النهائي الفدرالي الأمريكي: 2026-12-19 (3 من الأيام)\n\nالتخفيف والإجراءات الفورية:\n1. تحقّق من إصدار Next.js المستخدم في كل تطبيق متأثر وطبّق إصلاح المورّد.\n2. حدّد الأنظمة المتأثرة التي يمكن الوصول إليها من الإنترنت. وافحص الأنظمة المتأثرة بحثاً عن آثار اختراق.\n3. إذا كانت الخدمة مُدارة، فتأكّد من مزوّد الخدمة أن المعالجة تمّت.\n4. إذا لم يتوفر إصلاح أو تدبير للتخفيف، فاتبع الإرشادات المعمول بها بشأن وقف الاستخدام.\n\nفحص التعرّض السابق\nحدّد فترة التعرّض. اربط طلبات التطبيق بعمليات التشغيل الفرعية غير المعتادة وبأي استخدام مشبوه لأسرار النشر. غياب المؤشرات لا يستبعد اختراقاً سابقاً. واصل المعالجة العاجلة بالتوازي مع الفحص.\n\nالمراجع:\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog\nhttps://github.com/cisagov/kev-data/blob/05bddeb99d70ac02aedb8dfc2066de14c9f89d50/known_exploited_vulnerabilities.json\nhttps://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\nhttps://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
               },
               "evidence": {
-                "exploitability_evidence": "أدرجت CISA الثغرة CVE-2025-29927 في قائمة KEV بتاريخ 2026-12-16."
+                "exploitability_evidence": "تدرج قائمة CISA التاريخية المؤرخة 16 ديسمبر 2026 الثغرة CVE-2025-29927 ضمن Vercel Next.js؛ وتؤكد الاستغلال الفعلي المعروف لهذه الثغرة.",
+                "typical_exposure_evidence": "يؤكد المطور تجاوز التحقق من الصلاحيات في التطبيقات التي تعتمد على البرمجيات الوسيطة للتحقق منها ويوصي بمنع الطلبات الخارجية المتأثرة. يعتمد التعرض على النشر."
               }
             }
           },
@@ -121448,7 +121680,8 @@
             }
           ]
         }
-      ]
+      ],
+      "exposure_detail": "potentially_internet_facing"
     },
     {
       "id": "cve-2026-86934",
