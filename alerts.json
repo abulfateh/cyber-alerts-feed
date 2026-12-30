@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T19:01:14.282Z",
+    "last_included_at": "2026-12-30T19:58:38.290Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,366 @@
     }
   },
   "counts": {
-    "records": 2313,
-    "vulnerability": 578,
+    "records": 2314,
+    "vulnerability": 579,
     "news": 1735,
-    "updates": 2346
+    "updates": 2354
   },
   "items": [
+    {
+      "id": "cve-2026-149566",
+      "type": "vulnerability",
+      "title": "CISA KEV lists VMware vCenter vulnerability (CVE-2026-149566)",
+      "product": "VMware vCenter",
+      "vendor": "Broadcom",
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-30T19:58:38.290Z",
+      "updated_at": "2026-12-30T19:58:38.290Z",
+      "display_identity": {
+        "product": "VMware vCenter",
+        "company": {
+          "name": "Broadcom",
+          "domain": "broadcom.com"
+        },
+        "affected_organizations": []
+      },
+      "typical_exposure": "usually_internal",
+      "exposure_detail": "usually_internal",
+      "configuration_required": "unknown",
+      "exploitability_status": "confirmed_in_the_wild",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown",
+      "assessment": {
+        "vendor": "Broadcom",
+        "product": "VMware vCenter",
+        "typical_exposure": "usually_internal",
+        "exposure_detail": "usually_internal",
+        "configuration_required": "unknown",
+        "exploitability_status": "confirmed_in_the_wild",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json"
+          ],
+          "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+          "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+          "reviewed_at": "2026-12-30T19:58:38.290Z"
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+            "https://knowledge.broadcom.com/external/article/379356"
+          ],
+          "notes": "CNA requires administrator privileges and network access to vCenter; vendor documents the management network.",
+          "notes_ar": "يتطلب سجل CVE صلاحيات إدارية ووصولاً شبكياً إلى vCenter؛ ويوثق المورد شبكة الإدارة.",
+          "reviewed_at": "2026-12-30T19:58:38.290Z"
+        },
+        "configuration_required_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+            "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+          ],
+          "notes": "Exact default configuration requirement not established.",
+          "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+          "reviewed_at": "2026-12-30T19:58:38.290Z"
+        },
+        "public_exploit_evidence": {
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+            "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+          ],
+          "notes": "No verified working public proof of concept established in sources checked.",
+          "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+          "reviewed_at": "2026-12-30T19:58:38.290Z"
+        },
+        "affected_components": [
+          {
+            "cve": "CVE-2026-149566",
+            "product": "VMware vCenter",
+            "vendor": "Broadcom",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+            "affected_versions": "vCenter 9.1.x, 9.0.x, 8.0 and affected Cloud Foundation/Telco Cloud vCenter releases; consult CNA and vendor advisory.",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                "https://knowledge.broadcom.com/external/article/379356"
+              ],
+              "notes": "CNA requires administrator privileges and network access to vCenter; vendor documents the management network.",
+              "notes_ar": "يتطلب سجل CVE صلاحيات إدارية ووصولاً شبكياً إلى vCenter؛ ويوثق المورد شبكة الإدارة.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            }
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-kev-cve-2026-149566-2026-12-30",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV lists VMware vCenter vulnerability (CVE-2026-149566)",
+          "product": "VMware vCenter",
+          "severity": "High",
+          "cvss": 7.2,
+          "cvss_version": "3.1",
+          "cves": [
+            "CVE-2026-149566"
+          ],
+          "reported_at": "2026-12-30T19:58:38.290Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+            "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+            "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+            "https://knowledge.broadcom.com/external/article/379356",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566"
+          ],
+          "summary": "Canada's Cyber Centre confirms CISA listed CVE-2026-149566 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authenticated administrator with network access may execute arbitrary commands on vCenter through a command injection flaw. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.",
+          "recommended_action": "Apply vCenter 9.1.2.0100 or 8.0 U3n as applicable; follow the vendor advisory for other affected releases. Restrict management access and review for signs of compromise.",
+          "relevant_audience": "Virtualization and infrastructure administrators and security teams",
+          "display_identity": {
+            "product": "VMware vCenter",
+            "company": {
+              "name": "Broadcom",
+              "domain": "broadcom.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "vCenter 9.1.x, 9.0.x, 8.0 and affected Cloud Foundation/Telco Cloud vCenter releases; consult CNA and vendor advisory."
+          ],
+          "timeline": [
+            "2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified."
+          ],
+          "assessment": {
+            "vendor": "Broadcom",
+            "product": "VMware vCenter",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                "https://knowledge.broadcom.com/external/article/379356"
+              ],
+              "notes": "CNA requires administrator privileges and network access to vCenter; vendor documents the management network.",
+              "notes_ar": "يتطلب سجل CVE صلاحيات إدارية ووصولاً شبكياً إلى vCenter؛ ويوثق المورد شبكة الإدارة.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-149566",
+                "product": "VMware vCenter",
+                "vendor": "Broadcom",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                "affected_versions": "vCenter 9.1.x, 9.0.x, 8.0 and affected Cloud Foundation/Telco Cloud vCenter releases; consult CNA and vendor advisory.",
+                "typical_exposure": "usually_internal",
+                "exposure_detail": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json"
+                  ],
+                  "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+                  "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                    "https://knowledge.broadcom.com/external/article/379356"
+                  ],
+                  "notes": "CNA requires administrator privileges and network access to vCenter; vendor documents the management network.",
+                  "notes_ar": "يتطلب سجل CVE صلاحيات إدارية ووصولاً شبكياً إلى vCenter؛ ويوثق المورد شبكة الإدارة.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+                  ],
+                  "notes": "Exact default configuration requirement not established.",
+                  "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+                  ],
+                  "notes": "No verified working public proof of concept established in sources checked.",
+                  "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-149566",
+              "status": "listed",
+              "date_added": "2026-12-30",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+              "verified_at": "2026-12-30T19:58:38.290Z"
+            }
+          ],
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-149566",
+              "severity": "High",
+              "cvss": 7.2,
+              "cvss_version": "3.1"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* VMware vCenter\n*Severity:* High\n*CVSS:* 7.2\n*CVE:* CVE-2026-149566\n*Affected versions:* vCenter 9.1.x, 9.0.x, 8.0 and affected Cloud Foundation/Telco Cloud vCenter releases; consult CNA and vendor advisory.\n\n📅 *Timeline*\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\n🎯 *Relevant audience:* Virtualization and infrastructure administrators and security teams\n\n📝 *Summary*\nCanada's Cyber Centre confirms CISA listed CVE-2026-149566 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authenticated administrator with network access may execute arbitrary commands on vCenter through a command injection flaw. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\n✅ *Required action*\nApply vCenter 9.1.2.0100 or 8.0 U3n as applicable; follow the vendor advisory for other affected releases. Restrict management access and review for signs of compromise.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937\nhttps://knowledge.broadcom.com/external/article/379356\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566",
+            "website": "Title: CISA KEV lists VMware vCenter vulnerability (CVE-2026-149566)\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.2\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-149566\n\nOverview: Canada's Cyber Centre confirms CISA listed CVE-2026-149566 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authenticated administrator with network access may execute arbitrary commands on vCenter through a command injection flaw. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\nAffected Technologies: vCenter 9.1.x, 9.0.x, 8.0 and affected Cloud Foundation/Telco Cloud vCenter releases; consult CNA and vendor advisory.\n\nTimeline:\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\nMitigation and Immediate Actions:\n1. Apply vCenter 9.1.2.0100 or 8.0 U3n as applicable; follow the vendor advisory for other affected releases. Restrict management access and review for signs of compromise.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937\nhttps://knowledge.broadcom.com/external/article/379356\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة VMware vCenter في قائمة CISA KEV (CVE-2026-149566)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "VMware vCenter",
+              "summary": "أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-149566 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح خلل حقن الأوامر لمسؤول مصادق عليه لديه وصول شبكي تنفيذ أوامر على vCenter. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.",
+              "recommended_action": "طبّق vCenter 9.1.2.0100 أو 8.0 U3n حسب الإصدار؛ اتبع تنبيه المورد لبقية الإصدارات المتأثرة. قيّد الوصول الإداري وراجع مؤشرات الاختراق.",
+              "relevant_audience": "مسؤولو البنية الافتراضية والبنية التحتية وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* VMware vCenter\n*الخطورة:* عالية\n*CVSS:* 7.2\n*CVE:* CVE-2026-149566\n*الإصدارات المتأثرة:* vCenter 9.1.x و9.0.x و8.0 وإصدارات vCenter المتأثرة في Cloud Foundation وTelco Cloud؛ راجع سجل CVE وتنبيه المورد.\n\n📅 *التسلسل الزمني*\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\n🎯 *الجمهور المعني:* مسؤولو البنية الافتراضية والبنية التحتية وفرق الأمن\n\n📝 *الملخص*\nأكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-149566 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح خلل حقن الأوامر لمسؤول مصادق عليه لديه وصول شبكي تنفيذ أوامر على vCenter. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\n✅ *الإجراء المطلوب*\nطبّق vCenter 9.1.2.0100 أو 8.0 U3n حسب الإصدار؛ اتبع تنبيه المورد لبقية الإصدارات المتأثرة. قيّد الوصول الإداري وراجع مؤشرات الاختراق.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937\nhttps://knowledge.broadcom.com/external/article/379356\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566",
+                "website": "العنوان: إدراج ثغرة VMware vCenter في قائمة CISA KEV (CVE-2026-149566)\nمستوى الخطورة: عالية\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 7.2\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-149566\n\nنظرة عامة: أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-149566 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح خلل حقن الأوامر لمسؤول مصادق عليه لديه وصول شبكي تنفيذ أوامر على vCenter. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\nالتقنيات المتأثرة: vCenter 9.1.x و9.0.x و8.0 وإصدارات vCenter المتأثرة في Cloud Foundation وTelco Cloud؛ راجع سجل CVE وتنبيه المورد.\n\nالتسلسل الزمني:\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. طبّق vCenter 9.1.2.0100 أو 8.0 U3n حسب الإصدار؛ اتبع تنبيه المورد لبقية الإصدارات المتأثرة. قيّد الوصول الإداري وراجع مؤشرات الاختراق.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279\nhttps://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937\nhttps://knowledge.broadcom.com/external/article/379356\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566"
+              },
+              "evidence": {
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json"
+                  ],
+                  "notes": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                    "https://knowledge.broadcom.com/external/article/379356"
+                  ],
+                  "notes": "يتطلب سجل CVE صلاحيات إدارية ووصولاً شبكياً إلى vCenter؛ ويوثق المورد شبكة الإدارة.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+                  ],
+                  "notes": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json",
+                    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+                  ],
+                  "notes": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/149xxx/CVE-2026-149566.json"
+            ],
+            "checked_at": "2026-12-30T19:58:38.290Z",
+            "reason": "Specific sector targeting not established."
+          },
+          "website_severity": "High"
+        }
+      ]
+    },
     {
       "id": "cve-2026-149407",
       "type": "vulnerability",
@@ -36785,7 +37139,7 @@
     {
       "id": "cve-group-live-trellix-hx-console-2026-12-15",
       "type": "vulnerability",
-      "title": "ENISA catalog lists all three Trellix HX vulnerabilities as exploited; exact attack chain unconfirmed",
+      "title": "CISA KEV lists three exploited Trellix HX Console vulnerabilities",
       "product": "Trellix HX Console",
       "cves": [
         "CVE-2026-13403",
@@ -36794,7 +37148,7 @@
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-16T02:34:08.187Z",
-      "updated_at": "2026-12-24T18:58:40.053Z",
+      "updated_at": "2026-12-30T19:58:38.290Z",
       "display_identity": {
         "affected_organizations": [],
         "product": "Trellix HX Console",
@@ -37067,16 +37421,683 @@
             "ar": "لا يتطلب الإصلاح التلقائي إعادة التشغيل. عند إجراء فحص الاستغلال السابق وفق توجيهات الشركة، تؤكد Trellix أن نتيجة الفحص النظيفة لا يتم تأكيدها إلا بعد إعادة التشغيل.",
             "source": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
           }
+        },
+        {
+          "id": "evt-live-kev-cve-2026-107105-2026-12-30",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV lists Trellix HX Console vulnerability (CVE-2026-107105)",
+          "product": "Trellix HX Console",
+          "severity": "Critical",
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "cves": [
+            "CVE-2026-107105"
+          ],
+          "reported_at": "2026-12-30T19:58:38.290Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+            "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+            "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+          ],
+          "summary": "Canada's Cyber Centre confirms CISA listed CVE-2026-107105 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authorization bypass can allow unauthorized file uploads to the appliance. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.",
+          "recommended_action": "Apply the appliance-specific security content and hotfixes in Trellix's advisory. Disconnect HX-DMZ appliances pending the required patch, restrict external access, and review for prior compromise.",
+          "relevant_audience": "HX appliance administrators and security teams",
+          "display_identity": {
+            "product": "Trellix HX Console",
+            "company": {
+              "name": "Trellix",
+              "domain": "trellix.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table."
+          ],
+          "timeline": [
+            "2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified."
+          ],
+          "assessment": {
+            "vendor": "Trellix",
+            "product": "Trellix HX Console",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
+              ],
+              "notes": "Vendor explicitly identifies network access to the agent-facing service as the affected scope for the three CVEs; an internet-reachable deployment is possible, not universal.",
+              "notes_ar": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-107105",
+                "product": "Trellix HX Console",
+                "vendor": "Trellix",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+                "affected_versions": "HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
+                  ],
+                  "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+                  "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
+                  ],
+                  "notes": "Vendor explicitly identifies network access to the agent-facing service as the affected scope for the three CVEs; an internet-reachable deployment is possible, not universal.",
+                  "notes_ar": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "Exact default configuration requirement not established.",
+                  "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "No verified working public proof of concept established in sources checked.",
+                  "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-107105",
+              "status": "listed",
+              "date_added": "2026-12-30",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+              "verified_at": "2026-12-30T19:58:38.290Z"
+            }
+          ],
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-107105",
+              "severity": "Critical",
+              "cvss": 9.2,
+              "cvss_version": "4.0"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Trellix HX Console\n*Severity:* Critical\n*CVSS:* 9.2\n*CVE:* CVE-2026-107105\n*Affected versions:* HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.\n\n📅 *Timeline*\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\n🎯 *Relevant audience:* HX appliance administrators and security teams\n\n📝 *Summary*\nCanada's Cyber Centre confirms CISA listed CVE-2026-107105 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authorization bypass can allow unauthorized file uploads to the appliance. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\n✅ *Required action*\nApply the appliance-specific security content and hotfixes in Trellix's advisory. Disconnect HX-DMZ appliances pending the required patch, restrict external access, and review for prior compromise.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105",
+            "website": "Title: CISA KEV lists Trellix HX Console vulnerability (CVE-2026-107105)\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.2\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-107105\n\nOverview: Canada's Cyber Centre confirms CISA listed CVE-2026-107105 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authorization bypass can allow unauthorized file uploads to the appliance. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\nAffected Technologies: HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.\n\nTimeline:\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\nMitigation and Immediate Actions:\n1. Apply the appliance-specific security content and hotfixes in Trellix's advisory. Disconnect HX-DMZ appliances pending the required patch, restrict external access, and review for prior compromise.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة Trellix HX Console في قائمة CISA KEV (CVE-2026-107105)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Trellix HX Console",
+              "summary": "أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-107105 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح تجاوز التفويض رفع ملفات إلى الجهاز دون تصريح. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.",
+              "recommended_action": "طبّق المحتوى الأمني والإصلاحات الخاصة بالجهاز وفق تنبيه Trellix. افصل أجهزة HX-DMZ حتى تطبيق الإصلاح المطلوب، وقيّد الوصول الخارجي وراجع مؤشرات الاختراق السابق.",
+              "relevant_audience": "مسؤولو أجهزة HX وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Trellix HX Console\n*الخطورة:* حرجة\n*CVSS:* 9.2\n*CVE:* CVE-2026-107105\n*الإصدارات المتأثرة:* HX Console 10.0.5 وما قبله وفق سجل CVE؛ راجع جدول المحتوى الأمني والإصلاحات الخاص بكل جهاز.\n\n📅 *التسلسل الزمني*\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\n🎯 *الجمهور المعني:* مسؤولو أجهزة HX وفرق الأمن\n\n📝 *الملخص*\nأكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-107105 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح تجاوز التفويض رفع ملفات إلى الجهاز دون تصريح. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\n✅ *الإجراء المطلوب*\nطبّق المحتوى الأمني والإصلاحات الخاصة بالجهاز وفق تنبيه Trellix. افصل أجهزة HX-DMZ حتى تطبيق الإصلاح المطلوب، وقيّد الوصول الخارجي وراجع مؤشرات الاختراق السابق.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105",
+                "website": "العنوان: إدراج ثغرة Trellix HX Console في قائمة CISA KEV (CVE-2026-107105)\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.2\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-107105\n\nنظرة عامة: أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-107105 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح تجاوز التفويض رفع ملفات إلى الجهاز دون تصريح. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\nالتقنيات المتأثرة: HX Console 10.0.5 وما قبله وفق سجل CVE؛ راجع جدول المحتوى الأمني والإصلاحات الخاص بكل جهاز.\n\nالتسلسل الزمني:\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. طبّق المحتوى الأمني والإصلاحات الخاصة بالجهاز وفق تنبيه Trellix. افصل أجهزة HX-DMZ حتى تطبيق الإصلاح المطلوب، وقيّد الوصول الخارجي وراجع مؤشرات الاختراق السابق.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105"
+              },
+              "evidence": {
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
+                  ],
+                  "notes": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
+                  ],
+                  "notes": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
+            ],
+            "checked_at": "2026-12-30T19:58:38.290Z",
+            "reason": "Specific sector targeting not established."
+          },
+          "website_severity": "Critical"
+        },
+        {
+          "id": "evt-live-kev-cve-2026-13403-2026-12-30",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV lists Trellix HX Console vulnerability (CVE-2026-13403)",
+          "product": "Trellix HX Console",
+          "severity": "Critical",
+          "cvss": 10,
+          "cvss_version": "4.0",
+          "cves": [
+            "CVE-2026-13403"
+          ],
+          "reported_at": "2026-12-30T19:58:38.290Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+            "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+            "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+          ],
+          "summary": "Canada's Cyber Centre confirms CISA listed CVE-2026-13403 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. A server-side request forgery flaw can enable unauthenticated command execution on the appliance. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.",
+          "recommended_action": "Apply the appliance-specific security content and hotfixes in Trellix's advisory. Disconnect HX-DMZ appliances pending the required patch, restrict external access, and review for prior compromise.",
+          "relevant_audience": "HX appliance administrators and security teams",
+          "display_identity": {
+            "product": "Trellix HX Console",
+            "company": {
+              "name": "Trellix",
+              "domain": "trellix.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table."
+          ],
+          "timeline": [
+            "2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified."
+          ],
+          "assessment": {
+            "vendor": "Trellix",
+            "product": "Trellix HX Console",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json"
+              ],
+              "notes": "Vendor explicitly identifies network access to the agent-facing service as the affected scope for the three CVEs; an internet-reachable deployment is possible, not universal.",
+              "notes_ar": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-13403",
+                "product": "Trellix HX Console",
+                "vendor": "Trellix",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+                "affected_versions": "HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json"
+                  ],
+                  "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+                  "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json"
+                  ],
+                  "notes": "Vendor explicitly identifies network access to the agent-facing service as the affected scope for the three CVEs; an internet-reachable deployment is possible, not universal.",
+                  "notes_ar": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "Exact default configuration requirement not established.",
+                  "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "No verified working public proof of concept established in sources checked.",
+                  "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-13403",
+              "status": "listed",
+              "date_added": "2026-12-30",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+              "verified_at": "2026-12-30T19:58:38.290Z"
+            }
+          ],
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-13403",
+              "severity": "Critical",
+              "cvss": 10,
+              "cvss_version": "4.0"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Trellix HX Console\n*Severity:* Critical\n*CVSS:* 10\n*CVE:* CVE-2026-13403\n*Affected versions:* HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.\n\n📅 *Timeline*\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\n🎯 *Relevant audience:* HX appliance administrators and security teams\n\n📝 *Summary*\nCanada's Cyber Centre confirms CISA listed CVE-2026-13403 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. A server-side request forgery flaw can enable unauthenticated command execution on the appliance. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\n✅ *Required action*\nApply the appliance-specific security content and hotfixes in Trellix's advisory. Disconnect HX-DMZ appliances pending the required patch, restrict external access, and review for prior compromise.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403",
+            "website": "Title: CISA KEV lists Trellix HX Console vulnerability (CVE-2026-13403)\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 10\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-13403\n\nOverview: Canada's Cyber Centre confirms CISA listed CVE-2026-13403 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. A server-side request forgery flaw can enable unauthenticated command execution on the appliance. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\nAffected Technologies: HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.\n\nTimeline:\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\nMitigation and Immediate Actions:\n1. Apply the appliance-specific security content and hotfixes in Trellix's advisory. Disconnect HX-DMZ appliances pending the required patch, restrict external access, and review for prior compromise.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة Trellix HX Console في قائمة CISA KEV (CVE-2026-13403)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Trellix HX Console",
+              "summary": "أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-13403 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح خلل تزوير الطلبات من جانب الخادم تنفيذ أوامر على الجهاز دون مصادقة. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.",
+              "recommended_action": "طبّق المحتوى الأمني والإصلاحات الخاصة بالجهاز وفق تنبيه Trellix. افصل أجهزة HX-DMZ حتى تطبيق الإصلاح المطلوب، وقيّد الوصول الخارجي وراجع مؤشرات الاختراق السابق.",
+              "relevant_audience": "مسؤولو أجهزة HX وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Trellix HX Console\n*الخطورة:* حرجة\n*CVSS:* 10\n*CVE:* CVE-2026-13403\n*الإصدارات المتأثرة:* HX Console 10.0.5 وما قبله وفق سجل CVE؛ راجع جدول المحتوى الأمني والإصلاحات الخاص بكل جهاز.\n\n📅 *التسلسل الزمني*\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\n🎯 *الجمهور المعني:* مسؤولو أجهزة HX وفرق الأمن\n\n📝 *الملخص*\nأكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-13403 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح خلل تزوير الطلبات من جانب الخادم تنفيذ أوامر على الجهاز دون مصادقة. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\n✅ *الإجراء المطلوب*\nطبّق المحتوى الأمني والإصلاحات الخاصة بالجهاز وفق تنبيه Trellix. افصل أجهزة HX-DMZ حتى تطبيق الإصلاح المطلوب، وقيّد الوصول الخارجي وراجع مؤشرات الاختراق السابق.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403",
+                "website": "العنوان: إدراج ثغرة Trellix HX Console في قائمة CISA KEV (CVE-2026-13403)\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 10\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-13403\n\nنظرة عامة: أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-13403 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح خلل تزوير الطلبات من جانب الخادم تنفيذ أوامر على الجهاز دون مصادقة. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\nالتقنيات المتأثرة: HX Console 10.0.5 وما قبله وفق سجل CVE؛ راجع جدول المحتوى الأمني والإصلاحات الخاص بكل جهاز.\n\nالتسلسل الزمني:\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. طبّق المحتوى الأمني والإصلاحات الخاصة بالجهاز وفق تنبيه Trellix. افصل أجهزة HX-DMZ حتى تطبيق الإصلاح المطلوب، وقيّد الوصول الخارجي وراجع مؤشرات الاختراق السابق.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403"
+              },
+              "evidence": {
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json"
+                  ],
+                  "notes": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json"
+                  ],
+                  "notes": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json"
+            ],
+            "checked_at": "2026-12-30T19:58:38.290Z",
+            "reason": "Specific sector targeting not established."
+          },
+          "website_severity": "Critical"
+        },
+        {
+          "id": "evt-live-kev-cve-2026-107101-2026-12-30",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV lists Trellix HX Console vulnerability (CVE-2026-107101)",
+          "product": "Trellix HX Console",
+          "severity": "Critical",
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "cves": [
+            "CVE-2026-107101"
+          ],
+          "reported_at": "2026-12-30T19:58:38.290Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+            "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+            "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101"
+          ],
+          "summary": "Canada's Cyber Centre confirms CISA listed CVE-2026-107101 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authentication bypass may expose protected information to an unauthenticated remote attacker. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.",
+          "recommended_action": "Apply the appliance-specific security content and hotfixes in Trellix's advisory. Disconnect HX-DMZ appliances pending the required patch, restrict external access, and review for prior compromise.",
+          "relevant_audience": "HX appliance administrators and security teams",
+          "display_identity": {
+            "product": "Trellix HX Console",
+            "company": {
+              "name": "Trellix",
+              "domain": "trellix.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table."
+          ],
+          "timeline": [
+            "2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified."
+          ],
+          "assessment": {
+            "vendor": "Trellix",
+            "product": "Trellix HX Console",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json"
+              ],
+              "notes": "Vendor explicitly identifies network access to the agent-facing service as the affected scope for the three CVEs; an internet-reachable deployment is possible, not universal.",
+              "notes_ar": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-107101",
+                "product": "Trellix HX Console",
+                "vendor": "Trellix",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+                "affected_versions": "HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json"
+                  ],
+                  "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+                  "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json"
+                  ],
+                  "notes": "Vendor explicitly identifies network access to the agent-facing service as the affected scope for the three CVEs; an internet-reachable deployment is possible, not universal.",
+                  "notes_ar": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "Exact default configuration requirement not established.",
+                  "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "No verified working public proof of concept established in sources checked.",
+                  "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-107101",
+              "status": "listed",
+              "date_added": "2026-12-30",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+              "verified_at": "2026-12-30T19:58:38.290Z"
+            }
+          ],
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-107101",
+              "severity": "Critical",
+              "cvss": 9.2,
+              "cvss_version": "4.0"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* Trellix HX Console\n*Severity:* Critical\n*CVSS:* 9.2\n*CVE:* CVE-2026-107101\n*Affected versions:* HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.\n\n📅 *Timeline*\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\n🎯 *Relevant audience:* HX appliance administrators and security teams\n\n📝 *Summary*\nCanada's Cyber Centre confirms CISA listed CVE-2026-107101 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authentication bypass may expose protected information to an unauthenticated remote attacker. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\n✅ *Required action*\nApply the appliance-specific security content and hotfixes in Trellix's advisory. Disconnect HX-DMZ appliances pending the required patch, restrict external access, and review for prior compromise.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101",
+            "website": "Title: CISA KEV lists Trellix HX Console vulnerability (CVE-2026-107101)\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.2\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-107101\n\nOverview: Canada's Cyber Centre confirms CISA listed CVE-2026-107101 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authentication bypass may expose protected information to an unauthenticated remote attacker. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\nAffected Technologies: HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.\n\nTimeline:\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\nMitigation and Immediate Actions:\n1. Apply the appliance-specific security content and hotfixes in Trellix's advisory. Disconnect HX-DMZ appliances pending the required patch, restrict external access, and review for prior compromise.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة Trellix HX Console في قائمة CISA KEV (CVE-2026-107101)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "Trellix HX Console",
+              "summary": "أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-107101 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح تجاوز المصادقة كشف معلومات محمية لمهاجم بعيد غير مصادق عليه. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.",
+              "recommended_action": "طبّق المحتوى الأمني والإصلاحات الخاصة بالجهاز وفق تنبيه Trellix. افصل أجهزة HX-DMZ حتى تطبيق الإصلاح المطلوب، وقيّد الوصول الخارجي وراجع مؤشرات الاختراق السابق.",
+              "relevant_audience": "مسؤولو أجهزة HX وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* Trellix HX Console\n*الخطورة:* حرجة\n*CVSS:* 9.2\n*CVE:* CVE-2026-107101\n*الإصدارات المتأثرة:* HX Console 10.0.5 وما قبله وفق سجل CVE؛ راجع جدول المحتوى الأمني والإصلاحات الخاص بكل جهاز.\n\n📅 *التسلسل الزمني*\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\n🎯 *الجمهور المعني:* مسؤولو أجهزة HX وفرق الأمن\n\n📝 *الملخص*\nأكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-107101 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح تجاوز المصادقة كشف معلومات محمية لمهاجم بعيد غير مصادق عليه. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\n✅ *الإجراء المطلوب*\nطبّق المحتوى الأمني والإصلاحات الخاصة بالجهاز وفق تنبيه Trellix. افصل أجهزة HX-DMZ حتى تطبيق الإصلاح المطلوب، وقيّد الوصول الخارجي وراجع مؤشرات الاختراق السابق.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101",
+                "website": "العنوان: إدراج ثغرة Trellix HX Console في قائمة CISA KEV (CVE-2026-107101)\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.2\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-107101\n\nنظرة عامة: أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-107101 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح تجاوز المصادقة كشف معلومات محمية لمهاجم بعيد غير مصادق عليه. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\nالتقنيات المتأثرة: HX Console 10.0.5 وما قبله وفق سجل CVE؛ راجع جدول المحتوى الأمني والإصلاحات الخاص بكل جهاز.\n\nالتسلسل الزمني:\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. طبّق المحتوى الأمني والإصلاحات الخاصة بالجهاز وفق تنبيه Trellix. افصل أجهزة HX-DMZ حتى تطبيق الإصلاح المطلوب، وقيّد الوصول الخارجي وراجع مؤشرات الاختراق السابق.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293\nhttps://www.trellix.com/trust/security-update-for-trellix-hx-appliances/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101"
+              },
+              "evidence": {
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json"
+                  ],
+                  "notes": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json"
+                  ],
+                  "notes": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+                    "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+                  ],
+                  "notes": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json"
+            ],
+            "checked_at": "2026-12-30T19:58:38.290Z",
+            "reason": "Specific sector targeting not established."
+          },
+          "website_severity": "Critical"
         }
       ],
       "exploitability_status": "confirmed_in_the_wild",
       "exploitability_evidence": {
         "sources": [
-          "https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json",
-          "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+          "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
         ],
-        "notes": "EU catalog lists each CVE as known exploited (report date 16 Dec, type unknown, CERT-Bulgaria). Vendor remains product-level; exact observed combination not disclosed.",
-        "reviewed_at": "2026-12-24T18:58:40.053Z"
+        "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+        "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+        "reviewed_at": "2026-12-30T19:58:38.290Z"
       },
       "typical_exposure": "usually_internet_facing",
       "exposure_detail": "potentially_internet_facing",
@@ -37092,11 +38113,12 @@
         "exploitability_status": "confirmed_in_the_wild",
         "exploitability_evidence": {
           "sources": [
-            "https://github.com/enisaeu/CNW/blob/main/eukev/eukev.json",
-            "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+            "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
           ],
-          "notes": "EU catalog lists each CVE as known exploited (report date 16 Dec, type unknown, CERT-Bulgaria). Vendor remains product-level; exact observed combination not disclosed.",
-          "reviewed_at": "2026-12-24T18:58:40.053Z"
+          "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+          "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+          "reviewed_at": "2026-12-30T19:58:38.290Z"
         },
         "typical_exposure": "usually_internet_facing",
         "exposure_detail": "potentially_internet_facing",
@@ -37108,7 +38130,156 @@
         },
         "configuration_required": "unknown",
         "public_exploit_status": "unknown",
-        "social_trend": "unknown"
+        "social_trend": "unknown",
+        "affected_components": [
+          {
+            "cve": "CVE-2026-107105",
+            "product": "Trellix HX Console",
+            "vendor": "Trellix",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+            "affected_versions": "HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json"
+              ],
+              "notes": "Vendor explicitly identifies network access to the agent-facing service as the affected scope for the three CVEs; an internet-reachable deployment is possible, not universal.",
+              "notes_ar": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107105.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            }
+          },
+          {
+            "cve": "CVE-2026-13403",
+            "product": "Trellix HX Console",
+            "vendor": "Trellix",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+            "affected_versions": "HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json"
+              ],
+              "notes": "Vendor explicitly identifies network access to the agent-facing service as the affected scope for the three CVEs; an internet-reachable deployment is possible, not universal.",
+              "notes_ar": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/13xxx/CVE-2026-13403.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            }
+          },
+          {
+            "cve": "CVE-2026-107101",
+            "product": "Trellix HX Console",
+            "vendor": "Trellix",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+            "affected_versions": "HX Console 10.0.5 and earlier per CNA; consult Trellix appliance-specific security-content and hotfix table.",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json"
+              ],
+              "notes": "Vendor explicitly identifies network access to the agent-facing service as the affected scope for the three CVEs; an internet-reachable deployment is possible, not universal.",
+              "notes_ar": "يحدد المورد خدمة العملاء المتصلة بالجهاز ضمن نطاق الثغرات الثلاث؛ ويمكن الوصول إليها من الإنترنت بحسب النشر وليس في جميع الحالات.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/107xxx/CVE-2026-107101.json",
+                "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            }
+          }
+        ]
       }
     },
     {
@@ -47287,7 +48458,7 @@
     {
       "id": "cve-group-lauf50",
       "type": "vulnerability",
-      "title": "PaperCut NG and MF flaws expose print jobs and synchronization data",
+      "title": "CISA KEV lists PaperCut NG/MF vulnerability (CVE-2026-94182)",
       "product": "PaperCut NG/MF print management",
       "cves": [
         "CVE-2026-94182",
@@ -47295,7 +48466,7 @@
       ],
       "severity": "Critical (9.3 and 9.2)",
       "first_reported_at": "2026-12-11T01:31:56.835Z",
-      "updated_at": "2026-12-11T01:31:56.835Z",
+      "updated_at": "2026-12-30T19:58:38.290Z",
       "vendor": "PaperCut",
       "exploitability_status": "unknown",
       "typical_exposure": "usually_internal",
@@ -47410,6 +48581,232 @@
             "CVE-2026-94182",
             "CVE-2026-85099"
           ]
+        },
+        {
+          "id": "evt-live-kev-cve-2026-94182-2026-12-30",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV lists PaperCut NG/MF vulnerability (CVE-2026-94182)",
+          "product": "PaperCut NG/MF",
+          "severity": "Critical",
+          "cvss": 9.3,
+          "cvss_version": "4.0",
+          "cves": [
+            "CVE-2026-94182"
+          ],
+          "reported_at": "2026-12-30T19:58:38.290Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+            "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+            "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+            "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
+          ],
+          "summary": "Canada's Cyber Centre confirms CISA listed CVE-2026-94182 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. Weak XML-RPC authentication permits acquisition of an authorization token and misuse of restricted functions. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.",
+          "recommended_action": "Install 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.",
+          "relevant_audience": "Enterprise print-management administrators and security teams",
+          "display_identity": {
+            "product": "PaperCut NG/MF",
+            "company": {
+              "name": "PaperCut",
+              "domain": "papercut.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "NG/MF 26.x before 26.0.7 and older branches before 25.0.14 (CNA); current recommended fixes 26.0.8 / 25.0.15."
+          ],
+          "timeline": [
+            "2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified."
+          ],
+          "assessment": {
+            "vendor": "PaperCut",
+            "product": "PaperCut NG/MF",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "default",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+              ],
+              "notes": "The vendor and previously verified assessment identify the Release Station/Application Server interface as ordinarily internal.",
+              "notes_ar": "يحدد المورد والتقييم السابق واجهة محطة الطباعة وخادم التطبيق بوصفها داخلية عادةً.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+              ],
+              "notes": "Prior vendor-backed assessment establishes the default address restriction condition; deployment reachability still required.",
+              "notes_ar": "يثبت تقييم سابق مدعوم من المورد شرط تقييد العنوان الافتراضي؛ ولا يزال الوصول الشبكي مطلوباً.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-94182",
+                "product": "PaperCut NG/MF",
+                "vendor": "PaperCut",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                "affected_versions": "NG/MF 26.x before 26.0.7 and older branches before 25.0.14 (CNA); current recommended fixes 26.0.8 / 25.0.15.",
+                "typical_exposure": "usually_internal",
+                "exposure_detail": "usually_internal",
+                "configuration_required": "default",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json"
+                  ],
+                  "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+                  "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "The vendor and previously verified assessment identify the Release Station/Application Server interface as ordinarily internal.",
+                  "notes_ar": "يحدد المورد والتقييم السابق واجهة محطة الطباعة وخادم التطبيق بوصفها داخلية عادةً.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                    "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+                  ],
+                  "notes": "Prior vendor-backed assessment establishes the default address restriction condition; deployment reachability still required.",
+                  "notes_ar": "يثبت تقييم سابق مدعوم من المورد شرط تقييد العنوان الافتراضي؛ ولا يزال الوصول الشبكي مطلوباً.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                    "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+                  ],
+                  "notes": "No verified working public proof of concept established in sources checked.",
+                  "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-94182",
+              "status": "listed",
+              "date_added": "2026-12-30",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+              "verified_at": "2026-12-30T19:58:38.290Z"
+            }
+          ],
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-94182",
+              "severity": "Critical",
+              "cvss": 9.3,
+              "cvss_version": "4.0"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* PaperCut NG/MF\n*Severity:* Critical\n*CVSS:* 9.3\n*CVE:* CVE-2026-94182\n*Affected versions:* NG/MF 26.x before 26.0.7 and older branches before 25.0.14 (CNA); current recommended fixes 26.0.8 / 25.0.15.\n\n📅 *Timeline*\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\n🎯 *Relevant audience:* Enterprise print-management administrators and security teams\n\n📝 *Summary*\nCanada's Cyber Centre confirms CISA listed CVE-2026-94182 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. Weak XML-RPC authentication permits acquisition of an authorization token and misuse of restricted functions. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\n✅ *Required action*\nInstall 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/security-bulletin-dec-2026/\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182",
+            "website": "Title: CISA KEV lists PaperCut NG/MF vulnerability (CVE-2026-94182)\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.3\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-94182\n\nOverview: Canada's Cyber Centre confirms CISA listed CVE-2026-94182 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. Weak XML-RPC authentication permits acquisition of an authorization token and misuse of restricted functions. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\nAffected Technologies: NG/MF 26.x before 26.0.7 and older branches before 25.0.14 (CNA); current recommended fixes 26.0.8 / 25.0.15.\n\nTimeline:\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\nMitigation and Immediate Actions:\n1. Install 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/security-bulletin-dec-2026/\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة PaperCut NG/MF في قائمة CISA KEV (CVE-2026-94182)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "PaperCut NG/MF",
+              "summary": "أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-94182 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح ضعف المصادقة في XML-RPC الحصول على رمز تفويض وإساءة استخدام وظائف مقيّدة. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.",
+              "recommended_action": "ثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.",
+              "relevant_audience": "مسؤولو إدارة الطباعة المؤسسية وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* PaperCut NG/MF\n*الخطورة:* حرجة\n*CVSS:* 9.3\n*CVE:* CVE-2026-94182\n*الإصدارات المتأثرة:* NG/MF 26.x قبل 26.0.7 والفروع الأقدم قبل 25.0.14 وفق سجل CVE؛ الإصلاحات الموصى بها حالياً 26.0.8 أو 25.0.15.\n\n📅 *التسلسل الزمني*\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\n🎯 *الجمهور المعني:* مسؤولو إدارة الطباعة المؤسسية وفرق الأمن\n\n📝 *الملخص*\nأكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-94182 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح ضعف المصادقة في XML-RPC الحصول على رمز تفويض وإساءة استخدام وظائف مقيّدة. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\n✅ *الإجراء المطلوب*\nثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/security-bulletin-dec-2026/\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182",
+                "website": "العنوان: إدراج ثغرة PaperCut NG/MF في قائمة CISA KEV (CVE-2026-94182)\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.3\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-94182\n\nنظرة عامة: أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-94182 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح ضعف المصادقة في XML-RPC الحصول على رمز تفويض وإساءة استخدام وظائف مقيّدة. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\nالتقنيات المتأثرة: NG/MF 26.x قبل 26.0.7 والفروع الأقدم قبل 25.0.14 وفق سجل CVE؛ الإصلاحات الموصى بها حالياً 26.0.8 أو 25.0.15.\n\nالتسلسل الزمني:\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/security-bulletin-dec-2026/\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182"
+              },
+              "evidence": {
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json"
+                  ],
+                  "notes": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "يحدد المورد والتقييم السابق واجهة محطة الطباعة وخادم التطبيق بوصفها داخلية عادةً.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                    "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+                  ],
+                  "notes": "يثبت تقييم سابق مدعوم من المورد شرط تقييد العنوان الافتراضي؛ ولا يزال الوصول الشبكي مطلوباً.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json",
+                    "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+                  ],
+                  "notes": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/94xxx/CVE-2026-94182.json"
+            ],
+            "checked_at": "2026-12-30T19:58:38.290Z",
+            "reason": "Specific sector targeting not established."
+          },
+          "website_severity": "Critical"
         }
       ],
       "vendors": [
@@ -135341,7 +136738,7 @@
     {
       "id": "vuln-live-papercut-ngmf-advance-2026-12-24",
       "type": "vulnerability",
-      "title": "PaperCut releases critical NG/MF security fixes after targeted exploitation",
+      "title": "CISA KEV lists three additional PaperCut NG/MF vulnerabilities",
       "product": "PaperCut NG/MF",
       "cves": [
         "CVE-2026-160619",
@@ -135354,7 +136751,7 @@
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-24T16:57:23.342Z",
-      "updated_at": "2026-12-28T23:56:02.234Z",
+      "updated_at": "2026-12-30T19:58:38.290Z",
       "display_identity": {
         "product": "PaperCut NG/MF",
         "company": {
@@ -136069,6 +137466,672 @@
               "reviewed_at": "2026-12-30T06:58:08.399Z"
             }
           }
+        },
+        {
+          "id": "evt-live-kev-cve-2026-160619-2026-12-30",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV lists PaperCut MF vulnerability (CVE-2026-160619)",
+          "product": "PaperCut MF",
+          "severity": "Critical",
+          "cvss": 9.2,
+          "cvss_version": "4.0",
+          "cves": [
+            "CVE-2026-160619"
+          ],
+          "reported_at": "2026-12-30T19:58:38.290Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json",
+            "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+            "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619"
+          ],
+          "summary": "Canada's Cyber Centre confirms CISA listed CVE-2026-160619 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. Device integration deserialization can enable code execution if an attacker can write a crafted file and reach the server. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.",
+          "recommended_action": "Install 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.",
+          "relevant_audience": "Enterprise print-management administrators and security teams",
+          "display_identity": {
+            "product": "PaperCut MF",
+            "company": {
+              "name": "PaperCut",
+              "domain": "papercut.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable."
+          ],
+          "timeline": [
+            "2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified."
+          ],
+          "assessment": {
+            "vendor": "PaperCut",
+            "product": "PaperCut MF",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json"
+              ],
+              "notes": "Vendor identifies public-facing product attacks but the precise exposed path for this CVE is not established.",
+              "notes_ar": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-160619",
+                "product": "PaperCut MF",
+                "vendor": "PaperCut",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json",
+                "affected_versions": "NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable.",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json"
+                  ],
+                  "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+                  "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json"
+                  ],
+                  "notes": "Vendor identifies public-facing product attacks but the precise exposed path for this CVE is not established.",
+                  "notes_ar": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "Exact default configuration requirement not established.",
+                  "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "No verified working public proof of concept established in sources checked.",
+                  "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-160619",
+              "status": "listed",
+              "date_added": "2026-12-30",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+              "verified_at": "2026-12-30T19:58:38.290Z"
+            }
+          ],
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-160619",
+              "severity": "Critical",
+              "cvss": 9.2,
+              "cvss_version": "4.0"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* PaperCut MF\n*Severity:* Critical\n*CVSS:* 9.2\n*CVE:* CVE-2026-160619\n*Affected versions:* NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable.\n\n📅 *Timeline*\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\n🎯 *Relevant audience:* Enterprise print-management administrators and security teams\n\n📝 *Summary*\nCanada's Cyber Centre confirms CISA listed CVE-2026-160619 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. Device integration deserialization can enable code execution if an attacker can write a crafted file and reach the server. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\n✅ *Required action*\nInstall 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619",
+            "website": "Title: CISA KEV lists PaperCut MF vulnerability (CVE-2026-160619)\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 9.2\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-160619\n\nOverview: Canada's Cyber Centre confirms CISA listed CVE-2026-160619 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. Device integration deserialization can enable code execution if an attacker can write a crafted file and reach the server. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\nAffected Technologies: NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable.\n\nTimeline:\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\nMitigation and Immediate Actions:\n1. Install 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة PaperCut MF في قائمة CISA KEV (CVE-2026-160619)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "PaperCut MF",
+              "summary": "أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-160619 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح خلل فك تسلسل البيانات في تكامل الأجهزة تنفيذ تعليمات برمجية إذا استطاع المهاجم كتابة ملف معد خصيصاً والوصول إلى الخادم. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.",
+              "recommended_action": "ثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.",
+              "relevant_audience": "مسؤولو إدارة الطباعة المؤسسية وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* PaperCut MF\n*الخطورة:* حرجة\n*CVSS:* 9.2\n*CVE:* CVE-2026-160619\n*الإصدارات المتأثرة:* إصدارات NG/MF قبل 26.0.8 أو 25.0.15 حسب الفرع؛ راجع نطاق ميزات MF المتأثرة.\n\n📅 *التسلسل الزمني*\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\n🎯 *الجمهور المعني:* مسؤولو إدارة الطباعة المؤسسية وفرق الأمن\n\n📝 *الملخص*\nأكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-160619 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح خلل فك تسلسل البيانات في تكامل الأجهزة تنفيذ تعليمات برمجية إذا استطاع المهاجم كتابة ملف معد خصيصاً والوصول إلى الخادم. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\n✅ *الإجراء المطلوب*\nثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619",
+                "website": "العنوان: إدراج ثغرة PaperCut MF في قائمة CISA KEV (CVE-2026-160619)\nمستوى الخطورة: حرجة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 9.2\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-160619\n\nنظرة عامة: أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-160619 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح خلل فك تسلسل البيانات في تكامل الأجهزة تنفيذ تعليمات برمجية إذا استطاع المهاجم كتابة ملف معد خصيصاً والوصول إلى الخادم. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\nالتقنيات المتأثرة: إصدارات NG/MF قبل 26.0.8 أو 25.0.15 حسب الفرع؛ راجع نطاق ميزات MF المتأثرة.\n\nالتسلسل الزمني:\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619"
+              },
+              "evidence": {
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json"
+                  ],
+                  "notes": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json"
+                  ],
+                  "notes": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json"
+            ],
+            "checked_at": "2026-12-30T19:58:38.290Z",
+            "reason": "Specific sector targeting not established."
+          },
+          "website_severity": "Critical"
+        },
+        {
+          "id": "evt-live-kev-cve-2026-160618-2026-12-30",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV lists PaperCut MF vulnerability (CVE-2026-160618)",
+          "product": "PaperCut MF",
+          "severity": "Medium",
+          "cvss": 5.9,
+          "cvss_version": "4.0",
+          "cves": [
+            "CVE-2026-160618"
+          ],
+          "reported_at": "2026-12-30T19:58:38.290Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json",
+            "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+            "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
+          ],
+          "summary": "Canada's Cyber Centre confirms CISA listed CVE-2026-160618 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. A privileged attacker can abuse insufficient scan destination validation to write files accessible to the application account; scan-to-folder must be configured. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.",
+          "recommended_action": "Install 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.",
+          "relevant_audience": "Enterprise print-management administrators and security teams",
+          "display_identity": {
+            "product": "PaperCut MF",
+            "company": {
+              "name": "PaperCut",
+              "domain": "papercut.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable."
+          ],
+          "timeline": [
+            "2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified."
+          ],
+          "assessment": {
+            "vendor": "PaperCut",
+            "product": "PaperCut MF",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "non_default_required",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json"
+              ],
+              "notes": "Vendor identifies public-facing product attacks but the precise exposed path for this CVE is not established.",
+              "notes_ar": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+              ],
+              "notes": "CNA explicitly requires a configured scan-to-folder action.",
+              "notes_ar": "يشترط سجل CVE تهيئة ميزة المسح إلى مجلد.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-160618",
+                "product": "PaperCut MF",
+                "vendor": "PaperCut",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json",
+                "affected_versions": "NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable.",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "non_default_required",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json"
+                  ],
+                  "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+                  "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json"
+                  ],
+                  "notes": "Vendor identifies public-facing product attacks but the precise exposed path for this CVE is not established.",
+                  "notes_ar": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "CNA explicitly requires a configured scan-to-folder action.",
+                  "notes_ar": "يشترط سجل CVE تهيئة ميزة المسح إلى مجلد.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "No verified working public proof of concept established in sources checked.",
+                  "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-160618",
+              "status": "listed",
+              "date_added": "2026-12-30",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+              "verified_at": "2026-12-30T19:58:38.290Z"
+            }
+          ],
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-160618",
+              "severity": "Medium",
+              "cvss": 5.9,
+              "cvss_version": "4.0"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* PaperCut MF\n*Severity:* Medium\n*CVSS:* 5.9\n*CVE:* CVE-2026-160618\n*Affected versions:* NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable.\n\n📅 *Timeline*\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\n🎯 *Relevant audience:* Enterprise print-management administrators and security teams\n\n📝 *Summary*\nCanada's Cyber Centre confirms CISA listed CVE-2026-160618 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. A privileged attacker can abuse insufficient scan destination validation to write files accessible to the application account; scan-to-folder must be configured. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\n✅ *Required action*\nInstall 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618",
+            "website": "Title: CISA KEV lists PaperCut MF vulnerability (CVE-2026-160618)\nSeverity Level: Medium\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 5.9\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-160618\n\nOverview: Canada's Cyber Centre confirms CISA listed CVE-2026-160618 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. A privileged attacker can abuse insufficient scan destination validation to write files accessible to the application account; scan-to-folder must be configured. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\nAffected Technologies: NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable.\n\nTimeline:\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\nMitigation and Immediate Actions:\n1. Install 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة PaperCut MF في قائمة CISA KEV (CVE-2026-160618)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "PaperCut MF",
+              "summary": "أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-160618 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح ضعف التحقق من وجهة المسح لمهاجم ذي صلاحيات كتابة ملفات ضمن نطاق وصول حساب التطبيق؛ ويتطلب تهيئة المسح إلى مجلد. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.",
+              "recommended_action": "ثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.",
+              "relevant_audience": "مسؤولو إدارة الطباعة المؤسسية وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* PaperCut MF\n*الخطورة:* متوسطة\n*CVSS:* 5.9\n*CVE:* CVE-2026-160618\n*الإصدارات المتأثرة:* إصدارات NG/MF قبل 26.0.8 أو 25.0.15 حسب الفرع؛ راجع نطاق ميزات MF المتأثرة.\n\n📅 *التسلسل الزمني*\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\n🎯 *الجمهور المعني:* مسؤولو إدارة الطباعة المؤسسية وفرق الأمن\n\n📝 *الملخص*\nأكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-160618 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح ضعف التحقق من وجهة المسح لمهاجم ذي صلاحيات كتابة ملفات ضمن نطاق وصول حساب التطبيق؛ ويتطلب تهيئة المسح إلى مجلد. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\n✅ *الإجراء المطلوب*\nثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618",
+                "website": "العنوان: إدراج ثغرة PaperCut MF في قائمة CISA KEV (CVE-2026-160618)\nمستوى الخطورة: متوسطة\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 5.9\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-160618\n\nنظرة عامة: أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-160618 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يتيح ضعف التحقق من وجهة المسح لمهاجم ذي صلاحيات كتابة ملفات ضمن نطاق وصول حساب التطبيق؛ ويتطلب تهيئة المسح إلى مجلد. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\nالتقنيات المتأثرة: إصدارات NG/MF قبل 26.0.8 أو 25.0.15 حسب الفرع؛ راجع نطاق ميزات MF المتأثرة.\n\nالتسلسل الزمني:\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
+              },
+              "evidence": {
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json"
+                  ],
+                  "notes": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json"
+                  ],
+                  "notes": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "يشترط سجل CVE تهيئة ميزة المسح إلى مجلد.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json"
+            ],
+            "checked_at": "2026-12-30T19:58:38.290Z",
+            "reason": "Specific sector targeting not established."
+          },
+          "website_severity": "Medium"
+        },
+        {
+          "id": "evt-live-kev-cve-2026-160616-2026-12-30",
+          "type": "Vulnerability Alert",
+          "title": "CISA KEV lists PaperCut NG/MF vulnerability (CVE-2026-160616)",
+          "product": "PaperCut NG/MF",
+          "severity": "High",
+          "cvss": 7.1,
+          "cvss_version": "4.0",
+          "cves": [
+            "CVE-2026-160616"
+          ],
+          "reported_at": "2026-12-30T19:58:38.290Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json",
+            "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+            "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+            "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
+          ],
+          "summary": "Canada's Cyber Centre confirms CISA listed CVE-2026-160616 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authenticated low-privilege user can change restricted integration or security settings through inadequate API authorization. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.",
+          "recommended_action": "Install 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.",
+          "relevant_audience": "Enterprise print-management administrators and security teams",
+          "display_identity": {
+            "product": "PaperCut NG/MF",
+            "company": {
+              "name": "PaperCut",
+              "domain": "papercut.com"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable."
+          ],
+          "timeline": [
+            "2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified."
+          ],
+          "assessment": {
+            "vendor": "PaperCut",
+            "product": "PaperCut NG/MF",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json"
+              ],
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json"
+              ],
+              "notes": "Vendor identifies public-facing product attacks but the precise exposed path for this CVE is not established.",
+              "notes_ar": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+              ],
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+              ],
+              "notes": "No verified working public proof of concept established in sources checked.",
+              "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-160616",
+                "product": "PaperCut NG/MF",
+                "vendor": "PaperCut",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json",
+                "affected_versions": "NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable.",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json"
+                  ],
+                  "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+                  "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json"
+                  ],
+                  "notes": "Vendor identifies public-facing product attacks but the precise exposed path for this CVE is not established.",
+                  "notes_ar": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "Exact default configuration requirement not established.",
+                  "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "No verified working public proof of concept established in sources checked.",
+                  "notes_ar": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            ]
+          },
+          "kev": [
+            {
+              "cve": "CVE-2026-160616",
+              "status": "listed",
+              "date_added": "2026-12-30",
+              "original_due_date": null,
+              "current_due_date": null,
+              "due_date": null,
+              "original_window_days": null,
+              "current_window_days": null,
+              "required_action": null,
+              "known_ransomware_campaign_use": "Unknown",
+              "source": "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+              "verified_at": "2026-12-30T19:58:38.290Z"
+            }
+          ],
+          "cve_assessments": [
+            {
+              "cve": "CVE-2026-160616",
+              "severity": "High",
+              "cvss": 7.1,
+              "cvss_version": "4.0"
+            }
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* PaperCut NG/MF\n*Severity:* High\n*CVSS:* 7.1\n*CVE:* CVE-2026-160616\n*Affected versions:* NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable.\n\n📅 *Timeline*\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\n🎯 *Relevant audience:* Enterprise print-management administrators and security teams\n\n📝 *Summary*\nCanada's Cyber Centre confirms CISA listed CVE-2026-160616 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authenticated low-privilege user can change restricted integration or security settings through inadequate API authorization. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\n✅ *Required action*\nInstall 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.\n\n🔗 *Sources*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616",
+            "website": "Title: CISA KEV lists PaperCut NG/MF vulnerability (CVE-2026-160616)\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.1\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-160616\n\nOverview: Canada's Cyber Centre confirms CISA listed CVE-2026-160616 on 30 December; CISA's per-CVE ADP record independently confirms active exploitation and links to KEV. An authenticated low-privilege user can change restricted integration or security settings through inadequate API authorization. The CISA mirror has not yet incorporated this batch; remediation deadline, original window and ransomware status have not been verified.\n\nAffected Technologies: NG/MF versions before 26.0.8 or 25.0.15 on the corresponding branches; MF-specific feature scope where applicable.\n\nTimeline:\n2026-12-30: CISA KEV addition confirmed by national CERT and CISA ADP; deadline not yet verified.\n\nMitigation and Immediate Actions:\n1. Install 26.0.8 or 25.0.15 as applicable. Review the upgrade checklist, keep Internet access blocked until patched and verified, and investigate signs of prior compromise.\n\nReferences:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
+          },
+          "translations": {
+            "ar": {
+              "title": "إدراج ثغرة PaperCut NG/MF في قائمة CISA KEV (CVE-2026-160616)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "PaperCut NG/MF",
+              "summary": "أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-160616 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يستطيع مستخدم مصادق عليه ذو صلاحيات محدودة تغيير إعدادات التكامل أو الأمن المقيّدة بسبب قصور التفويض في واجهة البرمجة. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.",
+              "recommended_action": "ثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.",
+              "relevant_audience": "مسؤولو إدارة الطباعة المؤسسية وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* PaperCut NG/MF\n*الخطورة:* عالية\n*CVSS:* 7.1\n*CVE:* CVE-2026-160616\n*الإصدارات المتأثرة:* إصدارات NG/MF قبل 26.0.8 أو 25.0.15 حسب الفرع؛ راجع نطاق ميزات MF المتأثرة.\n\n📅 *التسلسل الزمني*\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\n🎯 *الجمهور المعني:* مسؤولو إدارة الطباعة المؤسسية وفرق الأمن\n\n📝 *الملخص*\nأكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-160616 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يستطيع مستخدم مصادق عليه ذو صلاحيات محدودة تغيير إعدادات التكامل أو الأمن المقيّدة بسبب قصور التفويض في واجهة البرمجة. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\n✅ *الإجراء المطلوب*\nثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.\n\n🔗 *المصادر*\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616",
+                "website": "العنوان: إدراج ثغرة PaperCut NG/MF في قائمة CISA KEV (CVE-2026-160616)\nمستوى الخطورة: عالية\nالرقم المرجعي: قيد التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 7.1\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-160616\n\nنظرة عامة: أكد المركز الكندي للأمن السيبراني إدراج CISA للثغرة CVE-2026-160616 بتاريخ 30 ديسمبر؛ ويؤكد سجل CISA ADP الخاص بالثغرة الاستغلال الفعلي ويربطها بقائمة KEV. قد يستطيع مستخدم مصادق عليه ذو صلاحيات محدودة تغيير إعدادات التكامل أو الأمن المقيّدة بسبب قصور التفويض في واجهة البرمجة. لم تُحدّث نسخة CISA المرآة بهذه الدفعة بعد؛ ولم يتم التحقق من موعد المعالجة والمهلة الأصلية وحالة الاستخدام في حملات الفدية.\n\nالتقنيات المتأثرة: إصدارات NG/MF قبل 26.0.8 أو 25.0.15 حسب الفرع؛ راجع نطاق ميزات MF المتأثرة.\n\nالتسلسل الزمني:\n2026-12-30: تأكد الإدراج في CISA KEV من المركز الوطني وسجل CISA ADP؛ لم يُتحقق من موعد المعالجة بعد.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبّت 26.0.8 أو 25.0.15 حسب الفرع. راجع قائمة التحقق من الترقية، وأبق الوصول من الإنترنت محجوباً حتى التحديث والتحقق منه، وحقق في مؤشرات الاختراق السابق.\n\nالمراجع:\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json\nhttps://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305\nhttps://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/\nhttps://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
+              },
+              "evidence": {
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json"
+                  ],
+                  "notes": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json"
+                  ],
+                  "notes": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "لم تثبت متطلبات التهيئة الافتراضية.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                },
+                "public_exploit_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json",
+                    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                  ],
+                  "notes": "لم يثبت وجود إثبات مفهوم علني عامل في المصادر التي تمت مراجعتها.",
+                  "reviewed_at": "2026-12-30T19:58:38.290Z"
+                }
+              }
+            }
+          },
+          "delayed_alert": false,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json"
+            ],
+            "checked_at": "2026-12-30T19:58:38.290Z",
+            "reason": "Specific sector targeting not established."
+          },
+          "website_severity": "High"
         }
       ],
       "vendor": "PaperCut",
@@ -136146,7 +138209,7 @@
             "cvss": 9.2,
             "cvss_version": "4.0",
             "source": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "public_exploit_status": "unknown",
             "typical_exposure": "unknown",
             "exposure_detail": "unknown",
@@ -136155,36 +138218,30 @@
             "social_trend": "unknown",
             "exploitability_evidence": {
               "sources": [
-                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-                "https://www.papercut.com/products/mf/release-history/26-0/",
-                "https://www.papercut.com/products/ng/release-history/25-0/",
-                "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+                "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json"
               ],
-              "notes": "Product-level exploitation does not establish individual CVE exploitation or exposure; component status unknown.",
-              "notes_ar": "لا يثبت الاستغلال على مستوى المنتج استغلال أو تعرض هذه الثغرة منفردة؛ وتظل حالتها غير معروفة.",
-              "reviewed_at": "2026-12-30T06:58:08.399Z"
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
             },
             "typical_exposure_evidence": {
               "sources": [
                 "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-                "https://www.papercut.com/products/mf/release-history/26-0/",
-                "https://www.papercut.com/products/ng/release-history/25-0/",
-                "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json"
               ],
-              "notes": "Product-level exploitation does not establish individual CVE exploitation or exposure; component status unknown.",
-              "notes_ar": "لا يثبت الاستغلال على مستوى المنتج استغلال أو تعرض هذه الثغرة منفردة؛ وتظل حالتها غير معروفة.",
-              "reviewed_at": "2026-12-30T06:58:08.399Z"
+              "notes": "Vendor identifies public-facing product attacks but the precise exposed path for this CVE is not established.",
+              "notes_ar": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
             },
             "configuration_required_evidence": {
               "sources": [
-                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-                "https://www.papercut.com/products/mf/release-history/26-0/",
-                "https://www.papercut.com/products/ng/release-history/25-0/",
-                "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160619.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
               ],
-              "notes": "Product-level exploitation does not establish individual CVE exploitation or exposure; component status unknown.",
-              "notes_ar": "لا يثبت الاستغلال على مستوى المنتج استغلال أو تعرض هذه الثغرة منفردة؛ وتظل حالتها غير معروفة.",
-              "reviewed_at": "2026-12-30T06:58:08.399Z"
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
             },
             "public_exploit_evidence": {
               "sources": [
@@ -136335,7 +138392,7 @@
             "cvss": 7.1,
             "cvss_version": "4.0",
             "source": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "public_exploit_status": "unknown",
             "typical_exposure": "unknown",
             "exposure_detail": "unknown",
@@ -136344,36 +138401,30 @@
             "social_trend": "unknown",
             "exploitability_evidence": {
               "sources": [
-                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-                "https://www.papercut.com/products/mf/release-history/26-0/",
-                "https://www.papercut.com/products/ng/release-history/25-0/",
-                "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+                "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json"
               ],
-              "notes": "Product-level exploitation does not establish individual CVE exploitation or exposure; component status unknown.",
-              "notes_ar": "لا يثبت الاستغلال على مستوى المنتج استغلال أو تعرض هذه الثغرة منفردة؛ وتظل حالتها غير معروفة.",
-              "reviewed_at": "2026-12-30T06:58:08.399Z"
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
             },
             "typical_exposure_evidence": {
               "sources": [
                 "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-                "https://www.papercut.com/products/mf/release-history/26-0/",
-                "https://www.papercut.com/products/ng/release-history/25-0/",
-                "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json"
               ],
-              "notes": "Product-level exploitation does not establish individual CVE exploitation or exposure; component status unknown.",
-              "notes_ar": "لا يثبت الاستغلال على مستوى المنتج استغلال أو تعرض هذه الثغرة منفردة؛ وتظل حالتها غير معروفة.",
-              "reviewed_at": "2026-12-30T06:58:08.399Z"
+              "notes": "Vendor identifies public-facing product attacks but the precise exposed path for this CVE is not established.",
+              "notes_ar": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
             },
             "configuration_required_evidence": {
               "sources": [
-                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-                "https://www.papercut.com/products/mf/release-history/26-0/",
-                "https://www.papercut.com/products/ng/release-history/25-0/",
-                "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160616.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
               ],
-              "notes": "Product-level exploitation does not establish individual CVE exploitation or exposure; component status unknown.",
-              "notes_ar": "لا يثبت الاستغلال على مستوى المنتج استغلال أو تعرض هذه الثغرة منفردة؛ وتظل حالتها غير معروفة.",
-              "reviewed_at": "2026-12-30T06:58:08.399Z"
+              "notes": "Exact default configuration requirement not established.",
+              "notes_ar": "لم تثبت متطلبات التهيئة الافتراضية.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
             },
             "public_exploit_evidence": {
               "sources": [
@@ -136524,45 +138575,39 @@
             "cvss": 5.9,
             "cvss_version": "4.0",
             "source": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-            "exploitability_status": "unknown",
+            "exploitability_status": "confirmed_in_the_wild",
             "public_exploit_status": "unknown",
             "typical_exposure": "unknown",
             "exposure_detail": "unknown",
             "vendor": "PaperCut",
-            "configuration_required": "unknown",
+            "configuration_required": "non_default_required",
             "social_trend": "unknown",
             "exploitability_evidence": {
               "sources": [
-                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-                "https://www.papercut.com/products/mf/release-history/26-0/",
-                "https://www.papercut.com/products/ng/release-history/25-0/",
-                "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+                "https://www.cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json"
               ],
-              "notes": "Product-level exploitation does not establish individual CVE exploitation or exposure; component status unknown.",
-              "notes_ar": "لا يثبت الاستغلال على مستوى المنتج استغلال أو تعرض هذه الثغرة منفردة؛ وتظل حالتها غير معروفة.",
-              "reviewed_at": "2026-12-30T06:58:08.399Z"
+              "notes": "Canadian Cyber Centre confirms the specific CVE listing on 30 December; CISA ADP marks exploitation active and links to KEV. The official mirror still shows the previous catalog version.",
+              "notes_ar": "يؤكد المركز الكندي إدراج هذه الثغرة بتاريخ 30 ديسمبر، ويؤكد سجل CISA ADP الاستغلال الفعلي ويربط بقائمة KEV. النسخة المرآة لا تزال تعرض إصدار القائمة السابق.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
             },
             "typical_exposure_evidence": {
               "sources": [
                 "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-                "https://www.papercut.com/products/mf/release-history/26-0/",
-                "https://www.papercut.com/products/ng/release-history/25-0/",
-                "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json"
               ],
-              "notes": "Product-level exploitation does not establish individual CVE exploitation or exposure; component status unknown.",
-              "notes_ar": "لا يثبت الاستغلال على مستوى المنتج استغلال أو تعرض هذه الثغرة منفردة؛ وتظل حالتها غير معروفة.",
-              "reviewed_at": "2026-12-30T06:58:08.399Z"
+              "notes": "Vendor identifies public-facing product attacks but the precise exposed path for this CVE is not established.",
+              "notes_ar": "يذكر المورد هجمات على المنتج المكشوف للإنترنت، لكن لم يثبت مسار التعرض المحدد لهذه الثغرة.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
             },
             "configuration_required_evidence": {
               "sources": [
-                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-                "https://www.papercut.com/products/mf/release-history/26-0/",
-                "https://www.papercut.com/products/ng/release-history/25-0/",
-                "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160618.json",
+                "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
               ],
-              "notes": "Product-level exploitation does not establish individual CVE exploitation or exposure; component status unknown.",
-              "notes_ar": "لا يثبت الاستغلال على مستوى المنتج استغلال أو تعرض هذه الثغرة منفردة؛ وتظل حالتها غير معروفة.",
-              "reviewed_at": "2026-12-30T06:58:08.399Z"
+              "notes": "CNA explicitly requires a configured scan-to-folder action.",
+              "notes_ar": "يشترط سجل CVE تهيئة ميزة المسح إلى مجلد.",
+              "reviewed_at": "2026-12-30T19:58:38.290Z"
             },
             "public_exploit_evidence": {
               "sources": [
@@ -155151,7 +157196,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T19:01:14.282Z"
+    "last_verified_event_at": "2026-12-30T19:58:38.290Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
