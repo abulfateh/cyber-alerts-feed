@@ -51,6 +51,8 @@ jobs:
           }
           if(dry){await relay([]);process.exit(0);}
           const event=JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH,'utf8'));
+          // A metadata repair commit ([silent-repair]) never sends corrections; new events in it are still relayed.
+          const silentRepair=/\[silent-repair\]/.test(String(event.head_commit?.message||''));
           if(event.forced||event.created||event.deleted||event.ref!=='refs/heads/main')process.exit(0);
           const sha=/^[a-f0-9]{40}$/;
           if(!sha.test(event.before)||!sha.test(event.after)||/^0+$/.test(event.before))process.exit(0);
@@ -170,6 +172,7 @@ jobs:
               if(seen.has(e.id)||!/^evt-live-[A-Za-z0-9-]{1,150}$/.test(e.id??'')||!Number.isFinite(t)||typeof e.title!=='string'||!e.title.trim())continue;
               const item={id:e.id,recordId:row.id,recordType:row.type,t,title:e.title.trim().slice(0,120)};
               if(old.has(e.id)){
+                if(silentRepair)continue;
                 // Compare only the latest live event. Never replay an archive or an older revision.
                 if(row.type!=='vulnerability'||e!==row.events.at(-1)||!fresh(changedAt)||t>changedAt+60000)continue;
                 const prev=prior.get(row.id),before=list(prev?.events).at(-1);
