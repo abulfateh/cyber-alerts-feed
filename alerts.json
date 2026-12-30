@@ -65278,14 +65278,25 @@
             "vendor": "Atlassian",
             "product": "Atlassian Bamboo, Bitbucket, Confluence, Jira Software and Jira Service Management Data Center",
             "exploitability_status": "unknown",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "default",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Atlassian"
-            ]
+            ],
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/114xxx/CVE-2026-114938.json",
+                "https://confluence.atlassian.com/security/cve-2026-114938-memory-corruption-in-openjdk-leading-to-possible-remote-code-execution-in-multiple-products-1899528215.html",
+                "https://www.cve.org/CVERecord?id=CVE-2026-114938"
+              ],
+              "notes": "Atlassian explicitly advises removing public Internet-accessible Data Center instances until mitigated; affected Java component exposure depends on reachable application functionality, not all Java deployments.",
+              "notes_ar": "يوصي Atlassian صراحة بإزالة وصول الإنترنت إلى نسخ Data Center المتاحة للعامة حتى المعالجة؛ يعتمد تعرض مكون Java على وظائف التطبيق القابلة للوصول، ولا يعمم على كل نشر Java.",
+              "reviewed_at": "2026-12-30T21:01:58.610Z"
+            }
           },
           "relevant_audience": "Organizations — web server administrators and incident responders",
           "affected_technologies": [
@@ -69546,7 +69557,8 @@
                   ],
                   "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "potentially_internet_facing"
               },
               {
                 "cve": "CVE-2026-41940",
@@ -69589,9 +69601,11 @@
                   ],
                   "notes": "CISA confirms the exact PHP and cPanel CVEs independently. The campaign report covers both; the broad population was a target list, not victims. Keep PHP-CGI public application traffic distinct from cPanel/WHM administrative exposure.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Organizations — web server administrators and incident responders",
           "affected_technologies": [
@@ -69719,7 +69733,8 @@
       },
       "display_identity": {
         "affected_organizations": []
-      }
+      },
+      "exposure_detail": "unknown"
     },
     {
       "id": "news-kqkse4",
@@ -70140,7 +70155,8 @@
                   ],
                   "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               },
               {
                 "cve": "CVE-2026-137843",
@@ -70183,9 +70199,11 @@
                   ],
                   "notes": "Rapid7 demonstrated scoped scenarios, not real-world exploitation. The Calendar finding requires the Classic Web Client and Group Calendar enabled, but the sources do not establish that feature's default in affected versions. Zimbra 10.1.22 addressed unrelated NGINX issues.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Organizations — messaging administrators and incident responders",
           "affected_technologies": [
@@ -71948,7 +71966,8 @@
                   ],
                   "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               },
               {
                 "cve": "CVE-2026-87887",
@@ -71999,9 +72018,11 @@
                   ],
                   "notes": "CISA lists the exact CVE. The vendor-attributed incident report is limited to cPanel & WHM; do not assign confirmed exploitation to Plesk. Both are separate optional integrations, not exposures on base control-panel installs.",
                   "reviewed_at": "2026-12-14T03:13:25.989Z"
-                }
+                },
+                "exposure_detail": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Organizations — administrators and security teams responsible for the affected systems",
           "affected_technologies": [
@@ -73427,7 +73448,21 @@
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
-                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/58xxx/CVE-2026-58072.json",
+                    "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/58xxx/CVE-2026-58073.json",
+                    "https://www.veeam.com/kb4893",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-58072",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-58073"
+                  ],
+                  "notes": "Canadian Cyber Centre's December 2 update cites reports of exploitation, with subsequent CISA listing on December 16 recorded as distinct later events; historical deployment exposure and direct confirmation remain unestablished in this event.",
+                  "notes_ar": "يشير تحديث المركز الكندي في 2 ديسمبر إلى تقارير استغلال، مع تسجيل إدراج CISA اللاحق في 16 ديسمبر كأحداث منفصلة. لم يثبت موضع التعرض أو تأكيد الاستغلال مباشرة في هذا الحدث التاريخي.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                }
               },
               {
                 "cve": "CVE-2026-58073",
@@ -73439,9 +73474,37 @@
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
-                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/58xxx/CVE-2026-58073.json",
+                    "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/58xxx/CVE-2026-58072.json",
+                    "https://www.veeam.com/kb4893",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-58072",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-58073"
+                  ],
+                  "notes": "Canadian Cyber Centre's December 2 update cites reports of exploitation, with subsequent CISA listing on December 16 recorded as distinct later events; historical deployment exposure and direct confirmation remain unestablished in this event.",
+                  "notes_ar": "يشير تحديث المركز الكندي في 2 ديسمبر إلى تقارير استغلال، مع تسجيل إدراج CISA اللاحق في 16 ديسمبر كأحداث منفصلة. لم يثبت موضع التعرض أو تأكيد الاستغلال مباشرة في هذا الحدث التاريخي.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                }
               }
-            ]
+            ],
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/58xxx/CVE-2026-58072.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/58xxx/CVE-2026-58073.json",
+                "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+                "https://www.veeam.com/kb4893",
+                "https://www.cve.org/CVERecord?id=CVE-2026-58072",
+                "https://www.cve.org/CVERecord?id=CVE-2026-58073"
+              ],
+              "notes": "Canadian Cyber Centre's December 2 update cites reports of exploitation, with subsequent CISA listing on December 16 recorded as distinct later events; historical deployment exposure and direct confirmation remain unestablished in this event.",
+              "notes_ar": "يشير تحديث المركز الكندي في 2 ديسمبر إلى تقارير استغلال، مع تسجيل إدراج CISA اللاحق في 16 ديسمبر كأحداث منفصلة. لم يثبت موضع التعرض أو تأكيد الاستغلال مباشرة في هذا الحدث التاريخي.",
+              "reviewed_at": "2026-12-30T21:01:58.610Z"
+            }
           },
           "relevant_audience": "Organizations — administrators and security teams responsible for the affected systems",
           "affected_technologies": [
@@ -74875,6 +74938,33 @@
                 "social_trend_evidence": {
                   "notes": "Exact CVE or advisory alias checked against indexed public discussion and available transparent trackers; no comparable original-window sample with dated independent participation was verified.",
                   "scope": "historical_discussion"
+                },
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/78xxx/CVE-2026-78501.json",
+                    "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124115.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124132.json",
+                    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78501",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-78501"
+                  ],
+                  "notes": "Cato's research documents tested Copilot data-disclosure scenarios; no confirmed real attacks and no applicable typical public server interface established for this cloud service.",
+                  "notes_ar": "يوثق بحث Cato سيناريوهات مجرّبة للإفصاح عن بيانات Copilot؛ ولم يثبت استغلال واقعي أو وجود واجهة خادم عامة اعتيادية تنطبق على هذه الخدمة السحابية.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                },
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/78xxx/CVE-2026-78501.json",
+                    "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124115.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124132.json",
+                    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78501",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-78501"
+                  ],
+                  "notes": "Cato's research documents tested Copilot data-disclosure scenarios; no confirmed real attacks and no applicable typical public server interface established for this cloud service.",
+                  "notes_ar": "يوثق بحث Cato سيناريوهات مجرّبة للإفصاح عن بيانات Copilot؛ ولم يثبت استغلال واقعي أو وجود واجهة خادم عامة اعتيادية تنطبق على هذه الخدمة السحابية.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
                 }
               },
               {
@@ -74891,6 +74981,33 @@
                 "social_trend_evidence": {
                   "notes": "Exact CVE or advisory alias checked against indexed public discussion and available transparent trackers; no comparable original-window sample with dated independent participation was verified.",
                   "scope": "historical_discussion"
+                },
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124115.json",
+                    "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/78xxx/CVE-2026-78501.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124132.json",
+                    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78501",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-78501"
+                  ],
+                  "notes": "Cato's research documents tested Copilot data-disclosure scenarios; no confirmed real attacks and no applicable typical public server interface established for this cloud service.",
+                  "notes_ar": "يوثق بحث Cato سيناريوهات مجرّبة للإفصاح عن بيانات Copilot؛ ولم يثبت استغلال واقعي أو وجود واجهة خادم عامة اعتيادية تنطبق على هذه الخدمة السحابية.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                },
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124115.json",
+                    "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/78xxx/CVE-2026-78501.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124132.json",
+                    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78501",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-78501"
+                  ],
+                  "notes": "Cato's research documents tested Copilot data-disclosure scenarios; no confirmed real attacks and no applicable typical public server interface established for this cloud service.",
+                  "notes_ar": "يوثق بحث Cato سيناريوهات مجرّبة للإفصاح عن بيانات Copilot؛ ولم يثبت استغلال واقعي أو وجود واجهة خادم عامة اعتيادية تنطبق على هذه الخدمة السحابية.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
                 }
               },
               {
@@ -74907,9 +75024,61 @@
                 "social_trend_evidence": {
                   "notes": "Exact CVE or advisory alias checked against indexed public discussion and available transparent trackers; no comparable original-window sample with dated independent participation was verified.",
                   "scope": "historical_discussion"
+                },
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124132.json",
+                    "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/78xxx/CVE-2026-78501.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124115.json",
+                    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78501",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-78501"
+                  ],
+                  "notes": "Cato's research documents tested Copilot data-disclosure scenarios; no confirmed real attacks and no applicable typical public server interface established for this cloud service.",
+                  "notes_ar": "يوثق بحث Cato سيناريوهات مجرّبة للإفصاح عن بيانات Copilot؛ ولم يثبت استغلال واقعي أو وجود واجهة خادم عامة اعتيادية تنطبق على هذه الخدمة السحابية.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                },
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124132.json",
+                    "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/78xxx/CVE-2026-78501.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124115.json",
+                    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78501",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-78501"
+                  ],
+                  "notes": "Cato's research documents tested Copilot data-disclosure scenarios; no confirmed real attacks and no applicable typical public server interface established for this cloud service.",
+                  "notes_ar": "يوثق بحث Cato سيناريوهات مجرّبة للإفصاح عن بيانات Copilot؛ ولم يثبت استغلال واقعي أو وجود واجهة خادم عامة اعتيادية تنطبق على هذه الخدمة السحابية.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
                 }
               }
-            ]
+            ],
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/78xxx/CVE-2026-78501.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124115.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124132.json",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78501",
+                "https://www.cve.org/CVERecord?id=CVE-2026-78501"
+              ],
+              "notes": "Cato's research documents tested Copilot data-disclosure scenarios; no confirmed real attacks and no applicable typical public server interface established for this cloud service.",
+              "notes_ar": "يوثق بحث Cato سيناريوهات مجرّبة للإفصاح عن بيانات Copilot؛ ولم يثبت استغلال واقعي أو وجود واجهة خادم عامة اعتيادية تنطبق على هذه الخدمة السحابية.",
+              "reviewed_at": "2026-12-30T21:01:58.610Z"
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/78xxx/CVE-2026-78501.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124115.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124132.json",
+                "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78501",
+                "https://www.cve.org/CVERecord?id=CVE-2026-78501"
+              ],
+              "notes": "Cato's research documents tested Copilot data-disclosure scenarios; no confirmed real attacks and no applicable typical public server interface established for this cloud service.",
+              "notes_ar": "يوثق بحث Cato سيناريوهات مجرّبة للإفصاح عن بيانات Copilot؛ ولم يثبت استغلال واقعي أو وجود واجهة خادم عامة اعتيادية تنطبق على هذه الخدمة السحابية.",
+              "reviewed_at": "2026-12-30T21:01:58.610Z"
+            }
           },
           "relevant_audience": "Organizations — messaging administrators and incident responders",
           "affected_technologies": [
@@ -74963,6 +75132,19 @@
           "domain": "microsoft.com"
         },
         "product": "Microsoft 365 Copilot"
+      },
+      "exposure_detail": "unknown",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/78xxx/CVE-2026-78501.json",
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124115.json",
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/124xxx/CVE-2026-124132.json",
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78501",
+          "https://www.cve.org/CVERecord?id=CVE-2026-78501"
+        ],
+        "notes": "Cato's research documents tested Copilot data-disclosure scenarios; no confirmed real attacks and no applicable typical public server interface established for this cloud service.",
+        "notes_ar": "يوثق بحث Cato سيناريوهات مجرّبة للإفصاح عن بيانات Copilot؛ ولم يثبت استغلال واقعي أو وجود واجهة خادم عامة اعتيادية تنطبق على هذه الخدمة السحابية.",
+        "reviewed_at": "2026-12-30T21:01:58.610Z"
       }
     },
     {
@@ -75486,7 +75668,20 @@
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
-                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+                "exposure_detail": "usually_internal",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/119xxx/CVE-2026-119106.json",
+                    "https://www.ibm.com/support/pages/node/7298611",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/121xxx/CVE-2026-121835.json",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-119106",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-121835"
+                  ],
+                  "notes": "IBM bulletin identifies NFS and NIM client scope in AIX/VIOS. The client-side infrastructure roles are normally internal management or storage network paths; no public deployment claim.",
+                  "notes_ar": "يحدد تنبيه IBM نطاق عملاء NFS وNIM في AIX/VIOS، وهي وظائف بنية تحتية تكون عادةً ضمن شبكات الإدارة أو التخزين الداخلية، دون ادعاء تعرض عام.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                }
               },
               {
                 "cve": "CVE-2026-121835",
@@ -75498,9 +75693,35 @@
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
-                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+                "exposure_detail": "usually_internal",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/121xxx/CVE-2026-121835.json",
+                    "https://www.ibm.com/support/pages/node/7298611",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/119xxx/CVE-2026-119106.json",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-119106",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-121835"
+                  ],
+                  "notes": "IBM bulletin identifies NFS and NIM client scope in AIX/VIOS. The client-side infrastructure roles are normally internal management or storage network paths; no public deployment claim.",
+                  "notes_ar": "يحدد تنبيه IBM نطاق عملاء NFS وNIM في AIX/VIOS، وهي وظائف بنية تحتية تكون عادةً ضمن شبكات الإدارة أو التخزين الداخلية، دون ادعاء تعرض عام.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                }
               }
-            ]
+            ],
+            "exposure_detail": "usually_internal",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/119xxx/CVE-2026-119106.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/121xxx/CVE-2026-121835.json",
+                "https://www.ibm.com/support/pages/node/7298611",
+                "https://www.cve.org/CVERecord?id=CVE-2026-119106",
+                "https://www.cve.org/CVERecord?id=CVE-2026-121835"
+              ],
+              "notes": "IBM bulletin identifies NFS and NIM client scope in AIX/VIOS. The client-side infrastructure roles are normally internal management or storage network paths; no public deployment claim.",
+              "notes_ar": "يحدد تنبيه IBM نطاق عملاء NFS وNIM في AIX/VIOS، وهي وظائف بنية تحتية تكون عادةً ضمن شبكات الإدارة أو التخزين الداخلية، دون ادعاء تعرض عام.",
+              "reviewed_at": "2026-12-30T21:01:58.610Z"
+            }
           },
           "relevant_audience": "Organizations — administrators and security teams responsible for the affected systems",
           "affected_technologies": [
@@ -75587,6 +75808,19 @@
           "domain": "ibm.com"
         },
         "product": "IBM AIX and PowerVM Virtual I/O Server (VIOS)"
+      },
+      "exposure_detail": "usually_internal",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/119xxx/CVE-2026-119106.json",
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/121xxx/CVE-2026-121835.json",
+          "https://www.ibm.com/support/pages/node/7298611",
+          "https://www.cve.org/CVERecord?id=CVE-2026-119106",
+          "https://www.cve.org/CVERecord?id=CVE-2026-121835"
+        ],
+        "notes": "IBM bulletin identifies NFS and NIM client scope in AIX/VIOS. The client-side infrastructure roles are normally internal management or storage network paths; no public deployment claim.",
+        "notes_ar": "يحدد تنبيه IBM نطاق عملاء NFS وNIM في AIX/VIOS، وهي وظائف بنية تحتية تكون عادةً ضمن شبكات الإدارة أو التخزين الداخلية، دون ادعاء تعرض عام.",
+        "reviewed_at": "2026-12-30T21:01:58.610Z"
       }
     },
     {
@@ -75794,7 +76028,21 @@
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
-                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+                "exposure_detail": "potentially_internet_facing",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137702.json",
+                    "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-and-CVE-2026-141382-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/141xxx/CVE-2026-141382.json",
+                    "https://exim.org/static/doc/security/EXIM-Security-2026-11-19.1/EXIM-Security-2026-11-19.1.txt",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-141382",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-137702"
+                  ],
+                  "notes": "CNA confirms inbound SMTP message processing can be reached through an Internet-facing mail listener. Internal-only gateways are possible; actual exposure is deployment dependent.",
+                  "notes_ar": "يؤكد سجل CVE تأثر معالجة رسائل SMTP الواردة والتي يمكن الوصول إليها عبر مستمع بريد مكشوف للإنترنت. ويمكن وجود بوابات داخلية فقط، ويعتمد التعرض الفعلي على النشر.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                }
               },
               {
                 "cve": "CVE-2026-141382",
@@ -75806,9 +76054,37 @@
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
-                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+                "exposure_detail": "potentially_internet_facing",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/141xxx/CVE-2026-141382.json",
+                    "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-and-CVE-2026-141382-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137702.json",
+                    "https://exim.org/static/doc/security/EXIM-Security-2026-11-19.1/EXIM-Security-2026-11-19.1.txt",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-141382",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-137702"
+                  ],
+                  "notes": "CNA confirms inbound SMTP message processing can be reached through an Internet-facing mail listener. Internal-only gateways are possible; actual exposure is deployment dependent.",
+                  "notes_ar": "يؤكد سجل CVE تأثر معالجة رسائل SMTP الواردة والتي يمكن الوصول إليها عبر مستمع بريد مكشوف للإنترنت. ويمكن وجود بوابات داخلية فقط، ويعتمد التعرض الفعلي على النشر.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                }
               }
-            ]
+            ],
+            "exposure_detail": "potentially_internet_facing",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/141xxx/CVE-2026-141382.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137702.json",
+                "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-and-CVE-2026-141382-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding",
+                "https://exim.org/static/doc/security/EXIM-Security-2026-11-19.1/EXIM-Security-2026-11-19.1.txt",
+                "https://www.cve.org/CVERecord?id=CVE-2026-141382",
+                "https://www.cve.org/CVERecord?id=CVE-2026-137702"
+              ],
+              "notes": "CNA confirms inbound SMTP message processing can be reached through an Internet-facing mail listener. Internal-only gateways are possible; actual exposure is deployment dependent.",
+              "notes_ar": "يؤكد سجل CVE تأثر معالجة رسائل SMTP الواردة والتي يمكن الوصول إليها عبر مستمع بريد مكشوف للإنترنت. ويمكن وجود بوابات داخلية فقط، ويعتمد التعرض الفعلي على النشر.",
+              "reviewed_at": "2026-12-30T21:01:58.610Z"
+            }
           },
           "relevant_audience": "Organizations — web server administrators and incident responders",
           "affected_technologies": [
@@ -75890,6 +76166,20 @@
           "domain": "exim.org"
         },
         "product": "Exim, including Exim bundled with cPanel & WHM and WP Squared"
+      },
+      "exposure_detail": "potentially_internet_facing",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/141xxx/CVE-2026-141382.json",
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137702.json",
+          "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-and-CVE-2026-141382-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding",
+          "https://exim.org/static/doc/security/EXIM-Security-2026-11-19.1/EXIM-Security-2026-11-19.1.txt",
+          "https://www.cve.org/CVERecord?id=CVE-2026-141382",
+          "https://www.cve.org/CVERecord?id=CVE-2026-137702"
+        ],
+        "notes": "CNA confirms inbound SMTP message processing can be reached through an Internet-facing mail listener. Internal-only gateways are possible; actual exposure is deployment dependent.",
+        "notes_ar": "يؤكد سجل CVE تأثر معالجة رسائل SMTP الواردة والتي يمكن الوصول إليها عبر مستمع بريد مكشوف للإنترنت. ويمكن وجود بوابات داخلية فقط، ويعتمد التعرض الفعلي على النشر.",
+        "reviewed_at": "2026-12-30T21:01:58.610Z"
       }
     },
     {
@@ -77280,7 +77570,23 @@
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
-                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+                "exposure_detail": "usually_internal",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137285.json",
+                    "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137304.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/95xxx/CVE-2026-95799.json",
+                    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72339",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-137285",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-137304",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-95799"
+                  ],
+                  "notes": "HPE bulletin identifies the on-premises appliance management interfaces and adjacent API scope; SSH administrative access is usually internal while the other affected paths do not establish typical public Internet placement.",
+                  "notes_ar": "يحدد تنبيه HPE واجهات إدارة الجهاز المحلي ونطاق API المجاور؛ ويكون الوصول الإداري عبر SSH داخلياً عادةً، بينما لا تثبت المسارات الأخرى تعرضاً معتاداً للإنترنت.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                }
               },
               {
                 "cve": "CVE-2026-137304",
@@ -77292,7 +77598,23 @@
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
-                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137304.json",
+                    "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137285.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/95xxx/CVE-2026-95799.json",
+                    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72339",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-137285",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-137304",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-95799"
+                  ],
+                  "notes": "HPE bulletin identifies the on-premises appliance management interfaces and adjacent API scope; SSH administrative access is usually internal while the other affected paths do not establish typical public Internet placement.",
+                  "notes_ar": "يحدد تنبيه HPE واجهات إدارة الجهاز المحلي ونطاق API المجاور؛ ويكون الوصول الإداري عبر SSH داخلياً عادةً، بينما لا تثبت المسارات الأخرى تعرضاً معتاداً للإنترنت.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                }
               },
               {
                 "cve": "CVE-2026-95799",
@@ -77304,9 +77626,41 @@
                 "exploitability_status": "unknown",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
-                "social_trend_checked_at": "2026-12-14T07:19:08.573Z"
+                "social_trend_checked_at": "2026-12-14T07:19:08.573Z",
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/95xxx/CVE-2026-95799.json",
+                    "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137285.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137304.json",
+                    "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72339",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-137285",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-137304",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-95799"
+                  ],
+                  "notes": "HPE bulletin identifies the on-premises appliance management interfaces and adjacent API scope; SSH administrative access is usually internal while the other affected paths do not establish typical public Internet placement.",
+                  "notes_ar": "يحدد تنبيه HPE واجهات إدارة الجهاز المحلي ونطاق API المجاور؛ ويكون الوصول الإداري عبر SSH داخلياً عادةً، بينما لا تثبت المسارات الأخرى تعرضاً معتاداً للإنترنت.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
+                }
               }
-            ]
+            ],
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137285.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137304.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/95xxx/CVE-2026-95799.json",
+                "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+                "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72339",
+                "https://www.cve.org/CVERecord?id=CVE-2026-137285",
+                "https://www.cve.org/CVERecord?id=CVE-2026-137304",
+                "https://www.cve.org/CVERecord?id=CVE-2026-95799"
+              ],
+              "notes": "HPE bulletin identifies the on-premises appliance management interfaces and adjacent API scope; SSH administrative access is usually internal while the other affected paths do not establish typical public Internet placement.",
+              "notes_ar": "يحدد تنبيه HPE واجهات إدارة الجهاز المحلي ونطاق API المجاور؛ ويكون الوصول الإداري عبر SSH داخلياً عادةً، بينما لا تثبت المسارات الأخرى تعرضاً معتاداً للإنترنت.",
+              "reviewed_at": "2026-12-30T21:01:58.610Z"
+            }
           },
           "relevant_audience": "Organizations — network infrastructure and security teams",
           "affected_technologies": [
@@ -77401,6 +77755,22 @@
           "name": "HPE Aruba Networking",
           "domain": "hpe.com"
         }
+      },
+      "exposure_detail": "unknown",
+      "typical_exposure_evidence": {
+        "sources": [
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137285.json",
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/137xxx/CVE-2026-137304.json",
+          "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/95xxx/CVE-2026-95799.json",
+          "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt",
+          "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72339",
+          "https://www.cve.org/CVERecord?id=CVE-2026-137285",
+          "https://www.cve.org/CVERecord?id=CVE-2026-137304",
+          "https://www.cve.org/CVERecord?id=CVE-2026-95799"
+        ],
+        "notes": "HPE bulletin identifies the on-premises appliance management interfaces and adjacent API scope; SSH administrative access is usually internal while the other affected paths do not establish typical public Internet placement.",
+        "notes_ar": "يحدد تنبيه HPE واجهات إدارة الجهاز المحلي ونطاق API المجاور؛ ويكون الوصول الإداري عبر SSH داخلياً عادةً، بينما لا تثبت المسارات الأخرى تعرضاً معتاداً للإنترنت.",
+        "reviewed_at": "2026-12-30T21:01:58.610Z"
       }
     },
     {
@@ -79152,6 +79522,22 @@
                 "social_trend_evidence": {
                   "notes": "Exact CVE or advisory alias checked against indexed public discussion and available transparent trackers; no comparable original-window sample with dated independent participation was verified.",
                   "scope": "historical_discussion"
+                },
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128050.json",
+                    "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128061.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128062.json",
+                    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128050",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128061",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128062"
+                  ],
+                  "notes": "CISA CNA documents exposed management API prerequisites, default credentials and application-specific configuration; no evidence of usual Internet placement. Separate later confirmed-exploitation event remains intact.",
+                  "notes_ar": "يوثق سجل CISA شروط واجهة الإدارة المكشوفة وبيانات الاعتماد الافتراضية والتهيئة الخاصة بالتطبيق؛ ولم يثبت موضع التعرض المعتاد للإنترنت. بقي حدث الاستغلال المؤكد اللاحق مستقلاً.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
                 }
               },
               {
@@ -79168,6 +79554,22 @@
                 "social_trend_evidence": {
                   "notes": "Exact CVE or advisory alias checked against indexed public discussion and available transparent trackers; no comparable original-window sample with dated independent participation was verified.",
                   "scope": "historical_discussion"
+                },
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128050.json",
+                    "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128061.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128062.json",
+                    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128050",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128061",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128062"
+                  ],
+                  "notes": "CISA CNA documents exposed management API prerequisites, default credentials and application-specific configuration; no evidence of usual Internet placement. Separate later confirmed-exploitation event remains intact.",
+                  "notes_ar": "يوثق سجل CISA شروط واجهة الإدارة المكشوفة وبيانات الاعتماد الافتراضية والتهيئة الخاصة بالتطبيق؛ ولم يثبت موضع التعرض المعتاد للإنترنت. بقي حدث الاستغلال المؤكد اللاحق مستقلاً.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
                 }
               },
               {
@@ -79184,6 +79586,22 @@
                 "social_trend_evidence": {
                   "notes": "Exact CVE or advisory alias checked against indexed public discussion and available transparent trackers; no comparable original-window sample with dated independent participation was verified.",
                   "scope": "historical_discussion"
+                },
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128050.json",
+                    "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128061.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128062.json",
+                    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128050",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128061",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128062"
+                  ],
+                  "notes": "CISA CNA documents exposed management API prerequisites, default credentials and application-specific configuration; no evidence of usual Internet placement. Separate later confirmed-exploitation event remains intact.",
+                  "notes_ar": "يوثق سجل CISA شروط واجهة الإدارة المكشوفة وبيانات الاعتماد الافتراضية والتهيئة الخاصة بالتطبيق؛ ولم يثبت موضع التعرض المعتاد للإنترنت. بقي حدث الاستغلال المؤكد اللاحق مستقلاً.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
                 }
               },
               {
@@ -79200,6 +79618,22 @@
                 "social_trend_evidence": {
                   "notes": "Exact CVE or advisory alias checked against indexed public discussion and available transparent trackers; no comparable original-window sample with dated independent participation was verified.",
                   "scope": "historical_discussion"
+                },
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128061.json",
+                    "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128050.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128062.json",
+                    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128050",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128061",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128062"
+                  ],
+                  "notes": "CISA CNA documents exposed management API prerequisites, default credentials and application-specific configuration; no evidence of usual Internet placement. Separate later confirmed-exploitation event remains intact.",
+                  "notes_ar": "يوثق سجل CISA شروط واجهة الإدارة المكشوفة وبيانات الاعتماد الافتراضية والتهيئة الخاصة بالتطبيق؛ ولم يثبت موضع التعرض المعتاد للإنترنت. بقي حدث الاستغلال المؤكد اللاحق مستقلاً.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
                 }
               },
               {
@@ -79216,9 +79650,40 @@
                 "social_trend_evidence": {
                   "notes": "Exact CVE or advisory alias checked against indexed public discussion and available transparent trackers; no comparable original-window sample with dated independent participation was verified.",
                   "scope": "historical_discussion"
+                },
+                "exposure_detail": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128062.json",
+                    "https://digital.nhs.uk/cyber-alerts/2026/cc-4907",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128050.json",
+                    "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128061.json",
+                    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128050",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128061",
+                    "https://www.cve.org/CVERecord?id=CVE-2026-128062"
+                  ],
+                  "notes": "CISA CNA documents exposed management API prerequisites, default credentials and application-specific configuration; no evidence of usual Internet placement. Separate later confirmed-exploitation event remains intact.",
+                  "notes_ar": "يوثق سجل CISA شروط واجهة الإدارة المكشوفة وبيانات الاعتماد الافتراضية والتهيئة الخاصة بالتطبيق؛ ولم يثبت موضع التعرض المعتاد للإنترنت. بقي حدث الاستغلال المؤكد اللاحق مستقلاً.",
+                  "reviewed_at": "2026-12-30T21:01:58.610Z"
                 }
               }
-            ]
+            ],
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128050.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128061.json",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/128xxx/CVE-2026-128062.json",
+                "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+                "https://www.cve.org/CVERecord?id=CVE-2026-128050",
+                "https://www.cve.org/CVERecord?id=CVE-2026-128061",
+                "https://www.cve.org/CVERecord?id=CVE-2026-128062"
+              ],
+              "notes": "CISA CNA documents exposed management API prerequisites, default credentials and application-specific configuration; no evidence of usual Internet placement. Separate later confirmed-exploitation event remains intact.",
+              "notes_ar": "يوثق سجل CISA شروط واجهة الإدارة المكشوفة وبيانات الاعتماد الافتراضية والتهيئة الخاصة بالتطبيق؛ ولم يثبت موضع التعرض المعتاد للإنترنت. بقي حدث الاستغلال المؤكد اللاحق مستقلاً.",
+              "reviewed_at": "2026-12-30T21:01:58.610Z"
+            }
           },
           "relevant_audience": "Organizations — administrators and security teams responsible for the affected systems",
           "affected_technologies": [
