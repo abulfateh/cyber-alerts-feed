@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T11:56:46.279Z",
+    "last_included_at": "2026-12-30T12:57:37.865Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -19,7 +19,7 @@
     "records": 2303,
     "vulnerability": 574,
     "news": 1729,
-    "updates": 2331
+    "updates": 2334
   },
   "items": [
     {
@@ -449,12 +449,14 @@
     {
       "id": "vuln-live-mailcow-sogo-unauthenticated-file-access-2026-12-28",
       "type": "vulnerability",
-      "title": "mailcow patches critical SOGo flaw with reported exploitation",
+      "title": "CVE-2026-160795 extends mailcow SOGo flaw to SOPE and SOGo",
       "product": "mailcow: dockerized / SOGo",
-      "cves": [],
+      "cves": [
+        "CVE-2026-160795"
+      ],
       "severity": "Critical (vendor-rated)",
       "first_reported_at": "2026-12-30T09:58:00.443Z",
-      "updated_at": "2026-12-30T09:58:00.443Z",
+      "updated_at": "2026-12-30T11:59:56.808Z",
       "display_identity": {
         "product": "mailcow: dockerized / SOGo",
         "company": {
@@ -594,57 +596,252 @@
               }
             ]
           }
+        },
+        {
+          "id": "evt-live-mailcow-sogo-cve-2026-160795-2026-12-29",
+          "type": "Vulnerability Alert",
+          "title": "CVE-2026-160795 extends mailcow SOGo flaw to SOPE and SOGo",
+          "product": "mailcow: dockerized / SOGo",
+          "severity": "Critical (mailcow vendor); High (CNA)",
+          "cves": [
+            "CVE-2026-160795"
+          ],
+          "reported_at": "2026-12-30T11:59:56.808Z",
+          "source_date": "2026-12-29",
+          "source_published_at": "2026-12-29T18:23:52.181Z",
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+            "https://mailcow.email/posts/2026/release-2026-12/",
+            "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+          ],
+          "summary": "The CVE record published on 29 December identifies the underlying SOPE and SOGo vulnerability through 5.12.14. The CNA rates unauthorized file disclosure High (CVSS 4.0 8.7; 3.1 7.5). mailcow separately rates its deployment impact Critical because mailboxes may be exposed, and reports real-world exploitation of its own SOGo deployments. mailcow 2026-12b, released 28 December, includes a fix; a corrected standalone release has not been verified. Separate exploitation of standalone SOPE or SOGo and a working public PoC are not established.",
+          "recommended_action": "Upgrade affected mailcow installations to 2026-12b or a later corrected supported release; verify the running image. If unable to update, follow mailcow's mitigation guidance and temporarily disable SOGo where feasible. For standalone SOPE/SOGo, consult upstream security guidance and restrict access pending a verified applicable fix. Investigate suspicious mailbox access and review authentication logs; patching does not remove prior compromise.",
+          "relevant_audience": "Mail administrators, SOPE/SOGo operators and incident responders",
+          "display_identity": {
+            "product": "mailcow: dockerized / SOGo",
+            "company": {
+              "name": "mailcow",
+              "domain": "mailcow.email"
+            }
+          },
+          "affected_technologies": [
+            "mailcow with SOGo enabled before 2026-12b",
+            "SOPE and SOGo through 5.12.14"
+          ],
+          "timeline": [
+            "28 Dec: mailcow 2026-12b released.",
+            "29 Dec: CNA published CVE-2026-160795, expanding verified component scope.",
+            "30 Dec: scope verified and staged for publication."
+          ],
+          "delayed_alert": false,
+          "website_severity": "Critical (mailcow); High (CNA)",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+              "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+              "https://mailcow.email/posts/2026/release-2026-12/",
+              "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+            ],
+            "checked_at": "2026-12-30T11:59:56.808Z",
+            "reason": "No victim or sector targeting established."
+          },
+          "assessment": {
+            "vendor": "mailcow / SOPE / SOGo",
+            "product": "mailcow: dockerized / SOGo",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+                "https://mailcow.email/posts/2026/release-2026-12/",
+                "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              ],
+              "reviewed_at": "2026-12-30T11:59:56.808Z",
+              "notes": "Vendor reports exploitation of SOGo in mailcow deployments; separate standalone SOPE/SOGo exploitation is not established.",
+              "notes_ar": "ذكر مطور mailcow ورود تقارير عن الاستغلال في تركيباته؛ ولم يثبت استغلال مستقل لـ SOPE أو SOGo."
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+                "https://mailcow.email/posts/2026/release-2026-12/",
+                "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              ],
+              "reviewed_at": "2026-12-30T11:59:56.808Z",
+              "notes": "SOGo is enabled by default in mailcow; standalone deployment differences unknown.",
+              "notes_ar": "SOGo مفعّل افتراضياً في mailcow؛ أما الإعداد في التركيبات المستقلة فغير محسوم."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+                "https://mailcow.email/posts/2026/release-2026-12/",
+                "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              ],
+              "reviewed_at": "2026-12-30T11:59:56.808Z",
+              "notes": "Mailcow SOGo webmail may receive public HTTP inputs; standalone exposure depends on deployment.",
+              "notes_ar": "قد تصل مدخلات الويب العامة إلى SOGo في mailcow؛ ويعتمد تعرض التركيبات المستقلة على طريقة النشر."
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+                "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+                "https://mailcow.email/posts/2026/release-2026-12/",
+                "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              ],
+              "reviewed_at": "2026-12-30T11:59:56.808Z",
+              "notes": "Verified public working PoC not established.",
+              "notes_ar": "لم يثبت توفر إثبات مفهوم علني يعمل."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-160795",
+                "product": "mailcow SOGo webmail",
+                "vendor": "mailcow",
+                "source": "https://mailcow.email/posts/2026/release-2026-12/",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "default",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "affected_versions": "Before 2026-12b with SOGo enabled",
+                "fixed_versions": [
+                  "2026-12b"
+                ]
+              },
+              {
+                "cve": "CVE-2026-160795",
+                "product": "SOPE",
+                "vendor": "SOPE",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "affected_versions": "Through 5.12.14",
+                "fixed_versions": []
+              },
+              {
+                "cve": "CVE-2026-160795",
+                "product": "SOGo",
+                "vendor": "SOGo",
+                "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "unknown",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "affected_versions": "Through 5.12.14",
+                "fixed_versions": []
+              }
+            ]
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* mailcow: dockerized / SOGo\n*Severity:* Critical (mailcow vendor); High (CNA)\n*CVSS:* 8.7 (4.0); 7.5 (3.1)\n*CVE:* CVE-2026-160795\n*Affected versions:* mailcow before 2026-12b; SOPE/SOGo through 5.12.14\n\n📅 *Timeline*\n28 Dec: mailcow 2026-12b released.\n29 Dec: CNA published CVE-2026-160795, expanding verified component scope.\n30 Dec: scope verified and staged for publication.\n\n🎯 *Relevant audience:* Mail administrators, SOPE/SOGo operators and incident responders\n\n📝 *Summary*\nThe CVE record published on 29 December identifies the underlying SOPE and SOGo vulnerability through 5.12.14. The CNA rates unauthorized file disclosure High (CVSS 4.0 8.7; 3.1 7.5). mailcow separately rates its deployment impact Critical because mailboxes may be exposed, and reports real-world exploitation of its own SOGo deployments. mailcow 2026-12b, released 28 December, includes a fix; a corrected standalone release has not been verified. Separate exploitation of standalone SOPE or SOGo and a working public PoC are not established.\n\n✅ *Required action*\nUpgrade affected mailcow installations to 2026-12b or a later corrected supported release; verify the running image. If unable to update, follow mailcow's mitigation guidance and temporarily disable SOGo where feasible. For standalone SOPE/SOGo, consult upstream security guidance and restrict access pending a verified applicable fix. Investigate suspicious mailbox access and review authentication logs; patching does not remove prior compromise.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-160795\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json\nhttps://mailcow.email/posts/2026/release-2026-12/\nhttps://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b",
+            "website": "Title: CVE-2026-160795 extends mailcow SOGo flaw to SOPE and SOGo\nSeverity Level: Critical (mailcow); High (CNA)\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-160795\nCVSS: 8.7 (4.0); 7.5 (3.1)\n\nOverview: The CVE record published on 29 December identifies the underlying SOPE and SOGo vulnerability through 5.12.14. The CNA rates unauthorized file disclosure High (CVSS 4.0 8.7; 3.1 7.5). mailcow separately rates its deployment impact Critical because mailboxes may be exposed, and reports real-world exploitation of its own SOGo deployments. mailcow 2026-12b, released 28 December, includes a fix; a corrected standalone release has not been verified. Separate exploitation of standalone SOPE or SOGo and a working public PoC are not established.\n\nAffected Technologies: mailcow with SOGo enabled before 2026-12b; SOPE and SOGo through 5.12.14\n\nTimeline:\n28 Dec: mailcow 2026-12b released.\n29 Dec: CNA published CVE-2026-160795, expanding verified component scope.\n30 Dec: scope verified and staged for publication.\n\nMitigation and Immediate Actions:\nUpgrade affected mailcow installations to 2026-12b or a later corrected supported release; verify the running image. If unable to update, follow mailcow's mitigation guidance and temporarily disable SOGo where feasible. For standalone SOPE/SOGo, consult upstream security guidance and restrict access pending a verified applicable fix. Investigate suspicious mailbox access and review authentication logs; patching does not remove prior compromise.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-160795\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json\nhttps://mailcow.email/posts/2026/release-2026-12/\nhttps://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+          },
+          "translations": {
+            "ar": {
+              "title": "CVE-2026-160795 توسّع نطاق ثغرة mailcow إلى SOPE وSOGo",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "mailcow: dockerized / SOGo",
+              "severity": "حرجة (mailcow)؛ عالية (CNA)",
+              "summary": "حدد سجل الثغرة المنشور في 29 ديسمبر الثغرة الأساسية في SOPE وSOGo حتى الإصدار 5.12.14. وصنفت الجهة المخولة بالكشف عن الملفات دون مصادقة على أنها عالية الخطورة (CVSS 4.0 8.7؛ 3.1 7.5). وصنف مطور mailcow أثرها في تركيباته على أنه حرج لاحتمال كشف صناديق البريد، وذكر ورود تقارير عن استغلال فعلي في تركيبات SOGo التابعة له. يتضمن الإصدار mailcow 2026-12b الصادر في 28 ديسمبر تصحيحاً؛ ولم يثبت توفر إصدار مستقل مصحح. ولم يثبت استغلال مستقل لـ SOPE أو SOGo أو توفر إثبات مفهوم علني يعمل.",
+              "recommended_action": "حدّث تركيبات mailcow المتأثرة إلى 2026-12b أو إصدار مدعوم مصحح أحدث، وتحقق من الصورة المشغلة. إذا تعذر التحديث، اتبع إرشادات التخفيف لدى mailcow وعطّل SOGo مؤقتاً حيثما أمكن. للتركيبات المستقلة من SOPE وSOGo، راجع إرشادات الأمان الرسمية وقيّد الوصول لحين التحقق من التصحيح المناسب. تحقق من أي وصول مشبوه لصناديق البريد وراجع سجلات المصادقة؛ فالتحديث لا يعالج الاختراق السابق.",
+              "relevant_audience": "مسؤولو البريد ومشغلو SOPE وSOGo وفرق الاستجابة للحوادث",
+              "affected_technologies": [
+                "mailcow مع تفعيل SOGo قبل 2026-12b",
+                "SOPE وSOGo حتى 5.12.14"
+              ],
+              "timeline": [
+                "28 ديسمبر: إصدار mailcow 2026-12b.",
+                "29 ديسمبر: نشر CVE-2026-160795 وتوسيع نطاق المكونات المتحقق منها.",
+                "30 ديسمبر: التحقق من النطاق وتجهيزه للنشر."
+              ],
+              "evidence": {
+                "exploitability_evidence": "ذكر مطور mailcow ورود تقارير عن الاستغلال في تركيباته؛ ولم يثبت استغلال مستقل لـ SOPE أو SOGo.",
+                "configuration_required_evidence": "SOGo مفعّل افتراضياً في mailcow؛ أما الإعداد في التركيبات المستقلة فغير محسوم.",
+                "typical_exposure_evidence": "قد تصل مدخلات الويب العامة إلى SOGo في mailcow؛ ويعتمد تعرض التركيبات المستقلة على طريقة النشر.",
+                "public_exploit_evidence": "لم يثبت توفر إثبات مفهوم علني يعمل."
+              },
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* mailcow: dockerized / SOGo\n*الخطورة:* حرجة (mailcow)؛ عالية (CNA)\n*CVSS:* 8.7 (4.0); 7.5 (3.1)\n*CVE:* CVE-2026-160795\n*الإصدارات المتأثرة:* mailcow قبل 2026-12b؛ SOPE وSOGo حتى 5.12.14\n\n📅 *التسلسل الزمني*\n28 ديسمبر: إصدار mailcow 2026-12b.\n29 ديسمبر: نشر CVE-2026-160795 وتوسيع نطاق المكونات المتحقق منها.\n30 ديسمبر: التحقق من النطاق وتجهيزه للنشر.\n\n🎯 *الفئة المعنية:* مسؤولو البريد ومشغلو SOPE وSOGo وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nحدد سجل الثغرة المنشور في 29 ديسمبر الثغرة الأساسية في SOPE وSOGo حتى الإصدار 5.12.14. وصنفت الجهة المخولة بالكشف عن الملفات دون مصادقة على أنها عالية الخطورة (CVSS 4.0 8.7؛ 3.1 7.5). وصنف مطور mailcow أثرها في تركيباته على أنه حرج لاحتمال كشف صناديق البريد، وذكر ورود تقارير عن استغلال فعلي في تركيبات SOGo التابعة له. يتضمن الإصدار mailcow 2026-12b الصادر في 28 ديسمبر تصحيحاً؛ ولم يثبت توفر إصدار مستقل مصحح. ولم يثبت استغلال مستقل لـ SOPE أو SOGo أو توفر إثبات مفهوم علني يعمل.\n\n✅ *الإجراء المطلوب*\nحدّث تركيبات mailcow المتأثرة إلى 2026-12b أو إصدار مدعوم مصحح أحدث، وتحقق من الصورة المشغلة. إذا تعذر التحديث، اتبع إرشادات التخفيف لدى mailcow وعطّل SOGo مؤقتاً حيثما أمكن. للتركيبات المستقلة من SOPE وSOGo، راجع إرشادات الأمان الرسمية وقيّد الوصول لحين التحقق من التصحيح المناسب. تحقق من أي وصول مشبوه لصناديق البريد وراجع سجلات المصادقة؛ فالتحديث لا يعالج الاختراق السابق.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-160795\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json\nhttps://mailcow.email/posts/2026/release-2026-12/\nhttps://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b",
+                "website": "العنوان: CVE-2026-160795 توسّع نطاق ثغرة mailcow إلى SOPE وSOGo\nمستوى الخطورة: حرجة (mailcow)؛ عالية (CNA)\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-160795\nCVSS: 8.7 (4.0); 7.5 (3.1)\n\nنظرة عامة: حدد سجل الثغرة المنشور في 29 ديسمبر الثغرة الأساسية في SOPE وSOGo حتى الإصدار 5.12.14. وصنفت الجهة المخولة بالكشف عن الملفات دون مصادقة على أنها عالية الخطورة (CVSS 4.0 8.7؛ 3.1 7.5). وصنف مطور mailcow أثرها في تركيباته على أنه حرج لاحتمال كشف صناديق البريد، وذكر ورود تقارير عن استغلال فعلي في تركيبات SOGo التابعة له. يتضمن الإصدار mailcow 2026-12b الصادر في 28 ديسمبر تصحيحاً؛ ولم يثبت توفر إصدار مستقل مصحح. ولم يثبت استغلال مستقل لـ SOPE أو SOGo أو توفر إثبات مفهوم علني يعمل.\n\nالتقنيات المتأثرة: mailcow مع تفعيل SOGo قبل 2026-12b؛ SOPE وSOGo حتى 5.12.14\n\nالتسلسل الزمني:\n28 ديسمبر: إصدار mailcow 2026-12b.\n29 ديسمبر: نشر CVE-2026-160795 وتوسيع نطاق المكونات المتحقق منها.\n30 ديسمبر: التحقق من النطاق وتجهيزه للنشر.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث تركيبات mailcow المتأثرة إلى 2026-12b أو إصدار مدعوم مصحح أحدث، وتحقق من الصورة المشغلة. إذا تعذر التحديث، اتبع إرشادات التخفيف لدى mailcow وعطّل SOGo مؤقتاً حيثما أمكن. للتركيبات المستقلة من SOPE وSOGo، راجع إرشادات الأمان الرسمية وقيّد الوصول لحين التحقق من التصحيح المناسب. تحقق من أي وصول مشبوه لصناديق البريد وراجع سجلات المصادقة؛ فالتحديث لا يعالج الاختراق السابق.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-160795\nhttps://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json\nhttps://mailcow.email/posts/2026/release-2026-12/\nhttps://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              }
+            }
+          }
         }
       ],
       "assessment": {
-        "vendor": "mailcow",
+        "vendor": "mailcow / SOPE / SOGo",
         "product": "mailcow: dockerized / SOGo",
-        "typical_exposure": "usually_internet_facing",
-        "exposure_detail": "potentially_internet_facing",
-        "configuration_required": "default",
-        "exploitability_status": "confirmed_in_the_wild",
+        "typical_exposure": "unknown",
+        "exposure_detail": "unknown",
+        "configuration_required": "unknown",
+        "exploitability_status": "unknown",
         "public_exploit_status": "unknown",
         "social_trend": "unknown",
         "social_trend_checked_at": null,
         "exploitability_evidence": {
           "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
             "https://mailcow.email/posts/2026/release-2026-12/",
             "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
           ],
-          "reviewed_at": "2026-12-30T09:58:00.443Z",
-          "notes": "The maintainers report real-world exploitation; the underlying observations, victim count and scale were not disclosed.",
-          "notes_ar": "ذكر المطورون ورود تقارير عن استغلال فعلي، دون نشر المشاهدات الأساسية أو عدد الضحايا أو النطاق."
+          "reviewed_at": "2026-12-30T11:59:56.808Z",
+          "notes": "Vendor reports exploitation of SOGo in mailcow deployments; separate standalone SOPE/SOGo exploitation is not established.",
+          "notes_ar": "ذكر مطور mailcow ورود تقارير عن الاستغلال في تركيباته؛ ولم يثبت استغلال مستقل لـ SOPE أو SOGo."
         },
         "configuration_required_evidence": {
           "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
             "https://mailcow.email/posts/2026/release-2026-12/",
             "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
           ],
-          "reviewed_at": "2026-12-30T09:58:00.443Z",
-          "notes": "The vendor states SOGo is enabled by default and all installations with it enabled are affected.",
-          "notes_ar": "أكد المطور أن SOGo مفعّل افتراضياً وأن جميع التركيبات المفعّل فيها تتأثر."
+          "reviewed_at": "2026-12-30T11:59:56.808Z",
+          "notes": "SOGo is enabled by default in mailcow; standalone deployment differences unknown.",
+          "notes_ar": "SOGo مفعّل افتراضياً في mailcow؛ أما الإعداد في التركيبات المستقلة فغير محسوم."
         },
         "typical_exposure_evidence": {
           "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
             "https://mailcow.email/posts/2026/release-2026-12/",
             "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
           ],
-          "reviewed_at": "2026-12-30T09:58:00.443Z",
-          "notes": "The affected component is a webmail service reached over HTTPS in mailcow deployments; actual Internet exposure varies by deployment.",
-          "notes_ar": "المكوّن المتأثر خدمة بريد ويب يمكن الوصول إليها عبر HTTPS في تركيبات mailcow؛ ويختلف التعرض الفعلي للإنترنت حسب النشر."
+          "reviewed_at": "2026-12-30T11:59:56.808Z",
+          "notes": "Mailcow SOGo webmail may receive public HTTP inputs; standalone exposure depends on deployment.",
+          "notes_ar": "قد تصل مدخلات الويب العامة إلى SOGo في mailcow؛ ويعتمد تعرض التركيبات المستقلة على طريقة النشر."
         },
         "public_exploit_evidence": {
           "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-160795",
+            "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
             "https://mailcow.email/posts/2026/release-2026-12/",
             "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
           ],
-          "reviewed_at": "2026-12-30T09:58:00.443Z",
-          "notes": "Vendor published a fix, not verified evidence of a working public proof of concept.",
-          "notes_ar": "نشر المطور إصلاحاً، دون دليل متحقق على إثبات مفهوم علني يعمل."
+          "reviewed_at": "2026-12-30T11:59:56.808Z",
+          "notes": "Verified public working PoC not established.",
+          "notes_ar": "لم يثبت توفر إثبات مفهوم علني يعمل."
         },
         "affected_components": [
           {
-            "cve": null,
+            "cve": "CVE-2026-160795",
             "product": "mailcow SOGo webmail",
             "vendor": "mailcow",
             "source": "https://mailcow.email/posts/2026/release-2026-12/",
@@ -654,17 +851,45 @@
             "exploitability_status": "confirmed_in_the_wild",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
-            "affected_versions": "Installations with SOGo enabled before 2026-12b",
+            "affected_versions": "Before 2026-12b with SOGo enabled",
             "fixed_versions": [
               "2026-12b"
             ]
+          },
+          {
+            "cve": "CVE-2026-160795",
+            "product": "SOPE",
+            "vendor": "SOPE",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "affected_versions": "Through 5.12.14",
+            "fixed_versions": []
+          },
+          {
+            "cve": "CVE-2026-160795",
+            "product": "SOGo",
+            "vendor": "SOGo",
+            "source": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160795.json",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "unknown",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "affected_versions": "Through 5.12.14",
+            "fixed_versions": []
           }
         ]
       },
-      "typical_exposure": "usually_internet_facing",
-      "exposure_detail": "potentially_internet_facing",
-      "configuration_required": "default",
-      "exploitability_status": "confirmed_in_the_wild",
+      "typical_exposure": "unknown",
+      "exposure_detail": "unknown",
+      "configuration_required": "unknown",
+      "exploitability_status": "unknown",
       "public_exploit_status": "unknown",
       "social_trend": "unknown"
     },
@@ -11190,12 +11415,12 @@
     {
       "id": "news-live-bank-of-valletta-digital-banking-2026-12-28",
       "type": "news",
-      "title": "Bank of Valletta suspends digital banking and confirms customer information impact",
+      "title": "Bank of Valletta resumes selected payments amid cyber incident recovery",
       "product": "BOV Internet Banking and BOV Mobile Banking",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-28T18:59:06.072Z",
-      "updated_at": "2026-12-28T18:59:06.072Z",
+      "updated_at": "2026-12-30T12:57:37.865Z",
       "display_identity": {
         "product": "BOV Internet Banking and BOV Mobile Banking",
         "affected_organizations": [
@@ -11272,6 +11497,84 @@
           "impacted_sectors": [
             "Financial Sector"
           ]
+        },
+        {
+          "id": "evt-live-bank-of-valletta-partial-payment-recovery-2026-12-30",
+          "type": "Cyber News – Incident Update",
+          "title": "Bank of Valletta resumes selected payments amid cyber incident recovery",
+          "product": "BOV Internet Banking and BOV Mobile Banking",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T12:57:37.865Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://www.centralbankmalta.org/en/news/94/2026/11444",
+            "https://www.streetinsider.com/Reuters/Malta%27s%2Bbiggest%2Bbank%2Bpartially%2Bresumes%2Bservices%2Bafter%2Bsuspected%2Bcyber%2Battack/27524717.html",
+            "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf#page=1"
+          ],
+          "summary": "Reuters reported on 30 December that Bank of Valletta said it had processed selected payments including salaries, private-company payrolls and student grants after its precautionary suspension of digital banking. Full digital banking restoration is not confirmed. The Central Bank of Malta separately confirmed on 29 December that it was assisting domestic banks with critical payments and cash access amid cybersecurity-related restrictions. The earlier signed BOV announcement confirmed confidentiality impact to some customer information; it reported no evidence of associated unauthorized transactions or balance changes at that time. The precise data scope, attacker and AI involvement remain unestablished.",
+          "recommended_action": "Follow official customer updates and available alternative channels for urgent payments. Remain vigilant against fraud; do not share credentials or one-time passwords. Financial institutions should validate safe service recovery and critical-payment continuity.",
+          "relevant_audience": "Bank of Valletta customers and financial-sector resilience teams",
+          "display_identity": {
+            "product": "BOV Internet Banking and BOV Mobile Banking",
+            "affected_organizations": [
+              {
+                "name": "Bank of Valletta",
+                "domain": "bov.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "BOV Internet Banking and BOV Mobile Banking; selected payment processing"
+          ],
+          "timeline": [
+            "27–28 Dec: BOV detected suspicious activity and suspended digital banking; disclosed customer-information impact.",
+            "29 Dec: Central Bank of Malta confirmed critical-payment support.",
+            "30 Dec: bank reported selected payments processed, as reported by Reuters."
+          ],
+          "delayed_alert": false,
+          "website_severity": "Pending assessment",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.centralbankmalta.org/en/news/94/2026/11444",
+              "https://www.streetinsider.com/Reuters/Malta%27s%2Bbiggest%2Bbank%2Bpartially%2Bresumes%2Bservices%2Bafter%2Bsuspected%2Bcyber%2Battack/27524717.html",
+              "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf#page=1"
+            ],
+            "checked_at": "2026-12-30T12:57:37.865Z",
+            "reason": "No attribution or deliberate sector targeting established for this specific incident."
+          },
+          "impacted_sectors": [
+            "Financial Sector"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Incident Update\n\n*Product:* BOV Internet Banking and BOV Mobile Banking\n*Severity:* Not rated\n\n📅 *Timeline*\n27–28 Dec: BOV detected suspicious activity and suspended digital banking; disclosed customer-information impact.\n29 Dec: Central Bank of Malta confirmed critical-payment support.\n30 Dec: bank reported selected payments processed, as reported by Reuters.\n\n🎯 *Relevant audience:* Bank of Valletta customers and financial-sector resilience teams\n\n📝 *Summary*\nReuters reported on 30 December that Bank of Valletta said it had processed selected payments including salaries, private-company payrolls and student grants after its precautionary suspension of digital banking. Full digital banking restoration is not confirmed. The Central Bank of Malta separately confirmed on 29 December that it was assisting domestic banks with critical payments and cash access amid cybersecurity-related restrictions. The earlier signed BOV announcement confirmed confidentiality impact to some customer information; it reported no evidence of associated unauthorized transactions or balance changes at that time. The precise data scope, attacker and AI involvement remain unestablished.\n\n✅ *Required action*\nFollow official customer updates and available alternative channels for urgent payments. Remain vigilant against fraud; do not share credentials or one-time passwords. Financial institutions should validate safe service recovery and critical-payment continuity.\n\n🔗 *Sources*\nhttps://www.centralbankmalta.org/en/news/94/2026/11444\nhttps://www.streetinsider.com/Reuters/Malta%27s%2Bbiggest%2Bbank%2Bpartially%2Bresumes%2Bservices%2Bafter%2Bsuspected%2Bcyber%2Battack/27524717.html\nhttps://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf#page=1",
+            "website": "Title: Bank of Valletta resumes selected payments amid cyber incident recovery\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Incident Update\nTLP: CLEAR\n\nOverview: Reuters reported on 30 December that Bank of Valletta said it had processed selected payments including salaries, private-company payrolls and student grants after its precautionary suspension of digital banking. Full digital banking restoration is not confirmed. The Central Bank of Malta separately confirmed on 29 December that it was assisting domestic banks with critical payments and cash access amid cybersecurity-related restrictions. The earlier signed BOV announcement confirmed confidentiality impact to some customer information; it reported no evidence of associated unauthorized transactions or balance changes at that time. The precise data scope, attacker and AI involvement remain unestablished.\n\nAffected Technologies: BOV Internet Banking and BOV Mobile Banking; selected payment processing\n\nTimeline:\n27–28 Dec: BOV detected suspicious activity and suspended digital banking; disclosed customer-information impact.\n29 Dec: Central Bank of Malta confirmed critical-payment support.\n30 Dec: bank reported selected payments processed, as reported by Reuters.\n\nMitigation and Immediate Actions:\nFollow official customer updates and available alternative channels for urgent payments. Remain vigilant against fraud; do not share credentials or one-time passwords. Financial institutions should validate safe service recovery and critical-payment continuity.\n\nReferences:\nhttps://www.centralbankmalta.org/en/news/94/2026/11444\nhttps://www.streetinsider.com/Reuters/Malta%27s%2Bbiggest%2Bbank%2Bpartially%2Bresumes%2Bservices%2Bafter%2Bsuspected%2Bcyber%2Battack/27524717.html\nhttps://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf#page=1"
+          },
+          "translations": {
+            "ar": {
+              "title": "Bank of Valletta يستأنف معالجة مدفوعات محددة خلال التعافي من الحادث السيبراني",
+              "type": "خبر سيبراني – تحديث حادثة",
+              "product": "BOV Internet Banking and BOV Mobile Banking",
+              "severity": "غير مصنفة",
+              "summary": "أفادت رويترز في 30 ديسمبر بأن Bank of Valletta أعلن معالجة مدفوعات محددة تشمل الرواتب ورواتب الشركات الخاصة والمنح الطلابية بعد الإيقاف الاحترازي للخدمات المصرفية الرقمية. ولم يتأكد استرجاع جميع الخدمات الرقمية. وأكد البنك المركزي في مالطا في 29 ديسمبر أنه يقدم الدعم للبنوك المحلية في المدفوعات الحيوية وتوفير النقد في ظل القيود المرتبطة بالتهديدات السيبرانية. وأكد إفصاح BOV السابق تأثر سرية بعض بيانات العملاء، دون وجود دليل حينها على معاملات غير مصرح بها مرتبطة بالحادث أو تغييرات في الأرصدة. ولم يتحدد نطاق البيانات بدقة أو هوية المهاجم أو ارتباط الحادث بالذكاء الاصطناعي.",
+              "recommended_action": "تابع تحديثات العملاء الرسمية واستفد من القنوات البديلة المتاحة للمدفوعات العاجلة. توخّ الحذر من الاحتيال ولا تفصح عن بيانات الدخول أو رموز التحقق. على المؤسسات المالية التحقق من سلامة استرجاع الخدمات واستمرارية المدفوعات الحيوية.",
+              "relevant_audience": "عملاء Bank of Valletta وفرق المرونة التشغيلية في القطاع المالي",
+              "affected_technologies": [
+                "الخدمات المصرفية عبر الإنترنت والموبايل لدى BOV؛ معالجة مدفوعات محددة"
+              ],
+              "timeline": [
+                "27–28 ديسمبر: رصد نشاط مشبوه وإيقاف الخدمات وإفصاح عن تأثر بيانات العملاء.",
+                "29 ديسمبر: تأكيد البنك المركزي دعم المدفوعات الحيوية.",
+                "30 ديسمبر: إعلان البنك معالجة مدفوعات محددة وفق رويترز."
+              ],
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – تحديث حادثة\n\n*المنتج:* BOV Internet Banking and BOV Mobile Banking\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n27–28 ديسمبر: رصد نشاط مشبوه وإيقاف الخدمات وإفصاح عن تأثر بيانات العملاء.\n29 ديسمبر: تأكيد البنك المركزي دعم المدفوعات الحيوية.\n30 ديسمبر: إعلان البنك معالجة مدفوعات محددة وفق رويترز.\n\n🎯 *الفئة المعنية:* عملاء Bank of Valletta وفرق المرونة التشغيلية في القطاع المالي\n\n📝 *الملخص*\nأفادت رويترز في 30 ديسمبر بأن Bank of Valletta أعلن معالجة مدفوعات محددة تشمل الرواتب ورواتب الشركات الخاصة والمنح الطلابية بعد الإيقاف الاحترازي للخدمات المصرفية الرقمية. ولم يتأكد استرجاع جميع الخدمات الرقمية. وأكد البنك المركزي في مالطا في 29 ديسمبر أنه يقدم الدعم للبنوك المحلية في المدفوعات الحيوية وتوفير النقد في ظل القيود المرتبطة بالتهديدات السيبرانية. وأكد إفصاح BOV السابق تأثر سرية بعض بيانات العملاء، دون وجود دليل حينها على معاملات غير مصرح بها مرتبطة بالحادث أو تغييرات في الأرصدة. ولم يتحدد نطاق البيانات بدقة أو هوية المهاجم أو ارتباط الحادث بالذكاء الاصطناعي.\n\n✅ *الإجراء المطلوب*\nتابع تحديثات العملاء الرسمية واستفد من القنوات البديلة المتاحة للمدفوعات العاجلة. توخّ الحذر من الاحتيال ولا تفصح عن بيانات الدخول أو رموز التحقق. على المؤسسات المالية التحقق من سلامة استرجاع الخدمات واستمرارية المدفوعات الحيوية.\n\n🔗 *المصادر*\nhttps://www.centralbankmalta.org/en/news/94/2026/11444\nhttps://www.streetinsider.com/Reuters/Malta%27s%2Bbiggest%2Bbank%2Bpartially%2Bresumes%2Bservices%2Bafter%2Bsuspected%2Bcyber%2Battack/27524717.html\nhttps://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf#page=1",
+                "website": "العنوان: Bank of Valletta يستأنف معالجة مدفوعات محددة خلال التعافي من الحادث السيبراني\nمستوى الخطورة: غير مصنفة\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – تحديث حادثة\nTLP: CLEAR\n\nنظرة عامة: أفادت رويترز في 30 ديسمبر بأن Bank of Valletta أعلن معالجة مدفوعات محددة تشمل الرواتب ورواتب الشركات الخاصة والمنح الطلابية بعد الإيقاف الاحترازي للخدمات المصرفية الرقمية. ولم يتأكد استرجاع جميع الخدمات الرقمية. وأكد البنك المركزي في مالطا في 29 ديسمبر أنه يقدم الدعم للبنوك المحلية في المدفوعات الحيوية وتوفير النقد في ظل القيود المرتبطة بالتهديدات السيبرانية. وأكد إفصاح BOV السابق تأثر سرية بعض بيانات العملاء، دون وجود دليل حينها على معاملات غير مصرح بها مرتبطة بالحادث أو تغييرات في الأرصدة. ولم يتحدد نطاق البيانات بدقة أو هوية المهاجم أو ارتباط الحادث بالذكاء الاصطناعي.\n\nالتقنيات المتأثرة: الخدمات المصرفية عبر الإنترنت والموبايل لدى BOV؛ معالجة مدفوعات محددة\n\nالتسلسل الزمني:\n27–28 ديسمبر: رصد نشاط مشبوه وإيقاف الخدمات وإفصاح عن تأثر بيانات العملاء.\n29 ديسمبر: تأكيد البنك المركزي دعم المدفوعات الحيوية.\n30 ديسمبر: إعلان البنك معالجة مدفوعات محددة وفق رويترز.\n\nإجراءات التخفيف والإجراءات الفورية:\nتابع تحديثات العملاء الرسمية واستفد من القنوات البديلة المتاحة للمدفوعات العاجلة. توخّ الحذر من الاحتيال ولا تفصح عن بيانات الدخول أو رموز التحقق. على المؤسسات المالية التحقق من سلامة استرجاع الخدمات واستمرارية المدفوعات الحيوية.\n\nالمراجع:\nhttps://www.centralbankmalta.org/en/news/94/2026/11444\nhttps://www.streetinsider.com/Reuters/Malta%27s%2Bbiggest%2Bbank%2Bpartially%2Bresumes%2Bservices%2Bafter%2Bsuspected%2Bcyber%2Battack/27524717.html\nhttps://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf#page=1"
+              }
+            }
+          }
         }
       ]
     },
@@ -128381,7 +128684,7 @@
     {
       "id": "cve-2026-156569",
       "type": "vulnerability",
-      "title": "Critical Webmin authentication bypass in full PAM conversation mode (CVE-2026-156569)",
+      "title": "Webmin 2.690 fixes critical PAM authentication bypass CVE-2026-156569",
       "product": "Webmin",
       "vendor": "Webmin",
       "cves": [
@@ -128389,7 +128692,7 @@
       ],
       "severity": "Critical",
       "first_reported_at": "2026-12-23T12:58:05.040Z",
-      "updated_at": "2026-12-23T12:58:05.040Z",
+      "updated_at": "2026-12-30T12:00:50.114Z",
       "display_identity": {
         "product": "Webmin",
         "company": {
@@ -128401,41 +128704,69 @@
       "assessment": {
         "vendor": "Webmin",
         "product": "Webmin",
-        "exploitability_status": "unknown",
-        "exploitability_evidence": "CNA and Webmin describe remote authentication bypass conditional on full PAM conversations. CISA ADP SSVC exploitation none as of 21 December; no evidence of actual exploitation or verified current fixed release.",
-        "configuration_required": "non_default_required",
-        "configuration_required_evidence": {
-          "sources": [
-            "https://www.cve.org/CVERecord?id=CVE-2026-156569",
-            "https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection",
-            "https://www.cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
-            "https://webmin.com/security/",
-            "https://webmin.com/changelog/"
-          ],
-          "reviewed_at": "2026-12-30T12:01:46.510Z",
-          "notes": "CNA specifies full PAM conversation mode and Webmin describes this optional non-default setting. Preserve original Dec23 unknown fixed release; newer fix is separately staged.",
-          "notes_ar": "يحدد سجل الثغرة وضع محادثة PAM الكاملة ويصفه Webmin كخيار غير افتراضي؛ لا ننقل الإصدار المصحح اللاحق إلى السجل التاريخي."
-        },
         "typical_exposure": "unknown",
         "exposure_detail": "unknown",
-        "typical_exposure_evidence": "CNA and Webmin describe remote authentication bypass conditional on full PAM conversations. CISA ADP SSVC exploitation none as of 21 December; no evidence of actual exploitation or verified current fixed release.",
+        "configuration_required": "non_default_required",
+        "exploitability_status": "unknown",
         "public_exploit_status": "unknown",
-        "public_exploit_evidence": "No verified working public PoC in reviewed sources.",
         "social_trend": "unknown",
-        "social_trend_evidence": "No comparative independent discussion baseline verified.",
         "social_trend_checked_at": null,
+        "configuration_required_evidence": {
+          "sources": [
+            "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+            "https://webmin.com/security/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+          ],
+          "reviewed_at": "2026-12-30T12:00:50.114Z",
+          "notes": "The vendor release specifically describes both full PAM conversation mode and PAM-only users enabled; the setting is not default.",
+          "notes_ar": "يوضح الإصدار الرسمي أن وضع محادثات PAM الكاملة والمستخدمين المعتمدين على PAM فقط يجب أن يكونا مفعّلين؛ الإعداد ليس افتراضياً."
+        },
+        "exploitability_evidence": {
+          "sources": [
+            "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+            "https://webmin.com/security/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+          ],
+          "reviewed_at": "2026-12-30T12:00:50.114Z",
+          "notes": "Authentication bypass condition confirmed; real-world exploitation not established.",
+          "notes_ar": "تأكد شرط تجاوز المصادقة؛ ولم يثبت الاستغلال الفعلي."
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+            "https://webmin.com/security/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+          ],
+          "reviewed_at": "2026-12-30T12:00:50.114Z",
+          "notes": "Web administration service deployment exposure varies; no typical public exposure established.",
+          "notes_ar": "يختلف تعرض خدمة الإدارة عبر الويب حسب النشر؛ ولم يثبت التعرض المعتاد للإنترنت."
+        },
+        "public_exploit_evidence": {
+          "sources": [
+            "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+            "https://webmin.com/security/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+          ],
+          "reviewed_at": "2026-12-30T12:00:50.114Z",
+          "notes": "Working public PoC not verified.",
+          "notes_ar": "لم يثبت توفر إثبات مفهوم علني يعمل."
+        },
         "affected_components": [
           {
             "cve": "CVE-2026-156569",
             "product": "Webmin",
             "vendor": "Webmin",
-            "source": "https://www.cve.org/CVERecord?id=CVE-2026-156569",
+            "source": "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
             "typical_exposure": "unknown",
             "exposure_detail": "unknown",
             "configuration_required": "non_default_required",
             "exploitability_status": "unknown",
             "public_exploit_status": "unknown",
-            "social_trend": "unknown"
+            "social_trend": "unknown",
+            "affected_versions": "Through 2.680",
+            "fixed_versions": [
+              "2.690"
+            ]
           }
         ]
       },
@@ -128558,8 +128889,164 @@
             }
           },
           "delayed_alert": true
+        },
+        {
+          "id": "evt-live-cve-2026-156569-webmin-2690-fixed-2026-12-25",
+          "type": "Remediation Update",
+          "title": "Webmin 2.690 fixes critical PAM authentication bypass CVE-2026-156569",
+          "product": "Webmin",
+          "severity": "Critical",
+          "reported_at": "2026-12-30T12:00:50.114Z",
+          "source_date": "2026-12-25",
+          "cves": [
+            "CVE-2026-156569"
+          ],
+          "sources": [
+            "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+            "https://webmin.com/security/",
+            "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+          ],
+          "summary": "Webmin's 25 December release notes confirm that version 2.690 fixes the authentication bypass when full PAM conversation mode and PAM-only users are enabled (non-default settings). The CNA identifies affected versions through 2.680; the previously archived alert had no verified corrected stable release. No confirmed real-world exploitation or working public proof of concept has been established. The fix was verified late on 30 December while re-checking the open issue; operators should still upgrade.",
+          "recommended_action": "Upgrade affected Webmin deployments to version 2.690 or a later supported corrected release and confirm the running version. Restrict management access to trusted networks and review authentication and privileged-session logs where exposure is suspected.",
+          "relevant_audience": "Webmin administrators and system security teams",
+          "display_identity": {
+            "product": "Webmin",
+            "company": {
+              "name": "Webmin",
+              "domain": "webmin.com"
+            }
+          },
+          "affected_technologies": [
+            "Webmin through 2.680; fixed in 2.690"
+          ],
+          "timeline": [
+            "21 Dec: CVE record published.",
+            "25 Dec: Webmin 2.690 released with fix.",
+            "30 Dec: corrected version verified during the open-vulnerability review."
+          ],
+          "delayed_alert": true,
+          "website_severity": "Critical",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+              "https://webmin.com/security/",
+              "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+            ],
+            "checked_at": "2026-12-30T12:00:50.114Z",
+            "reason": "No real attacks or victims established."
+          },
+          "assessment": {
+            "vendor": "Webmin",
+            "product": "Webmin",
+            "typical_exposure": "unknown",
+            "exposure_detail": "unknown",
+            "configuration_required": "non_default_required",
+            "exploitability_status": "unknown",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "configuration_required_evidence": {
+              "sources": [
+                "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+                "https://webmin.com/security/",
+                "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+              ],
+              "reviewed_at": "2026-12-30T12:00:50.114Z",
+              "notes": "The vendor release specifically describes both full PAM conversation mode and PAM-only users enabled; the setting is not default.",
+              "notes_ar": "يوضح الإصدار الرسمي أن وضع محادثات PAM الكاملة والمستخدمين المعتمدين على PAM فقط يجب أن يكونا مفعّلين؛ الإعداد ليس افتراضياً."
+            },
+            "exploitability_evidence": {
+              "sources": [
+                "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+                "https://webmin.com/security/",
+                "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+              ],
+              "reviewed_at": "2026-12-30T12:00:50.114Z",
+              "notes": "Authentication bypass condition confirmed; real-world exploitation not established.",
+              "notes_ar": "تأكد شرط تجاوز المصادقة؛ ولم يثبت الاستغلال الفعلي."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+                "https://webmin.com/security/",
+                "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+              ],
+              "reviewed_at": "2026-12-30T12:00:50.114Z",
+              "notes": "Web administration service deployment exposure varies; no typical public exposure established.",
+              "notes_ar": "يختلف تعرض خدمة الإدارة عبر الويب حسب النشر؛ ولم يثبت التعرض المعتاد للإنترنت."
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+                "https://webmin.com/security/",
+                "https://www.cve.org/CVERecord?id=CVE-2026-156569"
+              ],
+              "reviewed_at": "2026-12-30T12:00:50.114Z",
+              "notes": "Working public PoC not verified.",
+              "notes_ar": "لم يثبت توفر إثبات مفهوم علني يعمل."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-156569",
+                "product": "Webmin",
+                "vendor": "Webmin",
+                "source": "https://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "non_default_required",
+                "exploitability_status": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "affected_versions": "Through 2.680",
+                "fixed_versions": [
+                  "2.690"
+                ]
+              }
+            ]
+          },
+          "formats": {
+            "chat": "*Delayed alert*\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Remediation Update\n\n*Product:* Webmin\n*Severity:* Critical\n*CVSS:* 9.8 (3.1); 9.3 (4.0)\n*CVE:* CVE-2026-156569\n*Affected versions:* Through 2.680; fixed in 2.690\n\n📅 *Timeline*\n21 Dec: CVE record published.\n25 Dec: Webmin 2.690 released with fix.\n30 Dec: corrected version verified during the open-vulnerability review.\n\n🎯 *Relevant audience:* Webmin administrators and system security teams\n\n📝 *Summary*\nWebmin's 25 December release notes confirm that version 2.690 fixes the authentication bypass when full PAM conversation mode and PAM-only users are enabled (non-default settings). The CNA identifies affected versions through 2.680; the previously archived alert had no verified corrected stable release. No confirmed real-world exploitation or working public proof of concept has been established. The fix was verified late on 30 December while re-checking the open issue; operators should still upgrade.\n\n✅ *Required action*\nUpgrade affected Webmin deployments to version 2.690 or a later supported corrected release and confirm the running version. Restrict management access to trusted networks and review authentication and privileged-session logs where exposure is suspected.\n\n🔗 *Sources*\nhttps://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/\nhttps://webmin.com/security/\nhttps://www.cve.org/CVERecord?id=CVE-2026-156569",
+            "website": "Title: Webmin 2.690 fixes critical PAM authentication bypass CVE-2026-156569\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Remediation Update\nTLP: CLEAR\nCVE: CVE-2026-156569\nCVSS: 9.8 (3.1); 9.3 (4.0)\n\nOverview: Webmin's 25 December release notes confirm that version 2.690 fixes the authentication bypass when full PAM conversation mode and PAM-only users are enabled (non-default settings). The CNA identifies affected versions through 2.680; the previously archived alert had no verified corrected stable release. No confirmed real-world exploitation or working public proof of concept has been established. The fix was verified late on 30 December while re-checking the open issue; operators should still upgrade.\n\nAffected Technologies: Webmin through 2.680; fixed in 2.690\n\nTimeline:\n21 Dec: CVE record published.\n25 Dec: Webmin 2.690 released with fix.\n30 Dec: corrected version verified during the open-vulnerability review.\n\nMitigation and Immediate Actions:\nUpgrade affected Webmin deployments to version 2.690 or a later supported corrected release and confirm the running version. Restrict management access to trusted networks and review authentication and privileged-session logs where exposure is suspected.\n\nReferences:\nhttps://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/\nhttps://webmin.com/security/\nhttps://www.cve.org/CVERecord?id=CVE-2026-156569"
+          },
+          "translations": {
+            "ar": {
+              "title": "Webmin 2.690 يعالج ثغرة تجاوز مصادقة PAM الحرجة CVE-2026-156569",
+              "type": "تحديث المعالجة",
+              "product": "Webmin",
+              "severity": "حرجة",
+              "summary": "تؤكد ملاحظات إصدار Webmin في 25 ديسمبر أن الإصدار 2.690 يعالج تجاوز المصادقة عند تفعيل وضع محادثات PAM الكاملة والمستخدمين المعتمدين على PAM فقط (إعدادات غير افتراضية). حددت الجهة المخولة الإصدارات المتأثرة حتى 2.680؛ ولم يكن الإصدار المستقر المصحح مؤكداً في التنبيه السابق. لم يثبت استغلال فعلي أو توفر إثبات مفهوم علني يعمل. جرى التحقق من التصحيح متأخراً في 30 ديسمبر خلال مراجعة الثغرة المفتوحة؛ ولا يزال التحديث مهماً.",
+              "recommended_action": "حدّث تركيبات Webmin المتأثرة إلى 2.690 أو إصدار مصحح مدعوم أحدث، وتحقق من الإصدار المشغل. قيّد الوصول الإداري بالشبكات الموثوقة وراجع سجلات المصادقة والجلسات ذات الصلاحيات عند الاشتباه بالتعرض.",
+              "relevant_audience": "مسؤولو Webmin وفرق أمن الأنظمة",
+              "affected_technologies": [
+                "Webmin حتى 2.680؛ عولج في 2.690"
+              ],
+              "timeline": [
+                "21 ديسمبر: نشر سجل الثغرة.",
+                "25 ديسمبر: صدور Webmin 2.690 متضمناً التصحيح.",
+                "30 ديسمبر: التحقق من الإصدار المصحح خلال مراجعة الثغرات المفتوحة."
+              ],
+              "evidence": {
+                "configuration_required_evidence": "يوضح الإصدار الرسمي أن وضع محادثات PAM الكاملة والمستخدمين المعتمدين على PAM فقط يجب أن يكونا مفعّلين؛ الإعداد ليس افتراضياً.",
+                "exploitability_evidence": "تأكد شرط تجاوز المصادقة؛ ولم يثبت الاستغلال الفعلي.",
+                "typical_exposure_evidence": "يختلف تعرض خدمة الإدارة عبر الويب حسب النشر؛ ولم يثبت التعرض المعتاد للإنترنت.",
+                "public_exploit_evidence": "لم يثبت توفر إثبات مفهوم علني يعمل."
+              },
+              "formats": {
+                "chat": "*تنبيه متأخر*\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تحديث المعالجة\n\n*المنتج:* Webmin\n*الخطورة:* حرجة\n*CVSS:* 9.8 (3.1); 9.3 (4.0)\n*CVE:* CVE-2026-156569\n*الإصدارات المتأثرة:* حتى 2.680؛ عولج في 2.690\n\n📅 *التسلسل الزمني*\n21 ديسمبر: نشر سجل الثغرة.\n25 ديسمبر: صدور Webmin 2.690 متضمناً التصحيح.\n30 ديسمبر: التحقق من الإصدار المصحح خلال مراجعة الثغرات المفتوحة.\n\n🎯 *الفئة المعنية:* مسؤولو Webmin وفرق أمن الأنظمة\n\n📝 *الملخص*\nتؤكد ملاحظات إصدار Webmin في 25 ديسمبر أن الإصدار 2.690 يعالج تجاوز المصادقة عند تفعيل وضع محادثات PAM الكاملة والمستخدمين المعتمدين على PAM فقط (إعدادات غير افتراضية). حددت الجهة المخولة الإصدارات المتأثرة حتى 2.680؛ ولم يكن الإصدار المستقر المصحح مؤكداً في التنبيه السابق. لم يثبت استغلال فعلي أو توفر إثبات مفهوم علني يعمل. جرى التحقق من التصحيح متأخراً في 30 ديسمبر خلال مراجعة الثغرة المفتوحة؛ ولا يزال التحديث مهماً.\n\n✅ *الإجراء المطلوب*\nحدّث تركيبات Webmin المتأثرة إلى 2.690 أو إصدار مصحح مدعوم أحدث، وتحقق من الإصدار المشغل. قيّد الوصول الإداري بالشبكات الموثوقة وراجع سجلات المصادقة والجلسات ذات الصلاحيات عند الاشتباه بالتعرض.\n\n🔗 *المصادر*\nhttps://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/\nhttps://webmin.com/security/\nhttps://www.cve.org/CVERecord?id=CVE-2026-156569",
+                "website": "العنوان: Webmin 2.690 يعالج ثغرة تجاوز مصادقة PAM الحرجة CVE-2026-156569\nمستوى الخطورة: حرجة\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: تحديث المعالجة\nTLP: CLEAR\nCVE: CVE-2026-156569\nCVSS: 9.8 (3.1); 9.3 (4.0)\n\nنظرة عامة: تؤكد ملاحظات إصدار Webmin في 25 ديسمبر أن الإصدار 2.690 يعالج تجاوز المصادقة عند تفعيل وضع محادثات PAM الكاملة والمستخدمين المعتمدين على PAM فقط (إعدادات غير افتراضية). حددت الجهة المخولة الإصدارات المتأثرة حتى 2.680؛ ولم يكن الإصدار المستقر المصحح مؤكداً في التنبيه السابق. لم يثبت استغلال فعلي أو توفر إثبات مفهوم علني يعمل. جرى التحقق من التصحيح متأخراً في 30 ديسمبر خلال مراجعة الثغرة المفتوحة؛ ولا يزال التحديث مهماً.\n\nالتقنيات المتأثرة: Webmin حتى 2.680؛ عولج في 2.690\n\nالتسلسل الزمني:\n21 ديسمبر: نشر سجل الثغرة.\n25 ديسمبر: صدور Webmin 2.690 متضمناً التصحيح.\n30 ديسمبر: التحقق من الإصدار المصحح خلال مراجعة الثغرات المفتوحة.\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث تركيبات Webmin المتأثرة إلى 2.690 أو إصدار مصحح مدعوم أحدث، وتحقق من الإصدار المشغل. قيّد الوصول الإداري بالشبكات الموثوقة وراجع سجلات المصادقة والجلسات ذات الصلاحيات عند الاشتباه بالتعرض.\n\nالمراجع:\nhttps://webmin.com/changelog/webmin-2.690-and-usermin-2.590-released/\nhttps://webmin.com/security/\nhttps://www.cve.org/CVERecord?id=CVE-2026-156569"
+              }
+            }
+          }
         }
-      ]
+      ],
+      "typical_exposure": "unknown",
+      "exposure_detail": "unknown",
+      "configuration_required": "non_default_required",
+      "exploitability_status": "unknown",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown"
     },
     {
       "id": "news-live-coruna-darksword-kaspersky-2026-12-21",
@@ -150752,7 +151239,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T11:56:46.279Z"
+    "last_verified_event_at": "2026-12-30T12:57:37.865Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
