@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T08:57:24.420Z",
+    "last_included_at": "2026-12-30T09:58:00.443Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,234 @@
     }
   },
   "counts": {
-    "records": 2299,
-    "vulnerability": 573,
+    "records": 2300,
+    "vulnerability": 574,
     "news": 1726,
-    "updates": 2325
+    "updates": 2327
   },
   "items": [
+    {
+      "id": "vuln-live-mailcow-sogo-unauthenticated-file-access-2026-12-28",
+      "type": "vulnerability",
+      "title": "mailcow patches critical SOGo flaw with reported exploitation",
+      "product": "mailcow: dockerized / SOGo",
+      "cves": [],
+      "severity": "Critical (vendor-rated)",
+      "first_reported_at": "2026-12-30T09:58:00.443Z",
+      "updated_at": "2026-12-30T09:58:00.443Z",
+      "display_identity": {
+        "product": "mailcow: dockerized / SOGo",
+        "company": {
+          "name": "mailcow",
+          "domain": "mailcow.email"
+        }
+      },
+      "events": [
+        {
+          "id": "evt-live-mailcow-sogo-unauthenticated-file-access-2026-12-28",
+          "type": "Vulnerability Alert",
+          "title": "mailcow patches critical SOGo flaw with reported exploitation",
+          "product": "mailcow: dockerized / SOGo",
+          "severity": "Critical (vendor-rated)",
+          "cves": [],
+          "reported_at": "2026-12-30T09:58:00.443Z",
+          "source_date": "2026-12-28",
+          "sources": [
+            "https://mailcow.email/posts/2026/release-2026-12/",
+            "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+          ],
+          "summary": "On 28 December, mailcow released 2026-12b to address a critical SOGo flaw. The maintainers report that unauthenticated access can expose container files and potentially every mailbox, and that the flaw is reportedly already being exploited. Installations with SOGo enabled, its normal default, are affected. The maintainers incorporated the upstream correction into the mailcow image; a standalone SOGo release containing it had not been issued at the time of the notice. No CVE, CVSS score, victim count or confirmed local impact was disclosed. Late discovery: first verified in this monitoring pass, after the 28 December release.",
+          "recommended_action": "Update mailcow to 2026-12b or a later supported corrected release immediately. If updating is not possible, follow the vendor's documented temporary mitigation, including disabling SOGo where operationally feasible; this disables webmail and related synchronization services. If configured, rotate the Dovecot master password after patching. Review relevant web and mail authentication logs and investigate suspicious mailbox access; patching does not retroactively resolve compromise.",
+          "relevant_audience": "Self-hosted mailcow administrators, email-service operators and incident responders",
+          "display_identity": {
+            "product": "mailcow: dockerized / SOGo",
+            "company": {
+              "name": "mailcow",
+              "domain": "mailcow.email"
+            }
+          },
+          "affected_technologies": [
+            "mailcow installations with SOGo enabled; fixed in mailcow 2026-12b"
+          ],
+          "timeline": [
+            "28 December: mailcow 2026-12b released with critical SOGo fix and exploitation reports.",
+            "Report recorded: 2026-12-30T09:58:00.443Z"
+          ],
+          "delayed_alert": true,
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://mailcow.email/posts/2026/release-2026-12/",
+              "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+            ],
+            "checked_at": "2026-12-30T09:58:00.443Z",
+            "reason": "Maintainers report exploitation; no distinct affected organization or sector established."
+          },
+          "website_severity": "Critical",
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* mailcow: dockerized / SOGo\n*Severity:* Critical (vendor-rated)\n*CVE:* Not assigned\n*CVSS:* Not available\n\n📅 *Timeline*\n28 December: mailcow 2026-12b released with critical SOGo fix and exploitation reports.\nReport recorded: 2026-12-30T09:58:00.443Z\n\n🎯 *Relevant audience:* Self-hosted mailcow administrators, email-service operators and incident responders\n\n📝 *Summary*\nOn 28 December, mailcow released 2026-12b to address a critical SOGo flaw. The maintainers report that unauthenticated access can expose container files and potentially every mailbox, and that the flaw is reportedly already being exploited. Installations with SOGo enabled, its normal default, are affected. The maintainers incorporated the upstream correction into the mailcow image; a standalone SOGo release containing it had not been issued at the time of the notice. No CVE, CVSS score, victim count or confirmed local impact was disclosed. Late discovery: first verified in this monitoring pass, after the 28 December release.\n\n✅ *Required action*\nUpdate mailcow to 2026-12b or a later supported corrected release immediately. If updating is not possible, follow the vendor's documented temporary mitigation, including disabling SOGo where operationally feasible; this disables webmail and related synchronization services. If configured, rotate the Dovecot master password after patching. Review relevant web and mail authentication logs and investigate suspicious mailbox access; patching does not retroactively resolve compromise.\n\n🔗 *Sources*\nhttps://mailcow.email/posts/2026/release-2026-12/\nhttps://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b",
+            "website": "Title: mailcow patches critical SOGo flaw with reported exploitation\nSeverity Level: Critical\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: Not assigned\nCVSS: Not available\n\nOverview: On 28 December, mailcow released 2026-12b to address a critical SOGo flaw. The maintainers report that unauthenticated access can expose container files and potentially every mailbox, and that the flaw is reportedly already being exploited. Installations with SOGo enabled, its normal default, are affected. The maintainers incorporated the upstream correction into the mailcow image; a standalone SOGo release containing it had not been issued at the time of the notice. No CVE, CVSS score, victim count or confirmed local impact was disclosed. Late discovery: first verified in this monitoring pass, after the 28 December release.\n\nAffected Technologies: mailcow installations with SOGo enabled; fixed in mailcow 2026-12b\n\nTimeline:\n28 December: mailcow 2026-12b released with critical SOGo fix and exploitation reports.\nReport recorded: 2026-12-30T09:58:00.443Z\n\nMitigation and Immediate Actions:\nUpdate mailcow to 2026-12b or a later supported corrected release immediately. If updating is not possible, follow the vendor's documented temporary mitigation, including disabling SOGo where operationally feasible; this disables webmail and related synchronization services. If configured, rotate the Dovecot master password after patching. Review relevant web and mail authentication logs and investigate suspicious mailbox access; patching does not retroactively resolve compromise.\n\nReferences:\nhttps://mailcow.email/posts/2026/release-2026-12/\nhttps://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+          },
+          "translations": {
+            "ar": {
+              "title": "mailcow تعالج ثغرة حرجة في SOGo مع ورود تقارير عن استغلالها",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "mailcow: dockerized / SOGo",
+              "summary": "أصدرت mailcow في 28 ديسمبر الإصدار 2026-12b لمعالجة ثغرة حرجة في SOGo. وذكر المطورون أن الوصول دون مصادقة قد يكشف ملفات الحاوية ويتيح الوصول إلى جميع صناديق البريد، وأنهم تلقوا تقارير بالفعل عن استغلال الثغرة. تتأثر التركيبات التي يكون فيها SOGo مفعّلاً، وهو الوضع الافتراضي المعتاد. أدرج المطورون التصحيح في صورة mailcow، بينما لم يكن قد صدر إصدار مستقل من SOGo يتضمنه وقت التنبيه. لم يُعلن رقم CVE أو درجة CVSS أو عدد الضحايا أو أثر محلي مؤكد. رصد متأخر: جرى التحقق لأول مرة في هذه الدورة بعد إصدار 28 ديسمبر.",
+              "recommended_action": "حدّث mailcow فوراً إلى الإصدار 2026-12b أو إصدار مصحح مدعوم أحدث. إذا تعذر التحديث، اتبع إجراءات التخفيف المؤقتة الموثقة لدى المطور، ومنها تعطيل SOGo حيثما أمكن تشغيلياً، مع العلم بأن ذلك يعطّل بريد الويب وخدمات المزامنة ذات الصلة. غيّر كلمة مرور Dovecot الرئيسية بعد التحديث إذا كانت مهيأة. راجع سجلات الويب والمصادقة البريدية وحقق في الوصول المشبوه لصناديق البريد؛ فالتحديث لا يعالج الاختراقات السابقة بأثر رجعي.",
+              "relevant_audience": "مسؤولو mailcow المستضاف ذاتياً ومشغلو خدمات البريد وفرق الاستجابة للحوادث",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* mailcow: dockerized / SOGo\n*الخطورة:* حرجة\n*CVE:* لم يخصص رقم\n*CVSS:* غير متاح\n\n📅 *التسلسل الزمني*\n28 ديسمبر: إصدار mailcow 2026-12b وإصلاح SOGo الحرج مع ورود تقارير عن الاستغلال.\nتوثيق التقرير: 2026-12-30T09:58:00.443Z\n\n🎯 *الفئة المعنية:* مسؤولو mailcow المستضاف ذاتياً ومشغلو خدمات البريد وفرق الاستجابة للحوادث\n\n📝 *الملخص*\nأصدرت mailcow في 28 ديسمبر الإصدار 2026-12b لمعالجة ثغرة حرجة في SOGo. وذكر المطورون أن الوصول دون مصادقة قد يكشف ملفات الحاوية ويتيح الوصول إلى جميع صناديق البريد، وأنهم تلقوا تقارير بالفعل عن استغلال الثغرة. تتأثر التركيبات التي يكون فيها SOGo مفعّلاً، وهو الوضع الافتراضي المعتاد. أدرج المطورون التصحيح في صورة mailcow، بينما لم يكن قد صدر إصدار مستقل من SOGo يتضمنه وقت التنبيه. لم يُعلن رقم CVE أو درجة CVSS أو عدد الضحايا أو أثر محلي مؤكد. رصد متأخر: جرى التحقق لأول مرة في هذه الدورة بعد إصدار 28 ديسمبر.\n\n✅ *الإجراء المطلوب*\nحدّث mailcow فوراً إلى الإصدار 2026-12b أو إصدار مصحح مدعوم أحدث. إذا تعذر التحديث، اتبع إجراءات التخفيف المؤقتة الموثقة لدى المطور، ومنها تعطيل SOGo حيثما أمكن تشغيلياً، مع العلم بأن ذلك يعطّل بريد الويب وخدمات المزامنة ذات الصلة. غيّر كلمة مرور Dovecot الرئيسية بعد التحديث إذا كانت مهيأة. راجع سجلات الويب والمصادقة البريدية وحقق في الوصول المشبوه لصناديق البريد؛ فالتحديث لا يعالج الاختراقات السابقة بأثر رجعي.\n\n🔗 *المصادر*\nhttps://mailcow.email/posts/2026/release-2026-12/\nhttps://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b",
+                "website": "العنوان: mailcow تعالج ثغرة حرجة في SOGo مع ورود تقارير عن استغلالها\nمستوى الخطورة: حرجة\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: لم يخصص رقم\nCVSS: غير متاح\n\nنظرة عامة: أصدرت mailcow في 28 ديسمبر الإصدار 2026-12b لمعالجة ثغرة حرجة في SOGo. وذكر المطورون أن الوصول دون مصادقة قد يكشف ملفات الحاوية ويتيح الوصول إلى جميع صناديق البريد، وأنهم تلقوا تقارير بالفعل عن استغلال الثغرة. تتأثر التركيبات التي يكون فيها SOGo مفعّلاً، وهو الوضع الافتراضي المعتاد. أدرج المطورون التصحيح في صورة mailcow، بينما لم يكن قد صدر إصدار مستقل من SOGo يتضمنه وقت التنبيه. لم يُعلن رقم CVE أو درجة CVSS أو عدد الضحايا أو أثر محلي مؤكد. رصد متأخر: جرى التحقق لأول مرة في هذه الدورة بعد إصدار 28 ديسمبر.\n\nالتقنيات المتأثرة: mailcow installations with SOGo enabled; fixed in mailcow 2026-12b\n\nالتسلسل الزمني:\n28 ديسمبر: إصدار mailcow 2026-12b وإصلاح SOGo الحرج مع ورود تقارير عن الاستغلال.\nتوثيق التقرير: 2026-12-30T09:58:00.443Z\n\nإجراءات التخفيف والإجراءات الفورية:\nحدّث mailcow فوراً إلى الإصدار 2026-12b أو إصدار مصحح مدعوم أحدث. إذا تعذر التحديث، اتبع إجراءات التخفيف المؤقتة الموثقة لدى المطور، ومنها تعطيل SOGo حيثما أمكن تشغيلياً، مع العلم بأن ذلك يعطّل بريد الويب وخدمات المزامنة ذات الصلة. غيّر كلمة مرور Dovecot الرئيسية بعد التحديث إذا كانت مهيأة. راجع سجلات الويب والمصادقة البريدية وحقق في الوصول المشبوه لصناديق البريد؛ فالتحديث لا يعالج الاختراقات السابقة بأثر رجعي.\n\nالمراجع:\nhttps://mailcow.email/posts/2026/release-2026-12/\nhttps://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              },
+              "evidence": {
+                "exploitability_evidence": "ذكر المطورون ورود تقارير عن استغلال فعلي، دون نشر المشاهدات الأساسية أو عدد الضحايا أو النطاق.",
+                "configuration_required_evidence": "أكد المطور أن SOGo مفعّل افتراضياً وأن جميع التركيبات المفعّل فيها تتأثر.",
+                "typical_exposure_evidence": "المكوّن المتأثر خدمة بريد ويب يمكن الوصول إليها عبر HTTPS في تركيبات mailcow؛ ويختلف التعرض الفعلي للإنترنت حسب النشر.",
+                "public_exploit_evidence": "نشر المطور إصلاحاً، دون دليل متحقق على إثبات مفهوم علني يعمل."
+              }
+            }
+          },
+          "assessment": {
+            "vendor": "mailcow",
+            "product": "mailcow: dockerized / SOGo",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "default",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://mailcow.email/posts/2026/release-2026-12/",
+                "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              ],
+              "reviewed_at": "2026-12-30T09:58:00.443Z",
+              "notes": "The maintainers report real-world exploitation; the underlying observations, victim count and scale were not disclosed.",
+              "notes_ar": "ذكر المطورون ورود تقارير عن استغلال فعلي، دون نشر المشاهدات الأساسية أو عدد الضحايا أو النطاق."
+            },
+            "configuration_required_evidence": {
+              "sources": [
+                "https://mailcow.email/posts/2026/release-2026-12/",
+                "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              ],
+              "reviewed_at": "2026-12-30T09:58:00.443Z",
+              "notes": "The vendor states SOGo is enabled by default and all installations with it enabled are affected.",
+              "notes_ar": "أكد المطور أن SOGo مفعّل افتراضياً وأن جميع التركيبات المفعّل فيها تتأثر."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://mailcow.email/posts/2026/release-2026-12/",
+                "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              ],
+              "reviewed_at": "2026-12-30T09:58:00.443Z",
+              "notes": "The affected component is a webmail service reached over HTTPS in mailcow deployments; actual Internet exposure varies by deployment.",
+              "notes_ar": "المكوّن المتأثر خدمة بريد ويب يمكن الوصول إليها عبر HTTPS في تركيبات mailcow؛ ويختلف التعرض الفعلي للإنترنت حسب النشر."
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://mailcow.email/posts/2026/release-2026-12/",
+                "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+              ],
+              "reviewed_at": "2026-12-30T09:58:00.443Z",
+              "notes": "Vendor published a fix, not verified evidence of a working public proof of concept.",
+              "notes_ar": "نشر المطور إصلاحاً، دون دليل متحقق على إثبات مفهوم علني يعمل."
+            },
+            "affected_components": [
+              {
+                "cve": null,
+                "product": "mailcow SOGo webmail",
+                "vendor": "mailcow",
+                "source": "https://mailcow.email/posts/2026/release-2026-12/",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "default",
+                "exploitability_status": "confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "affected_versions": "Installations with SOGo enabled before 2026-12b",
+                "fixed_versions": [
+                  "2026-12b"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "assessment": {
+        "vendor": "mailcow",
+        "product": "mailcow: dockerized / SOGo",
+        "typical_exposure": "usually_internet_facing",
+        "exposure_detail": "potentially_internet_facing",
+        "configuration_required": "default",
+        "exploitability_status": "confirmed_in_the_wild",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://mailcow.email/posts/2026/release-2026-12/",
+            "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+          ],
+          "reviewed_at": "2026-12-30T09:58:00.443Z",
+          "notes": "The maintainers report real-world exploitation; the underlying observations, victim count and scale were not disclosed.",
+          "notes_ar": "ذكر المطورون ورود تقارير عن استغلال فعلي، دون نشر المشاهدات الأساسية أو عدد الضحايا أو النطاق."
+        },
+        "configuration_required_evidence": {
+          "sources": [
+            "https://mailcow.email/posts/2026/release-2026-12/",
+            "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+          ],
+          "reviewed_at": "2026-12-30T09:58:00.443Z",
+          "notes": "The vendor states SOGo is enabled by default and all installations with it enabled are affected.",
+          "notes_ar": "أكد المطور أن SOGo مفعّل افتراضياً وأن جميع التركيبات المفعّل فيها تتأثر."
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://mailcow.email/posts/2026/release-2026-12/",
+            "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+          ],
+          "reviewed_at": "2026-12-30T09:58:00.443Z",
+          "notes": "The affected component is a webmail service reached over HTTPS in mailcow deployments; actual Internet exposure varies by deployment.",
+          "notes_ar": "المكوّن المتأثر خدمة بريد ويب يمكن الوصول إليها عبر HTTPS في تركيبات mailcow؛ ويختلف التعرض الفعلي للإنترنت حسب النشر."
+        },
+        "public_exploit_evidence": {
+          "sources": [
+            "https://mailcow.email/posts/2026/release-2026-12/",
+            "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+          ],
+          "reviewed_at": "2026-12-30T09:58:00.443Z",
+          "notes": "Vendor published a fix, not verified evidence of a working public proof of concept.",
+          "notes_ar": "نشر المطور إصلاحاً، دون دليل متحقق على إثبات مفهوم علني يعمل."
+        },
+        "affected_components": [
+          {
+            "cve": null,
+            "product": "mailcow SOGo webmail",
+            "vendor": "mailcow",
+            "source": "https://mailcow.email/posts/2026/release-2026-12/",
+            "typical_exposure": "usually_internet_facing",
+            "exposure_detail": "potentially_internet_facing",
+            "configuration_required": "default",
+            "exploitability_status": "confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "affected_versions": "Installations with SOGo enabled before 2026-12b",
+            "fixed_versions": [
+              "2026-12b"
+            ]
+          }
+        ]
+      },
+      "typical_exposure": "usually_internet_facing",
+      "exposure_detail": "potentially_internet_facing",
+      "configuration_required": "default",
+      "exploitability_status": "confirmed_in_the_wild",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown"
+    },
     {
       "id": "news-live-iverify-p7-iphone-stealer-image-infrastructure-2026-12-29",
       "type": "news",
@@ -142011,12 +142233,12 @@
     {
       "id": "news-live-coinbase-corporate-funds-2026-12-25",
       "type": "news",
-      "title": "Coinbase confirms corporate funds stolen through platform flaw",
+      "title": "Coinbase estimates $87.5 million corporate loss in December deposit-processing incident",
       "product": "Coinbase deposit processing",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-25T18:58:52.520Z",
-      "updated_at": "2026-12-25T18:58:52.520Z",
+      "updated_at": "2026-12-30T09:58:00.443Z",
       "display_identity": {
         "product": "Coinbase deposit processing",
         "affected_organizations": [
@@ -142087,6 +142309,70 @@
             ],
             "checked_at": "2026-12-25T18:58:52.520Z",
             "reason": "Affected entities identified; intentional sector targeting not established."
+          }
+        },
+        {
+          "id": "evt-live-coinbase-corporate-funds-loss-confirmed-2026-12-29",
+          "type": "Cyber News – Financial Theft",
+          "title": "Coinbase estimates $87.5 million corporate loss in December deposit-processing incident",
+          "product": "Coinbase deposit processing",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T09:58:00.443Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+            "https://www.coinbase.com/es-es/blog/coinbase-has-acquired-one-river-digital-asset-management%C2%A0",
+            "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+          ],
+          "summary": "Coinbase's 29 December incident update estimates that the 25 December exploitation of a Solana deposit-verification software flaw led to approximately $87.5 million in losses from Coinbase's own funds. It says no customer funds or accounts were affected and no unauthorized access to its systems occurred. The platform stopped the incident, corrected the flaw, introduced an automatic discrepancy safeguard, and resumed Solana operations. The company is working with law enforcement and other exchanges to recover funds and shared defensive guidance with the Solana Foundation and Crypto-ISAC. The updated estimate is now first-party, rather than the previously unconfirmed external estimates. There is no verified evidence that other exchanges were compromised.",
+          "recommended_action": "Coinbase says its customers need take no action for this incident; use official support channels and be alert to impersonation. Digital-asset exchanges should assess their own Solana deposit-verification controls and reconciliation safeguards, consult the vendor's defensive guidance, and review anomalous transactions. Do not assume a shared compromise without independent evidence.",
+          "relevant_audience": "Digital-asset exchanges, financial-sector security teams and Coinbase customers",
+          "display_identity": {
+            "product": "Coinbase deposit processing",
+            "affected_organizations": [
+              {
+                "name": "Coinbase",
+                "domain": "coinbase.com"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Coinbase Solana deposit verification"
+          ],
+          "timeline": [
+            "25 December: incident detected, fixed and Solana processing resumed.",
+            "29 December: Coinbase published its incident update and estimated loss.",
+            "Report recorded: 2026-12-30T09:58:00.443Z"
+          ],
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "sources": [
+              "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+              "https://www.coinbase.com/es-es/blog/coinbase-has-acquired-one-river-digital-asset-management%C2%A0"
+            ],
+            "checked_at": "2026-12-30T09:58:00.443Z",
+            "reason": "Confirmed attack against Coinbase; evidence of a broader deliberately targeted sector or specific other exchange is not established."
+          },
+          "delayed_alert": false,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n📰 *Type:* Cyber News – Financial Theft\n\n*Product:* Coinbase deposit processing\n*Affected organization:* Coinbase\n*Severity:* Not rated\n\n📅 *Timeline*\n25 December: incident detected, fixed and Solana processing resumed.\n29 December: Coinbase published its incident update and estimated loss.\nReport recorded: 2026-12-30T09:58:00.443Z\n\n🎯 *Relevant audience:* Digital-asset exchanges, financial-sector security teams and Coinbase customers\n\n📝 *Summary*\nCoinbase's 29 December incident update estimates that the 25 December exploitation of a Solana deposit-verification software flaw led to approximately $87.5 million in losses from Coinbase's own funds. It says no customer funds or accounts were affected and no unauthorized access to its systems occurred. The platform stopped the incident, corrected the flaw, introduced an automatic discrepancy safeguard, and resumed Solana operations. The company is working with law enforcement and other exchanges to recover funds and shared defensive guidance with the Solana Foundation and Crypto-ISAC. The updated estimate is now first-party, rather than the previously unconfirmed external estimates. There is no verified evidence that other exchanges were compromised.\n\n✅ *Required action*\nCoinbase says its customers need take no action for this incident; use official support channels and be alert to impersonation. Digital-asset exchanges should assess their own Solana deposit-verification controls and reconciliation safeguards, consult the vendor's defensive guidance, and review anomalous transactions. Do not assume a shared compromise without independent evidence.\n\n🔗 *Sources*\nhttps://www.coinbase.com/blog/update-on-our-december-25-2026-incident\nhttps://www.coinbase.com/es-es/blog/coinbase-has-acquired-one-river-digital-asset-management%C2%A0\nhttps://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+            "website": "Title: Coinbase estimates $87.5 million corporate loss in December deposit-processing incident\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nThreat Type: Cyber News – Financial Theft\nTLP: CLEAR\n\nOverview: Coinbase's 29 December incident update estimates that the 25 December exploitation of a Solana deposit-verification software flaw led to approximately $87.5 million in losses from Coinbase's own funds. It says no customer funds or accounts were affected and no unauthorized access to its systems occurred. The platform stopped the incident, corrected the flaw, introduced an automatic discrepancy safeguard, and resumed Solana operations. The company is working with law enforcement and other exchanges to recover funds and shared defensive guidance with the Solana Foundation and Crypto-ISAC. The updated estimate is now first-party, rather than the previously unconfirmed external estimates. There is no verified evidence that other exchanges were compromised.\n\nAffected Technologies: Coinbase Solana deposit verification\n\nTimeline:\n25 December: incident detected, fixed and Solana processing resumed.\n29 December: Coinbase published its incident update and estimated loss.\nReport recorded: 2026-12-30T09:58:00.443Z\n\nMitigation and Immediate Actions:\nCoinbase says its customers need take no action for this incident; use official support channels and be alert to impersonation. Digital-asset exchanges should assess their own Solana deposit-verification controls and reconciliation safeguards, consult the vendor's defensive guidance, and review anomalous transactions. Do not assume a shared compromise without independent evidence.\n\nReferences:\nhttps://www.coinbase.com/blog/update-on-our-december-25-2026-incident\nhttps://www.coinbase.com/es-es/blog/coinbase-has-acquired-one-river-digital-asset-management%C2%A0\nhttps://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+          },
+          "translations": {
+            "ar": {
+              "title": "Coinbase تقدّر خسائر أموالها بنحو 87.5 مليون دولار في حادثة معالجة الإيداعات",
+              "type": "خبر سيبراني – سرقة مالية",
+              "product": "Coinbase deposit processing",
+              "summary": "قدّرت Coinbase في تحديثها المنشور في 29 ديسمبر خسائر أموال الشركة بنحو 87.5 مليون دولار نتيجة استغلال خلل في برمجيات التحقق من إيداعات Solana في 25 ديسمبر. وأكدت أن الحادثة لم تؤثر على أموال العملاء أو حساباتهم ولم يحدث وصول غير مصرح به إلى أنظمتها. أوقفت المنصة الحادثة وصححت الخلل وأدخلت آلية إيقاف تلقائي عند وجود فروق كبيرة، واستأنفت عمليات Solana. وتتعاون الشركة مع جهات إنفاذ القانون ومنصات أخرى لاسترداد الأموال، وشاركت إرشادات دفاعية مع Solana Foundation وCrypto-ISAC. أصبح تقدير الخسارة صادراً عن الشركة نفسها بدلاً من التقديرات الخارجية غير المؤكدة سابقاً، ولم يثبت اختراق منصات أخرى.",
+              "recommended_action": "توضح Coinbase أن عملاءها لا يحتاجون إلى اتخاذ إجراء بشأن هذه الحادثة؛ استخدموا قنوات الدعم الرسمية وانتبهوا لانتحال الهوية. ينبغي لمنصات الأصول الرقمية تقييم ضوابط التحقق من إيداعات Solana والتسوية لديها، والرجوع إلى إرشادات الحماية ومراجعة المعاملات غير المعتادة. لا تفترضوا وقوع اختراق مشترك دون أدلة مستقلة.",
+              "relevant_audience": "منصات الأصول الرقمية وفرق أمن القطاع المالي وعملاء Coinbase",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n📰 *النوع:* خبر سيبراني – سرقة مالية\n\n*المنتج:* Coinbase deposit processing\n*الجهة المتأثرة:* Coinbase\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n25 ديسمبر: اكتشاف الحادثة وإصلاح الخلل واستئناف معالجة Solana.\n29 ديسمبر: نشرت Coinbase تقرير الحادثة وتقدير الخسائر.\nتوثيق التقرير: 2026-12-30T09:58:00.443Z\n\n🎯 *الفئة المعنية:* منصات الأصول الرقمية وفرق أمن القطاع المالي وعملاء Coinbase\n\n📝 *الملخص*\nقدّرت Coinbase في تحديثها المنشور في 29 ديسمبر خسائر أموال الشركة بنحو 87.5 مليون دولار نتيجة استغلال خلل في برمجيات التحقق من إيداعات Solana في 25 ديسمبر. وأكدت أن الحادثة لم تؤثر على أموال العملاء أو حساباتهم ولم يحدث وصول غير مصرح به إلى أنظمتها. أوقفت المنصة الحادثة وصححت الخلل وأدخلت آلية إيقاف تلقائي عند وجود فروق كبيرة، واستأنفت عمليات Solana. وتتعاون الشركة مع جهات إنفاذ القانون ومنصات أخرى لاسترداد الأموال، وشاركت إرشادات دفاعية مع Solana Foundation وCrypto-ISAC. أصبح تقدير الخسارة صادراً عن الشركة نفسها بدلاً من التقديرات الخارجية غير المؤكدة سابقاً، ولم يثبت اختراق منصات أخرى.\n\n✅ *الإجراء المطلوب*\nتوضح Coinbase أن عملاءها لا يحتاجون إلى اتخاذ إجراء بشأن هذه الحادثة؛ استخدموا قنوات الدعم الرسمية وانتبهوا لانتحال الهوية. ينبغي لمنصات الأصول الرقمية تقييم ضوابط التحقق من إيداعات Solana والتسوية لديها، والرجوع إلى إرشادات الحماية ومراجعة المعاملات غير المعتادة. لا تفترضوا وقوع اختراق مشترك دون أدلة مستقلة.\n\n🔗 *المصادر*\nhttps://www.coinbase.com/blog/update-on-our-december-25-2026-incident\nhttps://www.coinbase.com/es-es/blog/coinbase-has-acquired-one-river-digital-asset-management%C2%A0\nhttps://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+                "website": "العنوان: Coinbase تقدّر خسائر أموالها بنحو 87.5 مليون دولار في حادثة معالجة الإيداعات\nمستوى الخطورة: قيد التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nنوع التهديد: خبر سيبراني – سرقة مالية\nTLP: CLEAR\n\nنظرة عامة: قدّرت Coinbase في تحديثها المنشور في 29 ديسمبر خسائر أموال الشركة بنحو 87.5 مليون دولار نتيجة استغلال خلل في برمجيات التحقق من إيداعات Solana في 25 ديسمبر. وأكدت أن الحادثة لم تؤثر على أموال العملاء أو حساباتهم ولم يحدث وصول غير مصرح به إلى أنظمتها. أوقفت المنصة الحادثة وصححت الخلل وأدخلت آلية إيقاف تلقائي عند وجود فروق كبيرة، واستأنفت عمليات Solana. وتتعاون الشركة مع جهات إنفاذ القانون ومنصات أخرى لاسترداد الأموال، وشاركت إرشادات دفاعية مع Solana Foundation وCrypto-ISAC. أصبح تقدير الخسارة صادراً عن الشركة نفسها بدلاً من التقديرات الخارجية غير المؤكدة سابقاً، ولم يثبت اختراق منصات أخرى.\n\nالتقنيات المتأثرة: Coinbase Solana deposit verification\n\nالتسلسل الزمني:\n25 ديسمبر: اكتشاف الحادثة وإصلاح الخلل واستئناف معالجة Solana.\n29 ديسمبر: نشرت Coinbase تقرير الحادثة وتقدير الخسائر.\nتوثيق التقرير: 2026-12-30T09:58:00.443Z\n\nإجراءات التخفيف والإجراءات الفورية:\nتوضح Coinbase أن عملاءها لا يحتاجون إلى اتخاذ إجراء بشأن هذه الحادثة؛ استخدموا قنوات الدعم الرسمية وانتبهوا لانتحال الهوية. ينبغي لمنصات الأصول الرقمية تقييم ضوابط التحقق من إيداعات Solana والتسوية لديها، والرجوع إلى إرشادات الحماية ومراجعة المعاملات غير المعتادة. لا تفترضوا وقوع اختراق مشترك دون أدلة مستقلة.\n\nالمراجع:\nhttps://www.coinbase.com/blog/update-on-our-december-25-2026-incident\nhttps://www.coinbase.com/es-es/blog/coinbase-has-acquired-one-river-digital-asset-management%C2%A0\nhttps://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+              }
+            }
           }
         }
       ]
@@ -144819,7 +145105,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T08:57:24.420Z"
+    "last_verified_event_at": "2026-12-30T09:58:00.443Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
