@@ -49677,7 +49677,8 @@
                   ],
                   "notes": "NKI lists a public proof of concept for this CVE.",
                   "reviewed_at": "2026-12-14T02:46:55.125Z"
-                }
+                },
+                "exposure_detail": "unknown"
               },
               {
                 "cve": "CVE-2026-148954",
@@ -49695,7 +49696,8 @@
                   ],
                   "notes": "NKI lists a public proof of concept for this CVE.",
                   "reviewed_at": "2026-12-14T02:46:55.125Z"
-                }
+                },
+                "exposure_detail": "unknown"
               },
               {
                 "cve": "CVE-2026-148952",
@@ -49713,9 +49715,11 @@
                   ],
                   "notes": "NKI lists a public proof of concept for this CVE.",
                   "reviewed_at": "2026-12-14T02:46:55.125Z"
-                }
+                },
+                "exposure_detail": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Both — home users and network administrators",
           "affected_technologies": [
@@ -50596,8 +50600,8 @@
                 "vendor": "F5",
                 "product": "BIG-IP APM",
                 "source": "https://my.f5.com/manage/s/article/K000163963",
-                "typical_exposure": "unknown",
-                "configuration_required": "unknown",
+                "typical_exposure": "usually_internet_facing",
+                "configuration_required": "non_default_required",
                 "public_exploit_status": "unknown",
                 "social_trend": "unknown",
                 "exploitability_status": "confirmed_in_the_wild",
@@ -50607,6 +50611,22 @@
                   ],
                   "notes": "F5 explicitly confirms exploitation.",
                   "reviewed_at": "2026-12-14T01:45:34.709Z"
+                },
+                "exposure_detail": "usually_internet_facing",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.cert.europa.eu/publications/security-advisories/2026-025/",
+                    "https://my.f5.com/manage/s/article/K000163963"
+                  ],
+                  "notes": "CERT-EU states that the affected VDI virtual server in typical remote access deployments is internet facing; management interface access is not the affected scope.",
+                  "reviewed_at": "2026-12-30T19:04:53.481Z"
+                },
+                "configuration_required_evidence": {
+                  "sources": [
+                    "https://www.cert.europa.eu/publications/security-advisories/2026-025/"
+                  ],
+                  "notes": "The vulnerable path requires BIG-IP APM with a configured VDI profile.",
+                  "reviewed_at": "2026-12-30T19:04:53.481Z"
                 }
               },
               {
@@ -50625,9 +50645,19 @@
                   ],
                   "notes": "F5 explicitly confirms exploitation of this separate vulnerability.",
                   "reviewed_at": "2026-12-14T01:45:34.709Z"
-                }
+                },
+                "exposure_detail": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown",
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cert.europa.eu/publications/security-advisories/2026-025/",
+                "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/"
+              ],
+              "notes": "The two affected F5 products have distinct deployment conditions; APM's configured VDI listener is verified normally internet-facing, but AI Guardrails exposure is unknown. No uniform group classification.",
+              "reviewed_at": "2026-12-30T19:04:53.481Z"
+            }
           },
           "relevant_audience": "Organizations — network infrastructure and security teams",
           "affected_technologies": [
@@ -50656,7 +50686,8 @@
           "cves": [
             "CVE-2026-145717",
             "CVE-2026-144435"
-          ]
+          ],
+          "translations": {}
         }
       ],
       "vendors": [
@@ -51602,14 +51633,43 @@
             "vendor": "Kubernetes",
             "product": "Kubernetes API server (kube-apiserver), including affected GKE control planes",
             "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "unknown",
             "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Kubernetes"
-            ]
+            ],
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-124275",
+                "vendor": "Kubernetes",
+                "product": "Kubernetes API server (kube-apiserver), including affected GKE control planes",
+                "source": "https://discuss.kubernetes.io/t/security-advisory-cve-2026-124275-kube-apiserver-remote-code-execution-via-data-race/35804",
+                "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "configuration_required": "non_default_required",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://discuss.kubernetes.io/t/security-advisory-cve-2026-124275-kube-apiserver-remote-code-execution-via-data-race/35804"
+                  ],
+                  "notes": "The vendor requires a privileged authenticated user with authority to create or update CRDs and read the corresponding resources. Public deployment of the affected API server is not established.",
+                  "reviewed_at": "2026-12-30T19:04:53.481Z"
+                }
+              }
+            ],
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://discuss.kubernetes.io/t/security-advisory-cve-2026-124275-kube-apiserver-remote-code-execution-via-data-race/35804"
+              ],
+              "notes": "The vendor requires a privileged authenticated user with authority to create or update CRDs and read the corresponding resources. Public deployment of the affected API server is not established.",
+              "reviewed_at": "2026-12-30T19:04:53.481Z"
+            }
           },
           "relevant_audience": "Organizations — cloud platform and application security teams",
           "affected_technologies": [
@@ -51637,7 +51697,8 @@
           "cvss": 8,
           "cves": [
             "CVE-2026-124275"
-          ]
+          ],
+          "translations": {}
         }
       ],
       "vendors": [
@@ -51865,7 +51926,8 @@
                   ],
                   "notes": "Unit 42 observed this exact CVE exploited in a real incident.",
                   "reviewed_at": "2026-12-14T01:45:34.709Z"
-                }
+                },
+                "exposure_detail": "usually_internet_facing"
               },
               {
                 "cve": "CVE-2026-145705",
@@ -51883,9 +51945,11 @@
                   ],
                   "notes": "Health-ISAC relays a member report; independent confirmation was not established.",
                   "reviewed_at": "2026-12-14T01:45:34.709Z"
-                }
+                },
+                "exposure_detail": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Organizations — web server administrators and incident responders",
           "affected_technologies": [
@@ -52174,14 +52238,45 @@
             "vendor": "SAP",
             "product": "SAP BTP Kyma Runtime (API Gateway)",
             "exploitability_status": "unknown",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "non_default_required",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "SAP"
-            ]
+            ],
+            "exposure_detail": "potentially_internet_facing",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-120164",
+                "vendor": "SAP",
+                "product": "SAP BTP Kyma Runtime (API Gateway)",
+                "source": "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjh",
+                "exploitability_status": "unknown",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "non_default_required",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjh",
+                    "https://kyma-project.io/external-content/api-gateway/docs/user/expose-workloads/README.html"
+                  ],
+                  "notes": "Kyma documents publishing workloads under a hostname for external clients. The affected gateway rule overlap is non-default; an external client can reach a workload if exposed. This supports potential, not inevitable, public exposure.",
+                  "reviewed_at": "2026-12-30T19:04:53.481Z"
+                }
+              }
+            ],
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjh",
+                "https://kyma-project.io/external-content/api-gateway/docs/user/expose-workloads/README.html"
+              ],
+              "notes": "Kyma documents publishing workloads under a hostname for external clients. The affected gateway rule overlap is non-default; an external client can reach a workload if exposed. This supports potential, not inevitable, public exposure.",
+              "reviewed_at": "2026-12-30T19:04:53.481Z"
+            }
           },
           "relevant_audience": "Organizations — cloud platform and application security teams",
           "affected_technologies": [
@@ -52209,7 +52304,8 @@
           "cvss": 10,
           "cves": [
             "CVE-2026-120164"
-          ]
+          ],
+          "translations": {}
         }
       ],
       "vendors": [
@@ -52548,7 +52644,7 @@
             "vendor": "Metabase",
             "product": "Metabase",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
@@ -52562,6 +52658,46 @@
               ],
               "notes": "CISA KEV confirms exploitation of this exact CVE and lists known ransomware campaign use.",
               "reviewed_at": "2026-12-14T01:45:34.709Z"
+            },
+            "exposure_detail": "potentially_internet_facing",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-72898",
+                "vendor": "Metabase",
+                "product": "Metabase",
+                "source": "https://www.metabase.com/blog/security-update-6-aug-2026",
+                "exploitability_status": "confirmed_in_the_wild",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://www.metabase.com/docs/latest/installation-and-operation/security-best-practices-self-hosting",
+                    "https://www.metabase.com/blog/security-update-6-aug-2026",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "Metabase recommends a reverse proxy or load balancer rather than direct exposure of its HTTP port. A published reverse-proxied service can accept internet requests through that proxy; actual deployment and exposure remain unverified. KEV evidence remains CVE-specific.",
+                  "reviewed_at": "2026-12-30T19:04:53.481Z"
+                },
+                "exploitability_evidence": {
+                  "sources": [
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "CISA KEV confirms exploitation of this exact CVE and lists known ransomware campaign use.",
+                  "reviewed_at": "2026-12-14T01:45:34.709Z"
+                }
+              }
+            ],
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.metabase.com/docs/latest/installation-and-operation/security-best-practices-self-hosting",
+                "https://www.metabase.com/blog/security-update-6-aug-2026",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "notes": "Metabase recommends a reverse proxy or load balancer rather than direct exposure of its HTTP port. A published reverse-proxied service can accept internet requests through that proxy; actual deployment and exposure remain unverified. KEV evidence remains CVE-specific.",
+              "reviewed_at": "2026-12-30T19:04:53.481Z"
             }
           },
           "relevant_audience": "Organizations — web publishers and application administrators",
@@ -52608,7 +52744,8 @@
           "cvss": 10,
           "cves": [
             "CVE-2026-72898"
-          ]
+          ],
+          "translations": {}
         }
       ],
       "vendors": [
@@ -52967,14 +53104,110 @@
             "vendor": "Adobe",
             "product": "Adobe ColdFusion, Adobe Experience Manager (AEM), and AEM Forms",
             "exploitability_status": "unknown",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "unknown",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": null,
             "vendor_candidates": [
               "Adobe"
-            ]
+            ],
+            "exposure_detail": "unknown",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-130526",
+                "vendor": "Adobe",
+                "product": "Adobe ColdFusion 2025 / 2023",
+                "source": "https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "exploitability_status": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-138008",
+                "vendor": "Adobe",
+                "product": "Adobe ColdFusion 2025 / 2023",
+                "source": "https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "exploitability_status": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-136785",
+                "vendor": "Adobe",
+                "product": "Adobe ColdFusion 2025 / 2023",
+                "source": "https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "exploitability_status": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-136790",
+                "vendor": "Adobe",
+                "product": "Adobe ColdFusion 2025 / 2023",
+                "source": "https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "exploitability_status": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-141501",
+                "vendor": "Adobe",
+                "product": "Adobe Experience Manager as a Cloud Service / 6.5 LTS / 6.5",
+                "source": "https://www.adobe.com/trust/security/products/experience-manager/apsb26-236.html",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "exploitability_status": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-141500",
+                "vendor": "Adobe",
+                "product": "Adobe Experience Manager as a Cloud Service / 6.5 LTS / 6.5",
+                "source": "https://www.adobe.com/trust/security/products/experience-manager/apsb26-236.html",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "exploitability_status": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              },
+              {
+                "cve": "CVE-2026-132874",
+                "vendor": "Adobe",
+                "product": "Adobe Experience Manager Forms JEE 6.5 / 6.5 LTS JEE",
+                "source": "https://www.adobe.com/trust/security/products/aem-forms/apsb26-106.html",
+                "typical_exposure": "unknown",
+                "exposure_detail": "unknown",
+                "exploitability_status": "unknown",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown"
+              }
+            ],
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html",
+                "https://www.adobe.com/trust/security/products/experience-manager/apsb26-236.html",
+                "https://www.adobe.com/trust/security/products/aem-forms/apsb26-106.html"
+              ],
+              "notes": "Adobe identifies distinct ColdFusion, Experience Manager, and AEM Forms components. These bulletins establish affected product scope, not a common deployment or public exposure.",
+              "reviewed_at": "2026-12-30T19:04:53.481Z"
+            }
           },
           "relevant_audience": "Organizations — administrators and security teams responsible for the affected systems",
           "affected_technologies": [
@@ -53009,7 +53242,8 @@
             "CVE-2026-141501",
             "CVE-2026-141500",
             "CVE-2026-132874"
-          ]
+          ],
+          "translations": {}
         }
       ],
       "vendors": [
@@ -53633,7 +53867,9 @@
                   "source": "https://cert-portal.siemens.com/productcert/html/ssa-427637.html",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "The industrial data manager belongs in a controlled network zone per ProductCERT."
-                }
+                },
+                "exposure_detail": "usually_internal",
+                "social_trend": "unknown"
               },
               {
                 "cve": "CVE-2026-98432",
@@ -53648,7 +53884,9 @@
                   "source": "https://certvde.com/en/advisories/VDE-2026-179/",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "The affected kernel is embedded in industrial controllers and operator panels. The vendor coordinated update is FW32 or later."
-                }
+                },
+                "exposure_detail": "usually_internal",
+                "social_trend": "unknown"
               },
               {
                 "cve": "CVE-2026-121879",
@@ -53663,9 +53901,12 @@
                   "source": "https://cert-portal.siemens.com/productcert/html/ssa-924499.html",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "The affected web interface is a maintenance tool for industrial devices, not a public website."
-                }
+                },
+                "exposure_detail": "usually_internal",
+                "social_trend": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "usually_internal"
           },
           "relevant_audience": "Organizations — control system engineers and operational technology teams",
           "affected_technologies": [
@@ -54396,14 +54637,47 @@
             "vendor": "Microsoft",
             "product": "Microsoft Exchange Server Subscription Edition (on-premises)",
             "exploitability_status": "confirmed_in_the_wild",
-            "typical_exposure": "configuration_dependent",
+            "typical_exposure": "usually_internet_facing",
             "configuration_required": "unknown",
             "public_exploit_status": "unknown",
             "social_trend": "unknown",
             "social_trend_checked_at": "2026-12-13T19:20:35.192Z",
             "vendor_candidates": [
               "Microsoft"
-            ]
+            ],
+            "exposure_detail": "potentially_internet_facing",
+            "affected_components": [
+              {
+                "cve": "CVE-2026-145693",
+                "vendor": "Microsoft",
+                "product": "Microsoft Exchange Server Subscription Edition (on-premises)",
+                "source": "https://techcommunity.microsoft.com/blog/exchange/released-december-2026-exchange-server-security-updates/4579442",
+                "exploitability_status": "confirmed_in_the_wild",
+                "typical_exposure": "usually_internet_facing",
+                "exposure_detail": "potentially_internet_facing",
+                "configuration_required": "unknown",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "typical_exposure_evidence": {
+                  "sources": [
+                    "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                    "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                  ],
+                  "notes": "Microsoft confirms affected Outlook Web Access and an email-delivered attack; Exchange documentation supports configuring an external OWA URL, blank by default. External email input can reach affected processing; public deployment or management interface exposure is not inferred.",
+                  "reviewed_at": "2026-12-30T19:04:53.481Z"
+                }
+              }
+            ],
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+                "https://learn.microsoft.com/en-us/exchange/clients/outlook-on-the-web/virtual-directories",
+                "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+              ],
+              "notes": "Microsoft confirms affected Outlook Web Access and an email-delivered attack; Exchange documentation supports configuring an external OWA URL, blank by default. External email input can reach affected processing; public deployment or management interface exposure is not inferred.",
+              "reviewed_at": "2026-12-30T19:04:53.481Z"
+            }
           },
           "relevant_audience": "Organizations — messaging administrators and incident responders",
           "affected_technologies": [
@@ -54450,7 +54724,8 @@
           "cvss": 9.3,
           "cves": [
             "CVE-2026-145693"
-          ]
+          ],
+          "translations": {}
         }
       ],
       "vendors": [
@@ -54781,7 +55056,9 @@
                   "source": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "The vendor lists distinct product types; no uniform Internet placement or starting configuration follows for the affected Brotli component."
-                }
+                },
+                "exposure_detail": "unknown",
+                "social_trend": "unknown"
               },
               {
                 "cve": "CVE-2026-132613",
@@ -54796,9 +55073,12 @@
                   "source": "https://download.se.com/files?p_Doc_Ref=SEVD-2026-342-02&p_File_Name=SEVD-2026-342-02.pdf&p_enDocType=Security+and+Safety+Notice",
                   "reviewed_at": "2026-12-13T23:21:06.513Z",
                   "notes": "This is engineering configuration software; the finding concerns a local user and is fixed in 2.36.3."
-                }
+                },
+                "exposure_detail": "usually_internal",
+                "social_trend": "unknown"
               }
-            ]
+            ],
+            "exposure_detail": "unknown"
           },
           "relevant_audience": "Organizations — control system engineers and operational technology teams",
           "affected_technologies": [
