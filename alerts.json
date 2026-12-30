@@ -7,7 +7,7 @@
     "requested_from": "2026-10-01",
     "through": "2026-12-13",
     "first_included_at": "2026-10-19T18:45:57.033Z",
-    "last_included_at": "2026-12-30T12:57:37.865Z",
+    "last_included_at": "2026-12-30T13:58:00.608Z",
     "source": "Previously delivered public-source cybersecurity alerts",
     "notes": "Best-effort archive of indexed alert messages. Drafts, exact repeats, restricted material and alerts without publishable source links are excluded. Assessment fields are historical and not independently reverified for every item. Unknown is not evidence of absence.",
     "latest_exposure_check": {
@@ -16,12 +16,446 @@
     }
   },
   "counts": {
-    "records": 2303,
-    "vulnerability": 574,
-    "news": 1729,
-    "updates": 2334
+    "records": 2306,
+    "vulnerability": 575,
+    "news": 1731,
+    "updates": 2338
   },
   "items": [
+    {
+      "id": "cve-2026-136270",
+      "type": "vulnerability",
+      "title": "Researchers demonstrate local privilege escalation in GNU C Library (CVE-2026-136270)",
+      "product": "GNU C Library (glibc)",
+      "vendor": "GNU Project",
+      "cves": [
+        "CVE-2026-136270"
+      ],
+      "severity": "High",
+      "first_reported_at": "2026-12-30T13:58:00.608Z",
+      "updated_at": "2026-12-30T13:58:00.608Z",
+      "display_identity": {
+        "product": "GNU C Library (glibc)",
+        "company": {
+          "name": "GNU Project",
+          "domain": "gnu.org"
+        },
+        "affected_organizations": []
+      },
+      "assessment": {
+        "vendor": "GNU Project",
+        "product": "GNU C Library (glibc)",
+        "typical_exposure": "usually_internal",
+        "exposure_detail": "usually_internal",
+        "configuration_required": "unknown",
+        "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+        "public_exploit_status": "unknown",
+        "social_trend": "unknown",
+        "social_trend_checked_at": null,
+        "exploitability_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+            "https://ubuntu.com/security/CVE-2026-136270",
+            "https://access.redhat.com/security/cve/cve-2026-136270",
+            "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+            "https://wakefield.co/research/glibc-local-privilege-escalation"
+          ],
+          "reviewed_at": "2026-12-30T13:58:00.608Z",
+          "notes": "CNA requires local access and privileged program execution; Wakefield reports successful laboratory exploitation on tested modern Linux distributions. No confirmed exploitation in the wild.",
+          "notes_ar": "يتطلب سجل CNA وصولاً محلياً وتشغيل برنامج ذي صلاحيات؛ أبلغت Wakefield عن نجاح الاستغلال في الاختبار على توزيعات حديثة. ولم يثبت الاستغلال الفعلي."
+        },
+        "typical_exposure_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+            "https://ubuntu.com/security/CVE-2026-136270",
+            "https://access.redhat.com/security/cve/cve-2026-136270",
+            "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+            "https://wakefield.co/research/glibc-local-privilege-escalation"
+          ],
+          "reviewed_at": "2026-12-30T13:58:00.608Z",
+          "notes": "Local execution and influence over the process environment are required; no public-facing attack route established.",
+          "notes_ar": "يتطلب الثغرة التنفيذ محلياً والتأثير في بيئة العملية؛ ولم يثبت مسار هجوم عبر الإنترنت."
+        },
+        "public_exploit_evidence": {
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+            "https://ubuntu.com/security/CVE-2026-136270",
+            "https://access.redhat.com/security/cve/cve-2026-136270",
+            "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+            "https://wakefield.co/research/glibc-local-privilege-escalation"
+          ],
+          "reviewed_at": "2026-12-30T13:58:00.608Z",
+          "notes": "Researchers demonstrated exploitation but did not establish availability of working public exploit code.",
+          "notes_ar": "أثبت الباحثون الاستغلال في تجربة ولم يثبت توفر كود استغلال عملي للعامة."
+        },
+        "affected_components": [
+          {
+            "cve": "CVE-2026-136270",
+            "product": "GNU C Library (glibc)",
+            "vendor": "GNU Project",
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "affected_versions": "glibc 2.2 through 2.44; distribution-specific backported fixes; demonstrated path narrower",
+            "fixed_versions": [
+              "Distribution-specific fixed packages per cited advisories"
+            ]
+          }
+        ],
+        "cve_assessments": [
+          {
+            "cve": "CVE-2026-136270",
+            "severity": "High",
+            "cvss": 7.8,
+            "source": "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-cve-2026-136270-glibc-demonstrated-2026-12-29",
+          "type": "Vulnerability Alert",
+          "title": "Researchers demonstrate local privilege escalation in GNU C Library (CVE-2026-136270)",
+          "product": "GNU C Library (glibc)",
+          "severity": "High",
+          "cves": [
+            "CVE-2026-136270"
+          ],
+          "reported_at": "2026-12-30T13:58:00.608Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+            "https://ubuntu.com/security/CVE-2026-136270",
+            "https://access.redhat.com/security/cve/cve-2026-136270",
+            "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+            "https://wakefield.co/research/glibc-local-privilege-escalation"
+          ],
+          "summary": "Wakefield's 29 December research reports successful local root privilege escalation in tested modern Linux distributions for CVE-2026-136270. The upstream CNA record rates it High (CVSS 3.1 7.8) and identifies glibc 2.2 through 2.44 as affected, while the practical demonstration has narrower version and environment prerequisites. Existing local execution and ability to influence the vulnerable privileged program's environment are required. This is not unauthenticated internet-facing exploitation. No confirmed attacks in the wild or working public exploit code were established during this review; the researchers describe their demonstration. Upstream and distribution fixes were released starting 8 December.",
+          "recommended_action": "Install the applicable distribution security updates and verify the fixed package versions using the vendor's advisory; supported distributions may backport the fix to older version numbers. Follow vendor restart/reboot guidance. Limit untrusted local access and investigate suspicious privilege escalation.",
+          "relevant_audience": "Linux server, desktop, container-image and distribution administrators and security teams",
+          "display_identity": {
+            "product": "GNU C Library (glibc)",
+            "company": {
+              "name": "GNU Project",
+              "domain": "gnu.org"
+            },
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Upstream glibc 2.2 through 2.44; patched builds vary by distribution. Demonstrated modern deployment scope is narrower."
+          ],
+          "timeline": [
+            "8 December: CNA disclosure and initial security updates.",
+            "29 December: Wakefield publishes results of successful local privilege-escalation testing.",
+            "30 December: further independent coverage."
+          ],
+          "delayed_alert": false,
+          "website_severity": "High",
+          "targeting": {
+            "status": "not_applicable",
+            "sectors": [],
+            "reason": "Vulnerability and lab evidence, no verified targeting.",
+            "sources": [
+              "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+              "https://ubuntu.com/security/CVE-2026-136270",
+              "https://access.redhat.com/security/cve/cve-2026-136270",
+              "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+              "https://wakefield.co/research/glibc-local-privilege-escalation"
+            ],
+            "checked_at": "2026-12-30T13:58:00.608Z"
+          },
+          "cvss": 7.8,
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Vulnerability Alert\n\n*Product:* GNU C Library (glibc)\n*Severity:* High\n*CVSS:* 7.8\n*CVE:* CVE-2026-136270\n\n📅 *Timeline*\n8 December: CNA disclosure and initial security updates.\n29 December: Wakefield publishes results of successful local privilege-escalation testing.\n30 December: further independent coverage.\n\n🎯 *Relevant audience:* Linux server, desktop, container-image and distribution administrators and security teams\n\n📝 *Summary*\nWakefield's 29 December research reports successful local root privilege escalation in tested modern Linux distributions for CVE-2026-136270. The upstream CNA record rates it High (CVSS 3.1 7.8) and identifies glibc 2.2 through 2.44 as affected, while the practical demonstration has narrower version and environment prerequisites. Existing local execution and ability to influence the vulnerable privileged program's environment are required. This is not unauthenticated internet-facing exploitation. No confirmed attacks in the wild or working public exploit code were established during this review; the researchers describe their demonstration. Upstream and distribution fixes were released starting 8 December.\n\n✅ *Required action*\n1. Install the applicable distribution security updates and verify the fixed package versions using the vendor's advisory; supported distributions may backport the fix to older version numbers. Follow vendor restart/reboot guidance. Limit untrusted local access and investigate suspicious privilege escalation.\n\n🔗 *Sources*\nhttps://www.cve.org/CVERecord?id=CVE-2026-136270\nhttps://ubuntu.com/security/CVE-2026-136270\nhttps://access.redhat.com/security/cve/cve-2026-136270\nhttps://security-tracker.debian.org/tracker/CVE-2026-136270\nhttps://wakefield.co/research/glibc-local-privilege-escalation",
+            "website": "Title: Researchers demonstrate local privilege escalation in GNU C Library (CVE-2026-136270)\nSeverity Level: High\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: 7.8\nThreat Type: Vulnerability Alert\nTLP: CLEAR\nCVE: CVE-2026-136270\n\nOverview: Wakefield's 29 December research reports successful local root privilege escalation in tested modern Linux distributions for CVE-2026-136270. The upstream CNA record rates it High (CVSS 3.1 7.8) and identifies glibc 2.2 through 2.44 as affected, while the practical demonstration has narrower version and environment prerequisites. Existing local execution and ability to influence the vulnerable privileged program's environment are required. This is not unauthenticated internet-facing exploitation. No confirmed attacks in the wild or working public exploit code were established during this review; the researchers describe their demonstration. Upstream and distribution fixes were released starting 8 December.\n\nAffected Technologies: Upstream glibc 2.2 through 2.44; patched builds vary by distribution. Demonstrated modern deployment scope is narrower.\n\nTimeline:\n8 December: CNA disclosure and initial security updates.\n29 December: Wakefield publishes results of successful local privilege-escalation testing.\n30 December: further independent coverage.\n\nMitigation and Immediate Actions:\n1. Install the applicable distribution security updates and verify the fixed package versions using the vendor's advisory; supported distributions may backport the fix to older version numbers. Follow vendor restart/reboot guidance. Limit untrusted local access and investigate suspicious privilege escalation.\n\nReferences:\nhttps://www.cve.org/CVERecord?id=CVE-2026-136270\n\nhttps://ubuntu.com/security/CVE-2026-136270\n\nhttps://access.redhat.com/security/cve/cve-2026-136270\n\nhttps://security-tracker.debian.org/tracker/CVE-2026-136270\n\nhttps://wakefield.co/research/glibc-local-privilege-escalation"
+          },
+          "translations": {
+            "ar": {
+              "title": "باحثون يثبتون تصعيد الصلاحيات محلياً في مكتبة GNU C (CVE-2026-136270)",
+              "type": "تنبيه ثغرة أمنية",
+              "product": "مكتبة GNU C (glibc)",
+              "summary": "أفاد بحث Wakefield المنشور في 29 ديسمبر بنجاح تصعيد الصلاحيات محلياً إلى root في توزيعات لينكس حديثة خضعت للاختبار للثغرة CVE-2026-136270. وصنف سجل CNA الثغرة عالية الخطورة بدرجة 7.8 وفق CVSS 3.1 وحدد إصدارات glibc من 2.2 إلى 2.44 ضمن النطاق، مع متطلبات أضيق للإصدارات والبيئة في التجربة العملية. يتطلب الاستغلال وصولاً محلياً وقدرة على التأثير في بيئة البرنامج ذي الصلاحيات المرتفعة، وليس استغلالاً غير مصادق عليه عبر الإنترنت. لم يثبت استغلال فعلي أو نشر كود استغلال عملي متاح للعامة في هذه المراجعة، وإنما وصف الباحثون نتائج التجربة. وبدأ إصدار إصلاحات المشروع والتوزيعات في 8 ديسمبر.",
+              "recommended_action": "ثبت التحديثات الأمنية الملائمة للتوزيعة وتحقق من إصدارات الحزم المصححة وفق تنبيهات المورد؛ قد تتضمن الإصدارات الأقدم إصلاحات منقولة. اتبع إرشادات إعادة تشغيل الخدمات أو النظام، وقيّد الوصول المحلي غير الموثوق وحقق في مؤشرات تصعيد الصلاحيات المشبوهة.",
+              "relevant_audience": "مسؤولو خوادم وأجهزة لينكس وصور الحاويات والتوزيعات وفرق الأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* تنبيه ثغرة أمنية\n\n*المنتج:* مكتبة GNU C (glibc)\n*الخطورة:* عالية\n*CVSS:* 7.8\n*CVE:* CVE-2026-136270\n\n📅 *التسلسل الزمني*\n8 ديسمبر: نشر سجل CNA والتحديثات الأولية.\n29 ديسمبر: نشر نتائج اختبار تصعيد الصلاحيات المحلي الناجح.\n30 ديسمبر: تغطية مستقلة إضافية.\n\n🎯 *الجمهور المعني:* مسؤولو خوادم وأجهزة لينكس وصور الحاويات والتوزيعات وفرق الأمن\n\n📝 *الملخص*\nأفاد بحث Wakefield المنشور في 29 ديسمبر بنجاح تصعيد الصلاحيات محلياً إلى root في توزيعات لينكس حديثة خضعت للاختبار للثغرة CVE-2026-136270. وصنف سجل CNA الثغرة عالية الخطورة بدرجة 7.8 وفق CVSS 3.1 وحدد إصدارات glibc من 2.2 إلى 2.44 ضمن النطاق، مع متطلبات أضيق للإصدارات والبيئة في التجربة العملية. يتطلب الاستغلال وصولاً محلياً وقدرة على التأثير في بيئة البرنامج ذي الصلاحيات المرتفعة، وليس استغلالاً غير مصادق عليه عبر الإنترنت. لم يثبت استغلال فعلي أو نشر كود استغلال عملي متاح للعامة في هذه المراجعة، وإنما وصف الباحثون نتائج التجربة. وبدأ إصدار إصلاحات المشروع والتوزيعات في 8 ديسمبر.\n\n✅ *الإجراء المطلوب*\n1. ثبت التحديثات الأمنية الملائمة للتوزيعة وتحقق من إصدارات الحزم المصححة وفق تنبيهات المورد؛ قد تتضمن الإصدارات الأقدم إصلاحات منقولة. اتبع إرشادات إعادة تشغيل الخدمات أو النظام، وقيّد الوصول المحلي غير الموثوق وحقق في مؤشرات تصعيد الصلاحيات المشبوهة.\n\n🔗 *المصادر*\nhttps://www.cve.org/CVERecord?id=CVE-2026-136270\nhttps://ubuntu.com/security/CVE-2026-136270\nhttps://access.redhat.com/security/cve/cve-2026-136270\nhttps://security-tracker.debian.org/tracker/CVE-2026-136270\nhttps://wakefield.co/research/glibc-local-privilege-escalation",
+                "website": "العنوان: باحثون يثبتون تصعيد الصلاحيات محلياً في مكتبة GNU C (CVE-2026-136270)\nمستوى الخطورة: عالية\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: 7.8\nنوع التهديد: تنبيه ثغرة أمنية\nTLP: CLEAR\nCVE: CVE-2026-136270\n\nنظرة عامة: أفاد بحث Wakefield المنشور في 29 ديسمبر بنجاح تصعيد الصلاحيات محلياً إلى root في توزيعات لينكس حديثة خضعت للاختبار للثغرة CVE-2026-136270. وصنف سجل CNA الثغرة عالية الخطورة بدرجة 7.8 وفق CVSS 3.1 وحدد إصدارات glibc من 2.2 إلى 2.44 ضمن النطاق، مع متطلبات أضيق للإصدارات والبيئة في التجربة العملية. يتطلب الاستغلال وصولاً محلياً وقدرة على التأثير في بيئة البرنامج ذي الصلاحيات المرتفعة، وليس استغلالاً غير مصادق عليه عبر الإنترنت. لم يثبت استغلال فعلي أو نشر كود استغلال عملي متاح للعامة في هذه المراجعة، وإنما وصف الباحثون نتائج التجربة. وبدأ إصدار إصلاحات المشروع والتوزيعات في 8 ديسمبر.\n\nالتقنيات المتأثرة: إصدارات glibc من 2.2 إلى 2.44؛ تختلف الحزم المصححة حسب التوزيعة، ونطاق التجربة العملية أضيق.\n\nالتسلسل الزمني:\n8 ديسمبر: نشر سجل CNA والتحديثات الأولية.\n29 ديسمبر: نشر نتائج اختبار تصعيد الصلاحيات المحلي الناجح.\n30 ديسمبر: تغطية مستقلة إضافية.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. ثبت التحديثات الأمنية الملائمة للتوزيعة وتحقق من إصدارات الحزم المصححة وفق تنبيهات المورد؛ قد تتضمن الإصدارات الأقدم إصلاحات منقولة. اتبع إرشادات إعادة تشغيل الخدمات أو النظام، وقيّد الوصول المحلي غير الموثوق وحقق في مؤشرات تصعيد الصلاحيات المشبوهة.\n\nالمراجع:\nhttps://www.cve.org/CVERecord?id=CVE-2026-136270\n\nhttps://ubuntu.com/security/CVE-2026-136270\n\nhttps://access.redhat.com/security/cve/cve-2026-136270\n\nhttps://security-tracker.debian.org/tracker/CVE-2026-136270\n\nhttps://wakefield.co/research/glibc-local-privilege-escalation"
+              },
+              "evidence": {
+                "exploitability_evidence": "يتطلب سجل CNA وصولاً محلياً وتشغيل برنامج ذي صلاحيات؛ أبلغت Wakefield عن نجاح الاستغلال في الاختبار على توزيعات حديثة. ولم يثبت الاستغلال الفعلي.",
+                "typical_exposure_evidence": "يتطلب الثغرة التنفيذ محلياً والتأثير في بيئة العملية؛ ولم يثبت مسار هجوم عبر الإنترنت.",
+                "public_exploit_evidence": "أثبت الباحثون الاستغلال في تجربة ولم يثبت توفر كود استغلال عملي للعامة."
+              }
+            }
+          },
+          "assessment": {
+            "vendor": "GNU Project",
+            "product": "GNU C Library (glibc)",
+            "typical_exposure": "usually_internal",
+            "exposure_detail": "usually_internal",
+            "configuration_required": "unknown",
+            "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+            "public_exploit_status": "unknown",
+            "social_trend": "unknown",
+            "social_trend_checked_at": null,
+            "exploitability_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+                "https://ubuntu.com/security/CVE-2026-136270",
+                "https://access.redhat.com/security/cve/cve-2026-136270",
+                "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+                "https://wakefield.co/research/glibc-local-privilege-escalation"
+              ],
+              "reviewed_at": "2026-12-30T13:58:00.608Z",
+              "notes": "CNA requires local access and privileged program execution; Wakefield reports successful laboratory exploitation on tested modern Linux distributions. No confirmed exploitation in the wild.",
+              "notes_ar": "يتطلب سجل CNA وصولاً محلياً وتشغيل برنامج ذي صلاحيات؛ أبلغت Wakefield عن نجاح الاستغلال في الاختبار على توزيعات حديثة. ولم يثبت الاستغلال الفعلي."
+            },
+            "typical_exposure_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+                "https://ubuntu.com/security/CVE-2026-136270",
+                "https://access.redhat.com/security/cve/cve-2026-136270",
+                "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+                "https://wakefield.co/research/glibc-local-privilege-escalation"
+              ],
+              "reviewed_at": "2026-12-30T13:58:00.608Z",
+              "notes": "Local execution and influence over the process environment are required; no public-facing attack route established.",
+              "notes_ar": "يتطلب الثغرة التنفيذ محلياً والتأثير في بيئة العملية؛ ولم يثبت مسار هجوم عبر الإنترنت."
+            },
+            "public_exploit_evidence": {
+              "sources": [
+                "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+                "https://ubuntu.com/security/CVE-2026-136270",
+                "https://access.redhat.com/security/cve/cve-2026-136270",
+                "https://security-tracker.debian.org/tracker/CVE-2026-136270",
+                "https://wakefield.co/research/glibc-local-privilege-escalation"
+              ],
+              "reviewed_at": "2026-12-30T13:58:00.608Z",
+              "notes": "Researchers demonstrated exploitation but did not establish availability of working public exploit code.",
+              "notes_ar": "أثبت الباحثون الاستغلال في تجربة ولم يثبت توفر كود استغلال عملي للعامة."
+            },
+            "affected_components": [
+              {
+                "cve": "CVE-2026-136270",
+                "product": "GNU C Library (glibc)",
+                "vendor": "GNU Project",
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-136270",
+                "typical_exposure": "usually_internal",
+                "exposure_detail": "usually_internal",
+                "configuration_required": "unknown",
+                "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+                "public_exploit_status": "unknown",
+                "social_trend": "unknown",
+                "affected_versions": "glibc 2.2 through 2.44; distribution-specific backported fixes; demonstrated path narrower",
+                "fixed_versions": [
+                  "Distribution-specific fixed packages per cited advisories"
+                ]
+              }
+            ],
+            "cve_assessments": [
+              {
+                "cve": "CVE-2026-136270",
+                "severity": "High",
+                "cvss": 7.8,
+                "source": "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+              }
+            ]
+          }
+        }
+      ],
+      "typical_exposure": "usually_internal",
+      "exposure_detail": "usually_internal",
+      "configuration_required": "unknown",
+      "exploitability_status": "demonstrated_not_confirmed_in_the_wild",
+      "public_exploit_status": "unknown",
+      "social_trend": "unknown"
+    },
+    {
+      "id": "news-live-nagelmackers-security-incident-2026-12-29",
+      "type": "news",
+      "title": "Nagelmackers reports security incident affecting two servers and suspends digital banking",
+      "product": "Nagelmackers online and mobile banking",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T13:58:00.608Z",
+      "updated_at": "2026-12-30T13:58:00.608Z",
+      "display_identity": {
+        "product": "Nagelmackers online and mobile banking",
+        "affected_organizations": [
+          {
+            "name": "Nagelmackers",
+            "domain": "nagelmackers.be"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-nagelmackers-security-incident-2026-12-29",
+          "type": "Cyber News – Cybersecurity Incident",
+          "title": "Nagelmackers reports security incident affecting two servers and suspends digital banking",
+          "product": "Nagelmackers online and mobile banking",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T13:58:00.608Z",
+          "source_date": "2026-12-29",
+          "sources": [
+            "https://www.brusselstimes.com/belgium/2467229/two-belgian-banks-take-websites-and-apps-offline-over-cyber-threat/",
+            "https://itdaily.com/news/security/nagelmackers-degroof-petercam-offline/",
+            "https://tinkbelgium.statuspage.io/"
+          ],
+          "summary": "Belgian reporting quoting Nagelmackers' 29 December statement confirms a cybersecurity incident involving two servers hosting non-critical banking applications. The bank suspended online and mobile services while investigating and strengthening defenses. In its statement it reported no indication at that stage of customer-data leakage, access to customer accounts or fraudulent transactions. Its secretary-general described a suspected intrusion on the servers. A separate open-banking provider status report on 29 December identified a bank-side service-unavailable error. The original bank notice was reported by the press; a standalone copy was not obtained. The attack vector, extent, restoration time and connection to other banks or AI are unconfirmed.",
+          "recommended_action": "Customers should use verified bank channels for urgent transactions and current availability; do not share payment credentials in unsolicited messages. Financial-sector teams should review contingency arrangements for impaired digital services.",
+          "relevant_audience": "Nagelmackers customers, banking and payment-sector continuity teams",
+          "display_identity": {
+            "product": "Nagelmackers online and mobile banking",
+            "affected_organizations": [
+              {
+                "name": "Nagelmackers",
+                "domain": "nagelmackers.be"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "Two non-critical banking application servers; online and mobile banking"
+          ],
+          "timeline": [
+            "26 December: suspected intrusion detected, according to the bank spokesperson cited by RTBF.",
+            "29 December: bank statement reported; open-banking provider records service interruption."
+          ],
+          "delayed_alert": false,
+          "website_severity": "Pending assessment",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "Confirmed incident and service impact; specific attacker and deliberate sector targeting unknown.",
+            "sources": [
+              "https://www.brusselstimes.com/belgium/2467229/two-belgian-banks-take-websites-and-apps-offline-over-cyber-threat/",
+              "https://itdaily.com/news/security/nagelmackers-degroof-petercam-offline/",
+              "https://tinkbelgium.statuspage.io/"
+            ],
+            "checked_at": "2026-12-30T13:58:00.608Z"
+          },
+          "impacted_sectors": [
+            "Financial Sector"
+          ],
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cybersecurity Incident\n\n*Product:* Nagelmackers online and mobile banking\n*Severity:* Not rated\n\n📅 *Timeline*\n26 December: suspected intrusion detected, according to the bank spokesperson cited by RTBF.\n29 December: bank statement reported; open-banking provider records service interruption.\n\n🎯 *Relevant audience:* Nagelmackers customers, banking and payment-sector continuity teams\n\n📝 *Summary*\nBelgian reporting quoting Nagelmackers' 29 December statement confirms a cybersecurity incident involving two servers hosting non-critical banking applications. The bank suspended online and mobile services while investigating and strengthening defenses. In its statement it reported no indication at that stage of customer-data leakage, access to customer accounts or fraudulent transactions. Its secretary-general described a suspected intrusion on the servers. A separate open-banking provider status report on 29 December identified a bank-side service-unavailable error. The original bank notice was reported by the press; a standalone copy was not obtained. The attack vector, extent, restoration time and connection to other banks or AI are unconfirmed.\n\n✅ *Required action*\n1. Customers should use verified bank channels for urgent transactions and current availability; do not share payment credentials in unsolicited messages. Financial-sector teams should review contingency arrangements for impaired digital services.\n\n🔗 *Sources*\nhttps://www.brusselstimes.com/belgium/2467229/two-belgian-banks-take-websites-and-apps-offline-over-cyber-threat/\nhttps://itdaily.com/news/security/nagelmackers-degroof-petercam-offline/\nhttps://tinkbelgium.statuspage.io/",
+            "website": "Title: Nagelmackers reports security incident affecting two servers and suspends digital banking\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: N/A\nThreat Type: Cyber News – Cybersecurity Incident\nTLP: CLEAR\nCVE: N/A\n\nOverview: Belgian reporting quoting Nagelmackers' 29 December statement confirms a cybersecurity incident involving two servers hosting non-critical banking applications. The bank suspended online and mobile services while investigating and strengthening defenses. In its statement it reported no indication at that stage of customer-data leakage, access to customer accounts or fraudulent transactions. Its secretary-general described a suspected intrusion on the servers. A separate open-banking provider status report on 29 December identified a bank-side service-unavailable error. The original bank notice was reported by the press; a standalone copy was not obtained. The attack vector, extent, restoration time and connection to other banks or AI are unconfirmed.\n\nAffected Technologies: Two non-critical banking application servers; online and mobile banking\n\nTimeline:\n26 December: suspected intrusion detected, according to the bank spokesperson cited by RTBF.\n29 December: bank statement reported; open-banking provider records service interruption.\n\nMitigation and Immediate Actions:\n1. Customers should use verified bank channels for urgent transactions and current availability; do not share payment credentials in unsolicited messages. Financial-sector teams should review contingency arrangements for impaired digital services.\n\nReferences:\nhttps://www.brusselstimes.com/belgium/2467229/two-belgian-banks-take-websites-and-apps-offline-over-cyber-threat/\n\nhttps://itdaily.com/news/security/nagelmackers-degroof-petercam-offline/\n\nhttps://tinkbelgium.statuspage.io/"
+          },
+          "translations": {
+            "ar": {
+              "title": "بنك Nagelmackers يبلغ عن حادث أمني في خادمين ويعلق الخدمات المصرفية الرقمية",
+              "type": "خبر سيبراني – حادث أمن سيبراني",
+              "product": "الخدمات المصرفية الإلكترونية والمحمولة لبنك Nagelmackers",
+              "summary": "نقلت وسائل إعلام بلجيكية عن بيان بنك Nagelmackers بتاريخ 29 ديسمبر تأكيد حادث للأمن السيبراني في خادمين يشغلان تطبيقات مصرفية غير حرجة. وعلق البنك خدماته الإلكترونية والمحمولة خلال التحقيق وتعزيز الحماية. وأفاد في بيانه بعدم وجود مؤشرات آنذاك على تسرب بيانات العملاء أو الوصول إلى حساباتهم أو إجراء معاملات احتيالية. ووصف الأمين العام للبنك اشتباهاً في اختراق الخادمين. كما سجل مزود مستقل للخدمات المصرفية المفتوحة خطأ عدم توفر خدمة من جانب البنك في 29 ديسمبر. لم نحصل على نسخة مستقلة من البيان الأصلي، الذي نقلته الصحافة. ولم يثبت مسار الهجوم أو نطاقه أو موعد استعادة الخدمة أو ارتباطه ببنوك أخرى أو بالذكاء الاصطناعي.",
+              "recommended_action": "على العملاء استخدام القنوات الرسمية للبنك للمعاملات العاجلة ومتابعة حالة الخدمات، وعدم مشاركة بيانات الدفع استجابة لطلبات غير متوقعة. وعلى فرق المؤسسات المالية مراجعة خطط استمرارية الخدمات الرقمية.",
+              "relevant_audience": "عملاء Nagelmackers وفرق استمرارية الأعمال في قطاع البنوك والمدفوعات",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حادث أمن سيبراني\n\n*المنتج:* الخدمات المصرفية الإلكترونية والمحمولة لبنك Nagelmackers\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26 ديسمبر: رصد اشتباه اختراق بحسب متحدث البنك في تقارير RTBF.\n29 ديسمبر: تداول بيان البنك وتسجيل تعطل خدمة مصرفية مفتوحة.\n\n🎯 *الجمهور المعني:* عملاء Nagelmackers وفرق استمرارية الأعمال في قطاع البنوك والمدفوعات\n\n📝 *الملخص*\nنقلت وسائل إعلام بلجيكية عن بيان بنك Nagelmackers بتاريخ 29 ديسمبر تأكيد حادث للأمن السيبراني في خادمين يشغلان تطبيقات مصرفية غير حرجة. وعلق البنك خدماته الإلكترونية والمحمولة خلال التحقيق وتعزيز الحماية. وأفاد في بيانه بعدم وجود مؤشرات آنذاك على تسرب بيانات العملاء أو الوصول إلى حساباتهم أو إجراء معاملات احتيالية. ووصف الأمين العام للبنك اشتباهاً في اختراق الخادمين. كما سجل مزود مستقل للخدمات المصرفية المفتوحة خطأ عدم توفر خدمة من جانب البنك في 29 ديسمبر. لم نحصل على نسخة مستقلة من البيان الأصلي، الذي نقلته الصحافة. ولم يثبت مسار الهجوم أو نطاقه أو موعد استعادة الخدمة أو ارتباطه ببنوك أخرى أو بالذكاء الاصطناعي.\n\n✅ *الإجراء المطلوب*\n1. على العملاء استخدام القنوات الرسمية للبنك للمعاملات العاجلة ومتابعة حالة الخدمات، وعدم مشاركة بيانات الدفع استجابة لطلبات غير متوقعة. وعلى فرق المؤسسات المالية مراجعة خطط استمرارية الخدمات الرقمية.\n\n🔗 *المصادر*\nhttps://www.brusselstimes.com/belgium/2467229/two-belgian-banks-take-websites-and-apps-offline-over-cyber-threat/\nhttps://itdaily.com/news/security/nagelmackers-degroof-petercam-offline/\nhttps://tinkbelgium.statuspage.io/",
+                "website": "العنوان: بنك Nagelmackers يبلغ عن حادث أمني في خادمين ويعلق الخدمات المصرفية الرقمية\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – حادث أمن سيبراني\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: نقلت وسائل إعلام بلجيكية عن بيان بنك Nagelmackers بتاريخ 29 ديسمبر تأكيد حادث للأمن السيبراني في خادمين يشغلان تطبيقات مصرفية غير حرجة. وعلق البنك خدماته الإلكترونية والمحمولة خلال التحقيق وتعزيز الحماية. وأفاد في بيانه بعدم وجود مؤشرات آنذاك على تسرب بيانات العملاء أو الوصول إلى حساباتهم أو إجراء معاملات احتيالية. ووصف الأمين العام للبنك اشتباهاً في اختراق الخادمين. كما سجل مزود مستقل للخدمات المصرفية المفتوحة خطأ عدم توفر خدمة من جانب البنك في 29 ديسمبر. لم نحصل على نسخة مستقلة من البيان الأصلي، الذي نقلته الصحافة. ولم يثبت مسار الهجوم أو نطاقه أو موعد استعادة الخدمة أو ارتباطه ببنوك أخرى أو بالذكاء الاصطناعي.\n\nالتقنيات المتأثرة: خادمان لتطبيقات مصرفية غير حرجة؛ الخدمات المصرفية الإلكترونية والمحمولة\n\nالتسلسل الزمني:\n26 ديسمبر: رصد اشتباه اختراق بحسب متحدث البنك في تقارير RTBF.\n29 ديسمبر: تداول بيان البنك وتسجيل تعطل خدمة مصرفية مفتوحة.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على العملاء استخدام القنوات الرسمية للبنك للمعاملات العاجلة ومتابعة حالة الخدمات، وعدم مشاركة بيانات الدفع استجابة لطلبات غير متوقعة. وعلى فرق المؤسسات المالية مراجعة خطط استمرارية الخدمات الرقمية.\n\nالمراجع:\nhttps://www.brusselstimes.com/belgium/2467229/two-belgian-banks-take-websites-and-apps-offline-over-cyber-threat/\n\nhttps://itdaily.com/news/security/nagelmackers-degroof-petercam-offline/\n\nhttps://tinkbelgium.statuspage.io/"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-live-bng-bank-security-incident-2026-12-28",
+      "type": "news",
+      "title": "BNG Bank confirms security incident disrupting public-sector payment services",
+      "product": "My BNG online banking and payment services",
+      "cves": [],
+      "severity": "Not rated",
+      "first_reported_at": "2026-12-30T13:58:00.608Z",
+      "updated_at": "2026-12-30T13:58:00.608Z",
+      "display_identity": {
+        "product": "My BNG online banking and payment services",
+        "affected_organizations": [
+          {
+            "name": "BNG Bank",
+            "domain": "bngbank.nl"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "evt-live-bng-bank-security-incident-2026-12-29",
+          "type": "Cyber News – Cybersecurity Incident",
+          "title": "BNG Bank confirms security incident disrupting public-sector payment services",
+          "product": "My BNG online banking and payment services",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T13:58:00.608Z",
+          "source_date": "2026-12-29",
+          "source_published_at": "2026-12-29T18:00:00Z",
+          "sources": [
+            "https://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access",
+            "https://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank",
+            "https://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken"
+          ],
+          "summary": "BNG Bank confirmed a security incident following login problems beginning 28 December and temporarily disabled affected systems. Its 29 December update says customers cannot enter or authorize payments; some municipalities cannot transfer benefits or living allowances. The bank is coordinating alternatives for urgent payments and investigating whether unauthorized access occurred. At 19:00 local time on 29 December it did not expect My BNG to return on 30 December. The Dutch NCSC confirmed several banks' digital service disruptions and is investigating; a shared cause, theft, attacker or AI involvement is not established.",
+          "recommended_action": "Affected organizations should follow BNG's verified service updates and urgent-payment instructions, validate alternative payment procedures, and avoid suspicious requests. Financial and public-service teams should maintain continuity plans for interrupted payment channels.",
+          "relevant_audience": "BNG customers, local authorities, public-service finance and financial-sector continuity teams",
+          "display_identity": {
+            "product": "My BNG online banking and payment services",
+            "affected_organizations": [
+              {
+                "name": "BNG Bank",
+                "domain": "bngbank.nl"
+              }
+            ]
+          },
+          "affected_technologies": [
+            "My BNG digital banking and payment services"
+          ],
+          "timeline": [
+            "28 December: login problems and bank confirmation of a security incident.",
+            "29 December 12:00 CET: bank confirms municipal benefit-payment disruption.",
+            "29 December 19:00 CET: further outage expected on 30 December."
+          ],
+          "delayed_alert": true,
+          "delay_reason": "Initial incident confirmed on 28 December 2026; identified in this later public-source review. The 29 December update remains relevant; earlier omission cause unknown.",
+          "website_severity": "Pending assessment",
+          "targeting": {
+            "status": "unknown",
+            "sectors": [],
+            "reason": "Verified operational impact, but deliberate sector targeting and unauthorized access not established.",
+            "sources": [
+              "https://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access",
+              "https://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank",
+              "https://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken"
+            ],
+            "checked_at": "2026-12-30T13:58:00.608Z"
+          },
+          "impacted_sectors": [
+            "Financial Sector",
+            "Government"
+          ],
+          "formats": {
+            "chat": "*Delayed alert*\nInitial incident confirmed on 28 December 2026; identified in this later public-source review. The 29 December update remains relevant; earlier omission cause unknown.\n\n🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Cybersecurity Incident\n\n*Product:* My BNG online banking and payment services\n*Severity:* Not rated\n\n📅 *Timeline*\n28 December: login problems and bank confirmation of a security incident.\n29 December 12:00 CET: bank confirms municipal benefit-payment disruption.\n29 December 19:00 CET: further outage expected on 30 December.\n\n🎯 *Relevant audience:* BNG customers, local authorities, public-service finance and financial-sector continuity teams\n\n📝 *Summary*\nBNG Bank confirmed a security incident following login problems beginning 28 December and temporarily disabled affected systems. Its 29 December update says customers cannot enter or authorize payments; some municipalities cannot transfer benefits or living allowances. The bank is coordinating alternatives for urgent payments and investigating whether unauthorized access occurred. At 19:00 local time on 29 December it did not expect My BNG to return on 30 December. The Dutch NCSC confirmed several banks' digital service disruptions and is investigating; a shared cause, theft, attacker or AI involvement is not established.\n\n✅ *Required action*\n1. Affected organizations should follow BNG's verified service updates and urgent-payment instructions, validate alternative payment procedures, and avoid suspicious requests. Financial and public-service teams should maintain continuity plans for interrupted payment channels.\n\n🔗 *Sources*\nhttps://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access\nhttps://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank\nhttps://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken",
+            "website": "Title: BNG Bank confirms security incident disrupting public-sector payment services\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: N/A\nThreat Type: Cyber News – Cybersecurity Incident\nTLP: CLEAR\nCVE: N/A\n\nOverview: BNG Bank confirmed a security incident following login problems beginning 28 December and temporarily disabled affected systems. Its 29 December update says customers cannot enter or authorize payments; some municipalities cannot transfer benefits or living allowances. The bank is coordinating alternatives for urgent payments and investigating whether unauthorized access occurred. At 19:00 local time on 29 December it did not expect My BNG to return on 30 December. The Dutch NCSC confirmed several banks' digital service disruptions and is investigating; a shared cause, theft, attacker or AI involvement is not established.\n\nAffected Technologies: My BNG digital banking and payment services\n\nTimeline:\n28 December: login problems and bank confirmation of a security incident.\n29 December 12:00 CET: bank confirms municipal benefit-payment disruption.\n29 December 19:00 CET: further outage expected on 30 December.\n\nMitigation and Immediate Actions:\n1. Affected organizations should follow BNG's verified service updates and urgent-payment instructions, validate alternative payment procedures, and avoid suspicious requests. Financial and public-service teams should maintain continuity plans for interrupted payment channels.\n\nReferences:\nhttps://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access\n\nhttps://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank\n\nhttps://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken"
+          },
+          "translations": {
+            "ar": {
+              "title": "بنك BNG يؤكد حادثاً أمنياً يعطل خدمات مدفوعات القطاع العام",
+              "type": "خبر سيبراني – حادث أمن سيبراني",
+              "product": "الخدمات المصرفية والمدفوعات الإلكترونية My BNG",
+              "summary": "أكد بنك BNG وقوع حادث أمني عقب مشكلات تسجيل الدخول منذ 28 ديسمبر وأوقف الأنظمة المعنية مؤقتاً. وأوضح في تحديثه بتاريخ 29 ديسمبر تعذر إدخال المدفوعات أو اعتمادها، وعدم تمكن بعض البلديات من تحويل الإعانات أو مخصصات المعيشة. وينسق البنك بدائل للمدفوعات العاجلة ويحقق فيما إذا كان قد وقع وصول غير مصرح به. وفي الساعة 19:00 بالتوقيت المحلي في 29 ديسمبر لم يتوقع إتاحة My BNG في 30 ديسمبر. وأكد المركز الوطني للأمن السيبراني الهولندي اضطرابات الخدمات الرقمية لعدة بنوك ويحقق في الوضع، دون ثبوت سبب مشترك أو سرقة أو جهة مهاجمة أو استخدام الذكاء الاصطناعي.",
+              "recommended_action": "على الجهات المتأثرة اتباع تحديثات البنك الموثوقة وتعليماته للمدفوعات العاجلة والتحقق من إجراءات الدفع البديلة وتجنب الطلبات المشبوهة. وعلى فرق استمرارية الأعمال المالية والخدمات العامة الحفاظ على خطط بديلة لقنوات الدفع المتعطلة.",
+              "relevant_audience": "عملاء BNG والبلديات وفرق المالية في الخدمات العامة واستمرارية الأعمال",
+              "formats": {
+                "chat": "*تنبيه متأخر*\nتأكد الحادث أول مرة في 28 ديسمبر 2026، وتم رصده في هذه المراجعة اللاحقة. يظل تحديث 29 ديسمبر ذا أهمية؛ سبب عدم الرصد سابقاً غير معلوم.\n\n🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – حادث أمن سيبراني\n\n*المنتج:* الخدمات المصرفية والمدفوعات الإلكترونية My BNG\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n28 ديسمبر: مشكلات الدخول وتأكيد حادث أمني.\n29 ديسمبر 12:00 بتوقيت وسط أوروبا: تأثر مدفوعات إعانات بعض البلديات.\n29 ديسمبر 19:00 بتوقيت وسط أوروبا: توقع استمرار التعطل في 30 ديسمبر.\n\n🎯 *الجمهور المعني:* عملاء BNG والبلديات وفرق المالية في الخدمات العامة واستمرارية الأعمال\n\n📝 *الملخص*\nأكد بنك BNG وقوع حادث أمني عقب مشكلات تسجيل الدخول منذ 28 ديسمبر وأوقف الأنظمة المعنية مؤقتاً. وأوضح في تحديثه بتاريخ 29 ديسمبر تعذر إدخال المدفوعات أو اعتمادها، وعدم تمكن بعض البلديات من تحويل الإعانات أو مخصصات المعيشة. وينسق البنك بدائل للمدفوعات العاجلة ويحقق فيما إذا كان قد وقع وصول غير مصرح به. وفي الساعة 19:00 بالتوقيت المحلي في 29 ديسمبر لم يتوقع إتاحة My BNG في 30 ديسمبر. وأكد المركز الوطني للأمن السيبراني الهولندي اضطرابات الخدمات الرقمية لعدة بنوك ويحقق في الوضع، دون ثبوت سبب مشترك أو سرقة أو جهة مهاجمة أو استخدام الذكاء الاصطناعي.\n\n✅ *الإجراء المطلوب*\n1. على الجهات المتأثرة اتباع تحديثات البنك الموثوقة وتعليماته للمدفوعات العاجلة والتحقق من إجراءات الدفع البديلة وتجنب الطلبات المشبوهة. وعلى فرق استمرارية الأعمال المالية والخدمات العامة الحفاظ على خطط بديلة لقنوات الدفع المتعطلة.\n\n🔗 *المصادر*\nhttps://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access\nhttps://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank\nhttps://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken",
+                "website": "العنوان: بنك BNG يؤكد حادثاً أمنياً يعطل خدمات مدفوعات القطاع العام\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – حادث أمن سيبراني\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أكد بنك BNG وقوع حادث أمني عقب مشكلات تسجيل الدخول منذ 28 ديسمبر وأوقف الأنظمة المعنية مؤقتاً. وأوضح في تحديثه بتاريخ 29 ديسمبر تعذر إدخال المدفوعات أو اعتمادها، وعدم تمكن بعض البلديات من تحويل الإعانات أو مخصصات المعيشة. وينسق البنك بدائل للمدفوعات العاجلة ويحقق فيما إذا كان قد وقع وصول غير مصرح به. وفي الساعة 19:00 بالتوقيت المحلي في 29 ديسمبر لم يتوقع إتاحة My BNG في 30 ديسمبر. وأكد المركز الوطني للأمن السيبراني الهولندي اضطرابات الخدمات الرقمية لعدة بنوك ويحقق في الوضع، دون ثبوت سبب مشترك أو سرقة أو جهة مهاجمة أو استخدام الذكاء الاصطناعي.\n\nالتقنيات المتأثرة: الخدمات المصرفية الرقمية والمدفوعات My BNG\n\nالتسلسل الزمني:\n28 ديسمبر: مشكلات الدخول وتأكيد حادث أمني.\n29 ديسمبر 12:00 بتوقيت وسط أوروبا: تأثر مدفوعات إعانات بعض البلديات.\n29 ديسمبر 19:00 بتوقيت وسط أوروبا: توقع استمرار التعطل في 30 ديسمبر.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. على الجهات المتأثرة اتباع تحديثات البنك الموثوقة وتعليماته للمدفوعات العاجلة والتحقق من إجراءات الدفع البديلة وتجنب الطلبات المشبوهة. وعلى فرق استمرارية الأعمال المالية والخدمات العامة الحفاظ على خطط بديلة لقنوات الدفع المتعطلة.\n\nالمراجع:\nhttps://www.bngbank.nl/en/news/temporary-disruption-to-my-bng-access\n\nhttps://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank\n\nhttps://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "news-live-jio-payments-bank-supplier-cyber-fraud-2026-12-26",
       "type": "news",
@@ -17951,12 +18385,12 @@
     {
       "id": "news-live-china-direct-corporate-payment-attacks-2026-12-26",
       "type": "news",
-      "title": "Chinese payment firms face reported attacks on corporate-bank payment connections",
+      "title": "Chinese banks tighten corporate-payment controls after reported attacks",
       "product": "Direct enterprise-to-bank payment connections",
       "cves": [],
       "severity": "Not rated",
       "first_reported_at": "2026-12-28T01:58:10.109Z",
-      "updated_at": "2026-12-28T01:58:10.109Z",
+      "updated_at": "2026-12-30T13:58:00.608Z",
       "display_identity": {
         "product": "Direct enterprise-to-bank payment connections",
         "affected_organizations": []
@@ -18031,6 +18465,69 @@
           "impacted_sectors": [
             "Financial Sector"
           ]
+        },
+        {
+          "id": "evt-live-china-corporate-payment-controls-2026-12-30",
+          "type": "Cyber News – Financial Cyberattack Update",
+          "title": "Chinese banks tighten corporate-payment controls after reported attacks",
+          "product": "Direct enterprise-to-bank payment connections",
+          "severity": "Not rated",
+          "cves": [],
+          "reported_at": "2026-12-30T13:58:00.608Z",
+          "source_date": "2026-12-30",
+          "sources": [
+            "https://www.hzbank.com.cn/hzyh/2026-12/27/article_2026122711095292126.html",
+            "https://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/",
+            "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say"
+          ],
+          "summary": "Bank of Hangzhou's 27 December official notice advises corporate clients to patch financial and direct-payment gateway systems, strengthen access and account controls, and add independent manual review of payment instructions. On 30 December Reuters reported, citing four sources, that major state-owned and several joint-stock banks were tightening third-party interfaces and restoring manual checks after theft from corporate accounts. The People's Bank of China told Reuters that the Payment & Clearing Association of China had urged banks and payment institutions to reinforce security and screen for risks. These are material containment measures; they do not establish compromise of all named banks, a common CVE, or independently verified AI attribution.",
+          "recommended_action": "Apply independent bank-side approval and payee verification, restrict direct connectivity and transaction limits, patch financial-system gateways, and reconcile transactions. Review your bank's official notice and report suspicious payments promptly through verified channels.",
+          "relevant_audience": "Financial institutions, payment providers and corporate finance, treasury and security teams",
+          "display_identity": {
+            "product": "Direct enterprise-to-bank payment connections",
+            "affected_organizations": []
+          },
+          "affected_technologies": [
+            "Direct enterprise-to-bank payment connections and financial-system gateways"
+          ],
+          "timeline": [
+            "26–27 December: original reporting on corporate-bank payment attacks.",
+            "27 December: Bank of Hangzhou issues official client risk notice.",
+            "30 December: Reuters reports wider operational controls and cites central bank response."
+          ],
+          "delayed_alert": false,
+          "website_severity": "Pending assessment",
+          "targeting": {
+            "status": "reported",
+            "sectors": [
+              "Financial Sector"
+            ],
+            "reason": "Reports describe attacks on enterprise payment integrations; exact institutional scope and AI attribution not independently established.",
+            "sources": [
+              "https://www.hzbank.com.cn/hzyh/2026-12/27/article_2026122711095292126.html",
+              "https://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/",
+              "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say"
+            ],
+            "checked_at": "2026-12-30T13:58:00.608Z"
+          },
+          "formats": {
+            "chat": "🛡️ *CYBERSECURITY UPDATE*\n🚨 *Type:* Cyber News – Financial Cyberattack Update\n\n*Product:* Direct enterprise-to-bank payment connections\n*Severity:* Not rated\n\n📅 *Timeline*\n26–27 December: original reporting on corporate-bank payment attacks.\n27 December: Bank of Hangzhou issues official client risk notice.\n30 December: Reuters reports wider operational controls and cites central bank response.\n\n🎯 *Relevant audience:* Financial institutions, payment providers and corporate finance, treasury and security teams\n\n📝 *Summary*\nBank of Hangzhou's 27 December official notice advises corporate clients to patch financial and direct-payment gateway systems, strengthen access and account controls, and add independent manual review of payment instructions. On 30 December Reuters reported, citing four sources, that major state-owned and several joint-stock banks were tightening third-party interfaces and restoring manual checks after theft from corporate accounts. The People's Bank of China told Reuters that the Payment & Clearing Association of China had urged banks and payment institutions to reinforce security and screen for risks. These are material containment measures; they do not establish compromise of all named banks, a common CVE, or independently verified AI attribution.\n\n✅ *Required action*\n1. Apply independent bank-side approval and payee verification, restrict direct connectivity and transaction limits, patch financial-system gateways, and reconcile transactions. Review your bank's official notice and report suspicious payments promptly through verified channels.\n\n🔗 *Sources*\nhttps://www.hzbank.com.cn/hzyh/2026-12/27/article_2026122711095292126.html\nhttps://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/\nhttps://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
+            "website": "Title: Chinese banks tighten corporate-payment controls after reported attacks\nSeverity Level: Pending assessment\nReference No.: Pending assignment\nDate: Pending publication approval\nCVSS: N/A\nThreat Type: Cyber News – Financial Cyberattack Update\nTLP: CLEAR\nCVE: N/A\n\nOverview: Bank of Hangzhou's 27 December official notice advises corporate clients to patch financial and direct-payment gateway systems, strengthen access and account controls, and add independent manual review of payment instructions. On 30 December Reuters reported, citing four sources, that major state-owned and several joint-stock banks were tightening third-party interfaces and restoring manual checks after theft from corporate accounts. The People's Bank of China told Reuters that the Payment & Clearing Association of China had urged banks and payment institutions to reinforce security and screen for risks. These are material containment measures; they do not establish compromise of all named banks, a common CVE, or independently verified AI attribution.\n\nAffected Technologies: Direct enterprise-to-bank payment connections and financial-system gateways\n\nTimeline:\n26–27 December: original reporting on corporate-bank payment attacks.\n27 December: Bank of Hangzhou issues official client risk notice.\n30 December: Reuters reports wider operational controls and cites central bank response.\n\nMitigation and Immediate Actions:\n1. Apply independent bank-side approval and payee verification, restrict direct connectivity and transaction limits, patch financial-system gateways, and reconcile transactions. Review your bank's official notice and report suspicious payments promptly through verified channels.\n\nReferences:\nhttps://www.hzbank.com.cn/hzyh/2026-12/27/article_2026122711095292126.html\n\nhttps://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/\n\nhttps://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say"
+          },
+          "translations": {
+            "ar": {
+              "title": "بنوك صينية تشدد ضوابط مدفوعات الشركات عقب الهجمات المبلغ عنها",
+              "type": "خبر سيبراني – تحديث هجمات على المدفوعات",
+              "product": "الربط المباشر بين مدفوعات الشركات والبنوك",
+              "summary": "أوصى بنك هانغتشو في إشعاره الرسمي بتاريخ 27 ديسمبر عملاء الشركات بتحديث الأنظمة المالية وبوابات الدفع المباشر وتعزيز ضوابط الوصول والحسابات وإضافة مراجعة بشرية مستقلة لتعليمات الدفع. وفي 30 ديسمبر أفادت رويترز نقلاً عن أربعة مصادر بأن بنوكاً حكومية كبرى وعدة بنوك مساهمة شددت ضوابط واجهات الأطراف الخارجية وأعادت المراجعة اليدوية عقب سرقات من حسابات شركات. وأبلغ بنك الشعب الصيني رويترز بأن جمعية المدفوعات والمقاصة الصينية حثت البنوك ومؤسسات الدفع على تعزيز الحماية وفحص المخاطر. تمثل هذه إجراءات احتواء مهمة، ولا تثبت اختراق جميع البنوك المذكورة أو ثغرة مشتركة أو نسبة مستقلة مؤكدة للذكاء الاصطناعي.",
+              "recommended_action": "فرض موافقة مستقلة لدى البنك والتحقق من المستفيدين، وتقييد الربط المباشر وحدود المعاملات، وتحديث بوابات الأنظمة المالية ومطابقة المعاملات. راجع إشعار البنك الرسمي وأبلغ عن المدفوعات المشبوهة عبر القنوات الموثوقة.",
+              "relevant_audience": "المؤسسات المالية ومزودو المدفوعات وفرق المالية والخزانة والأمن",
+              "formats": {
+                "chat": "🛡️ *تحديث الأمن السيبراني*\n🚨 *النوع:* خبر سيبراني – تحديث هجمات على المدفوعات\n\n*المنتج:* الربط المباشر بين مدفوعات الشركات والبنوك\n*الخطورة:* غير مصنفة\n\n📅 *التسلسل الزمني*\n26–27 ديسمبر: التقارير الأصلية عن هجمات الربط المباشر.\n27 ديسمبر: إشعار رسمي من بنك هانغتشو.\n30 ديسمبر: رويترز تنشر ضوابط أوسع ورد البنك المركزي.\n\n🎯 *الجمهور المعني:* المؤسسات المالية ومزودو المدفوعات وفرق المالية والخزانة والأمن\n\n📝 *الملخص*\nأوصى بنك هانغتشو في إشعاره الرسمي بتاريخ 27 ديسمبر عملاء الشركات بتحديث الأنظمة المالية وبوابات الدفع المباشر وتعزيز ضوابط الوصول والحسابات وإضافة مراجعة بشرية مستقلة لتعليمات الدفع. وفي 30 ديسمبر أفادت رويترز نقلاً عن أربعة مصادر بأن بنوكاً حكومية كبرى وعدة بنوك مساهمة شددت ضوابط واجهات الأطراف الخارجية وأعادت المراجعة اليدوية عقب سرقات من حسابات شركات. وأبلغ بنك الشعب الصيني رويترز بأن جمعية المدفوعات والمقاصة الصينية حثت البنوك ومؤسسات الدفع على تعزيز الحماية وفحص المخاطر. تمثل هذه إجراءات احتواء مهمة، ولا تثبت اختراق جميع البنوك المذكورة أو ثغرة مشتركة أو نسبة مستقلة مؤكدة للذكاء الاصطناعي.\n\n✅ *الإجراء المطلوب*\n1. فرض موافقة مستقلة لدى البنك والتحقق من المستفيدين، وتقييد الربط المباشر وحدود المعاملات، وتحديث بوابات الأنظمة المالية ومطابقة المعاملات. راجع إشعار البنك الرسمي وأبلغ عن المدفوعات المشبوهة عبر القنوات الموثوقة.\n\n🔗 *المصادر*\nhttps://www.hzbank.com.cn/hzyh/2026-12/27/article_2026122711095292126.html\nhttps://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/\nhttps://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
+                "website": "العنوان: بنوك صينية تشدد ضوابط مدفوعات الشركات عقب الهجمات المبلغ عنها\nمستوى الخطورة: بانتظار التقييم\nالرقم المرجعي: بانتظار التخصيص\nالتاريخ: بانتظار اعتماد النشر\nCVSS: غير متاح\nنوع التهديد: خبر سيبراني – تحديث هجمات على المدفوعات\nTLP: CLEAR\nCVE: لا ينطبق\n\nنظرة عامة: أوصى بنك هانغتشو في إشعاره الرسمي بتاريخ 27 ديسمبر عملاء الشركات بتحديث الأنظمة المالية وبوابات الدفع المباشر وتعزيز ضوابط الوصول والحسابات وإضافة مراجعة بشرية مستقلة لتعليمات الدفع. وفي 30 ديسمبر أفادت رويترز نقلاً عن أربعة مصادر بأن بنوكاً حكومية كبرى وعدة بنوك مساهمة شددت ضوابط واجهات الأطراف الخارجية وأعادت المراجعة اليدوية عقب سرقات من حسابات شركات. وأبلغ بنك الشعب الصيني رويترز بأن جمعية المدفوعات والمقاصة الصينية حثت البنوك ومؤسسات الدفع على تعزيز الحماية وفحص المخاطر. تمثل هذه إجراءات احتواء مهمة، ولا تثبت اختراق جميع البنوك المذكورة أو ثغرة مشتركة أو نسبة مستقلة مؤكدة للذكاء الاصطناعي.\n\nالتقنيات المتأثرة: الربط المباشر بين مدفوعات الشركات والبنوك وبوابات الأنظمة المالية\n\nالتسلسل الزمني:\n26–27 ديسمبر: التقارير الأصلية عن هجمات الربط المباشر.\n27 ديسمبر: إشعار رسمي من بنك هانغتشو.\n30 ديسمبر: رويترز تنشر ضوابط أوسع ورد البنك المركزي.\n\nإجراءات التخفيف والإجراءات الفورية:\n1. فرض موافقة مستقلة لدى البنك والتحقق من المستفيدين، وتقييد الربط المباشر وحدود المعاملات، وتحديث بوابات الأنظمة المالية ومطابقة المعاملات. راجع إشعار البنك الرسمي وأبلغ عن المدفوعات المشبوهة عبر القنوات الموثوقة.\n\nالمراجع:\nhttps://www.hzbank.com.cn/hzyh/2026-12/27/article_2026122711095292126.html\n\nhttps://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/\n\nhttps://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say"
+              }
+            }
+          }
         }
       ]
     },
@@ -152079,7 +152576,7 @@
   },
   "live_sync": {
     "status": "enabled",
-    "last_verified_event_at": "2026-12-30T12:57:37.865Z"
+    "last_verified_event_at": "2026-12-30T13:58:00.608Z"
   },
   "monitoring_health": {
     "checked_at": "2026-12-20T02:56:46.435Z",
