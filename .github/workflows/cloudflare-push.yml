@@ -117,7 +117,7 @@ jobs:
           function eventContext(file,row,event){
             // Pass just the metadata used by the Worker, from the same verified snapshot.
             const keep=(obj,keys)=>Object.fromEntries(keys.filter(k=>obj?.[k]!==undefined).map(k=>[k,obj[k]]));
-            const fields=['id','type','cves','vendor','product','target_audience','relevant_audience','audience','targeting','severity','typical_exposure','exploitability_status'];
+            const fields=['id','type','cves','vendor','product','target_audience','relevant_audience','audience','audience_scope','audience_groups','targeting','severity','typical_exposure','exploitability_status'];
             const seed=keep(row,fields);
             seed.display_identity=row.display_identity;
             const slim=e=>{
@@ -152,7 +152,7 @@ jobs:
             if(item.correction&&overBudget()){
               // The prior comparison reuses current KEV and ransomware facts. Historical
               // events only supply first-report ordering, severity, audience and targeting.
-              const history=new Set(['id','reported_at','cves','severity','target_audience','relevant_audience','audience','targeting']);
+              const history=new Set(['id','reported_at','cves','severity','target_audience','relevant_audience','audience','audience_scope','audience_groups','targeting']);
               for(const row of context.before)row.events=row.events.map(e=>e.id===item.id?e:
                 Object.fromEntries(Object.entries(e).filter(([k])=>history.has(k))));
             }
@@ -163,7 +163,7 @@ jobs:
           }
           function classification(row,e,scope){
             return JSON.stringify([scope,e.severity??row.severity,e.cve_assessments,e.targeting,
-              e.target_audience,e.relevant_audience,e.audience]);
+              e.target_audience,e.relevant_audience,e.audience,e.audience_scope,e.audience_groups]);
           }
           for(const row of newFile.items){
             if(!['news','vulnerability'].includes(row.type)||!/^[A-Za-z0-9-]{1,120}$/.test(row.id??''))continue;
