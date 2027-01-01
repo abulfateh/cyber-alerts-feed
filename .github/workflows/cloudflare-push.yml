@@ -56,10 +56,40 @@ jobs:
           if(event.forced||event.created||event.deleted||event.ref!=='refs/heads/main')process.exit(0);
           const sha=/^[a-f0-9]{40}$/;
           if(!sha.test(event.before)||!sha.test(event.after)||/^0+$/.test(event.before))process.exit(0);
+          // Older items live in immutable volumes named in alerts.json. Merge them so that
+          // history, corrections and related records are compared exactly as in one file.
+          const volumes=new Map();
+          function volume(rev,file){
+            if(!volumes.has(file))volumes.set(file,(async()=>{
+              for(let attempt=0;;attempt++)try{
+                const res=await get('https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/'+rev+'/'+file);
+                if(!res.ok)throw Error('HTTP '+res.status);
+                const j=await res.json();if(!Array.isArray(j.items))throw Error('Invalid archive');return j.items;
+              }catch(err){
+                // A missing volume never delays a new alert.
+                if(attempt===2){console.warn(file+' not read ('+err.message+'); continuing without it');return [];}
+                await new Promise(resolve=>setTimeout(resolve,3000));
+              }
+            })());
+            return volumes.get(file);
+          }
+          function mergeItem(old,item){
+            const past=old.events||[],live=item.events||[],mine=new Map(live.map(e=>[e.id,e])),merged={...old,...item};
+            if(past.every(e=>mine.has(e.id)))return merged;
+            const known=new Set(past.map(e=>e.id)),at=e=>Date.parse(e.reported_at)||0;
+            merged.events=[...past.map(e=>mine.get(e.id)||e),...live.filter(e=>!known.has(e.id))].sort((a,b)=>at(a)-at(b));
+            return merged;
+          }
+          async function withArchive(rev,feed){
+            const files=(Array.isArray(feed.archive?.volumes)?feed.archive.volumes:[]).map(v=>v?.file).filter(f=>/^archive\/alerts-\d{4}-[0-9a-f]{12}\.json$/.test(f));
+            const view=new Map((await Promise.all(files.map(f=>volume(rev,f)))).flat().map(row=>[row.id,row]));
+            for(const row of feed.items)view.set(row.id,view.has(row.id)?mergeItem(view.get(row.id),row):row);
+            return {...feed,items:[...view.values()]};
+          }
           async function snapshot(rev){
             const res=await get('https://raw.githubusercontent.com/abulfateh/cyber-alerts-feed/'+rev+'/alerts.json');
             if(!res.ok)throw Error('Archive could not be read: HTTP '+res.status);
-            const j=await res.json();if(j.test_mode!==false||j.schema_version!==1||j.import_mode!=='historical_silent'||!Array.isArray(j.items))throw Error('Invalid alert feed.');return j;
+            const j=await res.json();if(j.test_mode!==false||j.schema_version!==1||j.import_mode!=='historical_silent'||!Array.isArray(j.items))throw Error('Invalid alert feed.');return withArchive(rev,j);
           }
           const [oldFile,newFile]=await Promise.all([snapshot(event.before),snapshot(event.after)]);
           const list=x=>Array.isArray(x)?x:[];
