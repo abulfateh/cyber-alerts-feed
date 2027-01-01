@@ -1,0 +1,51 @@
+name: Archive older alerts
+
+# Moves items without activity in the last five days from alerts.json into archive/.
+# Commits made here use the repository token, so they never start the push relay.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [health.json]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cyber-alerts-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    if: github.repository == 'abulfateh/cyber-alerts-feed' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - name: Check whether anything is due
+        id: check
+        run: python3 -I -B .github/scripts/archive_alerts.py check
+      - name: Let the monitoring pass finish its own writes
+        if: steps.check.outputs.due == 'true' && github.event_name == 'push'
+        run: sleep 1200
+      - name: Move, verify and commit
+        if: steps.check.outputs.due == 'true'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4; do
+            git fetch --quiet --depth=1 origin main
+            git reset --quiet --hard FETCH_HEAD
+            git clean -fdq archive
+            python3 -I -B .github/scripts/archive_alerts.py rotate
+            git add -A alerts.json archive
+            if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+            git commit --quiet -m "[silent-repair] Move older items from alerts.json to archive/ (merged content unchanged)"
+            # A plain push is refused if another commit arrived, so nothing is ever overwritten.
+            if git push --quiet origin HEAD:main; then echo "Committed $(git rev-parse HEAD)"; exit 0; fi
+            echo "main moved; attempt $attempt"; sleep 20
+          done
+          exit 1
